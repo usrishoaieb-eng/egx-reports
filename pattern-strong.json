@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-13T13:40:26.071Z",
+ "updated": "2026-12-13T13:43:04.182Z",
  "frames": [
   "60",
   "240",
@@ -8,9 +8,16 @@
   "1W",
   "M"
  ],
+ "assumptions": {
+  "formingNear": {
+   "value": 0.01,
+   "label": "افتراض تنفيذي غير مختبر",
+   "rule": "الشكل اكتمل والسعر على مسافة 1٪ أو أقل من مستوى التفعيل ولم يعبره بعد"
+  }
+ },
  "counts": {
   "symbols": 208,
-  "rows": 3,
+  "rows": 4,
   "byFrame": {
    "60": {
     "det": 8,
@@ -38,8 +45,9 @@
     "fresh": 0
    }
   },
-  "strong": 2,
-  "qualifying": 3
+  "forming": 1,
+  "strong": 3,
+  "qualifying": 4
  },
  "items": [
   {
@@ -79,12 +87,15 @@
        "k": "horn",
        "pat": "قاع القرن (Horn Bottom) - تعريف تقريبي",
        "rr": 5.92,
-       "state": "مؤكد"
+       "state": "مؤكد",
+       "approx": true
       }
      ]
     }
    ],
-   "tier": "قوي"
+   "tier": "قوي",
+   "forming": false,
+   "approx": true
   },
   {
    "sym": "CCRS",
@@ -123,12 +134,15 @@
        "k": "rbot",
        "pat": "قاع دائري",
        "rr": 2.29,
-       "state": "اكتمل من شمعة واحدة"
+       "state": "اكتمل من شمعة واحدة",
+       "approx": false
       }
      ]
     }
    ],
-   "tier": "قوي"
+   "tier": "قوي",
+   "forming": false,
+   "approx": false
   },
   {
    "sym": "CCAP",
@@ -174,18 +188,71 @@
        "k": "fchan",
        "pat": "قناة هابطة (كسر لفوق)",
        "rr": 1.99,
-       "state": "اكتمل من شمعة واحدة"
+       "state": "اكتمل من شمعة واحدة",
+       "approx": false
       },
       {
        "k": "dtl",
        "pat": "كسر خط اتجاه هابط (بحجم)",
        "rr": 1.99,
-       "state": "اكتمل من شمعة واحدة"
+       "state": "اكتمل من شمعة واحدة",
+       "approx": false
       }
      ]
     }
    ],
-   "tier": "مقبول"
+   "tier": "مقبول",
+   "forming": false,
+   "approx": false
+  },
+  {
+   "sym": "NIPH",
+   "name": "El-Nile Co. for Pharmaceuticals & Chemical Industries",
+   "k": "fchan",
+   "pat": "قناة هابطة (كسر لفوق)",
+   "shape": "↗",
+   "approx": false,
+   "tf": "60",
+   "tfAr": "ساعة",
+   "state": "قيد التكوين",
+   "cd": "2026-12-13",
+   "entry": 232.62,
+   "stop": 228.542,
+   "t1": 250,
+   "t2": 262.88,
+   "rr": 4.26,
+   "stopPct": 1.75,
+   "entryKind": "breakout",
+   "px": 231.66,
+   "frameCount": 1,
+   "also": [],
+   "frames": [
+    {
+     "tf": "60",
+     "tfAr": "ساعة",
+     "cd": "2026-12-13",
+     "state": "قيد التكوين",
+     "entry": 232.62,
+     "stop": 228.542,
+     "t1": 250,
+     "t2": 262.88,
+     "rr": 4.26,
+     "stopPct": 1.75,
+     "entryKind": "breakout",
+     "pats": [
+      {
+       "k": "fchan",
+       "pat": "قناة هابطة (كسر لفوق)",
+       "rr": 4.26,
+       "state": "قيد التكوين",
+       "approx": false
+      }
+     ]
+    }
+   ],
+   "tier": "قوي",
+   "forming": true,
+   "assumption": "افتراض تنفيذي غير مختبر"
   }
  ]
 }

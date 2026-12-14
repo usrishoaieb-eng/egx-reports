@@ -1,0 +1,666 @@
+{
+ "v": 1,
+ "kind": "pattern-coverage",
+ "session_date": "2026-12-14",
+ "generated_at": "2026-12-14T18:11:26+02:00",
+ "library_source": "namadhij-murphy-spec-ar — ٢١ نموذجًا مستخرجة من كتبه (مورفي ف5/ف6، دورة بورصات)",
+ "universe": {
+  "scanned_with_bars": 195,
+  "errors": []
+ },
+ "counts": {
+  "library": 21,
+  "evaluated": 14,
+  "evaluated_shared": 2,
+  "partial": 1,
+  "not_implemented": 4,
+  "with_matches": 14,
+  "confirmed_today": 11
+ },
+ "patterns": [
+  {
+   "n": 1,
+   "name_ar": "الرأس والكتفين (قمة)",
+   "detector": "head_shoulders",
+   "keys": [
+    "hs"
+   ],
+   "status": "evaluated",
+   "evaluated": true,
+   "names_matched": 12,
+   "confirmed": 9,
+   "forming": 2,
+   "failed": 1,
+   "incomplete": 0,
+   "examples": [
+    "IRON",
+    "MASR",
+    "EHDR",
+    "ISMQ",
+    "CEFM"
+   ],
+   "reason": null,
+   "note": null
+  },
+  {
+   "n": 2,
+   "name_ar": "الرأس والكتفين المقلوب (قاع)",
+   "detector": "head_shoulders",
+   "keys": [
+    "inverse_hs"
+   ],
+   "status": "evaluated",
+   "evaluated": true,
+   "names_matched": 8,
+   "confirmed": 3,
+   "forming": 3,
+   "failed": 2,
+   "incomplete": 0,
+   "examples": [
+    "AMPI",
+    "SNFC",
+    "MTIE"
+   ],
+   "reason": null,
+   "note": null
+  },
+  {
+   "n": 3,
+   "name_ar": "القمة الثلاثية",
+   "detector": "triple",
+   "keys": [
+    "triple_top"
+   ],
+   "status": "evaluated",
+   "evaluated": true,
+   "names_matched": 36,
+   "confirmed": 8,
+   "forming": 28,
+   "failed": 0,
+   "incomplete": 0,
+   "examples": [
+    "OIH",
+    "DOMT",
+    "EHDR",
+    "ACAMD",
+    "CPCI"
+   ],
+   "reason": null,
+   "note": null
+  },
+  {
+   "n": 4,
+   "name_ar": "القاع الثلاثي",
+   "detector": "triple",
+   "keys": [
+    "triple_bottom"
+   ],
+   "status": "evaluated",
+   "evaluated": true,
+   "names_matched": 38,
+   "confirmed": 1,
+   "forming": 37,
+   "failed": 0,
+   "incomplete": 0,
+   "examples": [
+    "DCCC"
+   ],
+   "reason": null,
+   "note": null
+  },
+  {
+   "n": 5,
+   "name_ar": "القمة المزدوجة",
+   "detector": "double",
+   "keys": [
+    "double_top"
+   ],
+   "status": "evaluated",
+   "evaluated": true,
+   "names_matched": 0,
+   "confirmed": 0,
+   "forming": 0,
+   "failed": 0,
+   "incomplete": 0,
+   "examples": [],
+   "reason": null,
+   "note": null
+  },
+  {
+   "n": 6,
+   "name_ar": "القاع المزدوج",
+   "detector": "double",
+   "keys": [
+    "double_bottom"
+   ],
+   "status": "evaluated",
+   "evaluated": true,
+   "names_matched": 1,
+   "confirmed": 0,
+   "forming": 1,
+   "failed": 0,
+   "incomplete": 0,
+   "examples": [],
+   "reason": null,
+   "note": null
+  },
+  {
+   "n": 7,
+   "name_ar": "الصحفة / القاع المستدير",
+   "detector": null,
+   "keys": [],
+   "status": "not_implemented",
+   "evaluated": false,
+   "names_matched": 0,
+   "confirmed": 0,
+   "forming": 0,
+   "failed": 0,
+   "incomplete": 0,
+   "examples": [],
+   "reason": "الصحن/القاع المستدير: الكتاب لا يعطي أي شرط رقمي ولا قاعدة كسر ولا هدفًا (ص 91)",
+   "note": null
+  },
+  {
+   "n": 8,
+   "name_ar": "المسمار / V العكسي",
+   "detector": null,
+   "keys": [],
+   "status": "not_implemented",
+   "evaluated": false,
+   "names_matched": 0,
+   "confirmed": 0,
+   "forming": 0,
+   "failed": 0,
+   "incomplete": 0,
+   "examples": [],
+   "reason": "المسمار/V العكسي: الإشارة الوحيدة «انخفاض مفاجئ بحجم كثيف» بلا رقم ولا تأكيد (ص 92)",
+   "note": null
+  },
+  {
+   "n": 9,
+   "name_ar": "المثلث المتماثل",
+   "detector": "triangle",
+   "keys": [
+    "sym_triangle"
+   ],
+   "status": "evaluated",
+   "evaluated": true,
+   "names_matched": 19,
+   "confirmed": 14,
+   "forming": 5,
+   "failed": 0,
+   "incomplete": 0,
+   "examples": [
+    "RACC",
+    "ELEC",
+    "ADCI",
+    "GDWA",
+    "PRMH"
+   ],
+   "reason": null,
+   "note": null
+  },
+  {
+   "n": 10,
+   "name_ar": "المثلث التصاعدي",
+   "detector": "triangle",
+   "keys": [
+    "ascending_triangle"
+   ],
+   "status": "evaluated",
+   "evaluated": true,
+   "names_matched": 1,
+   "confirmed": 1,
+   "forming": 0,
+   "failed": 0,
+   "incomplete": 0,
+   "examples": [
+    "CERA"
+   ],
+   "reason": null,
+   "note": null
+  },
+  {
+   "n": 11,
+   "name_ar": "المثلث التنازلي",
+   "detector": "triangle",
+   "keys": [
+    "descending_triangle"
+   ],
+   "status": "evaluated",
+   "evaluated": true,
+   "names_matched": 6,
+   "confirmed": 4,
+   "forming": 2,
+   "failed": 0,
+   "incomplete": 0,
+   "examples": [
+    "ELWA",
+    "BIGP",
+    "GGCC",
+    "EPCO"
+   ],
+   "reason": null,
+   "note": null
+  },
+  {
+   "n": 12,
+   "name_ar": "المثلث العرضي (المتسع)",
+   "detector": "triangle",
+   "keys": [
+    "broadening"
+   ],
+   "status": "evaluated",
+   "evaluated": true,
+   "names_matched": 7,
+   "confirmed": 1,
+   "forming": 6,
+   "failed": 0,
+   "incomplete": 0,
+   "examples": [
+    "OCPH"
+   ],
+   "reason": null,
+   "note": null
+  },
+  {
+   "n": 13,
+   "name_ar": "العلم",
+   "detector": "flag",
+   "keys": [
+    "flag"
+   ],
+   "status": "evaluated_shared",
+   "evaluated": true,
+   "names_matched": 182,
+   "confirmed": 0,
+   "forming": 182,
+   "failed": 0,
+   "incomplete": 0,
+   "examples": [],
+   "reason": null,
+   "note": "الكاشف نفسه يغطي العلم والراية معًا، فلا يفصل بينهما في العدّ"
+  },
+  {
+   "n": 14,
+   "name_ar": "الراية",
+   "detector": "flag",
+   "keys": [],
+   "status": "evaluated_shared",
+   "evaluated": false,
+   "names_matched": 0,
+   "confirmed": 0,
+   "forming": 0,
+   "failed": 0,
+   "incomplete": 0,
+   "examples": [],
+   "reason": null,
+   "note": "تُفحص بالكاشف المشترك مع العلم؛ لا عدّ منفصل لها"
+  },
+  {
+   "n": 15,
+   "name_ar": "الوتد الهابط",
+   "detector": "wedge",
+   "keys": [
+    "falling_wedge"
+   ],
+   "status": "evaluated",
+   "evaluated": true,
+   "names_matched": 15,
+   "confirmed": 6,
+   "forming": 9,
+   "failed": 0,
+   "incomplete": 0,
+   "examples": [
+    "LUTS",
+    "MOIN",
+    "POUL",
+    "WCDF",
+    "EGCH"
+   ],
+   "reason": null,
+   "note": null
+  },
+  {
+   "n": 16,
+   "name_ar": "الوتد الصاعد",
+   "detector": "wedge",
+   "keys": [
+    "rising_wedge"
+   ],
+   "status": "evaluated",
+   "evaluated": true,
+   "names_matched": 17,
+   "confirmed": 9,
+   "forming": 8,
+   "failed": 0,
+   "incomplete": 0,
+   "examples": [
+    "EFIC",
+    "GBCO",
+    "MFPC",
+    "INFI",
+    "SWDY"
+   ],
+   "reason": null,
+   "note": null
+  },
+  {
+   "n": 17,
+   "name_ar": "المستطيل",
+   "detector": "rectangle",
+   "keys": [
+    "rectangle"
+   ],
+   "status": "evaluated",
+   "evaluated": true,
+   "names_matched": 0,
+   "confirmed": 0,
+   "forming": 0,
+   "failed": 0,
+   "incomplete": 0,
+   "examples": [],
+   "reason": null,
+   "note": null
+  },
+  {
+   "n": 18,
+   "name_ar": "الحركة المقاسة",
+   "detector": null,
+   "keys": [],
+   "status": "not_implemented",
+   "evaluated": false,
+   "names_matched": 0,
+   "confirmed": 0,
+   "forming": 0,
+   "failed": 0,
+   "incomplete": 0,
+   "examples": [],
+   "reason": "الحركة المقاسة: قاعدة قياس لا نموذج قابل للكشف — تُستخدم كأداة هدف فقط",
+   "note": null
+  },
+  {
+   "n": 19,
+   "name_ar": "الرأس والكتفين الاستمراري",
+   "detector": "continuation_hs",
+   "keys": [
+    "continuation_hs"
+   ],
+   "status": "evaluated",
+   "evaluated": true,
+   "names_matched": 13,
+   "confirmed": 8,
+   "forming": 5,
+   "failed": 0,
+   "incomplete": 0,
+   "examples": [
+    "AFDI",
+    "SKPC",
+    "FWRY",
+    "MICH",
+    "MIPH"
+   ],
+   "reason": null,
+   "note": null
+  },
+  {
+   "n": 20,
+   "name_ar": "الكوب والعروة",
+   "detector": "cup_handle",
+   "keys": [
+    "cup_handle"
+   ],
+   "status": "partial",
+   "evaluated": false,
+   "names_matched": 195,
+   "confirmed": 0,
+   "forming": 0,
+   "failed": 0,
+   "incomplete": 195,
+   "examples": [],
+   "reason": "الكوب والعروة: مصدره دورة بورصات بلا أي رقم (عمق، مدة عروة، ميل) — يحتاج معايرة",
+   "note": null
+  },
+  {
+   "n": 21,
+   "name_ar": "الأنماط التوافقية (جارتلي/فراشة/سرطان/خفاش)",
+   "detector": null,
+   "keys": [],
+   "status": "not_implemented",
+   "evaluated": false,
+   "names_matched": 0,
+   "confirmed": 0,
+   "forming": 0,
+   "failed": 0,
+   "incomplete": 0,
+   "examples": [],
+   "reason": "الأنماط التوافقية: غير موجودة في أي من كتبه — لا تُنفذ ولا تُنسب إليه",
+   "note": null
+  }
+ ],
+ "feed": {
+  "url": "https://usrishoaieb-eng.github.io/egx-reports/pattern-alerts.json",
+  "updated": "2026-12-14T14:48:03+02:00",
+  "counts": {
+   "scanned": 298,
+   "withPattern": 11,
+   "strong": 1,
+   "tightRetest": 0,
+   "notTradeable": 1
+  },
+  "items": 11,
+  "per_key": {
+   "barr": {
+    "pat": "انعكاس النتوء والركض (Bump & Run)",
+    "items": 1,
+    "symbols": [
+     "MAAL"
+    ]
+   },
+   "box": {
+    "pat": "اختراق صندوق (مستطيل)",
+    "items": 1,
+    "symbols": [
+     "AMPI"
+    ]
+   },
+   "maru": {
+    "pat": "ماروبوزو صاعد",
+    "items": 2,
+    "symbols": []
+   },
+   "flag": {
+    "pat": "علم صاعد (Bull Flag)",
+    "items": 1,
+    "symbols": [
+     "MMAT"
+    ]
+   },
+   "abcd": {
+    "pat": "هارمونيك ABCD صاعد",
+    "items": 1,
+    "symbols": [
+     "ACGC"
+    ]
+   },
+   "gartley": {
+    "pat": "هارمونيك Gartley صاعد",
+    "items": 1,
+    "symbols": [
+     "UEFM"
+    ]
+   },
+   "vbot": {
+    "pat": "قاع V",
+    "items": 3,
+    "symbols": [
+     "MBEG",
+     "INFI",
+     "SAUD"
+    ]
+   },
+   "beng": {
+    "pat": "ابتلاع صاعد",
+    "items": 2,
+    "symbols": [
+     "VERT"
+    ]
+   },
+   "belt": {
+    "pat": "Belt Hold صاعد",
+    "items": 1,
+    "symbols": []
+   },
+   "tweez": {
+    "pat": "قاع الملقاط",
+    "items": 2,
+    "symbols": [
+     "SUGR"
+    ]
+   },
+   "fchan": {
+    "pat": "قناة هابطة (كسر لفوق)",
+    "items": 1,
+    "symbols": [
+     "TWSA"
+    ]
+   },
+   "dtl": {
+    "pat": "كسر خط اتجاه هابط (بحجم)",
+    "items": 1,
+    "symbols": []
+   },
+   "hmgart": {
+    "pat": "هارمونيك Max Gartley صاعد - تعريف تقريبي",
+    "items": 1,
+    "symbols": []
+   }
+  },
+  "dropped": [
+   {
+    "sym": "MAAL",
+    "key": "barr",
+    "pat": "انعكاس النتوء والركض (Bump & Run)",
+    "tf": "1D",
+    "tier": "متشتريش",
+    "cd": "2026-12-14",
+    "reason": "غير قابل للتداول: أخرة ~١٥ دقيقة. معلومة مش نصيحة.\nالوقف أقل من ١.٥٪ من الدخول، فده مش صفقة تتاخد."
+   },
+   {
+    "sym": "AMPI",
+    "key": "box",
+    "pat": "اختراق صندوق (مستطيل)",
+    "tf": "240",
+    "tier": "قوي",
+    "cd": "1797242400",
+    "reason": "نفس السهم موجود صفًا من المحرك — لا يتكرر السهم في القائمة"
+   },
+   {
+    "sym": "MMAT",
+    "key": "flag",
+    "pat": "علم صاعد (Bull Flag)",
+    "tf": "1D",
+    "tier": "متوسط",
+    "cd": "2026-12-14",
+    "reason": "تصنيف «متوسط» لا يبلغ «قوي/مقبول»"
+   },
+   {
+    "sym": "ACGC",
+    "key": "abcd",
+    "pat": "هارمونيك ABCD صاعد",
+    "tf": "240",
+    "tier": "متوسط",
+    "cd": "1797256800",
+    "reason": "تصنيف «متوسط» لا يبلغ «قوي/مقبول»"
+   },
+   {
+    "sym": "UEFM",
+    "key": "gartley",
+    "pat": "هارمونيك Gartley صاعد",
+    "tf": "240",
+    "tier": "ضعيف",
+    "cd": "1797256800",
+    "reason": "تصنيف «ضعيف» لا يبلغ «قوي/مقبول»"
+   },
+   {
+    "sym": "MBEG",
+    "key": "vbot",
+    "pat": "قاع V",
+    "tf": "1W",
+    "tier": "ضعيف",
+    "cd": "2026-12-06",
+    "reason": "تصنيف «ضعيف» لا يبلغ «قوي/مقبول»"
+   },
+   {
+    "sym": "INFI",
+    "key": "vbot",
+    "pat": "قاع V",
+    "tf": "1W",
+    "tier": "ضعيف",
+    "cd": "2026-12-06",
+    "reason": "تصنيف «ضعيف» لا يبلغ «قوي/مقبول»"
+   },
+   {
+    "sym": "VERT",
+    "key": "beng",
+    "pat": "ابتلاع صاعد",
+    "tf": "1D",
+    "tier": "ضعيف",
+    "cd": "2026-12-14",
+    "reason": "تصنيف «ضعيف» لا يبلغ «قوي/مقبول»"
+   },
+   {
+    "sym": "SAUD",
+    "key": "vbot",
+    "pat": "قاع V",
+    "tf": "1W",
+    "tier": "ضعيف",
+    "cd": "2026-12-06",
+    "reason": "تصنيف «ضعيف» لا يبلغ «قوي/مقبول»"
+   },
+   {
+    "sym": "TWSA",
+    "key": "fchan",
+    "pat": "قناة هابطة (كسر لفوق)",
+    "tf": "240",
+    "tier": "ضعيف",
+    "cd": "1797242400",
+    "reason": "تصنيف «ضعيف» لا يبلغ «قوي/مقبول»"
+   },
+   {
+    "sym": "SUGR",
+    "key": "tweez",
+    "pat": "قاع الملقاط",
+    "tf": "1W",
+    "tier": "ضعيف",
+    "cd": "2026-12-06",
+    "reason": "تصنيف «ضعيف» لا يبلغ «قوي/مقبول»"
+   }
+  ],
+  "accepted_rows": 1,
+  "entered_picks": 0,
+  "note": "الفيد ينشر المطابقات فقط. مفتاح غائب عن هذا القسم يعني أن الفيد لم ينشر له مطابقة، ولا يعني بالضرورة أنه فُحص — التغطية الكاملة أدناه هي لمكتبة المحرك الـ٢١ فقط."
+ },
+ "defects": [
+  {
+   "pattern": "العلم / الراية",
+   "what": "الكاشف يُرجع «قيد التكوين» لـ182 سهمًا من 195 وصفر مؤكد: شرط الحركة السابقة ٨٪ خلال ١٥ شمعة يتحقق عند الأغلبية فلا يفصل شيئًا.",
+   "effect": "عدّ «قيد التكوين» للعلم لا يحمل معلومة. لا أثر على القائمة لأن النماذج لا تنشئ صفوفًا.",
+   "proposed_fix": "تضييق الشرط: عرض التجميع ≤ ٦٠٪ من الحركة السابقة، وجفاف حجم داخل التجميع، وإغلاق فوق الحد بكمية ≥١.٥× — يحتاج قراره لأنه يعاير كاشفًا."
+  },
+  {
+   "pattern": "الكوب والعروة",
+   "what": "يُعيد سجل «غير مكتمل التعريف» لكل سهم (195 من 195) لأنه لا أرقام في المصدر.",
+   "effect": "وجوده في العدّ شكل لا معلومة؛ لا يُصدر إشارة.",
+   "proposed_fix": "يبقى معطّلًا حتى تُعاير أرقامه (عمق الكوب، مدة العروة، الميل)."
+  },
+  {
+   "pattern": "المستطيل والقمة المزدوجة",
+   "what": "صفر مطابقة على 195 سهمًا رغم أنهما من أكثر النماذج شيوعًا.",
+   "effect": "الصفر هنا لا يُقرأ «السوق بلا مستطيلات» بل «شرط الميل ٠.٠٠١٥ لكل شمعة قد يكون أضيق من اللازم».",
+   "proposed_fix": "معايرة هامش الميل على عينة تاريخية قبل تصديق الصفر."
+  }
+ ],
+ "note": "كل صفر هنا يعني «فُحص على كل أسهم الكون ولم يطابق» — الكاشفات شُغّلت على كل سهم، لا على الصفوف المختارة فقط. والنماذج بلا كاشف مذكورة بسببها لا محذوفة.",
+ "does_not_reach_picks": "نتائج كاشفات المحرك وصفية فقط: تُكتب في شرح الصفوف المختارة ولا تُنشئ صفًا ولا درجة. صفوف النماذج في القائمة تأتي من فيد النماذج وحده."
+}

@@ -27,9 +27,9 @@
     "rr": 1.0
    },
    "close": 2.53,
-   "entry": 2.41,
-   "stop": 2.16,
-   "target": 3.16,
+   "entry": 2.53,
+   "stop": 2.1679,
+   "target": 3.6164,
    "rr": 3.0,
    "strongest_verdict_ar": "شغالة",
    "score_inputs": {
@@ -192,7 +192,15 @@
       }
      ]
     }
-   ]
+   ],
+   "levels_rule_ar": "exit_3r_10s (strategy-picks.readings)",
+   "journal_levels": {
+    "entry": 2.41,
+    "stop": 2.16,
+    "target": 3.16
+   },
+   "levels_warning_ar": null,
+   "tradable": true
   },
   "SNFC": {
    "rules_n": 2,
@@ -214,9 +222,9 @@
     "rr": 1.0
    },
    "close": 11.93,
-   "entry": 11.62,
-   "stop": 11.0,
-   "target": 13.48,
+   "entry": 11.615,
+   "stop": 11.5725,
+   "target": 11.7425,
    "rr": 3.0,
    "strongest_verdict_ar": "شغالة",
    "score_inputs": {
@@ -289,7 +297,16 @@
       }
      ]
     }
-   ]
+   ],
+   "levels_rule_ar": "pattern_inverse_hs (strategy-picks.readings)",
+   "journal_levels": {
+    "entry": 11.62,
+    "stop": 11.0,
+    "target": 13.48
+   },
+   "levels_warning_ar": "مستويات القاعدة نفسها بمخاطرة 0.37٪ فقط من الدخول — الوقف جوه السبريد. الأرقام منشورة لأنها مستويات القاعدة، ومعلّمة كغير قابلة للتداول.",
+   "tradable": false,
+   "risk_pct": 0.366
   },
   "SAUD": {
    "rules_n": 1,
@@ -311,8 +328,8 @@
    },
    "close": 23.29,
    "entry": 23.0,
-   "stop": 21.7,
-   "target": 26.9,
+   "stop": 22.3342,
+   "target": 24.9975,
    "rr": 3.0,
    "strongest_verdict_ar": "اتقاست وطلعت صفر",
    "score_inputs": {
@@ -354,289 +371,15 @@
       }
      ]
     }
-   ]
-  },
-  "RREI": {
-   "rules_n": 1,
-   "rules": [
-    "patterns_60"
    ],
-   "families_n": 1,
-   "families_ar": "نماذج ساعة",
-   "movements_n": 1,
-   "movements_ar": "نموذج رأس وكتفين مقلوب على فريم ساعة",
-   "conflicting_ar": null,
-   "score_10": 6.7,
-   "score_parts": {
-    "evidence": 0.333,
-    "agreement": 0.0,
-    "volume": 1.0,
-    "entry": 1.0,
-    "rr": 1.0
+   "levels_rule_ar": "patterns_240 (strategy-picks.readings)",
+   "journal_levels": {
+    "entry": 23.0,
+    "stop": 21.7,
+    "target": 26.9
    },
-   "close": 2.73,
-   "entry": 2.65,
-   "stop": 2.64,
-   "target": 2.68,
-   "rr": 3.0,
-   "strongest_verdict_ar": "اتقاست وطلعت صفر",
-   "score_inputs": {
-    "rules_n": 1,
-    "movements_n": 1,
-    "volume_ratio": 4.28,
-    "entry_above_close_pct": -2.93,
-    "rr": 3.0
-   },
-   "currency": "EGP",
-   "avg_turnover_egp_20": 8078234,
-   "avg_volume_20": 3006535,
-   "tradability": "متداول",
-   "tradability_reason_ar": "متوسط التداول اليومي فوق مليون جنيه.",
-   "frames": [
-    "60"
-   ],
-   "frames_ar": "ساعة",
-   "frames_n": 1,
-   "per_frame": [
-    {
-     "frame": "60",
-     "frame_label": "ساعة",
-     "frame_verdict_ar": "خاسر",
-     "frame_pf": 0.6,
-     "frame_n": 659,
-     "frame_avg_pct": -1.535,
-     "rules_here": [
-      "patterns_60"
-     ],
-     "readings": [
-      {
-       "rule": "patterns_60",
-       "signal_ar": "الرأس والكتفين المقلوب — خط عنق 2.6500",
-       "entry": 2.65,
-       "stop": 2.6494,
-       "target": 2.6518,
-       "rr": 3.0
-      }
-     ]
-    }
-   ]
-  },
-  "ICID": {
-   "rules_n": 1,
-   "rules": [
-    "patterns_60"
-   ],
-   "families_n": 1,
-   "families_ar": "نماذج ساعة",
-   "movements_n": 1,
-   "movements_ar": "نموذج قاع ثلاثي على فريم ساعة",
-   "conflicting_ar": "قمة ثلاثية على اليومي: خط عنق 16.01 تحت السعر بـ12.7٪، وهدف مقاس 13.52",
-   "score_10": 5.6,
-   "score_parts": {
-    "evidence": 0.333,
-    "agreement": 0.0,
-    "volume": 0.46,
-    "entry": 1.0,
-    "rr": 1.0
-   },
-   "close": 18.34,
-   "entry": 17.72,
-   "stop": 17.25,
-   "target": 19.13,
-   "rr": 3.0,
-   "strongest_verdict_ar": "اتقاست وطلعت صفر",
-   "score_inputs": {
-    "rules_n": 1,
-    "movements_n": 1,
-    "volume_ratio": 1.92,
-    "entry_above_close_pct": -3.38,
-    "rr": 3.0
-   },
-   "currency": "EGP",
-   "avg_turnover_egp_20": 2852755,
-   "avg_volume_20": 160961,
-   "tradability": "متداول",
-   "tradability_reason_ar": "متوسط التداول اليومي فوق مليون جنيه.",
-   "frames": [
-    "60"
-   ],
-   "frames_ar": "ساعة",
-   "frames_n": 1,
-   "per_frame": [
-    {
-     "frame": "60",
-     "frame_label": "ساعة",
-     "frame_verdict_ar": "خاسر",
-     "frame_pf": 0.6,
-     "frame_n": 659,
-     "frame_avg_pct": -1.535,
-     "rules_here": [
-      "patterns_60"
-     ],
-     "readings": [
-      {
-       "rule": "patterns_60",
-       "signal_ar": "القاع الثلاثي — خط عنق 17.7200",
-       "entry": 17.72,
-       "stop": 17.3893,
-       "target": 18.712,
-       "rr": 3.0
-      }
-     ]
-    }
-   ]
-  },
-  "GIHD": {
-   "rules_n": 1,
-   "rules": [
-    "patterns_60"
-   ],
-   "families_n": 1,
-   "families_ar": "نماذج ساعة",
-   "movements_n": 1,
-   "movements_ar": "نموذج قاع ثلاثي على فريم ساعة",
-   "conflicting_ar": null,
-   "score_10": 4.9,
-   "score_parts": {
-    "evidence": 0.333,
-    "agreement": 0.0,
-    "volume": 0.115,
-    "entry": 1.0,
-    "rr": 1.0
-   },
-   "close": 50.05,
-   "entry": 49.4,
-   "stop": 47.0,
-   "target": 56.6,
-   "rr": 3.0,
-   "strongest_verdict_ar": "اتقاست وطلعت صفر",
-   "score_inputs": {
-    "rules_n": 1,
-    "movements_n": 1,
-    "volume_ratio": 1.23,
-    "entry_above_close_pct": -1.3,
-    "rr": 3.0
-   },
-   "currency": "EGP",
-   "avg_turnover_egp_20": 15825934,
-   "avg_volume_20": 311835,
-   "tradability": "متداول",
-   "tradability_reason_ar": "متوسط التداول اليومي فوق مليون جنيه.",
-   "frames": [
-    "60",
-    "W"
-   ],
-   "frames_ar": "ساعة + أسبوعي",
-   "frames_n": 2,
-   "per_frame": [
-    {
-     "frame": "60",
-     "frame_label": "ساعة",
-     "frame_verdict_ar": "خاسر",
-     "frame_pf": 0.6,
-     "frame_n": 659,
-     "frame_avg_pct": -1.535,
-     "rules_here": [
-      "patterns_60"
-     ],
-     "readings": [
-      {
-       "rule": "patterns_60",
-       "signal_ar": "القاع الثلاثي — خط عنق 49.4000",
-       "entry": 49.4,
-       "stop": 48.1365,
-       "target": 53.1904,
-       "rr": 3.0
-      }
-     ]
-    },
-    {
-     "frame": "W",
-     "frame_label": "أسبوعي",
-     "frame_verdict_ar": "مش مثبتة",
-     "frame_pf": 3.65,
-     "frame_n": 106,
-     "frame_avg_pct": 10.003,
-     "rules_here": [
-      "patterns_60"
-     ],
-     "readings": [
-      {
-       "rule": "patterns_60",
-       "signal_ar": "الوتد الهابط (تصاعدي) — خط عنق 50.3900",
-       "entry": 50.39,
-       "stop": 42.638,
-       "target": 73.6459,
-       "rr": 3.0
-      }
-     ]
-    }
-   ]
-  },
-  "EBSC": {
-   "rules_n": 1,
-   "rules": [
-    "patterns_60"
-   ],
-   "families_n": 1,
-   "families_ar": "نماذج ساعة",
-   "movements_n": 1,
-   "movements_ar": "نموذج قاع ثلاثي على فريم ساعة",
-   "conflicting_ar": "رأس وكتفين على اليومي: خط عنق 1.48 تحت السعر بـ7.5٪، وهدف مقاس 1.26 + قمة ثلاثية على اليومي: خط عنق 1.40 تحت السعر بـ12.5٪، وهدف مقاس 1.10",
-   "score_10": 4.7,
-   "score_parts": {
-    "evidence": 0.333,
-    "agreement": 0.0,
-    "volume": 0.0,
-    "entry": 1.0,
-    "rr": 1.0
-   },
-   "close": 1.6,
-   "entry": 1.54,
-   "stop": 1.51,
-   "target": 1.63,
-   "rr": 3.0,
-   "strongest_verdict_ar": "اتقاست وطلعت صفر",
-   "score_inputs": {
-    "rules_n": 1,
-    "movements_n": 1,
-    "volume_ratio": 0.8,
-    "entry_above_close_pct": -3.75,
-    "rr": 3.0
-   },
-   "currency": "EGP",
-   "avg_turnover_egp_20": 4898990,
-   "avg_volume_20": 2932536,
-   "tradability": "متداول",
-   "tradability_reason_ar": "متوسط التداول اليومي فوق مليون جنيه.",
-   "frames": [
-    "60"
-   ],
-   "frames_ar": "ساعة",
-   "frames_n": 1,
-   "per_frame": [
-    {
-     "frame": "60",
-     "frame_label": "ساعة",
-     "frame_verdict_ar": "خاسر",
-     "frame_pf": 0.6,
-     "frame_n": 659,
-     "frame_avg_pct": -1.535,
-     "rules_here": [
-      "patterns_60"
-     ],
-     "readings": [
-      {
-       "rule": "patterns_60",
-       "signal_ar": "مطابقة القاعدة نفسها",
-       "entry": 1.54,
-       "stop": 1.51,
-       "target": 1.63,
-       "rr": 3.0
-      }
-     ]
-    }
-   ]
+   "levels_warning_ar": null,
+   "tradable": true
   },
   "FAIT": {
    "rules_n": 1,
@@ -676,11 +419,10 @@
    "tradability_reason_ar": "متوسط التداول اليومي فوق مليون جنيه.",
    "frames": [
     "D",
-    "240",
-    "60"
+    "240"
    ],
-   "frames_ar": "يومي + ٤ ساعات + ساعة",
-   "frames_n": 3,
+   "frames_ar": "يومي + ٤ ساعات",
+   "frames_n": 2,
    "per_frame": [
     {
      "frame": "D",
@@ -723,29 +465,11 @@
        "rr": 3.0
       }
      ]
-    },
-    {
-     "frame": "60",
-     "frame_label": "ساعة",
-     "frame_verdict_ar": "خاسر",
-     "frame_pf": 0.6,
-     "frame_n": 659,
-     "frame_avg_pct": -1.535,
-     "rules_here": [
-      "fib_levels"
-     ],
-     "readings": [
-      {
-       "rule": "fib_levels",
-       "signal_ar": "عند مستوى 50.0%",
-       "entry": 47.99,
-       "stop": 44.8043,
-       "target": 57.5471,
-       "rr": 3.0
-      }
-     ]
     }
-   ]
+   ],
+   "levels_rule_ar": "fib_levels (strategy-picks.readings)",
+   "levels_warning_ar": null,
+   "tradable": true
   },
   "CCRS": {
    "rules_n": 1,
@@ -854,7 +578,10 @@
       }
      ]
     }
-   ]
+   ],
+   "levels_rule_ar": "fib_levels (strategy-picks.readings)",
+   "levels_warning_ar": null,
+   "tradable": true
   },
   "CSAG": {
    "rules_n": 1,
@@ -963,7 +690,10 @@
       }
      ]
     }
-   ]
+   ],
+   "levels_rule_ar": "fib_levels (strategy-picks.readings)",
+   "levels_warning_ar": null,
+   "tradable": true
   },
   "ICFC": {
    "rules_n": 1,
@@ -1003,11 +733,10 @@
    "tradability_reason_ar": "متوسط التداول اليومي فوق مليون جنيه.",
    "frames": [
     "D",
-    "240",
-    "60"
+    "240"
    ],
-   "frames_ar": "يومي + ٤ ساعات + ساعة",
-   "frames_n": 3,
+   "frames_ar": "يومي + ٤ ساعات",
+   "frames_n": 2,
    "per_frame": [
     {
      "frame": "D",
@@ -1050,29 +779,11 @@
        "rr": 3.0
       }
      ]
-    },
-    {
-     "frame": "60",
-     "frame_label": "ساعة",
-     "frame_verdict_ar": "خاسر",
-     "frame_pf": 0.6,
-     "frame_n": 659,
-     "frame_avg_pct": -1.535,
-     "rules_here": [
-      "fib_levels"
-     ],
-     "readings": [
-      {
-       "rule": "fib_levels",
-       "signal_ar": "عند مستوى 50.0%",
-       "entry": 27.55,
-       "stop": 27.0943,
-       "target": 28.9171,
-       "rr": 3.0
-      }
-     ]
     }
-   ]
+   ],
+   "levels_rule_ar": "fib_levels (strategy-picks.readings)",
+   "levels_warning_ar": null,
+   "tradable": true
   },
   "ACGC": {
    "rules_n": 1,
@@ -1113,11 +824,10 @@
    "frames": [
     "D",
     "240",
-    "60",
     "W"
    ],
-   "frames_ar": "يومي + ٤ ساعات + ساعة + أسبوعي",
-   "frames_n": 4,
+   "frames_ar": "يومي + ٤ ساعات + أسبوعي",
+   "frames_n": 3,
    "per_frame": [
     {
      "frame": "D",
@@ -1162,27 +872,6 @@
      ]
     },
     {
-     "frame": "60",
-     "frame_label": "ساعة",
-     "frame_verdict_ar": "خاسر",
-     "frame_pf": 0.6,
-     "frame_n": 659,
-     "frame_avg_pct": -1.535,
-     "rules_here": [
-      "fib_levels"
-     ],
-     "readings": [
-      {
-       "rule": "fib_levels",
-       "signal_ar": "عند مستوى 38.2%",
-       "entry": 13.5989,
-       "stop": 13.2087,
-       "target": 14.7695,
-       "rr": 3.0
-      }
-     ]
-    },
-    {
      "frame": "W",
      "frame_label": "أسبوعي",
      "frame_verdict_ar": "مش مثبتة",
@@ -1203,7 +892,10 @@
       }
      ]
     }
-   ]
+   ],
+   "levels_rule_ar": "fib_levels (strategy-picks.readings)",
+   "levels_warning_ar": null,
+   "tradable": true
   },
   "CPCI": {
    "rules_n": 1,
@@ -1290,7 +982,10 @@
       }
      ]
     }
-   ]
+   ],
+   "levels_rule_ar": "triple_rsi (strategy-picks.readings)",
+   "levels_warning_ar": null,
+   "tradable": true
   },
   "ELWA": {
    "rules_n": 1,
@@ -1377,7 +1072,10 @@
       }
      ]
     }
-   ]
+   ],
+   "levels_rule_ar": "triple_rsi (strategy-picks.readings)",
+   "levels_warning_ar": null,
+   "tradable": true
   },
   "EXPA": {
    "rules_n": 1,
@@ -1464,7 +1162,10 @@
       }
      ]
     }
-   ]
+   ],
+   "levels_rule_ar": "triple_rsi (strategy-picks.readings)",
+   "levels_warning_ar": null,
+   "tradable": true
   },
   "ADCI": {
    "rules_n": 1,
@@ -1529,7 +1230,10 @@
       }
      ]
     }
-   ]
+   ],
+   "levels_rule_ar": "triple_rsi (strategy-picks.readings)",
+   "levels_warning_ar": null,
+   "tradable": true
   },
   "CLHO": {
    "rules_n": 1,
@@ -1616,7 +1320,10 @@
       }
      ]
     }
-   ]
+   ],
+   "levels_rule_ar": "triple_rsi (strategy-picks.readings)",
+   "levels_warning_ar": null,
+   "tradable": true
   },
   "ETEL": {
    "rules_n": 1,
@@ -1638,8 +1345,8 @@
    },
    "close": 136,
    "entry": 136.0,
-   "stop": 126.8886,
-   "target": 147.0,
+   "stop": 129.6533,
+   "target": 155.0401,
    "rr": 1.21,
    "strongest_verdict_ar": "اتقاست وطلعت صفر",
    "score_inputs": {
@@ -1681,7 +1388,15 @@
       }
      ]
     }
-   ]
+   ],
+   "levels_rule_ar": "quwwa_shallow_pullback (strategy-picks.readings)",
+   "journal_levels": {
+    "entry": 136.0,
+    "stop": 126.8886,
+    "target": 147.0
+   },
+   "levels_warning_ar": null,
+   "tradable": true
   }
  },
  "speculation": {
@@ -1739,53 +1454,6 @@
     "candidates_n": 0,
     "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
     "candidates": []
-   },
-   {
-    "id": "spec_momentum_60",
-    "name_ar": "زخم ساعة: قمة ١٠ شموع مع RSI فوق ٦٠",
-    "timeframe": "ساعة",
-    "frame": "60",
-    "setup_ar": "إغلاق فوق أعلى ١٠ شموع، وفوق متوسط ٢٠، وRSI فوق ٦٠، وحجم فوق ١.٢× متوسطه.",
-    "trigger_ar": "الدخول عند إغلاق شمعة الزخم.",
-    "verdict": "اتقاست وطلعت صفر",
-    "reason_ar": "توقع سالب أو صفر: -0.815٪.",
-    "n": 1572,
-    "expectancy_pct": -0.815,
-    "pf": 0.69,
-    "lift_x": 0.4,
-    "win_pct": 35.1,
-    "hit15_pct": 6.9,
-    "measured_symbols": 250,
-    "candidates_n": 2,
-    "empty_note_ar": null,
-    "candidates": [
-     {
-      "symbol": "MMAT",
-      "name_ar": "Marsa Marsa Alam for Tourism Development",
-      "rule_id": "spec_momentum_60",
-      "timeframe": "ساعة",
-      "matched_at": "2026-12-14",
-      "entry": 5.06,
-      "stop": 4.8622,
-      "target": 5.6534,
-      "target_pct": 11.73,
-      "rr": 3.0,
-      "currency": "EGP"
-     },
-     {
-      "symbol": "VERT",
-      "name_ar": "Vertika for Industry & Trade",
-      "rule_id": "spec_momentum_60",
-      "timeframe": "ساعة",
-      "matched_at": "2026-12-14",
-      "entry": 3.5,
-      "stop": 3.0604,
-      "target": 4.8189,
-      "target_pct": 37.68,
-      "rr": 3.0,
-      "currency": "EGP"
-     }
-    ]
    },
    {
     "id": "spec_gap_240",
@@ -1846,32 +1514,6 @@
     "stop": 2.1777,
     "target": 3.5868,
     "target_pct": 41.77,
-    "rr": 3.0,
-    "currency": "EGP"
-   },
-   {
-    "symbol": "MMAT",
-    "name_ar": "Marsa Marsa Alam for Tourism Development",
-    "rule_id": "spec_momentum_60",
-    "timeframe": "ساعة",
-    "matched_at": "2026-12-14",
-    "entry": 5.06,
-    "stop": 4.8622,
-    "target": 5.6534,
-    "target_pct": 11.73,
-    "rr": 3.0,
-    "currency": "EGP"
-   },
-   {
-    "symbol": "VERT",
-    "name_ar": "Vertika for Industry & Trade",
-    "rule_id": "spec_momentum_60",
-    "timeframe": "ساعة",
-    "matched_at": "2026-12-14",
-    "entry": 3.5,
-    "stop": 3.0604,
-    "target": 4.8189,
-    "target_pct": 37.68,
     "rr": 3.0,
     "currency": "EGP"
    },
@@ -1987,54 +1629,6 @@
     "currency": "EGP"
    },
    {
-    "symbol": "ICID",
-    "score_10": 5.6,
-    "sources_ar": [
-     "استراتيجية: النماذج المسمّاة على فريم ساعة",
-     "نماذج: القاع الثلاثي (ساعة، مؤكد)",
-     "انفجارية: قوة 6.2"
-    ],
-    "target_pct": 24.19,
-    "sources_n": 3,
-    "explosion_strength": 6.2,
-    "entry": 18.5185,
-    "stop": 17.0256,
-    "target": 22.9973,
-    "sources_kinds_ar": [
-     "استراتيجية",
-     "انفجارية",
-     "نماذج"
-    ],
-    "frames_ar": "ساعة",
-    "strongest_verdict_ar": "اتقاست وطلعت صفر",
-    "rank_score": 8.6,
-    "rank": 2,
-    "currency": "EGP"
-   },
-   {
-    "symbol": "RREI",
-    "score_10": 6.7,
-    "sources_ar": [
-     "استراتيجية: النماذج المسمّاة على فريم ساعة",
-     "نماذج: الرأس والكتفين المقلوب (ساعة، مؤكد)"
-    ],
-    "target_pct": 1.13,
-    "sources_n": 2,
-    "sources_kinds_ar": [
-     "استراتيجية",
-     "نماذج"
-    ],
-    "entry": 2.65,
-    "stop": 2.64,
-    "target": 2.68,
-    "close": 2.73,
-    "frames_ar": "ساعة",
-    "strongest_verdict_ar": "اتقاست وطلعت صفر",
-    "rank_score": 8.2,
-    "rank": 3,
-    "currency": "EGP"
-   },
-   {
     "symbol": "SAUD",
     "score_10": 6.7,
     "sources_ar": [
@@ -2054,7 +1648,7 @@
     "frames_ar": "٤ ساعات",
     "strongest_verdict_ar": "اتقاست وطلعت صفر",
     "rank_score": 8.2,
-    "rank": 4,
+    "rank": 2,
     "currency": "EGP"
    },
    {
@@ -2077,7 +1671,7 @@
     "frames_ar": "يومي + أسبوعي",
     "strongest_verdict_ar": "شغالة",
     "rank_score": 7.9,
-    "rank": 5,
+    "rank": 3,
     "currency": "EGP"
    },
    {
@@ -2098,7 +1692,7 @@
     "frames_ar": "يومي + ٤ ساعات",
     "strongest_verdict_ar": "ضعيفة",
     "rank_score": 7.2,
-    "rank": 6,
+    "rank": 4,
     "currency": "EGP"
    },
    {
@@ -2119,53 +1713,28 @@
     "frames_ar": "يومي + أسبوعي",
     "strongest_verdict_ar": "ضعيفة",
     "rank_score": 6.5,
-    "rank": 7,
+    "rank": 5,
     "currency": "EGP"
    },
    {
-    "symbol": "GIHD",
-    "score_10": 4.9,
+    "symbol": "ICID",
+    "score_10": 6.2,
     "sources_ar": [
-     "استراتيجية: النماذج المسمّاة على فريم ساعة",
-     "نماذج: القاع الثلاثي (ساعة، مؤكد)"
+     "انفجارية: قوة 6.2"
     ],
-    "target_pct": 14.57,
-    "sources_n": 2,
+    "target_pct": 24.19,
+    "sources_n": 1,
+    "explosion_strength": 6.2,
+    "entry": 18.5185,
+    "stop": 17.0256,
+    "target": 22.9973,
     "sources_kinds_ar": [
-     "استراتيجية",
-     "نماذج"
+     "انفجارية"
     ],
-    "entry": 49.4,
-    "stop": 47.0,
-    "target": 56.6,
-    "close": 50.05,
-    "frames_ar": "ساعة + أسبوعي",
-    "strongest_verdict_ar": "اتقاست وطلعت صفر",
-    "rank_score": 6.4,
-    "rank": 8,
-    "currency": "EGP"
-   },
-   {
-    "symbol": "EBSC",
-    "score_10": 4.7,
-    "sources_ar": [
-     "استراتيجية: النماذج المسمّاة على فريم ساعة",
-     "نماذج: القاع الثلاثي (ساعة، مؤكد)"
-    ],
-    "target_pct": 5.84,
-    "sources_n": 2,
-    "sources_kinds_ar": [
-     "استراتيجية",
-     "نماذج"
-    ],
-    "entry": 1.54,
-    "stop": 1.51,
-    "target": 1.63,
-    "close": 1.6,
-    "frames_ar": "ساعة",
-    "strongest_verdict_ar": "اتقاست وطلعت صفر",
+    "frames_ar": null,
+    "strongest_verdict_ar": null,
     "rank_score": 6.2,
-    "rank": 9,
+    "rank": 6,
     "currency": "EGP"
    },
    {
@@ -2186,7 +1755,7 @@
     "frames_ar": "يومي",
     "strongest_verdict_ar": "ضعيفة",
     "rank_score": 5.7,
-    "rank": 10,
+    "rank": 7,
     "currency": "EGP"
    },
    {
@@ -2207,7 +1776,7 @@
     "frames_ar": "يومي + ٤ ساعات",
     "strongest_verdict_ar": "ضعيفة",
     "rank_score": 5.7,
-    "rank": 11,
+    "rank": 8,
     "currency": "EGP"
    },
    {
@@ -2228,7 +1797,7 @@
     "frames_ar": "يومي + ٤ ساعات",
     "strongest_verdict_ar": "ضعيفة",
     "rank_score": 5.7,
-    "rank": 12,
+    "rank": 9,
     "currency": "EGP"
    },
    {
@@ -2246,10 +1815,10 @@
     "stop": 44.6024,
     "target": 58.16,
     "close": 47.89,
-    "frames_ar": "يومي + ٤ ساعات + ساعة",
+    "frames_ar": "يومي + ٤ ساعات",
     "strongest_verdict_ar": "اتقاست وطلعت صفر",
     "rank_score": 5.5,
-    "rank": 13,
+    "rank": 10,
     "currency": "EGP"
    },
    {
@@ -2267,10 +1836,10 @@
     "stop": 12.8071,
     "target": 16.062,
     "close": 13.5,
-    "frames_ar": "يومي + ٤ ساعات + ساعة + أسبوعي",
+    "frames_ar": "يومي + ٤ ساعات + أسبوعي",
     "strongest_verdict_ar": "اتقاست وطلعت صفر",
     "rank_score": 5.3,
-    "rank": 14,
+    "rank": 11,
     "currency": "EGP"
    },
    {
@@ -2291,7 +1860,7 @@
     "frames_ar": "يومي + ٤ ساعات + أسبوعي",
     "strongest_verdict_ar": "اتقاست وطلعت صفر",
     "rank_score": 5.3,
-    "rank": 15,
+    "rank": 12,
     "currency": "EGP"
    },
    {
@@ -2309,10 +1878,10 @@
     "stop": 26.8132,
     "target": 31.2883,
     "close": 27.78,
-    "frames_ar": "يومي + ٤ ساعات + ساعة",
+    "frames_ar": "يومي + ٤ ساعات",
     "strongest_verdict_ar": "اتقاست وطلعت صفر",
     "rank_score": 4.3,
-    "rank": 16,
+    "rank": 13,
     "currency": "EGP"
    },
    {
@@ -2333,7 +1902,7 @@
     "frames_ar": "يومي + ٤ ساعات + أسبوعي",
     "strongest_verdict_ar": "اتقاست وطلعت صفر",
     "rank_score": 4.0,
-    "rank": 17,
+    "rank": 14,
     "currency": "EGP"
    },
    {
@@ -2354,24 +1923,7 @@
     "frames_ar": "يومي",
     "strongest_verdict_ar": "اتقاست وطلعت صفر",
     "rank_score": 3.5,
-    "rank": 18,
-    "currency": "EGP"
-   },
-   {
-    "symbol": "COMI",
-    "score_10": null,
-    "sources_ar": [
-     "مضاربة: إعداد ساعة مؤكد"
-    ],
-    "target_pct": null,
-    "sources_n": 1,
-    "sources_kinds_ar": [
-     "مضاربة"
-    ],
-    "frames_ar": null,
-    "strongest_verdict_ar": null,
-    "rank_score": 0.0,
-    "rank": 19,
+    "rank": 15,
     "currency": "EGP"
    },
    {
@@ -2391,27 +1943,7 @@
     "frames_ar": null,
     "strongest_verdict_ar": null,
     "rank_score": 0.0,
-    "rank": 20,
-    "currency": "EGP"
-   },
-   {
-    "symbol": "MMAT",
-    "score_10": null,
-    "sources_ar": [
-     "مضاربة: spec_momentum_60 (ساعة)"
-    ],
-    "target_pct": 11.73,
-    "sources_n": 1,
-    "entry": 5.06,
-    "stop": 4.8622,
-    "target": 5.6534,
-    "sources_kinds_ar": [
-     "مضاربة"
-    ],
-    "frames_ar": null,
-    "strongest_verdict_ar": null,
-    "rank_score": 0.0,
-    "rank": 21,
+    "rank": 16,
     "currency": "EGP"
    },
    {
@@ -2431,27 +1963,7 @@
     "frames_ar": null,
     "strongest_verdict_ar": null,
     "rank_score": 0.0,
-    "rank": 22,
-    "currency": "EGP"
-   },
-   {
-    "symbol": "VERT",
-    "score_10": null,
-    "sources_ar": [
-     "مضاربة: spec_momentum_60 (ساعة)"
-    ],
-    "target_pct": 37.68,
-    "sources_n": 1,
-    "entry": 3.5,
-    "stop": 3.0604,
-    "target": 4.8189,
-    "sources_kinds_ar": [
-     "مضاربة"
-    ],
-    "frames_ar": null,
-    "strongest_verdict_ar": null,
-    "rank_score": 0.0,
-    "rank": 23,
+    "rank": 17,
     "currency": "EGP"
    }
   ],
@@ -2485,21 +1997,6 @@
    "in_patterns": false,
    "in_spec": false,
    "score_10": 7.2,
-   "rules_n": 1,
-   "frames_ar": null,
-   "currency": "EGP"
-  },
-  {
-   "symbol": "RREI",
-   "sources_ar": [
-    "استراتيجية: النماذج المسمّاة على فريم ساعة",
-    "نماذج: الرأس والكتفين المقلوب (ساعة، مؤكد)"
-   ],
-   "sources_n": 2,
-   "in_strategies": true,
-   "in_patterns": true,
-   "in_spec": false,
-   "score_10": 6.7,
    "rules_n": 1,
    "frames_ar": null,
    "currency": "EGP"
@@ -2591,21 +2088,6 @@
    "currency": "EGP"
   },
   {
-   "symbol": "ICID",
-   "sources_ar": [
-    "استراتيجية: النماذج المسمّاة على فريم ساعة",
-    "نماذج: القاع الثلاثي (ساعة، مؤكد)"
-   ],
-   "sources_n": 2,
-   "in_strategies": true,
-   "in_patterns": true,
-   "in_spec": false,
-   "score_10": 5.6,
-   "rules_n": 1,
-   "frames_ar": null,
-   "currency": "EGP"
-  },
-  {
    "symbol": "FAIT",
    "sources_ar": [
     "استراتيجية: مستويات فيبوناتشي"
@@ -2643,36 +2125,6 @@
    "in_patterns": false,
    "in_spec": false,
    "score_10": 5.3,
-   "rules_n": 1,
-   "frames_ar": null,
-   "currency": "EGP"
-  },
-  {
-   "symbol": "GIHD",
-   "sources_ar": [
-    "استراتيجية: النماذج المسمّاة على فريم ساعة",
-    "نماذج: القاع الثلاثي (ساعة، مؤكد)"
-   ],
-   "sources_n": 2,
-   "in_strategies": true,
-   "in_patterns": true,
-   "in_spec": false,
-   "score_10": 4.9,
-   "rules_n": 1,
-   "frames_ar": null,
-   "currency": "EGP"
-  },
-  {
-   "symbol": "EBSC",
-   "sources_ar": [
-    "استراتيجية: النماذج المسمّاة على فريم ساعة",
-    "نماذج: القاع الثلاثي (ساعة، مؤكد)"
-   ],
-   "sources_n": 2,
-   "in_strategies": true,
-   "in_patterns": true,
-   "in_spec": false,
-   "score_10": 4.7,
    "rules_n": 1,
    "frames_ar": null,
    "currency": "EGP"
@@ -2718,25 +2170,6 @@
    "rules_n": 1,
    "frames_ar": null,
    "currency": "EGP"
-  },
-  {
-   "symbol": "COMI",
-   "sources_ar": [
-    "مضاربة: إعداد ساعة مؤكد"
-   ],
-   "sources_n": 1,
-   "in_strategies": false,
-   "in_patterns": false,
-   "in_spec": true,
-   "score_10": null,
-   "rules_n": null,
-   "frames_ar": null,
-   "entry": 124.98,
-   "stop": 122.66,
-   "target": 129.62,
-   "close": 124.98,
-   "score_na_ar": "جاي من قائمة المضاربة فقط؛ مفيش قاعدة استراتيجية رشّحته، فمافيش درجة مخترعة.",
-   "currency": "EGP"
   }
  ],
  "candidates_note_ar": "قائمة المرشحين مش قائمة مستقلة: كل سهم فيها موجود لأن مصدر من الثلاثة رشّحه النهاردة — استراتيجية مقاسة، أو نموذج مؤكد، أو قائمة المضاربة. مفيش سهم قديم بلا مصدر.",
@@ -2766,7 +2199,7 @@
    "inputs_differ_ar": "نفس الصيغة والمقياس ٠-١٠. الفرق الوحيد: الصف المؤكد بياخد قاعدتي الخروج ٣×المخاطرة كأصل حتى لو مفيش نموذج خلفه، فعدد القواعد عنده ٢ على الأقل وعدد الحركات ١ على الأقل."
   }
  },
- "currency_note_ar": "الكون جنيه مصري فقط. من 298 سهمًا في الماسح: 282 بالجنيه دخلوا الحساب، وبعد فلاتر البيانات بقي 188. استُبعد 16 سهمًا بعملة غير الجنيه (TRTO USD، EGSA USD، EGBE USD، FAITA USD، ENPI USD، GPPL USD، NDRL USD، PMSC USD، NAHO USD، MOIL USD، SPHT USD، GTEX USD، SAIB USD، CFGH USD، ELAB USD، VLMR USD)، و0 سهمًا عملته غير معروفة (يُستبعد ولا يُخمَّن). العملة مقروءة من عمود currency في الماسح، لا مفترضة.",
+ "currency_note_ar": "الكون جنيه مصري فقط. من 298 سهمًا في الماسح: 282 بالجنيه دخلوا الحساب، وبعد فلاتر البيانات بقي 188. استُبعد 16 سهمًا بعملة غير الجنيه (GPPL USD، NDRL USD، ELAB USD، EGBE USD، SAIB USD، SPHT USD، NAHO USD، VLMR USD، FAITA USD، MOIL USD، PMSC USD، CFGH USD، GTEX USD، TRTO USD، ENPI USD، EGSA USD)، و0 سهمًا عملته غير معروفة (يُستبعد ولا يُخمَّن). العملة مقروءة من عمود currency في الماسح، لا مفترضة.",
  "score_method_ar": "الدرجة من ١٠ = عشرة × متوسط خمسة مكوّنات، كل مكوّن من ٠ إلى ١ بأوزان متساوية (٠.٢ لكل واحد): ١) قوة الدليل = أقل من (عدد الحركات، ٣) ÷ ٣. ٢) الاتفاق = متوسط وزن حكم القواعد اللي رشّحت السهم (شغالة ١، ضعيفة ٠.٥، مش مثبتة ٠.٢٥، اتقاست وطلعت صفر ٠). ٣) الحجم = (حجم اليوم ÷ متوسط ٢٠ جلسة − ١) ÷ ٢، محصور بين ٠ و١. ٤) انضباط الدخول = ١ − (نسبة الدخول فوق الإغلاق ÷ ٣)، محصور بين ٠ و١ (سقف المطاردة ٣٪). ٥) المخاطرة/العائد = أقل من (rr، ٣) ÷ ٣. الصف الأساسي للسهم = الصف المؤكد لو موجود، وإلا أول استراتيجية رشّحته بترتيب الملف. ولو أي مدخل ناقص، ما تُعرضش درجة أصلًا.",
  "score_calibration_ar": "معايرة داخل العينة على ٩٩٢ صفًا مؤكدًا تاريخيًا (سجل الصفقات الفعلي بعد التكاليف): درجة ٤-٦: ١٩٢ صفقة، رابحة ٣٣.٩٪، +١٥٪ خلال ١٠ جلسات ٢٣.٤٪، متوسط −2.81٪، معامل ربح 0.56. درجة ٦-٨: ٦٢٧ صفقة، رابحة ٣٠.١٪، +١٥٪ ٢٦.٨٪، متوسط −0.70٪، معامل ربح 0.79. درجة ٨-١٠: ١٧٣ صفقة، رابحة ٢٣.١٪، +١٥٪ ٤٢.٨٪، متوسط +1.25٪، معامل ربح 1.83. الدرجة تقيس قوة الدليل وشكل العائد، وليست احتمال كسب: الصفوف العالية تنجح أقل وتكسب أكبر. والمعايرة استُخرجت بقواعد اليومي و٤ ساعات (بيانات الساعة تبدأ ٢١ سبتمبر ٢٠٢٦ فلم تدخل المعايرة)، وهي داخل العينة.",
  "movement_method": {
@@ -2832,7 +2265,7 @@
    }
   }
  },
- "updated_at": "2026-12-14T21:58:20+02:00",
+ "updated_at": "2026-12-14T22:38:52+02:00",
  "session": "2026-12-14",
  "for_session": "2026-12-15",
  "universe_note": "الأسهم من كون الجلسة نفسه (188 سهمًا بشموع كافية). كل صف يحمل نفس المستويات المستخدمة في بقية الملفات: دخول عند الإغلاق، وقف أدنى قاع ٥ جلسات ناقص ٠.٣×ATR، وهدف ٣×المخاطرة، إلا حيث للقاعدة مستوياتها الخاصة.",
@@ -4052,223 +3485,6 @@
    "empty_note_ar": null
   },
   {
-   "id": "patterns_60",
-   "name_ar": "النماذج المسمّاة على فريم ساعة",
-   "verdict": "اتقاست وطلعت صفر",
-   "frame": "ساعة",
-   "in_sample": true,
-   "family": "نماذج ساعة",
-   "family_n": 1,
-   "recommendable": false,
-   "label_ar": "قاعدة مقاسة خاسرة أو ضعيفة — الأسماء دي للمتابعة فقط، ومش توصية.",
-   "levels_note_ar": "المستويات معروضة للمتابعة فقط؛ القياس لا يدعم الدخول عليها.",
-   "sort_ar": "الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة أولًا، ثم الاسم أبجديًا وعند التساوي: الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة، ثم الاسم أبجديًا.",
-   "qualified_n": 4,
-   "cap": 5,
-   "picks": [
-    {
-     "symbol": "RREI",
-     "name_ar": "Arab Real Estate Investment Co.",
-     "pattern_key": "inverse_hs",
-     "pattern_ar": "الرأس والكتفين المقلوب",
-     "frame_label": "ساعة",
-     "volume_ratio": 4.28,
-     "close": 2.73,
-     "entry": 2.65,
-     "stop": 2.64,
-     "target": 2.68,
-     "rr": 3.0,
-     "why_ar": "مطابقة الرأس والكتفين المقلوب على فريم ساعة — الفريم بلا ميزة مقاسة.",
-     "matched_at": "2026-12-14",
-     "entry_note_ar": "الدخول 2.6500 أقل من الإغلاق 2.7300 بـ2.9% — تنفيذ فقط لو رجع السعر للمستوى.",
-     "frames": [
-      "60"
-     ],
-     "frames_ar": "ساعة",
-     "per_frame": [
-      {
-       "frame": "60",
-       "frame_label": "ساعة",
-       "frame_verdict_ar": "خاسر",
-       "frame_pf": 0.6,
-       "frame_n": 659,
-       "frame_avg_pct": -1.535,
-       "rules_here": [
-        "patterns_60"
-       ],
-       "readings": [
-        {
-         "rule": "patterns_60",
-         "signal_ar": "الرأس والكتفين المقلوب — خط عنق 2.6500",
-         "entry": 2.65,
-         "stop": 2.6494,
-         "target": 2.6518,
-         "rr": 3.0
-        }
-       ]
-      }
-     ],
-     "currency": "EGP"
-    },
-    {
-     "symbol": "ICID",
-     "name_ar": "International Company for Investment & Development",
-     "pattern_key": "triple_bottom",
-     "pattern_ar": "القاع الثلاثي",
-     "frame_label": "ساعة",
-     "volume_ratio": 1.92,
-     "close": 18.34,
-     "entry": 17.72,
-     "stop": 17.25,
-     "target": 19.13,
-     "rr": 3.0,
-     "why_ar": "مطابقة القاع الثلاثي على فريم ساعة — الفريم بلا ميزة مقاسة.",
-     "matched_at": "2026-12-14",
-     "entry_note_ar": "الدخول 17.7200 أقل من الإغلاق 18.3400 بـ3.4% — تنفيذ فقط لو رجع السعر للمستوى.",
-     "frames": [
-      "60"
-     ],
-     "frames_ar": "ساعة",
-     "per_frame": [
-      {
-       "frame": "60",
-       "frame_label": "ساعة",
-       "frame_verdict_ar": "خاسر",
-       "frame_pf": 0.6,
-       "frame_n": 659,
-       "frame_avg_pct": -1.535,
-       "rules_here": [
-        "patterns_60"
-       ],
-       "readings": [
-        {
-         "rule": "patterns_60",
-         "signal_ar": "القاع الثلاثي — خط عنق 17.7200",
-         "entry": 17.72,
-         "stop": 17.3893,
-         "target": 18.712,
-         "rr": 3.0
-        }
-       ]
-      }
-     ],
-     "currency": "EGP"
-    },
-    {
-     "symbol": "GIHD",
-     "name_ar": "Gharbia Islamic Housing Development",
-     "pattern_key": "triple_bottom",
-     "pattern_ar": "القاع الثلاثي",
-     "frame_label": "ساعة",
-     "volume_ratio": 1.23,
-     "close": 50.05,
-     "entry": 49.4,
-     "stop": 47.0,
-     "target": 56.6,
-     "rr": 3.0,
-     "why_ar": "مطابقة القاع الثلاثي على فريم ساعة — الفريم بلا ميزة مقاسة.",
-     "matched_at": "2026-12-14",
-     "entry_note_ar": "الدخول 49.4000 أقل من الإغلاق 50.0500 بـ1.3% — تنفيذ فقط لو رجع السعر للمستوى.",
-     "frames": [
-      "60",
-      "W"
-     ],
-     "frames_ar": "ساعة + أسبوعي",
-     "per_frame": [
-      {
-       "frame": "60",
-       "frame_label": "ساعة",
-       "frame_verdict_ar": "خاسر",
-       "frame_pf": 0.6,
-       "frame_n": 659,
-       "frame_avg_pct": -1.535,
-       "rules_here": [
-        "patterns_60"
-       ],
-       "readings": [
-        {
-         "rule": "patterns_60",
-         "signal_ar": "القاع الثلاثي — خط عنق 49.4000",
-         "entry": 49.4,
-         "stop": 48.1365,
-         "target": 53.1904,
-         "rr": 3.0
-        }
-       ]
-      },
-      {
-       "frame": "W",
-       "frame_label": "أسبوعي",
-       "frame_verdict_ar": "مش مثبتة",
-       "frame_pf": 3.65,
-       "frame_n": 106,
-       "frame_avg_pct": 10.003,
-       "rules_here": [
-        "patterns_60"
-       ],
-       "readings": [
-        {
-         "rule": "patterns_60",
-         "signal_ar": "الوتد الهابط (تصاعدي) — خط عنق 50.3900",
-         "entry": 50.39,
-         "stop": 42.638,
-         "target": 73.6459,
-         "rr": 3.0
-        }
-       ]
-      }
-     ],
-     "currency": "EGP"
-    },
-    {
-     "symbol": "EBSC",
-     "name_ar": "Osool ESB Securities Brokerage",
-     "pattern_key": "triple_bottom",
-     "pattern_ar": "القاع الثلاثي",
-     "frame_label": "ساعة",
-     "volume_ratio": 0.8,
-     "close": 1.6,
-     "entry": 1.54,
-     "stop": 1.51,
-     "target": 1.63,
-     "rr": 3.0,
-     "why_ar": "مطابقة القاع الثلاثي على فريم ساعة — الفريم بلا ميزة مقاسة.",
-     "matched_at": "2026-12-14",
-     "entry_note_ar": "الدخول 1.5400 أقل من الإغلاق 1.6000 بـ3.8% — تنفيذ فقط لو رجع السعر للمستوى.",
-     "frames": [
-      "60"
-     ],
-     "frames_ar": "ساعة",
-     "per_frame": [
-      {
-       "frame": "60",
-       "frame_label": "ساعة",
-       "frame_verdict_ar": "خاسر",
-       "frame_pf": 0.6,
-       "frame_n": 659,
-       "frame_avg_pct": -1.535,
-       "rules_here": [
-        "patterns_60"
-       ],
-       "readings": [
-        {
-         "rule": "patterns_60",
-         "signal_ar": "مطابقة القاعدة نفسها",
-         "entry": 1.54,
-         "stop": 1.51,
-         "target": 1.63,
-         "rr": 3.0
-        }
-       ]
-      }
-     ],
-     "currency": "EGP"
-    }
-   ],
-   "warning_ar": "حكم القياس على القاعدة نفسها: اتقاست وطلعت صفر. الأسماء دي مطابقة للشرط النهاردة، لكن القياس مايدعمش القاعدة، فمش توصية.",
-   "empty_note_ar": null
-  },
-  {
    "id": "fib_levels",
    "name_ar": "مستويات فيبوناتشي",
    "verdict": "اتقاست وطلعت صفر",
@@ -4297,10 +3513,9 @@
      "fib_ratio": 0.236,
      "frames": [
       "D",
-      "240",
-      "60"
+      "240"
      ],
-     "frames_ar": "يومي + ٤ ساعات + ساعة",
+     "frames_ar": "يومي + ٤ ساعات",
      "per_frame": [
       {
        "frame": "D",
@@ -4340,27 +3555,6 @@
          "entry": 47.5302,
          "stop": 44.7474,
          "target": 55.8787,
-         "rr": 3.0
-        }
-       ]
-      },
-      {
-       "frame": "60",
-       "frame_label": "ساعة",
-       "frame_verdict_ar": "خاسر",
-       "frame_pf": 0.6,
-       "frame_n": 659,
-       "frame_avg_pct": -1.535,
-       "rules_here": [
-        "fib_levels"
-       ],
-       "readings": [
-        {
-         "rule": "fib_levels",
-         "signal_ar": "عند مستوى 50.0%",
-         "entry": 47.99,
-         "stop": 44.8043,
-         "target": 57.5471,
          "rr": 3.0
         }
        ]
@@ -4552,10 +3746,9 @@
      "fib_ratio": 0.236,
      "frames": [
       "D",
-      "240",
-      "60"
+      "240"
      ],
-     "frames_ar": "يومي + ٤ ساعات + ساعة",
+     "frames_ar": "يومي + ٤ ساعات",
      "per_frame": [
       {
        "frame": "D",
@@ -4598,27 +3791,6 @@
          "rr": 3.0
         }
        ]
-      },
-      {
-       "frame": "60",
-       "frame_label": "ساعة",
-       "frame_verdict_ar": "خاسر",
-       "frame_pf": 0.6,
-       "frame_n": 659,
-       "frame_avg_pct": -1.535,
-       "rules_here": [
-        "fib_levels"
-       ],
-       "readings": [
-        {
-         "rule": "fib_levels",
-         "signal_ar": "عند مستوى 50.0%",
-         "entry": 27.55,
-         "stop": 27.0943,
-         "target": 28.9171,
-         "rr": 3.0
-        }
-       ]
       }
      ],
      "currency": "EGP"
@@ -4638,10 +3810,9 @@
      "frames": [
       "D",
       "240",
-      "60",
       "W"
      ],
-     "frames_ar": "يومي + ٤ ساعات + ساعة + أسبوعي",
+     "frames_ar": "يومي + ٤ ساعات + أسبوعي",
      "per_frame": [
       {
        "frame": "D",
@@ -4681,27 +3852,6 @@
          "entry": 13.436,
          "stop": 13.0162,
          "target": 14.6955,
-         "rr": 3.0
-        }
-       ]
-      },
-      {
-       "frame": "60",
-       "frame_label": "ساعة",
-       "frame_verdict_ar": "خاسر",
-       "frame_pf": 0.6,
-       "frame_n": 659,
-       "frame_avg_pct": -1.535,
-       "rules_here": [
-        "fib_levels"
-       ],
-       "readings": [
-        {
-         "rule": "fib_levels",
-         "signal_ar": "عند مستوى 38.2%",
-         "entry": 13.5989,
-         "stop": 13.2087,
-         "target": 14.7695,
          "rr": 3.0
         }
        ]
@@ -5497,26 +4647,6 @@
   "excluded_n": 16,
   "excluded": [
    {
-    "symbol": "TRTO",
-    "currency": "USD"
-   },
-   {
-    "symbol": "EGSA",
-    "currency": "USD"
-   },
-   {
-    "symbol": "EGBE",
-    "currency": "USD"
-   },
-   {
-    "symbol": "FAITA",
-    "currency": "USD"
-   },
-   {
-    "symbol": "ENPI",
-    "currency": "USD"
-   },
-   {
     "symbol": "GPPL",
     "currency": "USD"
    },
@@ -5525,23 +4655,11 @@
     "currency": "USD"
    },
    {
-    "symbol": "PMSC",
+    "symbol": "ELAB",
     "currency": "USD"
    },
    {
-    "symbol": "NAHO",
-    "currency": "USD"
-   },
-   {
-    "symbol": "MOIL",
-    "currency": "USD"
-   },
-   {
-    "symbol": "SPHT",
-    "currency": "USD"
-   },
-   {
-    "symbol": "GTEX",
+    "symbol": "EGBE",
     "currency": "USD"
    },
    {
@@ -5549,19 +4667,59 @@
     "currency": "USD"
    },
    {
-    "symbol": "CFGH",
+    "symbol": "SPHT",
     "currency": "USD"
    },
    {
-    "symbol": "ELAB",
+    "symbol": "NAHO",
     "currency": "USD"
    },
    {
     "symbol": "VLMR",
     "currency": "USD"
+   },
+   {
+    "symbol": "FAITA",
+    "currency": "USD"
+   },
+   {
+    "symbol": "MOIL",
+    "currency": "USD"
+   },
+   {
+    "symbol": "PMSC",
+    "currency": "USD"
+   },
+   {
+    "symbol": "CFGH",
+    "currency": "USD"
+   },
+   {
+    "symbol": "GTEX",
+    "currency": "USD"
+   },
+   {
+    "symbol": "TRTO",
+    "currency": "USD"
+   },
+   {
+    "symbol": "ENPI",
+    "currency": "USD"
+   },
+   {
+    "symbol": "EGSA",
+    "currency": "USD"
    }
   ],
   "unknown_n": 0,
   "unknown": []
+ },
+ "hour_frame_note_ar": "ترشيحات مبنية على نمط فريم الساعة (0): مفيش. الفريم ده مش في pattern-shapes (اللي فيه يومي/٤ ساعات/أسبوعي)، فمفيش شكل يُرسم على الكارت ومفيش خط عنق يتحقق — مستوياتها اتفحصت اتساق داخلي بس.",
+ "hour_frame_picks": [],
+ "levels_unified": {
+  "moved_n": 0,
+  "unchanged_n": 14,
+  "moved": [],
+  "rule_ar": "مصدر واحد لكل سهم: strategy-picks (ومستويات القاعدة أولى من معادلة ATR) ثم library-picks ثم pattern-picks. أي تاب تاني بيعرض نفس الأرقام."
  }
 }

@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "session-plan",
- "generated_at": "2026-12-14T21:58:34+02:00",
+ "generated_at": "2026-12-14T22:38:59+02:00",
  "for_session": "2026-12-15",
  "session": "2026-12-14",
  "top5": [
@@ -10,9 +10,9 @@
    "name_ar": null,
    "rank_score": 7.9,
    "score_10": 6.4,
-   "entry": 11.62,
-   "stop": 11.0,
-   "target": 13.48,
+   "entry": 11.615,
+   "stop": 11.5725,
+   "target": 11.7425,
    "target_pct": 16.01,
    "risk_pct": 5.34,
    "rr": 3.0,
@@ -25,44 +25,40 @@
    "tradability": "متداول",
    "avg_turnover_egp_20": 8550997,
    "frames_ar": "يومي + أسبوعي",
+   "currency": "EGP",
+   "levels_rule_ar": "pattern_inverse_hs (strategy-picks.readings)"
+  },
+  {
+   "symbol": "ICID",
+   "name_ar": "International Company for Investment & Development",
+   "rank_score": 6.2,
+   "score_10": 6.2,
+   "entry": 18.5185,
+   "stop": 17.0256,
+   "target": 22.9973,
+   "target_pct": 24.19,
+   "risk_pct": 8.06,
+   "rr": 3.0,
+   "sources_ar": [
+    "انفجارية: قوة 6.2"
+   ],
+   "sources_n": 1,
+   "strongest_verdict_ar": null,
+   "tradability": "متداول",
+   "avg_turnover_egp_20": 2852755,
+   "frames_ar": null,
    "currency": "EGP"
   }
  ],
  "avoid": [
-  {
-   "symbol": "VERT",
-   "name_ar": null,
-   "rank_score": 0.0,
-   "score_10": null,
-   "entry": 3.5,
-   "stop": 3.0604,
-   "target": 4.8189,
-   "target_pct": 37.68,
-   "risk_pct": 12.56,
-   "rr": 3.0,
-   "sources_ar": [
-    "مضاربة: spec_momentum_60 (ساعة)"
-   ],
-   "sources_n": 1,
-   "strongest_verdict_ar": null,
-   "tradability": null,
-   "avg_turnover_egp_20": null,
-   "frames_ar": null,
-   "reasons_ar": [
-    "الوقف بعيد 12.6٪ من الدخول.",
-    "هدف 37.7٪ على سهم سيولته غير معروفة.",
-    "مصدر واحد ودرجة مش محسوبة."
-   ],
-   "currency": "EGP"
-  },
   {
    "symbol": "AMPI",
    "name_ar": null,
    "rank_score": 12.7,
    "score_10": 9.7,
    "entry": 2.53,
-   "stop": 2.1777,
-   "target": 3.5868,
+   "stop": 2.1679,
+   "target": 3.6164,
    "target_pct": 41.77,
    "risk_pct": 13.92,
    "rr": 3.0,
@@ -81,7 +77,8 @@
     "الوقف بعيد 13.9٪ من الدخول.",
     "هدف 41.8٪ على سهم سيولته سيولة ضعيفة."
    ],
-   "currency": "EGP"
+   "currency": "EGP",
+   "levels_rule_ar": "exit_3r_10s (strategy-picks.readings)"
   },
   {
    "symbol": "CCRS",
@@ -106,32 +103,8 @@
     "الوقف بعيد 12.2٪ من الدخول.",
     "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر»."
    ],
-   "currency": "EGP"
-  },
-  {
-   "symbol": "COMI",
-   "name_ar": null,
-   "rank_score": 0.0,
-   "score_10": null,
-   "entry": null,
-   "stop": null,
-   "target": null,
-   "target_pct": null,
-   "risk_pct": null,
-   "rr": null,
-   "sources_ar": [
-    "مضاربة: إعداد ساعة مؤكد"
-   ],
-   "sources_n": 1,
-   "strongest_verdict_ar": null,
-   "tradability": null,
-   "avg_turnover_egp_20": null,
-   "frames_ar": null,
-   "reasons_ar": [
-    "مصدر واحد ودرجة مش محسوبة.",
-    "مفيش مستويات مكتملة (دخول/وقف/هدف) في الفيدات."
-   ],
-   "currency": "EGP"
+   "currency": "EGP",
+   "levels_rule_ar": "fib_levels (strategy-picks.readings)"
   },
   {
    "symbol": "CSAG",
@@ -156,7 +129,8 @@
     "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر».",
     "مصدر واحد ودرجة 4.0 فقط."
    ],
-   "currency": "EGP"
+   "currency": "EGP",
+   "levels_rule_ar": "fib_levels (strategy-picks.readings)"
   },
   {
    "symbol": "ETEL",
@@ -164,8 +138,8 @@
    "rank_score": 3.5,
    "score_10": 3.5,
    "entry": 136.0,
-   "stop": 126.8886,
-   "target": 147.0,
+   "stop": 129.6533,
+   "target": 155.0401,
    "target_pct": 8.09,
    "risk_pct": 6.7,
    "rr": 1.21,
@@ -181,7 +155,8 @@
     "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر».",
     "مصدر واحد ودرجة 3.5 فقط."
    ],
-   "currency": "EGP"
+   "currency": "EGP",
+   "levels_rule_ar": "quwwa_shallow_pullback (strategy-picks.readings)"
   },
   {
    "symbol": "ICFC",
@@ -201,12 +176,13 @@
    "strongest_verdict_ar": "اتقاست وطلعت صفر",
    "tradability": "متداول",
    "avg_turnover_egp_20": 29043083,
-   "frames_ar": "يومي + ٤ ساعات + ساعة",
+   "frames_ar": "يومي + ٤ ساعات",
    "reasons_ar": [
     "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر».",
     "مصدر واحد ودرجة 4.3 فقط."
    ],
-   "currency": "EGP"
+   "currency": "EGP",
+   "levels_rule_ar": "fib_levels (strategy-picks.readings)"
   },
   {
    "symbol": "ACGC",
@@ -226,11 +202,12 @@
    "strongest_verdict_ar": "اتقاست وطلعت صفر",
    "tradability": "متداول",
    "avg_turnover_egp_20": 8552980,
-   "frames_ar": "يومي + ٤ ساعات + ساعة + أسبوعي",
+   "frames_ar": "يومي + ٤ ساعات + أسبوعي",
    "reasons_ar": [
     "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر»."
    ],
-   "currency": "EGP"
+   "currency": "EGP",
+   "levels_rule_ar": "fib_levels (strategy-picks.readings)"
   },
   {
    "symbol": "ADCI",
@@ -254,7 +231,8 @@
    "reasons_ar": [
     "أقوى قاعدة وراه حكمها «ضعيفة»."
    ],
-   "currency": "EGP"
+   "currency": "EGP",
+   "levels_rule_ar": "triple_rsi (strategy-picks.readings)"
   },
   {
    "symbol": "CLHO",
@@ -278,7 +256,8 @@
    "reasons_ar": [
     "أقوى قاعدة وراه حكمها «ضعيفة»."
    ],
-   "currency": "EGP"
+   "currency": "EGP",
+   "levels_rule_ar": "triple_rsi (strategy-picks.readings)"
   },
   {
    "symbol": "CPCI",
@@ -302,32 +281,8 @@
    "reasons_ar": [
     "أقوى قاعدة وراه حكمها «ضعيفة»."
    ],
-   "currency": "EGP"
-  },
-  {
-   "symbol": "EBSC",
-   "name_ar": null,
-   "rank_score": 6.2,
-   "score_10": 4.7,
-   "entry": 1.54,
-   "stop": 1.51,
-   "target": 1.63,
-   "target_pct": 5.84,
-   "risk_pct": 1.95,
-   "rr": 3.0,
-   "sources_ar": [
-    "استراتيجية: النماذج المسمّاة على فريم ساعة",
-    "نماذج: القاع الثلاثي (ساعة، مؤكد)"
-   ],
-   "sources_n": 2,
-   "strongest_verdict_ar": "اتقاست وطلعت صفر",
-   "tradability": "متداول",
-   "avg_turnover_egp_20": 4898990,
-   "frames_ar": "ساعة",
-   "reasons_ar": [
-    "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر»."
-   ],
-   "currency": "EGP"
+   "currency": "EGP",
+   "levels_rule_ar": "triple_rsi (strategy-picks.readings)"
   },
   {
    "symbol": "ELWA",
@@ -351,7 +306,8 @@
    "reasons_ar": [
     "أقوى قاعدة وراه حكمها «ضعيفة»."
    ],
-   "currency": "EGP"
+   "currency": "EGP",
+   "levels_rule_ar": "triple_rsi (strategy-picks.readings)"
   },
   {
    "symbol": "EXPA",
@@ -375,7 +331,8 @@
    "reasons_ar": [
     "أقوى قاعدة وراه حكمها «ضعيفة»."
    ],
-   "currency": "EGP"
+   "currency": "EGP",
+   "levels_rule_ar": "triple_rsi (strategy-picks.readings)"
   },
   {
    "symbol": "FAIT",
@@ -395,62 +352,12 @@
    "strongest_verdict_ar": "اتقاست وطلعت صفر",
    "tradability": "متداول",
    "avg_turnover_egp_20": 3289186,
-   "frames_ar": "يومي + ٤ ساعات + ساعة",
+   "frames_ar": "يومي + ٤ ساعات",
    "reasons_ar": [
     "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر»."
    ],
-   "currency": "EGP"
-  },
-  {
-   "symbol": "GIHD",
-   "name_ar": null,
-   "rank_score": 6.4,
-   "score_10": 4.9,
-   "entry": 49.4,
-   "stop": 47.0,
-   "target": 56.6,
-   "target_pct": 14.57,
-   "risk_pct": 4.86,
-   "rr": 3.0,
-   "sources_ar": [
-    "استراتيجية: النماذج المسمّاة على فريم ساعة",
-    "نماذج: القاع الثلاثي (ساعة، مؤكد)"
-   ],
-   "sources_n": 2,
-   "strongest_verdict_ar": "اتقاست وطلعت صفر",
-   "tradability": "متداول",
-   "avg_turnover_egp_20": 15825934,
-   "frames_ar": "ساعة + أسبوعي",
-   "reasons_ar": [
-    "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر»."
-   ],
-   "currency": "EGP"
-  },
-  {
-   "symbol": "ICID",
-   "name_ar": "International Company for Investment & Development",
-   "rank_score": 8.6,
-   "score_10": 5.6,
-   "entry": 18.5185,
-   "stop": 17.0256,
-   "target": 22.9973,
-   "target_pct": 24.19,
-   "risk_pct": 8.06,
-   "rr": 3.0,
-   "sources_ar": [
-    "استراتيجية: النماذج المسمّاة على فريم ساعة",
-    "نماذج: القاع الثلاثي (ساعة، مؤكد)",
-    "انفجارية: قوة 6.2"
-   ],
-   "sources_n": 3,
-   "strongest_verdict_ar": "اتقاست وطلعت صفر",
-   "tradability": "متداول",
-   "avg_turnover_egp_20": 2852755,
-   "frames_ar": "ساعة",
-   "reasons_ar": [
-    "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر»."
-   ],
-   "currency": "EGP"
+   "currency": "EGP",
+   "levels_rule_ar": "fib_levels (strategy-picks.readings)"
   },
   {
    "symbol": "MAAL",
@@ -465,30 +372,6 @@
    "rr": 3.0,
    "sources_ar": [
     "مضاربة: spec_gap_240 (٤ ساعات)"
-   ],
-   "sources_n": 1,
-   "strongest_verdict_ar": null,
-   "tradability": null,
-   "avg_turnover_egp_20": null,
-   "frames_ar": null,
-   "reasons_ar": [
-    "مصدر واحد ودرجة مش محسوبة."
-   ],
-   "currency": "EGP"
-  },
-  {
-   "symbol": "MMAT",
-   "name_ar": null,
-   "rank_score": 0.0,
-   "score_10": null,
-   "entry": 5.06,
-   "stop": 4.8622,
-   "target": 5.6534,
-   "target_pct": 11.73,
-   "risk_pct": 3.91,
-   "rr": 3.0,
-   "sources_ar": [
-    "مضاربة: spec_momentum_60 (ساعة)"
    ],
    "sources_n": 1,
    "strongest_verdict_ar": null,
@@ -525,38 +408,13 @@
    "currency": "EGP"
   },
   {
-   "symbol": "RREI",
-   "name_ar": null,
-   "rank_score": 8.2,
-   "score_10": 6.7,
-   "entry": 2.65,
-   "stop": 2.64,
-   "target": 2.68,
-   "target_pct": 1.13,
-   "risk_pct": 0.38,
-   "rr": 3.0,
-   "sources_ar": [
-    "استراتيجية: النماذج المسمّاة على فريم ساعة",
-    "نماذج: الرأس والكتفين المقلوب (ساعة، مؤكد)"
-   ],
-   "sources_n": 2,
-   "strongest_verdict_ar": "اتقاست وطلعت صفر",
-   "tradability": "متداول",
-   "avg_turnover_egp_20": 8078234,
-   "frames_ar": "ساعة",
-   "reasons_ar": [
-    "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر»."
-   ],
-   "currency": "EGP"
-  },
-  {
    "symbol": "SAUD",
    "name_ar": null,
    "rank_score": 8.2,
    "score_10": 6.7,
    "entry": 23.0,
-   "stop": 21.7,
-   "target": 26.9,
+   "stop": 22.3342,
+   "target": 24.9975,
    "target_pct": 16.96,
    "risk_pct": 5.65,
    "rr": 3.0,
@@ -572,13 +430,14 @@
    "reasons_ar": [
     "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر»."
    ],
-   "currency": "EGP"
+   "currency": "EGP",
+   "levels_rule_ar": "patterns_240 (strategy-picks.readings)"
   }
  ],
  "counts": {
-  "candidates": 23,
-  "top": 1,
-  "avoid": 22
+  "candidates": 17,
+  "top": 2,
+  "avoid": 15
  },
  "method_ar": "الخطة مش قائمة جديدة: بتقرا نفس أرقام الخلاصة (mix) والمستويات المنشورة، وبتستبعد أي سهم عليه سبب تجنّب واحد على الأقل. الترتيب بـrank_score، والأسباب كلها من قياس: سيولة، بُعد الوقف، حكم أقوى قاعدة، عدد المصادر والدرجة.",
  "avoid_rules_ar": [
@@ -598,26 +457,6 @@
   "excluded_n": 16,
   "excluded": [
    {
-    "symbol": "TRTO",
-    "currency": "USD"
-   },
-   {
-    "symbol": "EGSA",
-    "currency": "USD"
-   },
-   {
-    "symbol": "EGBE",
-    "currency": "USD"
-   },
-   {
-    "symbol": "FAITA",
-    "currency": "USD"
-   },
-   {
-    "symbol": "ENPI",
-    "currency": "USD"
-   },
-   {
     "symbol": "GPPL",
     "currency": "USD"
    },
@@ -626,23 +465,11 @@
     "currency": "USD"
    },
    {
-    "symbol": "PMSC",
+    "symbol": "ELAB",
     "currency": "USD"
    },
    {
-    "symbol": "NAHO",
-    "currency": "USD"
-   },
-   {
-    "symbol": "MOIL",
-    "currency": "USD"
-   },
-   {
-    "symbol": "SPHT",
-    "currency": "USD"
-   },
-   {
-    "symbol": "GTEX",
+    "symbol": "EGBE",
     "currency": "USD"
    },
    {
@@ -650,20 +477,54 @@
     "currency": "USD"
    },
    {
-    "symbol": "CFGH",
+    "symbol": "SPHT",
     "currency": "USD"
    },
    {
-    "symbol": "ELAB",
+    "symbol": "NAHO",
     "currency": "USD"
    },
    {
     "symbol": "VLMR",
+    "currency": "USD"
+   },
+   {
+    "symbol": "FAITA",
+    "currency": "USD"
+   },
+   {
+    "symbol": "MOIL",
+    "currency": "USD"
+   },
+   {
+    "symbol": "PMSC",
+    "currency": "USD"
+   },
+   {
+    "symbol": "CFGH",
+    "currency": "USD"
+   },
+   {
+    "symbol": "GTEX",
+    "currency": "USD"
+   },
+   {
+    "symbol": "TRTO",
+    "currency": "USD"
+   },
+   {
+    "symbol": "ENPI",
+    "currency": "USD"
+   },
+   {
+    "symbol": "EGSA",
     "currency": "USD"
    }
   ],
   "unknown_n": 0,
   "unknown": []
  },
- "currency_note_ar": "الكون جنيه مصري فقط. من 298 سهمًا في الماسح: 282 بالجنيه دخلوا الحساب، وبعد فلاتر البيانات بقي 188. استُبعد 16 سهمًا بعملة غير الجنيه (TRTO USD، EGSA USD، EGBE USD، FAITA USD، ENPI USD، GPPL USD، NDRL USD، PMSC USD، NAHO USD، MOIL USD، SPHT USD، GTEX USD، SAIB USD، CFGH USD، ELAB USD، VLMR USD)، و0 سهمًا عملته غير معروفة (يُستبعد ولا يُخمَّن). العملة مقروءة من عمود currency في الماسح، لا مفترضة."
+ "currency_note_ar": "الكون جنيه مصري فقط. من 298 سهمًا في الماسح: 282 بالجنيه دخلوا الحساب، وبعد فلاتر البيانات بقي 188. استُبعد 16 سهمًا بعملة غير الجنيه (GPPL USD، NDRL USD، ELAB USD، EGBE USD، SAIB USD، SPHT USD، NAHO USD، VLMR USD، FAITA USD، MOIL USD، PMSC USD، CFGH USD، GTEX USD، TRTO USD، ENPI USD، EGSA USD)، و0 سهمًا عملته غير معروفة (يُستبعد ولا يُخمَّن). العملة مقروءة من عمود currency في الماسح، لا مفترضة.",
+ "rank_note_ar": "الترتيب بـrank_score بعد الاستبعاد: أعلى درجة في قائمة التجنّب 12.7 وأعلى درجة في المرشحين 7.9. لو رقم التجنّب أعلى فده مقصود — السهم اتستبعد لسبب مسجّل (سيولة أو بُعد الوقف) مش لأنه أقل ترتيبًا.",
+ "levels_unified_ar": "مستويات الخطة هي نفسها مستويات strategy-picks لكل سهم (14 صف اتزامن)، وكل صف بيقول اسم القاعدة اللي جابت المستويات."
 }

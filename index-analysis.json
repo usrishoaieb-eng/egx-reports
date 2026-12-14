@@ -45,8 +45,6 @@
    "im_usdegp_down_break"
   ],
   "not_applicable_to_index": [
-   "dividend_drift_10d",
-   "dividend_drift_5d",
    "limit_down_3d",
    "limit_down_close",
    "limit_up_close",
@@ -54,7 +52,7 @@
   ]
  },
  "session": "2026-12-14",
- "generated_at": "2026-12-15T00:05:57+02:00",
+ "generated_at": "2026-12-15T00:21:16+02:00",
  "source": {
   "index_quotes": "scanner.tradingview.com/egypt/scan",
   "breadth": "شموع الأسهم اليومية عندنا (data/daily)",
@@ -552,32 +550,10 @@
      "mode": "state",
      "state_now": "هادي",
      "reason_ar": "نظام التقلب النهاردة من ATR٪؛ الشرط الكامل (أدنى ٣٠٪ من ١٠٠ جلسة) محتاج سلسلة."
-    },
-    {
-     "id": "dividend_drift_5d",
-     "name_ar": "انحراف بعد الاستحقاق (٥ جلسات)",
-     "n": 69,
-     "pf": null,
-     "expectancy_pct": 1.529,
-     "family": "الأرباح والتوزيعات",
-     "applicable": false,
-     "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
-    },
-    {
-     "id": "dividend_drift_10d",
-     "name_ar": "انحراف بعد الاستحقاق (١٠ جلسات)",
-     "n": 69,
-     "pf": null,
-     "expectancy_pct": 2.327,
-     "family": "الأرباح والتوزيعات",
-     "applicable": false,
-     "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
     }
    ],
    "read_ar": "إغلاق EGX30 عند 49,667.10 (-0.90٪)، الاتجاه الأساسي هابط: تحت متوسط ٢٠٠ ومتوسط ٥٠ تحته، موقع الإغلاق في نطاق ٥٢ أسبوع 56.5٪، التقلب هادي (ATR٪ = 1.45)، RSI 38.3.",
-   "rules_summary_ar": "مشغّلة النهاردة: مفيش. مش مشغّلة: مفيش (كلها محتاجة سلسلة أو حالة). مش منطبقة على مؤشر: dividend_drift_10d، dividend_drift_5d، limit_down_3d، limit_down_close، limit_up_close، limit_up_continuation.",
+   "rules_summary_ar": "مشغّلة النهاردة: مفيش. مش مشغّلة: مفيش (كلها محتاجة سلسلة أو حالة). مش منطبقة على مؤشر: limit_down_3d، limit_down_close، limit_up_close، limit_up_continuation.",
    "shapes": [
     {
      "pattern": "hs",
@@ -1129,6 +1105,9 @@
        "slope_per_bar": -0.536622,
        "current_value": 52764.22,
        "distance_pct": 6.24,
+       "base_close": 1955.13,
+       "base_date": "2026-12-14",
+       "frame_last_bar": "2026-12-14",
        "status": "محترم",
        "broken_at": null,
        "touches_n": 3,
@@ -1155,6 +1134,9 @@
        "slope_per_bar": 5.608261,
        "current_value": 51526.61,
        "distance_pct": 3.74,
+       "base_close": 1955.13,
+       "base_date": "2026-12-14",
+       "frame_last_bar": "2026-12-14",
        "status": "مكسور",
        "broken_at": "2026-12-10",
        "touches_n": 4,
@@ -1175,15 +1157,15 @@
         "anchors": [
          {
           "date": "2026-11-16",
-          "price": 2094.19
+          "price": 53199.71
          },
          {
           "date": "2026-12-14",
-          "price": 2206.3552
+          "price": 56049.09
          }
         ],
-        "slope_per_bar": 5.608261,
-        "current_value": 2206.3552
+        "slope_per_bar": 142.469329,
+        "current_value": 56049.09
        },
        "lower": {
         "anchors": [
@@ -1196,14 +1178,15 @@
           "price": 49816.98
          }
         ],
-        "slope_per_bar": 5.608261,
-        "current_value": 2028.3291
+        "slope_per_bar": 142.469329,
+        "current_value": 51526.61,
+        "current_value_source_ar": "القيمة الحالية والميل اتضربوا في عامل مقياس الوكيل 25.4035: نقاط الارتكاز كانت على المقياس الرسمي والقيمة الحالية لسه على مقياس الوكيل."
        },
        "width_pct": 8.78,
        "position_pct": -41.1,
        "price_in_channel": false,
        "position_status_ar": "تحت القناة",
-       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2026-10-25 بمعامل 5.608261 لكل شمعة، والحد التاني موازٍ عبر 2026-11-16."
+       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2026-10-25 بمعامل 142.469329 لكل شمعة، والحد التاني موازٍ عبر 2026-11-16."
       }
      ],
      "dropped_nonpositive": [],
@@ -1230,6 +1213,9 @@
        "slope_per_bar": -2.717308,
        "current_value": 51716.25,
        "distance_pct": 4.13,
+       "base_close": 1955.13,
+       "base_date": "2026-12-14",
+       "frame_last_bar": "2026-12-14",
        "status": "محترم",
        "broken_at": null,
        "touches_n": 4,
@@ -1257,6 +1243,9 @@
        "slope_per_bar": 4.379167,
        "current_value": 51753.23,
        "distance_pct": 4.2,
+       "base_close": 1955.13,
+       "base_date": "2026-12-14",
+       "frame_last_bar": "2026-12-14",
        "status": "مكسور",
        "broken_at": "2026-12-09",
        "touches_n": 4,
@@ -1277,15 +1266,15 @@
         "anchors": [
          {
           "date": "2026-11-15",
-          "price": 2093.81
+          "price": 53190.05
          },
          {
           "date": "2026-12-14",
-          "price": 2185.7725
+          "price": 55526.22
          }
         ],
-        "slope_per_bar": 4.379167,
-        "current_value": 2185.7725
+        "slope_per_bar": 111.246068,
+        "current_value": 55526.22
        },
        "lower": {
         "anchors": [
@@ -1298,14 +1287,15 @@
           "price": 50418.28
          }
         ],
-        "slope_per_bar": 4.379167,
-        "current_value": 2037.25
+        "slope_per_bar": 111.246068,
+        "current_value": 51753.23,
+        "current_value_source_ar": "القيمة الحالية والميل اتضربوا في عامل مقياس الوكيل 25.4035: نقاط الارتكاز كانت على المقياس الرسمي والقيمة الحالية لسه على مقياس الوكيل."
        },
        "width_pct": 7.29,
        "position_pct": -55.3,
        "price_in_channel": false,
        "position_status_ar": "تحت القناة",
-       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2026-10-25 بمعامل 4.379167 لكل شمعة، والحد التاني موازٍ عبر 2026-11-15."
+       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2026-10-25 بمعامل 111.246068 لكل شمعة، والحد التاني موازٍ عبر 2026-11-15."
       }
      ],
      "dropped_nonpositive": [],
@@ -1332,6 +1322,9 @@
        "slope_per_bar": 14.558,
        "current_value": 61173.86,
        "distance_pct": 23.17,
+       "base_close": 1955.13,
+       "base_date": "2026-12-06",
+       "frame_last_bar": "2026-12-06",
        "status": "محترم",
        "broken_at": null,
        "touches_n": 4,
@@ -1359,6 +1352,9 @@
        "slope_per_bar": 9.76381,
        "current_value": 46496.31,
        "distance_pct": -6.38,
+       "base_close": 1955.13,
+       "base_date": "2026-12-06",
+       "frame_last_bar": "2026-12-06",
        "status": "محترم",
        "broken_at": null,
        "touches_n": 3,
@@ -1378,15 +1374,15 @@
         "anchors": [
          {
           "date": "2026-09-06",
-          "price": 2225.16
+          "price": 56526.8
          },
          {
           "date": "2026-12-06",
-          "price": 2352.0895
+          "price": 59751.25
          }
         ],
-        "slope_per_bar": 9.76381,
-        "current_value": 2352.0895
+        "slope_per_bar": 248.034723,
+        "current_value": 59751.25
        },
        "lower": {
         "anchors": [
@@ -1399,14 +1395,15 @@
           "price": 45008.1
          }
         ],
-        "slope_per_bar": 9.76381,
-        "current_value": 1830.3129
+        "slope_per_bar": 248.034723,
+        "current_value": 46496.31,
+        "current_value_source_ar": "القيمة الحالية والميل اتضربوا في عامل مقياس الوكيل 25.4035: نقاط الارتكاز كانت على المقياس الرسمي والقيمة الحالية لسه على مقياس الوكيل."
        },
        "width_pct": 28.51,
        "position_pct": 23.9,
        "price_in_channel": true,
-       "position_status_ar": "داخل القناة",
-       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2026-01-04 بمعامل 9.763810 لكل شمعة، والحد التاني موازٍ عبر 2026-09-06."
+       "position_status_ar": "جوه القناة",
+       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2026-01-04 بمعامل 248.034723 لكل شمعة، والحد التاني موازٍ عبر 2026-09-06."
       }
      ],
      "dropped_nonpositive": [],
@@ -2017,32 +2014,10 @@
      "mode": "state",
      "state_now": "متوسط",
      "reason_ar": "نظام التقلب النهاردة من ATR٪؛ الشرط الكامل (أدنى ٣٠٪ من ١٠٠ جلسة) محتاج سلسلة."
-    },
-    {
-     "id": "dividend_drift_5d",
-     "name_ar": "انحراف بعد الاستحقاق (٥ جلسات)",
-     "n": 69,
-     "pf": null,
-     "expectancy_pct": 1.529,
-     "family": "الأرباح والتوزيعات",
-     "applicable": false,
-     "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
-    },
-    {
-     "id": "dividend_drift_10d",
-     "name_ar": "انحراف بعد الاستحقاق (١٠ جلسات)",
-     "n": 69,
-     "pf": null,
-     "expectancy_pct": 2.327,
-     "family": "الأرباح والتوزيعات",
-     "applicable": false,
-     "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
     }
    ],
    "read_ar": "إغلاق EGX70 عند 16,162.40 (-3.68٪)، الاتجاه مختلط: تحت متوسط ٢٠٠ وتحت متوسط ٥٠، موقع الإغلاق في نطاق ٥٢ أسبوع 44.5٪، التقلب متوسط (ATR٪ = 2.3)، RSI 33.7.",
-   "rules_summary_ar": "مشغّلة النهاردة: مفيش. مش مشغّلة: مفيش (كلها محتاجة سلسلة أو حالة). مش منطبقة على مؤشر: dividend_drift_10d، dividend_drift_5d، limit_down_3d، limit_down_close، limit_up_close، limit_up_continuation.",
+   "rules_summary_ar": "مشغّلة النهاردة: مفيش. مش مشغّلة: مفيش (كلها محتاجة سلسلة أو حالة). مش منطبقة على مؤشر: limit_down_3d، limit_down_close، limit_up_close، limit_up_continuation.",
    "shapes": [
     {
      "pattern": "flag",
@@ -2440,6 +2415,9 @@
        "slope_per_bar": -5.559412,
        "current_value": 17613.98,
        "distance_pct": 8.98,
+       "base_close": 2113.46,
+       "base_date": "2026-12-14",
+       "frame_last_bar": "2026-12-14",
        "status": "محترم",
        "broken_at": null,
        "touches_n": 4,
@@ -2467,6 +2445,9 @@
        "slope_per_bar": 7.488235,
        "current_value": 17490.13,
        "distance_pct": 8.21,
+       "base_close": 2113.46,
+       "base_date": "2026-12-14",
+       "frame_last_bar": "2026-12-14",
        "status": "مكسور",
        "broken_at": "2026-12-08",
        "touches_n": 3,
@@ -2486,15 +2467,15 @@
         "anchors": [
          {
           "date": "2026-11-16",
-          "price": 2460.62
+          "price": 18817.26
          },
          {
           "date": "2026-12-14",
-          "price": 2610.3847
+          "price": 19962.56
          }
         ],
-        "slope_per_bar": 7.488235,
-        "current_value": 2610.3847
+        "slope_per_bar": 57.265266,
+        "current_value": 19962.56
        },
        "lower": {
         "anchors": [
@@ -2507,14 +2488,15 @@
           "price": 16802.94
          }
         ],
-        "slope_per_bar": 7.488235,
-        "current_value": 2287.0788
+        "slope_per_bar": 57.265266,
+        "current_value": 17490.13,
+        "current_value_source_ar": "القيمة الحالية والميل اتضربوا في عامل مقياس الوكيل 7.6474: نقاط الارتكاز كانت على المقياس الرسمي والقيمة الحالية لسه على مقياس الوكيل."
        },
        "width_pct": 14.14,
        "position_pct": -53.7,
        "price_in_channel": false,
        "position_status_ar": "تحت القناة",
-       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2026-11-02 بمعامل 7.488235 لكل شمعة، والحد التاني موازٍ عبر 2026-11-16."
+       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2026-11-02 بمعامل 57.265266 لكل شمعة، والحد التاني موازٍ عبر 2026-11-16."
       }
      ],
      "dropped_nonpositive": [],
@@ -2541,6 +2523,9 @@
        "slope_per_bar": -5.428654,
        "current_value": 17352.19,
        "distance_pct": 7.36,
+       "base_close": 2113.46,
+       "base_date": "2026-12-14",
+       "frame_last_bar": "2026-12-14",
        "status": "محترم",
        "broken_at": null,
        "touches_n": 4,
@@ -2568,6 +2553,9 @@
        "slope_per_bar": -10.559545,
        "current_value": 13651.03,
        "distance_pct": -15.54,
+       "base_close": 2113.46,
+       "base_date": "2026-12-14",
+       "frame_last_bar": "2026-12-14",
        "status": "محترم",
        "broken_at": null,
        "touches_n": 4,
@@ -2595,28 +2583,29 @@
           "price": 17725.83
          }
         ],
-        "slope_per_bar": -5.428654,
-        "current_value": 2269.0421
+        "slope_per_bar": -41.514899,
+        "current_value": 17352.19,
+        "current_value_source_ar": "القيمة الحالية والميل اتضربوا في عامل مقياس الوكيل 7.6474: نقاط الارتكاز كانت على المقياس الرسمي والقيمة الحالية لسه على مقياس الوكيل."
        },
        "lower": {
         "anchors": [
          {
           "date": "2026-10-26",
-          "price": 2011.29
+          "price": 15381.07
          },
          {
           "date": "2026-12-14",
-          "price": 1821.2871
+          "price": 13928.05
          }
         ],
-        "slope_per_bar": -5.428654,
-        "current_value": 1821.2871
+        "slope_per_bar": -41.514899,
+        "current_value": 13928.05
        },
        "width_pct": 24.58,
        "position_pct": 65.3,
        "price_in_channel": true,
-       "position_status_ar": "داخل القناة",
-       "basis_ar": "-447.7549960000001 من 2026-09-17 بمعامل -5.428654 لكل شمعة، والحد التاني موازٍ عبر 2026-10-26."
+       "position_status_ar": "جوه القناة",
+       "basis_ar": "-447.7549960000001 من 2026-09-17 بمعامل -41.514899 لكل شمعة، والحد التاني موازٍ عبر 2026-10-26."
       }
      ],
      "dropped_nonpositive": [],
@@ -2643,6 +2632,9 @@
        "slope_per_bar": 10.346792,
        "current_value": 18305.04,
        "distance_pct": 13.26,
+       "base_close": 2113.46,
+       "base_date": "2026-12-06",
+       "frame_last_bar": "2026-12-06",
        "status": "محترم",
        "broken_at": null,
        "touches_n": 3,
@@ -2669,6 +2661,9 @@
        "slope_per_bar": 5.264412,
        "current_value": 14588.32,
        "distance_pct": -9.74,
+       "base_close": 2113.46,
+       "base_date": "2026-12-06",
+       "frame_last_bar": "2026-12-06",
        "status": "محترم",
        "broken_at": null,
        "touches_n": 4,
@@ -2689,15 +2684,15 @@
         "anchors": [
          {
           "date": "2026-08-09",
-          "price": 2706.97
+          "price": 20701.19
          },
          {
           "date": "2026-12-06",
-          "price": 2796.465
+          "price": 21385.59
          }
         ],
-        "slope_per_bar": 5.264412,
-        "current_value": 2796.465
+        "slope_per_bar": 40.25888,
+        "current_value": 21385.59
        },
        "lower": {
         "anchors": [
@@ -2710,14 +2705,15 @@
           "price": 14346.76
          }
         ],
-        "slope_per_bar": 5.264412,
-        "current_value": 1907.6265
+        "slope_per_bar": 40.25888,
+        "current_value": 14588.32,
+        "current_value_source_ar": "القيمة الحالية والميل اتضربوا في عامل مقياس الوكيل 7.6474: نقاط الارتكاز كانت على المقياس الرسمي والقيمة الحالية لسه على مقياس الوكيل."
        },
        "width_pct": 46.59,
        "position_pct": 23.2,
        "price_in_channel": true,
-       "position_status_ar": "داخل القناة",
-       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2026-03-01 بمعامل 5.264412 لكل شمعة، والحد التاني موازٍ عبر 2026-08-09."
+       "position_status_ar": "جوه القناة",
+       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2026-03-01 بمعامل 40.258880 لكل شمعة، والحد التاني موازٍ عبر 2026-08-09."
       }
      ],
      "dropped_nonpositive": [],
@@ -3335,32 +3331,10 @@
      "mode": "state",
      "state_now": "متوسط",
      "reason_ar": "نظام التقلب النهاردة من ATR٪؛ الشرط الكامل (أدنى ٣٠٪ من ١٠٠ جلسة) محتاج سلسلة."
-    },
-    {
-     "id": "dividend_drift_5d",
-     "name_ar": "انحراف بعد الاستحقاق (٥ جلسات)",
-     "n": 69,
-     "pf": null,
-     "expectancy_pct": 1.529,
-     "family": "الأرباح والتوزيعات",
-     "applicable": false,
-     "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
-    },
-    {
-     "id": "dividend_drift_10d",
-     "name_ar": "انحراف بعد الاستحقاق (١٠ جلسات)",
-     "n": 69,
-     "pf": null,
-     "expectancy_pct": 2.327,
-     "family": "الأرباح والتوزيعات",
-     "applicable": false,
-     "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
     }
    ],
    "read_ar": "إغلاق EGX100 عند 21,724.40 (-3.22٪)، الاتجاه مختلط: تحت متوسط ٢٠٠ وتحت متوسط ٥٠، موقع الإغلاق في نطاق ٥٢ أسبوع 45.5٪، التقلب متوسط (ATR٪ = 2.04)، RSI 32.9.",
-   "rules_summary_ar": "مشغّلة النهاردة: مفيش. مش مشغّلة: مفيش (كلها محتاجة سلسلة أو حالة). مش منطبقة على مؤشر: dividend_drift_10d، dividend_drift_5d، limit_down_3d، limit_down_close، limit_up_close، limit_up_continuation.",
+   "rules_summary_ar": "مشغّلة النهاردة: مفيش. مش مشغّلة: مفيش (كلها محتاجة سلسلة أو حالة). مش منطبقة على مؤشر: limit_down_3d، limit_down_close، limit_up_close، limit_up_continuation.",
    "shapes": [
     {
      "pattern": "hs",
@@ -3876,6 +3850,9 @@
        "slope_per_bar": -2.919167,
        "current_value": 23120.02,
        "distance_pct": 6.42,
+       "base_close": 1998.48,
+       "base_date": "2026-12-14",
+       "frame_last_bar": "2026-12-14",
        "status": "محترم",
        "broken_at": null,
        "touches_n": 4,
@@ -3903,6 +3880,9 @@
        "slope_per_bar": 6.255294,
        "current_value": 22801.59,
        "distance_pct": 4.96,
+       "base_close": 1998.48,
+       "base_date": "2026-12-14",
+       "frame_last_bar": "2026-12-14",
        "status": "مكسور",
        "broken_at": "2026-12-09",
        "touches_n": 4,
@@ -3923,15 +3903,15 @@
         "anchors": [
          {
           "date": "2026-11-16",
-          "price": 2185.25
+          "price": 23754.68
          },
          {
           "date": "2026-12-14",
-          "price": 2310.3559
+          "price": 25114.63
          }
         ],
-        "slope_per_bar": 6.255294,
-        "current_value": 2310.3559
+        "slope_per_bar": 67.997933,
+        "current_value": 25114.63
        },
        "lower": {
         "anchors": [
@@ -3944,14 +3924,15 @@
           "price": 21985.62
          }
         ],
-        "slope_per_bar": 6.255294,
-        "current_value": 2097.5735
+        "slope_per_bar": 67.997933,
+        "current_value": 22801.59,
+        "current_value_source_ar": "القيمة الحالية والميل اتضربوا في عامل مقياس الوكيل 10.8705: نقاط الارتكاز كانت على المقياس الرسمي والقيمة الحالية لسه على مقياس الوكيل."
        },
        "width_pct": 10.14,
        "position_pct": -46.6,
        "price_in_channel": false,
        "position_status_ar": "تحت القناة",
-       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2026-11-02 بمعامل 6.255294 لكل شمعة، والحد التاني موازٍ عبر 2026-11-16."
+       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2026-11-02 بمعامل 67.997933 لكل شمعة، والحد التاني موازٍ عبر 2026-11-16."
       }
      ],
      "dropped_nonpositive": [],
@@ -3978,6 +3959,9 @@
        "slope_per_bar": -0.075152,
        "current_value": 23112.49,
        "distance_pct": 6.39,
+       "base_close": 1998.48,
+       "base_date": "2026-12-14",
+       "frame_last_bar": "2026-12-14",
        "status": "محترم",
        "broken_at": null,
        "touches_n": 3,
@@ -4004,6 +3988,9 @@
        "slope_per_bar": 5.392083,
        "current_value": 22942.05,
        "distance_pct": 5.61,
+       "base_close": 1998.48,
+       "base_date": "2026-12-14",
+       "frame_last_bar": "2026-12-14",
        "status": "مكسور",
        "broken_at": "2026-12-09",
        "touches_n": 4,
@@ -4024,15 +4011,15 @@
         "anchors": [
          {
           "date": "2026-11-15",
-          "price": 2181.81
+          "price": 23717.28
          },
          {
           "date": "2026-12-14",
-          "price": 2295.0437
+          "price": 24948.18
          }
         ],
-        "slope_per_bar": 5.392083,
-        "current_value": 2295.0437
+        "slope_per_bar": 58.614431,
+        "current_value": 24948.18
        },
        "lower": {
         "anchors": [
@@ -4045,14 +4032,15 @@
           "price": 22238.68
          }
         ],
-        "slope_per_bar": 5.392083,
-        "current_value": 2110.495
+        "slope_per_bar": 58.614431,
+        "current_value": 22942.05,
+        "current_value_source_ar": "القيمة الحالية والميل اتضربوا في عامل مقياس الوكيل 10.8705: نقاط الارتكاز كانت على المقياس الرسمي والقيمة الحالية لسه على مقياس الوكيل."
        },
        "width_pct": 8.74,
        "position_pct": -60.7,
        "price_in_channel": false,
        "position_status_ar": "تحت القناة",
-       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2026-10-25 بمعامل 5.392083 لكل شمعة، والحد التاني موازٍ عبر 2026-11-15."
+       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2026-10-25 بمعامل 58.614431 لكل شمعة، والحد التاني موازٍ عبر 2026-11-15."
       }
      ],
      "dropped_nonpositive": [],
@@ -4079,6 +4067,9 @@
        "slope_per_bar": 16.965294,
        "current_value": 27790.43,
        "distance_pct": 27.92,
+       "base_close": 1998.48,
+       "base_date": "2026-12-06",
+       "frame_last_bar": "2026-12-06",
        "status": "محترم",
        "broken_at": null,
        "touches_n": 3,
@@ -4105,6 +4096,9 @@
        "slope_per_bar": 7.130625,
        "current_value": 18010.08,
        "distance_pct": -17.1,
+       "base_close": 1998.48,
+       "base_date": "2026-12-06",
+       "frame_last_bar": "2026-12-06",
        "status": "محترم",
        "broken_at": null,
        "touches_n": 3,
@@ -4124,15 +4118,15 @@
         "anchors": [
          {
           "date": "2026-09-06",
-          "price": 2335.96
+          "price": 25392.96
          },
          {
           "date": "2026-12-06",
-          "price": 2428.6581
+          "price": 26400.63
          }
         ],
-        "slope_per_bar": 7.130625,
-        "current_value": 2428.6581
+        "slope_per_bar": 77.513185,
+        "current_value": 26400.63
        },
        "lower": {
         "anchors": [
@@ -4145,14 +4139,15 @@
           "price": 12971.72
          }
         ],
-        "slope_per_bar": 7.130625,
-        "current_value": 1656.7906
+        "slope_per_bar": 77.513185,
+        "current_value": 18010.08,
+        "current_value_source_ar": "القيمة الحالية والميل اتضربوا في عامل مقياس الوكيل 10.8705: نقاط الارتكاز كانت على المقياس الرسمي والقيمة الحالية لسه على مقياس الوكيل."
        },
        "width_pct": 46.59,
        "position_pct": 44.3,
        "price_in_channel": true,
-       "position_status_ar": "داخل القناة",
-       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2025-05-18 بمعامل 7.130625 لكل شمعة، والحد التاني موازٍ عبر 2026-09-06."
+       "position_status_ar": "جوه القناة",
+       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2025-05-18 بمعامل 77.513185 لكل شمعة، والحد التاني موازٍ عبر 2026-09-06."
       }
      ],
      "dropped_nonpositive": [],
@@ -4776,28 +4771,6 @@
      "mode": "state",
      "state_now": "متوسط",
      "reason_ar": "نظام التقلب النهاردة من ATR٪؛ الشرط الكامل (أدنى ٣٠٪ من ١٠٠ جلسة) محتاج سلسلة."
-    },
-    {
-     "id": "dividend_drift_5d",
-     "name_ar": "انحراف بعد الاستحقاق (٥ جلسات)",
-     "n": 69,
-     "pf": null,
-     "expectancy_pct": 1.529,
-     "family": "الأرباح والتوزيعات",
-     "applicable": false,
-     "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
-    },
-    {
-     "id": "dividend_drift_10d",
-     "name_ar": "انحراف بعد الاستحقاق (١٠ جلسات)",
-     "n": 69,
-     "pf": null,
-     "expectancy_pct": 2.327,
-     "family": "الأرباح والتوزيعات",
-     "applicable": false,
-     "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
     }
    ],
    "shapes": [
@@ -5333,6 +5306,9 @@
        "slope_per_bar": -2.810444,
        "current_value": 6194.88,
        "distance_pct": 4.45,
+       "base_close": 2049.66,
+       "base_date": "2026-12-14",
+       "frame_last_bar": "2026-12-14",
        "status": "محترم",
        "broken_at": null,
        "touches_n": 6,
@@ -5362,6 +5338,9 @@
        "slope_per_bar": 7.085357,
        "current_value": 6152.53,
        "distance_pct": 3.73,
+       "base_close": 2049.66,
+       "base_date": "2026-12-14",
+       "frame_last_bar": "2026-12-14",
        "status": "مكسور",
        "broken_at": "2026-12-10",
        "touches_n": 5,
@@ -5383,15 +5362,15 @@
         "anchors": [
          {
           "date": "2026-11-16",
-          "price": 2198.65
+          "price": 6362.32
          },
          {
           "date": "2026-12-14",
-          "price": 2340.3571
+          "price": 6772.38
          }
         ],
-        "slope_per_bar": 7.085357,
-        "current_value": 2340.3571
+        "slope_per_bar": 20.50317,
+        "current_value": 6772.38
        },
        "lower": {
         "anchors": [
@@ -5404,14 +5383,15 @@
           "price": 6029.51
          }
         ],
-        "slope_per_bar": 7.085357,
-        "current_value": 2126.1521
+        "slope_per_bar": 20.50317,
+        "current_value": 6152.53,
+        "current_value_source_ar": "القيمة الحالية والميل اتضربوا في عامل مقياس الوكيل 2.8937: نقاط الارتكاز كانت على المقياس الرسمي والقيمة الحالية لسه على مقياس الوكيل."
        },
        "width_pct": 10.07,
        "position_pct": -35.7,
        "price_in_channel": false,
        "position_status_ar": "تحت القناة",
-       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2026-10-26 بمعامل 7.085357 لكل شمعة، والحد التاني موازٍ عبر 2026-11-16."
+       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2026-10-26 بمعامل 20.503170 لكل شمعة، والحد التاني موازٍ عبر 2026-11-16."
       }
      ],
      "dropped_nonpositive": [],
@@ -5438,6 +5418,9 @@
        "slope_per_bar": -3.510588,
        "current_value": 6157.26,
        "distance_pct": 3.81,
+       "base_close": 2049.66,
+       "base_date": "2026-12-14",
+       "frame_last_bar": "2026-12-14",
        "status": "محترم",
        "broken_at": null,
        "touches_n": 5,
@@ -5466,6 +5449,9 @@
        "slope_per_bar": 5.110833,
        "current_value": 6165.91,
        "distance_pct": 3.96,
+       "base_close": 2049.66,
+       "base_date": "2026-12-14",
+       "frame_last_bar": "2026-12-14",
        "status": "مكسور",
        "broken_at": "2026-12-10",
        "touches_n": 4,
@@ -5486,15 +5472,15 @@
         "anchors": [
          {
           "date": "2026-11-15",
-          "price": 2201.51
+          "price": 6370.59
          },
          {
           "date": "2026-12-14",
-          "price": 2308.8375
+          "price": 6681.17
          }
         ],
-        "slope_per_bar": 5.110833,
-        "current_value": 2308.8375
+        "slope_per_bar": 14.789414,
+        "current_value": 6681.17
        },
        "lower": {
         "anchors": [
@@ -5507,14 +5493,15 @@
           "price": 6077.17
          }
         ],
-        "slope_per_bar": 5.110833,
-        "current_value": 2130.775
+        "slope_per_bar": 14.789414,
+        "current_value": 6165.91,
+        "current_value_source_ar": "القيمة الحالية والميل اتضربوا في عامل مقياس الوكيل 2.8937: نقاط الارتكاز كانت على المقياس الرسمي والقيمة الحالية لسه على مقياس الوكيل."
        },
        "width_pct": 8.36,
        "position_pct": -45.6,
        "price_in_channel": false,
        "position_status_ar": "تحت القناة",
-       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2026-11-02 بمعامل 5.110833 لكل شمعة، والحد التاني موازٍ عبر 2026-11-15."
+       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2026-11-02 بمعامل 14.789414 لكل شمعة، والحد التاني موازٍ عبر 2026-11-15."
       }
      ],
      "dropped_nonpositive": [],
@@ -5541,6 +5528,9 @@
        "slope_per_bar": 16.533167,
        "current_value": 7322.19,
        "distance_pct": 23.45,
+       "base_close": 2049.66,
+       "base_date": "2026-12-06",
+       "frame_last_bar": "2026-12-06",
        "status": "محترم",
        "broken_at": null,
        "touches_n": 3,
@@ -5567,6 +5557,9 @@
        "slope_per_bar": 9.593333,
        "current_value": 5492.98,
        "distance_pct": -7.39,
+       "base_close": 2049.66,
+       "base_date": "2026-12-06",
+       "frame_last_bar": "2026-12-06",
        "status": "محترم",
        "broken_at": null,
        "touches_n": 3,
@@ -5586,15 +5579,15 @@
         "anchors": [
          {
           "date": "2026-09-06",
-          "price": 2343.19
+          "price": 6780.58
          },
          {
           "date": "2026-12-06",
-          "price": 2467.9033
+          "price": 7141.47
          }
         ],
-        "slope_per_bar": 9.593333,
-        "current_value": 2467.9033
+        "slope_per_bar": 27.760597,
+        "current_value": 7141.47
        },
        "lower": {
         "anchors": [
@@ -5607,14 +5600,15 @@
           "price": 5326.42
          }
         ],
-        "slope_per_bar": 9.593333,
-        "current_value": 1898.23
+        "slope_per_bar": 27.760597,
+        "current_value": 5492.98,
+        "current_value_source_ar": "القيمة الحالية والميل اتضربوا في عامل مقياس الوكيل 2.8937: نقاط الارتكاز كانت على المقياس الرسمي والقيمة الحالية لسه على مقياس الوكيل."
        },
        "width_pct": 30.01,
        "position_pct": 26.6,
        "price_in_channel": true,
-       "position_status_ar": "داخل القناة",
-       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2026-03-29 بمعامل 9.593333 لكل شمعة، والحد التاني موازٍ عبر 2026-09-06."
+       "position_status_ar": "جوه القناة",
+       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2026-03-29 بمعامل 27.760597 لكل شمعة، والحد التاني موازٍ عبر 2026-09-06."
       }
      ],
      "dropped_nonpositive": [],
@@ -5885,19 +5879,19 @@
  "intermarket": {
   "series": {
    "usdegp": {
-    "last": 54.27,
+    "last": 54.17,
     "as_of": "2026-12-14",
-    "change_5d_pct": 0.63,
-    "change_20d_pct": 1.49,
+    "change_5d_pct": 0.45,
+    "change_20d_pct": 1.3,
     "direction_20d": "صاعد",
     "high_20d": 54.791,
     "low_20d": 53.35
    },
    "gold": {
-    "last": 3687.6,
+    "last": 3686.5,
     "as_of": "2026-12-14",
-    "change_5d_pct": -2.57,
-    "change_20d_pct": -5.11,
+    "change_5d_pct": -2.6,
+    "change_20d_pct": -5.14,
     "direction_20d": "نازل",
     "high_20d": 3864.2,
     "low_20d": 3515.4
@@ -5920,7 +5914,7 @@
     "pf": 1.39,
     "expectancy_pct": 1.336,
     "triggered": false,
-    "evidence": "الدولار/جنيه تغيّر ٢٠ جلسة = 1.49٪ (الشرط: سالب)."
+    "evidence": "الدولار/جنيه تغيّر ٢٠ جلسة = 1.3٪ (الشرط: سالب)."
    },
    {
     "id": "im_gold_up_break",
@@ -5929,10 +5923,10 @@
     "pf": 1.33,
     "expectancy_pct": 1.143,
     "triggered": false,
-    "evidence": "الذهب تغيّر ٢٠ جلسة = -5.11٪ (الشرط: موجب)."
+    "evidence": "الذهب تغيّر ٢٠ جلسة = -5.14٪ (الشرط: موجب)."
    }
   ],
-  "read_ar": "الدولار/جنيه صاعد 1.49٪ في ٢٠ جلسة، الذهب نازل -5.11٪، عائد ١٠ سنوات أمريكا نازل -5.72٪."
+  "read_ar": "الدولار/جنيه صاعد 1.3٪ في ٢٠ جلسة، الذهب نازل -5.14٪، عائد ١٠ سنوات أمريكا نازل -5.72٪."
  },
  "market_read_ar": "الاتجاه: مختلط (EGX30 هابط -0.90٪، EGX70 مختلط -3.68٪، EGX100 مختلط -3.22٪، EGX33 صاعد -0.85٪). المشاركة ضيقة: 20.0٪ من 210 سهم فوق متوسط ٥٠. التقلب: EGX30 هادي، EGX70 متوسط، EGX100 متوسط، EGX33 متوسط. قواعد السوق المشغّلة النهاردة: مفيش.",
  "rules_triggered_today": [],

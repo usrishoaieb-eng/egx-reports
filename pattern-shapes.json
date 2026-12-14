@@ -1,0 +1,1113 @@
+{
+ "v": 1,
+ "kind": "pattern-shapes",
+ "frame": "D",
+ "frame_label_ar": "يومي",
+ "generated_at": "2026-12-14T22:01:02+02:00",
+ "session": "2026-12-14",
+ "for_session": "2026-12-15",
+ "symbols_scanned": 19,
+ "matches_n": 50,
+ "drawable_n": 12,
+ "not_drawable_n": 38,
+ "field_note_ar": "points[] = القمم/القيعان التي استُخدمت في الكشف، كل نقطة {t: تاريخ الشمعة كما في سلسلة شموع الفريم، price، label_ar}. neckline = {anchors[{t,price}], slope_per_bar، value_at_detect_bar، detect_t}. invalidation.price و measured_target.price مستويان أفقيان. shape.drawable=false مع reason_ar لما الكاشف مش بيحفظ نقاطه.",
+ "scope_ar": "الرموز المفحوصة هنا = رموز strategy-picks (مرشحون + الصف الأساسي) + RREI. الفيد الكامل لكل الأسهم بيتولد في التشغيل الكامل.",
+ "note_ar": "مفيش شكل مخترع: النموذج اللي كاشفه مش بيحفظ أرقام شمعاته بيتكتب drawable=false بسببه. أقل من ٢٠٠ صفقة على النوع = مفيش إحصاء يُقرأ، والـ n مطبوع لوحده.",
+ "shapes": [
+  {
+   "pattern": "inverse_hs",
+   "name_ar": "الرأس والكتفين المقلوب",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "مؤكد",
+   "drawable": true,
+   "points": [
+    {
+     "t": "2026-11-03",
+     "price": 2.2,
+     "label_ar": "كتف أيسر"
+    },
+    {
+     "t": "2026-11-10",
+     "price": 2.49,
+     "label_ar": "قمة بين الكتفين"
+    },
+    {
+     "t": "2026-11-23",
+     "price": 2.12,
+     "label_ar": "رأس"
+    },
+    {
+     "t": "2026-11-26",
+     "price": 2.39,
+     "label_ar": "قمة بين الكتفين"
+    },
+    {
+     "t": "2026-12-01",
+     "price": 2.23,
+     "label_ar": "كتف أيمن"
+    }
+   ],
+   "neckline": {
+    "anchors": [
+     {
+      "t": "2026-11-10",
+      "price": 2.49
+     },
+     {
+      "t": "2026-11-26",
+      "price": 2.39
+     }
+    ],
+    "slope_per_bar": -0.0090909,
+    "value_at_detect_bar": 2.29,
+    "detect_t": "2026-12-13"
+   },
+   "invalidation": {
+    "price": 2.23
+   },
+   "measured_target": {
+    "price": 2.46
+   },
+   "edge": {},
+   "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم.",
+   "symbol": "AMPI"
+  },
+  {
+   "pattern": "triple_top",
+   "name_ar": "القمة الثلاثية",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": true,
+   "points": [
+    {
+     "t": "2026-11-22",
+     "price": 2.39,
+     "label_ar": "قمة١"
+    },
+    {
+     "t": "2026-11-23",
+     "price": 2.12,
+     "label_ar": "قاع بين القمتين"
+    },
+    {
+     "t": "2026-11-26",
+     "price": 2.39,
+     "label_ar": "قمة٢"
+    },
+    {
+     "t": "2026-12-01",
+     "price": 2.23,
+     "label_ar": "قاع بين القمتين"
+    },
+    {
+     "t": "2026-12-02",
+     "price": 2.37,
+     "label_ar": "قمة٣"
+    }
+   ],
+   "neckline": {
+    "anchors": [
+     {
+      "t": "2026-11-23",
+      "price": 2.12
+     },
+     {
+      "t": "2026-12-01",
+      "price": 2.23
+     }
+    ],
+    "slope_per_bar": null,
+    "value_at_detect_bar": 2.12,
+    "detect_t": null
+   },
+   "invalidation": {
+    "price": 2.39
+   },
+   "measured_target": {
+    "price": 1.85
+   },
+   "edge": {},
+   "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم.",
+   "symbol": "AMPI"
+  },
+  {
+   "pattern": "triple_top",
+   "name_ar": "القمة الثلاثية",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "مؤكد",
+   "drawable": true,
+   "points": [
+    {
+     "t": "2026-10-29",
+     "price": 597.0691,
+     "label_ar": "قمة١"
+    },
+    {
+     "t": "2026-11-02",
+     "price": 564.8178,
+     "label_ar": "قاع بين القمتين"
+    },
+    {
+     "t": "2026-11-05",
+     "price": 582.6142,
+     "label_ar": "قمة٢"
+    },
+    {
+     "t": "2026-11-09",
+     "price": 569.161,
+     "label_ar": "قاع بين القمتين"
+    },
+    {
+     "t": "2026-11-18",
+     "price": 580.0,
+     "label_ar": "قمة٣"
+    }
+   ],
+   "neckline": {
+    "anchors": [
+     {
+      "t": "2026-11-02",
+      "price": 564.8178
+     },
+     {
+      "t": "2026-11-09",
+      "price": 569.161
+     }
+    ],
+    "slope_per_bar": null,
+    "value_at_detect_bar": 564.8178,
+    "detect_t": "2026-12-13"
+   },
+   "invalidation": {
+    "price": 597.0691
+   },
+   "measured_target": {
+    "price": 532.5664
+   },
+   "edge": {},
+   "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم.",
+   "symbol": "CPCI"
+  },
+  {
+   "pattern": "triple_bottom",
+   "name_ar": "القاع الثلاثي",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": true,
+   "points": [
+    {
+     "t": "2026-11-26",
+     "price": 1.06,
+     "label_ar": "قاع١"
+    },
+    {
+     "t": "2026-11-29",
+     "price": 1.06,
+     "label_ar": "قاع٢"
+    },
+    {
+     "t": "2026-12-01",
+     "price": 1.16,
+     "label_ar": "قمة بين القاعين"
+    },
+    {
+     "t": "2026-12-06",
+     "price": 1.06,
+     "label_ar": "قاع٣"
+    }
+   ],
+   "neckline": {
+    "anchors": [
+     {
+      "t": "2026-12-01",
+      "price": 1.16
+     }
+    ],
+    "slope_per_bar": null,
+    "value_at_detect_bar": 1.16,
+    "detect_t": null
+   },
+   "invalidation": {
+    "price": 1.06
+   },
+   "measured_target": {
+    "price": 1.26
+   },
+   "edge": {},
+   "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم.",
+   "symbol": "ELWA"
+  },
+  {
+   "pattern": "inverse_hs",
+   "name_ar": "الرأس والكتفين المقلوب",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "مؤكد",
+   "drawable": true,
+   "points": [
+    {
+     "t": "2026-10-19",
+     "price": 10.8,
+     "label_ar": "كتف أيسر"
+    },
+    {
+     "t": "2026-10-20",
+     "price": 11.33,
+     "label_ar": "قمة بين الكتفين"
+    },
+    {
+     "t": "2026-10-26",
+     "price": 10.08,
+     "label_ar": "رأس"
+    },
+    {
+     "t": "2026-11-18",
+     "price": 11.48,
+     "label_ar": "قمة بين الكتفين"
+    },
+    {
+     "t": "2026-11-22",
+     "price": 11.0,
+     "label_ar": "كتف أيمن"
+    }
+   ],
+   "neckline": {
+    "anchors": [
+     {
+      "t": "2026-10-20",
+      "price": 11.33
+     },
+     {
+      "t": "2026-11-18",
+      "price": 11.48
+     }
+    ],
+    "slope_per_bar": 0.00749998,
+    "value_at_detect_bar": 11.6075,
+    "detect_t": "2026-12-13"
+   },
+   "invalidation": {
+    "price": 11.0
+   },
+   "measured_target": {
+    "price": 13.135
+   },
+   "edge": {},
+   "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم.",
+   "symbol": "SNFC"
+  },
+  {
+   "pattern": "triple_top",
+   "name_ar": "القمة الثلاثية",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": true,
+   "points": [
+    {
+     "t": "2026-11-16",
+     "price": 11.48,
+     "label_ar": "قمة١"
+    },
+    {
+     "t": "2026-11-18",
+     "price": 11.48,
+     "label_ar": "قمة٢"
+    },
+    {
+     "t": "2026-11-22",
+     "price": 11.0,
+     "label_ar": "قاع بين القمتين"
+    },
+    {
+     "t": "2026-11-25",
+     "price": 11.41,
+     "label_ar": "قمة٣"
+    }
+   ],
+   "neckline": {
+    "anchors": [
+     {
+      "t": "2026-11-22",
+      "price": 11.0
+     }
+    ],
+    "slope_per_bar": null,
+    "value_at_detect_bar": 11.0,
+    "detect_t": null
+   },
+   "invalidation": {
+    "price": 11.48
+   },
+   "measured_target": {
+    "price": 10.52
+   },
+   "edge": {},
+   "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم.",
+   "symbol": "SNFC"
+  },
+  {
+   "pattern": "triple_bottom",
+   "name_ar": "القاع الثلاثي",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": true,
+   "points": [
+    {
+     "t": "2026-10-26",
+     "price": 12.51,
+     "label_ar": "قاع١"
+    },
+    {
+     "t": "2026-10-28",
+     "price": 14.06,
+     "label_ar": "قمة بين القاعين"
+    },
+    {
+     "t": "2026-11-03",
+     "price": 12.88,
+     "label_ar": "قاع٢"
+    },
+    {
+     "t": "2026-11-10",
+     "price": 15.15,
+     "label_ar": "قمة بين القاعين"
+    },
+    {
+     "t": "2026-11-22",
+     "price": 13.12,
+     "label_ar": "قاع٣"
+    }
+   ],
+   "neckline": {
+    "anchors": [
+     {
+      "t": "2026-10-28",
+      "price": 14.06
+     },
+     {
+      "t": "2026-11-10",
+      "price": 15.15
+     }
+    ],
+    "slope_per_bar": null,
+    "value_at_detect_bar": 15.15,
+    "detect_t": null
+   },
+   "invalidation": {
+    "price": 12.51
+   },
+   "measured_target": {
+    "price": 17.79
+   },
+   "edge": {},
+   "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم.",
+   "symbol": "CLHO"
+  },
+  {
+   "pattern": "triple_top",
+   "name_ar": "القمة الثلاثية",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": true,
+   "points": [
+    {
+     "t": "2026-11-01",
+     "price": 17.98,
+     "label_ar": "قمة١"
+    },
+    {
+     "t": "2026-11-05",
+     "price": 17.98,
+     "label_ar": "قمة٢"
+    },
+    {
+     "t": "2026-11-08",
+     "price": 16.8,
+     "label_ar": "قاع بين القمتين"
+    },
+    {
+     "t": "2026-11-23",
+     "price": 16.01,
+     "label_ar": "قاع بين القمتين"
+    },
+    {
+     "t": "2026-12-01",
+     "price": 18.5,
+     "label_ar": "قمة٣"
+    }
+   ],
+   "neckline": {
+    "anchors": [
+     {
+      "t": "2026-11-08",
+      "price": 16.8
+     },
+     {
+      "t": "2026-11-23",
+      "price": 16.01
+     }
+    ],
+    "slope_per_bar": null,
+    "value_at_detect_bar": 16.01,
+    "detect_t": null
+   },
+   "invalidation": {
+    "price": 18.5
+   },
+   "measured_target": {
+    "price": 13.52
+   },
+   "edge": {},
+   "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم.",
+   "symbol": "ICID"
+  },
+  {
+   "pattern": "broadening",
+   "name_ar": "المثلث العرضي (المتسع)",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": true,
+   "points": [
+    {
+     "t": "2026-11-05",
+     "price": 17.98,
+     "label_ar": "قمة على الحد العلوي"
+    },
+    {
+     "t": "2026-11-08",
+     "price": 16.8,
+     "label_ar": "قاع على الحد السفلي"
+    },
+    {
+     "t": "2026-11-23",
+     "price": 16.01,
+     "label_ar": "قاع على الحد السفلي"
+    },
+    {
+     "t": "2026-12-01",
+     "price": 18.5,
+     "label_ar": "قمة على الحد العلوي"
+    }
+   ],
+   "neckline": {
+    "anchors": [
+     {
+      "t": "2026-11-05",
+      "price": 17.98
+     },
+     {
+      "t": "2026-12-01",
+      "price": 18.5
+     }
+    ],
+    "slope_per_bar": 0.03058826,
+    "value_at_detect_bar": 18.7447,
+    "detect_t": null
+   },
+   "invalidation": {
+    "price": 14.904
+   },
+   "measured_target": {
+    "price": 19.8457
+   },
+   "edge": {},
+   "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم.",
+   "boundaries": {
+    "upper": {
+     "anchors": [
+      {
+       "t": "2026-11-05",
+       "price": 17.98
+      },
+      {
+       "t": "2026-12-01",
+       "price": 18.5
+      }
+     ],
+     "slope_per_bar": 0.03058826
+    },
+    "lower": {
+     "anchors": [
+      {
+       "t": "2026-11-08",
+       "price": 16.8
+      },
+      {
+       "t": "2026-11-23",
+       "price": 16.01
+      }
+     ],
+     "slope_per_bar": -0.0789999
+    }
+   },
+   "symbol": "ICID"
+  },
+  {
+   "pattern": "hs",
+   "name_ar": "الرأس والكتفين",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "فاشل",
+   "drawable": true,
+   "points": [
+    {
+     "t": "2026-10-20",
+     "price": 2.09,
+     "label_ar": "كتف أيسر"
+    },
+    {
+     "t": "2026-10-26",
+     "price": 1.3,
+     "label_ar": "قاع بين الكتفين"
+    },
+    {
+     "t": "2026-11-11",
+     "price": 2.49,
+     "label_ar": "رأس"
+    },
+    {
+     "t": "2026-11-22",
+     "price": 1.85,
+     "label_ar": "قاع بين الكتفين"
+    },
+    {
+     "t": "2026-11-24",
+     "price": 2.08,
+     "label_ar": "كتف أيمن"
+    }
+   ],
+   "neckline": {
+    "anchors": [
+     {
+      "t": "2026-10-26",
+      "price": 1.3
+     },
+     {
+      "t": "2026-11-22",
+      "price": 1.85
+     }
+    ],
+    "slope_per_bar": 0.03055556,
+    "value_at_detect_bar": 2.3083,
+    "detect_t": null
+   },
+   "invalidation": {
+    "price": 2.08
+   },
+   "measured_target": {
+    "price": 2.1267
+   },
+   "edge": {},
+   "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم.",
+   "symbol": "CCRS"
+  },
+  {
+   "pattern": "hs",
+   "name_ar": "الرأس والكتفين",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": true,
+   "points": [
+    {
+     "t": "2026-11-09",
+     "price": 1.68,
+     "label_ar": "كتف أيسر"
+    },
+    {
+     "t": "2026-11-16",
+     "price": 1.7,
+     "label_ar": "رأس"
+    },
+    {
+     "t": "2026-11-22",
+     "price": 1.4,
+     "label_ar": "قاع بين الكتفين"
+    },
+    {
+     "t": "2026-11-26",
+     "price": 1.42,
+     "label_ar": "قاع بين الكتفين"
+    },
+    {
+     "t": "2026-12-01",
+     "price": 1.68,
+     "label_ar": "كتف أيمن"
+    }
+   ],
+   "neckline": {
+    "anchors": [
+     {
+      "t": "2026-11-22",
+      "price": 1.4
+     },
+     {
+      "t": "2026-11-26",
+      "price": 1.42
+     }
+    ],
+    "slope_per_bar": 0.005,
+    "value_at_detect_bar": 1.475,
+    "detect_t": null
+   },
+   "invalidation": {
+    "price": 1.68
+   },
+   "measured_target": {
+    "price": 1.25
+   },
+   "edge": {},
+   "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم.",
+   "symbol": "EBSC"
+  },
+  {
+   "pattern": "triple_top",
+   "name_ar": "القمة الثلاثية",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": true,
+   "points": [
+    {
+     "t": "2026-11-09",
+     "price": 1.68,
+     "label_ar": "قمة١"
+    },
+    {
+     "t": "2026-11-16",
+     "price": 1.7,
+     "label_ar": "قمة٢"
+    },
+    {
+     "t": "2026-11-22",
+     "price": 1.4,
+     "label_ar": "قاع بين القمتين"
+    },
+    {
+     "t": "2026-11-26",
+     "price": 1.42,
+     "label_ar": "قاع بين القمتين"
+    },
+    {
+     "t": "2026-12-01",
+     "price": 1.68,
+     "label_ar": "قمة٣"
+    }
+   ],
+   "neckline": {
+    "anchors": [
+     {
+      "t": "2026-11-22",
+      "price": 1.4
+     },
+     {
+      "t": "2026-11-26",
+      "price": 1.42
+     }
+    ],
+    "slope_per_bar": null,
+    "value_at_detect_bar": 1.4,
+    "detect_t": null
+   },
+   "invalidation": {
+    "price": 1.7
+   },
+   "measured_target": {
+    "price": 1.1
+   },
+   "edge": {},
+   "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم.",
+   "symbol": "EBSC"
+  }
+ ],
+ "not_drawable": [
+  {
+   "pattern": "flag",
+   "name_ar": "العلم / الراية",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": false,
+   "reason_ar": "كاشف العلم/الراية يختار الصندوق من أعلى/أدنى إغلاق ولا يحفظ رقم الشمعة لكل حد، فلا تُرسم له نقاط بلا اختلاق.",
+   "symbol": "AMPI"
+  },
+  {
+   "pattern": "cup_handle",
+   "name_ar": "الكوب والعروة",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "غير مكتمل التعريف",
+   "drawable": false,
+   "reason_ar": "كاشف الكوب والعروة غير مكتمل القياس بعد، ولا يحفظ نقاط الكوب.",
+   "symbol": "AMPI"
+  },
+  {
+   "pattern": "cup_handle",
+   "name_ar": "الكوب والعروة",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "غير مكتمل التعريف",
+   "drawable": false,
+   "reason_ar": "كاشف الكوب والعروة غير مكتمل القياس بعد، ولا يحفظ نقاط الكوب.",
+   "symbol": "CPCI"
+  },
+  {
+   "pattern": "flag",
+   "name_ar": "العلم / الراية",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": false,
+   "reason_ar": "كاشف العلم/الراية يختار الصندوق من أعلى/أدنى إغلاق ولا يحفظ رقم الشمعة لكل حد، فلا تُرسم له نقاط بلا اختلاق.",
+   "symbol": "RREI"
+  },
+  {
+   "pattern": "cup_handle",
+   "name_ar": "الكوب والعروة",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "غير مكتمل التعريف",
+   "drawable": false,
+   "reason_ar": "كاشف الكوب والعروة غير مكتمل القياس بعد، ولا يحفظ نقاط الكوب.",
+   "symbol": "RREI"
+  },
+  {
+   "pattern": "flag",
+   "name_ar": "العلم / الراية",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": false,
+   "reason_ar": "كاشف العلم/الراية يختار الصندوق من أعلى/أدنى إغلاق ولا يحفظ رقم الشمعة لكل حد، فلا تُرسم له نقاط بلا اختلاق.",
+   "symbol": "SAUD"
+  },
+  {
+   "pattern": "cup_handle",
+   "name_ar": "الكوب والعروة",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "غير مكتمل التعريف",
+   "drawable": false,
+   "reason_ar": "كاشف الكوب والعروة غير مكتمل القياس بعد، ولا يحفظ نقاط الكوب.",
+   "symbol": "SAUD"
+  },
+  {
+   "pattern": "cup_handle",
+   "name_ar": "الكوب والعروة",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "غير مكتمل التعريف",
+   "drawable": false,
+   "reason_ar": "كاشف الكوب والعروة غير مكتمل القياس بعد، ولا يحفظ نقاط الكوب.",
+   "symbol": "ELWA"
+  },
+  {
+   "pattern": "flag",
+   "name_ar": "العلم / الراية",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": false,
+   "reason_ar": "كاشف العلم/الراية يختار الصندوق من أعلى/أدنى إغلاق ولا يحفظ رقم الشمعة لكل حد، فلا تُرسم له نقاط بلا اختلاق.",
+   "symbol": "SNFC"
+  },
+  {
+   "pattern": "cup_handle",
+   "name_ar": "الكوب والعروة",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "غير مكتمل التعريف",
+   "drawable": false,
+   "reason_ar": "كاشف الكوب والعروة غير مكتمل القياس بعد، ولا يحفظ نقاط الكوب.",
+   "symbol": "SNFC"
+  },
+  {
+   "pattern": "flag",
+   "name_ar": "العلم / الراية",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": false,
+   "reason_ar": "كاشف العلم/الراية يختار الصندوق من أعلى/أدنى إغلاق ولا يحفظ رقم الشمعة لكل حد، فلا تُرسم له نقاط بلا اختلاق.",
+   "symbol": "ADCI"
+  },
+  {
+   "pattern": "cup_handle",
+   "name_ar": "الكوب والعروة",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "غير مكتمل التعريف",
+   "drawable": false,
+   "reason_ar": "كاشف الكوب والعروة غير مكتمل القياس بعد، ولا يحفظ نقاط الكوب.",
+   "symbol": "ADCI"
+  },
+  {
+   "pattern": "flag",
+   "name_ar": "العلم / الراية",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": false,
+   "reason_ar": "كاشف العلم/الراية يختار الصندوق من أعلى/أدنى إغلاق ولا يحفظ رقم الشمعة لكل حد، فلا تُرسم له نقاط بلا اختلاق.",
+   "symbol": "CLHO"
+  },
+  {
+   "pattern": "continuation_hs",
+   "name_ar": "الرأس والكتفين الاستمراري",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": false,
+   "reason_ar": "الرأس والكتفين الاستمراري يحسب خط العنق من قمم داخلية بلا حفظ أرقامها.",
+   "symbol": "CLHO"
+  },
+  {
+   "pattern": "cup_handle",
+   "name_ar": "الكوب والعروة",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "غير مكتمل التعريف",
+   "drawable": false,
+   "reason_ar": "كاشف الكوب والعروة غير مكتمل القياس بعد، ولا يحفظ نقاط الكوب.",
+   "symbol": "CLHO"
+  },
+  {
+   "pattern": "flag",
+   "name_ar": "العلم / الراية",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": false,
+   "reason_ar": "كاشف العلم/الراية يختار الصندوق من أعلى/أدنى إغلاق ولا يحفظ رقم الشمعة لكل حد، فلا تُرسم له نقاط بلا اختلاق.",
+   "symbol": "EXPA"
+  },
+  {
+   "pattern": "cup_handle",
+   "name_ar": "الكوب والعروة",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "غير مكتمل التعريف",
+   "drawable": false,
+   "reason_ar": "كاشف الكوب والعروة غير مكتمل القياس بعد، ولا يحفظ نقاط الكوب.",
+   "symbol": "EXPA"
+  },
+  {
+   "pattern": "flag",
+   "name_ar": "العلم / الراية",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": false,
+   "reason_ar": "كاشف العلم/الراية يختار الصندوق من أعلى/أدنى إغلاق ولا يحفظ رقم الشمعة لكل حد، فلا تُرسم له نقاط بلا اختلاق.",
+   "symbol": "ICID"
+  },
+  {
+   "pattern": "cup_handle",
+   "name_ar": "الكوب والعروة",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "غير مكتمل التعريف",
+   "drawable": false,
+   "reason_ar": "كاشف الكوب والعروة غير مكتمل القياس بعد، ولا يحفظ نقاط الكوب.",
+   "symbol": "ICID"
+  },
+  {
+   "pattern": "flag",
+   "name_ar": "العلم / الراية",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": false,
+   "reason_ar": "كاشف العلم/الراية يختار الصندوق من أعلى/أدنى إغلاق ولا يحفظ رقم الشمعة لكل حد، فلا تُرسم له نقاط بلا اختلاق.",
+   "symbol": "FAIT"
+  },
+  {
+   "pattern": "rising_wedge",
+   "name_ar": "الوتد الصاعد (تنازلي)",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": false,
+   "reason_ar": "الكاشف لا يحفظ نقاط الشكل لهذا النموذج، فلا تُرسم له نقاط.",
+   "symbol": "FAIT"
+  },
+  {
+   "pattern": "cup_handle",
+   "name_ar": "الكوب والعروة",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "غير مكتمل التعريف",
+   "drawable": false,
+   "reason_ar": "كاشف الكوب والعروة غير مكتمل القياس بعد، ولا يحفظ نقاط الكوب.",
+   "symbol": "FAIT"
+  },
+  {
+   "pattern": "flag",
+   "name_ar": "العلم / الراية",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": false,
+   "reason_ar": "كاشف العلم/الراية يختار الصندوق من أعلى/أدنى إغلاق ولا يحفظ رقم الشمعة لكل حد، فلا تُرسم له نقاط بلا اختلاق.",
+   "symbol": "ACGC"
+  },
+  {
+   "pattern": "cup_handle",
+   "name_ar": "الكوب والعروة",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "غير مكتمل التعريف",
+   "drawable": false,
+   "reason_ar": "كاشف الكوب والعروة غير مكتمل القياس بعد، ولا يحفظ نقاط الكوب.",
+   "symbol": "ACGC"
+  },
+  {
+   "pattern": "flag",
+   "name_ar": "العلم / الراية",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": false,
+   "reason_ar": "كاشف العلم/الراية يختار الصندوق من أعلى/أدنى إغلاق ولا يحفظ رقم الشمعة لكل حد، فلا تُرسم له نقاط بلا اختلاق.",
+   "symbol": "CCRS"
+  },
+  {
+   "pattern": "cup_handle",
+   "name_ar": "الكوب والعروة",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "غير مكتمل التعريف",
+   "drawable": false,
+   "reason_ar": "كاشف الكوب والعروة غير مكتمل القياس بعد، ولا يحفظ نقاط الكوب.",
+   "symbol": "CCRS"
+  },
+  {
+   "pattern": "flag",
+   "name_ar": "العلم / الراية",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": false,
+   "reason_ar": "كاشف العلم/الراية يختار الصندوق من أعلى/أدنى إغلاق ولا يحفظ رقم الشمعة لكل حد، فلا تُرسم له نقاط بلا اختلاق.",
+   "symbol": "GIHD"
+  },
+  {
+   "pattern": "cup_handle",
+   "name_ar": "الكوب والعروة",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "غير مكتمل التعريف",
+   "drawable": false,
+   "reason_ar": "كاشف الكوب والعروة غير مكتمل القياس بعد، ولا يحفظ نقاط الكوب.",
+   "symbol": "GIHD"
+  },
+  {
+   "pattern": "flag",
+   "name_ar": "العلم / الراية",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": false,
+   "reason_ar": "كاشف العلم/الراية يختار الصندوق من أعلى/أدنى إغلاق ولا يحفظ رقم الشمعة لكل حد، فلا تُرسم له نقاط بلا اختلاق.",
+   "symbol": "EBSC"
+  },
+  {
+   "pattern": "cup_handle",
+   "name_ar": "الكوب والعروة",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "غير مكتمل التعريف",
+   "drawable": false,
+   "reason_ar": "كاشف الكوب والعروة غير مكتمل القياس بعد، ولا يحفظ نقاط الكوب.",
+   "symbol": "EBSC"
+  },
+  {
+   "pattern": "flag",
+   "name_ar": "العلم / الراية",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": false,
+   "reason_ar": "كاشف العلم/الراية يختار الصندوق من أعلى/أدنى إغلاق ولا يحفظ رقم الشمعة لكل حد، فلا تُرسم له نقاط بلا اختلاق.",
+   "symbol": "ICFC"
+  },
+  {
+   "pattern": "cup_handle",
+   "name_ar": "الكوب والعروة",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "غير مكتمل التعريف",
+   "drawable": false,
+   "reason_ar": "كاشف الكوب والعروة غير مكتمل القياس بعد، ولا يحفظ نقاط الكوب.",
+   "symbol": "ICFC"
+  },
+  {
+   "pattern": "flag",
+   "name_ar": "العلم / الراية",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": false,
+   "reason_ar": "كاشف العلم/الراية يختار الصندوق من أعلى/أدنى إغلاق ولا يحفظ رقم الشمعة لكل حد، فلا تُرسم له نقاط بلا اختلاق.",
+   "symbol": "CSAG"
+  },
+  {
+   "pattern": "cup_handle",
+   "name_ar": "الكوب والعروة",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "غير مكتمل التعريف",
+   "drawable": false,
+   "reason_ar": "كاشف الكوب والعروة غير مكتمل القياس بعد، ولا يحفظ نقاط الكوب.",
+   "symbol": "CSAG"
+  },
+  {
+   "pattern": "flag",
+   "name_ar": "العلم / الراية",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": false,
+   "reason_ar": "كاشف العلم/الراية يختار الصندوق من أعلى/أدنى إغلاق ولا يحفظ رقم الشمعة لكل حد، فلا تُرسم له نقاط بلا اختلاق.",
+   "symbol": "ETEL"
+  },
+  {
+   "pattern": "cup_handle",
+   "name_ar": "الكوب والعروة",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "غير مكتمل التعريف",
+   "drawable": false,
+   "reason_ar": "كاشف الكوب والعروة غير مكتمل القياس بعد، ولا يحفظ نقاط الكوب.",
+   "symbol": "ETEL"
+  },
+  {
+   "pattern": "flag",
+   "name_ar": "العلم / الراية",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "قيد التكوين",
+   "drawable": false,
+   "reason_ar": "كاشف العلم/الراية يختار الصندوق من أعلى/أدنى إغلاق ولا يحفظ رقم الشمعة لكل حد، فلا تُرسم له نقاط بلا اختلاق.",
+   "symbol": "COMI"
+  },
+  {
+   "pattern": "cup_handle",
+   "name_ar": "الكوب والعروة",
+   "frame": "D",
+   "frame_label_ar": "يومي",
+   "state": "غير مكتمل التعريف",
+   "drawable": false,
+   "reason_ar": "كاشف الكوب والعروة غير مكتمل القياس بعد، ولا يحفظ نقاط الكوب.",
+   "symbol": "COMI"
+  }
+ ]
+}

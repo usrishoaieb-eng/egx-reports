@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "strategies",
- "updated_at": "2026-12-14T19:17:28+02:00",
+ "updated_at": "2026-12-14T19:59:35+02:00",
  "measured_at": "2026-12-14T19:14:33+02:00",
  "universe": {
   "symbols": 209,
@@ -20,6 +20,11 @@
   "ضعيفة": "توقع موجب لكنه دون الأساس، أو معامل ربح أقل من ١.٣",
   "مش مثبتة": "العينة أقل من ١٠٠ صفقة، أو لا يمكن قياسها على بياناتنا",
   "اتقاست وطلعت صفر": "التوقع صفر أو سالب، أو الرفع ≤ ١ (لا يزيد على العشوائي)"
+ },
+ "metric_kind_legend": {
+  "expectancy": "الحكم من متوسط عائد الصفقة ومعامل الربح على صفقات مقاسة.",
+  "hit_rate": "الحكم من احتمال الوصول لـ+١٥٪ خلال ١٠ جلسات مقابل الأساس (١٧.٥٥٪)، أي رفع احتمالي لا توقع مالي.",
+  "range_compare": "الحكم من مقارنة المدى المتحقق بعد الشرط بمتوسط المدى العادي، لا من عائد صفقة."
  },
  "counts": {
   "شغالة": 8,
@@ -42,7 +47,12 @@
    "verdict": "شغالة",
    "verdict_reason": "المخروج المعتمد: 306 صفقة، تراجع 659 نقطة مئوية تراكمية.",
    "source": "out/sweep/signals.json + tools_strategies.py",
-   "measured_at": "2026-12-14T19:14:33+02:00"
+   "measured_at": "2026-12-14T19:14:33+02:00",
+   "metric_kind": "expectancy",
+   "hit_pct": null,
+   "base_pct": null,
+   "lift_x": null,
+   "primary_ar": "توقع +1.55٪ للصفقة، نجاح 48.7٪، معامل ربح 1.32، 306 صفقة."
   },
   {
    "id": "exit_3r_20s",
@@ -56,7 +66,12 @@
    "verdict": "شغالة",
    "verdict_reason": "توقع أعلى (+2.30 مقابل +1.55) لكن التراجع يقفز من 659 إلى 1121 — مقايضة واضحة لا تحسين.",
    "source": "out/sweep/signals.json + tools_strategies.py",
-   "measured_at": "2026-12-14T19:14:33+02:00"
+   "measured_at": "2026-12-14T19:14:33+02:00",
+   "metric_kind": "expectancy",
+   "hit_pct": null,
+   "base_pct": null,
+   "lift_x": null,
+   "primary_ar": "توقع +2.30٪ للصفقة، نجاح 44.8٪، معامل ربح 1.35، 306 صفقة."
   },
   {
    "id": "entry_3pct",
@@ -70,7 +85,12 @@
    "verdict": "اتقاست وطلعت صفر",
    "verdict_reason": "الانتظار خسّر أكثر مما حمى: الدخول بالافتتاح أعطى +1.55٪ على 306 صفقة، والدخول بطلب محدود -1.72٪ على 222 صفقة.",
    "source": "out/sweep/signals.json + tools_strategies.py",
-   "measured_at": "2026-12-14T19:14:33+02:00"
+   "measured_at": "2026-12-14T19:14:33+02:00",
+   "metric_kind": "expectancy",
+   "hit_pct": null,
+   "base_pct": null,
+   "lift_x": null,
+   "primary_ar": "توقع -1.72٪ للصفقة، نجاح 39.6٪، معامل ربح 0.73، 222 صفقة."
   },
   {
    "id": "rule_52w_high",
@@ -81,13 +101,18 @@
    "expectancy_pct": null,
    "win_pct": null,
    "pf": null,
+   "metric_kind": "hit_rate",
+   "hit_pct": 36.88,
+   "base_pct": 17.55,
+   "lift_x": 2.1,
    "lift": 2.1,
    "base_rate_pct": 36.88,
    "flags_per_day": 2.6,
    "verdict": "شغالة",
    "verdict_reason": "احتمال +١٥٪ في ١٠ جلسات: 36.88٪ مقابل أساس 17.55٪، أي رفع 2.10×، بمعدل 2.6 إشارة يوميًا.",
    "source": "tools_strategies.py",
-   "measured_at": "2026-12-14T19:14:33+02:00"
+   "measured_at": "2026-12-14T19:14:33+02:00",
+   "primary_ar": "احتمال +١٥٪ في ١٠ جلسات: 36.88٪ مقابل أساس 17.55٪، رفع 2.10×."
   },
   {
    "id": "explosive_breakout",
@@ -98,13 +123,18 @@
    "expectancy_pct": null,
    "win_pct": null,
    "pf": null,
+   "metric_kind": "hit_rate",
+   "hit_pct": 40.4,
+   "base_pct": 17.55,
+   "lift_x": 2.3,
    "lift": 2.3,
    "base_rate_pct": 40.4,
    "flags_per_day": 1.4,
    "verdict": "شغالة",
    "verdict_reason": "40.40٪ مقابل أساس 17.55٪، رفع 2.30×، بمعدل 1.4 إشارة يوميًا.",
    "source": "tools_strategies.py",
-   "measured_at": "2026-12-14T19:14:33+02:00"
+   "measured_at": "2026-12-14T19:14:33+02:00",
+   "primary_ar": "احتمال +١٥٪ في ١٠ جلسات: 40.40٪ مقابل أساس 17.55٪، رفع 2.30×."
   },
   {
    "id": "explosive_compression",
@@ -115,13 +145,18 @@
    "expectancy_pct": null,
    "win_pct": null,
    "pf": null,
+   "metric_kind": "hit_rate",
+   "hit_pct": 12.42,
+   "base_pct": 17.55,
+   "lift_x": 0.71,
    "lift": 0.71,
    "base_rate_pct": 12.42,
    "flags_per_day": 2.1,
    "verdict": "اتقاست وطلعت صفر",
    "verdict_reason": "الشرط يصيب 12.42٪ مقابل أساس 17.55٪، رفع 0.71× — أضعف من العشوائية، والانضغاط في مصر يسبق نطاقًا أضيق لا أوسع.",
    "source": "tools_strategies.py",
-   "measured_at": "2026-12-14T19:14:33+02:00"
+   "measured_at": "2026-12-14T19:14:33+02:00",
+   "primary_ar": "احتمال +١٥٪ في ١٠ جلسات: 12.42٪ مقابل أساس 17.55٪، رفع 0.71×."
   },
   {
    "id": "pattern_triple_bottom",
@@ -135,7 +170,12 @@
    "verdict": "شغالة",
    "verdict_reason": "قياس النموذج على اليومي: 543 صفقة، متوسط 1.813٪، معامل ربح 1.79.",
    "source": "out/patterns/frames.json",
-   "measured_at": "2026-12-14T19:14:33+02:00"
+   "measured_at": "2026-12-14T19:14:33+02:00",
+   "metric_kind": "expectancy",
+   "hit_pct": null,
+   "base_pct": null,
+   "lift_x": null,
+   "primary_ar": "توقع +1.81٪ للصفقة، نجاح 49.0٪، معامل ربح 1.79، 543 صفقة."
   },
   {
    "id": "pattern_inverse_hs",
@@ -149,7 +189,12 @@
    "verdict": "شغالة",
    "verdict_reason": "قياس النموذج على اليومي: 175 صفقة، متوسط 1.487٪، معامل ربح 1.74.",
    "source": "out/patterns/frames.json",
-   "measured_at": "2026-12-14T19:14:33+02:00"
+   "measured_at": "2026-12-14T19:14:33+02:00",
+   "metric_kind": "expectancy",
+   "hit_pct": null,
+   "base_pct": null,
+   "lift_x": null,
+   "primary_ar": "توقع +1.49٪ للصفقة، نجاح 44.0٪، معامل ربح 1.74، 175 صفقة."
   },
   {
    "id": "pattern_falling_wedge",
@@ -163,7 +208,12 @@
    "verdict": "ضعيفة",
    "verdict_reason": "قياس النموذج على اليومي: 216 صفقة، متوسط 0.587٪، معامل ربح 1.23. توقع دون الأساس (+1.177٪)، فلا يُنشئ صفوفًا.",
    "source": "out/patterns/frames.json",
-   "measured_at": "2026-12-14T19:14:33+02:00"
+   "measured_at": "2026-12-14T19:14:33+02:00",
+   "metric_kind": "expectancy",
+   "hit_pct": null,
+   "base_pct": null,
+   "lift_x": null,
+   "primary_ar": "توقع +0.59٪ للصفقة، نجاح 43.1٪، معامل ربح 1.23، 216 صفقة."
   },
   {
    "id": "pattern_rising_wedge",
@@ -177,7 +227,12 @@
    "verdict": "مش مثبتة",
    "verdict_reason": "قياس النموذج على اليومي: 55 صفقة، متوسط 0.935٪، معامل ربح 1.21. توقع دون الأساس (+1.177٪)، فلا يُنشئ صفوفًا. والعينة 55 صفقة فقط، فالرقم لا يكفي للحكم بأي اتجاه.",
    "source": "out/patterns/frames.json",
-   "measured_at": "2026-12-14T19:14:33+02:00"
+   "measured_at": "2026-12-14T19:14:33+02:00",
+   "metric_kind": "expectancy",
+   "hit_pct": null,
+   "base_pct": null,
+   "lift_x": null,
+   "primary_ar": "توقع +0.94٪ للصفقة، نجاح 41.8٪، معامل ربح 1.21، 55 صفقة."
   },
   {
    "id": "patterns_240",
@@ -191,7 +246,12 @@
    "verdict": "اتقاست وطلعت صفر",
    "verdict_reason": "525 صفقة، نجاح 38.9٪، متوسط -0.009٪، معامل ربح 1.0 — سالب على هذا الفريم، فلا يُنشئ صفوفًا.",
    "source": "out/patterns/frames.json",
-   "measured_at": "2026-12-14T19:14:33+02:00"
+   "measured_at": "2026-12-14T19:14:33+02:00",
+   "metric_kind": "expectancy",
+   "hit_pct": null,
+   "base_pct": null,
+   "lift_x": null,
+   "primary_ar": "توقع -0.01٪ للصفقة، نجاح 38.9٪، معامل ربح 1.00، 525 صفقة."
   },
   {
    "id": "patterns_60",
@@ -205,7 +265,12 @@
    "verdict": "اتقاست وطلعت صفر",
    "verdict_reason": "659 صفقة، نجاح 29.1٪، متوسط -1.535٪، معامل ربح 0.6 — سالب على هذا الفريم، فلا يُنشئ صفوفًا.",
    "source": "out/patterns/frames.json",
-   "measured_at": "2026-12-14T19:14:33+02:00"
+   "measured_at": "2026-12-14T19:14:33+02:00",
+   "metric_kind": "expectancy",
+   "hit_pct": null,
+   "base_pct": null,
+   "lift_x": null,
+   "primary_ar": "توقع -1.53٪ للصفقة، نجاح 29.1٪، معامل ربح 0.60، 659 صفقة."
   },
   {
    "id": "fib_levels",
@@ -215,11 +280,16 @@
    "sample": 2625,
    "expectancy_pct": -2.071,
    "win_pct": 7.3,
-   "pf": null,
+   "pf": 0.4,
+   "metric_kind": "expectancy",
    "verdict": "اتقاست وطلعت صفر",
    "verdict_reason": "كل المستويات خرجت سالبة؛ أفضل مستوى 0.786 توقع -2.07٪ وصمود 5.9٪ فقط.",
    "source": "tools_strategies.py (fib_test)",
-   "measured_at": "2026-12-14T19:14:33+02:00"
+   "measured_at": "2026-12-14T19:14:33+02:00",
+   "hit_pct": null,
+   "base_pct": null,
+   "lift_x": null,
+   "primary_ar": "توقع -2.07٪ للصفقة، نجاح 7.3٪، معامل ربح 0.40، 2625 صفقة."
   },
   {
    "id": "bollinger_squeeze",
@@ -230,10 +300,17 @@
    "expectancy_pct": null,
    "win_pct": null,
    "pf": null,
+   "metric_kind": "range_compare",
+   "range_pct": 11.51,
+   "range_base_pct": 15.65,
+   "lift_x": 0.74,
    "verdict": "اتقاست وطلعت صفر",
    "verdict_reason": "الانضغاط يسبق نطاقًا أضيق لا أوسع: 11.51٪ في ١٠ جلسات مقابل 15.65٪ للحالة العادية — الفكرة مقلوبة.",
    "source": "tools_strategies.py (bollinger_test)",
-   "measured_at": "2026-12-14T19:14:33+02:00"
+   "measured_at": "2026-12-14T19:14:33+02:00",
+   "hit_pct": null,
+   "base_pct": null,
+   "primary_ar": "المدى في ١٠ جلسات بعد الشرط 11.51٪ مقابل 15.65٪ عادةً، رفع 0.74×."
   },
   {
    "id": "bollinger_upper_break",
@@ -243,11 +320,16 @@
    "sample": 5797,
    "expectancy_pct": 3.73,
    "win_pct": 53.6,
-   "pf": null,
+   "pf": 2.23,
+   "metric_kind": "expectancy",
    "verdict": "شغالة",
    "verdict_reason": "3.73٪ في ١٠ جلسات مقابل 1.88٪ لكل الحالات، و53.6٪ منها إيجابية.",
    "source": "tools_strategies.py (bollinger_test)",
-   "measured_at": "2026-12-14T19:14:33+02:00"
+   "measured_at": "2026-12-14T19:14:33+02:00",
+   "hit_pct": null,
+   "base_pct": null,
+   "lift_x": null,
+   "primary_ar": "توقع +3.73٪ للصفقة، نجاح 53.6٪، معامل ربح 2.23، 5797 صفقة."
   },
   {
    "id": "triple_rsi",
@@ -261,7 +343,12 @@
    "verdict": "ضعيفة",
    "verdict_reason": "على بياناتنا: 768 صفقة، نجاح 53.9٪، متوسط 0.587٪، معامل ربح 1.33. والادعاء الأصلي (٩٠.١٪ على SPY) أُعيد إنتاجه في مراجعتين مستقلتين، لكن نفس المراجعة وجدت أن حسابًا تداولها ٣٣ سنة انتهى بأقل من ربع شراء المؤشر والانتظار، ومتوسط ربح الصفقة ١.٢٪ فقط — نسبة نجاح عالية بلا فلوس.",
    "source": "tools_strategies.py + مراجعات مستقلة (quantifiedstrategies, pastperformancelab, nulliusresearch)",
-   "measured_at": "2026-12-14T19:14:33+02:00"
+   "measured_at": "2026-12-14T19:14:33+02:00",
+   "metric_kind": "expectancy",
+   "hit_pct": null,
+   "base_pct": null,
+   "lift_x": null,
+   "primary_ar": "توقع +0.59٪ للصفقة، نجاح 53.9٪، معامل ربح 1.33، 768 صفقة."
   },
   {
    "id": "quwwa_shallow_pullback",
@@ -275,7 +362,12 @@
    "verdict": "اتقاست وطلعت صفر",
    "verdict_reason": "على بياناتنا: 409 صفقة، نجاح 54.3٪، متوسط -0.746٪، معامل ربح 0.79. وشروط فشلها الموثقة: سوق هابط أو عرضي يقطع الإشارات شهورًا، والسيولة الضعيفة تقفز بالوقف فوق ٢×ATR، والتصحيح الناتج عن خبر يكون أول الهبوط لا فرصة، وسهم مسيطر على قطاعه يضلل ترتيب القوة النسبية، وATR الصغير يجعل الوقف أقرب من التكاليف.",
    "source": "tools_strategies.py (quwwa_shallow)",
-   "measured_at": "2026-12-14T19:14:33+02:00"
+   "measured_at": "2026-12-14T19:14:33+02:00",
+   "metric_kind": "expectancy",
+   "hit_pct": null,
+   "base_pct": null,
+   "lift_x": null,
+   "primary_ar": "توقع -0.75٪ للصفقة، نجاح 54.3٪، معامل ربح 0.79، 409 صفقة."
   },
   {
    "id": "pattern_filter_main_list",
@@ -289,7 +381,12 @@
    "verdict": "شغالة",
    "verdict_reason": "متوسط الجلسة 1.031٪ مع الفلتر مقابل -1.240٪ بدونه (١٧٠ استدعاءً مقابل ٣٠٦). وتوقع الصفقة 1.102٪ قريب من الأساس +1.177٪ لا فوقه: الفلتر يصلح ما أفسده ترتيب القائمة، ولا يضيف ميزة جديدة. والثمن: ٣١ جلسة من ١١٢ بلا صف، و٣٣ فقط بثلاثة. ومقيس داخل العينة.",
    "source": "out/patterns/isolate.json",
-   "measured_at": "2026-12-14T19:14:33+02:00"
+   "measured_at": "2026-12-14T19:14:33+02:00",
+   "metric_kind": "expectancy",
+   "hit_pct": null,
+   "base_pct": null,
+   "lift_x": null,
+   "primary_ar": "توقع +1.10٪ للصفقة، نجاح 28.8٪، معامل ربح 1.55، 170 صفقة."
   }
  ]
 }

@@ -6,7 +6,6 @@
  "universe_note": "قواعد المكتبة المقاسة (179 قاعدة غير النماذج) على كون الجلسة نفسه. المستويات: دخول عند الإغلاق، وقف أدنى قاع ٥ جلسات ناقص ٠.٣×ATR، وهدف ٣×المخاطرة.",
  "in_sample_note": "كل الأرقام داخل العينة (١٨ شهرًا) وليست خارجها.",
  "gates": {
-  "ref": "https://usrishoaieb-eng.github.io/egx-reports/risk-gates.json",
   "min_risk_pct": 1.5,
   "min_avg_turnover_egp_20": 1000000,
   "rule_ar": "الترشيح محكوم بأرضيتين منشورتين في risk-gates.json: مخاطرة ≥ 1.5٪ من سعر الدخول، ومتوسط قيمة تداول ٢٠ جلسة ≥ 1,000,000 جنيه. أي سهم تحت أي أرضية بيظهر في rules بحكمه ومش بيدخل picks خالص."
@@ -4620,5 +4619,10 @@
    "gated_out_n": 0,
    "picks": []
   }
- ]
+ ],
+ "gates_ref": {
+  "ref": "https://usrishoaieb-eng.github.io/egx-reports/risk-gates.json",
+  "min_risk_pct": 1.5,
+  "min_avg_turnover_egp_20": 1000000
+ }
 }

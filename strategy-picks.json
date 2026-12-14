@@ -38,7 +38,156 @@
     "volume_ratio": 2.98,
     "entry_above_close_pct": -4.74,
     "rr": 3.0
-   }
+   },
+   "frames": [
+    "D",
+    "240"
+   ],
+   "frames_ar": "يومي + ٤ ساعات",
+   "frames_n": 2,
+   "per_frame": [
+    {
+     "frame": "D",
+     "frame_label": "يومي",
+     "frame_verdict_ar": "شغالة",
+     "frame_pf": 1.57,
+     "frame_n": 1028,
+     "frame_avg_pct": 1.383,
+     "rules_here": [
+      "exit_3r_10s",
+      "exit_3r_20s",
+      "explosive_breakout",
+      "pattern_inverse_hs",
+      "patterns_240",
+      "bollinger_upper_break",
+      "pattern_filter_main_list"
+     ],
+     "readings": [
+      {
+       "rule": "exit_3r_10s",
+       "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+       "entry": 2.53,
+       "stop": 2.1679,
+       "target": 3.6164,
+       "rr": 3.0
+      },
+      {
+       "rule": "exit_3r_20s",
+       "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+       "entry": 2.53,
+       "stop": 2.1679,
+       "target": 3.6164,
+       "rr": 3.0
+      },
+      {
+       "rule": "explosive_breakout",
+       "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+       "entry": 2.53,
+       "stop": 2.1679,
+       "target": 3.6164,
+       "rr": 3.0
+      },
+      {
+       "rule": "pattern_inverse_hs",
+       "signal_ar": "خط عنق 2.2809",
+       "entry": 2.2809,
+       "stop": 2.1679,
+       "target": 2.62,
+       "rr": 3.0
+      },
+      {
+       "rule": "patterns_240",
+       "signal_ar": "الرأس والكتفين المقلوب — خط عنق 2.2809",
+       "entry": 2.2809,
+       "stop": 2.1679,
+       "target": 2.62,
+       "rr": 3.0
+      },
+      {
+       "rule": "bollinger_upper_break",
+       "signal_ar": "فوق الباند العلوي 2.4504",
+       "entry": 2.53,
+       "stop": 2.1679,
+       "target": 3.6164,
+       "rr": 3.0
+      },
+      {
+       "rule": "pattern_filter_main_list",
+       "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+       "entry": 2.53,
+       "stop": 2.1679,
+       "target": 3.6164,
+       "rr": 3.0
+      }
+     ]
+    },
+    {
+     "frame": "240",
+     "frame_label": "٤ ساعات",
+     "frame_verdict_ar": "اتقاست وطلعت صفر",
+     "frame_pf": 1.0,
+     "frame_n": 525,
+     "frame_avg_pct": -0.009,
+     "rules_here": [
+      "exit_3r_10s",
+      "exit_3r_20s",
+      "explosive_breakout",
+      "patterns_240",
+      "bollinger_upper_break",
+      "pattern_filter_main_list"
+     ],
+     "readings": [
+      {
+       "rule": "exit_3r_10s",
+       "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+       "entry": 2.53,
+       "stop": 2.1777,
+       "target": 3.5868,
+       "rr": 3.0
+      },
+      {
+       "rule": "exit_3r_20s",
+       "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+       "entry": 2.53,
+       "stop": 2.1777,
+       "target": 3.5868,
+       "rr": 3.0
+      },
+      {
+       "rule": "explosive_breakout",
+       "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+       "entry": 2.53,
+       "stop": 2.1777,
+       "target": 3.5868,
+       "rr": 3.0
+      },
+      {
+       "rule": "patterns_240",
+       "signal_ar": "القاع الثلاثي — خط عنق 2.3400",
+       "entry": 2.34,
+       "stop": 2.1777,
+       "target": 2.8268,
+       "rr": 3.0
+      },
+      {
+       "rule": "bollinger_upper_break",
+       "signal_ar": "فوق الباند العلوي 2.4533",
+       "entry": 2.53,
+       "stop": 2.1777,
+       "target": 3.5868,
+       "rr": 3.0
+      },
+      {
+       "rule": "pattern_filter_main_list",
+       "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+       "entry": 2.53,
+       "stop": 2.1777,
+       "target": 3.5868,
+       "rr": 3.0
+      }
+     ]
+    }
+   ]
   },
   "SNFC": {
    "rules_n": 2,
@@ -71,7 +220,66 @@
     "volume_ratio": 1.03,
     "entry_above_close_pct": -2.6,
     "rr": 3.0
-   }
+   },
+   "frames": [
+    "D",
+    "W"
+   ],
+   "frames_ar": "يومي + أسبوعي",
+   "frames_n": 2,
+   "per_frame": [
+    {
+     "frame": "D",
+     "frame_label": "يومي",
+     "frame_verdict_ar": "شغالة",
+     "frame_pf": 1.57,
+     "frame_n": 1028,
+     "frame_avg_pct": 1.383,
+     "rules_here": [
+      "pattern_inverse_hs",
+      "patterns_240"
+     ],
+     "readings": [
+      {
+       "rule": "pattern_inverse_hs",
+       "signal_ar": "خط عنق 11.6150",
+       "entry": 11.615,
+       "stop": 11.5725,
+       "target": 11.7425,
+       "rr": 3.0
+      },
+      {
+       "rule": "patterns_240",
+       "signal_ar": "الرأس والكتفين المقلوب — خط عنق 11.6150",
+       "entry": 11.615,
+       "stop": 11.5725,
+       "target": 11.7425,
+       "rr": 3.0
+      }
+     ]
+    },
+    {
+     "frame": "W",
+     "frame_label": "أسبوعي",
+     "frame_verdict_ar": "شغالة",
+     "frame_pf": 3.65,
+     "frame_n": 106,
+     "frame_avg_pct": 10.003,
+     "rules_here": [
+      "patterns_240"
+     ],
+     "readings": [
+      {
+       "rule": "patterns_240",
+       "signal_ar": "الوتد الهابط (تصاعدي) — خط عنق 11.2050",
+       "entry": 11.205,
+       "stop": 10.7706,
+       "target": 12.5082,
+       "rr": 3.0
+      }
+     ]
+    }
+   ]
   },
   "SAUD": {
    "rules_n": 1,
@@ -103,7 +311,35 @@
     "volume_ratio": 12.52,
     "entry_above_close_pct": -1.25,
     "rr": 3.0
-   }
+   },
+   "frames": [
+    "240"
+   ],
+   "frames_ar": "٤ ساعات",
+   "frames_n": 1,
+   "per_frame": [
+    {
+     "frame": "240",
+     "frame_label": "٤ ساعات",
+     "frame_verdict_ar": "اتقاست وطلعت صفر",
+     "frame_pf": 1.0,
+     "frame_n": 525,
+     "frame_avg_pct": -0.009,
+     "rules_here": [
+      "patterns_240"
+     ],
+     "readings": [
+      {
+       "rule": "patterns_240",
+       "signal_ar": "القاع الثلاثي — خط عنق 23.0000",
+       "entry": 23.0,
+       "stop": 22.3342,
+       "target": 24.9975,
+       "rr": 3.0
+      }
+     ]
+    }
+   ]
   },
   "RREI": {
    "rules_n": 1,
@@ -135,7 +371,35 @@
     "volume_ratio": 4.28,
     "entry_above_close_pct": -2.93,
     "rr": 3.0
-   }
+   },
+   "frames": [
+    "60"
+   ],
+   "frames_ar": "ساعة",
+   "frames_n": 1,
+   "per_frame": [
+    {
+     "frame": "60",
+     "frame_label": "ساعة",
+     "frame_verdict_ar": "اتقاست وطلعت صفر",
+     "frame_pf": 0.6,
+     "frame_n": 659,
+     "frame_avg_pct": -1.535,
+     "rules_here": [
+      "patterns_60"
+     ],
+     "readings": [
+      {
+       "rule": "patterns_60",
+       "signal_ar": "الرأس والكتفين المقلوب — خط عنق 2.6500",
+       "entry": 2.65,
+       "stop": 2.6494,
+       "target": 2.6518,
+       "rr": 3.0
+      }
+     ]
+    }
+   ]
   },
   "ICID": {
    "rules_n": 1,
@@ -167,7 +431,35 @@
     "volume_ratio": 1.92,
     "entry_above_close_pct": -3.38,
     "rr": 3.0
-   }
+   },
+   "frames": [
+    "60"
+   ],
+   "frames_ar": "ساعة",
+   "frames_n": 1,
+   "per_frame": [
+    {
+     "frame": "60",
+     "frame_label": "ساعة",
+     "frame_verdict_ar": "اتقاست وطلعت صفر",
+     "frame_pf": 0.6,
+     "frame_n": 659,
+     "frame_avg_pct": -1.535,
+     "rules_here": [
+      "patterns_60"
+     ],
+     "readings": [
+      {
+       "rule": "patterns_60",
+       "signal_ar": "القاع الثلاثي — خط عنق 17.7200",
+       "entry": 17.72,
+       "stop": 17.3893,
+       "target": 18.712,
+       "rr": 3.0
+      }
+     ]
+    }
+   ]
   },
   "GIHD": {
    "rules_n": 1,
@@ -199,7 +491,57 @@
     "volume_ratio": 1.23,
     "entry_above_close_pct": -1.3,
     "rr": 3.0
-   }
+   },
+   "frames": [
+    "60",
+    "W"
+   ],
+   "frames_ar": "ساعة + أسبوعي",
+   "frames_n": 2,
+   "per_frame": [
+    {
+     "frame": "60",
+     "frame_label": "ساعة",
+     "frame_verdict_ar": "اتقاست وطلعت صفر",
+     "frame_pf": 0.6,
+     "frame_n": 659,
+     "frame_avg_pct": -1.535,
+     "rules_here": [
+      "patterns_60"
+     ],
+     "readings": [
+      {
+       "rule": "patterns_60",
+       "signal_ar": "القاع الثلاثي — خط عنق 49.4000",
+       "entry": 49.4,
+       "stop": 48.1365,
+       "target": 53.1904,
+       "rr": 3.0
+      }
+     ]
+    },
+    {
+     "frame": "W",
+     "frame_label": "أسبوعي",
+     "frame_verdict_ar": "شغالة",
+     "frame_pf": 3.65,
+     "frame_n": 106,
+     "frame_avg_pct": 10.003,
+     "rules_here": [
+      "patterns_60"
+     ],
+     "readings": [
+      {
+       "rule": "patterns_60",
+       "signal_ar": "الوتد الهابط (تصاعدي) — خط عنق 50.3900",
+       "entry": 50.39,
+       "stop": 42.638,
+       "target": 73.6459,
+       "rr": 3.0
+      }
+     ]
+    }
+   ]
   },
   "EBSC": {
    "rules_n": 1,
@@ -231,7 +573,35 @@
     "volume_ratio": 0.8,
     "entry_above_close_pct": -3.75,
     "rr": 3.0
-   }
+   },
+   "frames": [
+    "60"
+   ],
+   "frames_ar": "ساعة",
+   "frames_n": 1,
+   "per_frame": [
+    {
+     "frame": "60",
+     "frame_label": "ساعة",
+     "frame_verdict_ar": "اتقاست وطلعت صفر",
+     "frame_pf": 0.6,
+     "frame_n": 659,
+     "frame_avg_pct": -1.535,
+     "rules_here": [
+      "patterns_60"
+     ],
+     "readings": [
+      {
+       "rule": "patterns_60",
+       "signal_ar": "مطابقة القاعدة نفسها",
+       "entry": 1.54,
+       "stop": 1.51,
+       "target": 1.63,
+       "rr": 3.0
+      }
+     ]
+    }
+   ]
   },
   "FAITA": {
    "rules_n": 1,
@@ -263,7 +633,101 @@
     "volume_ratio": 4.25,
     "entry_above_close_pct": -0.18,
     "rr": 3.0
-   }
+   },
+   "frames": [
+    "D",
+    "240",
+    "60",
+    "W"
+   ],
+   "frames_ar": "يومي + ٤ ساعات + ساعة + أسبوعي",
+   "frames_n": 4,
+   "per_frame": [
+    {
+     "frame": "D",
+     "frame_label": "يومي",
+     "frame_verdict_ar": "شغالة",
+     "frame_pf": 1.57,
+     "frame_n": 1028,
+     "frame_avg_pct": 1.383,
+     "rules_here": [
+      "fib_levels"
+     ],
+     "readings": [
+      {
+       "rule": "fib_levels",
+       "signal_ar": "عند مستوى 23.6%",
+       "entry": 1.0182,
+       "stop": 0.9966,
+       "target": 1.0831,
+       "rr": 3.0
+      }
+     ]
+    },
+    {
+     "frame": "240",
+     "frame_label": "٤ ساعات",
+     "frame_verdict_ar": "اتقاست وطلعت صفر",
+     "frame_pf": 1.0,
+     "frame_n": 525,
+     "frame_avg_pct": -0.009,
+     "rules_here": [
+      "fib_levels"
+     ],
+     "readings": [
+      {
+       "rule": "fib_levels",
+       "signal_ar": "عند مستوى 23.6%",
+       "entry": 1.0182,
+       "stop": 1.0074,
+       "target": 1.0506,
+       "rr": 3.0
+      }
+     ]
+    },
+    {
+     "frame": "60",
+     "frame_label": "ساعة",
+     "frame_verdict_ar": "اتقاست وطلعت صفر",
+     "frame_pf": 0.6,
+     "frame_n": 659,
+     "frame_avg_pct": -1.535,
+     "rules_here": [
+      "fib_levels"
+     ],
+     "readings": [
+      {
+       "rule": "fib_levels",
+       "signal_ar": "عند مستوى 23.6%",
+       "entry": 1.0229,
+       "stop": 1.0184,
+       "target": 1.0366,
+       "rr": 3.0
+      }
+     ]
+    },
+    {
+     "frame": "W",
+     "frame_label": "أسبوعي",
+     "frame_verdict_ar": "شغالة",
+     "frame_pf": 3.65,
+     "frame_n": 106,
+     "frame_avg_pct": 10.003,
+     "rules_here": [
+      "fib_levels"
+     ],
+     "readings": [
+      {
+       "rule": "fib_levels",
+       "signal_ar": "عند مستوى 23.6%",
+       "entry": 1.0188,
+       "stop": 0.9773,
+       "target": 1.1432,
+       "rr": 3.0
+      }
+     ]
+    }
+   ]
   },
   "FAIT": {
    "rules_n": 1,
@@ -295,7 +759,79 @@
     "volume_ratio": 2.0,
     "entry_above_close_pct": 0.21,
     "rr": 3.0
-   }
+   },
+   "frames": [
+    "D",
+    "240",
+    "60"
+   ],
+   "frames_ar": "يومي + ٤ ساعات + ساعة",
+   "frames_n": 3,
+   "per_frame": [
+    {
+     "frame": "D",
+     "frame_label": "يومي",
+     "frame_verdict_ar": "شغالة",
+     "frame_pf": 1.57,
+     "frame_n": 1028,
+     "frame_avg_pct": 1.383,
+     "rules_here": [
+      "fib_levels"
+     ],
+     "readings": [
+      {
+       "rule": "fib_levels",
+       "signal_ar": "عند مستوى 23.6%",
+       "entry": 47.9918,
+       "stop": 44.6024,
+       "target": 58.16,
+       "rr": 3.0
+      }
+     ]
+    },
+    {
+     "frame": "240",
+     "frame_label": "٤ ساعات",
+     "frame_verdict_ar": "اتقاست وطلعت صفر",
+     "frame_pf": 1.0,
+     "frame_n": 525,
+     "frame_avg_pct": -0.009,
+     "rules_here": [
+      "fib_levels"
+     ],
+     "readings": [
+      {
+       "rule": "fib_levels",
+       "signal_ar": "عند مستوى 38.2%",
+       "entry": 47.5302,
+       "stop": 44.7474,
+       "target": 55.8787,
+       "rr": 3.0
+      }
+     ]
+    },
+    {
+     "frame": "60",
+     "frame_label": "ساعة",
+     "frame_verdict_ar": "اتقاست وطلعت صفر",
+     "frame_pf": 0.6,
+     "frame_n": 659,
+     "frame_avg_pct": -1.535,
+     "rules_here": [
+      "fib_levels"
+     ],
+     "readings": [
+      {
+       "rule": "fib_levels",
+       "signal_ar": "عند مستوى 50.0%",
+       "entry": 47.99,
+       "stop": 44.8043,
+       "target": 57.5471,
+       "rr": 3.0
+      }
+     ]
+    }
+   ]
   },
   "CCRS": {
    "rules_n": 1,
@@ -327,7 +863,79 @@
     "volume_ratio": 1.89,
     "entry_above_close_pct": 0.44,
     "rr": 3.0
-   }
+   },
+   "frames": [
+    "D",
+    "240",
+    "W"
+   ],
+   "frames_ar": "يومي + ٤ ساعات + أسبوعي",
+   "frames_n": 3,
+   "per_frame": [
+    {
+     "frame": "D",
+     "frame_label": "يومي",
+     "frame_verdict_ar": "شغالة",
+     "frame_pf": 1.57,
+     "frame_n": 1028,
+     "frame_avg_pct": 1.383,
+     "rules_here": [
+      "fib_levels"
+     ],
+     "readings": [
+      {
+       "rule": "fib_levels",
+       "signal_ar": "عند مستوى 23.6%",
+       "entry": 2.4307,
+       "stop": 2.1348,
+       "target": 3.3185,
+       "rr": 3.0
+      }
+     ]
+    },
+    {
+     "frame": "240",
+     "frame_label": "٤ ساعات",
+     "frame_verdict_ar": "اتقاست وطلعت صفر",
+     "frame_pf": 1.0,
+     "frame_n": 525,
+     "frame_avg_pct": -0.009,
+     "rules_here": [
+      "fib_levels"
+     ],
+     "readings": [
+      {
+       "rule": "fib_levels",
+       "signal_ar": "عند مستوى 23.6%",
+       "entry": 2.3693,
+       "stop": 2.2313,
+       "target": 2.7831,
+       "rr": 3.0
+      }
+     ]
+    },
+    {
+     "frame": "W",
+     "frame_label": "أسبوعي",
+     "frame_verdict_ar": "شغالة",
+     "frame_pf": 3.65,
+     "frame_n": 106,
+     "frame_avg_pct": 10.003,
+     "rules_here": [
+      "fib_levels"
+     ],
+     "readings": [
+      {
+       "rule": "fib_levels",
+       "signal_ar": "عند مستوى 38.2%",
+       "entry": 2.4051,
+       "stop": 1.7533,
+       "target": 4.3604,
+       "rr": 3.0
+      }
+     ]
+    }
+   ]
   },
   "CSAG": {
    "rules_n": 1,
@@ -359,7 +967,79 @@
     "volume_ratio": 0.92,
     "entry_above_close_pct": 0.94,
     "rr": 3.0
-   }
+   },
+   "frames": [
+    "D",
+    "240",
+    "W"
+   ],
+   "frames_ar": "يومي + ٤ ساعات + أسبوعي",
+   "frames_n": 3,
+   "per_frame": [
+    {
+     "frame": "D",
+     "frame_label": "يومي",
+     "frame_verdict_ar": "شغالة",
+     "frame_pf": 1.57,
+     "frame_n": 1028,
+     "frame_avg_pct": 1.383,
+     "rules_here": [
+      "fib_levels"
+     ],
+     "readings": [
+      {
+       "rule": "fib_levels",
+       "signal_ar": "عند مستوى 23.6%",
+       "entry": 35.3185,
+       "stop": 34.0048,
+       "target": 39.2595,
+       "rr": 3.0
+      }
+     ]
+    },
+    {
+     "frame": "240",
+     "frame_label": "٤ ساعات",
+     "frame_verdict_ar": "اتقاست وطلعت صفر",
+     "frame_pf": 1.0,
+     "frame_n": 525,
+     "frame_avg_pct": -0.009,
+     "rules_here": [
+      "fib_levels"
+     ],
+     "readings": [
+      {
+       "rule": "fib_levels",
+       "signal_ar": "عند مستوى 61.8%",
+       "entry": 34.9414,
+       "stop": 34.7123,
+       "target": 35.6287,
+       "rr": 3.0
+      }
+     ]
+    },
+    {
+     "frame": "W",
+     "frame_label": "أسبوعي",
+     "frame_verdict_ar": "شغالة",
+     "frame_pf": 3.65,
+     "frame_n": 106,
+     "frame_avg_pct": 10.003,
+     "rules_here": [
+      "fib_levels"
+     ],
+     "readings": [
+      {
+       "rule": "fib_levels",
+       "signal_ar": "عند مستوى 38.2%",
+       "entry": 37.2875,
+       "stop": 31.0228,
+       "target": 56.0816,
+       "rr": 3.0
+      }
+     ]
+    }
+   ]
   },
   "ICFC": {
    "rules_n": 1,
@@ -391,7 +1071,79 @@
     "volume_ratio": 0.83,
     "entry_above_close_pct": 0.55,
     "rr": 3.0
-   }
+   },
+   "frames": [
+    "D",
+    "240",
+    "60"
+   ],
+   "frames_ar": "يومي + ٤ ساعات + ساعة",
+   "frames_n": 3,
+   "per_frame": [
+    {
+     "frame": "D",
+     "frame_label": "يومي",
+     "frame_verdict_ar": "شغالة",
+     "frame_pf": 1.57,
+     "frame_n": 1028,
+     "frame_avg_pct": 1.383,
+     "rules_here": [
+      "fib_levels"
+     ],
+     "readings": [
+      {
+       "rule": "fib_levels",
+       "signal_ar": "عند مستوى 23.6%",
+       "entry": 27.932,
+       "stop": 26.8132,
+       "target": 31.2883,
+       "rr": 3.0
+      }
+     ]
+    },
+    {
+     "frame": "240",
+     "frame_label": "٤ ساعات",
+     "frame_verdict_ar": "اتقاست وطلعت صفر",
+     "frame_pf": 1.0,
+     "frame_n": 525,
+     "frame_avg_pct": -0.009,
+     "rules_here": [
+      "fib_levels"
+     ],
+     "readings": [
+      {
+       "rule": "fib_levels",
+       "signal_ar": "عند مستوى 38.2%",
+       "entry": 27.8447,
+       "stop": 26.9918,
+       "target": 30.4034,
+       "rr": 3.0
+      }
+     ]
+    },
+    {
+     "frame": "60",
+     "frame_label": "ساعة",
+     "frame_verdict_ar": "اتقاست وطلعت صفر",
+     "frame_pf": 0.6,
+     "frame_n": 659,
+     "frame_avg_pct": -1.535,
+     "rules_here": [
+      "fib_levels"
+     ],
+     "readings": [
+      {
+       "rule": "fib_levels",
+       "signal_ar": "عند مستوى 50.0%",
+       "entry": 27.55,
+       "stop": 27.0943,
+       "target": 28.9171,
+       "rr": 3.0
+      }
+     ]
+    }
+   ]
   },
   "TRTO": {
    "rules_n": 1,
@@ -423,7 +1175,35 @@
     "volume_ratio": 0.0,
     "entry_above_close_pct": 0.0,
     "rr": 2.96
-   }
+   },
+   "frames": [
+    "D"
+   ],
+   "frames_ar": "يومي",
+   "frames_n": 1,
+   "per_frame": [
+    {
+     "frame": "D",
+     "frame_label": "يومي",
+     "frame_verdict_ar": "شغالة",
+     "frame_pf": 1.57,
+     "frame_n": 1028,
+     "frame_avg_pct": 1.383,
+     "rules_here": [
+      "bollinger_upper_break"
+     ],
+     "readings": [
+      {
+       "rule": "bollinger_upper_break",
+       "signal_ar": "فوق الباند العلوي 0.0600",
+       "entry": 0.06,
+       "stop": 0.0575,
+       "target": 0.0674,
+       "rr": 3.0
+      }
+     ]
+    }
+   ]
   },
   "CPCI": {
    "rules_n": 1,
@@ -455,7 +1235,57 @@
     "volume_ratio": 2.56,
     "entry_above_close_pct": 0.0,
     "rr": 3.0
-   }
+   },
+   "frames": [
+    "D",
+    "240"
+   ],
+   "frames_ar": "يومي + ٤ ساعات",
+   "frames_n": 2,
+   "per_frame": [
+    {
+     "frame": "D",
+     "frame_label": "يومي",
+     "frame_verdict_ar": "شغالة",
+     "frame_pf": 1.57,
+     "frame_n": 1028,
+     "frame_avg_pct": 1.383,
+     "rules_here": [
+      "triple_rsi"
+     ],
+     "readings": [
+      {
+       "rule": "triple_rsi",
+       "signal_ar": "RSI 13.3",
+       "entry": 473.56,
+       "stop": 456.718,
+       "target": 524.086,
+       "rr": 3.0
+      }
+     ]
+    },
+    {
+     "frame": "240",
+     "frame_label": "٤ ساعات",
+     "frame_verdict_ar": "اتقاست وطلعت صفر",
+     "frame_pf": 1.0,
+     "frame_n": 525,
+     "frame_avg_pct": -0.009,
+     "rules_here": [
+      "triple_rsi"
+     ],
+     "readings": [
+      {
+       "rule": "triple_rsi",
+       "signal_ar": "RSI 7.2",
+       "entry": 479.0,
+       "stop": 457.7419,
+       "target": 542.7744,
+       "rr": 3.0
+      }
+     ]
+    }
+   ]
   },
   "ELWA": {
    "rules_n": 1,
@@ -487,7 +1317,57 @@
     "volume_ratio": 1.84,
     "entry_above_close_pct": 0.0,
     "rr": 3.0
-   }
+   },
+   "frames": [
+    "D",
+    "W"
+   ],
+   "frames_ar": "يومي + أسبوعي",
+   "frames_n": 2,
+   "per_frame": [
+    {
+     "frame": "D",
+     "frame_label": "يومي",
+     "frame_verdict_ar": "شغالة",
+     "frame_pf": 1.57,
+     "frame_n": 1028,
+     "frame_avg_pct": 1.383,
+     "rules_here": [
+      "triple_rsi"
+     ],
+     "readings": [
+      {
+       "rule": "triple_rsi",
+       "signal_ar": "RSI 18.0",
+       "entry": 0.93,
+       "stop": 0.9146,
+       "target": 0.9762,
+       "rr": 3.0
+      }
+     ]
+    },
+    {
+     "frame": "W",
+     "frame_label": "أسبوعي",
+     "frame_verdict_ar": "شغالة",
+     "frame_pf": 3.65,
+     "frame_n": 106,
+     "frame_avg_pct": 10.003,
+     "rules_here": [
+      "triple_rsi"
+     ],
+     "readings": [
+      {
+       "rule": "triple_rsi",
+       "signal_ar": "RSI 21.3",
+       "entry": 1.02,
+       "stop": 0.976,
+       "target": 1.1519,
+       "rr": 3.0
+      }
+     ]
+    }
+   ]
   },
   "EXPA": {
    "rules_n": 1,
@@ -519,7 +1399,57 @@
     "volume_ratio": 0.46,
     "entry_above_close_pct": 0.0,
     "rr": 3.0
-   }
+   },
+   "frames": [
+    "D",
+    "240"
+   ],
+   "frames_ar": "يومي + ٤ ساعات",
+   "frames_n": 2,
+   "per_frame": [
+    {
+     "frame": "D",
+     "frame_label": "يومي",
+     "frame_verdict_ar": "شغالة",
+     "frame_pf": 1.57,
+     "frame_n": 1028,
+     "frame_avg_pct": 1.383,
+     "rules_here": [
+      "triple_rsi"
+     ],
+     "readings": [
+      {
+       "rule": "triple_rsi",
+       "signal_ar": "RSI 23.4",
+       "entry": 12.8,
+       "stop": 12.5838,
+       "target": 13.4487,
+       "rr": 3.0
+      }
+     ]
+    },
+    {
+     "frame": "240",
+     "frame_label": "٤ ساعات",
+     "frame_verdict_ar": "اتقاست وطلعت صفر",
+     "frame_pf": 1.0,
+     "frame_n": 525,
+     "frame_avg_pct": -0.009,
+     "rules_here": [
+      "triple_rsi"
+     ],
+     "readings": [
+      {
+       "rule": "triple_rsi",
+       "signal_ar": "RSI 17.2",
+       "entry": 12.81,
+       "stop": 12.6348,
+       "target": 13.3356,
+       "rr": 3.0
+      }
+     ]
+    }
+   ]
   },
   "ADCI": {
    "rules_n": 1,
@@ -551,7 +1481,35 @@
     "volume_ratio": 0.51,
     "entry_above_close_pct": 0.0,
     "rr": 3.0
-   }
+   },
+   "frames": [
+    "D"
+   ],
+   "frames_ar": "يومي",
+   "frames_n": 1,
+   "per_frame": [
+    {
+     "frame": "D",
+     "frame_label": "يومي",
+     "frame_verdict_ar": "شغالة",
+     "frame_pf": 1.57,
+     "frame_n": 1028,
+     "frame_avg_pct": 1.383,
+     "rules_here": [
+      "triple_rsi"
+     ],
+     "readings": [
+      {
+       "rule": "triple_rsi",
+       "signal_ar": "RSI 24.3",
+       "entry": 215.0,
+       "stop": 208.1034,
+       "target": 235.6898,
+       "rr": 3.0
+      }
+     ]
+    }
+   ]
   },
   "CLHO": {
    "rules_n": 1,
@@ -583,7 +1541,57 @@
     "volume_ratio": 1.02,
     "entry_above_close_pct": 0.0,
     "rr": 3.0
-   }
+   },
+   "frames": [
+    "D",
+    "240"
+   ],
+   "frames_ar": "يومي + ٤ ساعات",
+   "frames_n": 2,
+   "per_frame": [
+    {
+     "frame": "D",
+     "frame_label": "يومي",
+     "frame_verdict_ar": "شغالة",
+     "frame_pf": 1.57,
+     "frame_n": 1028,
+     "frame_avg_pct": 1.383,
+     "rules_here": [
+      "triple_rsi"
+     ],
+     "readings": [
+      {
+       "rule": "triple_rsi",
+       "signal_ar": "RSI 25.0",
+       "entry": 12.21,
+       "stop": 11.9549,
+       "target": 12.9752,
+       "rr": 3.0
+      }
+     ]
+    },
+    {
+     "frame": "240",
+     "frame_label": "٤ ساعات",
+     "frame_verdict_ar": "اتقاست وطلعت صفر",
+     "frame_pf": 1.0,
+     "frame_n": 525,
+     "frame_avg_pct": -0.009,
+     "rules_here": [
+      "triple_rsi"
+     ],
+     "readings": [
+      {
+       "rule": "triple_rsi",
+       "signal_ar": "RSI 16.7",
+       "entry": 12.25,
+       "stop": 12.1141,
+       "target": 12.6578,
+       "rr": 3.0
+      }
+     ]
+    }
+   ]
   },
   "ETEL": {
    "rules_n": 1,
@@ -615,7 +1623,35 @@
     "volume_ratio": 0.71,
     "entry_above_close_pct": 0.0,
     "rr": 1.21
-   }
+   },
+   "frames": [
+    "D"
+   ],
+   "frames_ar": "يومي",
+   "frames_n": 1,
+   "per_frame": [
+    {
+     "frame": "D",
+     "frame_label": "يومي",
+     "frame_verdict_ar": "شغالة",
+     "frame_pf": 1.57,
+     "frame_n": 1028,
+     "frame_avg_pct": 1.383,
+     "rules_here": [
+      "quwwa_shallow_pullback"
+     ],
+     "readings": [
+      {
+       "rule": "quwwa_shallow_pullback",
+       "signal_ar": "تصحيح 7.5% وفوق متوسط ٢٠٠",
+       "entry": 136.0,
+       "stop": 129.6533,
+       "target": 155.0401,
+       "rr": 3.0
+      }
+     ]
+    }
+   ]
   }
  },
  "recommendations": {
@@ -709,7 +1745,7 @@
    }
   }
  },
- "updated_at": "2026-12-14T20:13:09+02:00",
+ "updated_at": "2026-12-14T20:16:34+02:00",
  "session": "2026-12-14",
  "for_session": "2026-12-15",
  "universe_note": "الأسهم من كون الجلسة نفسه (195 سهمًا بشموع كافية). كل صف يحمل نفس المستويات المستخدمة في بقية الملفات: دخول عند الإغلاق، وقف أدنى قاع ٥ جلسات ناقص ٠.٣×ATR، وهدف ٣×المخاطرة، إلا حيث للقاعدة مستوياتها الخاصة.",
@@ -742,7 +1778,155 @@
      "rr": 3.0,
      "why_ar": "صف مؤكد في القائمة الحالية — القاعدة تُطبَّق عليه.",
      "matched_at": "2026-12-14",
-     "entry_note_ar": "الدخول 2.4100 أقل من الإغلاق 2.5300 بـ4.7% — تنفيذ فقط لو رجع السعر للمستوى."
+     "entry_note_ar": "الدخول 2.4100 أقل من الإغلاق 2.5300 بـ4.7% — تنفيذ فقط لو رجع السعر للمستوى.",
+     "frames": [
+      "D",
+      "240"
+     ],
+     "frames_ar": "يومي + ٤ ساعات",
+     "per_frame": [
+      {
+       "frame": "D",
+       "frame_label": "يومي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 1.57,
+       "frame_n": 1028,
+       "frame_avg_pct": 1.383,
+       "rules_here": [
+        "exit_3r_10s",
+        "exit_3r_20s",
+        "explosive_breakout",
+        "pattern_inverse_hs",
+        "patterns_240",
+        "bollinger_upper_break",
+        "pattern_filter_main_list"
+       ],
+       "readings": [
+        {
+         "rule": "exit_3r_10s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "exit_3r_20s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "explosive_breakout",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "pattern_inverse_hs",
+         "signal_ar": "خط عنق 2.2809",
+         "entry": 2.2809,
+         "stop": 2.1679,
+         "target": 2.62,
+         "rr": 3.0
+        },
+        {
+         "rule": "patterns_240",
+         "signal_ar": "الرأس والكتفين المقلوب — خط عنق 2.2809",
+         "entry": 2.2809,
+         "stop": 2.1679,
+         "target": 2.62,
+         "rr": 3.0
+        },
+        {
+         "rule": "bollinger_upper_break",
+         "signal_ar": "فوق الباند العلوي 2.4504",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "pattern_filter_main_list",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "240",
+       "frame_label": "٤ ساعات",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 1.0,
+       "frame_n": 525,
+       "frame_avg_pct": -0.009,
+       "rules_here": [
+        "exit_3r_10s",
+        "exit_3r_20s",
+        "explosive_breakout",
+        "patterns_240",
+        "bollinger_upper_break",
+        "pattern_filter_main_list"
+       ],
+       "readings": [
+        {
+         "rule": "exit_3r_10s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "exit_3r_20s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "explosive_breakout",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "patterns_240",
+         "signal_ar": "القاع الثلاثي — خط عنق 2.3400",
+         "entry": 2.34,
+         "stop": 2.1777,
+         "target": 2.8268,
+         "rr": 3.0
+        },
+        {
+         "rule": "bollinger_upper_break",
+         "signal_ar": "فوق الباند العلوي 2.4533",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "pattern_filter_main_list",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     }
    ],
    "warning_ar": null,
@@ -775,7 +1959,155 @@
      "rr": 3.0,
      "why_ar": "صف مؤكد في القائمة الحالية — القاعدة تُطبَّق عليه.",
      "matched_at": "2026-12-14",
-     "entry_note_ar": "الدخول 2.4100 أقل من الإغلاق 2.5300 بـ4.7% — تنفيذ فقط لو رجع السعر للمستوى."
+     "entry_note_ar": "الدخول 2.4100 أقل من الإغلاق 2.5300 بـ4.7% — تنفيذ فقط لو رجع السعر للمستوى.",
+     "frames": [
+      "D",
+      "240"
+     ],
+     "frames_ar": "يومي + ٤ ساعات",
+     "per_frame": [
+      {
+       "frame": "D",
+       "frame_label": "يومي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 1.57,
+       "frame_n": 1028,
+       "frame_avg_pct": 1.383,
+       "rules_here": [
+        "exit_3r_10s",
+        "exit_3r_20s",
+        "explosive_breakout",
+        "pattern_inverse_hs",
+        "patterns_240",
+        "bollinger_upper_break",
+        "pattern_filter_main_list"
+       ],
+       "readings": [
+        {
+         "rule": "exit_3r_10s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "exit_3r_20s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "explosive_breakout",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "pattern_inverse_hs",
+         "signal_ar": "خط عنق 2.2809",
+         "entry": 2.2809,
+         "stop": 2.1679,
+         "target": 2.62,
+         "rr": 3.0
+        },
+        {
+         "rule": "patterns_240",
+         "signal_ar": "الرأس والكتفين المقلوب — خط عنق 2.2809",
+         "entry": 2.2809,
+         "stop": 2.1679,
+         "target": 2.62,
+         "rr": 3.0
+        },
+        {
+         "rule": "bollinger_upper_break",
+         "signal_ar": "فوق الباند العلوي 2.4504",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "pattern_filter_main_list",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "240",
+       "frame_label": "٤ ساعات",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 1.0,
+       "frame_n": 525,
+       "frame_avg_pct": -0.009,
+       "rules_here": [
+        "exit_3r_10s",
+        "exit_3r_20s",
+        "explosive_breakout",
+        "patterns_240",
+        "bollinger_upper_break",
+        "pattern_filter_main_list"
+       ],
+       "readings": [
+        {
+         "rule": "exit_3r_10s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "exit_3r_20s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "explosive_breakout",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "patterns_240",
+         "signal_ar": "القاع الثلاثي — خط عنق 2.3400",
+         "entry": 2.34,
+         "stop": 2.1777,
+         "target": 2.8268,
+         "rr": 3.0
+        },
+        {
+         "rule": "bollinger_upper_break",
+         "signal_ar": "فوق الباند العلوي 2.4533",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "pattern_filter_main_list",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     }
    ],
    "warning_ar": null,
@@ -843,7 +2175,155 @@
      "rr": 3.0,
      "why_ar": "عند أعلى ٢٠ جلسة بحجم 3.0× متوسطه، وقوة نسبية +6.8% في شهر.",
      "matched_at": "2026-12-14",
-     "rs_1m_pct": 6.75
+     "rs_1m_pct": 6.75,
+     "frames": [
+      "D",
+      "240"
+     ],
+     "frames_ar": "يومي + ٤ ساعات",
+     "per_frame": [
+      {
+       "frame": "D",
+       "frame_label": "يومي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 1.57,
+       "frame_n": 1028,
+       "frame_avg_pct": 1.383,
+       "rules_here": [
+        "exit_3r_10s",
+        "exit_3r_20s",
+        "explosive_breakout",
+        "pattern_inverse_hs",
+        "patterns_240",
+        "bollinger_upper_break",
+        "pattern_filter_main_list"
+       ],
+       "readings": [
+        {
+         "rule": "exit_3r_10s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "exit_3r_20s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "explosive_breakout",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "pattern_inverse_hs",
+         "signal_ar": "خط عنق 2.2809",
+         "entry": 2.2809,
+         "stop": 2.1679,
+         "target": 2.62,
+         "rr": 3.0
+        },
+        {
+         "rule": "patterns_240",
+         "signal_ar": "الرأس والكتفين المقلوب — خط عنق 2.2809",
+         "entry": 2.2809,
+         "stop": 2.1679,
+         "target": 2.62,
+         "rr": 3.0
+        },
+        {
+         "rule": "bollinger_upper_break",
+         "signal_ar": "فوق الباند العلوي 2.4504",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "pattern_filter_main_list",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "240",
+       "frame_label": "٤ ساعات",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 1.0,
+       "frame_n": 525,
+       "frame_avg_pct": -0.009,
+       "rules_here": [
+        "exit_3r_10s",
+        "exit_3r_20s",
+        "explosive_breakout",
+        "patterns_240",
+        "bollinger_upper_break",
+        "pattern_filter_main_list"
+       ],
+       "readings": [
+        {
+         "rule": "exit_3r_10s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "exit_3r_20s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "explosive_breakout",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "patterns_240",
+         "signal_ar": "القاع الثلاثي — خط عنق 2.3400",
+         "entry": 2.34,
+         "stop": 2.1777,
+         "target": 2.8268,
+         "rr": 3.0
+        },
+        {
+         "rule": "bollinger_upper_break",
+         "signal_ar": "فوق الباند العلوي 2.4533",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "pattern_filter_main_list",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     }
    ],
    "warning_ar": null,
@@ -913,7 +2393,155 @@
      "rr": 3.0,
      "why_ar": "نموذج الرأس والكتفين المقلوب مؤكد على اليومي: خط العنق 2.28، الإبطال 2.23، وقياس النموذج 2.44. الدخول عند خط العنق وهدف١ ٣×المخاطرة.",
      "matched_at": "2026-12-14",
-     "entry_note_ar": "الدخول 2.2800 أقل من الإغلاق 2.5300 بـ9.9% — تنفيذ فقط لو رجع السعر للمستوى."
+     "entry_note_ar": "الدخول 2.2800 أقل من الإغلاق 2.5300 بـ9.9% — تنفيذ فقط لو رجع السعر للمستوى.",
+     "frames": [
+      "D",
+      "240"
+     ],
+     "frames_ar": "يومي + ٤ ساعات",
+     "per_frame": [
+      {
+       "frame": "D",
+       "frame_label": "يومي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 1.57,
+       "frame_n": 1028,
+       "frame_avg_pct": 1.383,
+       "rules_here": [
+        "exit_3r_10s",
+        "exit_3r_20s",
+        "explosive_breakout",
+        "pattern_inverse_hs",
+        "patterns_240",
+        "bollinger_upper_break",
+        "pattern_filter_main_list"
+       ],
+       "readings": [
+        {
+         "rule": "exit_3r_10s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "exit_3r_20s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "explosive_breakout",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "pattern_inverse_hs",
+         "signal_ar": "خط عنق 2.2809",
+         "entry": 2.2809,
+         "stop": 2.1679,
+         "target": 2.62,
+         "rr": 3.0
+        },
+        {
+         "rule": "patterns_240",
+         "signal_ar": "الرأس والكتفين المقلوب — خط عنق 2.2809",
+         "entry": 2.2809,
+         "stop": 2.1679,
+         "target": 2.62,
+         "rr": 3.0
+        },
+        {
+         "rule": "bollinger_upper_break",
+         "signal_ar": "فوق الباند العلوي 2.4504",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "pattern_filter_main_list",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "240",
+       "frame_label": "٤ ساعات",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 1.0,
+       "frame_n": 525,
+       "frame_avg_pct": -0.009,
+       "rules_here": [
+        "exit_3r_10s",
+        "exit_3r_20s",
+        "explosive_breakout",
+        "patterns_240",
+        "bollinger_upper_break",
+        "pattern_filter_main_list"
+       ],
+       "readings": [
+        {
+         "rule": "exit_3r_10s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "exit_3r_20s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "explosive_breakout",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "patterns_240",
+         "signal_ar": "القاع الثلاثي — خط عنق 2.3400",
+         "entry": 2.34,
+         "stop": 2.1777,
+         "target": 2.8268,
+         "rr": 3.0
+        },
+        {
+         "rule": "bollinger_upper_break",
+         "signal_ar": "فوق الباند العلوي 2.4533",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "pattern_filter_main_list",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     },
     {
      "symbol": "SNFC",
@@ -928,7 +2556,65 @@
      "rr": 3.0,
      "why_ar": "نموذج الرأس والكتفين المقلوب مؤكد على اليومي: خط العنق 11.62، الإبطال 11.0، وقياس النموذج 13.15. الدخول عند خط العنق وهدف١ ٣×المخاطرة.",
      "matched_at": "2026-12-14",
-     "entry_note_ar": "الدخول 11.6200 أقل من الإغلاق 11.9300 بـ2.6% — تنفيذ فقط لو رجع السعر للمستوى."
+     "entry_note_ar": "الدخول 11.6200 أقل من الإغلاق 11.9300 بـ2.6% — تنفيذ فقط لو رجع السعر للمستوى.",
+     "frames": [
+      "D",
+      "W"
+     ],
+     "frames_ar": "يومي + أسبوعي",
+     "per_frame": [
+      {
+       "frame": "D",
+       "frame_label": "يومي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 1.57,
+       "frame_n": 1028,
+       "frame_avg_pct": 1.383,
+       "rules_here": [
+        "pattern_inverse_hs",
+        "patterns_240"
+       ],
+       "readings": [
+        {
+         "rule": "pattern_inverse_hs",
+         "signal_ar": "خط عنق 11.6150",
+         "entry": 11.615,
+         "stop": 11.5725,
+         "target": 11.7425,
+         "rr": 3.0
+        },
+        {
+         "rule": "patterns_240",
+         "signal_ar": "الرأس والكتفين المقلوب — خط عنق 11.6150",
+         "entry": 11.615,
+         "stop": 11.5725,
+         "target": 11.7425,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "W",
+       "frame_label": "أسبوعي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 3.65,
+       "frame_n": 106,
+       "frame_avg_pct": 10.003,
+       "rules_here": [
+        "patterns_240"
+       ],
+       "readings": [
+        {
+         "rule": "patterns_240",
+         "signal_ar": "الوتد الهابط (تصاعدي) — خط عنق 11.2050",
+         "entry": 11.205,
+         "stop": 10.7706,
+         "target": 12.5082,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     }
    ],
    "warning_ar": null,
@@ -999,7 +2685,34 @@
      "rr": 3.0,
      "why_ar": "مطابقة القاع الثلاثي على فريم ٤ ساعات — الفريم بلا ميزة مقاسة.",
      "matched_at": "2026-12-14",
-     "entry_note_ar": "الدخول 23.0000 أقل من الإغلاق 23.2900 بـ1.2% — تنفيذ فقط لو رجع السعر للمستوى."
+     "entry_note_ar": "الدخول 23.0000 أقل من الإغلاق 23.2900 بـ1.2% — تنفيذ فقط لو رجع السعر للمستوى.",
+     "frames": [
+      "240"
+     ],
+     "frames_ar": "٤ ساعات",
+     "per_frame": [
+      {
+       "frame": "240",
+       "frame_label": "٤ ساعات",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 1.0,
+       "frame_n": 525,
+       "frame_avg_pct": -0.009,
+       "rules_here": [
+        "patterns_240"
+       ],
+       "readings": [
+        {
+         "rule": "patterns_240",
+         "signal_ar": "القاع الثلاثي — خط عنق 23.0000",
+         "entry": 23.0,
+         "stop": 22.3342,
+         "target": 24.9975,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     },
     {
      "symbol": "AMPI",
@@ -1015,7 +2728,155 @@
      "rr": 3.0,
      "why_ar": "مطابقة القاع الثلاثي على فريم ٤ ساعات — الفريم بلا ميزة مقاسة.",
      "matched_at": "2026-12-14",
-     "entry_note_ar": "الدخول 2.3400 أقل من الإغلاق 2.5300 بـ7.5% — تنفيذ فقط لو رجع السعر للمستوى."
+     "entry_note_ar": "الدخول 2.3400 أقل من الإغلاق 2.5300 بـ7.5% — تنفيذ فقط لو رجع السعر للمستوى.",
+     "frames": [
+      "D",
+      "240"
+     ],
+     "frames_ar": "يومي + ٤ ساعات",
+     "per_frame": [
+      {
+       "frame": "D",
+       "frame_label": "يومي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 1.57,
+       "frame_n": 1028,
+       "frame_avg_pct": 1.383,
+       "rules_here": [
+        "exit_3r_10s",
+        "exit_3r_20s",
+        "explosive_breakout",
+        "pattern_inverse_hs",
+        "patterns_240",
+        "bollinger_upper_break",
+        "pattern_filter_main_list"
+       ],
+       "readings": [
+        {
+         "rule": "exit_3r_10s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "exit_3r_20s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "explosive_breakout",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "pattern_inverse_hs",
+         "signal_ar": "خط عنق 2.2809",
+         "entry": 2.2809,
+         "stop": 2.1679,
+         "target": 2.62,
+         "rr": 3.0
+        },
+        {
+         "rule": "patterns_240",
+         "signal_ar": "الرأس والكتفين المقلوب — خط عنق 2.2809",
+         "entry": 2.2809,
+         "stop": 2.1679,
+         "target": 2.62,
+         "rr": 3.0
+        },
+        {
+         "rule": "bollinger_upper_break",
+         "signal_ar": "فوق الباند العلوي 2.4504",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "pattern_filter_main_list",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "240",
+       "frame_label": "٤ ساعات",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 1.0,
+       "frame_n": 525,
+       "frame_avg_pct": -0.009,
+       "rules_here": [
+        "exit_3r_10s",
+        "exit_3r_20s",
+        "explosive_breakout",
+        "patterns_240",
+        "bollinger_upper_break",
+        "pattern_filter_main_list"
+       ],
+       "readings": [
+        {
+         "rule": "exit_3r_10s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "exit_3r_20s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "explosive_breakout",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "patterns_240",
+         "signal_ar": "القاع الثلاثي — خط عنق 2.3400",
+         "entry": 2.34,
+         "stop": 2.1777,
+         "target": 2.8268,
+         "rr": 3.0
+        },
+        {
+         "rule": "bollinger_upper_break",
+         "signal_ar": "فوق الباند العلوي 2.4533",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "pattern_filter_main_list",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     },
     {
      "symbol": "SNFC",
@@ -1031,7 +2892,65 @@
      "rr": 3.0,
      "why_ar": "مطابقة القاع الثلاثي على فريم ٤ ساعات — الفريم بلا ميزة مقاسة.",
      "matched_at": "2026-12-14",
-     "entry_note_ar": "الدخول 11.4400 أقل من الإغلاق 11.9300 بـ4.1% — تنفيذ فقط لو رجع السعر للمستوى."
+     "entry_note_ar": "الدخول 11.4400 أقل من الإغلاق 11.9300 بـ4.1% — تنفيذ فقط لو رجع السعر للمستوى.",
+     "frames": [
+      "D",
+      "W"
+     ],
+     "frames_ar": "يومي + أسبوعي",
+     "per_frame": [
+      {
+       "frame": "D",
+       "frame_label": "يومي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 1.57,
+       "frame_n": 1028,
+       "frame_avg_pct": 1.383,
+       "rules_here": [
+        "pattern_inverse_hs",
+        "patterns_240"
+       ],
+       "readings": [
+        {
+         "rule": "pattern_inverse_hs",
+         "signal_ar": "خط عنق 11.6150",
+         "entry": 11.615,
+         "stop": 11.5725,
+         "target": 11.7425,
+         "rr": 3.0
+        },
+        {
+         "rule": "patterns_240",
+         "signal_ar": "الرأس والكتفين المقلوب — خط عنق 11.6150",
+         "entry": 11.615,
+         "stop": 11.5725,
+         "target": 11.7425,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "W",
+       "frame_label": "أسبوعي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 3.65,
+       "frame_n": 106,
+       "frame_avg_pct": 10.003,
+       "rules_here": [
+        "patterns_240"
+       ],
+       "readings": [
+        {
+         "rule": "patterns_240",
+         "signal_ar": "الوتد الهابط (تصاعدي) — خط عنق 11.2050",
+         "entry": 11.205,
+         "stop": 10.7706,
+         "target": 12.5082,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     }
    ],
    "warning_ar": "حكم القياس على القاعدة نفسها: اتقاست وطلعت صفر. الأسماء دي مطابقة للشرط النهاردة، لكن القياس مايدعمش القاعدة، فمش توصية.",
@@ -1066,7 +2985,34 @@
      "rr": 3.0,
      "why_ar": "مطابقة الرأس والكتفين المقلوب على فريم ساعة — الفريم بلا ميزة مقاسة.",
      "matched_at": "2026-12-14",
-     "entry_note_ar": "الدخول 2.6500 أقل من الإغلاق 2.7300 بـ2.9% — تنفيذ فقط لو رجع السعر للمستوى."
+     "entry_note_ar": "الدخول 2.6500 أقل من الإغلاق 2.7300 بـ2.9% — تنفيذ فقط لو رجع السعر للمستوى.",
+     "frames": [
+      "60"
+     ],
+     "frames_ar": "ساعة",
+     "per_frame": [
+      {
+       "frame": "60",
+       "frame_label": "ساعة",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 0.6,
+       "frame_n": 659,
+       "frame_avg_pct": -1.535,
+       "rules_here": [
+        "patterns_60"
+       ],
+       "readings": [
+        {
+         "rule": "patterns_60",
+         "signal_ar": "الرأس والكتفين المقلوب — خط عنق 2.6500",
+         "entry": 2.65,
+         "stop": 2.6494,
+         "target": 2.6518,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     },
     {
      "symbol": "ICID",
@@ -1082,7 +3028,34 @@
      "rr": 3.0,
      "why_ar": "مطابقة القاع الثلاثي على فريم ساعة — الفريم بلا ميزة مقاسة.",
      "matched_at": "2026-12-14",
-     "entry_note_ar": "الدخول 17.7200 أقل من الإغلاق 18.3400 بـ3.4% — تنفيذ فقط لو رجع السعر للمستوى."
+     "entry_note_ar": "الدخول 17.7200 أقل من الإغلاق 18.3400 بـ3.4% — تنفيذ فقط لو رجع السعر للمستوى.",
+     "frames": [
+      "60"
+     ],
+     "frames_ar": "ساعة",
+     "per_frame": [
+      {
+       "frame": "60",
+       "frame_label": "ساعة",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 0.6,
+       "frame_n": 659,
+       "frame_avg_pct": -1.535,
+       "rules_here": [
+        "patterns_60"
+       ],
+       "readings": [
+        {
+         "rule": "patterns_60",
+         "signal_ar": "القاع الثلاثي — خط عنق 17.7200",
+         "entry": 17.72,
+         "stop": 17.3893,
+         "target": 18.712,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     },
     {
      "symbol": "GIHD",
@@ -1098,7 +3071,56 @@
      "rr": 3.0,
      "why_ar": "مطابقة القاع الثلاثي على فريم ساعة — الفريم بلا ميزة مقاسة.",
      "matched_at": "2026-12-14",
-     "entry_note_ar": "الدخول 49.4000 أقل من الإغلاق 50.0500 بـ1.3% — تنفيذ فقط لو رجع السعر للمستوى."
+     "entry_note_ar": "الدخول 49.4000 أقل من الإغلاق 50.0500 بـ1.3% — تنفيذ فقط لو رجع السعر للمستوى.",
+     "frames": [
+      "60",
+      "W"
+     ],
+     "frames_ar": "ساعة + أسبوعي",
+     "per_frame": [
+      {
+       "frame": "60",
+       "frame_label": "ساعة",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 0.6,
+       "frame_n": 659,
+       "frame_avg_pct": -1.535,
+       "rules_here": [
+        "patterns_60"
+       ],
+       "readings": [
+        {
+         "rule": "patterns_60",
+         "signal_ar": "القاع الثلاثي — خط عنق 49.4000",
+         "entry": 49.4,
+         "stop": 48.1365,
+         "target": 53.1904,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "W",
+       "frame_label": "أسبوعي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 3.65,
+       "frame_n": 106,
+       "frame_avg_pct": 10.003,
+       "rules_here": [
+        "patterns_60"
+       ],
+       "readings": [
+        {
+         "rule": "patterns_60",
+         "signal_ar": "الوتد الهابط (تصاعدي) — خط عنق 50.3900",
+         "entry": 50.39,
+         "stop": 42.638,
+         "target": 73.6459,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     },
     {
      "symbol": "EBSC",
@@ -1114,7 +3136,34 @@
      "rr": 3.0,
      "why_ar": "مطابقة القاع الثلاثي على فريم ساعة — الفريم بلا ميزة مقاسة.",
      "matched_at": "2026-12-14",
-     "entry_note_ar": "الدخول 1.5400 أقل من الإغلاق 1.6000 بـ3.8% — تنفيذ فقط لو رجع السعر للمستوى."
+     "entry_note_ar": "الدخول 1.5400 أقل من الإغلاق 1.6000 بـ3.8% — تنفيذ فقط لو رجع السعر للمستوى.",
+     "frames": [
+      "60"
+     ],
+     "frames_ar": "ساعة",
+     "per_frame": [
+      {
+       "frame": "60",
+       "frame_label": "ساعة",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 0.6,
+       "frame_n": 659,
+       "frame_avg_pct": -1.535,
+       "rules_here": [
+        "patterns_60"
+       ],
+       "readings": [
+        {
+         "rule": "patterns_60",
+         "signal_ar": "مطابقة القاعدة نفسها",
+         "entry": 1.54,
+         "stop": 1.51,
+         "target": 1.63,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     }
    ],
    "warning_ar": "حكم القياس على القاعدة نفسها: اتقاست وطلعت صفر. الأسماء دي مطابقة للشرط النهاردة، لكن القياس مايدعمش القاعدة، فمش توصية.",
@@ -1146,7 +3195,100 @@
      "rr": 3.0,
      "why_ar": "السعر عند مستوى فيبوناتشي 23.6% من آخر موجة (٦٠ جلسة).",
      "matched_at": "2026-12-14",
-     "fib_ratio": 0.236
+     "fib_ratio": 0.236,
+     "frames": [
+      "D",
+      "240",
+      "60",
+      "W"
+     ],
+     "frames_ar": "يومي + ٤ ساعات + ساعة + أسبوعي",
+     "per_frame": [
+      {
+       "frame": "D",
+       "frame_label": "يومي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 1.57,
+       "frame_n": 1028,
+       "frame_avg_pct": 1.383,
+       "rules_here": [
+        "fib_levels"
+       ],
+       "readings": [
+        {
+         "rule": "fib_levels",
+         "signal_ar": "عند مستوى 23.6%",
+         "entry": 1.0182,
+         "stop": 0.9966,
+         "target": 1.0831,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "240",
+       "frame_label": "٤ ساعات",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 1.0,
+       "frame_n": 525,
+       "frame_avg_pct": -0.009,
+       "rules_here": [
+        "fib_levels"
+       ],
+       "readings": [
+        {
+         "rule": "fib_levels",
+         "signal_ar": "عند مستوى 23.6%",
+         "entry": 1.0182,
+         "stop": 1.0074,
+         "target": 1.0506,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "60",
+       "frame_label": "ساعة",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 0.6,
+       "frame_n": 659,
+       "frame_avg_pct": -1.535,
+       "rules_here": [
+        "fib_levels"
+       ],
+       "readings": [
+        {
+         "rule": "fib_levels",
+         "signal_ar": "عند مستوى 23.6%",
+         "entry": 1.0229,
+         "stop": 1.0184,
+         "target": 1.0366,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "W",
+       "frame_label": "أسبوعي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 3.65,
+       "frame_n": 106,
+       "frame_avg_pct": 10.003,
+       "rules_here": [
+        "fib_levels"
+       ],
+       "readings": [
+        {
+         "rule": "fib_levels",
+         "signal_ar": "عند مستوى 23.6%",
+         "entry": 1.0188,
+         "stop": 0.9773,
+         "target": 1.1432,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     },
     {
      "symbol": "FAIT",
@@ -1159,7 +3301,78 @@
      "rr": 3.0,
      "why_ar": "السعر عند مستوى فيبوناتشي 23.6% من آخر موجة (٦٠ جلسة).",
      "matched_at": "2026-12-14",
-     "fib_ratio": 0.236
+     "fib_ratio": 0.236,
+     "frames": [
+      "D",
+      "240",
+      "60"
+     ],
+     "frames_ar": "يومي + ٤ ساعات + ساعة",
+     "per_frame": [
+      {
+       "frame": "D",
+       "frame_label": "يومي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 1.57,
+       "frame_n": 1028,
+       "frame_avg_pct": 1.383,
+       "rules_here": [
+        "fib_levels"
+       ],
+       "readings": [
+        {
+         "rule": "fib_levels",
+         "signal_ar": "عند مستوى 23.6%",
+         "entry": 47.9918,
+         "stop": 44.6024,
+         "target": 58.16,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "240",
+       "frame_label": "٤ ساعات",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 1.0,
+       "frame_n": 525,
+       "frame_avg_pct": -0.009,
+       "rules_here": [
+        "fib_levels"
+       ],
+       "readings": [
+        {
+         "rule": "fib_levels",
+         "signal_ar": "عند مستوى 38.2%",
+         "entry": 47.5302,
+         "stop": 44.7474,
+         "target": 55.8787,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "60",
+       "frame_label": "ساعة",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 0.6,
+       "frame_n": 659,
+       "frame_avg_pct": -1.535,
+       "rules_here": [
+        "fib_levels"
+       ],
+       "readings": [
+        {
+         "rule": "fib_levels",
+         "signal_ar": "عند مستوى 50.0%",
+         "entry": 47.99,
+         "stop": 44.8043,
+         "target": 57.5471,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     },
     {
      "symbol": "CCRS",
@@ -1172,7 +3385,78 @@
      "rr": 3.0,
      "why_ar": "السعر عند مستوى فيبوناتشي 23.6% من آخر موجة (٦٠ جلسة).",
      "matched_at": "2026-12-14",
-     "fib_ratio": 0.236
+     "fib_ratio": 0.236,
+     "frames": [
+      "D",
+      "240",
+      "W"
+     ],
+     "frames_ar": "يومي + ٤ ساعات + أسبوعي",
+     "per_frame": [
+      {
+       "frame": "D",
+       "frame_label": "يومي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 1.57,
+       "frame_n": 1028,
+       "frame_avg_pct": 1.383,
+       "rules_here": [
+        "fib_levels"
+       ],
+       "readings": [
+        {
+         "rule": "fib_levels",
+         "signal_ar": "عند مستوى 23.6%",
+         "entry": 2.4307,
+         "stop": 2.1348,
+         "target": 3.3185,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "240",
+       "frame_label": "٤ ساعات",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 1.0,
+       "frame_n": 525,
+       "frame_avg_pct": -0.009,
+       "rules_here": [
+        "fib_levels"
+       ],
+       "readings": [
+        {
+         "rule": "fib_levels",
+         "signal_ar": "عند مستوى 23.6%",
+         "entry": 2.3693,
+         "stop": 2.2313,
+         "target": 2.7831,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "W",
+       "frame_label": "أسبوعي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 3.65,
+       "frame_n": 106,
+       "frame_avg_pct": 10.003,
+       "rules_here": [
+        "fib_levels"
+       ],
+       "readings": [
+        {
+         "rule": "fib_levels",
+         "signal_ar": "عند مستوى 38.2%",
+         "entry": 2.4051,
+         "stop": 1.7533,
+         "target": 4.3604,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     },
     {
      "symbol": "CSAG",
@@ -1185,7 +3469,78 @@
      "rr": 3.0,
      "why_ar": "السعر عند مستوى فيبوناتشي 23.6% من آخر موجة (٦٠ جلسة).",
      "matched_at": "2026-12-14",
-     "fib_ratio": 0.236
+     "fib_ratio": 0.236,
+     "frames": [
+      "D",
+      "240",
+      "W"
+     ],
+     "frames_ar": "يومي + ٤ ساعات + أسبوعي",
+     "per_frame": [
+      {
+       "frame": "D",
+       "frame_label": "يومي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 1.57,
+       "frame_n": 1028,
+       "frame_avg_pct": 1.383,
+       "rules_here": [
+        "fib_levels"
+       ],
+       "readings": [
+        {
+         "rule": "fib_levels",
+         "signal_ar": "عند مستوى 23.6%",
+         "entry": 35.3185,
+         "stop": 34.0048,
+         "target": 39.2595,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "240",
+       "frame_label": "٤ ساعات",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 1.0,
+       "frame_n": 525,
+       "frame_avg_pct": -0.009,
+       "rules_here": [
+        "fib_levels"
+       ],
+       "readings": [
+        {
+         "rule": "fib_levels",
+         "signal_ar": "عند مستوى 61.8%",
+         "entry": 34.9414,
+         "stop": 34.7123,
+         "target": 35.6287,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "W",
+       "frame_label": "أسبوعي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 3.65,
+       "frame_n": 106,
+       "frame_avg_pct": 10.003,
+       "rules_here": [
+        "fib_levels"
+       ],
+       "readings": [
+        {
+         "rule": "fib_levels",
+         "signal_ar": "عند مستوى 38.2%",
+         "entry": 37.2875,
+         "stop": 31.0228,
+         "target": 56.0816,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     },
     {
      "symbol": "ICFC",
@@ -1198,7 +3553,78 @@
      "rr": 3.0,
      "why_ar": "السعر عند مستوى فيبوناتشي 23.6% من آخر موجة (٦٠ جلسة).",
      "matched_at": "2026-12-14",
-     "fib_ratio": 0.236
+     "fib_ratio": 0.236,
+     "frames": [
+      "D",
+      "240",
+      "60"
+     ],
+     "frames_ar": "يومي + ٤ ساعات + ساعة",
+     "per_frame": [
+      {
+       "frame": "D",
+       "frame_label": "يومي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 1.57,
+       "frame_n": 1028,
+       "frame_avg_pct": 1.383,
+       "rules_here": [
+        "fib_levels"
+       ],
+       "readings": [
+        {
+         "rule": "fib_levels",
+         "signal_ar": "عند مستوى 23.6%",
+         "entry": 27.932,
+         "stop": 26.8132,
+         "target": 31.2883,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "240",
+       "frame_label": "٤ ساعات",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 1.0,
+       "frame_n": 525,
+       "frame_avg_pct": -0.009,
+       "rules_here": [
+        "fib_levels"
+       ],
+       "readings": [
+        {
+         "rule": "fib_levels",
+         "signal_ar": "عند مستوى 38.2%",
+         "entry": 27.8447,
+         "stop": 26.9918,
+         "target": 30.4034,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "60",
+       "frame_label": "ساعة",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 0.6,
+       "frame_n": 659,
+       "frame_avg_pct": -1.535,
+       "rules_here": [
+        "fib_levels"
+       ],
+       "readings": [
+        {
+         "rule": "fib_levels",
+         "signal_ar": "عند مستوى 50.0%",
+         "entry": 27.55,
+         "stop": 27.0943,
+         "target": 28.9171,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     }
    ],
    "warning_ar": "حكم القياس على القاعدة نفسها: اتقاست وطلعت صفر. الأسماء دي مطابقة للشرط النهاردة، لكن القياس مايدعمش القاعدة، فمش توصية.",
@@ -1248,7 +3674,155 @@
      "rr": 3.0,
      "why_ar": "أغلق فوق الباند العلوي (٢٠، ٢): 2.53 مقابل حد 2.45.",
      "matched_at": "2026-12-14",
-     "upper_band": 2.4504
+     "upper_band": 2.4504,
+     "frames": [
+      "D",
+      "240"
+     ],
+     "frames_ar": "يومي + ٤ ساعات",
+     "per_frame": [
+      {
+       "frame": "D",
+       "frame_label": "يومي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 1.57,
+       "frame_n": 1028,
+       "frame_avg_pct": 1.383,
+       "rules_here": [
+        "exit_3r_10s",
+        "exit_3r_20s",
+        "explosive_breakout",
+        "pattern_inverse_hs",
+        "patterns_240",
+        "bollinger_upper_break",
+        "pattern_filter_main_list"
+       ],
+       "readings": [
+        {
+         "rule": "exit_3r_10s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "exit_3r_20s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "explosive_breakout",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "pattern_inverse_hs",
+         "signal_ar": "خط عنق 2.2809",
+         "entry": 2.2809,
+         "stop": 2.1679,
+         "target": 2.62,
+         "rr": 3.0
+        },
+        {
+         "rule": "patterns_240",
+         "signal_ar": "الرأس والكتفين المقلوب — خط عنق 2.2809",
+         "entry": 2.2809,
+         "stop": 2.1679,
+         "target": 2.62,
+         "rr": 3.0
+        },
+        {
+         "rule": "bollinger_upper_break",
+         "signal_ar": "فوق الباند العلوي 2.4504",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "pattern_filter_main_list",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "240",
+       "frame_label": "٤ ساعات",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 1.0,
+       "frame_n": 525,
+       "frame_avg_pct": -0.009,
+       "rules_here": [
+        "exit_3r_10s",
+        "exit_3r_20s",
+        "explosive_breakout",
+        "patterns_240",
+        "bollinger_upper_break",
+        "pattern_filter_main_list"
+       ],
+       "readings": [
+        {
+         "rule": "exit_3r_10s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "exit_3r_20s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "explosive_breakout",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "patterns_240",
+         "signal_ar": "القاع الثلاثي — خط عنق 2.3400",
+         "entry": 2.34,
+         "stop": 2.1777,
+         "target": 2.8268,
+         "rr": 3.0
+        },
+        {
+         "rule": "bollinger_upper_break",
+         "signal_ar": "فوق الباند العلوي 2.4533",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "pattern_filter_main_list",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     },
     {
      "symbol": "TRTO",
@@ -1261,7 +3835,34 @@
      "rr": 3.0,
      "why_ar": "أغلق فوق الباند العلوي (٢٠، ٢): 0.06 مقابل حد 0.06.",
      "matched_at": "2026-12-14",
-     "upper_band": 0.06
+     "upper_band": 0.06,
+     "frames": [
+      "D"
+     ],
+     "frames_ar": "يومي",
+     "per_frame": [
+      {
+       "frame": "D",
+       "frame_label": "يومي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 1.57,
+       "frame_n": 1028,
+       "frame_avg_pct": 1.383,
+       "rules_here": [
+        "bollinger_upper_break"
+       ],
+       "readings": [
+        {
+         "rule": "bollinger_upper_break",
+         "signal_ar": "فوق الباند العلوي 0.0600",
+         "entry": 0.06,
+         "stop": 0.0575,
+         "target": 0.0674,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     }
    ],
    "warning_ar": null,
@@ -1293,7 +3894,56 @@
      "rr": 3.0,
      "why_ar": "ثلاثة إغلاقات هابطة متتالية وRSI 13.3 تحت ٣٠.",
      "matched_at": "2026-12-14",
-     "rsi": 13.3
+     "rsi": 13.3,
+     "frames": [
+      "D",
+      "240"
+     ],
+     "frames_ar": "يومي + ٤ ساعات",
+     "per_frame": [
+      {
+       "frame": "D",
+       "frame_label": "يومي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 1.57,
+       "frame_n": 1028,
+       "frame_avg_pct": 1.383,
+       "rules_here": [
+        "triple_rsi"
+       ],
+       "readings": [
+        {
+         "rule": "triple_rsi",
+         "signal_ar": "RSI 13.3",
+         "entry": 473.56,
+         "stop": 456.718,
+         "target": 524.086,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "240",
+       "frame_label": "٤ ساعات",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 1.0,
+       "frame_n": 525,
+       "frame_avg_pct": -0.009,
+       "rules_here": [
+        "triple_rsi"
+       ],
+       "readings": [
+        {
+         "rule": "triple_rsi",
+         "signal_ar": "RSI 7.2",
+         "entry": 479.0,
+         "stop": 457.7419,
+         "target": 542.7744,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     },
     {
      "symbol": "ELWA",
@@ -1306,7 +3956,56 @@
      "rr": 3.0,
      "why_ar": "ثلاثة إغلاقات هابطة متتالية وRSI 18.0 تحت ٣٠.",
      "matched_at": "2026-12-14",
-     "rsi": 18.0
+     "rsi": 18.0,
+     "frames": [
+      "D",
+      "W"
+     ],
+     "frames_ar": "يومي + أسبوعي",
+     "per_frame": [
+      {
+       "frame": "D",
+       "frame_label": "يومي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 1.57,
+       "frame_n": 1028,
+       "frame_avg_pct": 1.383,
+       "rules_here": [
+        "triple_rsi"
+       ],
+       "readings": [
+        {
+         "rule": "triple_rsi",
+         "signal_ar": "RSI 18.0",
+         "entry": 0.93,
+         "stop": 0.9146,
+         "target": 0.9762,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "W",
+       "frame_label": "أسبوعي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 3.65,
+       "frame_n": 106,
+       "frame_avg_pct": 10.003,
+       "rules_here": [
+        "triple_rsi"
+       ],
+       "readings": [
+        {
+         "rule": "triple_rsi",
+         "signal_ar": "RSI 21.3",
+         "entry": 1.02,
+         "stop": 0.976,
+         "target": 1.1519,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     },
     {
      "symbol": "EXPA",
@@ -1319,7 +4018,56 @@
      "rr": 3.0,
      "why_ar": "ثلاثة إغلاقات هابطة متتالية وRSI 23.4 تحت ٣٠.",
      "matched_at": "2026-12-14",
-     "rsi": 23.4
+     "rsi": 23.4,
+     "frames": [
+      "D",
+      "240"
+     ],
+     "frames_ar": "يومي + ٤ ساعات",
+     "per_frame": [
+      {
+       "frame": "D",
+       "frame_label": "يومي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 1.57,
+       "frame_n": 1028,
+       "frame_avg_pct": 1.383,
+       "rules_here": [
+        "triple_rsi"
+       ],
+       "readings": [
+        {
+         "rule": "triple_rsi",
+         "signal_ar": "RSI 23.4",
+         "entry": 12.8,
+         "stop": 12.5838,
+         "target": 13.4487,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "240",
+       "frame_label": "٤ ساعات",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 1.0,
+       "frame_n": 525,
+       "frame_avg_pct": -0.009,
+       "rules_here": [
+        "triple_rsi"
+       ],
+       "readings": [
+        {
+         "rule": "triple_rsi",
+         "signal_ar": "RSI 17.2",
+         "entry": 12.81,
+         "stop": 12.6348,
+         "target": 13.3356,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     },
     {
      "symbol": "ADCI",
@@ -1332,7 +4080,34 @@
      "rr": 3.0,
      "why_ar": "ثلاثة إغلاقات هابطة متتالية وRSI 24.3 تحت ٣٠.",
      "matched_at": "2026-12-14",
-     "rsi": 24.3
+     "rsi": 24.3,
+     "frames": [
+      "D"
+     ],
+     "frames_ar": "يومي",
+     "per_frame": [
+      {
+       "frame": "D",
+       "frame_label": "يومي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 1.57,
+       "frame_n": 1028,
+       "frame_avg_pct": 1.383,
+       "rules_here": [
+        "triple_rsi"
+       ],
+       "readings": [
+        {
+         "rule": "triple_rsi",
+         "signal_ar": "RSI 24.3",
+         "entry": 215.0,
+         "stop": 208.1034,
+         "target": 235.6898,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     },
     {
      "symbol": "CLHO",
@@ -1345,7 +4120,56 @@
      "rr": 3.0,
      "why_ar": "ثلاثة إغلاقات هابطة متتالية وRSI 25.0 تحت ٣٠.",
      "matched_at": "2026-12-14",
-     "rsi": 25.0
+     "rsi": 25.0,
+     "frames": [
+      "D",
+      "240"
+     ],
+     "frames_ar": "يومي + ٤ ساعات",
+     "per_frame": [
+      {
+       "frame": "D",
+       "frame_label": "يومي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 1.57,
+       "frame_n": 1028,
+       "frame_avg_pct": 1.383,
+       "rules_here": [
+        "triple_rsi"
+       ],
+       "readings": [
+        {
+         "rule": "triple_rsi",
+         "signal_ar": "RSI 25.0",
+         "entry": 12.21,
+         "stop": 11.9549,
+         "target": 12.9752,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "240",
+       "frame_label": "٤ ساعات",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 1.0,
+       "frame_n": 525,
+       "frame_avg_pct": -0.009,
+       "rules_here": [
+        "triple_rsi"
+       ],
+       "readings": [
+        {
+         "rule": "triple_rsi",
+         "signal_ar": "RSI 16.7",
+         "entry": 12.25,
+         "stop": 12.1141,
+         "target": 12.6578,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     }
    ],
    "warning_ar": "حكم القياس على القاعدة نفسها: ضعيفة. الأسماء دي مطابقة للشرط النهاردة، لكن القياس مايدعمش القاعدة، فمش توصية.",
@@ -1377,7 +4201,34 @@
      "rr": 1.21,
      "why_ar": "تصحيح 7.5% من أعلى ٢٠ جلسة، وفوق متوسط ٢٠٠، وأغلق فوق متوسط ١٠ بعد شمعتين هابطتين.",
      "matched_at": "2026-12-14",
-     "pullback_pct": 7.48
+     "pullback_pct": 7.48,
+     "frames": [
+      "D"
+     ],
+     "frames_ar": "يومي",
+     "per_frame": [
+      {
+       "frame": "D",
+       "frame_label": "يومي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 1.57,
+       "frame_n": 1028,
+       "frame_avg_pct": 1.383,
+       "rules_here": [
+        "quwwa_shallow_pullback"
+       ],
+       "readings": [
+        {
+         "rule": "quwwa_shallow_pullback",
+         "signal_ar": "تصحيح 7.5% وفوق متوسط ٢٠٠",
+         "entry": 136.0,
+         "stop": 129.6533,
+         "target": 155.0401,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     }
    ],
    "warning_ar": "حكم القياس على القاعدة نفسها: اتقاست وطلعت صفر. الأسماء دي مطابقة للشرط النهاردة، لكن القياس مايدعمش القاعدة، فمش توصية.",
@@ -1410,7 +4261,155 @@
      "rr": 3.0,
      "why_ar": "صف مؤكد في القائمة الحالية — القاعدة تُطبَّق عليه.",
      "matched_at": "2026-12-14",
-     "entry_note_ar": "الدخول 2.4100 أقل من الإغلاق 2.5300 بـ4.7% — تنفيذ فقط لو رجع السعر للمستوى."
+     "entry_note_ar": "الدخول 2.4100 أقل من الإغلاق 2.5300 بـ4.7% — تنفيذ فقط لو رجع السعر للمستوى.",
+     "frames": [
+      "D",
+      "240"
+     ],
+     "frames_ar": "يومي + ٤ ساعات",
+     "per_frame": [
+      {
+       "frame": "D",
+       "frame_label": "يومي",
+       "frame_verdict_ar": "شغالة",
+       "frame_pf": 1.57,
+       "frame_n": 1028,
+       "frame_avg_pct": 1.383,
+       "rules_here": [
+        "exit_3r_10s",
+        "exit_3r_20s",
+        "explosive_breakout",
+        "pattern_inverse_hs",
+        "patterns_240",
+        "bollinger_upper_break",
+        "pattern_filter_main_list"
+       ],
+       "readings": [
+        {
+         "rule": "exit_3r_10s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "exit_3r_20s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "explosive_breakout",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "pattern_inverse_hs",
+         "signal_ar": "خط عنق 2.2809",
+         "entry": 2.2809,
+         "stop": 2.1679,
+         "target": 2.62,
+         "rr": 3.0
+        },
+        {
+         "rule": "patterns_240",
+         "signal_ar": "الرأس والكتفين المقلوب — خط عنق 2.2809",
+         "entry": 2.2809,
+         "stop": 2.1679,
+         "target": 2.62,
+         "rr": 3.0
+        },
+        {
+         "rule": "bollinger_upper_break",
+         "signal_ar": "فوق الباند العلوي 2.4504",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        },
+        {
+         "rule": "pattern_filter_main_list",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 3.0×",
+         "entry": 2.53,
+         "stop": 2.1679,
+         "target": 3.6164,
+         "rr": 3.0
+        }
+       ]
+      },
+      {
+       "frame": "240",
+       "frame_label": "٤ ساعات",
+       "frame_verdict_ar": "اتقاست وطلعت صفر",
+       "frame_pf": 1.0,
+       "frame_n": 525,
+       "frame_avg_pct": -0.009,
+       "rules_here": [
+        "exit_3r_10s",
+        "exit_3r_20s",
+        "explosive_breakout",
+        "patterns_240",
+        "bollinger_upper_break",
+        "pattern_filter_main_list"
+       ],
+       "readings": [
+        {
+         "rule": "exit_3r_10s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "exit_3r_20s",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "explosive_breakout",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "patterns_240",
+         "signal_ar": "القاع الثلاثي — خط عنق 2.3400",
+         "entry": 2.34,
+         "stop": 2.1777,
+         "target": 2.8268,
+         "rr": 3.0
+        },
+        {
+         "rule": "bollinger_upper_break",
+         "signal_ar": "فوق الباند العلوي 2.4533",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        },
+        {
+         "rule": "pattern_filter_main_list",
+         "signal_ar": "إغلاق عند أعلى ٢٠ شمعة بحجم 4.9×",
+         "entry": 2.53,
+         "stop": 2.1777,
+         "target": 3.5868,
+         "rr": 3.0
+        }
+       ]
+      }
+     ]
     }
    ],
    "warning_ar": null,

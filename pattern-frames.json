@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "pattern-frames",
- "updated_at": "2026-12-14T19:34:33+02:00",
+ "updated_at": "2026-12-14T21:58:01+02:00",
  "session_date": "2026-12-14",
  "frame_measurement": {
   "1D": {
@@ -318,5 +318,82 @@
  },
  "in_sample_warning": "القياس على تاريخ البورصة المصرية المتاح عندنا، بنفس الفترة التي اختيرت فيها القواعد: داخل العينة لا خارجها. الدخول بافتتاح الشمعة التالية بحد مطاردة 2% فوق خط العنق، والوقف عند إبطال النموذج، والهدف 3x المخاطرة، واحتفاظ 10 جلسات، وتكاليف 0.7% ذهابًا وعودة. الفريم الذي لم يُقس يظهر بلا أرقام وحكمه «مش مقيس».",
  "method": "نفس طريقة التاب: كشف النماذج على شموع كل فريم، دخول بافتتاح الشمعة التالية بحد مطاردة 2% فوق خط العنق، وقف عند إبطال النموذج، هدف 3x المخاطرة، احتفاظ 10 جلسات، تكاليف 0.7%.",
- "level_rule": "كل مطابقة تُفحص قبل النشر: الوقف تحت الدخول، وهدف1 فوق الدخول ولا يزيد على 3x الدخول، ولا مستوى غير موجب؛ والفاشل يُرفض ولا يُعرض."
+ "level_rule": "كل مطابقة تُفحص قبل النشر: الوقف تحت الدخول، وهدف1 فوق الدخول ولا يزيد على 3x الدخول، ولا مستوى غير موجب؛ والفاشل يُرفض ولا يُعرض.",
+ "currency": {
+  "rule_ar": "الجنيه المصري فقط: أي سهم بعملة أخرى يُستبعد من الكون قبل أي حساب.",
+  "source_column": "currency (TradingView scanner)",
+  "scanner_rows": 298,
+  "egp_rows": 282,
+  "analyzed_rows": 188,
+  "excluded_n": 16,
+  "excluded": [
+   {
+    "symbol": "TRTO",
+    "currency": "USD"
+   },
+   {
+    "symbol": "EGSA",
+    "currency": "USD"
+   },
+   {
+    "symbol": "EGBE",
+    "currency": "USD"
+   },
+   {
+    "symbol": "FAITA",
+    "currency": "USD"
+   },
+   {
+    "symbol": "ENPI",
+    "currency": "USD"
+   },
+   {
+    "symbol": "GPPL",
+    "currency": "USD"
+   },
+   {
+    "symbol": "NDRL",
+    "currency": "USD"
+   },
+   {
+    "symbol": "PMSC",
+    "currency": "USD"
+   },
+   {
+    "symbol": "NAHO",
+    "currency": "USD"
+   },
+   {
+    "symbol": "MOIL",
+    "currency": "USD"
+   },
+   {
+    "symbol": "SPHT",
+    "currency": "USD"
+   },
+   {
+    "symbol": "GTEX",
+    "currency": "USD"
+   },
+   {
+    "symbol": "SAIB",
+    "currency": "USD"
+   },
+   {
+    "symbol": "CFGH",
+    "currency": "USD"
+   },
+   {
+    "symbol": "ELAB",
+    "currency": "USD"
+   },
+   {
+    "symbol": "VLMR",
+    "currency": "USD"
+   }
+  ],
+  "unknown_n": 0,
+  "unknown": []
+ },
+ "currency_note_ar": "الكون جنيه مصري فقط. من 298 سهمًا في الماسح: 282 بالجنيه دخلوا الحساب، وبعد فلاتر البيانات بقي 188. استُبعد 16 سهمًا بعملة غير الجنيه (TRTO USD، EGSA USD، EGBE USD، FAITA USD، ENPI USD، GPPL USD، NDRL USD، PMSC USD، NAHO USD، MOIL USD، SPHT USD، GTEX USD، SAIB USD، CFGH USD، ELAB USD، VLMR USD)، و0 سهمًا عملته غير معروفة (يُستبعد ولا يُخمَّن). العملة مقروءة من عمود currency في الماسح، لا مفترضة."
 }

@@ -5,7 +5,7 @@
  "session_date": "2026-12-14",
  "for_session": "2026-12-15",
  "frozen": true,
- "published_at": "2026-12-14T18:03:46+02:00",
+ "published_at": "2026-12-14T21:58:01+02:00",
  "horizon_sessions": 3,
  "target_r": 2.0,
  "frames": [
@@ -141,7 +141,8 @@
    "rank": 1,
    "class_avg_pct": 0.021,
    "class_pf": 1.01,
-   "class_win_pct": 41.6
+   "class_win_pct": 41.6,
+   "currency": "EGP"
   },
   {
    "sym": "COMI",
@@ -179,7 +180,8 @@
    "rank": 2,
    "class_avg_pct": -0.55,
    "class_pf": 0.79,
-   "class_win_pct": 40.9
+   "class_win_pct": 40.9,
+   "currency": "EGP"
   }
  ],
  "conditional_watch": [],
@@ -215,7 +217,8 @@
    "path_reasons": [],
    "class_avg_pct": 0.021,
    "class_pf": 1.01,
-   "class_win_pct": 41.6
+   "class_win_pct": 41.6,
+   "currency": "EGP"
   },
   {
    "sym": "SAUD",
@@ -248,7 +251,8 @@
    "path_reasons": [],
    "class_avg_pct": 0.021,
    "class_pf": 1.01,
-   "class_win_pct": 41.6
+   "class_win_pct": 41.6,
+   "currency": "EGP"
   },
   {
    "sym": "MPCO",
@@ -281,7 +285,8 @@
    "path_reasons": [],
    "class_avg_pct": -0.55,
    "class_pf": 0.79,
-   "class_win_pct": 40.9
+   "class_win_pct": 40.9,
+   "currency": "EGP"
   },
   {
    "sym": "ETRS",
@@ -314,7 +319,8 @@
    "path_reasons": [],
    "class_avg_pct": 0.021,
    "class_pf": 1.01,
-   "class_win_pct": 41.6
+   "class_win_pct": 41.6,
+   "currency": "EGP"
   },
   {
    "sym": "GIHD",
@@ -347,7 +353,8 @@
    "path_reasons": [],
    "class_avg_pct": 0.021,
    "class_pf": 1.01,
-   "class_win_pct": 41.6
+   "class_win_pct": 41.6,
+   "currency": "EGP"
   },
   {
    "sym": "FAIT",
@@ -380,7 +387,8 @@
    "path_reasons": [],
    "class_avg_pct": 0.021,
    "class_pf": 1.01,
-   "class_win_pct": 41.6
+   "class_win_pct": 41.6,
+   "currency": "EGP"
   },
   {
    "sym": "EFID",
@@ -413,7 +421,8 @@
    "path_reasons": [],
    "class_avg_pct": 0.021,
    "class_pf": 1.01,
-   "class_win_pct": 41.6
+   "class_win_pct": 41.6,
+   "currency": "EGP"
   },
   {
    "sym": "ZEOT",
@@ -446,7 +455,8 @@
    "path_reasons": [],
    "class_avg_pct": 0.021,
    "class_pf": 1.01,
-   "class_win_pct": 41.6
+   "class_win_pct": 41.6,
+   "currency": "EGP"
   }
  ],
  "coverage": {
@@ -454,5 +464,82 @@
   "confirmed": 2,
   "conditional": 0,
   "watch": 118
- }
+ },
+ "currency": {
+  "rule_ar": "الجنيه المصري فقط: أي سهم بعملة أخرى يُستبعد من الكون قبل أي حساب.",
+  "source_column": "currency (TradingView scanner)",
+  "scanner_rows": 298,
+  "egp_rows": 282,
+  "analyzed_rows": 188,
+  "excluded_n": 16,
+  "excluded": [
+   {
+    "symbol": "TRTO",
+    "currency": "USD"
+   },
+   {
+    "symbol": "EGSA",
+    "currency": "USD"
+   },
+   {
+    "symbol": "EGBE",
+    "currency": "USD"
+   },
+   {
+    "symbol": "FAITA",
+    "currency": "USD"
+   },
+   {
+    "symbol": "ENPI",
+    "currency": "USD"
+   },
+   {
+    "symbol": "GPPL",
+    "currency": "USD"
+   },
+   {
+    "symbol": "NDRL",
+    "currency": "USD"
+   },
+   {
+    "symbol": "PMSC",
+    "currency": "USD"
+   },
+   {
+    "symbol": "NAHO",
+    "currency": "USD"
+   },
+   {
+    "symbol": "MOIL",
+    "currency": "USD"
+   },
+   {
+    "symbol": "SPHT",
+    "currency": "USD"
+   },
+   {
+    "symbol": "GTEX",
+    "currency": "USD"
+   },
+   {
+    "symbol": "SAIB",
+    "currency": "USD"
+   },
+   {
+    "symbol": "CFGH",
+    "currency": "USD"
+   },
+   {
+    "symbol": "ELAB",
+    "currency": "USD"
+   },
+   {
+    "symbol": "VLMR",
+    "currency": "USD"
+   }
+  ],
+  "unknown_n": 0,
+  "unknown": []
+ },
+ "currency_note_ar": "الكون جنيه مصري فقط. من 298 سهمًا في الماسح: 282 بالجنيه دخلوا الحساب، وبعد فلاتر البيانات بقي 188. استُبعد 16 سهمًا بعملة غير الجنيه (TRTO USD، EGSA USD، EGBE USD، FAITA USD، ENPI USD، GPPL USD، NDRL USD، PMSC USD، NAHO USD، MOIL USD، SPHT USD، GTEX USD، SAIB USD، CFGH USD، ELAB USD، VLMR USD)، و0 سهمًا عملته غير معروفة (يُستبعد ولا يُخمَّن). العملة مقروءة من عمود currency في الماسح، لا مفترضة."
 }

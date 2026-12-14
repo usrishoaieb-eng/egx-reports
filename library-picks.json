@@ -1,12 +1,17 @@
 {
  "v": 1,
  "kind": "library-picks",
- "updated_at": "2026-12-15T00:19:47+02:00",
+ "updated_at": "2026-12-15T00:27:02+02:00",
  "session": "2026-12-14",
  "universe_note": "قواعد المكتبة المقاسة (179 قاعدة غير النماذج) على كون الجلسة نفسه. المستويات: دخول عند الإغلاق، وقف أدنى قاع ٥ جلسات ناقص ٠.٣×ATR، وهدف ٣×المخاطرة.",
  "in_sample_note": "كل الأرقام داخل العينة (١٨ شهرًا) وليست خارجها.",
+ "gates": {
+  "min_risk_pct": 1.5,
+  "min_avg_turnover_egp_20": 1000000.0,
+  "rule_ar": "الترشيح محكوم بأرضيتين مكتوبتين: مخاطرة ≥ ١.٥٪ من سعر الدخول، ومتوسط قيمة تداول ٢٠ جلسة ≥ ١ مليون جنيه (سهم «متداول»). السهم اللي تحت أي أرضية بيظهر في rules بحكمه ومش بيدخل picks خالص. أرضية المخاطرة دي أرضيتنا هنا؛ pattern-alerts.json المنشور مفيهوش بوابة مخاطرة مكتوبة، فمفيش إحالة عليها."
+ },
  "count": 179,
- "with_picks": 15,
+ "with_picks": 10,
  "rules": [
   {
    "id": "ad_line_up",
@@ -27,6 +32,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -43,26 +50,14 @@
    "reason_ar": "توقع موجب 0.110٪ لكن دون شرط الشغل (معامل ربح 1.03، رفع 0.94).",
    "frame": "يومي",
    "frame_verdict_ar": "شغالة",
-   "qualified_n": 1,
+   "qualified_n": 0,
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
-   "empty_note_ar": null,
-   "picks": [
-    {
-     "symbol": "PHTV",
-     "close": 335.0,
-     "currency": null,
-     "avg_turnover_egp_20": 993501,
-     "avg_volume_20": 2967,
-     "tradability": "سيولة ضعيفة",
-     "volume_ratio": 1.07,
-     "entry": 335.0,
-     "stop": 331.4415,
-     "target": 345.6754,
-     "rr": 3.0
-    }
-   ]
+   "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
+   "picks": []
   },
   {
    "id": "adx_new_high",
@@ -83,6 +78,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -104,6 +101,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -125,6 +124,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -146,6 +147,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -167,6 +170,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -188,6 +193,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -209,6 +216,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -230,6 +239,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -251,6 +262,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -272,6 +285,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -293,6 +308,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -314,6 +331,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -335,6 +354,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -356,6 +377,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -377,6 +400,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -398,6 +423,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -419,6 +446,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -440,6 +469,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -461,6 +492,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -482,6 +515,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -503,6 +538,13 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": null,
+   "gated_out": [
+    {
+     "symbol": "MMAT",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 597,915 جنيه — أقل من ١ مليون."
+    }
+   ],
+   "gated_out_n": 1,
    "picks": [
     {
      "symbol": "RREI",
@@ -515,19 +557,6 @@
      "entry": 2.73,
      "stop": 2.5032,
      "target": 3.4105,
-     "rr": 3.0
-    },
-    {
-     "symbol": "MMAT",
-     "close": 5.06,
-     "currency": null,
-     "avg_turnover_egp_20": 597915,
-     "avg_volume_20": 124181,
-     "tradability": "سيولة ضعيفة",
-     "volume_ratio": 2.21,
-     "entry": 5.06,
-     "stop": 4.7401,
-     "target": 6.0196,
      "rr": 3.0
     }
    ]
@@ -551,6 +580,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -572,6 +603,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -593,6 +626,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -614,6 +649,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -635,6 +672,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -656,6 +695,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -677,6 +718,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -698,6 +741,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -719,6 +764,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -739,22 +786,15 @@
    "cap": 10,
    "recommendable": true,
    "label_ar": null,
-   "empty_note_ar": null,
-   "picks": [
+   "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [
     {
      "symbol": "AMPI",
-     "close": 2.53,
-     "currency": null,
-     "avg_turnover_egp_20": 257979,
-     "avg_volume_20": 110350,
-     "tradability": "سيولة ضعيفة",
-     "volume_ratio": 2.98,
-     "entry": 2.53,
-     "stop": 2.1679,
-     "target": 3.6164,
-     "rr": 3.0
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 257,979 جنيه — أقل من ١ مليون."
     }
-   ]
+   ],
+   "gated_out_n": 1,
+   "picks": []
   },
   {
    "id": "donchian55_break",
@@ -775,6 +815,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -791,38 +833,19 @@
    "reason_ar": "توقع موجب 0.328٪ لكن دون شرط الشغل (معامل ربح 1.10، رفع 1.06).",
    "frame": "يومي",
    "frame_verdict_ar": "شغالة",
-   "qualified_n": 14,
+   "qualified_n": 13,
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": null,
-   "picks": [
+   "gated_out": [
     {
      "symbol": "AMPI",
-     "close": 2.53,
-     "currency": null,
-     "avg_turnover_egp_20": 257979,
-     "avg_volume_20": 110350,
-     "tradability": "سيولة ضعيفة",
-     "volume_ratio": 2.98,
-     "entry": 2.53,
-     "stop": 2.1679,
-     "target": 3.6164,
-     "rr": 3.0
-    },
-    {
-     "symbol": "ZMID",
-     "close": 6.02,
-     "currency": null,
-     "avg_turnover_egp_20": 80501527,
-     "avg_volume_20": 12413057,
-     "tradability": "متداول",
-     "volume_ratio": 1.55,
-     "entry": 6.02,
-     "stop": 5.9405,
-     "target": 6.2586,
-     "rr": 3.0
-    },
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 257,979 جنيه — أقل من ١ مليون."
+    }
+   ],
+   "gated_out_n": 1,
+   "picks": [
     {
      "symbol": "EHDR",
      "close": 1.95,
@@ -861,6 +884,32 @@
      "stop": 15.6022,
      "target": 17.7135,
      "rr": 3.0
+    },
+    {
+     "symbol": "GDWA",
+     "close": 0.49,
+     "currency": null,
+     "avg_turnover_egp_20": 5897383,
+     "avg_volume_20": 11227459,
+     "tradability": "متداول",
+     "volume_ratio": 1.16,
+     "entry": 0.49,
+     "stop": 0.4792,
+     "target": 0.5225,
+     "rr": 3.0
+    },
+    {
+     "symbol": "PRCL",
+     "close": 16.8,
+     "currency": null,
+     "avg_turnover_egp_20": 14369591,
+     "avg_volume_20": 773382,
+     "tradability": "متداول",
+     "volume_ratio": 1.08,
+     "entry": 16.8,
+     "stop": 16.4925,
+     "target": 17.7225,
+     "rr": 3.0
     }
    ]
   },
@@ -883,6 +932,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -904,6 +955,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -925,6 +978,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -946,6 +1001,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -967,6 +1024,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -988,6 +1047,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1009,6 +1070,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1030,6 +1093,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1051,6 +1116,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1072,6 +1139,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1093,6 +1162,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1114,6 +1185,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1135,6 +1208,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1156,6 +1231,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1177,6 +1254,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1198,6 +1277,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1219,6 +1300,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1240,6 +1323,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1261,6 +1346,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1282,6 +1369,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1303,6 +1392,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1324,6 +1415,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1345,6 +1438,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1366,6 +1461,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1387,6 +1484,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1408,6 +1507,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1429,6 +1530,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1450,6 +1553,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1471,20 +1576,14 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": null,
-   "picks": [
+   "gated_out": [
     {
      "symbol": "MMAT",
-     "close": 5.06,
-     "currency": null,
-     "avg_turnover_egp_20": 597915,
-     "avg_volume_20": 124181,
-     "tradability": "سيولة ضعيفة",
-     "volume_ratio": 2.21,
-     "entry": 5.06,
-     "stop": 4.7401,
-     "target": 6.0196,
-     "rr": 3.0
-    },
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 597,915 جنيه — أقل من ١ مليون."
+    }
+   ],
+   "gated_out_n": 1,
+   "picks": [
     {
      "symbol": "EFIH",
      "close": 23.59,
@@ -1519,6 +1618,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1540,6 +1641,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1561,6 +1664,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1582,6 +1687,17 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": null,
+   "gated_out": [
+    {
+     "symbol": "IBCT",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 391,968 جنيه — أقل من ١ مليون."
+    },
+    {
+     "symbol": "WCDF",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 572,493 جنيه — أقل من ١ مليون."
+    }
+   ],
+   "gated_out_n": 2,
    "picks": [
     {
      "symbol": "SAUD",
@@ -1610,19 +1726,6 @@
      "rr": 3.0
     },
     {
-     "symbol": "WCDF",
-     "close": 492.8,
-     "currency": null,
-     "avg_turnover_egp_20": 572493,
-     "avg_volume_20": 1136,
-     "tradability": "سيولة ضعيفة",
-     "volume_ratio": 1.58,
-     "entry": 492.8,
-     "stop": 474.1302,
-     "target": 548.8093,
-     "rr": 3.0
-    },
-    {
      "symbol": "COMI",
      "close": 124.98,
      "currency": null,
@@ -1647,6 +1750,19 @@
      "stop": 1.9662,
      "target": 2.9813,
      "rr": 3.0
+    },
+    {
+     "symbol": "KABO",
+     "close": 7.1,
+     "currency": null,
+     "avg_turnover_egp_20": 26102084,
+     "avg_volume_20": 3433000,
+     "tradability": "متداول",
+     "volume_ratio": 0.76,
+     "entry": 7.1,
+     "stop": 6.7107,
+     "target": 8.268,
+     "rr": 3.0
     }
    ]
   },
@@ -1669,6 +1785,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1690,6 +1808,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1711,6 +1831,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1732,6 +1854,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1753,6 +1877,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1774,6 +1900,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1795,20 +1923,14 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": null,
-   "picks": [
+   "gated_out": [
     {
      "symbol": "MMAT",
-     "close": 5.06,
-     "currency": null,
-     "avg_turnover_egp_20": 597915,
-     "avg_volume_20": 124181,
-     "tradability": "سيولة ضعيفة",
-     "volume_ratio": 2.21,
-     "entry": 5.06,
-     "stop": 4.7401,
-     "target": 6.0196,
-     "rr": 3.0
-    },
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 597,915 جنيه — أقل من ١ مليون."
+    }
+   ],
+   "gated_out_n": 1,
+   "picks": [
     {
      "symbol": "ETEL",
      "close": 136.0,
@@ -1856,6 +1978,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1877,6 +2001,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1898,6 +2024,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1919,6 +2047,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1940,6 +2070,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1961,6 +2093,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -1982,6 +2116,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2003,6 +2139,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2024,6 +2162,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2045,6 +2185,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2066,6 +2208,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2087,6 +2231,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2108,6 +2254,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2129,6 +2277,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2150,6 +2300,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2171,6 +2323,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2192,6 +2346,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2213,6 +2369,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2234,6 +2392,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2255,6 +2415,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2276,6 +2438,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2297,6 +2461,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2318,6 +2484,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2339,6 +2507,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": null,
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": [
     {
      "symbol": "NCCW",
@@ -2374,6 +2544,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2395,6 +2567,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2416,6 +2590,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": null,
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": [
     {
      "symbol": "ICID",
@@ -2477,6 +2653,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2497,22 +2675,15 @@
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
-   "empty_note_ar": null,
-   "picks": [
+   "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [
     {
      "symbol": "MMAT",
-     "close": 5.06,
-     "currency": null,
-     "avg_turnover_egp_20": 597915,
-     "avg_volume_20": 124181,
-     "tradability": "سيولة ضعيفة",
-     "volume_ratio": 2.21,
-     "entry": 5.06,
-     "stop": 4.7401,
-     "target": 6.0196,
-     "rr": 3.0
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 597,915 جنيه — أقل من ١ مليون."
     }
-   ]
+   ],
+   "gated_out_n": 1,
+   "picks": []
   },
   {
    "id": "ma5_20_cross",
@@ -2533,6 +2704,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2554,6 +2727,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2575,6 +2750,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2596,6 +2773,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2617,6 +2796,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2638,6 +2819,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2658,22 +2841,15 @@
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
-   "empty_note_ar": null,
-   "picks": [
+   "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [
     {
      "symbol": "MMAT",
-     "close": 5.06,
-     "currency": null,
-     "avg_turnover_egp_20": 597915,
-     "avg_volume_20": 124181,
-     "tradability": "سيولة ضعيفة",
-     "volume_ratio": 2.21,
-     "entry": 5.06,
-     "stop": 4.7401,
-     "target": 6.0196,
-     "rr": 3.0
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 597,915 جنيه — أقل من ١ مليون."
     }
-   ]
+   ],
+   "gated_out_n": 1,
+   "picks": []
   },
   {
    "id": "mtf_d_w_up",
@@ -2694,6 +2870,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2715,6 +2893,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2736,6 +2916,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2757,6 +2939,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2778,6 +2962,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2799,6 +2985,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2820,6 +3008,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2841,6 +3031,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2862,6 +3054,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2883,6 +3077,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2904,6 +3100,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2925,6 +3123,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2946,6 +3146,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -2967,20 +3169,14 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": null,
-   "picks": [
+   "gated_out": [
     {
      "symbol": "MMAT",
-     "close": 5.06,
-     "currency": null,
-     "avg_turnover_egp_20": 597915,
-     "avg_volume_20": 124181,
-     "tradability": "سيولة ضعيفة",
-     "volume_ratio": 2.21,
-     "entry": 5.06,
-     "stop": 4.7401,
-     "target": 6.0196,
-     "rr": 3.0
-    },
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 597,915 جنيه — أقل من ١ مليون."
+    }
+   ],
+   "gated_out_n": 1,
+   "picks": [
     {
      "symbol": "MAAL",
      "close": 5.94,
@@ -3032,6 +3228,19 @@
      "stop": 9.1377,
      "target": 12.3069,
      "rr": 3.0
+    },
+    {
+     "symbol": "EMFD",
+     "close": 12.36,
+     "currency": null,
+     "avg_turnover_egp_20": 47962397,
+     "avg_volume_20": 3853387,
+     "tradability": "متداول",
+     "volume_ratio": 0.54,
+     "entry": 12.36,
+     "stop": 11.7812,
+     "target": 14.0965,
+     "rr": 3.0
     }
    ]
   },
@@ -3054,6 +3263,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3075,6 +3286,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3096,6 +3309,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3117,6 +3332,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3138,6 +3355,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3159,6 +3378,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3180,6 +3401,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3201,6 +3424,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3222,6 +3447,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3243,6 +3470,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3264,6 +3493,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3285,6 +3516,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3306,6 +3539,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3327,6 +3562,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3348,6 +3585,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3368,22 +3607,15 @@
    "cap": 10,
    "recommendable": true,
    "label_ar": null,
-   "empty_note_ar": null,
-   "picks": [
+   "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [
     {
      "symbol": "FTNS",
-     "close": 0.854,
-     "currency": null,
-     "avg_turnover_egp_20": 698232,
-     "avg_volume_20": 746646,
-     "tradability": "سيولة ضعيفة",
-     "volume_ratio": 0.68,
-     "entry": 0.854,
-     "stop": 0.8045,
-     "target": 1.0024,
-     "rr": 3.0
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 698,232 جنيه — أقل من ١ مليون."
     }
-   ]
+   ],
+   "gated_out_n": 1,
+   "picks": []
   },
   {
    "id": "rsi50_cross",
@@ -3404,6 +3636,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3425,6 +3659,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3446,6 +3682,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3467,6 +3705,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3488,6 +3728,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3509,6 +3751,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3530,6 +3774,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3551,6 +3797,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3572,6 +3820,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3593,6 +3843,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3614,6 +3866,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3635,6 +3889,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3656,6 +3912,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": null,
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": [
     {
      "symbol": "MAAL",
@@ -3743,6 +4001,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3764,6 +4024,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3785,6 +4047,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3806,6 +4070,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3827,6 +4093,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3848,6 +4116,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3869,6 +4139,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3890,6 +4162,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3911,6 +4185,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3932,6 +4208,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3953,6 +4231,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3974,6 +4254,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -3995,6 +4277,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -4016,6 +4300,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -4037,6 +4323,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -4058,6 +4346,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -4079,20 +4369,14 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": null,
-   "picks": [
+   "gated_out": [
     {
      "symbol": "MMAT",
-     "close": 5.06,
-     "currency": null,
-     "avg_turnover_egp_20": 597915,
-     "avg_volume_20": 124181,
-     "tradability": "سيولة ضعيفة",
-     "volume_ratio": 2.21,
-     "entry": 5.06,
-     "stop": 4.7401,
-     "target": 6.0196,
-     "rr": 3.0
-    },
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 597,915 جنيه — أقل من ١ مليون."
+    }
+   ],
+   "gated_out_n": 1,
+   "picks": [
     {
      "symbol": "EFID",
      "close": 21.2,
@@ -4140,6 +4424,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -4161,6 +4447,8 @@
    "recommendable": true,
    "label_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -4182,6 +4470,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -4203,6 +4493,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -4224,6 +4516,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -4245,6 +4539,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -4266,6 +4562,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   },
   {
@@ -4287,6 +4585,8 @@
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": []
   }
  ]

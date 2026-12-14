@@ -36,14 +36,14 @@
    "movements_ar": "نموذج قاع ثلاثي على فريم ٤ ساعات",
    "conflicting_ar": null
   },
-  "EBSC": {
+  "RREI": {
    "rules_n": 1,
    "rules": [
     "patterns_60"
    ],
    "movements_n": 1,
-   "movements_ar": "نموذج قاع ثلاثي على فريم ساعة",
-   "conflicting_ar": "رأس وكتفين على اليومي: خط عنق 1.48 تحت السعر بـ7.5٪، وهدف مقاس 1.26 + قمة ثلاثية على اليومي: خط عنق 1.40 تحت السعر بـ12.5٪، وهدف مقاس 1.10"
+   "movements_ar": "نموذج رأس وكتفين مقلوب على فريم ساعة",
+   "conflicting_ar": null
   },
   "ICID": {
    "rules_n": 1,
@@ -63,13 +63,31 @@
    "movements_ar": "نموذج قاع ثلاثي على فريم ساعة",
    "conflicting_ar": null
   },
-  "RREI": {
+  "EBSC": {
    "rules_n": 1,
    "rules": [
     "patterns_60"
    ],
    "movements_n": 1,
-   "movements_ar": "نموذج رأس وكتفين مقلوب على فريم ساعة",
+   "movements_ar": "نموذج قاع ثلاثي على فريم ساعة",
+   "conflicting_ar": "رأس وكتفين على اليومي: خط عنق 1.48 تحت السعر بـ7.5٪، وهدف مقاس 1.26 + قمة ثلاثية على اليومي: خط عنق 1.40 تحت السعر بـ12.5٪، وهدف مقاس 1.10"
+  },
+  "FAITA": {
+   "rules_n": 1,
+   "rules": [
+    "fib_levels"
+   ],
+   "movements_n": 1,
+   "movements_ar": "لمس مستوى فيبوناتشي",
+   "conflicting_ar": "قمة ثلاثية على اليومي: خط عنق 1.00 تحت السعر بـ2.0٪، وهدف مقاس 0.98"
+  },
+  "FAIT": {
+   "rules_n": 1,
+   "rules": [
+    "fib_levels"
+   ],
+   "movements_n": 1,
+   "movements_ar": "لمس مستوى فيبوناتشي",
    "conflicting_ar": null
   },
   "CCRS": {
@@ -81,24 +99,6 @@
    "movements_ar": "لمس مستوى فيبوناتشي",
    "conflicting_ar": "رأس وكتفين على اليومي: خط عنق 2.34 تحت السعر بـ3.4٪، وهدف مقاس 2.19"
   },
-  "ICFC": {
-   "rules_n": 1,
-   "rules": [
-    "fib_levels"
-   ],
-   "movements_n": 1,
-   "movements_ar": "لمس مستوى فيبوناتشي",
-   "conflicting_ar": null
-  },
-  "FAIT": {
-   "rules_n": 1,
-   "rules": [
-    "fib_levels"
-   ],
-   "movements_n": 1,
-   "movements_ar": "لمس مستوى فيبوناتشي",
-   "conflicting_ar": null
-  },
   "CSAG": {
    "rules_n": 1,
    "rules": [
@@ -108,14 +108,14 @@
    "movements_ar": "لمس مستوى فيبوناتشي",
    "conflicting_ar": null
   },
-  "FAITA": {
+  "ICFC": {
    "rules_n": 1,
    "rules": [
     "fib_levels"
    ],
    "movements_n": 1,
    "movements_ar": "لمس مستوى فيبوناتشي",
-   "conflicting_ar": "قمة ثلاثية على اليومي: خط عنق 1.00 تحت السعر بـ2.0٪، وهدف مقاس 0.98"
+   "conflicting_ar": null
   },
   "TRTO": {
    "rules_n": 1,
@@ -244,7 +244,7 @@
    }
   }
  },
- "updated_at": "2026-12-14T20:02:38+02:00",
+ "updated_at": "2026-12-14T20:10:47+02:00",
  "session": "2026-12-14",
  "for_session": "2026-12-15",
  "universe_note": "الأسهم من كون الجلسة نفسه (195 سهمًا بشموع كافية). كل صف يحمل نفس المستويات المستخدمة في بقية الملفات: دخول عند الإغلاق، وقف أدنى قاع ٥ جلسات ناقص ٠.٣×ATR، وهدف ٣×المخاطرة، إلا حيث للقاعدة مستوياتها الخاصة.",
@@ -256,13 +256,15 @@
    "verdict": "شغالة",
    "frame": "يومي",
    "in_sample": true,
-   "sort_ar": "بترتيب القائمة المؤكدة نفسه.",
+   "sort_ar": "الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة أولًا، ثم الاسم أبجديًا وعند التساوي: الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة، ثم الاسم أبجديًا.",
+   "qualified_n": 1,
    "picks": [
     {
      "symbol": "AMPI",
      "name_ar": "AL Moasher Pay for Electronic Payment and Collection (S.A.E)",
      "close": 2.53,
      "path": "base_breakout",
+     "volume_ratio": 2.98,
      "entry": 2.41,
      "stop": 2.16,
      "target": 3.16,
@@ -281,13 +283,15 @@
    "verdict": "شغالة",
    "frame": "يومي",
    "in_sample": true,
-   "sort_ar": "بترتيب القائمة المؤكدة نفسه.",
+   "sort_ar": "الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة أولًا، ثم الاسم أبجديًا وعند التساوي: الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة، ثم الاسم أبجديًا.",
+   "qualified_n": 1,
    "picks": [
     {
      "symbol": "AMPI",
      "name_ar": "AL Moasher Pay for Electronic Payment and Collection (S.A.E)",
      "close": 2.53,
      "path": "base_breakout",
+     "volume_ratio": 2.98,
      "entry": 2.41,
      "stop": 2.16,
      "target": 3.16,
@@ -306,7 +310,8 @@
    "verdict": "اتقاست وطلعت صفر",
    "frame": "يومي",
    "in_sample": true,
-   "sort_ar": null,
+   "sort_ar": "الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة أولًا، ثم الاسم أبجديًا وعند التساوي: الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة، ثم الاسم أبجديًا.",
+   "qualified_n": 0,
    "picks": [],
    "warning_ar": null,
    "empty_note_ar": "قاعدة قياس لا تُنتج أسماء اليوم."
@@ -317,7 +322,8 @@
    "verdict": "شغالة",
    "frame": "يومي",
    "in_sample": true,
-   "sort_ar": "الأقرب لأعلى ٥٢ أسبوع أولًا.",
+   "sort_ar": "الأقرب لأعلى ٥٢ أسبوع أولًا وعند التساوي: الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة، ثم الاسم أبجديًا.",
+   "qualified_n": 0,
    "picks": [],
    "warning_ar": null,
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة."
@@ -328,19 +334,20 @@
    "verdict": "شغالة",
    "frame": "يومي",
    "in_sample": true,
-   "sort_ar": "الأعلى حجمًا نسبةً لمتوسطه أولًا.",
+   "sort_ar": "الأعلى حجمًا نسبةً لمتوسطه أولًا وعند التساوي: الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة، ثم الاسم أبجديًا.",
+   "qualified_n": 1,
    "picks": [
     {
      "symbol": "AMPI",
      "name_ar": "AL Moasher Pay for Electronic Payment and Collection (S.A.E)",
      "close": 2.53,
+     "volume_ratio": 2.98,
      "entry": 2.53,
      "stop": 2.1679,
      "target": 3.6164,
      "rr": 3.0,
      "why_ar": "عند أعلى ٢٠ جلسة بحجم 3.0× متوسطه، وقوة نسبية +6.8% في شهر.",
      "matched_at": "2026-12-14",
-     "volume_ratio": 2.98,
      "rs_1m_pct": 6.75
     }
    ],
@@ -353,7 +360,8 @@
    "verdict": "اتقاست وطلعت صفر",
    "frame": "يومي",
    "in_sample": true,
-   "sort_ar": null,
+   "sort_ar": "الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة أولًا، ثم الاسم أبجديًا وعند التساوي: الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة، ثم الاسم أبجديًا.",
+   "qualified_n": 0,
    "picks": [],
    "warning_ar": null,
    "empty_note_ar": "القياس قال إن الشرط أضعف من العشوائية (رفع ٠.٧١)، فلا تُعرض له صفوف."
@@ -364,7 +372,8 @@
    "verdict": "شغالة",
    "frame": "يومي",
    "in_sample": true,
-   "sort_ar": "بترتيب صفوف النماذج نفسه.",
+   "sort_ar": "الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة أولًا، ثم الاسم أبجديًا وعند التساوي: الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة، ثم الاسم أبجديًا.",
+   "qualified_n": 0,
    "picks": [],
    "warning_ar": null,
    "empty_note_ar": "مفيش مطابقة لهذا النموذج على اليومي النهاردة."
@@ -375,28 +384,16 @@
    "verdict": "شغالة",
    "frame": "يومي",
    "in_sample": true,
-   "sort_ar": "بترتيب صفوف النماذج نفسه.",
+   "sort_ar": "الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة أولًا، ثم الاسم أبجديًا وعند التساوي: الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة، ثم الاسم أبجديًا.",
+   "qualified_n": 2,
    "picks": [
-    {
-     "symbol": "SNFC",
-     "name_ar": "Sharkia National Food",
-     "close": 11.93,
-     "pattern_key": "inverse_hs",
-     "pattern_ar": null,
-     "entry": 11.62,
-     "stop": 11.0,
-     "target": 13.48,
-     "rr": 3.0,
-     "why_ar": "نموذج الرأس والكتفين المقلوب مؤكد على اليومي: خط العنق 11.62، الإبطال 11.0، وقياس النموذج 13.15. الدخول عند خط العنق وهدف١ ٣×المخاطرة.",
-     "matched_at": "2026-12-14",
-     "entry_note_ar": "الدخول 11.6200 أقل من الإغلاق 11.9300 بـ2.6% — تنفيذ فقط لو رجع السعر للمستوى."
-    },
     {
      "symbol": "AMPI",
      "name_ar": "AL Moasher Pay for Electronic Payment and Collection (S.A.E)",
      "close": 2.53,
      "pattern_key": "inverse_hs",
      "pattern_ar": null,
+     "volume_ratio": 2.98,
      "entry": 2.28,
      "stop": 2.23,
      "target": 2.43,
@@ -404,6 +401,21 @@
      "why_ar": "نموذج الرأس والكتفين المقلوب مؤكد على اليومي: خط العنق 2.28، الإبطال 2.23، وقياس النموذج 2.44. الدخول عند خط العنق وهدف١ ٣×المخاطرة.",
      "matched_at": "2026-12-14",
      "entry_note_ar": "الدخول 2.2800 أقل من الإغلاق 2.5300 بـ9.9% — تنفيذ فقط لو رجع السعر للمستوى."
+    },
+    {
+     "symbol": "SNFC",
+     "name_ar": "Sharkia National Food",
+     "close": 11.93,
+     "pattern_key": "inverse_hs",
+     "pattern_ar": null,
+     "volume_ratio": 1.03,
+     "entry": 11.62,
+     "stop": 11.0,
+     "target": 13.48,
+     "rr": 3.0,
+     "why_ar": "نموذج الرأس والكتفين المقلوب مؤكد على اليومي: خط العنق 11.62، الإبطال 11.0، وقياس النموذج 13.15. الدخول عند خط العنق وهدف١ ٣×المخاطرة.",
+     "matched_at": "2026-12-14",
+     "entry_note_ar": "الدخول 11.6200 أقل من الإغلاق 11.9300 بـ2.6% — تنفيذ فقط لو رجع السعر للمستوى."
     }
    ],
    "warning_ar": null,
@@ -415,7 +427,8 @@
    "verdict": "ضعيفة",
    "frame": "يومي",
    "in_sample": true,
-   "sort_ar": "بترتيب صفوف النماذج نفسه.",
+   "sort_ar": "الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة أولًا، ثم الاسم أبجديًا وعند التساوي: الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة، ثم الاسم أبجديًا.",
+   "qualified_n": 0,
    "picks": [],
    "warning_ar": null,
    "empty_note_ar": "مفيش مطابقة لهذا النموذج على اليومي النهاردة."
@@ -426,7 +439,8 @@
    "verdict": "مش مثبتة",
    "frame": "يومي",
    "in_sample": true,
-   "sort_ar": "بترتيب صفوف النماذج نفسه.",
+   "sort_ar": "الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة أولًا، ثم الاسم أبجديًا وعند التساوي: الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة، ثم الاسم أبجديًا.",
+   "qualified_n": 0,
    "picks": [],
    "warning_ar": null,
    "empty_note_ar": "مفيش مطابقة لهذا النموذج على اليومي النهاردة."
@@ -437,29 +451,16 @@
    "verdict": "اتقاست وطلعت صفر",
    "frame": "٤ ساعات",
    "in_sample": true,
-   "sort_ar": "بترتيب مطابقات الفريم.",
+   "sort_ar": "الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة أولًا، ثم الاسم أبجديًا وعند التساوي: الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة، ثم الاسم أبجديًا.",
+   "qualified_n": 3,
    "picks": [
-    {
-     "symbol": "SNFC",
-     "name_ar": "Sharkia National Food",
-     "pattern_key": "triple_bottom",
-     "pattern_ar": "القاع الثلاثي",
-     "frame_label": "٤ ساعات",
-     "close": 11.93,
-     "entry": 11.44,
-     "stop": 11.16,
-     "target": 12.28,
-     "rr": 3.0,
-     "why_ar": "مطابقة القاع الثلاثي على فريم ٤ ساعات — الفريم بلا ميزة مقاسة.",
-     "matched_at": "2026-12-14",
-     "entry_note_ar": "الدخول 11.4400 أقل من الإغلاق 11.9300 بـ4.1% — تنفيذ فقط لو رجع السعر للمستوى."
-    },
     {
      "symbol": "SAUD",
      "name_ar": "Al Baraka Bank Egypt",
      "pattern_key": "triple_bottom",
      "pattern_ar": "القاع الثلاثي",
      "frame_label": "٤ ساعات",
+     "volume_ratio": 12.52,
      "close": 23.29,
      "entry": 23.0,
      "stop": 21.7,
@@ -475,6 +476,7 @@
      "pattern_key": "triple_bottom",
      "pattern_ar": "القاع الثلاثي",
      "frame_label": "٤ ساعات",
+     "volume_ratio": 2.98,
      "close": 2.53,
      "entry": 2.34,
      "stop": 2.2,
@@ -483,6 +485,22 @@
      "why_ar": "مطابقة القاع الثلاثي على فريم ٤ ساعات — الفريم بلا ميزة مقاسة.",
      "matched_at": "2026-12-14",
      "entry_note_ar": "الدخول 2.3400 أقل من الإغلاق 2.5300 بـ7.5% — تنفيذ فقط لو رجع السعر للمستوى."
+    },
+    {
+     "symbol": "SNFC",
+     "name_ar": "Sharkia National Food",
+     "pattern_key": "triple_bottom",
+     "pattern_ar": "القاع الثلاثي",
+     "frame_label": "٤ ساعات",
+     "volume_ratio": 1.03,
+     "close": 11.93,
+     "entry": 11.44,
+     "stop": 11.16,
+     "target": 12.28,
+     "rr": 3.0,
+     "why_ar": "مطابقة القاع الثلاثي على فريم ٤ ساعات — الفريم بلا ميزة مقاسة.",
+     "matched_at": "2026-12-14",
+     "entry_note_ar": "الدخول 11.4400 أقل من الإغلاق 11.9300 بـ4.1% — تنفيذ فقط لو رجع السعر للمستوى."
     }
    ],
    "warning_ar": "حكم القياس على القاعدة نفسها: اتقاست وطلعت صفر. الأسماء دي مطابقة للشرط النهاردة، لكن القياس مايدعمش القاعدة، فمش توصية.",
@@ -494,22 +512,24 @@
    "verdict": "اتقاست وطلعت صفر",
    "frame": "ساعة",
    "in_sample": true,
-   "sort_ar": "بترتيب مطابقات الفريم.",
+   "sort_ar": "الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة أولًا، ثم الاسم أبجديًا وعند التساوي: الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة، ثم الاسم أبجديًا.",
+   "qualified_n": 4,
    "picks": [
     {
-     "symbol": "EBSC",
-     "name_ar": "Osool ESB Securities Brokerage",
-     "pattern_key": "triple_bottom",
-     "pattern_ar": "القاع الثلاثي",
+     "symbol": "RREI",
+     "name_ar": "Arab Real Estate Investment Co.",
+     "pattern_key": "inverse_hs",
+     "pattern_ar": "الرأس والكتفين المقلوب",
      "frame_label": "ساعة",
-     "close": 1.6,
-     "entry": 1.54,
-     "stop": 1.51,
-     "target": 1.63,
+     "volume_ratio": 4.28,
+     "close": 2.73,
+     "entry": 2.65,
+     "stop": 2.64,
+     "target": 2.68,
      "rr": 3.0,
-     "why_ar": "مطابقة القاع الثلاثي على فريم ساعة — الفريم بلا ميزة مقاسة.",
+     "why_ar": "مطابقة الرأس والكتفين المقلوب على فريم ساعة — الفريم بلا ميزة مقاسة.",
      "matched_at": "2026-12-14",
-     "entry_note_ar": "الدخول 1.5400 أقل من الإغلاق 1.6000 بـ3.8% — تنفيذ فقط لو رجع السعر للمستوى."
+     "entry_note_ar": "الدخول 2.6500 أقل من الإغلاق 2.7300 بـ2.9% — تنفيذ فقط لو رجع السعر للمستوى."
     },
     {
      "symbol": "ICID",
@@ -517,6 +537,7 @@
      "pattern_key": "triple_bottom",
      "pattern_ar": "القاع الثلاثي",
      "frame_label": "ساعة",
+     "volume_ratio": 1.92,
      "close": 18.34,
      "entry": 17.72,
      "stop": 17.25,
@@ -532,6 +553,7 @@
      "pattern_key": "triple_bottom",
      "pattern_ar": "القاع الثلاثي",
      "frame_label": "ساعة",
+     "volume_ratio": 1.23,
      "close": 50.05,
      "entry": 49.4,
      "stop": 47.0,
@@ -542,19 +564,20 @@
      "entry_note_ar": "الدخول 49.4000 أقل من الإغلاق 50.0500 بـ1.3% — تنفيذ فقط لو رجع السعر للمستوى."
     },
     {
-     "symbol": "RREI",
-     "name_ar": "Arab Real Estate Investment Co.",
-     "pattern_key": "inverse_hs",
-     "pattern_ar": "الرأس والكتفين المقلوب",
+     "symbol": "EBSC",
+     "name_ar": "Osool ESB Securities Brokerage",
+     "pattern_key": "triple_bottom",
+     "pattern_ar": "القاع الثلاثي",
      "frame_label": "ساعة",
-     "close": 2.73,
-     "entry": 2.65,
-     "stop": 2.64,
-     "target": 2.68,
+     "volume_ratio": 0.8,
+     "close": 1.6,
+     "entry": 1.54,
+     "stop": 1.51,
+     "target": 1.63,
      "rr": 3.0,
-     "why_ar": "مطابقة الرأس والكتفين المقلوب على فريم ساعة — الفريم بلا ميزة مقاسة.",
+     "why_ar": "مطابقة القاع الثلاثي على فريم ساعة — الفريم بلا ميزة مقاسة.",
      "matched_at": "2026-12-14",
-     "entry_note_ar": "الدخول 2.6500 أقل من الإغلاق 2.7300 بـ2.9% — تنفيذ فقط لو رجع السعر للمستوى."
+     "entry_note_ar": "الدخول 1.5400 أقل من الإغلاق 1.6000 بـ3.8% — تنفيذ فقط لو رجع السعر للمستوى."
     }
    ],
    "warning_ar": "حكم القياس على القاعدة نفسها: اتقاست وطلعت صفر. الأسماء دي مطابقة للشرط النهاردة، لكن القياس مايدعمش القاعدة، فمش توصية.",
@@ -566,27 +589,17 @@
    "verdict": "اتقاست وطلعت صفر",
    "frame": "يومي",
    "in_sample": true,
-   "sort_ar": "المستوى الأقرب للقاع (٢٣.٦٪) أولًا.",
+   "sort_ar": "المستوى الأقرب للقاع (٢٣.٦٪) أولًا وعند التساوي: الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة، ثم الاسم أبجديًا.",
+   "qualified_n": 31,
    "picks": [
     {
-     "symbol": "CCRS",
-     "name_ar": "Gulf Canadian Real Estate Investment Co.",
-     "close": 2.42,
-     "entry": 2.4307,
-     "stop": 2.1348,
-     "target": 3.3185,
-     "rr": 3.0,
-     "why_ar": "السعر عند مستوى فيبوناتشي 23.6% من آخر موجة (٦٠ جلسة).",
-     "matched_at": "2026-12-14",
-     "fib_ratio": 0.236
-    },
-    {
-     "symbol": "ICFC",
-     "name_ar": "International Co. for Fertilizers & Chemicals",
-     "close": 27.78,
-     "entry": 27.932,
-     "stop": 26.8132,
-     "target": 31.2883,
+     "symbol": "FAITA",
+     "name_ar": "Faisal Islamic Bank of Egypt",
+     "close": 1.02,
+     "volume_ratio": 4.25,
+     "entry": 1.0182,
+     "stop": 0.9966,
+     "target": 1.0831,
      "rr": 3.0,
      "why_ar": "السعر عند مستوى فيبوناتشي 23.6% من آخر موجة (٦٠ جلسة).",
      "matched_at": "2026-12-14",
@@ -596,6 +609,7 @@
      "symbol": "FAIT",
      "name_ar": "Faisal Islamic Bank of Egypt",
      "close": 47.89,
+     "volume_ratio": 2.0,
      "entry": 47.9918,
      "stop": 44.6024,
      "target": 58.16,
@@ -605,9 +619,23 @@
      "fib_ratio": 0.236
     },
     {
+     "symbol": "CCRS",
+     "name_ar": "Gulf Canadian Real Estate Investment Co.",
+     "close": 2.42,
+     "volume_ratio": 1.89,
+     "entry": 2.4307,
+     "stop": 2.1348,
+     "target": 3.3185,
+     "rr": 3.0,
+     "why_ar": "السعر عند مستوى فيبوناتشي 23.6% من آخر موجة (٦٠ جلسة).",
+     "matched_at": "2026-12-14",
+     "fib_ratio": 0.236
+    },
+    {
      "symbol": "CSAG",
      "name_ar": "Canal Shipping Agencies Co.",
      "close": 34.99,
+     "volume_ratio": 0.92,
      "entry": 35.3185,
      "stop": 34.0048,
      "target": 39.2595,
@@ -617,12 +645,13 @@
      "fib_ratio": 0.236
     },
     {
-     "symbol": "FAITA",
-     "name_ar": "Faisal Islamic Bank of Egypt",
-     "close": 1.02,
-     "entry": 1.0182,
-     "stop": 0.9966,
-     "target": 1.0831,
+     "symbol": "ICFC",
+     "name_ar": "International Co. for Fertilizers & Chemicals",
+     "close": 27.78,
+     "volume_ratio": 0.83,
+     "entry": 27.932,
+     "stop": 26.8132,
+     "target": 31.2883,
      "rr": 3.0,
      "why_ar": "السعر عند مستوى فيبوناتشي 23.6% من آخر موجة (٦٠ جلسة).",
      "matched_at": "2026-12-14",
@@ -638,7 +667,8 @@
    "verdict": "اتقاست وطلعت صفر",
    "frame": "يومي",
    "in_sample": true,
-   "sort_ar": null,
+   "sort_ar": "الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة أولًا، ثم الاسم أبجديًا وعند التساوي: الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة، ثم الاسم أبجديًا.",
+   "qualified_n": 0,
    "picks": [],
    "warning_ar": null,
    "empty_note_ar": "القياس قال إن الانضغاط يسبق نطاقًا أضيق لا أوسع، فالقاعدة لا تُنتج صفوفًا. مفيش صفوف معروضة."
@@ -649,12 +679,14 @@
    "verdict": "شغالة",
    "frame": "يومي",
    "in_sample": true,
-   "sort_ar": "الأبعد فوق الباند العلوي أولًا.",
+   "sort_ar": "الأبعد فوق الباند العلوي أولًا وعند التساوي: الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة، ثم الاسم أبجديًا.",
+   "qualified_n": 2,
    "picks": [
     {
      "symbol": "AMPI",
      "name_ar": "AL Moasher Pay for Electronic Payment and Collection (S.A.E)",
      "close": 2.53,
+     "volume_ratio": 2.98,
      "entry": 2.53,
      "stop": 2.1679,
      "target": 3.6164,
@@ -667,6 +699,7 @@
      "symbol": "TRTO",
      "name_ar": "TransOceans Tours",
      "close": 0.06,
+     "volume_ratio": 0.0,
      "entry": 0.06,
      "stop": 0.0575,
      "target": 0.0674,
@@ -685,12 +718,14 @@
    "verdict": "ضعيفة",
    "frame": "يومي",
    "in_sample": true,
-   "sort_ar": "الأدنى RSI أولًا.",
+   "sort_ar": "الأدنى RSI أولًا وعند التساوي: الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة، ثم الاسم أبجديًا.",
+   "qualified_n": 9,
    "picks": [
     {
      "symbol": "CPCI",
      "name_ar": "Kahira Pharmaceuticals & Chemical Industries Co.",
      "close": 473.56,
+     "volume_ratio": 2.56,
      "entry": 473.56,
      "stop": 456.718,
      "target": 524.086,
@@ -703,6 +738,7 @@
      "symbol": "ELWA",
      "name_ar": "Elwadi for International Investment & Development",
      "close": 0.93,
+     "volume_ratio": 1.84,
      "entry": 0.93,
      "stop": 0.9146,
      "target": 0.9762,
@@ -715,6 +751,7 @@
      "symbol": "EXPA",
      "name_ar": "Export Development Bank of Egypt",
      "close": 12.8,
+     "volume_ratio": 0.46,
      "entry": 12.8,
      "stop": 12.5838,
      "target": 13.4487,
@@ -727,6 +764,7 @@
      "symbol": "ADCI",
      "name_ar": "Arab Pharmaceuticals",
      "close": 215,
+     "volume_ratio": 0.51,
      "entry": 215.0,
      "stop": 208.1034,
      "target": 235.6898,
@@ -739,6 +777,7 @@
      "symbol": "CLHO",
      "name_ar": "Cleopatra Hospital Company",
      "close": 12.21,
+     "volume_ratio": 1.02,
      "entry": 12.21,
      "stop": 11.9549,
      "target": 12.9752,
@@ -757,12 +796,14 @@
    "verdict": "اتقاست وطلعت صفر",
    "frame": "يومي",
    "in_sample": true,
-   "sort_ar": "الأقل تصحيحًا أولًا.",
+   "sort_ar": "الأقل تصحيحًا أولًا وعند التساوي: الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة، ثم الاسم أبجديًا.",
+   "qualified_n": 1,
    "picks": [
     {
      "symbol": "ETEL",
      "name_ar": "Telecom Egypt",
      "close": 136,
+     "volume_ratio": 0.71,
      "entry": 136.0,
      "stop": 126.8886,
      "target": 147.0,
@@ -781,13 +822,15 @@
    "verdict": "شغالة",
    "frame": "يومي",
    "in_sample": true,
-   "sort_ar": "بترتيب القائمة المؤكدة نفسه.",
+   "sort_ar": "الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة أولًا، ثم الاسم أبجديًا وعند التساوي: الحجم الأعلى نسبةً لمتوسط ٢٠ جلسة، ثم الاسم أبجديًا.",
+   "qualified_n": 1,
    "picks": [
     {
      "symbol": "AMPI",
      "name_ar": "AL Moasher Pay for Electronic Payment and Collection (S.A.E)",
      "close": 2.53,
      "path": "base_breakout",
+     "volume_ratio": 2.98,
      "entry": 2.41,
      "stop": 2.16,
      "target": 3.16,

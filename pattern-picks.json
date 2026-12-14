@@ -3,9 +3,9 @@
  "kind": "pattern-picks",
  "session_date": "2026-12-14",
  "for_session": "2026-12-15",
- "generated_at": "2026-12-14T21:58:01+02:00",
+ "generated_at": "2026-12-14T22:26:50+02:00",
  "frozen": true,
- "rule": "النماذج التي أنشأت صفوفًا: القاع الثلاثي والرأس والكتفين المقلوب فقط — النوعان الوحيدان اللذان تجاوزا الأساس العشوائي بعيّنة ≥١٠٠ صفقة ومعامل ربح ≥١.٥ عند هدف ٣×المخاطرة.",
+ "rule": "النماذج التي أنشأت صفوفًا: القاع الثلاثي والرأس والكتفين المقلوب. العتبة ٢٠٠ صفقة على النوع: القاع الثلاثي ٤٥٥ صفقة (PF 1.94) فبيدخل كفرصة، والرأس والكتفين المقلوب ١٥١ صفقة (PF 2.21) فبيتعرض «مش مثبتة» بمستوياته ومش محسوب فرصة.",
  "entry_rule": "الدخول بافتتاح الجلسة التالية بحد مطاردة 2٪ فوق خط العنق؛ وما تجاوز الحد يصبح مراقبة مشروطة بمستوى تفعيل = خط العنق والمسافة مطبوعة.",
  "levels_rule": "دخول = خط العنق، وقف = إبطال النموذج، هدف١ = ٣×المخاطرة، هدف٢ = قياس النموذج نفسه.",
  "counts": {
@@ -18,9 +18,9 @@
   },
   "opportunities": 0,
   "enterable": 0,
-  "informational": 1,
-  "chase_blocked": 1,
-  "spent": 1,
+  "informational": 2,
+  "chase_blocked": 2,
+  "spent": 0,
   "types": [
    "inverse_hs"
   ]
@@ -368,7 +368,7 @@
  },
  "count": 0,
  "opportunity_count_note": "العدّ الفرص = الصفوف القابلة للدخول فقط. صفوف المراقبة معلوماتية وليست فرصًا ولا تدخل العدّ.",
- "tab_line": "مطابقات النماذج اليوم: 2 — فرص قابلة للدخول بافتتاح الغد: 0 — صفوف معلوماتية (ذهبت قبل الافتتاح، ليست فرصًا): 1 — انتهت بعد تجاوز هدف١: 1. توقع هدف قياس النموذج المقاس +0.777% للصفقة، وهدف ٣×المخاطرة +1.796%, والأساس العشوائي +1.177%. الصفوف المعلوماتية ليست صفقات: الدخول عند إعادة اختبار خط العنق قاس +0.239% للصفقة.",
+ "tab_line": "مطابقات النماذج اليوم: 2 — فرص قابلة للدخول بافتتاح الغد: 0 — صفوف معلوماتية (ذهبت قبل الافتتاح، ليست فرصًا): 2 — انتهت بعد تجاوز هدف١: 0. توقع هدف قياس النموذج المقاس +0.777% للصفقة، وهدف ٣×المخاطرة +1.796%, والأساس العشوائي +1.177%. الصفوف المعلوماتية ليست صفقات: الدخول عند إعادة اختبار خط العنق قاس +0.239% للصفقة.",
  "message": "مفيش صف نموذج قابل للدخول بافتتاح الغد.",
  "rows": [],
  "conditional_watch": [
@@ -377,8 +377,8 @@
    "name": "Sharkia National Food",
    "frame": "D",
    "frame_label": "يومي",
-   "tier": "مراقبة معلوماتية",
-   "state": "مراقبة معلوماتية",
+   "tier": "مش مثبتة",
+   "state": "مش مثبتة",
    "source": "نماذج",
    "patterns": [
     {
@@ -386,7 +386,74 @@
      "name_ar": "الرأس والكتفين المقلوب",
      "neckline": 11.62,
      "measured_target": 13.15,
-     "invalidation": 11.0
+     "invalidation": 11.0,
+     "shape": {
+      "pattern": "inverse_hs",
+      "name_ar": "الرأس والكتفين المقلوب",
+      "frame": "D",
+      "frame_label_ar": "يومي",
+      "state": "مؤكد",
+      "drawable": true,
+      "points": [
+       {
+        "t": "2026-10-19",
+        "price": 10.8,
+        "label_ar": "كتف أيسر"
+       },
+       {
+        "t": "2026-10-20",
+        "price": 11.33,
+        "label_ar": "قمة بين الكتفين"
+       },
+       {
+        "t": "2026-10-26",
+        "price": 10.08,
+        "label_ar": "رأس"
+       },
+       {
+        "t": "2026-11-18",
+        "price": 11.48,
+        "label_ar": "قمة بين الكتفين"
+       },
+       {
+        "t": "2026-11-22",
+        "price": 11.0,
+        "label_ar": "كتف أيمن"
+       }
+      ],
+      "neckline": {
+       "anchors": [
+        {
+         "t": "2026-10-20",
+         "price": 11.33
+        },
+        {
+         "t": "2026-11-18",
+         "price": 11.48
+        }
+       ],
+       "slope_per_bar": 0.00749998,
+       "value_at_detect_bar": 11.615,
+       "detect_t": "2026-12-14"
+      },
+      "invalidation": {
+       "price": 11.0
+      },
+      "measured_target": {
+       "price": 13.15
+      },
+      "edge": {
+       "n": 151,
+       "metric": "next_open_3R",
+       "expectancy_pct": 2.203,
+       "pf": 2.21,
+       "measured_target_n": 146,
+       "measured_target_expectancy_pct": 1.174,
+       "measured_target_pf": 1.68,
+       "note_ar": "أقل من ٢٠٠ صفقة = مفيش إحصاء يُقرأ، الرقم n بس."
+      },
+      "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم."
+     }
     }
    ],
    "path": "pattern:inverse_hs",
@@ -413,25 +480,22 @@
    "measured_3R_avg_pct": 2.203,
    "measured_target_avg_pct": 1.174,
    "reason": "نموذج الرأس والكتفين المقلوب مؤكد على اليومي: خط العنق 11.62، الإبطال 11.0، وقياس النموذج 13.15. الدخول عند خط العنق وهدف١ ٣×المخاطرة.",
-   "close_above_neck_pct": 2.67,
+   "type_measured_n": 151,
+   "type_validated": false,
    "informational": true,
    "counted_as_opportunity": false,
-   "trigger": 11.62,
-   "trigger_condition": "عودة السعر ولمسه خط العنق 11.62 ثم إغلاق فوقه",
-   "why_watch": "الإغلاق 11.93 أعلى من خط العنق 11.62 بـ2.7% — الصفقة بدأت قبل الجلسة القادمة، والافتتاح لن يعطي سعر الدخول. لا تُشترى الآن؛ تنتظر عودة السعر للمستوى.",
+   "why_not_ar": "نوع النموذج مقاس على 151 صفقة على اليومي، أقل من 200، فمفيش إحصاء يُقرأ. الصف بيُعرض بمستوياته لكنه مش فرصة ومش محسوب في العدّ.",
    "measured_line": "نوع النموذج مقاس على 151 صفقة: هدف١ ٣×المخاطرة +2.203% للصفقة (PF 2.21)، وهدف٢ قياس النموذج +1.174% (PF 1.68)",
    "measurement_status": "مقيس",
    "currency": "EGP"
-  }
- ],
- "spent": [
+  },
   {
    "sym": "AMPI",
    "name": "AL Moasher Pay for Electronic Payment and Collection (S.A.E)",
    "frame": "D",
    "frame_label": "يومي",
-   "tier": "انتهى",
-   "state": "انتهى",
+   "tier": "مش مثبتة",
+   "state": "مش مثبتة",
    "source": "نماذج",
    "patterns": [
     {
@@ -439,7 +503,74 @@
      "name_ar": "الرأس والكتفين المقلوب",
      "neckline": 2.28,
      "measured_target": 2.44,
-     "invalidation": 2.23
+     "invalidation": 2.23,
+     "shape": {
+      "pattern": "inverse_hs",
+      "name_ar": "الرأس والكتفين المقلوب",
+      "frame": "D",
+      "frame_label_ar": "يومي",
+      "state": "مؤكد",
+      "drawable": true,
+      "points": [
+       {
+        "t": "2026-11-03",
+        "price": 2.2,
+        "label_ar": "كتف أيسر"
+       },
+       {
+        "t": "2026-11-10",
+        "price": 2.49,
+        "label_ar": "قمة بين الكتفين"
+       },
+       {
+        "t": "2026-11-23",
+        "price": 2.12,
+        "label_ar": "رأس"
+       },
+       {
+        "t": "2026-11-26",
+        "price": 2.39,
+        "label_ar": "قمة بين الكتفين"
+       },
+       {
+        "t": "2026-12-01",
+        "price": 2.23,
+        "label_ar": "كتف أيمن"
+       }
+      ],
+      "neckline": {
+       "anchors": [
+        {
+         "t": "2026-11-10",
+         "price": 2.49
+        },
+        {
+         "t": "2026-11-26",
+         "price": 2.39
+        }
+       ],
+       "slope_per_bar": -0.0090909,
+       "value_at_detect_bar": 2.2809,
+       "detect_t": "2026-12-14"
+      },
+      "invalidation": {
+       "price": 2.23
+      },
+      "measured_target": {
+       "price": 2.4418
+      },
+      "edge": {
+       "n": 151,
+       "metric": "next_open_3R",
+       "expectancy_pct": 2.203,
+       "pf": 2.21,
+       "measured_target_n": 146,
+       "measured_target_expectancy_pct": 1.174,
+       "measured_target_pf": 1.68,
+       "note_ar": "أقل من ٢٠٠ صفقة = مفيش إحصاء يُقرأ، الرقم n بس."
+      },
+      "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم."
+     }
     }
    ],
    "path": "pattern:inverse_hs",
@@ -466,16 +597,95 @@
    "measured_3R_avg_pct": 2.203,
    "measured_target_avg_pct": 1.174,
    "reason": "نموذج الرأس والكتفين المقلوب مؤكد على اليومي: خط العنق 2.28، الإبطال 2.23، وقياس النموذج 2.44. الدخول عند خط العنق وهدف١ ٣×المخاطرة.",
-   "close_above_neck_pct": 10.96,
-   "why_spent": "الإغلاق 2.53 تجاوز هدف١ 2.43 بالفعل (11.0% فوق الدخول) — الصفقة استُهلكت ولا تُعرض.",
+   "type_measured_n": 151,
+   "type_validated": false,
+   "informational": true,
+   "counted_as_opportunity": false,
+   "why_not_ar": "نوع النموذج مقاس على 151 صفقة على اليومي، أقل من 200، فمفيش إحصاء يُقرأ. الصف بيُعرض بمستوياته لكنه مش فرصة ومش محسوب في العدّ.",
    "measured_line": "نوع النموذج مقاس على 151 صفقة: هدف١ ٣×المخاطرة +2.203% للصفقة (PF 2.21)، وهدف٢ قياس النموذج +1.174% (PF 1.68)",
    "measurement_status": "مقيس",
    "currency": "EGP"
   }
  ],
+ "spent": [],
  "refused_levels": [],
  "level_rule": "كل مستوى يُفحص قبل النشر: وقف تحت الدخول، وهدف1 فوق الدخول ولا يزيد على 3x الدخول، ولا مستوى غير موجب. الصف الذي يفشل لا يُنشر ويُسجَّل في refused_levels بسببه.",
  "frame_matches": [
+  {
+   "sym": "AMPI",
+   "name": "AL Moasher Pay for Electronic Payment and Collection (S.A.E)",
+   "frame": "240",
+   "frame_label": "٤ ساعات",
+   "key": "triple_bottom",
+   "name_ar": "القاع الثلاثي",
+   "state": "مؤكد",
+   "neckline": 2.34,
+   "measured_target": 2.48,
+   "invalidation": 2.2,
+   "measurement_status": "مقيس",
+   "expectancy_avg_pct": 0.835,
+   "expectancy_n": 318,
+   "expectancy_pf": 1.3,
+   "confirmed": false,
+   "counted_as_opportunity": false,
+   "shape": {
+    "pattern": "triple_bottom",
+    "name_ar": "القاع الثلاثي",
+    "frame": "240",
+    "frame_label_ar": "٤ ساعات",
+    "state": "مؤكد",
+    "drawable": true,
+    "points": [
+     {
+      "t": "2026-12-07",
+      "price": 2.23,
+      "label_ar": "قاع١"
+     },
+     {
+      "t": "2026-12-08",
+      "price": 2.34,
+      "label_ar": "قمة بين القاعين"
+     },
+     {
+      "t": "2026-12-08",
+      "price": 2.23,
+      "label_ar": "قاع٢"
+     },
+     {
+      "t": "2026-12-10",
+      "price": 2.2,
+      "label_ar": "قاع٣"
+     }
+    ],
+    "neckline": {
+     "anchors": [
+      {
+       "t": "2026-12-08",
+       "price": 2.34
+      }
+     ],
+     "slope_per_bar": null,
+     "value_at_detect_bar": 2.34,
+     "detect_t": "2026-12-14"
+    },
+    "invalidation": {
+     "price": 2.2
+    },
+    "measured_target": {
+     "price": 2.48
+    },
+    "edge": {
+     "n": 318,
+     "metric": "frame_measured",
+     "expectancy_pct": 0.835,
+     "pf": 1.3,
+     "note_ar": "قياس فريم ٤ ساعات؛ وأقل من ٢٠٠ صفقة = مفيش إحصاء يُقرأ."
+    },
+    "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم."
+   },
+   "note": "معلوماتي: مطابقة على فريم ٤ ساعات، ولا تُنشئ صفًا مؤكدًا ولا تدخل عدّ الفرص.",
+   "currency": "EGP"
+  },
   {
    "sym": "SNFC",
    "name": "Sharkia National Food",
@@ -493,6 +703,70 @@
    "expectancy_pf": 1.3,
    "confirmed": false,
    "counted_as_opportunity": false,
+   "shape": {
+    "pattern": "triple_bottom",
+    "name_ar": "القاع الثلاثي",
+    "frame": "240",
+    "frame_label_ar": "٤ ساعات",
+    "state": "مؤكد",
+    "drawable": true,
+    "points": [
+     {
+      "t": "2026-11-26",
+      "price": 11.16,
+      "label_ar": "قاع١"
+     },
+     {
+      "t": "2026-11-29",
+      "price": 11.35,
+      "label_ar": "قمة بين القاعين"
+     },
+     {
+      "t": "2026-11-30",
+      "price": 11.17,
+      "label_ar": "قاع٢"
+     },
+     {
+      "t": "2026-12-01",
+      "price": 11.44,
+      "label_ar": "قمة بين القاعين"
+     },
+     {
+      "t": "2026-12-02",
+      "price": 11.18,
+      "label_ar": "قاع٣"
+     }
+    ],
+    "neckline": {
+     "anchors": [
+      {
+       "t": "2026-11-29",
+       "price": 11.35
+      },
+      {
+       "t": "2026-12-01",
+       "price": 11.44
+      }
+     ],
+     "slope_per_bar": null,
+     "value_at_detect_bar": 11.44,
+     "detect_t": "2026-12-14"
+    },
+    "invalidation": {
+     "price": 11.16
+    },
+    "measured_target": {
+     "price": 11.72
+    },
+    "edge": {
+     "n": 318,
+     "metric": "frame_measured",
+     "expectancy_pct": 0.835,
+     "pf": 1.3,
+     "note_ar": "قياس فريم ٤ ساعات؛ وأقل من ٢٠٠ صفقة = مفيش إحصاء يُقرأ."
+    },
+    "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم."
+   },
    "note": "معلوماتي: مطابقة على فريم ٤ ساعات، ولا تُنشئ صفًا مؤكدًا ولا تدخل عدّ الفرص.",
    "currency": "EGP"
   },
@@ -513,67 +787,71 @@
    "expectancy_pf": 1.3,
    "confirmed": false,
    "counted_as_opportunity": false,
+   "shape": {
+    "pattern": "triple_bottom",
+    "name_ar": "القاع الثلاثي",
+    "frame": "240",
+    "frame_label_ar": "٤ ساعات",
+    "state": "مؤكد",
+    "drawable": true,
+    "points": [
+     {
+      "t": "2026-11-22",
+      "price": 22.15,
+      "label_ar": "قاع١"
+     },
+     {
+      "t": "2026-11-24",
+      "price": 22.94,
+      "label_ar": "قمة بين القاعين"
+     },
+     {
+      "t": "2026-11-26",
+      "price": 21.7,
+      "label_ar": "قاع٢"
+     },
+     {
+      "t": "2026-12-02",
+      "price": 23.0,
+      "label_ar": "قمة بين القاعين"
+     },
+     {
+      "t": "2026-12-02",
+      "price": 21.7,
+      "label_ar": "قاع٣"
+     }
+    ],
+    "neckline": {
+     "anchors": [
+      {
+       "t": "2026-11-24",
+       "price": 22.94
+      },
+      {
+       "t": "2026-12-02",
+       "price": 23.0
+      }
+     ],
+     "slope_per_bar": null,
+     "value_at_detect_bar": 23.0,
+     "detect_t": "2026-12-14"
+    },
+    "invalidation": {
+     "price": 21.7
+    },
+    "measured_target": {
+     "price": 24.3
+    },
+    "edge": {
+     "n": 318,
+     "metric": "frame_measured",
+     "expectancy_pct": 0.835,
+     "pf": 1.3,
+     "note_ar": "قياس فريم ٤ ساعات؛ وأقل من ٢٠٠ صفقة = مفيش إحصاء يُقرأ."
+    },
+    "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم."
+   },
    "note": "معلوماتي: مطابقة على فريم ٤ ساعات، ولا تُنشئ صفًا مؤكدًا ولا تدخل عدّ الفرص.",
-   "currency": "EGP"
-  },
-  {
-   "sym": "AMPI",
-   "name": "AL Moasher Pay for Electronic Payment and Collection (S.A.E)",
-   "frame": "240",
-   "frame_label": "٤ ساعات",
-   "key": "triple_bottom",
-   "name_ar": "القاع الثلاثي",
-   "state": "مؤكد",
-   "neckline": 2.34,
-   "measured_target": 2.48,
-   "invalidation": 2.2,
-   "measurement_status": "مقيس",
-   "expectancy_avg_pct": 0.835,
-   "expectancy_n": 318,
-   "expectancy_pf": 1.3,
-   "confirmed": false,
-   "counted_as_opportunity": false,
-   "note": "معلوماتي: مطابقة على فريم ٤ ساعات، ولا تُنشئ صفًا مؤكدًا ولا تدخل عدّ الفرص.",
-   "currency": "EGP"
-  },
-  {
-   "sym": "GIHD",
-   "name": "Gharbia Islamic Housing Development",
-   "frame": "60",
-   "frame_label": "ساعة",
-   "key": "triple_bottom",
-   "name_ar": "القاع الثلاثي",
-   "state": "مؤكد",
-   "neckline": 49.4,
-   "measured_target": 51.8,
-   "invalidation": 47.0,
-   "measurement_status": "مقيس",
-   "expectancy_avg_pct": -2.176,
-   "expectancy_n": 374,
-   "expectancy_pf": 0.46,
-   "confirmed": false,
-   "counted_as_opportunity": false,
-   "note": "معلوماتي: مطابقة على فريم ساعة، ولا تُنشئ صفًا مؤكدًا ولا تدخل عدّ الفرص.",
-   "currency": "EGP"
-  },
-  {
-   "sym": "EBSC",
-   "name": "Osool ESB Securities Brokerage",
-   "frame": "60",
-   "frame_label": "ساعة",
-   "key": "triple_bottom",
-   "name_ar": "القاع الثلاثي",
-   "state": "مؤكد",
-   "neckline": 1.54,
-   "measured_target": 1.57,
-   "invalidation": 1.51,
-   "measurement_status": "مقيس",
-   "expectancy_avg_pct": -2.176,
-   "expectancy_n": 374,
-   "expectancy_pf": 0.46,
-   "confirmed": false,
-   "counted_as_opportunity": false,
-   "note": "معلوماتي: مطابقة على فريم ساعة، ولا تُنشئ صفًا مؤكدًا ولا تدخل عدّ الفرص.",
    "currency": "EGP"
   },
   {
@@ -593,6 +871,61 @@
    "expectancy_pf": 0.46,
    "confirmed": false,
    "counted_as_opportunity": false,
+   "shape": {
+    "pattern": "triple_bottom",
+    "name_ar": "القاع الثلاثي",
+    "frame": "60",
+    "frame_label_ar": "ساعة",
+    "state": "مؤكد",
+    "drawable": true,
+    "points": [
+     {
+      "t": "2026-12-09",
+      "price": 17.25,
+      "label_ar": "قاع١"
+     },
+     {
+      "t": "2026-12-09",
+      "price": 17.25,
+      "label_ar": "قاع٢"
+     },
+     {
+      "t": "2026-12-10",
+      "price": 17.72,
+      "label_ar": "قمة بين القاعين"
+     },
+     {
+      "t": "2026-12-10",
+      "price": 17.3,
+      "label_ar": "قاع٣"
+     }
+    ],
+    "neckline": {
+     "anchors": [
+      {
+       "t": "2026-12-10",
+       "price": 17.72
+      }
+     ],
+     "slope_per_bar": null,
+     "value_at_detect_bar": 17.72,
+     "detect_t": "2026-12-14"
+    },
+    "invalidation": {
+     "price": 17.25
+    },
+    "measured_target": {
+     "price": 18.19
+    },
+    "edge": {
+     "n": 374,
+     "metric": "frame_measured",
+     "expectancy_pct": -2.176,
+     "pf": 0.46,
+     "note_ar": "قياس فريم ساعة؛ وأقل من ٢٠٠ صفقة = مفيش إحصاء يُقرأ."
+    },
+    "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم."
+   },
    "note": "معلوماتي: مطابقة على فريم ساعة، ولا تُنشئ صفًا مؤكدًا ولا تدخل عدّ الفرص.",
    "currency": "EGP"
   },
@@ -613,6 +946,238 @@
    "expectancy_pf": 0.83,
    "confirmed": false,
    "counted_as_opportunity": false,
+   "shape": {
+    "pattern": "inverse_hs",
+    "name_ar": "الرأس والكتفين المقلوب",
+    "frame": "60",
+    "frame_label_ar": "ساعة",
+    "state": "مؤكد",
+    "drawable": true,
+    "points": [
+     {
+      "t": "2026-12-07",
+      "price": 2.6,
+      "label_ar": "كتف أيسر"
+     },
+     {
+      "t": "2026-12-08",
+      "price": 2.77,
+      "label_ar": "قمة بين الكتفين"
+     },
+     {
+      "t": "2026-12-09",
+      "price": 2.55,
+      "label_ar": "رأس"
+     },
+     {
+      "t": "2026-12-10",
+      "price": 2.72,
+      "label_ar": "قمة بين الكتفين"
+     },
+     {
+      "t": "2026-12-10",
+      "price": 2.64,
+      "label_ar": "كتف أيمن"
+     }
+    ],
+    "neckline": {
+     "anchors": [
+      {
+       "t": "2026-12-08",
+       "price": 2.77
+      },
+      {
+       "t": "2026-12-10",
+       "price": 2.72
+      }
+     ],
+     "slope_per_bar": -0.005,
+     "value_at_detect_bar": 2.65,
+     "detect_t": "2026-12-14"
+    },
+    "invalidation": {
+     "price": 2.64
+    },
+    "measured_target": {
+     "price": 2.75
+    },
+    "edge": {
+     "n": 91,
+     "metric": "frame_measured",
+     "expectancy_pct": -0.534,
+     "pf": 0.83,
+     "note_ar": "قياس فريم ساعة؛ وأقل من ٢٠٠ صفقة = مفيش إحصاء يُقرأ."
+    },
+    "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم."
+   },
+   "note": "معلوماتي: مطابقة على فريم ساعة، ولا تُنشئ صفًا مؤكدًا ولا تدخل عدّ الفرص.",
+   "currency": "EGP"
+  },
+  {
+   "sym": "EBSC",
+   "name": "Osool ESB Securities Brokerage",
+   "frame": "60",
+   "frame_label": "ساعة",
+   "key": "triple_bottom",
+   "name_ar": "القاع الثلاثي",
+   "state": "مؤكد",
+   "neckline": 1.54,
+   "measured_target": 1.57,
+   "invalidation": 1.51,
+   "measurement_status": "مقيس",
+   "expectancy_avg_pct": -2.176,
+   "expectancy_n": 374,
+   "expectancy_pf": 0.46,
+   "confirmed": false,
+   "counted_as_opportunity": false,
+   "shape": {
+    "pattern": "triple_bottom",
+    "name_ar": "القاع الثلاثي",
+    "frame": "60",
+    "frame_label_ar": "ساعة",
+    "state": "مؤكد",
+    "drawable": true,
+    "points": [
+     {
+      "t": "2026-12-06",
+      "price": 1.51,
+      "label_ar": "قاع١"
+     },
+     {
+      "t": "2026-12-06",
+      "price": 1.51,
+      "label_ar": "قاع٢"
+     },
+     {
+      "t": "2026-12-06",
+      "price": 1.54,
+      "label_ar": "قمة بين القاعين"
+     },
+     {
+      "t": "2026-12-07",
+      "price": 1.54,
+      "label_ar": "قمة بين القاعين"
+     },
+     {
+      "t": "2026-12-07",
+      "price": 1.51,
+      "label_ar": "قاع٣"
+     }
+    ],
+    "neckline": {
+     "anchors": [
+      {
+       "t": "2026-12-06",
+       "price": 1.54
+      },
+      {
+       "t": "2026-12-07",
+       "price": 1.54
+      }
+     ],
+     "slope_per_bar": null,
+     "value_at_detect_bar": 1.54,
+     "detect_t": "2026-12-14"
+    },
+    "invalidation": {
+     "price": 1.51
+    },
+    "measured_target": {
+     "price": 1.57
+    },
+    "edge": {
+     "n": 374,
+     "metric": "frame_measured",
+     "expectancy_pct": -2.176,
+     "pf": 0.46,
+     "note_ar": "قياس فريم ساعة؛ وأقل من ٢٠٠ صفقة = مفيش إحصاء يُقرأ."
+    },
+    "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم."
+   },
+   "note": "معلوماتي: مطابقة على فريم ساعة، ولا تُنشئ صفًا مؤكدًا ولا تدخل عدّ الفرص.",
+   "currency": "EGP"
+  },
+  {
+   "sym": "GIHD",
+   "name": "Gharbia Islamic Housing Development",
+   "frame": "60",
+   "frame_label": "ساعة",
+   "key": "triple_bottom",
+   "name_ar": "القاع الثلاثي",
+   "state": "مؤكد",
+   "neckline": 49.4,
+   "measured_target": 51.8,
+   "invalidation": 47.0,
+   "measurement_status": "مقيس",
+   "expectancy_avg_pct": -2.176,
+   "expectancy_n": 374,
+   "expectancy_pf": 0.46,
+   "confirmed": false,
+   "counted_as_opportunity": false,
+   "shape": {
+    "pattern": "triple_bottom",
+    "name_ar": "القاع الثلاثي",
+    "frame": "60",
+    "frame_label_ar": "ساعة",
+    "state": "مؤكد",
+    "drawable": true,
+    "points": [
+     {
+      "t": "2026-12-06",
+      "price": 47.0,
+      "label_ar": "قاع١"
+     },
+     {
+      "t": "2026-12-06",
+      "price": 49.4,
+      "label_ar": "قمة بين القاعين"
+     },
+     {
+      "t": "2026-12-07",
+      "price": 48.01,
+      "label_ar": "قاع٢"
+     },
+     {
+      "t": "2026-12-08",
+      "price": 49.39,
+      "label_ar": "قمة بين القاعين"
+     },
+     {
+      "t": "2026-12-08",
+      "price": 47.1,
+      "label_ar": "قاع٣"
+     }
+    ],
+    "neckline": {
+     "anchors": [
+      {
+       "t": "2026-12-06",
+       "price": 49.4
+      },
+      {
+       "t": "2026-12-08",
+       "price": 49.39
+      }
+     ],
+     "slope_per_bar": null,
+     "value_at_detect_bar": 49.4,
+     "detect_t": "2026-12-14"
+    },
+    "invalidation": {
+     "price": 47.0
+    },
+    "measured_target": {
+     "price": 51.8
+    },
+    "edge": {
+     "n": 374,
+     "metric": "frame_measured",
+     "expectancy_pct": -2.176,
+     "pf": 0.46,
+     "note_ar": "قياس فريم ساعة؛ وأقل من ٢٠٠ صفقة = مفيش إحصاء يُقرأ."
+    },
+    "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم."
+   },
    "note": "معلوماتي: مطابقة على فريم ساعة، ولا تُنشئ صفًا مؤكدًا ولا تدخل عدّ الفرص.",
    "currency": "EGP"
   }
@@ -713,7 +1278,47 @@
   "excluded_n": 16,
   "excluded": [
    {
-    "symbol": "TRTO",
+    "symbol": "ENPI",
+    "currency": "USD"
+   },
+   {
+    "symbol": "FAITA",
+    "currency": "USD"
+   },
+   {
+    "symbol": "GTEX",
+    "currency": "USD"
+   },
+   {
+    "symbol": "NAHO",
+    "currency": "USD"
+   },
+   {
+    "symbol": "CFGH",
+    "currency": "USD"
+   },
+   {
+    "symbol": "SAIB",
+    "currency": "USD"
+   },
+   {
+    "symbol": "VLMR",
+    "currency": "USD"
+   },
+   {
+    "symbol": "PMSC",
+    "currency": "USD"
+   },
+   {
+    "symbol": "MOIL",
+    "currency": "USD"
+   },
+   {
+    "symbol": "NDRL",
+    "currency": "USD"
+   },
+   {
+    "symbol": "SPHT",
     "currency": "USD"
    },
    {
@@ -725,60 +1330,20 @@
     "currency": "USD"
    },
    {
-    "symbol": "FAITA",
-    "currency": "USD"
-   },
-   {
-    "symbol": "ENPI",
-    "currency": "USD"
-   },
-   {
     "symbol": "GPPL",
     "currency": "USD"
    },
    {
-    "symbol": "NDRL",
-    "currency": "USD"
-   },
-   {
-    "symbol": "PMSC",
-    "currency": "USD"
-   },
-   {
-    "symbol": "NAHO",
-    "currency": "USD"
-   },
-   {
-    "symbol": "MOIL",
-    "currency": "USD"
-   },
-   {
-    "symbol": "SPHT",
-    "currency": "USD"
-   },
-   {
-    "symbol": "GTEX",
-    "currency": "USD"
-   },
-   {
-    "symbol": "SAIB",
-    "currency": "USD"
-   },
-   {
-    "symbol": "CFGH",
+    "symbol": "TRTO",
     "currency": "USD"
    },
    {
     "symbol": "ELAB",
-    "currency": "USD"
-   },
-   {
-    "symbol": "VLMR",
     "currency": "USD"
    }
   ],
   "unknown_n": 0,
   "unknown": []
  },
- "currency_note_ar": "الكون جنيه مصري فقط. من 298 سهمًا في الماسح: 282 بالجنيه دخلوا الحساب، وبعد فلاتر البيانات بقي 188. استُبعد 16 سهمًا بعملة غير الجنيه (TRTO USD، EGSA USD، EGBE USD، FAITA USD، ENPI USD، GPPL USD، NDRL USD، PMSC USD، NAHO USD، MOIL USD، SPHT USD، GTEX USD، SAIB USD، CFGH USD، ELAB USD، VLMR USD)، و0 سهمًا عملته غير معروفة (يُستبعد ولا يُخمَّن). العملة مقروءة من عمود currency في الماسح، لا مفترضة."
+ "currency_note_ar": "الكون جنيه مصري فقط. من 298 سهمًا في الماسح: 282 بالجنيه دخلوا الحساب، وبعد فلاتر البيانات بقي 188. استُبعد 16 سهمًا بعملة غير الجنيه (ENPI USD، FAITA USD، GTEX USD، NAHO USD، CFGH USD، SAIB USD، VLMR USD، PMSC USD، MOIL USD، NDRL USD، SPHT USD، EGSA USD، EGBE USD، GPPL USD، TRTO USD، ELAB USD)، و0 سهمًا عملته غير معروفة (يُستبعد ولا يُخمَّن). العملة مقروءة من عمود currency في الماسح، لا مفترضة."
 }

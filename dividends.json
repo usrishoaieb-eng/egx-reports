@@ -1,8 +1,32 @@
 {
  "v": 1,
  "kind": "dividends",
- "events_total": 269,
- "events_matched_to_our_bars": 69,
+ "events_total": 261,
+ "events_matched_to_our_bars": 64,
+ "rows_n": 261,
+ "distinct_symbol_record_pairs": 260,
+ "duplicates_merged_n": 8,
+ "duplicates_needing_source_check": [
+  {
+   "symbol": "COMI",
+   "record_date": "2026-04-01",
+   "coupons": [
+    1.75,
+    6.0
+   ]
+  }
+ ],
+ "record_date_shifted_n": 55,
+ "payment_date_shifted_n": 78,
+ "record_date_weekend_n": 47,
+ "payment_date_weekend_n": 69,
+ "record_date_closure_n": 8,
+ "payment_date_closure_n": 9,
+ "shift_breakdown_ar": "الإزاحة بتشمل الويكند (جمعة/سبت) وإغلاقات وسط الأسبوع داخل مدى تقويمنا. الأرقام مفصولة: weekend_n وclosure_n.",
+ "coupon_announced_n": 56,
+ "coupon_null_n": 205,
+ "coupon_null_note_ar": "كل صف null عليه coupon_state_ar بيشرح السبب من raw_value. أي متوسط كوبون لازم يعلن مقامه = coupon_announced_n.",
+ "weekend_rule_ar": "الجمعة والسبت مش أيام تداول/تسوية هنا: record_date_effective وpayment_date_effective = أول يوم تداول بعد التاريخ، والأصل ما اتغيرش.",
  "record_date_min": "2009-03-31",
  "record_date_max": "2026-12-25",
  "source": "egxhub.com/CorporateActions (رمز + تاريخ استحقاق + كوبون)",
@@ -12,25 +36,16 @@
    "symbol": "SKPC",
    "record_date": "2026-12-15",
    "payment_date": "2026-12-27",
-   "coupon_egp": null,
-   "status": "قائم للاستحقاق",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
-  },
-  {
-   "symbol": "SKPC",
-   "record_date": "2026-12-15",
-   "payment_date": "2026-12-27",
    "coupon_egp": 0.5,
    "status": "قائم للاستحقاق",
-   "raw_value": "0.50 ج.م للسهم الواحد"
-  },
-  {
-   "symbol": "CSAG",
-   "record_date": "2026-12-16",
-   "payment_date": "2026-12-28",
-   "coupon_egp": null,
-   "status": "قائم للاستحقاق",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "0.50 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 0.5 ج.م للسهم",
+   "record_date_effective": "2026-12-15",
+   "payment_date_effective": "2026-12-27",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "CSAG",
@@ -38,7 +53,14 @@
    "payment_date": "2026-12-28",
    "coupon_egp": 3.16,
    "status": "قائم للاستحقاق",
-   "raw_value": "3.16 ج.م للسهم الواحد"
+   "raw_value": "3.16 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 3.16 ج.م للسهم",
+   "record_date_effective": "2026-12-16",
+   "payment_date_effective": "2026-12-28",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "BDCA",
@@ -46,7 +68,14 @@
    "payment_date": "2026-12-28",
    "coupon_egp": null,
    "status": "قائم للاستحقاق",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-12-16",
+   "payment_date_effective": "2026-12-28",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "ARCC",
@@ -54,7 +83,14 @@
    "payment_date": "2026-12-29",
    "coupon_egp": null,
    "status": "قائم للاستحقاق",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-12-17",
+   "payment_date_effective": "2026-12-29",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "ARCC",
@@ -62,7 +98,14 @@
    "payment_date": "2026-12-30",
    "coupon_egp": null,
    "status": "قائم للاستحقاق",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-12-20",
+   "payment_date_effective": "2026-12-30",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "MBSC",
@@ -70,7 +113,14 @@
    "payment_date": "2026-12-30",
    "coupon_egp": null,
    "status": "قائم للاستحقاق",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-12-20",
+   "payment_date_effective": "2026-12-30",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "ARCC",
@@ -78,7 +128,14 @@
    "payment_date": "2027-01-02",
    "coupon_egp": null,
    "status": "قائم للاستحقاق",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-12-21",
+   "payment_date_effective": "2027-01-03",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "ORAS",
@@ -86,7 +143,14 @@
    "payment_date": "2027-01-04",
    "coupon_egp": null,
    "status": "قائم للاستحقاق",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-12-23",
+   "payment_date_effective": "2027-01-04",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MPRC",
@@ -94,7 +158,14 @@
    "payment_date": "2027-01-06",
    "coupon_egp": null,
    "status": "قائم للاستحقاق",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-12-27",
+   "payment_date_effective": "2027-01-06",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "COMI",
@@ -102,7 +173,14 @@
    "payment_date": "2009-04-12",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2009-03-31",
+   "payment_date_effective": "2009-04-12",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "ILCS",
@@ -110,7 +188,14 @@
    "payment_date": "2015-04-22",
    "coupon_egp": 0.25,
    "status": "تم التوزيع",
-   "raw_value": "0.25 ج.م للسهم الواحد"
+   "raw_value": "0.25 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 0.25 ج.م للسهم",
+   "record_date_effective": "2015-04-12",
+   "payment_date_effective": "2015-04-22",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "EGAS",
@@ -118,7 +203,14 @@
    "payment_date": "2015-04-25",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2015-04-13",
+   "payment_date_effective": "2015-04-26",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "ILCS",
@@ -126,7 +218,14 @@
    "payment_date": "2015-04-27",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2015-04-15",
+   "payment_date_effective": "2015-04-27",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "ETEL",
@@ -134,7 +233,14 @@
    "payment_date": "2015-05-05",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2015-04-23",
+   "payment_date_effective": "2015-05-05",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MFPC",
@@ -142,7 +248,14 @@
    "payment_date": "2015-05-16",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2015-05-04",
+   "payment_date_effective": "2015-05-17",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "SKPC",
@@ -150,7 +263,14 @@
    "payment_date": "2015-05-24",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2015-05-12",
+   "payment_date_effective": "2015-05-24",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "DGCF",
@@ -158,7 +278,14 @@
    "payment_date": "2015-11-23",
    "coupon_egp": 1.2,
    "status": "تم التوزيع",
-   "raw_value": "1.20 ج.م للسهم الواحد"
+   "raw_value": "1.20 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 1.2 ج.م للسهم",
+   "record_date_effective": "2015-11-11",
+   "payment_date_effective": "2015-11-23",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MBSC",
@@ -166,7 +293,14 @@
    "payment_date": "2015-11-24",
    "coupon_egp": 6.5,
    "status": "تم التوزيع",
-   "raw_value": "6.50 ج.م للسهم الواحد"
+   "raw_value": "6.50 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 6.5 ج.م للسهم",
+   "record_date_effective": "2015-11-12",
+   "payment_date_effective": "2015-11-24",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MBSC",
@@ -174,7 +308,14 @@
    "payment_date": "2015-11-25",
    "coupon_egp": 6.75,
    "status": "تم التوزيع",
-   "raw_value": "6.75 ج.م للسهم الواحد"
+   "raw_value": "6.75 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 6.75 ج.م للسهم",
+   "record_date_effective": "2015-11-15",
+   "payment_date_effective": "2015-11-25",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "MBSC",
@@ -182,7 +323,14 @@
    "payment_date": "2015-12-26",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2015-12-14",
+   "payment_date_effective": "2015-12-27",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "DGCF",
@@ -190,7 +338,14 @@
    "payment_date": "2016-01-02",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2015-12-21",
+   "payment_date_effective": "2016-01-03",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "COMI",
@@ -198,7 +353,14 @@
    "payment_date": "2016-03-09",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2016-02-28",
+   "payment_date_effective": "2016-03-09",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "JUFO",
@@ -206,7 +368,14 @@
    "payment_date": "2016-03-09",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2016-02-28",
+   "payment_date_effective": "2016-03-09",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "COMI",
@@ -214,7 +383,14 @@
    "payment_date": "2016-04-04",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2016-03-23",
+   "payment_date_effective": "2016-04-04",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "SKPC",
@@ -222,7 +398,14 @@
    "payment_date": "2016-04-09",
    "coupon_egp": 1.25,
    "status": "تم التوزيع",
-   "raw_value": "1.25 ج.م للسهم الواحد"
+   "raw_value": "1.25 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 1.25 ج.م للسهم",
+   "record_date_effective": "2016-03-28",
+   "payment_date_effective": "2016-04-10",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "MCQE",
@@ -230,7 +413,14 @@
    "payment_date": "2016-04-16",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2016-04-04",
+   "payment_date_effective": "2016-04-17",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "BONY",
@@ -238,7 +428,14 @@
    "payment_date": "2016-04-23",
    "coupon_egp": 1.5,
    "status": "تم التوزيع",
-   "raw_value": "1.50 ج.م للسهم الواحد"
+   "raw_value": "1.50 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 1.5 ج.م للسهم",
+   "record_date_effective": "2016-04-11",
+   "payment_date_effective": "2016-04-24",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "TMGH",
@@ -246,7 +443,14 @@
    "payment_date": "2016-04-25",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2016-04-13",
+   "payment_date_effective": "2016-04-25",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "ILCS",
@@ -254,7 +458,14 @@
    "payment_date": "2016-04-27",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2016-04-17",
+   "payment_date_effective": "2016-04-27",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "SUCE",
@@ -262,7 +473,14 @@
    "payment_date": "2016-04-30",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2016-04-18",
+   "payment_date_effective": "2016-05-01",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "MBSC",
@@ -270,7 +488,14 @@
    "payment_date": "2016-09-10",
    "coupon_egp": 7.5,
    "status": "تم التوزيع",
-   "raw_value": "7.50 ج.م للسهم الواحد"
+   "raw_value": "7.50 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 7.5 ج.م للسهم",
+   "record_date_effective": "2016-08-29",
+   "payment_date_effective": "2016-09-11",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "ABUK",
@@ -278,7 +503,14 @@
    "payment_date": "2016-09-21",
    "coupon_egp": 9.95,
    "status": "تم التوزيع",
-   "raw_value": "9.95 ج.م للسهم الواحد"
+   "raw_value": "9.95 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 9.95 ج.م للسهم",
+   "record_date_effective": "2016-09-11",
+   "payment_date_effective": "2016-09-21",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "AMOC",
@@ -286,7 +518,14 @@
    "payment_date": "2016-10-22",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2016-10-10",
+   "payment_date_effective": "2016-10-23",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "MHOT",
@@ -294,7 +533,14 @@
    "payment_date": "2016-10-26",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2016-10-16",
+   "payment_date_effective": "2016-10-26",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "DAPH",
@@ -302,7 +548,14 @@
    "payment_date": "2016-10-30",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2016-10-18",
+   "payment_date_effective": "2016-10-30",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MICH",
@@ -310,7 +563,14 @@
    "payment_date": "2016-11-06",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2016-10-25",
+   "payment_date_effective": "2016-11-06",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "DGCF",
@@ -318,7 +578,14 @@
    "payment_date": "2016-12-17",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2016-12-05",
+   "payment_date_effective": "2016-12-18",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "EDFM",
@@ -326,7 +593,14 @@
    "payment_date": "2016-12-28",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2016-12-18",
+   "payment_date_effective": "2016-12-28",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "POUL",
@@ -334,7 +608,14 @@
    "payment_date": "2017-03-19",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2017-03-07",
+   "payment_date_effective": "2017-03-19",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EKHO",
@@ -342,7 +623,14 @@
    "payment_date": "2017-03-28",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2017-03-16",
+   "payment_date_effective": "2017-03-28",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "ARCC",
@@ -350,7 +638,14 @@
    "payment_date": "2017-05-02",
    "coupon_egp": 0.53,
    "status": "تم التوزيع",
-   "raw_value": "0.53 ج.م للسهم الواحد"
+   "raw_value": "0.53 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 0.53 ج.م للسهم",
+   "record_date_effective": "2017-04-20",
+   "payment_date_effective": "2017-05-02",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "SKPC",
@@ -358,7 +653,14 @@
    "payment_date": "2017-05-03",
    "coupon_egp": 1.6,
    "status": "تم التوزيع",
-   "raw_value": "1.60 ج.م للسهم الواحد"
+   "raw_value": "1.60 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 1.6 ج.م للسهم",
+   "record_date_effective": "2017-04-23",
+   "payment_date_effective": "2017-05-03",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "ETEL",
@@ -366,7 +668,14 @@
    "payment_date": "2017-05-09",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2017-04-27",
+   "payment_date_effective": "2017-05-09",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "COSG",
@@ -374,7 +683,14 @@
    "payment_date": "2017-05-09",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2017-04-27",
+   "payment_date_effective": "2017-05-09",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EGAS",
@@ -382,7 +698,14 @@
    "payment_date": "2017-05-20",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2017-05-08",
+   "payment_date_effective": "2017-05-21",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "MFPC",
@@ -390,7 +713,14 @@
    "payment_date": "2017-05-27",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2017-05-15",
+   "payment_date_effective": "2017-05-28",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "MPCO",
@@ -398,7 +728,14 @@
    "payment_date": "2017-06-10",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2017-05-29",
+   "payment_date_effective": "2017-06-11",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "BONY",
@@ -406,7 +743,14 @@
    "payment_date": "2017-10-25",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2017-10-15",
+   "payment_date_effective": "2017-10-25",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "ABUK",
@@ -414,7 +758,14 @@
    "payment_date": "2017-10-31",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2017-10-19",
+   "payment_date_effective": "2017-10-31",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MHOT",
@@ -422,7 +773,14 @@
    "payment_date": "2017-11-05",
    "coupon_egp": 2.5,
    "status": "تم التوزيع",
-   "raw_value": "2.50 ج.م للسهم الواحد"
+   "raw_value": "2.50 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 2.5 ج.م للسهم",
+   "record_date_effective": "2017-10-24",
+   "payment_date_effective": "2017-11-05",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MBSC",
@@ -430,7 +788,14 @@
    "payment_date": "2017-11-27",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2017-11-15",
+   "payment_date_effective": "2017-11-27",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EGAL",
@@ -438,7 +803,14 @@
    "payment_date": "2017-12-05",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2017-11-23",
+   "payment_date_effective": "2017-12-05",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MBSC",
@@ -446,7 +818,14 @@
    "payment_date": "2017-12-24",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2017-12-12",
+   "payment_date_effective": "2017-12-24",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "DGCF",
@@ -454,7 +833,14 @@
    "payment_date": "2018-01-03",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2017-12-24",
+   "payment_date_effective": "2018-01-03",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "SAUD",
@@ -462,7 +848,14 @@
    "payment_date": "2018-02-07",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-01-28",
+   "payment_date_effective": "2018-02-07",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "AMOC",
@@ -470,7 +863,14 @@
    "payment_date": "2018-02-07",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-01-28",
+   "payment_date_effective": "2018-02-07",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "COMI",
@@ -478,7 +878,14 @@
    "payment_date": "2018-03-31",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-03-19",
+   "payment_date_effective": "2018-04-01",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "ETEL",
@@ -486,7 +893,14 @@
    "payment_date": "2018-04-01",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-03-20",
+   "payment_date_effective": "2018-04-01",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "HDBK",
@@ -494,7 +908,14 @@
    "payment_date": "2018-04-18",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-04-08",
+   "payment_date_effective": "2018-04-18",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "ETEL",
@@ -502,7 +923,14 @@
    "payment_date": "2018-04-24",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-04-12",
+   "payment_date_effective": "2018-04-24",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "ETEL",
@@ -510,7 +938,14 @@
    "payment_date": "2018-04-25",
    "coupon_egp": 0.25,
    "status": "تم التوزيع",
-   "raw_value": "0.25 ج.م للسهم الواحد"
+   "raw_value": "0.25 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 0.25 ج.م للسهم",
+   "record_date_effective": "2018-04-15",
+   "payment_date_effective": "2018-04-25",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "EGAS",
@@ -518,7 +953,14 @@
    "payment_date": "2018-04-25",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-04-15",
+   "payment_date_effective": "2018-04-25",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "EGAS",
@@ -526,7 +968,14 @@
    "payment_date": "2018-04-28",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-04-16",
+   "payment_date_effective": "2018-04-29",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "BONY",
@@ -534,7 +983,14 @@
    "payment_date": "2018-04-28",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-04-16",
+   "payment_date_effective": "2018-04-29",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "SAUD",
@@ -542,7 +998,14 @@
    "payment_date": "2018-04-28",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-04-16",
+   "payment_date_effective": "2018-04-29",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "EGAS",
@@ -550,7 +1013,14 @@
    "payment_date": "2018-05-21",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-05-09",
+   "payment_date_effective": "2018-05-21",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EKHO",
@@ -558,7 +1028,14 @@
    "payment_date": "2018-05-21",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-05-09",
+   "payment_date_effective": "2018-05-21",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EFIC",
@@ -566,7 +1043,14 @@
    "payment_date": "2018-05-23",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-05-13",
+   "payment_date_effective": "2018-05-23",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "ETEL",
@@ -574,7 +1058,14 @@
    "payment_date": "2018-05-26",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-05-14",
+   "payment_date_effective": "2018-05-27",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "EGAL",
@@ -582,7 +1073,14 @@
    "payment_date": "2018-06-11",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-05-30",
+   "payment_date_effective": "2018-06-11",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "BONY",
@@ -590,7 +1088,14 @@
    "payment_date": "2018-09-26",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-09-16",
+   "payment_date_effective": "2018-09-26",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "BONY",
@@ -598,7 +1103,14 @@
    "payment_date": "2018-10-22",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-10-10",
+   "payment_date_effective": "2018-10-22",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MICH",
@@ -606,7 +1118,14 @@
    "payment_date": "2018-10-27",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-10-15",
+   "payment_date_effective": "2018-10-28",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "MHOT",
@@ -614,7 +1133,14 @@
    "payment_date": "2018-10-31",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-10-21",
+   "payment_date_effective": "2018-10-31",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "EGAL",
@@ -622,7 +1148,14 @@
    "payment_date": "2018-11-05",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-10-24",
+   "payment_date_effective": "2018-11-05",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MICH",
@@ -630,7 +1163,14 @@
    "payment_date": "2018-11-18",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-11-06",
+   "payment_date_effective": "2018-11-18",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "DGCF",
@@ -638,7 +1178,14 @@
    "payment_date": "2018-12-08",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-11-26",
+   "payment_date_effective": "2018-12-09",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "MBSC",
@@ -646,7 +1193,14 @@
    "payment_date": "2018-12-12",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2018-12-02",
+   "payment_date_effective": "2018-12-12",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "ISPH",
@@ -654,7 +1208,14 @@
    "payment_date": "2019-04-03",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2019-03-24",
+   "payment_date_effective": "2019-04-03",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "COMI",
@@ -662,7 +1223,14 @@
    "payment_date": "2019-04-07",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2019-03-26",
+   "payment_date_effective": "2019-04-07",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "ISPH",
@@ -670,7 +1238,14 @@
    "payment_date": "2019-04-23",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2019-04-11",
+   "payment_date_effective": "2019-04-23",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "ISMA",
@@ -678,7 +1253,14 @@
    "payment_date": "2019-04-27",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2019-04-15",
+   "payment_date_effective": "2019-04-28",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "EGAS",
@@ -686,7 +1268,14 @@
    "payment_date": "2019-04-27",
    "coupon_egp": 1.25,
    "status": "تم التوزيع",
-   "raw_value": "1.25 ج.م للسهم الواحد"
+   "raw_value": "1.25 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 1.25 ج.م للسهم",
+   "record_date_effective": "2019-04-15",
+   "payment_date_effective": "2019-04-28",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "CSAG",
@@ -694,7 +1283,14 @@
    "payment_date": "2019-05-08",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2019-04-28",
+   "payment_date_effective": "2019-05-08",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "ALUM",
@@ -702,7 +1298,14 @@
    "payment_date": "2019-05-08",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2019-04-28",
+   "payment_date_effective": "2019-05-08",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "TMGH",
@@ -710,7 +1313,14 @@
    "payment_date": "2019-06-08",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2019-05-27",
+   "payment_date_effective": "2019-06-09",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "ORAS",
@@ -718,7 +1328,14 @@
    "payment_date": "2019-07-21",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2019-07-09",
+   "payment_date_effective": "2019-07-21",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MHOT",
@@ -726,7 +1343,14 @@
    "payment_date": "2019-09-03",
    "coupon_egp": 4.0,
    "status": "تم التوزيع",
-   "raw_value": "4.00 ج.م للسهم الواحد"
+   "raw_value": "4.00 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 4.0 ج.م للسهم",
+   "record_date_effective": "2019-08-22",
+   "payment_date_effective": "2019-09-03",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EXPA",
@@ -734,7 +1358,14 @@
    "payment_date": "2019-10-01",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2019-09-19",
+   "payment_date_effective": "2019-10-01",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "BONY",
@@ -742,7 +1373,14 @@
    "payment_date": "2019-10-02",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2019-09-22",
+   "payment_date_effective": "2019-10-02",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "MBSC",
@@ -750,7 +1388,14 @@
    "payment_date": "2019-10-19",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2019-10-07",
+   "payment_date_effective": "2019-10-20",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "EGAL",
@@ -758,15 +1403,14 @@
    "payment_date": "2019-10-22",
    "coupon_egp": 0.5,
    "status": "تم التوزيع",
-   "raw_value": "0.50 ج.م للسهم الواحد"
-  },
-  {
-   "symbol": "EGAL",
-   "record_date": "2019-10-10",
-   "payment_date": "2019-10-22",
-   "coupon_egp": null,
-   "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "0.50 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 0.5 ج.م للسهم",
+   "record_date_effective": "2019-10-10",
+   "payment_date_effective": "2019-10-22",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MHOT",
@@ -774,7 +1418,14 @@
    "payment_date": "2019-10-28",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2019-10-16",
+   "payment_date_effective": "2019-10-28",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MICH",
@@ -782,7 +1433,14 @@
    "payment_date": "2019-10-28",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2019-10-16",
+   "payment_date_effective": "2019-10-28",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MICH",
@@ -790,7 +1448,14 @@
    "payment_date": "2019-11-09",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2019-10-28",
+   "payment_date_effective": "2019-11-10",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "MBSC",
@@ -798,7 +1463,14 @@
    "payment_date": "2019-11-20",
    "coupon_egp": 11.0,
    "status": "تم التوزيع",
-   "raw_value": "11.00 ج.م للسهم الواحد"
+   "raw_value": "11.00 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 11.0 ج.م للسهم",
+   "record_date_effective": "2019-11-10",
+   "payment_date_effective": "2019-11-20",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "EGAL",
@@ -806,7 +1478,14 @@
    "payment_date": "2019-11-26",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2019-11-14",
+   "payment_date_effective": "2019-11-26",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MBSC",
@@ -814,7 +1493,14 @@
    "payment_date": "2019-11-30",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2019-11-18",
+   "payment_date_effective": "2019-12-01",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "ARCC",
@@ -822,7 +1508,14 @@
    "payment_date": "2019-12-30",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2019-12-18",
+   "payment_date_effective": "2019-12-30",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EGAS",
@@ -830,7 +1523,14 @@
    "payment_date": "2020-03-09",
    "coupon_egp": 2.5,
    "status": "تم التوزيع",
-   "raw_value": "2.50 ج.م للسهم الواحد"
+   "raw_value": "2.50 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 2.5 ج.م للسهم",
+   "record_date_effective": "2020-02-26",
+   "payment_date_effective": "2020-03-09",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "BONY",
@@ -838,7 +1538,14 @@
    "payment_date": "2020-03-21",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2020-03-09",
+   "payment_date_effective": "2020-03-22",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "MCQE",
@@ -846,7 +1553,14 @@
    "payment_date": "2020-03-31",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2020-03-19",
+   "payment_date_effective": "2020-03-31",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "ILCS",
@@ -854,7 +1568,14 @@
    "payment_date": "2020-04-01",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2020-03-22",
+   "payment_date_effective": "2020-04-01",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "HDBK",
@@ -862,7 +1583,14 @@
    "payment_date": "2020-04-27",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2020-04-15",
+   "payment_date_effective": "2020-04-27",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EGAS",
@@ -870,7 +1598,14 @@
    "payment_date": "2020-05-05",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2020-04-23",
+   "payment_date_effective": "2020-05-05",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "SAUD",
@@ -878,7 +1613,14 @@
    "payment_date": "2020-05-06",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2020-04-26",
+   "payment_date_effective": "2020-05-06",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "MCQE",
@@ -886,7 +1628,14 @@
    "payment_date": "2020-05-18",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2020-05-06",
+   "payment_date_effective": "2020-05-18",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MBSC",
@@ -894,7 +1643,14 @@
    "payment_date": "2020-10-20",
    "coupon_egp": 10.0,
    "status": "تم التوزيع",
-   "raw_value": "10.00 ج.م للسهم الواحد"
+   "raw_value": "10.00 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 10.0 ج.م للسهم",
+   "record_date_effective": "2020-10-08",
+   "payment_date_effective": "2020-10-20",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "SUGR",
@@ -902,7 +1658,14 @@
    "payment_date": "2020-10-27",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2020-10-15",
+   "payment_date_effective": "2020-10-27",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "BONY",
@@ -910,7 +1673,14 @@
    "payment_date": "2020-10-27",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2020-10-15",
+   "payment_date_effective": "2020-10-27",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MBSC",
@@ -918,7 +1688,14 @@
    "payment_date": "2020-11-10",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2020-10-29",
+   "payment_date_effective": "2020-11-10",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MICH",
@@ -926,7 +1703,14 @@
    "payment_date": "2020-11-18",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2020-11-08",
+   "payment_date_effective": "2020-11-18",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "MOIN",
@@ -934,7 +1718,14 @@
    "payment_date": "2020-11-23",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2020-11-11",
+   "payment_date_effective": "2020-11-23",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MHOT",
@@ -942,7 +1733,14 @@
    "payment_date": "2020-11-29",
    "coupon_egp": 0.35,
    "status": "تم التوزيع",
-   "raw_value": "0.35 ج.م للسهم الواحد"
+   "raw_value": "0.35 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 0.35 ج.م للسهم",
+   "record_date_effective": "2020-11-17",
+   "payment_date_effective": "2020-11-29",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MICH",
@@ -950,7 +1748,14 @@
    "payment_date": "2020-11-30",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2020-11-18",
+   "payment_date_effective": "2020-11-30",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "DGCF",
@@ -958,7 +1763,14 @@
    "payment_date": "2020-12-06",
    "coupon_egp": 3.25,
    "status": "تم التوزيع",
-   "raw_value": "3.25 ج.م للسهم الواحد"
+   "raw_value": "3.25 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 3.25 ج.م للسهم",
+   "record_date_effective": "2020-11-24",
+   "payment_date_effective": "2020-12-06",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "DGCF",
@@ -966,7 +1778,14 @@
    "payment_date": "2020-12-20",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2020-12-08",
+   "payment_date_effective": "2020-12-20",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "DOMT",
@@ -974,7 +1793,14 @@
    "payment_date": "2021-03-29",
    "coupon_egp": 0.2,
    "status": "تم التوزيع",
-   "raw_value": "0.20 ج.م للسهم الواحد"
+   "raw_value": "0.20 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 0.2 ج.م للسهم",
+   "record_date_effective": "2021-03-17",
+   "payment_date_effective": "2021-03-29",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "ETEL",
@@ -982,7 +1808,14 @@
    "payment_date": "2021-04-19",
    "coupon_egp": 0.75,
    "status": "تم التوزيع",
-   "raw_value": "0.75 ج.م للسهم الواحد"
+   "raw_value": "0.75 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 0.75 ج.م للسهم",
+   "record_date_effective": "2021-04-07",
+   "payment_date_effective": "2021-04-19",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MCQE",
@@ -990,7 +1823,14 @@
    "payment_date": "2021-04-24",
    "coupon_egp": 0.25,
    "status": "تم التوزيع",
-   "raw_value": "0.25 ج.م للسهم الواحد"
+   "raw_value": "0.25 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 0.25 ج.م للسهم",
+   "record_date_effective": "2021-04-12",
+   "payment_date_effective": "2021-04-25",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "ETEL",
@@ -998,7 +1838,14 @@
    "payment_date": "2021-05-10",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2021-04-28",
+   "payment_date_effective": "2021-05-10",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "BONY",
@@ -1006,7 +1853,14 @@
    "payment_date": "2021-07-06",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2021-06-24",
+   "payment_date_effective": "2021-07-06",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MICH",
@@ -1014,7 +1868,14 @@
    "payment_date": "2021-10-02",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2021-09-20",
+   "payment_date_effective": "2021-10-03",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "MBSC",
@@ -1022,7 +1883,14 @@
    "payment_date": "2021-10-30",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2021-10-18",
+   "payment_date_effective": "2021-10-31",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "MCQE",
@@ -1030,7 +1898,14 @@
    "payment_date": "2021-11-09",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2021-10-28",
+   "payment_date_effective": "2021-11-09",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MOIN",
@@ -1038,7 +1913,14 @@
    "payment_date": "2021-12-01",
    "coupon_egp": 0.25,
    "status": "تم التوزيع",
-   "raw_value": "0.25 ج.م للسهم الواحد"
+   "raw_value": "0.25 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 0.25 ج.م للسهم",
+   "record_date_effective": "2021-11-21",
+   "payment_date_effective": "2021-12-01",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "EGAS",
@@ -1046,7 +1928,14 @@
    "payment_date": "2022-03-13",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2022-03-01",
+   "payment_date_effective": "2022-03-13",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "SUGR",
@@ -1054,7 +1943,14 @@
    "payment_date": "2022-04-02",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2022-03-21",
+   "payment_date_effective": "2022-04-03",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "ETEL",
@@ -1062,7 +1958,14 @@
    "payment_date": "2022-04-02",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2022-03-21",
+   "payment_date_effective": "2022-04-03",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "MFPC",
@@ -1070,7 +1973,14 @@
    "payment_date": "2022-04-23",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2022-04-11",
+   "payment_date_effective": "2022-04-24",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "COMI",
@@ -1078,7 +1988,14 @@
    "payment_date": "2022-04-24",
    "coupon_egp": 1.35,
    "status": "تم التوزيع",
-   "raw_value": "1.35 ج.م للسهم الواحد"
+   "raw_value": "1.35 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 1.35 ج.م للسهم",
+   "record_date_effective": "2022-04-12",
+   "payment_date_effective": "2022-04-24",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EGAS",
@@ -1086,7 +2003,14 @@
    "payment_date": "2022-04-27",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2022-04-17",
+   "payment_date_effective": "2022-04-27",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "CIEB",
@@ -1094,7 +2018,14 @@
    "payment_date": "2022-04-30",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2022-04-18",
+   "payment_date_effective": "2022-05-01",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "MFPC",
@@ -1102,7 +2033,14 @@
    "payment_date": "2022-05-03",
    "coupon_egp": 10.0,
    "status": "تم التوزيع",
-   "raw_value": "10.00 ج.م للسهم الواحد"
+   "raw_value": "10.00 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 10.0 ج.م للسهم",
+   "record_date_effective": "2022-04-21",
+   "payment_date_effective": "2022-05-03",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EFIC",
@@ -1110,7 +2048,14 @@
    "payment_date": "2022-05-07",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2022-04-25",
+   "payment_date_effective": "2022-05-08",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "ABUK",
@@ -1118,7 +2063,14 @@
    "payment_date": "2022-05-14",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2022-05-02",
+   "payment_date_effective": "2022-05-15",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "ESRS",
@@ -1126,7 +2078,14 @@
    "payment_date": "2022-06-25",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2022-06-13",
+   "payment_date_effective": "2022-06-26",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "BONY",
@@ -1134,7 +2093,14 @@
    "payment_date": "2022-06-29",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2022-06-19",
+   "payment_date_effective": "2022-06-29",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "AMOC",
@@ -1142,7 +2108,14 @@
    "payment_date": "2022-09-24",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2022-09-12",
+   "payment_date_effective": "2022-09-25",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "MOIN",
@@ -1150,7 +2123,14 @@
    "payment_date": "2022-10-05",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2022-09-25",
+   "payment_date_effective": "2022-10-05",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "MHOT",
@@ -1158,7 +2138,14 @@
    "payment_date": "2022-10-15",
    "coupon_egp": 3.0,
    "status": "تم التوزيع",
-   "raw_value": "3.00 ج.م للسهم الواحد"
+   "raw_value": "3.00 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 3.0 ج.م للسهم",
+   "record_date_effective": "2022-10-03",
+   "payment_date_effective": "2022-10-16",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "EDFM",
@@ -1166,7 +2153,14 @@
    "payment_date": "2022-10-17",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2022-10-05",
+   "payment_date_effective": "2022-10-17",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MHOT",
@@ -1174,7 +2168,14 @@
    "payment_date": "2022-10-24",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2022-10-12",
+   "payment_date_effective": "2022-10-24",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "DGCF",
@@ -1182,7 +2183,14 @@
    "payment_date": "2022-10-26",
    "coupon_egp": 4.0,
    "status": "تم التوزيع",
-   "raw_value": "4.00 ج.م للسهم الواحد"
+   "raw_value": "4.00 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 4.0 ج.م للسهم",
+   "record_date_effective": "2022-10-16",
+   "payment_date_effective": "2022-10-26",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "MICH",
@@ -1190,7 +2198,14 @@
    "payment_date": "2022-10-26",
    "coupon_egp": 1.5,
    "status": "تم التوزيع",
-   "raw_value": "1.50 ج.م للسهم الواحد"
+   "raw_value": "1.50 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 1.5 ج.م للسهم",
+   "record_date_effective": "2022-10-16",
+   "payment_date_effective": "2022-10-26",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "MICH",
@@ -1198,7 +2213,14 @@
    "payment_date": "2022-11-01",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2022-10-20",
+   "payment_date_effective": "2022-11-01",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "JUFO",
@@ -1206,7 +2228,14 @@
    "payment_date": "2022-11-08",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2022-10-27",
+   "payment_date_effective": "2022-11-08",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EGAL",
@@ -1214,7 +2243,14 @@
    "payment_date": "2022-11-14",
    "coupon_egp": 4.5,
    "status": "تم التوزيع",
-   "raw_value": "4.50 ج.م للسهم الواحد"
+   "raw_value": "4.50 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 4.5 ج.م للسهم",
+   "record_date_effective": "2022-11-02",
+   "payment_date_effective": "2022-11-14",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EGAL",
@@ -1222,7 +2258,14 @@
    "payment_date": "2022-11-30",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2022-11-20",
+   "payment_date_effective": "2022-11-30",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "DGCF",
@@ -1230,7 +2273,14 @@
    "payment_date": "2022-12-10",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2022-11-28",
+   "payment_date_effective": "2022-12-11",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "EGAL",
@@ -1238,7 +2288,14 @@
    "payment_date": "2022-12-18",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2022-12-06",
+   "payment_date_effective": "2022-12-18",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EGAS",
@@ -1246,7 +2303,14 @@
    "payment_date": "2023-03-05",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2023-02-21",
+   "payment_date_effective": "2023-03-05",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "COMI",
@@ -1254,7 +2318,14 @@
    "payment_date": "2023-03-15",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2023-03-05",
+   "payment_date_effective": "2023-03-15",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "MCQE",
@@ -1262,7 +2333,14 @@
    "payment_date": "2023-03-26",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2023-03-14",
+   "payment_date_effective": "2023-03-26",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "SWDY",
@@ -1270,7 +2348,14 @@
    "payment_date": "2023-03-28",
    "coupon_egp": 0.4,
    "status": "تم التوزيع",
-   "raw_value": "0.40 ج.م للسهم الواحد"
+   "raw_value": "0.40 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 0.4 ج.م للسهم",
+   "record_date_effective": "2023-03-16",
+   "payment_date_effective": "2023-03-28",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EGAS",
@@ -1278,7 +2363,14 @@
    "payment_date": "2023-04-15",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2023-04-03",
+   "payment_date_effective": "2023-04-16",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "COMI",
@@ -1286,7 +2378,14 @@
    "payment_date": "2023-04-17",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2023-04-05",
+   "payment_date_effective": "2023-04-17",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "CIEB",
@@ -1294,7 +2393,14 @@
    "payment_date": "2023-04-23",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2023-04-11",
+   "payment_date_effective": "2023-04-23",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "ILCS",
@@ -1302,7 +2408,14 @@
    "payment_date": "2023-04-26",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2023-04-16",
+   "payment_date_effective": "2023-04-26",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "COMI",
@@ -1310,7 +2423,14 @@
    "payment_date": "2023-04-30",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2023-04-18",
+   "payment_date_effective": "2023-04-30",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EGAS",
@@ -1318,7 +2438,14 @@
    "payment_date": "2023-05-07",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2023-04-25",
+   "payment_date_effective": "2023-05-07",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "TMGH",
@@ -1326,7 +2453,14 @@
    "payment_date": "2023-06-04",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2023-05-23",
+   "payment_date_effective": "2023-06-04",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MFPC",
@@ -1334,7 +2468,14 @@
    "payment_date": "2023-07-28",
    "coupon_egp": 15.0,
    "status": "تم التوزيع",
-   "raw_value": "15.00 ج.م للسهم الواحد"
+   "raw_value": "15.00 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 15.0 ج.م للسهم",
+   "record_date_effective": "2023-07-16",
+   "payment_date_effective": "2023-07-30",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "MICH",
@@ -1342,7 +2483,14 @@
    "payment_date": "2023-09-23",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2023-09-11",
+   "payment_date_effective": "2023-09-24",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "MHOT",
@@ -1350,7 +2498,14 @@
    "payment_date": "2023-10-02",
    "coupon_egp": 8.0,
    "status": "تم التوزيع",
-   "raw_value": "8.00 ج.م للسهم الواحد"
+   "raw_value": "8.00 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 8.0 ج.م للسهم",
+   "record_date_effective": "2023-09-20",
+   "payment_date_effective": "2023-10-02",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MOIN",
@@ -1358,7 +2513,14 @@
    "payment_date": "2023-10-28",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2023-10-16",
+   "payment_date_effective": "2023-10-29",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "EGAL",
@@ -1366,7 +2528,14 @@
    "payment_date": "2023-10-31",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2023-10-19",
+   "payment_date_effective": "2023-10-31",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "DGCF",
@@ -1374,7 +2543,14 @@
    "payment_date": "2023-11-04",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2023-10-23",
+   "payment_date_effective": "2023-11-05",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "EGAL",
@@ -1382,7 +2558,14 @@
    "payment_date": "2023-11-22",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2023-11-12",
+   "payment_date_effective": "2023-11-22",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "MICH",
@@ -1390,7 +2573,14 @@
    "payment_date": "2024-02-24",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2024-02-12",
+   "payment_date_effective": "2024-02-25",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "EXPA",
@@ -1398,7 +2588,14 @@
    "payment_date": "2024-03-11",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2024-02-28",
+   "payment_date_effective": "2024-03-11",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MFPC",
@@ -1406,7 +2603,14 @@
    "payment_date": "2024-04-06",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2024-03-25",
+   "payment_date_effective": "2024-04-07",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "MICH",
@@ -1414,7 +2618,14 @@
    "payment_date": "2024-04-06",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2024-03-25",
+   "payment_date_effective": "2024-04-07",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "ETEL",
@@ -1422,7 +2633,14 @@
    "payment_date": "2024-04-22",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2024-04-10",
+   "payment_date_effective": "2024-04-22",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EEII",
@@ -1430,7 +2648,14 @@
    "payment_date": "2024-04-30",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2024-04-18",
+   "payment_date_effective": "2024-04-30",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "ETEL",
@@ -1438,7 +2663,14 @@
    "payment_date": "2024-05-05",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2024-04-23",
+   "payment_date_effective": "2024-05-05",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "ORWE",
@@ -1446,7 +2678,14 @@
    "payment_date": "2024-05-05",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2024-04-23",
+   "payment_date_effective": "2024-05-05",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "DOMT",
@@ -1454,7 +2693,14 @@
    "payment_date": "2024-05-12",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2024-04-30",
+   "payment_date_effective": "2024-05-12",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "ETEL",
@@ -1462,7 +2708,14 @@
    "payment_date": "2024-05-18",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2024-05-06",
+   "payment_date_effective": "2024-05-19",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "EGAS",
@@ -1470,7 +2723,14 @@
    "payment_date": "2024-05-27",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2024-05-15",
+   "payment_date_effective": "2024-05-27",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "ALUM",
@@ -1478,7 +2738,14 @@
    "payment_date": "2024-06-09",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2024-05-28",
+   "payment_date_effective": "2024-06-09",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MICH",
@@ -1486,7 +2753,14 @@
    "payment_date": "2024-09-21",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2024-09-09",
+   "payment_date_effective": "2024-09-22",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "MFPC",
@@ -1494,7 +2768,14 @@
    "payment_date": "2024-09-22",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2024-09-10",
+   "payment_date_effective": "2024-09-22",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MHOT",
@@ -1502,7 +2783,14 @@
    "payment_date": "2024-10-21",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2024-10-09",
+   "payment_date_effective": "2024-10-21",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MICH",
@@ -1510,7 +2798,14 @@
    "payment_date": "2024-10-26",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2024-10-14",
+   "payment_date_effective": "2024-10-27",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "ABUK",
@@ -1518,7 +2813,14 @@
    "payment_date": "2024-10-27",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2024-10-15",
+   "payment_date_effective": "2024-10-27",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EGAL",
@@ -1526,7 +2828,14 @@
    "payment_date": "2024-10-28",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2024-10-16",
+   "payment_date_effective": "2024-10-28",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MBSC",
@@ -1534,7 +2843,14 @@
    "payment_date": "2024-10-28",
    "coupon_egp": 18.0,
    "status": "تم التوزيع",
-   "raw_value": "18.00 ج.م للسهم الواحد"
+   "raw_value": "18.00 ج.م للسهم الواحد",
+   "matched_to_bars": false,
+   "coupon_state_ar": "معلن: 18.0 ج.م للسهم",
+   "record_date_effective": "2024-10-16",
+   "payment_date_effective": "2024-10-28",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EDFM",
@@ -1542,7 +2858,14 @@
    "payment_date": "2025-01-07",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2024-12-26",
+   "payment_date_effective": "2025-01-08",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "ORAS",
@@ -1550,7 +2873,14 @@
    "payment_date": "2025-01-27",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-01-15",
+   "payment_date_effective": "2025-01-27",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "HDBK",
@@ -1558,7 +2888,14 @@
    "payment_date": "2025-03-19",
    "coupon_egp": 5.0,
    "status": "تم التوزيع",
-   "raw_value": "5.00 ج.م للسهم الواحد"
+   "raw_value": "5.00 ج.م للسهم الواحد",
+   "matched_to_bars": true,
+   "coupon_state_ar": "معلن: 5.0 ج.م للسهم",
+   "record_date_effective": "2025-03-09",
+   "payment_date_effective": "2025-03-19",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "ETEL",
@@ -1566,7 +2903,14 @@
    "payment_date": "2025-04-21",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-04-09",
+   "payment_date_effective": "2025-04-22",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "COMI",
@@ -1574,7 +2918,14 @@
    "payment_date": "2025-04-21",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-04-09",
+   "payment_date_effective": "2025-04-22",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "EGAS",
@@ -1582,7 +2933,14 @@
    "payment_date": "2025-05-03",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-04-22",
+   "payment_date_effective": "2025-05-04",
+   "record_date_shifted": true,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "COMI",
@@ -1590,7 +2948,14 @@
    "payment_date": "2025-05-04",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-04-22",
+   "payment_date_effective": "2025-05-04",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EFID",
@@ -1598,7 +2963,14 @@
    "payment_date": "2025-05-04",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-04-22",
+   "payment_date_effective": "2025-05-04",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MFPC",
@@ -1606,7 +2978,14 @@
    "payment_date": "2025-05-09",
    "coupon_egp": 3.5,
    "status": "تم التوزيع",
-   "raw_value": "3.50 ج.م للسهم الواحد"
+   "raw_value": "3.50 ج.م للسهم الواحد",
+   "matched_to_bars": true,
+   "coupon_state_ar": "معلن: 3.5 ج.م للسهم",
+   "record_date_effective": "2025-04-27",
+   "payment_date_effective": "2025-05-11",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "SAUD",
@@ -1614,7 +2993,14 @@
    "payment_date": "2025-05-10",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-04-28",
+   "payment_date_effective": "2025-05-11",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "EKHO",
@@ -1622,7 +3008,14 @@
    "payment_date": "2025-05-11",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-04-29",
+   "payment_date_effective": "2025-05-11",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EGAS",
@@ -1630,7 +3023,14 @@
    "payment_date": "2025-05-12",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-04-30",
+   "payment_date_effective": "2025-05-12",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MFPC",
@@ -1638,7 +3038,14 @@
    "payment_date": "2025-05-13",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-05-04",
+   "payment_date_effective": "2025-05-13",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "TMGH",
@@ -1646,7 +3053,14 @@
    "payment_date": "2025-06-07",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-05-26",
+   "payment_date_effective": "2025-06-10",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "SKPC",
@@ -1654,7 +3068,14 @@
    "payment_date": "2025-06-08",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-05-27",
+   "payment_date_effective": "2025-06-10",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "ABUK",
@@ -1662,7 +3083,14 @@
    "payment_date": "2025-07-04",
    "coupon_egp": 3.0,
    "status": "تم التوزيع",
-   "raw_value": "3.00 ج.م للسهم الواحد"
+   "raw_value": "3.00 ج.م للسهم الواحد",
+   "matched_to_bars": true,
+   "coupon_state_ar": "معلن: 3.0 ج.م للسهم",
+   "record_date_effective": "2025-06-22",
+   "payment_date_effective": "2025-07-06",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "EKHO",
@@ -1670,7 +3098,14 @@
    "payment_date": "2025-08-03",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-07-22",
+   "payment_date_effective": "2025-08-03",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MFPC",
@@ -1678,7 +3113,14 @@
    "payment_date": "2025-08-03",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-07-22",
+   "payment_date_effective": "2025-08-03",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "BONY",
@@ -1686,7 +3128,14 @@
    "payment_date": "2025-08-11",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-07-30",
+   "payment_date_effective": "2025-08-11",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EFIC",
@@ -1694,7 +3143,14 @@
    "payment_date": "2025-08-18",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-08-06",
+   "payment_date_effective": "2025-08-18",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "CEFM",
@@ -1702,7 +3158,14 @@
    "payment_date": "2025-09-22",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-09-10",
+   "payment_date_effective": "2025-09-22",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "ORHD",
@@ -1710,7 +3173,14 @@
    "payment_date": "2025-10-04",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-09-22",
+   "payment_date_effective": "2025-10-05",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "EGAL",
@@ -1718,7 +3188,14 @@
    "payment_date": "2025-10-18",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-10-06",
+   "payment_date_effective": "2025-10-19",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "ABUK",
@@ -1726,7 +3203,14 @@
    "payment_date": "2025-10-26",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-10-14",
+   "payment_date_effective": "2025-10-26",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EGAL",
@@ -1734,7 +3218,14 @@
    "payment_date": "2025-10-29",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-10-19",
+   "payment_date_effective": "2025-10-29",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "CEFM",
@@ -1742,7 +3233,14 @@
    "payment_date": "2025-11-08",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-10-27",
+   "payment_date_effective": "2025-11-09",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "AXPH",
@@ -1750,7 +3248,14 @@
    "payment_date": "2025-11-17",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-11-05",
+   "payment_date_effective": "2025-11-17",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EGTS",
@@ -1758,7 +3263,14 @@
    "payment_date": "2025-11-28",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-11-16",
+   "payment_date_effective": "2025-11-30",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "MBSC",
@@ -1766,7 +3278,14 @@
    "payment_date": "2025-12-16",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-12-04",
+   "payment_date_effective": "2025-12-16",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MBSC",
@@ -1774,7 +3293,14 @@
    "payment_date": "2026-01-04",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-12-23",
+   "payment_date_effective": "2026-01-04",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EFIH",
@@ -1782,7 +3308,14 @@
    "payment_date": "2026-01-07",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2025-12-28",
+   "payment_date_effective": "2026-01-08",
+   "record_date_shifted": true,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "SVCE",
@@ -1790,7 +3323,14 @@
    "payment_date": "2026-01-19",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-01-08",
+   "payment_date_effective": "2026-01-19",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "ISPH",
@@ -1798,7 +3338,14 @@
    "payment_date": "2026-01-21",
    "coupon_egp": 0.07,
    "status": "تم التوزيع",
-   "raw_value": "0.07 ج.م للسهم الواحد"
+   "raw_value": "0.07 ج.م للسهم الواحد",
+   "matched_to_bars": true,
+   "coupon_state_ar": "معلن: 0.07 ج.م للسهم",
+   "record_date_effective": "2026-01-11",
+   "payment_date_effective": "2026-01-21",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "PHDC",
@@ -1806,7 +3353,14 @@
    "payment_date": "2026-02-01",
    "coupon_egp": 0.1,
    "status": "تم التوزيع",
-   "raw_value": "0.10 ج.م للسهم الواحد"
+   "raw_value": "0.10 ج.م للسهم الواحد",
+   "matched_to_bars": true,
+   "coupon_state_ar": "معلن: 0.1 ج.م للسهم",
+   "record_date_effective": "2026-01-20",
+   "payment_date_effective": "2026-02-01",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MOSC",
@@ -1814,7 +3368,14 @@
    "payment_date": "2026-02-11",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-02-01",
+   "payment_date_effective": "2026-02-11",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "EGAL",
@@ -1822,7 +3383,14 @@
    "payment_date": "2026-02-17",
    "coupon_egp": 1.4,
    "status": "تم التوزيع",
-   "raw_value": "1.40 ج.م للسهم الواحد"
+   "raw_value": "1.40 ج.م للسهم الواحد",
+   "matched_to_bars": true,
+   "coupon_state_ar": "معلن: 1.4 ج.م للسهم",
+   "record_date_effective": "2026-02-05",
+   "payment_date_effective": "2026-02-17",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MOSC",
@@ -1830,7 +3398,14 @@
    "payment_date": "2026-02-22",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-02-10",
+   "payment_date_effective": "2026-02-22",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "CRTO",
@@ -1838,7 +3413,14 @@
    "payment_date": "2026-02-28",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-02-16",
+   "payment_date_effective": "2026-03-01",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "ORAS",
@@ -1846,7 +3428,14 @@
    "payment_date": "2026-02-28",
    "coupon_egp": 3.64,
    "status": "تم التوزيع",
-   "raw_value": "3.64 ج.م للسهم الواحد"
+   "raw_value": "3.64 ج.م للسهم الواحد",
+   "matched_to_bars": true,
+   "coupon_state_ar": "معلن: 3.64 ج.م للسهم",
+   "record_date_effective": "2026-02-16",
+   "payment_date_effective": "2026-03-01",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "SKPC",
@@ -1854,7 +3443,14 @@
    "payment_date": "2026-03-31",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-03-24",
+   "payment_date_effective": "2026-03-31",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "COMI",
@@ -1862,7 +3458,14 @@
    "payment_date": "2026-04-12",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-03-31",
+   "payment_date_effective": "2026-04-14",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "COMI",
@@ -1870,7 +3473,16 @@
    "payment_date": "2026-04-13",
    "coupon_egp": 1.75,
    "status": "تم التوزيع",
-   "raw_value": "1.75 ج.م للسهم الواحد"
+   "raw_value": "1.75 ج.م للسهم الواحد",
+   "matched_to_bars": true,
+   "needs_source_check": true,
+   "dup_note_ar": "صفّين معلنين مختلفين لنفس (الرمز، تاريخ الاستحقاق): 1.75 / 6.0 — لازم مراجعة المصدر قبل الاختيار، ومفيش دمج أعمى.",
+   "coupon_state_ar": "معلن: 1.75 ج.م للسهم",
+   "record_date_effective": "2026-04-01",
+   "payment_date_effective": "2026-04-14",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "COMI",
@@ -1878,7 +3490,16 @@
    "payment_date": "2026-04-13",
    "coupon_egp": 6.0,
    "status": "تم التوزيع",
-   "raw_value": "6.00 ج.م للسهم الواحد"
+   "raw_value": "6.00 ج.م للسهم الواحد",
+   "matched_to_bars": true,
+   "needs_source_check": true,
+   "dup_note_ar": "صفّين معلنين مختلفين لنفس (الرمز، تاريخ الاستحقاق): 1.75 / 6.0 — لازم مراجعة المصدر قبل الاختيار، ومفيش دمج أعمى.",
+   "coupon_state_ar": "معلن: 6.0 ج.م للسهم",
+   "record_date_effective": "2026-04-01",
+   "payment_date_effective": "2026-04-14",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "AMOC",
@@ -1886,7 +3507,14 @@
    "payment_date": "2026-04-17",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-04-05",
+   "payment_date_effective": "2026-04-19",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "HDBK",
@@ -1894,15 +3522,14 @@
    "payment_date": "2026-04-20",
    "coupon_egp": 8.0,
    "status": "تم التوزيع",
-   "raw_value": "8.00 ج.م للسهم الواحد"
-  },
-  {
-   "symbol": "HDBK",
-   "record_date": "2026-04-08",
-   "payment_date": "2026-04-20",
-   "coupon_egp": null,
-   "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "8.00 ج.م للسهم الواحد",
+   "matched_to_bars": true,
+   "coupon_state_ar": "معلن: 8.0 ج.م للسهم",
+   "record_date_effective": "2026-04-08",
+   "payment_date_effective": "2026-04-20",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "SAUD",
@@ -1910,7 +3537,14 @@
    "payment_date": "2026-04-22",
    "coupon_egp": 1.1,
    "status": "تم التوزيع",
-   "raw_value": "1.10 ج.م للسهم الواحد"
+   "raw_value": "1.10 ج.م للسهم الواحد",
+   "matched_to_bars": true,
+   "coupon_state_ar": "معلن: 1.1 ج.م للسهم",
+   "record_date_effective": "2026-04-14",
+   "payment_date_effective": "2026-04-22",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "AMOC",
@@ -1918,7 +3552,14 @@
    "payment_date": "2026-04-25",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-04-14",
+   "payment_date_effective": "2026-04-26",
+   "record_date_shifted": true,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "AMOC",
@@ -1926,7 +3567,14 @@
    "payment_date": "2026-04-27",
    "coupon_egp": 0.4,
    "status": "تم التوزيع",
-   "raw_value": "0.40 ج.م للسهم الواحد"
+   "raw_value": "0.40 ج.م للسهم الواحد",
+   "matched_to_bars": true,
+   "coupon_state_ar": "معلن: 0.4 ج.م للسهم",
+   "record_date_effective": "2026-04-15",
+   "payment_date_effective": "2026-04-27",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "ARCC",
@@ -1934,7 +3582,14 @@
    "payment_date": "2026-04-27",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-04-15",
+   "payment_date_effective": "2026-04-27",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "ABUK",
@@ -1942,7 +3597,14 @@
    "payment_date": "2026-04-27",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-04-15",
+   "payment_date_effective": "2026-04-27",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EFIH",
@@ -1950,7 +3612,14 @@
    "payment_date": "2026-04-27",
    "coupon_egp": 0.12,
    "status": "تم التوزيع",
-   "raw_value": "0.12 ج.م للسهم الواحد"
+   "raw_value": "0.12 ج.م للسهم الواحد",
+   "matched_to_bars": true,
+   "coupon_state_ar": "معلن: 0.12 ج.م للسهم",
+   "record_date_effective": "2026-04-15",
+   "payment_date_effective": "2026-04-27",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "COMI",
@@ -1958,7 +3627,14 @@
    "payment_date": "2026-05-03",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-04-21",
+   "payment_date_effective": "2026-05-03",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "GBCO",
@@ -1966,7 +3642,14 @@
    "payment_date": "2026-05-03",
    "coupon_egp": 0.35,
    "status": "تم التوزيع",
-   "raw_value": "0.35 ج.م للسهم الواحد"
+   "raw_value": "0.35 ج.م للسهم الواحد",
+   "matched_to_bars": true,
+   "coupon_state_ar": "معلن: 0.35 ج.م للسهم",
+   "record_date_effective": "2026-04-21",
+   "payment_date_effective": "2026-05-03",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "HDBK",
@@ -1974,7 +3657,14 @@
    "payment_date": "2026-05-03",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-04-21",
+   "payment_date_effective": "2026-05-03",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MFPC",
@@ -1982,7 +3672,14 @@
    "payment_date": "2026-05-04",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-04-22",
+   "payment_date_effective": "2026-05-04",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "POUL",
@@ -1990,7 +3687,14 @@
    "payment_date": "2026-05-11",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-04-29",
+   "payment_date_effective": "2026-05-11",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "ISPH",
@@ -1998,15 +3702,14 @@
    "payment_date": "2026-05-11",
    "coupon_egp": 0.13,
    "status": "تم التوزيع",
-   "raw_value": "0.13 ج.م للسهم الواحد"
-  },
-  {
-   "symbol": "ISPH",
-   "record_date": "2026-04-29",
-   "payment_date": "2026-05-11",
-   "coupon_egp": null,
-   "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "0.13 ج.م للسهم الواحد",
+   "matched_to_bars": true,
+   "coupon_state_ar": "معلن: 0.13 ج.م للسهم",
+   "record_date_effective": "2026-04-29",
+   "payment_date_effective": "2026-05-11",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "DAPH",
@@ -2014,15 +3717,14 @@
    "payment_date": "2026-05-11",
    "coupon_egp": 2.7,
    "status": "تم التوزيع",
-   "raw_value": "2.70 ج.م للسهم الواحد"
-  },
-  {
-   "symbol": "ETEL",
-   "record_date": "2026-04-30",
-   "payment_date": "2026-05-12",
-   "coupon_egp": null,
-   "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "2.70 ج.م للسهم الواحد",
+   "matched_to_bars": true,
+   "coupon_state_ar": "معلن: 2.7 ج.م للسهم",
+   "record_date_effective": "2026-04-29",
+   "payment_date_effective": "2026-05-11",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "ETEL",
@@ -2030,7 +3732,14 @@
    "payment_date": "2026-05-12",
    "coupon_egp": 1.5,
    "status": "تم التوزيع",
-   "raw_value": "1.50 ج.م للسهم الواحد"
+   "raw_value": "1.50 ج.م للسهم الواحد",
+   "matched_to_bars": true,
+   "coupon_state_ar": "معلن: 1.5 ج.م للسهم",
+   "record_date_effective": "2026-04-30",
+   "payment_date_effective": "2026-05-12",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "MFPC",
@@ -2038,15 +3747,14 @@
    "payment_date": "2026-05-16",
    "coupon_egp": 15.0,
    "status": "تم التوزيع",
-   "raw_value": "15.00 ج.م للسهم الواحد"
-  },
-  {
-   "symbol": "MFPC",
-   "record_date": "2026-05-04",
-   "payment_date": "2026-05-16",
-   "coupon_egp": null,
-   "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "15.00 ج.م للسهم الواحد",
+   "matched_to_bars": true,
+   "coupon_state_ar": "معلن: 15.0 ج.م للسهم",
+   "record_date_effective": "2026-05-04",
+   "payment_date_effective": "2026-05-17",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "EGAS",
@@ -2054,7 +3762,14 @@
    "payment_date": "2026-05-18",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-05-06",
+   "payment_date_effective": "2026-05-18",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "TWSA",
@@ -2062,7 +3777,14 @@
    "payment_date": "2026-05-18",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-05-06",
+   "payment_date_effective": "2026-05-18",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "BONY",
@@ -2070,7 +3792,14 @@
    "payment_date": "2026-05-19",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-05-10",
+   "payment_date_effective": "2026-05-19",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "MCQE",
@@ -2078,7 +3807,14 @@
    "payment_date": "2026-05-19",
    "coupon_egp": 10.0,
    "status": "تم التوزيع",
-   "raw_value": "10.00 ج.م للسهم الواحد"
+   "raw_value": "10.00 ج.م للسهم الواحد",
+   "matched_to_bars": true,
+   "coupon_state_ar": "معلن: 10.0 ج.م للسهم",
+   "record_date_effective": "2026-05-10",
+   "payment_date_effective": "2026-05-19",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "TMGH",
@@ -2086,7 +3822,14 @@
    "payment_date": "2026-05-19",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-05-10",
+   "payment_date_effective": "2026-05-19",
+   "record_date_shifted": true,
+   "payment_date_shifted": false,
+   "weekend_shifted": true
   },
   {
    "symbol": "EFIC",
@@ -2094,15 +3837,14 @@
    "payment_date": "2026-05-24",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
-  },
-  {
-   "symbol": "JUFO",
-   "record_date": "2026-05-14",
-   "payment_date": "2026-05-26",
-   "coupon_egp": null,
-   "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-05-12",
+   "payment_date_effective": "2026-05-24",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "JUFO",
@@ -2110,7 +3852,14 @@
    "payment_date": "2026-05-26",
    "coupon_egp": 0.25,
    "status": "تم التوزيع",
-   "raw_value": "0.25 ج.م للسهم الواحد"
+   "raw_value": "0.25 ج.م للسهم الواحد",
+   "matched_to_bars": true,
+   "coupon_state_ar": "معلن: 0.25 ج.م للسهم",
+   "record_date_effective": "2026-05-14",
+   "payment_date_effective": "2026-06-01",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "SWDY",
@@ -2118,7 +3867,14 @@
    "payment_date": "2026-06-14",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-06-02",
+   "payment_date_effective": "2026-06-14",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "TMGH",
@@ -2126,7 +3882,14 @@
    "payment_date": "2026-06-14",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-06-02",
+   "payment_date_effective": "2026-06-14",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "BONY",
@@ -2134,7 +3897,14 @@
    "payment_date": "2026-07-05",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-06-23",
+   "payment_date_effective": "2026-07-05",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "UBEE",
@@ -2142,7 +3912,14 @@
    "payment_date": "2026-07-06",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-06-24",
+   "payment_date_effective": "2026-07-06",
+   "record_date_shifted": false,
+   "payment_date_shifted": false,
+   "weekend_shifted": false
   },
   {
    "symbol": "EFIH",
@@ -2150,7 +3927,14 @@
    "payment_date": "2026-07-11",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": true,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-06-29",
+   "payment_date_effective": "2026-07-12",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   },
   {
    "symbol": "UBEE",
@@ -2158,9 +3942,16 @@
    "payment_date": "2026-07-18",
    "coupon_egp": null,
    "status": "تم التوزيع",
-   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات"
+   "raw_value": "قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "matched_to_bars": false,
+   "coupon_state_ar": "غير معلن — المصدر بيقول: قيد الإقرار بالجمعية معلن في الإفصاحات",
+   "record_date_effective": "2026-07-06",
+   "payment_date_effective": "2026-07-19",
+   "record_date_shifted": false,
+   "payment_date_shifted": true,
+   "weekend_shifted": true
   }
  ],
- "rows_published_n": 269,
+ "rows_published_n": 261,
  "rows_note_ar": "كل سطر: الرمز، تاريخ الاستحقاق، الكوبون، وهل طابق شموعنا."
 }

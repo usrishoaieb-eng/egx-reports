@@ -206,7 +206,7 @@
      ]
     }
    ],
-   "levels_rule_ar": "exit_3r_10s (strategy-picks.readings)",
+   "levels_rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات (exit_3r_10s)",
    "journal_levels": {
     "entry": 2.41,
     "stop": 2.16,
@@ -316,7 +316,7 @@
      ]
     }
    ],
-   "levels_rule_ar": "pattern_inverse_hs (strategy-picks.readings)",
+   "levels_rule_ar": "نموذج الرأس والكتفين المقلوب (pattern_inverse_hs)",
    "journal_levels": {
     "entry": 11.62,
     "stop": 11.0,
@@ -393,7 +393,7 @@
      ]
     }
    ],
-   "levels_rule_ar": "patterns_240 (strategy-picks.readings)",
+   "levels_rule_ar": "النماذج المسمّاة على فريم ٤ ساعات (patterns_240)",
    "journal_levels": {
     "entry": 23.0,
     "stop": 21.7,
@@ -492,7 +492,7 @@
      ]
     }
    ],
-   "levels_rule_ar": "fib_levels (strategy-picks.readings)",
+   "levels_rule_ar": "مستويات فيبوناتشي (fib_levels)",
    "levels_warning_ar": null,
    "tradable": true,
    "liquidity_class_ar": "متداول",
@@ -609,7 +609,7 @@
      ]
     }
    ],
-   "levels_rule_ar": "fib_levels (strategy-picks.readings)",
+   "levels_rule_ar": "مستويات فيبوناتشي (fib_levels)",
    "levels_warning_ar": null,
    "tradable": true,
    "liquidity_class_ar": "متداول",
@@ -726,7 +726,7 @@
      ]
     }
    ],
-   "levels_rule_ar": "fib_levels (strategy-picks.readings)",
+   "levels_rule_ar": "مستويات فيبوناتشي (fib_levels)",
    "levels_warning_ar": null,
    "tradable": true,
    "liquidity_class_ar": "متداول",
@@ -820,7 +820,7 @@
      ]
     }
    ],
-   "levels_rule_ar": "fib_levels (strategy-picks.readings)",
+   "levels_rule_ar": "مستويات فيبوناتشي (fib_levels)",
    "levels_warning_ar": null,
    "tradable": true,
    "liquidity_class_ar": "متداول",
@@ -937,7 +937,7 @@
      ]
     }
    ],
-   "levels_rule_ar": "fib_levels (strategy-picks.readings)",
+   "levels_rule_ar": "مستويات فيبوناتشي (fib_levels)",
    "levels_warning_ar": null,
    "tradable": true,
    "liquidity_class_ar": "متداول",
@@ -949,7 +949,6 @@
     "triple_rsi"
    ],
    "families_n": 1,
-   "families_ar": "Triple RSI",
    "movements_n": 1,
    "movements_ar": "إفراط بيعي (٣ إغلاقات هابطة وRSI تحت ٣٠)",
    "conflicting_ar": "قمة ثلاثية على اليومي: خط عنق 564.82 فوق السعر بـ19.3٪، وهدف مقاس 532.57",
@@ -999,12 +998,13 @@
      "readings": [
       {
        "rule": "triple_rsi",
-       "signal_ar": "RSI 13.3",
        "entry": 473.56,
        "stop": 456.718,
        "target": 524.086,
        "rr": 3.0,
-       "frame_scope_ar": "قراءة القاعدة على فريم يومي — مش مستوى السهم المعروض."
+       "frame_scope_ar": "قراءة القاعدة على فريم يومي — مش مستوى السهم المعروض.",
+       "signal": "RSI 13.3",
+       "signal_ar": "RSI 13.3"
       }
      ]
     },
@@ -1021,21 +1021,24 @@
      "readings": [
       {
        "rule": "triple_rsi",
-       "signal_ar": "RSI 7.2",
        "entry": 479.0,
        "stop": 457.7419,
        "target": 542.7744,
        "rr": 3.0,
-       "frame_scope_ar": "قراءة القاعدة على فريم ٤ ساعات — مش مستوى السهم المعروض."
+       "frame_scope_ar": "قراءة القاعدة على فريم ٤ ساعات — مش مستوى السهم المعروض.",
+       "signal": "RSI 7.2",
+       "signal_ar": "RSI 7.2"
       }
      ]
     }
    ],
-   "levels_rule_ar": "triple_rsi (strategy-picks.readings)",
+   "levels_rule_ar": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠) (triple_rsi)",
    "levels_warning_ar": null,
    "tradable": true,
    "liquidity_class_ar": "متداول",
-   "gate_ar": "متداول"
+   "gate_ar": "متداول",
+   "families": "Triple RSI",
+   "families_ar": "Triple RSI"
   },
   "ELWA": {
    "rules_n": 1,
@@ -1043,7 +1046,6 @@
     "triple_rsi"
    ],
    "families_n": 1,
-   "families_ar": "Triple RSI",
    "movements_n": 1,
    "movements_ar": "إفراط بيعي (٣ إغلاقات هابطة وRSI تحت ٣٠)",
    "conflicting_ar": null,
@@ -1093,12 +1095,13 @@
      "readings": [
       {
        "rule": "triple_rsi",
-       "signal_ar": "RSI 18.0",
        "entry": 0.93,
        "stop": 0.9146,
        "target": 0.9762,
        "rr": 3.0,
-       "frame_scope_ar": "قراءة القاعدة على فريم يومي — مش مستوى السهم المعروض."
+       "frame_scope_ar": "قراءة القاعدة على فريم يومي — مش مستوى السهم المعروض.",
+       "signal": "RSI 18.0",
+       "signal_ar": "RSI 18.0"
       }
      ]
     },
@@ -1115,21 +1118,24 @@
      "readings": [
       {
        "rule": "triple_rsi",
-       "signal_ar": "RSI 21.3",
        "entry": 1.02,
        "stop": 0.976,
        "target": 1.1519,
        "rr": 3.0,
-       "frame_scope_ar": "قراءة القاعدة على فريم أسبوعي — مش مستوى السهم المعروض."
+       "frame_scope_ar": "قراءة القاعدة على فريم أسبوعي — مش مستوى السهم المعروض.",
+       "signal": "RSI 21.3",
+       "signal_ar": "RSI 21.3"
       }
      ]
     }
    ],
-   "levels_rule_ar": "triple_rsi (strategy-picks.readings)",
+   "levels_rule_ar": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠) (triple_rsi)",
    "levels_warning_ar": null,
    "tradable": false,
    "liquidity_class_ar": "سيولة ضعيفة",
-   "gate_ar": "سيولة ضعيفة"
+   "gate_ar": "سيولة ضعيفة",
+   "families": "Triple RSI",
+   "families_ar": "Triple RSI"
   },
   "EXPA": {
    "rules_n": 1,
@@ -1137,7 +1143,6 @@
     "triple_rsi"
    ],
    "families_n": 1,
-   "families_ar": "Triple RSI",
    "movements_n": 1,
    "movements_ar": "إفراط بيعي (٣ إغلاقات هابطة وRSI تحت ٣٠)",
    "conflicting_ar": null,
@@ -1187,12 +1192,13 @@
      "readings": [
       {
        "rule": "triple_rsi",
-       "signal_ar": "RSI 23.4",
        "entry": 12.8,
        "stop": 12.5838,
        "target": 13.4487,
        "rr": 3.0,
-       "frame_scope_ar": "قراءة القاعدة على فريم يومي — مش مستوى السهم المعروض."
+       "frame_scope_ar": "قراءة القاعدة على فريم يومي — مش مستوى السهم المعروض.",
+       "signal": "RSI 23.4",
+       "signal_ar": "RSI 23.4"
       }
      ]
     },
@@ -1209,21 +1215,24 @@
      "readings": [
       {
        "rule": "triple_rsi",
-       "signal_ar": "RSI 17.2",
        "entry": 12.81,
        "stop": 12.6348,
        "target": 13.3356,
        "rr": 3.0,
-       "frame_scope_ar": "قراءة القاعدة على فريم ٤ ساعات — مش مستوى السهم المعروض."
+       "frame_scope_ar": "قراءة القاعدة على فريم ٤ ساعات — مش مستوى السهم المعروض.",
+       "signal": "RSI 17.2",
+       "signal_ar": "RSI 17.2"
       }
      ]
     }
    ],
-   "levels_rule_ar": "triple_rsi (strategy-picks.readings)",
+   "levels_rule_ar": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠) (triple_rsi)",
    "levels_warning_ar": null,
    "tradable": true,
    "liquidity_class_ar": "متداول",
-   "gate_ar": "متداول"
+   "gate_ar": "متداول",
+   "families": "Triple RSI",
+   "families_ar": "Triple RSI"
   },
   "ADCI": {
    "rules_n": 1,
@@ -1231,7 +1240,6 @@
     "triple_rsi"
    ],
    "families_n": 1,
-   "families_ar": "Triple RSI",
    "movements_n": 1,
    "movements_ar": "إفراط بيعي (٣ إغلاقات هابطة وRSI تحت ٣٠)",
    "conflicting_ar": null,
@@ -1280,21 +1288,24 @@
      "readings": [
       {
        "rule": "triple_rsi",
-       "signal_ar": "RSI 24.3",
        "entry": 215.0,
        "stop": 208.1034,
        "target": 235.6898,
        "rr": 3.0,
-       "frame_scope_ar": "قراءة القاعدة على فريم يومي — مش مستوى السهم المعروض."
+       "frame_scope_ar": "قراءة القاعدة على فريم يومي — مش مستوى السهم المعروض.",
+       "signal": "RSI 24.3",
+       "signal_ar": "RSI 24.3"
       }
      ]
     }
    ],
-   "levels_rule_ar": "triple_rsi (strategy-picks.readings)",
+   "levels_rule_ar": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠) (triple_rsi)",
    "levels_warning_ar": null,
    "tradable": true,
    "liquidity_class_ar": "متداول",
-   "gate_ar": "متداول"
+   "gate_ar": "متداول",
+   "families": "Triple RSI",
+   "families_ar": "Triple RSI"
   },
   "CLHO": {
    "rules_n": 1,
@@ -1302,7 +1313,6 @@
     "triple_rsi"
    ],
    "families_n": 1,
-   "families_ar": "Triple RSI",
    "movements_n": 1,
    "movements_ar": "إفراط بيعي (٣ إغلاقات هابطة وRSI تحت ٣٠)",
    "conflicting_ar": null,
@@ -1352,12 +1362,13 @@
      "readings": [
       {
        "rule": "triple_rsi",
-       "signal_ar": "RSI 25.0",
        "entry": 12.21,
        "stop": 11.9549,
        "target": 12.9752,
        "rr": 3.0,
-       "frame_scope_ar": "قراءة القاعدة على فريم يومي — مش مستوى السهم المعروض."
+       "frame_scope_ar": "قراءة القاعدة على فريم يومي — مش مستوى السهم المعروض.",
+       "signal": "RSI 25.0",
+       "signal_ar": "RSI 25.0"
       }
      ]
     },
@@ -1374,21 +1385,24 @@
      "readings": [
       {
        "rule": "triple_rsi",
-       "signal_ar": "RSI 16.7",
        "entry": 12.25,
        "stop": 12.1141,
        "target": 12.6578,
        "rr": 3.0,
-       "frame_scope_ar": "قراءة القاعدة على فريم ٤ ساعات — مش مستوى السهم المعروض."
+       "frame_scope_ar": "قراءة القاعدة على فريم ٤ ساعات — مش مستوى السهم المعروض.",
+       "signal": "RSI 16.7",
+       "signal_ar": "RSI 16.7"
       }
      ]
     }
    ],
-   "levels_rule_ar": "triple_rsi (strategy-picks.readings)",
+   "levels_rule_ar": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠) (triple_rsi)",
    "levels_warning_ar": null,
    "tradable": true,
    "liquidity_class_ar": "متداول",
-   "gate_ar": "متداول"
+   "gate_ar": "متداول",
+   "families": "Triple RSI",
+   "families_ar": "Triple RSI"
   },
   "ETEL": {
    "rules_n": 1,
@@ -1455,7 +1469,7 @@
      ]
     }
    ],
-   "levels_rule_ar": "quwwa_shallow_pullback (strategy-picks.readings)",
+   "levels_rule_ar": "قوة + تصحيح ضحل (quwwa_shallow_pullback)",
    "journal_levels": {
     "entry": 136.0,
     "stop": 126.8886,
@@ -1490,7 +1504,7 @@
     "candidates": [
      {
       "symbol": "AMPI",
-      "name_ar": "AL Moasher Pay for Electronic Payment and Collection (S.A.E)",
+      "name_ar": "نوفيدا للاستثمار والتكنولوجيا",
       "rule_id": "spec_break_240",
       "timeframe": "٤ ساعات",
       "matched_at": "2026-12-14",
@@ -1505,8 +1519,10 @@
        "entry": 2.53,
        "stop": 2.1679,
        "target": 3.6164,
-       "rule_ar": "exit_3r_10s (strategy-picks.readings)"
-      }
+       "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات (exit_3r_10s)"
+      },
+      "name_source_ar": "البورصة المصرية (decypha): نوفيدا للاستثمار والتكنولوجيا (AMPI.CA)",
+      "name_note_ar": "quotes بيقول «المؤشر» وهو الاسم القديم للشركة (المؤشر للبرمجيات) قبل تغييره، والاسم الإنجليزي في الفيد لسه AL Moasher Pay."
      }
     ]
    },
@@ -1551,7 +1567,7 @@
     "candidates": [
      {
       "symbol": "MAAL",
-      "name_ar": "Marseilla Al Masreia Al Khalegeya for Holding Investment",
+      "name_ar": "مرسيليا",
       "rule_id": "spec_gap_240",
       "timeframe": "٤ ساعات",
       "matched_at": "2026-12-14",
@@ -1567,11 +1583,13 @@
        "stop": 5.7179,
        "target": 6.6062,
        "rule_ar": "ارتداد من البيفوت (library-picks)"
-      }
+      },
+      "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)",
+      "name_note_ar": "ده الاسم المختصر اللي السوق بيتعامل بيه، مش الاسم القانوني الكامل للشركة — الاسم الكامل في quotes أو في إفصاحات البورصة."
      },
      {
       "symbol": "ORAS",
-      "name_ar": "Orascom Construction Plc",
+      "name_ar": "اوراسكوم كونستراكشون ليميتد",
       "rule_id": "spec_gap_240",
       "timeframe": "٤ ساعات",
       "matched_at": "2026-12-14",
@@ -1581,7 +1599,8 @@
       "target_pct": 5.9,
       "rr": 3.0,
       "currency": "EGP",
-      "levels_scope_ar": "مستويات إعداد المضاربة على فريمه (٤ ساعات) — مش مستوى السهم المعروض."
+      "levels_scope_ar": "مستويات إعداد المضاربة على فريمه (٤ ساعات) — مش مستوى السهم المعروض.",
+      "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
      }
     ]
    }
@@ -1589,7 +1608,7 @@
   "candidates": [
    {
     "symbol": "AMPI",
-    "name_ar": "AL Moasher Pay for Electronic Payment and Collection (S.A.E)",
+    "name_ar": "نوفيدا للاستثمار والتكنولوجيا",
     "rule_id": "spec_break_240",
     "timeframe": "٤ ساعات",
     "matched_at": "2026-12-14",
@@ -1604,12 +1623,14 @@
      "entry": 2.53,
      "stop": 2.1679,
      "target": 3.6164,
-     "rule_ar": "exit_3r_10s (strategy-picks.readings)"
-    }
+     "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات (exit_3r_10s)"
+    },
+    "name_source_ar": "البورصة المصرية (decypha): نوفيدا للاستثمار والتكنولوجيا (AMPI.CA)",
+    "name_note_ar": "quotes بيقول «المؤشر» وهو الاسم القديم للشركة (المؤشر للبرمجيات) قبل تغييره، والاسم الإنجليزي في الفيد لسه AL Moasher Pay."
    },
    {
     "symbol": "MAAL",
-    "name_ar": "Marseilla Al Masreia Al Khalegeya for Holding Investment",
+    "name_ar": "مرسيليا",
     "rule_id": "spec_gap_240",
     "timeframe": "٤ ساعات",
     "matched_at": "2026-12-14",
@@ -1625,11 +1646,13 @@
      "stop": 5.7179,
      "target": 6.6062,
      "rule_ar": "ارتداد من البيفوت (library-picks)"
-    }
+    },
+    "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)",
+    "name_note_ar": "ده الاسم المختصر اللي السوق بيتعامل بيه، مش الاسم القانوني الكامل للشركة — الاسم الكامل في quotes أو في إفصاحات البورصة."
    },
    {
     "symbol": "ORAS",
-    "name_ar": "Orascom Construction Plc",
+    "name_ar": "اوراسكوم كونستراكشون ليميتد",
     "rule_id": "spec_gap_240",
     "timeframe": "٤ ساعات",
     "matched_at": "2026-12-14",
@@ -1639,7 +1662,8 @@
     "target_pct": 5.9,
     "rr": 3.0,
     "currency": "EGP",
-    "levels_scope_ar": "مستويات إعداد المضاربة على فريمه (٤ ساعات) — مش مستوى السهم المعروض."
+    "levels_scope_ar": "مستويات إعداد المضاربة على فريمه (٤ ساعات) — مش مستوى السهم المعروض.",
+    "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
    }
   ]
  },
@@ -1671,7 +1695,7 @@
   "rows": [
    {
     "symbol": "ICID",
-    "name_ar": "International Company for Investment & Development",
+    "name_ar": "العالمية للاستثمار والتنمية",
     "close": 18.34,
     "level": 18.5,
     "avg_turnover_egp_20": 2852755,
@@ -1703,7 +1727,8 @@
      "target": 22.2833,
      "rule_ar": "تقاطع متوسط ٢٠ فوق ٥٠ (library-picks)"
     },
-    "levels_differ_ar": "السهم معروض على 18.34 / 17.0256 / 22.2833."
+    "levels_differ_ar": "السهم معروض على 18.34 / 17.0256 / 22.2833.",
+    "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
    }
   ]
  },
@@ -2445,7 +2470,7 @@
    }
   }
  },
- "updated_at": "2026-12-15T01:41:17+02:00",
+ "updated_at": "2026-12-15T04:01:48+02:00",
  "session": "2026-12-14",
  "for_session": "2026-12-15",
  "universe_note": "الأسهم من كون الجلسة نفسه (188 سهمًا بشموع كافية). كل صف يحمل نفس المستويات المستخدمة في بقية الملفات: دخول عند الإغلاق، وقف أدنى قاع ٥ جلسات ناقص ٠.٣×ATR، وهدف ٣×المخاطرة، إلا حيث للقاعدة مستوياتها الخاصة.",
@@ -2468,7 +2493,7 @@
    "picks": [
     {
      "symbol": "AMPI",
-     "name_ar": "AL Moasher Pay for Electronic Payment and Collection (S.A.E)",
+     "name_ar": "نوفيدا للاستثمار والتكنولوجيا",
      "close": 2.53,
      "path": "base_breakout",
      "volume_ratio": 2.98,
@@ -2645,10 +2670,12 @@
       "entry": 2.53,
       "stop": 2.1679,
       "target": 3.6164,
-      "rule_ar": "exit_3r_10s (strategy-picks.readings)"
+      "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات (exit_3r_10s)"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "levels_differ_ar": "قاعدتها هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات على فريمها: دخول 2.41 / وقف 2.16 / هدف 3.16. الشاشة بتعرض مستوى السهم الموحّد: 2.53 / 2.1679 / 3.6164."
+     "levels_differ_ar": "قاعدتها هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات على فريمها: دخول 2.41 / وقف 2.16 / هدف 3.16. الشاشة بتعرض مستوى السهم الموحّد: 2.53 / 2.1679 / 3.6164.",
+     "name_source_ar": "البورصة المصرية (decypha): نوفيدا للاستثمار والتكنولوجيا (AMPI.CA)",
+     "name_note_ar": "quotes بيقول «المؤشر» وهو الاسم القديم للشركة (المؤشر للبرمجيات) قبل تغييره، والاسم الإنجليزي في الفيد لسه AL Moasher Pay."
     }
    ],
    "warning_ar": null,
@@ -2671,7 +2698,7 @@
    "picks": [
     {
      "symbol": "AMPI",
-     "name_ar": "AL Moasher Pay for Electronic Payment and Collection (S.A.E)",
+     "name_ar": "نوفيدا للاستثمار والتكنولوجيا",
      "close": 2.53,
      "path": "base_breakout",
      "volume_ratio": 2.98,
@@ -2848,10 +2875,12 @@
       "entry": 2.53,
       "stop": 2.1679,
       "target": 3.6164,
-      "rule_ar": "exit_3r_10s (strategy-picks.readings)"
+      "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات (exit_3r_10s)"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "levels_differ_ar": "قاعدتها هدف ٣ أضعاف المخاطرة وأفق ٢٠ جلسة على فريمها: دخول 2.41 / وقف 2.16 / هدف 3.16. الشاشة بتعرض مستوى السهم الموحّد: 2.53 / 2.1679 / 3.6164."
+     "levels_differ_ar": "قاعدتها هدف ٣ أضعاف المخاطرة وأفق ٢٠ جلسة على فريمها: دخول 2.41 / وقف 2.16 / هدف 3.16. الشاشة بتعرض مستوى السهم الموحّد: 2.53 / 2.1679 / 3.6164.",
+     "name_source_ar": "البورصة المصرية (decypha): نوفيدا للاستثمار والتكنولوجيا (AMPI.CA)",
+     "name_note_ar": "quotes بيقول «المؤشر» وهو الاسم القديم للشركة (المؤشر للبرمجيات) قبل تغييره، والاسم الإنجليزي في الفيد لسه AL Moasher Pay."
     }
    ],
    "warning_ar": null,
@@ -2910,7 +2939,7 @@
    "picks": [
     {
      "symbol": "AMPI",
-     "name_ar": "AL Moasher Pay for Electronic Payment and Collection (S.A.E)",
+     "name_ar": "نوفيدا للاستثمار والتكنولوجيا",
      "close": 2.53,
      "volume_ratio": 2.98,
      "entry": 2.53,
@@ -3086,9 +3115,11 @@
       "entry": 2.53,
       "stop": 2.1679,
       "target": 3.6164,
-      "rule_ar": "exit_3r_10s (strategy-picks.readings)"
+      "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات (exit_3r_10s)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "name_source_ar": "البورصة المصرية (decypha): نوفيدا للاستثمار والتكنولوجيا (AMPI.CA)",
+     "name_note_ar": "quotes بيقول «المؤشر» وهو الاسم القديم للشركة (المؤشر للبرمجيات) قبل تغييره، والاسم الإنجليزي في الفيد لسه AL Moasher Pay."
     }
    ],
    "warning_ar": null,
@@ -3147,7 +3178,7 @@
    "picks": [
     {
      "symbol": "AMPI",
-     "name_ar": "AL Moasher Pay for Electronic Payment and Collection (S.A.E)",
+     "name_ar": "نوفيدا للاستثمار والتكنولوجيا",
      "close": 2.53,
      "pattern_key": "inverse_hs",
      "pattern_ar": null,
@@ -3325,14 +3356,16 @@
       "entry": 2.53,
       "stop": 2.1679,
       "target": 3.6164,
-      "rule_ar": "exit_3r_10s (strategy-picks.readings)"
+      "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات (exit_3r_10s)"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "levels_differ_ar": "قاعدتها نموذج الرأس والكتفين المقلوب على فريمها: دخول 2.28 / وقف 2.23 / هدف 2.43. الشاشة بتعرض مستوى السهم الموحّد: 2.53 / 2.1679 / 3.6164."
+     "levels_differ_ar": "قاعدتها نموذج الرأس والكتفين المقلوب على فريمها: دخول 2.28 / وقف 2.23 / هدف 2.43. الشاشة بتعرض مستوى السهم الموحّد: 2.53 / 2.1679 / 3.6164.",
+     "name_source_ar": "البورصة المصرية (decypha): نوفيدا للاستثمار والتكنولوجيا (AMPI.CA)",
+     "name_note_ar": "quotes بيقول «المؤشر» وهو الاسم القديم للشركة (المؤشر للبرمجيات) قبل تغييره، والاسم الإنجليزي في الفيد لسه AL Moasher Pay."
     },
     {
      "symbol": "SNFC",
-     "name_ar": "Sharkia National Food",
+     "name_ar": "الشرقية الوطنية للامن الغذائي",
      "close": 11.93,
      "pattern_key": "inverse_hs",
      "pattern_ar": null,
@@ -3410,10 +3443,11 @@
       "entry": 11.615,
       "stop": 11.5725,
       "target": 11.7425,
-      "rule_ar": "pattern_inverse_hs (strategy-picks.readings)"
+      "rule_ar": "نموذج الرأس والكتفين المقلوب (pattern_inverse_hs)"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "levels_differ_ar": "قاعدتها نموذج الرأس والكتفين المقلوب على فريمها: دخول 11.62 / وقف 11.0 / هدف 13.48. الشاشة بتعرض مستوى السهم الموحّد: 11.615 / 11.5725 / 11.7425."
+     "levels_differ_ar": "قاعدتها نموذج الرأس والكتفين المقلوب على فريمها: دخول 11.62 / وقف 11.0 / هدف 13.48. الشاشة بتعرض مستوى السهم الموحّد: 11.615 / 11.5725 / 11.7425.",
+     "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
     }
    ],
    "warning_ar": null,
@@ -3472,7 +3506,7 @@
    "picks": [
     {
      "symbol": "SAUD",
-     "name_ar": "Al Baraka Bank Egypt",
+     "name_ar": "بنك البركة",
      "pattern_key": "triple_bottom",
      "pattern_ar": "القاع الثلاثي",
      "frame_label": "٤ ساعات",
@@ -3518,14 +3552,15 @@
       "entry": 23.0,
       "stop": 22.3342,
       "target": 24.9975,
-      "rule_ar": "patterns_240 (strategy-picks.readings)"
+      "rule_ar": "النماذج المسمّاة على فريم ٤ ساعات (patterns_240)"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "levels_differ_ar": "قاعدتها النماذج المسمّاة على فريم ٤ ساعات على فريمها: دخول 23.0 / وقف 21.7 / هدف 26.9. الشاشة بتعرض مستوى السهم الموحّد: 23.0 / 22.3342 / 24.9975."
+     "levels_differ_ar": "قاعدتها النماذج المسمّاة على فريم ٤ ساعات على فريمها: دخول 23.0 / وقف 21.7 / هدف 26.9. الشاشة بتعرض مستوى السهم الموحّد: 23.0 / 22.3342 / 24.9975.",
+     "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
     },
     {
      "symbol": "AMPI",
-     "name_ar": "AL Moasher Pay for Electronic Payment and Collection (S.A.E)",
+     "name_ar": "نوفيدا للاستثمار والتكنولوجيا",
      "pattern_key": "triple_bottom",
      "pattern_ar": "القاع الثلاثي",
      "frame_label": "٤ ساعات",
@@ -3704,14 +3739,16 @@
       "entry": 2.53,
       "stop": 2.1679,
       "target": 3.6164,
-      "rule_ar": "exit_3r_10s (strategy-picks.readings)"
+      "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات (exit_3r_10s)"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "levels_differ_ar": "قاعدتها النماذج المسمّاة على فريم ٤ ساعات على فريمها: دخول 2.34 / وقف 2.2 / هدف 2.76. الشاشة بتعرض مستوى السهم الموحّد: 2.53 / 2.1679 / 3.6164."
+     "levels_differ_ar": "قاعدتها النماذج المسمّاة على فريم ٤ ساعات على فريمها: دخول 2.34 / وقف 2.2 / هدف 2.76. الشاشة بتعرض مستوى السهم الموحّد: 2.53 / 2.1679 / 3.6164.",
+     "name_source_ar": "البورصة المصرية (decypha): نوفيدا للاستثمار والتكنولوجيا (AMPI.CA)",
+     "name_note_ar": "quotes بيقول «المؤشر» وهو الاسم القديم للشركة (المؤشر للبرمجيات) قبل تغييره، والاسم الإنجليزي في الفيد لسه AL Moasher Pay."
     },
     {
      "symbol": "SNFC",
-     "name_ar": "Sharkia National Food",
+     "name_ar": "الشرقية الوطنية للامن الغذائي",
      "pattern_key": "triple_bottom",
      "pattern_ar": "القاع الثلاثي",
      "frame_label": "٤ ساعات",
@@ -3790,10 +3827,11 @@
       "entry": 11.615,
       "stop": 11.5725,
       "target": 11.7425,
-      "rule_ar": "pattern_inverse_hs (strategy-picks.readings)"
+      "rule_ar": "نموذج الرأس والكتفين المقلوب (pattern_inverse_hs)"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "levels_differ_ar": "قاعدتها النماذج المسمّاة على فريم ٤ ساعات على فريمها: دخول 11.44 / وقف 11.16 / هدف 12.28. الشاشة بتعرض مستوى السهم الموحّد: 11.615 / 11.5725 / 11.7425."
+     "levels_differ_ar": "قاعدتها النماذج المسمّاة على فريم ٤ ساعات على فريمها: دخول 11.44 / وقف 11.16 / هدف 12.28. الشاشة بتعرض مستوى السهم الموحّد: 11.615 / 11.5725 / 11.7425.",
+     "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
     }
    ],
    "warning_ar": "حكم القياس على القاعدة نفسها: اتقاست وطلعت صفر. الأسماء دي مطابقة للشرط النهاردة، لكن القياس مايدعمش القاعدة، فمش توصية.",
@@ -3816,7 +3854,7 @@
    "picks": [
     {
      "symbol": "FAIT",
-     "name_ar": "Faisal Islamic Bank of Egypt",
+     "name_ar": "بنك فيصل الإسلامي المصري",
      "close": 47.89,
      "volume_ratio": 2.0,
      "entry": 47.9918,
@@ -3882,13 +3920,14 @@
       "entry": 47.9918,
       "stop": 44.6024,
       "target": 58.16,
-      "rule_ar": "fib_levels (strategy-picks.readings)"
+      "rule_ar": "مستويات فيبوناتشي (fib_levels)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
     },
     {
      "symbol": "CCRS",
-     "name_ar": "Gulf Canadian Real Estate Investment Co.",
+     "name_ar": "الخليجية الكندية للاستثمار العقاري العربي",
      "close": 2.42,
      "volume_ratio": 1.89,
      "entry": 2.4307,
@@ -3977,13 +4016,14 @@
       "entry": 2.4307,
       "stop": 2.1348,
       "target": 3.3185,
-      "rule_ar": "fib_levels (strategy-picks.readings)"
+      "rule_ar": "مستويات فيبوناتشي (fib_levels)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
     },
     {
      "symbol": "CSAG",
-     "name_ar": "Canal Shipping Agencies Co.",
+     "name_ar": "القناة للتوكيلات الملاحية",
      "close": 34.99,
      "volume_ratio": 0.92,
      "entry": 35.3185,
@@ -4072,13 +4112,14 @@
       "entry": 35.3185,
       "stop": 34.0048,
       "target": 39.2595,
-      "rule_ar": "fib_levels (strategy-picks.readings)"
+      "rule_ar": "مستويات فيبوناتشي (fib_levels)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
     },
     {
      "symbol": "ICFC",
-     "name_ar": "International Co. for Fertilizers & Chemicals",
+     "name_ar": "الدولية للأسمدة",
      "close": 27.78,
      "volume_ratio": 0.83,
      "entry": 27.932,
@@ -4144,13 +4185,14 @@
       "entry": 27.932,
       "stop": 26.8132,
       "target": 31.2883,
-      "rule_ar": "fib_levels (strategy-picks.readings)"
+      "rule_ar": "مستويات فيبوناتشي (fib_levels)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
     },
     {
      "symbol": "ACGC",
-     "name_ar": "Arab Cotton Ginning Co.",
+     "name_ar": "العربية لحليج الأقطان",
      "close": 13.5,
      "volume_ratio": 2.27,
      "entry": 13.6209,
@@ -4239,9 +4281,10 @@
       "entry": 13.6209,
       "stop": 12.8071,
       "target": 16.062,
-      "rule_ar": "fib_levels (strategy-picks.readings)"
+      "rule_ar": "مستويات فيبوناتشي (fib_levels)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
     }
    ],
    "warning_ar": "حكم القياس على القاعدة نفسها: اتقاست وطلعت صفر. الأسماء دي مطابقة للشرط النهاردة، لكن القياس مايدعمش القاعدة، فمش توصية.",
@@ -4282,7 +4325,7 @@
    "picks": [
     {
      "symbol": "AMPI",
-     "name_ar": "AL Moasher Pay for Electronic Payment and Collection (S.A.E)",
+     "name_ar": "نوفيدا للاستثمار والتكنولوجيا",
      "close": 2.53,
      "volume_ratio": 2.98,
      "entry": 2.53,
@@ -4458,9 +4501,11 @@
       "entry": 2.53,
       "stop": 2.1679,
       "target": 3.6164,
-      "rule_ar": "exit_3r_10s (strategy-picks.readings)"
+      "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات (exit_3r_10s)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "name_source_ar": "البورصة المصرية (decypha): نوفيدا للاستثمار والتكنولوجيا (AMPI.CA)",
+     "name_note_ar": "quotes بيقول «المؤشر» وهو الاسم القديم للشركة (المؤشر للبرمجيات) قبل تغييره، والاسم الإنجليزي في الفيد لسه AL Moasher Pay."
     }
    ],
    "warning_ar": null,
@@ -4483,7 +4528,7 @@
    "picks": [
     {
      "symbol": "CPCI",
-     "name_ar": "Kahira Pharmaceuticals & Chemical Industries Co.",
+     "name_ar": "القاهرة للادوية",
      "close": 473.56,
      "volume_ratio": 2.56,
      "entry": 473.56,
@@ -4512,12 +4557,13 @@
        "readings": [
         {
          "rule": "triple_rsi",
-         "signal_ar": "RSI 13.3",
          "entry": 473.56,
          "stop": 456.718,
          "target": 524.086,
          "rr": 3.0,
-         "frame_scope_ar": "قراءة القاعدة على فريم يومي — مش مستوى السهم المعروض."
+         "frame_scope_ar": "قراءة القاعدة على فريم يومي — مش مستوى السهم المعروض.",
+         "signal": "RSI 13.3",
+         "signal_ar": "RSI 13.3"
         }
        ]
       },
@@ -4534,12 +4580,13 @@
        "readings": [
         {
          "rule": "triple_rsi",
-         "signal_ar": "RSI 7.2",
          "entry": 479.0,
          "stop": 457.7419,
          "target": 542.7744,
          "rr": 3.0,
-         "frame_scope_ar": "قراءة القاعدة على فريم ٤ ساعات — مش مستوى السهم المعروض."
+         "frame_scope_ar": "قراءة القاعدة على فريم ٤ ساعات — مش مستوى السهم المعروض.",
+         "signal": "RSI 7.2",
+         "signal_ar": "RSI 7.2"
         }
        ]
       }
@@ -4549,13 +4596,14 @@
       "entry": 473.56,
       "stop": 456.718,
       "target": 524.086,
-      "rule_ar": "triple_rsi (strategy-picks.readings)"
+      "rule_ar": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠) (triple_rsi)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
     },
     {
      "symbol": "ELWA",
-     "name_ar": "Elwadi for International Investment & Development",
+     "name_ar": "الوادى",
      "close": 0.93,
      "volume_ratio": 1.84,
      "entry": 0.93,
@@ -4584,12 +4632,13 @@
        "readings": [
         {
          "rule": "triple_rsi",
-         "signal_ar": "RSI 18.0",
          "entry": 0.93,
          "stop": 0.9146,
          "target": 0.9762,
          "rr": 3.0,
-         "frame_scope_ar": "قراءة القاعدة على فريم يومي — مش مستوى السهم المعروض."
+         "frame_scope_ar": "قراءة القاعدة على فريم يومي — مش مستوى السهم المعروض.",
+         "signal": "RSI 18.0",
+         "signal_ar": "RSI 18.0"
         }
        ]
       },
@@ -4606,12 +4655,13 @@
        "readings": [
         {
          "rule": "triple_rsi",
-         "signal_ar": "RSI 21.3",
          "entry": 1.02,
          "stop": 0.976,
          "target": 1.1519,
          "rr": 3.0,
-         "frame_scope_ar": "قراءة القاعدة على فريم أسبوعي — مش مستوى السهم المعروض."
+         "frame_scope_ar": "قراءة القاعدة على فريم أسبوعي — مش مستوى السهم المعروض.",
+         "signal": "RSI 21.3",
+         "signal_ar": "RSI 21.3"
         }
        ]
       }
@@ -4621,13 +4671,15 @@
       "entry": 0.93,
       "stop": 0.9146,
       "target": 0.9762,
-      "rule_ar": "triple_rsi (strategy-picks.readings)"
+      "rule_ar": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠) (triple_rsi)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)",
+     "name_note_ar": "ده الاسم المختصر اللي السوق بيتعامل بيه، مش الاسم القانوني الكامل للشركة — الاسم الكامل في quotes أو في إفصاحات البورصة."
     },
     {
      "symbol": "EXPA",
-     "name_ar": "Export Development Bank of Egypt",
+     "name_ar": "البنك المصري لتنمية الصادرات",
      "close": 12.8,
      "volume_ratio": 0.46,
      "entry": 12.8,
@@ -4656,12 +4708,13 @@
        "readings": [
         {
          "rule": "triple_rsi",
-         "signal_ar": "RSI 23.4",
          "entry": 12.8,
          "stop": 12.5838,
          "target": 13.4487,
          "rr": 3.0,
-         "frame_scope_ar": "قراءة القاعدة على فريم يومي — مش مستوى السهم المعروض."
+         "frame_scope_ar": "قراءة القاعدة على فريم يومي — مش مستوى السهم المعروض.",
+         "signal": "RSI 23.4",
+         "signal_ar": "RSI 23.4"
         }
        ]
       },
@@ -4678,12 +4731,13 @@
        "readings": [
         {
          "rule": "triple_rsi",
-         "signal_ar": "RSI 17.2",
          "entry": 12.81,
          "stop": 12.6348,
          "target": 13.3356,
          "rr": 3.0,
-         "frame_scope_ar": "قراءة القاعدة على فريم ٤ ساعات — مش مستوى السهم المعروض."
+         "frame_scope_ar": "قراءة القاعدة على فريم ٤ ساعات — مش مستوى السهم المعروض.",
+         "signal": "RSI 17.2",
+         "signal_ar": "RSI 17.2"
         }
        ]
       }
@@ -4693,13 +4747,14 @@
       "entry": 12.8,
       "stop": 12.5838,
       "target": 13.4487,
-      "rule_ar": "triple_rsi (strategy-picks.readings)"
+      "rule_ar": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠) (triple_rsi)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
     },
     {
      "symbol": "ADCI",
-     "name_ar": "Arab Pharmaceuticals",
+     "name_ar": "أدكو",
      "close": 215,
      "volume_ratio": 0.51,
      "entry": 215.0,
@@ -4727,12 +4782,13 @@
        "readings": [
         {
          "rule": "triple_rsi",
-         "signal_ar": "RSI 24.3",
          "entry": 215.0,
          "stop": 208.1034,
          "target": 235.6898,
          "rr": 3.0,
-         "frame_scope_ar": "قراءة القاعدة على فريم يومي — مش مستوى السهم المعروض."
+         "frame_scope_ar": "قراءة القاعدة على فريم يومي — مش مستوى السهم المعروض.",
+         "signal": "RSI 24.3",
+         "signal_ar": "RSI 24.3"
         }
        ]
       }
@@ -4742,13 +4798,15 @@
       "entry": 215.0,
       "stop": 208.1034,
       "target": 235.6898,
-      "rule_ar": "triple_rsi (strategy-picks.readings)"
+      "rule_ar": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠) (triple_rsi)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)",
+     "name_note_ar": "ده الاسم المختصر اللي السوق بيتعامل بيه، مش الاسم القانوني الكامل للشركة — الاسم الكامل في quotes أو في إفصاحات البورصة."
     },
     {
      "symbol": "CLHO",
-     "name_ar": "Cleopatra Hospital Company",
+     "name_ar": "مستشفى كليوباترا",
      "close": 12.21,
      "volume_ratio": 1.02,
      "entry": 12.21,
@@ -4777,12 +4835,13 @@
        "readings": [
         {
          "rule": "triple_rsi",
-         "signal_ar": "RSI 25.0",
          "entry": 12.21,
          "stop": 11.9549,
          "target": 12.9752,
          "rr": 3.0,
-         "frame_scope_ar": "قراءة القاعدة على فريم يومي — مش مستوى السهم المعروض."
+         "frame_scope_ar": "قراءة القاعدة على فريم يومي — مش مستوى السهم المعروض.",
+         "signal": "RSI 25.0",
+         "signal_ar": "RSI 25.0"
         }
        ]
       },
@@ -4799,12 +4858,13 @@
        "readings": [
         {
          "rule": "triple_rsi",
-         "signal_ar": "RSI 16.7",
          "entry": 12.25,
          "stop": 12.1141,
          "target": 12.6578,
          "rr": 3.0,
-         "frame_scope_ar": "قراءة القاعدة على فريم ٤ ساعات — مش مستوى السهم المعروض."
+         "frame_scope_ar": "قراءة القاعدة على فريم ٤ ساعات — مش مستوى السهم المعروض.",
+         "signal": "RSI 16.7",
+         "signal_ar": "RSI 16.7"
         }
        ]
       }
@@ -4814,9 +4874,10 @@
       "entry": 12.21,
       "stop": 11.9549,
       "target": 12.9752,
-      "rule_ar": "triple_rsi (strategy-picks.readings)"
+      "rule_ar": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠) (triple_rsi)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
     }
    ],
    "warning_ar": "حكم القياس على القاعدة نفسها: ضعيفة. الأسماء دي مطابقة للشرط النهاردة، لكن القياس مايدعمش القاعدة، فمش توصية.",
@@ -4839,7 +4900,7 @@
    "picks": [
     {
      "symbol": "ETEL",
-     "name_ar": "Telecom Egypt",
+     "name_ar": "المصرية للاتصالات",
      "close": 136,
      "volume_ratio": 0.71,
      "entry": 136.0,
@@ -4882,10 +4943,11 @@
       "entry": 136.0,
       "stop": 129.6533,
       "target": 155.0401,
-      "rule_ar": "quwwa_shallow_pullback (strategy-picks.readings)"
+      "rule_ar": "قوة + تصحيح ضحل (quwwa_shallow_pullback)"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "levels_differ_ar": "قاعدتها قوة + تصحيح ضحل على فريمها: دخول 136.0 / وقف 126.8886 / هدف 147.0. الشاشة بتعرض مستوى السهم الموحّد: 136.0 / 129.6533 / 155.0401."
+     "levels_differ_ar": "قاعدتها قوة + تصحيح ضحل على فريمها: دخول 136.0 / وقف 126.8886 / هدف 147.0. الشاشة بتعرض مستوى السهم الموحّد: 136.0 / 129.6533 / 155.0401.",
+     "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
     }
    ],
    "warning_ar": "حكم القياس على القاعدة نفسها: اتقاست وطلعت صفر. الأسماء دي مطابقة للشرط النهاردة، لكن القياس مايدعمش القاعدة، فمش توصية.",
@@ -4908,7 +4970,7 @@
    "picks": [
     {
      "symbol": "AMPI",
-     "name_ar": "AL Moasher Pay for Electronic Payment and Collection (S.A.E)",
+     "name_ar": "نوفيدا للاستثمار والتكنولوجيا",
      "close": 2.53,
      "path": "base_breakout",
      "volume_ratio": 2.98,
@@ -5085,10 +5147,12 @@
       "entry": 2.53,
       "stop": 2.1679,
       "target": 3.6164,
-      "rule_ar": "exit_3r_10s (strategy-picks.readings)"
+      "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات (exit_3r_10s)"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "levels_differ_ar": "قاعدتها فلتر النماذج على القائمة المؤكدة على فريمها: دخول 2.41 / وقف 2.16 / هدف 3.16. الشاشة بتعرض مستوى السهم الموحّد: 2.53 / 2.1679 / 3.6164."
+     "levels_differ_ar": "قاعدتها فلتر النماذج على القائمة المؤكدة على فريمها: دخول 2.41 / وقف 2.16 / هدف 3.16. الشاشة بتعرض مستوى السهم الموحّد: 2.53 / 2.1679 / 3.6164.",
+     "name_source_ar": "البورصة المصرية (decypha): نوفيدا للاستثمار والتكنولوجيا (AMPI.CA)",
+     "name_note_ar": "quotes بيقول «المؤشر» وهو الاسم القديم للشركة (المؤشر للبرمجيات) قبل تغييره، والاسم الإنجليزي في الفيد لسه AL Moasher Pay."
     }
    ],
    "warning_ar": null,
@@ -5185,5 +5249,7 @@
   "min_avg_turnover_egp_20": 1000000
  },
  "levels_identity_ar": "لكل سهم مستوى واحد معروض (canonical) بيتاخد من strategy-picks.symbols — قراءة الفريم اليومي للقاعدة الأعلى — وإلا library-picks وإلا pattern-picks. صفوف القواعد والنماذج بتحتفظ بمستوياتها في source_levels أو canonical_levels ومعلّمة بlevels_scope_ar، فمفيش مجموعتين بيتنشروا كأنهم نفس الادعاء.",
- "stamp_note_ar": "الطابع ده وقت كتابة الملف نفسه."
+ "stamp_note_ar": "الطابع ده وقت كتابة الملف نفسه.",
+ "field_rename_note_ar": "families وsignal هما الأسماء المفضلة، وfamilies_ar وsignal_ar بيتنشروا معاهم بنفس القيمة كأسماء توافق مؤقتة عشان التطبيق المبني على الأسماء القديمة ميفضلش خانة فاضية. الحقلين القديمين بيتشالوا بعد الجلسة لما البناء يتبع الأسماء الجديدة. القيم نفسها ما اتغيرتش.",
+ "name_rule_ar": "الأسماء العربية من quotes.json (الاسم المعلن)، وأي اسم اتصحح من البورصة المصرية مكتوب عليه مصدره في name_source_ar ومعه name_note_ar. الاسم المختصر السوقي معلّم إنه مختصر، ومفيش ترجمة مخترعة لأي اسم."
 }

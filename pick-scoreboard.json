@@ -1,19 +1,323 @@
 {
  "v": 1,
  "kind": "pick-scoreboard",
- "updated_at": "2026-12-15T17:24:22+02:00",
+ "updated_at": "2026-12-15T14:30:00+02:00",
  "life_cap_sessions": 10,
  "method_ar": "كل ترشيح بيتسجل مرة واحدة يوم النشر بسعره ومستوياته، وبيتقيم على أعلى/أدنى الإغلاقات الحقيقية بعده: لمس الهدف أولًا = هدف، لمس الوقف أولًا = وقف، وبعد 10 جلسات = انتهت المدة بسعر آخر إغلاق. المفتوح ما بيتحسبش نجاح أبدًا. الافتراض المعلن: التنفيذ عند سعر الدخول المنشور (مستوى)، مش عند افتتاح الجلسة.",
  "no_retro_fit_ar": "السجل يبدأ من أول تشغيل بعد إطلاقه؛ الصفوف التاريخية المستعادة (أرشيف ٩٩٢ استدعاءً) مش ترشيحات منشورة، فمش داخلة في السجل.",
- "rows_before_collapse": 57,
- "rows_n": 23,
- "levels_basis_ar": "البورد بيقيّم المستويات المنشورة في الفيدات (strategy-picks / library-picks / pattern-picks) مش المحفوظة وقت التسجيل. عدد الصفوف اللي اتصحّحت مستوياتها: 14. النسخة القديمة محفوظة في out/track/scoreboard_legacy.json للمراجعة.",
- "levels_overridden_n": 14,
- "count": 23,
- "open_n": 23,
+ "rows_before_collapse": 86,
+ "rows_n": 35,
+ "levels_basis_ar": "البورد بيقيّم المستويات المنشورة في الفيدات (strategy-picks / library-picks / pattern-picks) مش المحفوظة وقت التسجيل. عدد الصفوف اللي اتصحّحت مستوياتها: 13. النسخة القديمة محفوظة في out/track/scoreboard_legacy.json للمراجعة.",
+ "levels_overridden_n": 13,
+ "count": 35,
+ "open_n": 35,
  "closed_n": 0,
  "avg_closed_return_pct": null,
  "rows": [
+  {
+   "for_session": "2026-12-16",
+   "source": "مضاربة",
+   "rule_id": "spec_gap_240",
+   "family": "spec_gap_240",
+   "symbol": "AFMC",
+   "entry": 121.39,
+   "stop": 115.42,
+   "target": 139.3,
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 1,
+   "rules_ar": [
+    "spec_gap_240"
+   ],
+   "rule_ids": [
+    "spec_gap_240"
+   ]
+  },
+  {
+   "for_session": "2026-12-16",
+   "source": "استراتيجية",
+   "rule_id": "bollinger_upper_break",
+   "family": "باند بولينجر العلوي",
+   "symbol": "AIFI",
+   "entry": 2.84,
+   "stop": 2.6367,
+   "target": 3.4499,
+   "journal_levels": {
+    "entry": 2.84,
+    "stop": 2.6367,
+    "target": 3.4499
+   },
+   "levels_source": "المستويات المنشورة (اللي التطبيق عرضها)",
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 7,
+   "rules_ar": [
+    "bollinger_upper_break",
+    "cci100_up",
+    "donchian20_break",
+    "donchian55_break",
+    "dow_hh_hl",
+    "keltner_break",
+    "rsi70_cont"
+   ],
+   "rule_ids": [
+    "bollinger_upper_break",
+    "cci100_up",
+    "donchian20_break",
+    "donchian55_break",
+    "dow_hh_hl",
+    "keltner_break",
+    "rsi70_cont"
+   ],
+   "duplicate_rows_n": 6
+  },
+  {
+   "for_session": "2026-12-16",
+   "source": "مضاربة",
+   "rule_id": "spec_pullback_240",
+   "family": "spec_pullback_240",
+   "symbol": "AJWA",
+   "entry": 307.31,
+   "stop": 300.9875,
+   "target": 326.2775,
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 2,
+   "rules_ar": [
+    "spec_pullback_240",
+    "spec_gap_240"
+   ],
+   "rule_ids": [
+    "spec_pullback_240",
+    "spec_gap_240"
+   ],
+   "duplicate_rows_n": 1
+  },
+  {
+   "for_session": "2026-12-16",
+   "source": "استراتيجية",
+   "rule_id": "patterns_240",
+   "family": "نماذج ٤ ساعات",
+   "symbol": "ALUM",
+   "entry": 17.84,
+   "stop": 14.81,
+   "target": 26.93,
+   "journal_levels": {
+    "entry": 17.84,
+    "stop": 14.81,
+    "target": 26.93,
+    "scope_ar": "المستويات اللي السطر اتسجل بيها."
+   },
+   "graded_levels_source_ar": "المستوى المعروض للسهم (سجل السهم)",
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 2,
+   "rules_ar": [
+    "patterns_240",
+    "adx25_trend"
+   ],
+   "rule_ids": [
+    "patterns_240",
+    "adx25_trend"
+   ],
+   "duplicate_rows_n": 1
+  },
+  {
+   "for_session": "2026-12-16",
+   "source": "مكتبة",
+   "rule_id": "dow_hh_hl",
+   "family": "نظرية داو",
+   "symbol": "AMER",
+   "entry": 3.67,
+   "stop": 3.3089,
+   "target": 4.7533,
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 4,
+   "rules_ar": [
+    "dow_hh_hl",
+    "price_above_ma200_first",
+    "vp_divergence",
+    "spec_gap_240"
+   ],
+   "rule_ids": [
+    "dow_hh_hl",
+    "price_above_ma200_first",
+    "vp_divergence",
+    "spec_gap_240"
+   ],
+   "duplicate_rows_n": 3
+  },
+  {
+   "for_session": "2026-12-16",
+   "source": "استراتيجية",
+   "rule_id": "patterns_240",
+   "family": "نماذج ٤ ساعات",
+   "symbol": "AMII",
+   "entry": 8.53,
+   "stop": 7.6,
+   "target": 11.32,
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 1,
+   "rules_ar": [
+    "patterns_240"
+   ],
+   "rule_ids": [
+    "patterns_240"
+   ]
+  },
+  {
+   "for_session": "2026-12-16",
+   "source": "استراتيجية",
+   "rule_id": "triple_rsi",
+   "family": "Triple RSI",
+   "symbol": "AMOC",
+   "entry": 10.74,
+   "stop": 10.4375,
+   "target": 11.6475,
+   "journal_levels": {
+    "entry": 10.74,
+    "stop": 10.4375,
+    "target": 11.6475
+   },
+   "levels_source": "المستويات المنشورة (اللي التطبيق عرضها)",
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 1,
+   "rules_ar": [
+    "triple_rsi"
+   ],
+   "rule_ids": [
+    "triple_rsi"
+   ]
+  },
+  {
+   "for_session": "2026-12-16",
+   "source": "استراتيجية",
+   "rule_id": "fib_levels",
+   "family": "مستويات فيبوناتشي",
+   "symbol": "ARAB",
+   "entry": 0.268,
+   "stop": 0.2567,
+   "target": 0.3019,
+   "journal_levels": {
+    "entry": 0.267,
+    "stop": 0.2567,
+    "target": 0.2979
+   },
+   "graded_levels_source_ar": "المستوى المعروض للسهم (سجل السهم)",
+   "levels_source": "المستويات المنشورة (اللي التطبيق عرضها)",
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 3,
+   "rules_ar": [
+    "fib_levels",
+    "ichimoku_break",
+    "spec_pullback_240"
+   ],
+   "rule_ids": [
+    "fib_levels",
+    "ichimoku_break",
+    "spec_pullback_240"
+   ],
+   "duplicate_rows_n": 2
+  },
+  {
+   "for_session": "2026-12-16",
+   "source": "استراتيجية",
+   "rule_id": "triple_rsi",
+   "family": "Triple RSI",
+   "symbol": "ARCC",
+   "entry": 58.71,
+   "stop": 57.511,
+   "target": 62.307,
+   "journal_levels": {
+    "entry": 58.71,
+    "stop": 57.511,
+    "target": 62.307
+   },
+   "levels_source": "المستويات المنشورة (اللي التطبيق عرضها)",
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 1,
+   "rules_ar": [
+    "triple_rsi"
+   ],
+   "rule_ids": [
+    "triple_rsi"
+   ]
+  },
+  {
+   "for_session": "2026-12-16",
+   "source": "مكتبة",
+   "rule_id": "pivot_bounce",
+   "family": "دعم ومقاومة",
+   "symbol": "BIOC",
+   "entry": 330.48,
+   "stop": 293.8659,
+   "target": 440.3224,
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 3,
+   "rules_ar": [
+    "pivot_bounce",
+    "stoch20_up",
+    "spec_gap_240"
+   ],
+   "rule_ids": [
+    "pivot_bounce",
+    "stoch20_up",
+    "spec_gap_240"
+   ],
+   "duplicate_rows_n": 2
+  },
+  {
+   "for_session": "2026-12-16",
+   "source": "مكتبة",
+   "rule_id": "pivot_bounce",
+   "family": "دعم ومقاومة",
+   "symbol": "CERA",
+   "entry": 0.929,
+   "stop": 0.889,
+   "target": 1.0491,
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 3,
+   "rules_ar": [
+    "pivot_bounce",
+    "rsi30_up",
+    "spec_gap_240"
+   ],
+   "rule_ids": [
+    "pivot_bounce",
+    "rsi30_up",
+    "spec_gap_240"
+   ],
+   "duplicate_rows_n": 2
+  },
   {
    "for_session": "2026-12-15",
    "source": "استراتيجية",
@@ -41,6 +345,150 @@
    "rule_ids": [
     "triple_rsi"
    ]
+  },
+  {
+   "for_session": "2026-12-16",
+   "source": "مكتبة",
+   "rule_id": "bull_engulf",
+   "family": "شموع يابانية",
+   "symbol": "CRST",
+   "entry": 1.012,
+   "stop": 0.7113,
+   "target": 1.9141,
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 3,
+   "rules_ar": [
+    "bull_engulf",
+    "rsi30_up",
+    "stoch20_up"
+   ],
+   "rule_ids": [
+    "bull_engulf",
+    "rsi30_up",
+    "stoch20_up"
+   ],
+   "duplicate_rows_n": 2
+  },
+  {
+   "for_session": "2026-12-16",
+   "source": "مكتبة",
+   "rule_id": "rsi30_up",
+   "family": "تشبع بيعي",
+   "symbol": "DTPP",
+   "entry": 50.89,
+   "stop": 47.7951,
+   "target": 60.1748,
+   "journal_levels": {
+    "entry": 50.89,
+    "stop": 47.7951,
+    "target": 60.1748,
+    "scope_ar": "المستويات اللي السطر اتسجل بيها."
+   },
+   "graded_levels_source_ar": "المستوى المعروض للسهم (سجل السهم)",
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 2,
+   "rules_ar": [
+    "rsi30_up",
+    "spec_gap_240"
+   ],
+   "rule_ids": [
+    "rsi30_up",
+    "spec_gap_240"
+   ],
+   "duplicate_rows_n": 1
+  },
+  {
+   "for_session": "2026-12-16",
+   "source": "مضاربة",
+   "rule_id": "spec_gap_240",
+   "family": "spec_gap_240",
+   "symbol": "EASB",
+   "entry": 5.33,
+   "stop": 5.1641,
+   "target": 5.8277,
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 1,
+   "rules_ar": [
+    "spec_gap_240"
+   ],
+   "rule_ids": [
+    "spec_gap_240"
+   ]
+  },
+  {
+   "for_session": "2026-12-16",
+   "source": "استراتيجية",
+   "rule_id": "fib_levels",
+   "family": "مستويات فيبوناتشي",
+   "symbol": "EAST",
+   "entry": 33.9471,
+   "stop": 32.835,
+   "target": 37.2835,
+   "journal_levels": {
+    "entry": 33.9471,
+    "stop": 32.835,
+    "target": 37.2834
+   },
+   "graded_levels_source_ar": "المستوى المعروض للسهم (سجل السهم)",
+   "levels_source": "المستويات المنشورة (اللي التطبيق عرضها)",
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 3,
+   "rules_ar": [
+    "fib_levels",
+    "bull_engulf",
+    "ichimoku_break"
+   ],
+   "rule_ids": [
+    "fib_levels",
+    "bull_engulf",
+    "ichimoku_break"
+   ],
+   "duplicate_rows_n": 2
+  },
+  {
+   "for_session": "2026-12-15",
+   "source": "مكتبة",
+   "rule_id": "pivot_bounce",
+   "family": "دعم ومقاومة",
+   "symbol": "EFID",
+   "entry": 21.2,
+   "stop": 20.387,
+   "target": 23.6391,
+   "journal_levels": {
+    "entry": 21.2,
+    "stop": 20.387,
+    "target": 23.6391,
+    "scope_ar": "المستويات اللي السطر اتسجل بيها."
+   },
+   "graded_levels_source_ar": "المستوى المعروض للسهم (سجل السهم)",
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 3,
+   "rules_ar": [
+    "pivot_bounce",
+    "vp_divergence",
+    "spec_pullback_240"
+   ],
+   "rule_ids": [
+    "pivot_bounce",
+    "vp_divergence",
+    "spec_pullback_240"
+   ],
+   "duplicate_rows_n": 2
   },
   {
    "for_session": "2026-12-15",
@@ -80,6 +528,63 @@
   {
    "for_session": "2026-12-15",
    "source": "استراتيجية",
+   "rule_id": "quwwa_shallow_pullback",
+   "family": "قوة + تصحيح ضحل",
+   "symbol": "ETEL",
+   "entry": 136.0,
+   "stop": 126.8886,
+   "target": 147.0,
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 3,
+   "rules_ar": [
+    "quwwa_shallow_pullback",
+    "ichimoku_break",
+    "pivot_bounce"
+   ],
+   "rule_ids": [
+    "quwwa_shallow_pullback",
+    "ichimoku_break",
+    "pivot_bounce"
+   ],
+   "duplicate_rows_n": 2
+  },
+  {
+   "for_session": "2026-12-16",
+   "source": "استراتيجية",
+   "rule_id": "fib_levels",
+   "family": "مستويات فيبوناتشي",
+   "symbol": "ETRS",
+   "entry": 11.2214,
+   "stop": 10.8057,
+   "target": 12.4683,
+   "journal_levels": {
+    "entry": 11.2214,
+    "stop": 10.8057,
+    "target": 12.4685
+   },
+   "graded_levels_source_ar": "المستوى المعروض للسهم (سجل السهم)",
+   "levels_source": "المستويات المنشورة (اللي التطبيق عرضها)",
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 2,
+   "rules_ar": [
+    "fib_levels",
+    "vp_divergence"
+   ],
+   "rule_ids": [
+    "fib_levels",
+    "vp_divergence"
+   ],
+   "duplicate_rows_n": 1
+  },
+  {
+   "for_session": "2026-12-15",
+   "source": "استراتيجية",
    "rule_id": "patterns_60",
    "family": "نماذج ساعة",
    "symbol": "GIHD",
@@ -97,22 +602,24 @@
    "return_pct": null,
    "sessions_open": 0,
    "closed_at": null,
-   "rules_n": 5,
+   "rules_n": 6,
    "rules_ar": [
     "patterns_60",
     "dow_hh_hl",
     "quwwa_shallow_pullback",
     "ichimoku_break",
-    "ma20_50_cross"
+    "ma20_50_cross",
+    "spec_pullback_240"
    ],
    "rule_ids": [
     "patterns_60",
     "dow_hh_hl",
     "quwwa_shallow_pullback",
     "ichimoku_break",
-    "ma20_50_cross"
+    "ma20_50_cross",
+    "spec_pullback_240"
    ],
-   "duplicate_rows_n": 4
+   "duplicate_rows_n": 5
   },
   {
    "for_session": "2026-12-15",
@@ -165,14 +672,16 @@
    "return_pct": null,
    "sessions_open": 0,
    "closed_at": null,
-   "rules_n": 6,
+   "rules_n": 8,
    "rules_ar": [
     "patterns_60",
     "ma20_50_cross",
     "pre_breakout_20",
     "bollinger_upper_break",
     "donchian20_break",
-    "pre_breakout_20"
+    "pre_breakout_20",
+    "patterns_240",
+    "spec_break_240"
    ],
    "rule_ids": [
     "patterns_60",
@@ -180,44 +689,119 @@
     "pre_breakout_20",
     "bollinger_upper_break",
     "donchian20_break",
-    "pre_breakout_20"
+    "pre_breakout_20",
+    "patterns_240",
+    "spec_break_240"
    ],
-   "duplicate_rows_n": 5
+   "duplicate_rows_n": 7
   },
   {
-   "for_session": "2026-12-15",
-   "source": "مكتبة",
-   "rule_id": "pivot_bounce",
-   "family": "دعم ومقاومة",
-   "symbol": "MAAL",
-   "entry": 5.94,
-   "stop": 5.7179,
-   "target": 6.6062,
-   "journal_levels": {
-    "entry": 5.94,
-    "stop": 5.7179,
-    "target": 6.6062,
-    "scope_ar": "المستويات اللي السطر اتسجل بيها."
-   },
-   "graded_levels_source_ar": "المستوى المعروض للسهم (سجل السهم)",
+   "for_session": "2026-12-16",
+   "source": "مضاربة",
+   "rule_id": "spec_gap_240",
+   "family": "spec_gap_240",
+   "symbol": "MBSC",
+   "entry": 306.69,
+   "stop": 294.0722,
+   "target": 344.5434,
    "status": "مفتوح",
    "return_pct": null,
    "sessions_open": 0,
    "closed_at": null,
-   "rules_n": 4,
+   "rules_n": 1,
    "rules_ar": [
-    "pivot_bounce",
-    "stoch20_up",
-    "spec_gap_240",
-    "morning_star"
+    "spec_gap_240"
    ],
    "rule_ids": [
-    "pivot_bounce",
-    "stoch20_up",
-    "spec_gap_240",
-    "morning_star"
+    "spec_gap_240"
+   ]
+  },
+  {
+   "for_session": "2026-12-16",
+   "source": "مكتبة",
+   "rule_id": "ma20_50_cross",
+   "family": "متوسطات متحركة",
+   "symbol": "MCQE",
+   "entry": 164.97,
+   "stop": 158.1146,
+   "target": 185.5361,
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 2,
+   "rules_ar": [
+    "ma20_50_cross",
+    "spec_gap_240"
    ],
-   "duplicate_rows_n": 3
+   "rule_ids": [
+    "ma20_50_cross",
+    "spec_gap_240"
+   ],
+   "duplicate_rows_n": 1
+  },
+  {
+   "for_session": "2026-12-16",
+   "source": "مضاربة",
+   "rule_id": "spec_gap_240",
+   "family": "spec_gap_240",
+   "symbol": "MHOT",
+   "entry": 15.14,
+   "stop": 14.7758,
+   "target": 16.2326,
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 1,
+   "rules_ar": [
+    "spec_gap_240"
+   ],
+   "rule_ids": [
+    "spec_gap_240"
+   ]
+  },
+  {
+   "for_session": "2026-12-16",
+   "source": "استراتيجية",
+   "rule_id": "patterns_240",
+   "family": "نماذج ٤ ساعات",
+   "symbol": "MILS",
+   "entry": 124.31,
+   "stop": 107.5,
+   "target": 174.74,
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 1,
+   "rules_ar": [
+    "patterns_240"
+   ],
+   "rule_ids": [
+    "patterns_240"
+   ]
+  },
+  {
+   "for_session": "2026-12-16",
+   "source": "استراتيجية",
+   "rule_id": "patterns_240",
+   "family": "نماذج ٤ ساعات",
+   "symbol": "MOSC",
+   "entry": 267.0,
+   "stop": 198.01,
+   "target": 473.97,
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 1,
+   "rules_ar": [
+    "patterns_240"
+   ],
+   "rule_ids": [
+    "patterns_240"
+   ]
   },
   {
    "for_session": "2026-12-15",
@@ -245,323 +829,6 @@
    ],
    "rule_ids": [
     "spec_gap_240"
-   ]
-  },
-  {
-   "for_session": "2026-12-15",
-   "source": "مكتبة",
-   "rule_id": "cci100_up",
-   "family": "مؤشرات",
-   "symbol": "RREI",
-   "entry": 2.73,
-   "stop": 2.5032,
-   "target": 3.4105,
-   "journal_levels": {
-    "entry": 2.73,
-    "stop": 2.5032,
-    "target": 3.4105,
-    "scope_ar": "المستويات اللي السطر اتسجل بيها."
-   },
-   "graded_levels_source_ar": "المستوى المعروض للسهم (سجل السهم)",
-   "status": "مفتوح",
-   "return_pct": null,
-   "sessions_open": 0,
-   "closed_at": null,
-   "rules_n": 3,
-   "rules_ar": [
-    "cci100_up",
-    "patterns_240",
-    "ichimoku_break"
-   ],
-   "rule_ids": [
-    "cci100_up",
-    "patterns_240",
-    "ichimoku_break"
-   ],
-   "duplicate_rows_n": 2
-  },
-  {
-   "for_session": "2026-12-16",
-   "source": "استراتيجية",
-   "rule_id": "bollinger_upper_break",
-   "family": "باند بولينجر العلوي",
-   "symbol": "AIFI",
-   "entry": 2.84,
-   "stop": 2.6367,
-   "target": 3.4499,
-   "journal_levels": {
-    "entry": 2.84,
-    "stop": 2.6367,
-    "target": 3.4499
-   },
-   "levels_source": "المستويات المنشورة (اللي التطبيق عرضها)",
-   "status": "مفتوح",
-   "return_pct": null,
-   "sessions_open": 0,
-   "closed_at": null,
-   "rules_n": 7,
-   "rules_ar": [
-    "bollinger_upper_break",
-    "cci100_up",
-    "donchian20_break",
-    "donchian55_break",
-    "dow_hh_hl",
-    "keltner_break",
-    "rsi70_cont"
-   ],
-   "rule_ids": [
-    "bollinger_upper_break",
-    "cci100_up",
-    "donchian20_break",
-    "donchian55_break",
-    "dow_hh_hl",
-    "keltner_break",
-    "rsi70_cont"
-   ],
-   "duplicate_rows_n": 6
-  },
-  {
-   "for_session": "2026-12-16",
-   "source": "استراتيجية",
-   "rule_id": "patterns_240",
-   "family": "نماذج ٤ ساعات",
-   "symbol": "ALUM",
-   "entry": 17.84,
-   "stop": 14.81,
-   "target": 26.93,
-   "levels_source": "منشورة ومطابقة للسجل",
-   "status": "مفتوح",
-   "return_pct": null,
-   "sessions_open": 0,
-   "closed_at": null,
-   "rules_n": 2,
-   "rules_ar": [
-    "patterns_240",
-    "adx25_trend"
-   ],
-   "rule_ids": [
-    "patterns_240",
-    "adx25_trend"
-   ],
-   "duplicate_rows_n": 1
-  },
-  {
-   "for_session": "2026-12-16",
-   "source": "استراتيجية",
-   "rule_id": "patterns_240",
-   "family": "نماذج ٤ ساعات",
-   "symbol": "AMII",
-   "entry": 8.53,
-   "stop": 7.6,
-   "target": 11.32,
-   "levels_source": "منشورة ومطابقة للسجل",
-   "status": "مفتوح",
-   "return_pct": null,
-   "sessions_open": 0,
-   "closed_at": null,
-   "rules_n": 1,
-   "rules_ar": [
-    "patterns_240"
-   ],
-   "rule_ids": [
-    "patterns_240"
-   ]
-  },
-  {
-   "for_session": "2026-12-16",
-   "source": "استراتيجية",
-   "rule_id": "triple_rsi",
-   "family": "Triple RSI",
-   "symbol": "AMOC",
-   "entry": 10.74,
-   "stop": 10.4375,
-   "target": 11.6475,
-   "journal_levels": {
-    "entry": 10.74,
-    "stop": 10.4375,
-    "target": 11.6475
-   },
-   "levels_source": "المستويات المنشورة (اللي التطبيق عرضها)",
-   "status": "مفتوح",
-   "return_pct": null,
-   "sessions_open": 0,
-   "closed_at": null,
-   "rules_n": 1,
-   "rules_ar": [
-    "triple_rsi"
-   ],
-   "rule_ids": [
-    "triple_rsi"
-   ]
-  },
-  {
-   "for_session": "2026-12-16",
-   "source": "استراتيجية",
-   "rule_id": "fib_levels",
-   "family": "مستويات فيبوناتشي",
-   "symbol": "ARAB",
-   "entry": 0.268,
-   "stop": 0.2567,
-   "target": 0.3019,
-   "journal_levels": {
-    "entry": 0.268,
-    "stop": 0.2567,
-    "target": 0.3019
-   },
-   "levels_source": "المستويات المنشورة (اللي التطبيق عرضها)",
-   "status": "مفتوح",
-   "return_pct": null,
-   "sessions_open": 0,
-   "closed_at": null,
-   "rules_n": 2,
-   "rules_ar": [
-    "fib_levels",
-    "ichimoku_break"
-   ],
-   "rule_ids": [
-    "fib_levels",
-    "ichimoku_break"
-   ],
-   "duplicate_rows_n": 1
-  },
-  {
-   "for_session": "2026-12-16",
-   "source": "استراتيجية",
-   "rule_id": "triple_rsi",
-   "family": "Triple RSI",
-   "symbol": "ARCC",
-   "entry": 58.71,
-   "stop": 57.511,
-   "target": 62.307,
-   "journal_levels": {
-    "entry": 58.71,
-    "stop": 57.511,
-    "target": 62.307
-   },
-   "levels_source": "المستويات المنشورة (اللي التطبيق عرضها)",
-   "status": "مفتوح",
-   "return_pct": null,
-   "sessions_open": 0,
-   "closed_at": null,
-   "rules_n": 1,
-   "rules_ar": [
-    "triple_rsi"
-   ],
-   "rule_ids": [
-    "triple_rsi"
-   ]
-  },
-  {
-   "for_session": "2026-12-16",
-   "source": "استراتيجية",
-   "rule_id": "fib_levels",
-   "family": "مستويات فيبوناتشي",
-   "symbol": "EAST",
-   "entry": 33.9471,
-   "stop": 32.835,
-   "target": 37.2835,
-   "journal_levels": {
-    "entry": 33.9471,
-    "stop": 32.835,
-    "target": 37.2834
-   },
-   "graded_levels_source_ar": "المستوى المعروض للسهم (سجل السهم)",
-   "levels_source": "المستويات المنشورة (اللي التطبيق عرضها)",
-   "status": "مفتوح",
-   "return_pct": null,
-   "sessions_open": 0,
-   "closed_at": null,
-   "rules_n": 3,
-   "rules_ar": [
-    "fib_levels",
-    "bull_engulf",
-    "ichimoku_break"
-   ],
-   "rule_ids": [
-    "fib_levels",
-    "bull_engulf",
-    "ichimoku_break"
-   ],
-   "duplicate_rows_n": 2
-  },
-  {
-   "for_session": "2026-12-16",
-   "source": "استراتيجية",
-   "rule_id": "fib_levels",
-   "family": "مستويات فيبوناتشي",
-   "symbol": "ETRS",
-   "entry": 11.2214,
-   "stop": 10.8057,
-   "target": 12.4683,
-   "journal_levels": {
-    "entry": 11.2214,
-    "stop": 10.8057,
-    "target": 12.4685
-   },
-   "graded_levels_source_ar": "المستوى المعروض للسهم (سجل السهم)",
-   "levels_source": "المستويات المنشورة (اللي التطبيق عرضها)",
-   "status": "مفتوح",
-   "return_pct": null,
-   "sessions_open": 0,
-   "closed_at": null,
-   "rules_n": 2,
-   "rules_ar": [
-    "fib_levels",
-    "vp_divergence"
-   ],
-   "rule_ids": [
-    "fib_levels",
-    "vp_divergence"
-   ],
-   "duplicate_rows_n": 1
-  },
-  {
-   "for_session": "2026-12-16",
-   "source": "استراتيجية",
-   "rule_id": "patterns_240",
-   "family": "نماذج ٤ ساعات",
-   "symbol": "MILS",
-   "entry": 124.31,
-   "stop": 107.5,
-   "target": 174.74,
-   "journal_levels": {
-    "entry": 124.31,
-    "stop": 107.5,
-    "target": 174.74
-   },
-   "levels_source": "المستويات المنشورة (اللي التطبيق عرضها)",
-   "status": "مفتوح",
-   "return_pct": null,
-   "sessions_open": 0,
-   "closed_at": null,
-   "rules_n": 1,
-   "rules_ar": [
-    "patterns_240"
-   ],
-   "rule_ids": [
-    "patterns_240"
-   ]
-  },
-  {
-   "for_session": "2026-12-16",
-   "source": "استراتيجية",
-   "rule_id": "patterns_240",
-   "family": "نماذج ٤ ساعات",
-   "symbol": "MOSC",
-   "entry": 267.0,
-   "stop": 198.01,
-   "target": 473.97,
-   "levels_source": "منشورة ومطابقة للسجل",
-   "status": "مفتوح",
-   "return_pct": null,
-   "sessions_open": 0,
-   "closed_at": null,
-   "rules_n": 1,
-   "rules_ar": [
-    "patterns_240"
-   ],
-   "rule_ids": [
-    "patterns_240"
    ]
   },
   {
@@ -665,50 +932,82 @@
    "entry": 6.026,
    "stop": 5.6548,
    "target": 7.1396,
+   "journal_levels": {
+    "entry": 6.026,
+    "stop": 5.6548,
+    "target": 7.1396,
+    "scope_ar": "المستويات اللي السطر اتسجل بيها."
+   },
+   "graded_levels_source_ar": "المستوى المعروض للسهم (سجل السهم)",
    "status": "مفتوح",
    "return_pct": null,
    "sessions_open": 0,
    "closed_at": null,
-   "rules_n": 2,
+   "rules_n": 4,
    "rules_ar": [
     "patterns_60",
-    "bollinger_upper_break"
+    "bollinger_upper_break",
+    "patterns_240",
+    "spec_break_240"
    ],
    "rule_ids": [
     "patterns_60",
-    "bollinger_upper_break"
+    "bollinger_upper_break",
+    "patterns_240",
+    "spec_break_240"
    ],
-   "duplicate_rows_n": 1
+   "duplicate_rows_n": 3
   },
   {
    "for_session": "2026-12-16",
-   "source": "استراتيجية",
-   "rule_id": "patterns_240",
-   "family": "نماذج ٤ ساعات",
-   "symbol": "UEFM",
-   "entry": 456.0,
-   "stop": 447.01,
-   "target": 482.97,
+   "source": "مضاربة",
+   "rule_id": "spec_gap_240",
+   "family": "spec_gap_240",
+   "symbol": "TYCN",
+   "entry": 11.26,
+   "stop": 10.945,
+   "target": 12.205,
    "status": "مفتوح",
    "return_pct": null,
    "sessions_open": 0,
    "closed_at": null,
    "rules_n": 1,
    "rules_ar": [
-    "patterns_240"
+    "spec_gap_240"
    ],
    "rule_ids": [
-    "patterns_240"
+    "spec_gap_240"
+   ]
+  },
+  {
+   "for_session": "2026-12-16",
+   "source": "مضاربة",
+   "rule_id": "spec_gap_240",
+   "family": "spec_gap_240",
+   "symbol": "UTOP",
+   "entry": 79.25,
+   "stop": 75.7493,
+   "target": 89.7521,
+   "status": "مفتوح",
+   "return_pct": null,
+   "sessions_open": 0,
+   "closed_at": null,
+   "rules_n": 1,
+   "rules_ar": [
+    "spec_gap_240"
+   ],
+   "rule_ids": [
+    "spec_gap_240"
    ]
   }
  ],
  "by_rule": [
   {
-   "rule_id": "patterns_240",
-   "n": 5,
+   "rule_id": "spec_gap_240",
+   "n": 7,
    "target": 0,
    "stop": 0,
-   "open": 5,
+   "open": 7,
    "expired": 0,
    "hit_rate_pct": null,
    "avg_return_pct": null,
@@ -716,6 +1015,17 @@
   },
   {
    "rule_id": "fib_levels",
+   "n": 4,
+   "target": 0,
+   "stop": 0,
+   "open": 4,
+   "expired": 0,
+   "hit_rate_pct": null,
+   "avg_return_pct": null,
+   "expectancy_pct": null
+  },
+  {
+   "rule_id": "patterns_240",
    "n": 4,
    "target": 0,
    "stop": 0,
@@ -748,6 +1058,28 @@
    "expectancy_pct": null
   },
   {
+   "rule_id": "pivot_bounce",
+   "n": 3,
+   "target": 0,
+   "stop": 0,
+   "open": 3,
+   "expired": 0,
+   "hit_rate_pct": null,
+   "avg_return_pct": null,
+   "expectancy_pct": null
+  },
+  {
+   "rule_id": "quwwa_shallow_pullback",
+   "n": 2,
+   "target": 0,
+   "stop": 0,
+   "open": 2,
+   "expired": 0,
+   "hit_rate_pct": null,
+   "avg_return_pct": null,
+   "expectancy_pct": null
+  },
+  {
    "rule_id": "adx25_trend",
    "n": 1,
    "target": 0,
@@ -770,7 +1102,18 @@
    "expectancy_pct": null
   },
   {
-   "rule_id": "cci100_up",
+   "rule_id": "bull_engulf",
+   "n": 1,
+   "target": 0,
+   "stop": 0,
+   "open": 1,
+   "expired": 0,
+   "hit_rate_pct": null,
+   "avg_return_pct": null,
+   "expectancy_pct": null
+  },
+  {
+   "rule_id": "dow_hh_hl",
    "n": 1,
    "target": 0,
    "stop": 0,
@@ -792,7 +1135,7 @@
    "expectancy_pct": null
   },
   {
-   "rule_id": "pivot_bounce",
+   "rule_id": "ma20_50_cross",
    "n": 1,
    "target": 0,
    "stop": 0,
@@ -803,7 +1146,7 @@
    "expectancy_pct": null
   },
   {
-   "rule_id": "quwwa_shallow_pullback",
+   "rule_id": "rsi30_up",
    "n": 1,
    "target": 0,
    "stop": 0,
@@ -814,7 +1157,7 @@
    "expectancy_pct": null
   },
   {
-   "rule_id": "spec_gap_240",
+   "rule_id": "spec_pullback_240",
    "n": 1,
    "target": 0,
    "stop": 0,
@@ -827,11 +1170,11 @@
  ],
  "by_family": [
   {
-   "family": "نماذج ٤ ساعات",
-   "n": 5,
+   "family": "spec_gap_240",
+   "n": 7,
    "target": 0,
    "stop": 0,
-   "open": 5,
+   "open": 7,
    "expired": 0,
    "hit_rate_pct": null,
    "avg_return_pct": null,
@@ -860,6 +1203,28 @@
    "expectancy_pct": null
   },
   {
+   "family": "نماذج ٤ ساعات",
+   "n": 4,
+   "target": 0,
+   "stop": 0,
+   "open": 4,
+   "expired": 0,
+   "hit_rate_pct": null,
+   "avg_return_pct": null,
+   "expectancy_pct": null
+  },
+  {
+   "family": "دعم ومقاومة",
+   "n": 3,
+   "target": 0,
+   "stop": 0,
+   "open": 3,
+   "expired": 0,
+   "hit_rate_pct": null,
+   "avg_return_pct": null,
+   "expectancy_pct": null
+  },
+  {
    "family": "نماذج ساعة",
    "n": 3,
    "target": 0,
@@ -871,7 +1236,7 @@
    "expectancy_pct": null
   },
   {
-   "family": "مؤشرات",
+   "family": "قوة + تصحيح ضحل",
    "n": 2,
    "target": 0,
    "stop": 0,
@@ -882,7 +1247,7 @@
    "expectancy_pct": null
   },
   {
-   "family": "spec_gap_240",
+   "family": "spec_pullback_240",
    "n": 1,
    "target": 0,
    "stop": 0,
@@ -904,7 +1269,18 @@
    "expectancy_pct": null
   },
   {
-   "family": "دعم ومقاومة",
+   "family": "تشبع بيعي",
+   "n": 1,
+   "target": 0,
+   "stop": 0,
+   "open": 1,
+   "expired": 0,
+   "hit_rate_pct": null,
+   "avg_return_pct": null,
+   "expectancy_pct": null
+  },
+  {
+   "family": "شموع يابانية",
    "n": 1,
    "target": 0,
    "stop": 0,
@@ -926,7 +1302,29 @@
    "expectancy_pct": null
   },
   {
-   "family": "قوة + تصحيح ضحل",
+   "family": "مؤشرات",
+   "n": 1,
+   "target": 0,
+   "stop": 0,
+   "open": 1,
+   "expired": 0,
+   "hit_rate_pct": null,
+   "avg_return_pct": null,
+   "expectancy_pct": null
+  },
+  {
+   "family": "متوسطات متحركة",
+   "n": 1,
+   "target": 0,
+   "stop": 0,
+   "open": 1,
+   "expired": 0,
+   "hit_rate_pct": null,
+   "avg_return_pct": null,
+   "expectancy_pct": null
+  },
+  {
+   "family": "نظرية داو",
    "n": 1,
    "target": 0,
    "stop": 0,
@@ -951,10 +1349,10 @@
   },
   {
    "source": "مكتبة",
-   "n": 4,
+   "n": 9,
    "target": 0,
    "stop": 0,
-   "open": 4,
+   "open": 9,
    "expired": 0,
    "hit_rate_pct": null,
    "avg_return_pct": null,
@@ -962,10 +1360,10 @@
   },
   {
    "source": "مضاربة",
-   "n": 1,
+   "n": 8,
    "target": 0,
    "stop": 0,
-   "open": 1,
+   "open": 8,
    "expired": 0,
    "hit_rate_pct": null,
    "avg_return_pct": null,

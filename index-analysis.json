@@ -53,7 +53,7 @@
  },
  "for_session": "2026-12-16",
  "session": "2026-12-15",
- "generated_at": "2026-12-15T17:25:26+02:00",
+ "generated_at": "2026-12-15T14:30:00+02:00",
  "source": {
   "index_quotes": "scanner.tradingview.com/egypt/scan",
   "breadth": "شموع الأسهم اليومية عندنا (data/daily)",
@@ -61,1636 +61,6 @@
   "sharia": "foudalens.com/en/indices"
  },
  "indices": [
-  {
-   "code": "EGX30",
-   "name": "EGX 30",
-   "ticker": "EGX:EGX30",
-   "close": 49651.5,
-   "change_pct": -0.03,
-   "perf": {
-    "w": -3.28,
-    "1m": -4.6,
-    "3m": -9.65,
-    "y": 17.89
-   },
-   "trend": {
-    "ma": {
-     "SMA20": 50763.56,
-     "SMA50": 50976.39,
-     "SMA100": 52859.35,
-     "SMA200": 51781.38
-    },
-    "above_ma": {
-     "SMA20": false,
-     "SMA50": false,
-     "SMA100": false,
-     "SMA200": false
-    },
-    "dist_from_ma200_pct": -4.11,
-    "donchian_position_pct": 56.4,
-    "dow_phase": "هابط",
-    "at_52w_high": false,
-    "at_52w_low": false
-   },
-   "volatility": {
-    "atr_pct": 1.44,
-    "atr": 713.25,
-    "volatility_d": 1.21,
-    "regime_ar": "هادي",
-    "bands_ar": {
-     "هادي": "ATR٪ أقل من 1.5",
-     "متوسط": "1.5 إلى 3",
-     "عالي": "أكبر من 3"
-    }
-   },
-   "rsi": 38.2,
-   "rules": [
-    {
-     "id": "donchian20_break",
-     "name_ar": "كسر أعلى ٢٠ جلسة",
-     "n": 4465,
-     "pf": 1.3,
-     "expectancy_pct": 1.035,
-     "family": "اختراق دونشيان",
-     "applicable": true,
-     "triggered": null,
-     "mode": "state",
-     "state_now": 56.4,
-     "state_label_ar": "موقع ٥٢ أسبوع (مش نافذة القاعدة نفسها)",
-     "reason_ar": "موقع المؤشر جوه نطاق ٥٢ أسبوع = 56.4٪؛ نافذة القاعدة نفسها والكسر محتاجين سلسلة."
-    },
-    {
-     "id": "donchian55_break",
-     "name_ar": "كسر أعلى ٥٥ جلسة",
-     "n": 2974,
-     "pf": 1.31,
-     "expectancy_pct": 1.144,
-     "family": "اختراق دونشيان",
-     "applicable": true,
-     "triggered": null,
-     "mode": "state",
-     "state_now": 56.4,
-     "state_label_ar": "موقع ٥٢ أسبوع (مش نافذة القاعدة نفسها)",
-     "reason_ar": "موقع المؤشر جوه نطاق ٥٢ أسبوع = 56.4٪؛ نافذة القاعدة نفسها والكسر محتاجين سلسلة."
-    },
-    {
-     "id": "rsi30_up",
-     "name_ar": "RSI بيرجع فوق ٣٠",
-     "n": 900,
-     "pf": 1.49,
-     "expectancy_pct": 1.628,
-     "family": "تشبع بيعي",
-     "applicable": true,
-     "triggered": null,
-     "mode": "state",
-     "state_now": 38.2,
-     "reason_ar": "القاعدة حدث (RSI بيرجع فوق ٣٠)؛ عندنا مستوى RSI النهاردة = 38.2 بس."
-    },
-    {
-     "id": "rsi70_cont",
-     "name_ar": "RSI بيعدي ٧٠ استمرارًا",
-     "n": 2004,
-     "pf": 1.35,
-     "expectancy_pct": 1.169,
-     "family": "استمرار قوة",
-     "applicable": true,
-     "triggered": null,
-     "mode": "state",
-     "state_now": 38.2,
-     "reason_ar": "القاعدة حدث (RSI بيعدي ٧٠)؛ عندنا مستوى RSI النهاردة = 38.2 بس."
-    },
-    {
-     "id": "gravestone_doji",
-     "name_ar": "دوجي شاهد القبر",
-     "n": 7119,
-     "pf": 1.43,
-     "expectancy_pct": 1.107,
-     "family": "شموع يابانية",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "renko_up",
-     "name_ar": "طوبة رينكو صاعدة",
-     "n": 3034,
-     "pf": 1.33,
-     "expectancy_pct": 1.165,
-     "family": "رينكو",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "adx_new_high",
-     "name_ar": "قمة ٢٠ جلسة مع قوة وحجم",
-     "n": 3923,
-     "pf": 1.32,
-     "expectancy_pct": 1.116,
-     "family": "اتجاه وحجم",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "limit_up_continuation",
-     "name_ar": "استمرار بعد نسبة الحد الأقصى",
-     "n": 1290,
-     "pf": 1.37,
-     "expectancy_pct": 1.867,
-     "family": "حد سعري",
-     "applicable": false,
-     "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
-    },
-    {
-     "id": "murphy_structure_break",
-     "name_ar": "ميرفي: كسر هيكل السوق",
-     "n": 2011,
-     "pf": 1.36,
-     "expectancy_pct": 1.214,
-     "family": "ميرفي",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "weis_effort_result",
-     "name_ar": "وايز: مجهود بلا نتيجة (امتصاص)",
-     "n": 477,
-     "pf": 1.52,
-     "expectancy_pct": 1.489,
-     "family": "وايز",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "donchian100_break",
-     "name_ar": "كسر أعلى ١٠٠ جلسة",
-     "n": 2122,
-     "pf": 1.33,
-     "expectancy_pct": 1.263,
-     "family": "اختراق دونشيان",
-     "applicable": true,
-     "triggered": null,
-     "mode": "state",
-     "state_now": 56.4,
-     "state_label_ar": "موقع ٥٢ أسبوع (مش نافذة القاعدة نفسها)",
-     "reason_ar": "موقع المؤشر جوه نطاق ٥٢ أسبوع = 56.4٪؛ نافذة القاعدة نفسها والكسر محتاجين سلسلة."
-    },
-    {
-     "id": "pattern_inverse_hs",
-     "name_ar": "رأس وكتفين مقلوب",
-     "n": 175,
-     "pf": 1.74,
-     "expectancy_pct": 1.487,
-     "family": "نماذج اليومي",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "pattern_triple_bottom",
-     "name_ar": "قاع ثلاثي",
-     "n": 543,
-     "pf": 1.79,
-     "expectancy_pct": 1.813,
-     "family": "نماذج اليومي",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "bb_lower_revert",
-     "name_ar": "رجوع من باند بولينجر السفلي",
-     "n": 990,
-     "pf": 1.47,
-     "expectancy_pct": 1.458,
-     "family": "التقلب",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "elliott_wave3_proxy",
-     "name_ar": "وكيل إليوت: موجة ٣ (قاع أعلى ثم كسر قمة ٢٠ جلسة)",
-     "n": 1740,
-     "pf": 1.39,
-     "expectancy_pct": 1.356,
-     "family": "إليوت (وكيل مقاس)",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "smc_bos_cont",
-     "name_ar": "SMC: كسر بنية استمراري (BOS)",
-     "n": 838,
-     "pf": 1.42,
-     "expectancy_pct": 1.35,
-     "family": "SMC/ICT",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "pattern_triple_bottom_1d",
-     "name_ar": "قاع ثلاثي — يومي",
-     "n": 2067,
-     "pf": 1.36,
-     "expectancy_pct": 1.077,
-     "family": "نماذج على الفريمات",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "pattern_inverse_hs_1w",
-     "name_ar": "رأس وكتفين مقلوب — أسبوعي",
-     "n": 214,
-     "pf": 2.23,
-     "expectancy_pct": 5.442,
-     "family": "نماذج على الفريمات",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "pattern_triple_bottom_1w",
-     "name_ar": "قاع ثلاثي — أسبوعي",
-     "n": 273,
-     "pf": 2.18,
-     "expectancy_pct": 6.094,
-     "family": "نماذج على الفريمات",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "pattern_wedge_1w",
-     "name_ar": "وتد — أسبوعي",
-     "n": 918,
-     "pf": 2.09,
-     "expectancy_pct": 5.598,
-     "family": "نماذج على الفريمات",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "pattern_continuation_hs_1w",
-     "name_ar": "رأس وكتفين استمراري — أسبوعي",
-     "n": 423,
-     "pf": 2.94,
-     "expectancy_pct": 8.363,
-     "family": "نماذج على الفريمات",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "breadth_thrust_up",
-     "name_ar": "اتساع: اختراق نسبة الأسهم فوق متوسط ٥٠ لـ٤٠٪",
-     "n": 764,
-     "pf": 1.59,
-     "expectancy_pct": 1.51,
-     "family": "اتساع السوق",
-     "applicable": true,
-     "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "sector_leader_break",
-     "name_ar": "قطاع رائد: كسر أعلى ٢٠ جلسة داخل أقوى ٣ قطاعات",
-     "n": 640,
-     "pf": 1.34,
-     "expectancy_pct": 1.284,
-     "family": "قوة القطاع",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "rs_market_break",
-     "name_ar": "قوة نسبية مقابل السوق مع كسر ٢٠ جلسة",
-     "n": 2602,
-     "pf": 1.33,
-     "expectancy_pct": 1.298,
-     "family": "قوة نسبية",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "ma20_100_cross",
-     "name_ar": "تقاطع متوسط ٢٠ فوق ١٠٠",
-     "n": 422,
-     "pf": 1.73,
-     "expectancy_pct": 1.823,
-     "family": "متوسطات متحركة",
-     "applicable": true,
-     "triggered": null,
-     "state_now": false,
-     "mode": "state",
-     "reason_ar": "القاعدة حدث تقاطع؛ بنقرا الحالة النهاردة (متوسط ٢٠ فوق ١٠٠ = لأ) لأن السلسلة مش متاحة."
-    },
-    {
-     "id": "limit_up_close",
-     "name_ar": "إغلاق عند الحد الأعلى",
-     "n": 1274,
-     "pf": 1.37,
-     "expectancy_pct": 1.866,
-     "family": "حد سعري",
-     "applicable": false,
-     "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
-    },
-    {
-     "id": "limit_down_close",
-     "name_ar": "إغلاق عند الحد الأدنى",
-     "n": 350,
-     "pf": 2.22,
-     "expectancy_pct": 5.497,
-     "family": "حد سعري",
-     "applicable": false,
-     "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
-    },
-    {
-     "id": "limit_down_3d",
-     "name_ar": "إغلاق عند الحد الأدنى — أفق ٣ جلسات",
-     "n": 351,
-     "pf": 2.35,
-     "expectancy_pct": 2.433,
-     "family": "حد سعري",
-     "applicable": false,
-     "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
-    },
-    {
-     "id": "vp_accept_above_vah",
-     "name_ar": "قبول فوق منطقة القيمة",
-     "n": 1816,
-     "pf": 1.33,
-     "expectancy_pct": 1.05,
-     "family": "البروفايل الحجمي",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "trix_cross",
-     "name_ar": "تريكس يعبر الصفر",
-     "n": 845,
-     "pf": 1.46,
-     "expectancy_pct": 1.262,
-     "family": "مؤشرات إضافية",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "im_usdegp_down_break",
-     "name_ar": "كسر ٢٠ جلسة والدولار نازل",
-     "n": 2639,
-     "pf": 1.39,
-     "expectancy_pct": 1.336,
-     "family": "إنترماركت",
-     "applicable": true,
-     "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "im_gold_up_break",
-     "name_ar": "كسر ٢٠ جلسة والذهب طالع",
-     "n": 2517,
-     "pf": 1.33,
-     "expectancy_pct": 1.143,
-     "family": "إنترماركت",
-     "applicable": true,
-     "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "dow_market_confirm",
-     "name_ar": "داو: تأكيد السوق مع الكسر",
-     "n": 2418,
-     "pf": 1.54,
-     "expectancy_pct": 1.716,
-     "family": "نظرية داو",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "demark_setup_buy",
-     "name_ar": "ديمارك: اكتمال إعداد ٩",
-     "n": 3350,
-     "pf": 1.31,
-     "expectancy_pct": 0.987,
-     "family": "ديمارك",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "breadth_nh_nl",
-     "name_ar": "اتساع: قمم ٥٢ أسبوع ضعف القيعان",
-     "n": 250,
-     "pf": 1.52,
-     "expectancy_pct": 1.775,
-     "family": "اتساع متقدم",
-     "applicable": true,
-     "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "breadth_mcclellan",
-     "name_ar": "اتساع: ماكليلان موجب",
-     "n": 2766,
-     "pf": 1.42,
-     "expectancy_pct": 1.344,
-     "family": "اتساع متقدم",
-     "applicable": true,
-     "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "breadth_updown_volume",
-     "name_ar": "اتساع: حجم صاعد ≥ ٦٠٪",
-     "n": 2273,
-     "pf": 1.32,
-     "expectancy_pct": 1.1,
-     "family": "اتساع متقدم",
-     "applicable": true,
-     "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "atr_calm_break",
-     "name_ar": "نظام تقلب هادي + كسر",
-     "n": 1324,
-     "pf": 1.5,
-     "expectancy_pct": 1.362,
-     "family": "أنظمة التقلب",
-     "applicable": true,
-     "triggered": null,
-     "mode": "state",
-     "state_now": "هادي",
-     "reason_ar": "نظام التقلب النهاردة من ATR٪؛ الشرط الكامل (أدنى ٣٠٪ من ١٠٠ جلسة) محتاج سلسلة."
-    }
-   ],
-   "read_ar": "إغلاق EGX30 عند 49,651.50 (-0.03٪)، الاتجاه الأساسي هابط: تحت متوسط ٢٠٠ ومتوسط ٥٠ تحته، موقع الإغلاق في نطاق ٥٢ أسبوع 56.4٪، التقلب هادي (ATR٪ = 1.44)، RSI 38.2.",
-   "rules_summary_ar": "مشغّلة النهاردة: مفيش. مش مشغّلة: مفيش (كلها محتاجة سلسلة أو حالة). مش منطبقة على مؤشر: limit_down_3d، limit_down_close، limit_up_close، limit_up_continuation.",
-   "shapes": [
-    {
-     "pattern": "pennant",
-     "name_ar": "الراية",
-     "frame": "240",
-     "frame_label_ar": "٤ ساعات",
-     "state": "قيد التكوين",
-     "drawable": false,
-     "reason_ar": "الكاشف لا يحفظ نقاط الشكل لهذا النموذج، فلا تُرسم له نقاط.",
-     "series": "proxy"
-    },
-    {
-     "pattern": "pennant",
-     "name_ar": "الراية",
-     "frame": "W",
-     "frame_label_ar": "أسبوعي",
-     "state": "قيد التكوين",
-     "drawable": false,
-     "reason_ar": "الكاشف لا يحفظ نقاط الشكل لهذا النموذج، فلا تُرسم له نقاط.",
-     "series": "proxy"
-    }
-   ],
-   "geometry": {
-    "D": {
-     "frame": "D",
-     "frame_label": "يومي",
-     "bars_n": 485,
-     "trendlines": [
-      {
-       "id": "D_sup",
-       "kind": "دعم",
-       "anchors": [
-        {
-         "date": "2026-09-30",
-         "price": 49718.3524,
-         "bar": 432
-        },
-        {
-         "date": "2026-11-22",
-         "price": 49491.1051,
-         "bar": 467
-        }
-       ],
-       "slope_per_bar": -6.49278,
-       "current_value": 49380.7278,
-       "distance_pct": -0.55,
-       "base_close": 49651.5,
-       "base_date": "2026-12-15",
-       "frame_last_bar": "2026-12-15",
-       "frame_last_bar_n": 484,
-       "slope_check_ar": "الميل لكل شمعة: (سعر٢ − سعر١) ÷ (bar٢ − bar١)، والقيمة الحالية = سعر٢ + الميل × (آخر شمعة − bar٢).",
-       "status": "محترم",
-       "broken_at": null,
-       "touches_n": 2,
-       "touch_dates": [
-        "2026-09-30",
-        "2026-11-22"
-       ],
-       "basis_ar": "خط عبر دعم مؤكدة في 2026-09-30 و2026-11-22، وعدد اللمسات 2."
-      }
-     ],
-     "channels": [],
-     "dropped_nonpositive": [],
-     "base_close": 49651.5,
-     "base_date": "2026-12-15",
-     "base_note_ar": "إغلاق الفريم نفسه وتاريخه: المسافات كلها بتتحسب من الرقم ده، وهو مطبوع على كل مستوى عشان الرقم يبقى قابل لإعادة الحساب.",
-     "series": "proxy"
-    },
-    "240": {
-     "frame": "240",
-     "frame_label": "٤ ساعات",
-     "bars_n": 421,
-     "trendlines": [
-      {
-       "id": "240_res",
-       "kind": "مقاومة",
-       "anchors": [
-        {
-         "date": "2026-10-04",
-         "price": 54123.7471,
-         "bar": 370
-        },
-        {
-         "date": "2026-10-21",
-         "price": 52324.0705,
-         "bar": 382
-        }
-       ],
-       "slope_per_bar": -149.973046,
-       "current_value": 46625.0948,
-       "distance_pct": -6.1,
-       "base_close": 49651.5,
-       "base_date": "2026-12-14",
-       "frame_last_bar": "2026-12-14",
-       "frame_last_bar_n": 420,
-       "slope_check_ar": "الميل لكل شمعة: (سعر٢ − سعر١) ÷ (bar٢ − bar١)، والقيمة الحالية = سعر٢ + الميل × (آخر شمعة − bar٢).",
-       "status": "مكسور",
-       "broken_at": "2026-11-05",
-       "touches_n": 2,
-       "touch_dates": [
-        "2026-10-04",
-        "2026-10-21"
-       ],
-       "basis_ar": "خط عبر مقاومة مؤكدة في 2026-10-04 و2026-10-21، وعدد اللمسات 2."
-      },
-      {
-       "id": "240_sup",
-       "kind": "دعم",
-       "anchors": [
-        {
-         "date": "2026-11-02",
-         "price": 48353.8519,
-         "bar": 390
-        },
-        {
-         "date": "2026-11-26",
-         "price": 50390.1808,
-         "bar": 408
-        }
-       ],
-       "slope_per_bar": 113.129385,
-       "current_value": 51747.7334,
-       "distance_pct": 4.22,
-       "base_close": 49651.5,
-       "base_date": "2026-12-14",
-       "frame_last_bar": "2026-12-14",
-       "frame_last_bar_n": 420,
-       "slope_check_ar": "الميل لكل شمعة: (سعر٢ − سعر١) ÷ (bar٢ − bar١)، والقيمة الحالية = سعر٢ + الميل × (آخر شمعة − bar٢).",
-       "status": "مكسور",
-       "broken_at": "2026-12-09",
-       "touches_n": 3,
-       "touch_dates": [
-        "2026-11-02",
-        "2026-11-22",
-        "2026-11-26"
-       ],
-       "basis_ar": "خط عبر دعم مؤكدة في 2026-11-02 و2026-11-26، وعدد اللمسات 3."
-      }
-     ],
-     "channels": [],
-     "dropped_nonpositive": [],
-     "base_close": 49651.5,
-     "base_date": "2026-12-14",
-     "base_note_ar": "إغلاق الفريم نفسه وتاريخه: المسافات كلها بتتحسب من الرقم ده، وهو مطبوع على كل مستوى عشان الرقم يبقى قابل لإعادة الحساب.",
-     "series": "proxy"
-    },
-    "W": {
-     "frame": "W",
-     "frame_label": "أسبوعي",
-     "bars_n": 339,
-     "trendlines": [],
-     "channels": [],
-     "dropped_nonpositive": [],
-     "base_close": 49651.5,
-     "base_date": "2026-12-06",
-     "base_note_ar": "إغلاق الفريم نفسه وتاريخه: المسافات كلها بتتحسب من الرقم ده، وهو مطبوع على كل مستوى عشان الرقم يبقى قابل لإعادة الحساب.",
-     "no_geometry_ar": "مفيش خط اتجاه صالح على الفريم: ما فيش قمتين أو قاعين مؤكدتين متباعدتين.",
-     "series": "proxy"
-    }
-   },
-   "series_proxy": {
-    "label_ar": "وكيل مرجّح بالقيمة — مش المؤشر الرسمي",
-    "constituents_n": 27,
-    "weights_basis": "القيمة السوقية الحالية من الفيد (market_cap_basic)",
-    "base_value": 1000.0,
-    "last_value": 49651.5,
-    "sessions": 485,
-    "frames": {
-     "D": 485,
-     "240": 421,
-     "W": 339
-    },
-    "constituents_sample": [
-     "COMI",
-     "ETEL",
-     "SWDY",
-     "TMGH",
-     "EGAL",
-     "MFPC",
-     "HDBK",
-     "EAST",
-     "ALCN",
-     "ABUK",
-     "EFIH",
-     "ORAS",
-     "ADIB",
-     "EMFD",
-     "FWRY"
-    ],
-    "constituents_no_bars": [
-     "QNBE",
-     "BQDC",
-     "VLMR"
-    ],
-    "frames_last_value": {
-     "D": 49651.5,
-     "240": 49651.5,
-     "W": 49651.5
-    },
-    "scale_factor": 25.41916,
-    "frame_base_note_ar": "فريمات ٤ ساعات وأسبوعي متظبطة عشان آخر قيمة فيها تساوي إغلاق اليومي الأخير، فـbase_close على الفريمين دول بيساوي إغلاق اليومي بحكم التعريف، وbase_date بيقول تاريخ آخر شمعة على الفريم نفسه.",
-    "scale_note_ar": "كل الأسعار المشتقة من الوكيل (نقاط النماذج، خطوط العنق، الإبطال، الأهداف، خطوط الاتجاه) اتحوّلت لمقياس المؤشر الرسمي بعامل 25.4192 = الإغلاق الرسمي ÷ إغلاق الوكيل.",
-    "outliers_removed_n": 37,
-    "outliers_removed_sample": [
-     {
-      "symbol": "CANA",
-      "date": "2025-01-06",
-      "ret_pct": -25.8,
-      "frame": "D"
-     },
-     {
-      "symbol": "EFIH",
-      "date": "2025-05-25",
-      "ret_pct": -31.2,
-      "frame": "D"
-     },
-     {
-      "symbol": "ADIB",
-      "date": "2025-05-26",
-      "ret_pct": -49.5,
-      "frame": "D"
-     },
-     {
-      "symbol": "EFID",
-      "date": "2025-05-26",
-      "ret_pct": -49.9,
-      "frame": "D"
-     },
-     {
-      "symbol": "MFPC",
-      "date": "2025-07-14",
-      "ret_pct": -27.5,
-      "frame": "D"
-     },
-     {
-      "symbol": "OCDI",
-      "date": "2025-08-17",
-      "ret_pct": -73.8,
-      "frame": "D"
-     },
-     {
-      "symbol": "CANA",
-      "date": "2026-04-06",
-      "ret_pct": -36.4,
-      "frame": "D"
-     },
-     {
-      "symbol": "HDBK",
-      "date": "2026-06-29",
-      "ret_pct": -49.6,
-      "frame": "D"
-     },
-     {
-      "symbol": "EFID",
-      "date": "2026-09-20",
-      "ret_pct": -32.7,
-      "frame": "D"
-     },
-     {
-      "symbol": "ORHD",
-      "date": "2026-09-28",
-      "ret_pct": -69.7,
-      "frame": "D"
-     }
-    ],
-    "outliers_note_ar": "أي عائد سهم أكبر من ٢٥٪ في جلسة واحدة بيتشال من حساب الوكيل ومتسجل هنا. أغلبها فجوات حقوق/تجزئة في بيانات غير معدّلة (زي ADIB -49.5٪)، وساعات حركة حقيقية بعد تعليق — عشان كده العدد مكتوب مش مخفي.",
-    "divergence_note_ar": "الوكيل مش متتبع للمؤشر الرسمي: بيبدأ من 1000 وبيتحرك بعوائد الأسهم بأوزان القيمة الحالية، فمستواه المطلق وتراكمه مختلفين عن المؤشر — بيتقارن شكله واتجاهه، مش رقمه.",
-    "note_ar": "شموع الوكيل مبنية من أسهمنا بوزن القيمة السوقية الحالية، أساس 1000. مفيش رقم من المؤشر الرسمي داخل فيها، والأشكال والهندسة محسوبة بنفس الكاشف المستخدم للأسهم. لو ظهر مصدر تاريخ للمؤشر الرسمي، السلسلة بتتبدل والتبديل بيتكتب هنا.",
-    "official_close": 49651.5
-   },
-   "shapes_conflict_ar": "مفيش تعارض بين نماذج اليومي.",
-   "series_status_ar": "شغالة على وكيل مرجّح بالقيمة — مش المؤشر الرسمي.",
-   "patterns_measurability_ar": "النماذج على المؤشر تتترسم كسياق بس ومش قابلة للقياس كصفقة: المؤشر مالوش سعر دخول واحد ولا ستوب يتنفذ، والدخول الحقيقي بيكون في السهم أو السلة اللي بتقلد المؤشر — فمهما اترسمت مش هتتحول لقاعدة قابلة للقياس.",
-   "shapes_status": "مبنية على سلسلة الوكيل المرجّح بالقيمة (مش المؤشر الرسمي). المؤشر الرسمي نفسه: مفيش سلسلة شموع من المصادر المتاحة (ياهو بيرجع شمعة واحدة لـ^CASE30، TradingView سكانر بياخد لقطة بس، وصفحات التاريخ محجوبة). والنماذج على المؤشر مش قابلة للقياس كصفقة أصلًا: المؤشر مالوش سعر دخول واحد ولا ستوب يتنفذ — تترسم كسياق بس لو السلسلة اتوفرت."
-  },
-  {
-   "code": "EGX70",
-   "name": "EGX 70 EWI",
-   "ticker": "EGX:EGX70EWI",
-   "close": 16294.1,
-   "change_pct": 0.81,
-   "perf": {
-    "w": -6.28,
-    "1m": -12.22,
-    "3m": -21.38,
-    "y": 24.95
-   },
-   "trend": {
-    "ma": {
-     "SMA20": 17138.47,
-     "SMA50": 17440.24,
-     "SMA100": 18960.88,
-     "SMA200": 16632.22
-    },
-    "above_ma": {
-     "SMA20": false,
-     "SMA50": false,
-     "SMA100": false,
-     "SMA200": false
-    },
-    "dist_from_ma200_pct": -2.03,
-    "donchian_position_pct": 45.8,
-    "dow_phase": "مختلط",
-    "at_52w_high": false,
-    "at_52w_low": false
-   },
-   "volatility": {
-    "atr_pct": 2.29,
-    "atr": 372.79,
-    "volatility_d": 2.37,
-    "regime_ar": "متوسط",
-    "bands_ar": {
-     "هادي": "ATR٪ أقل من 1.5",
-     "متوسط": "1.5 إلى 3",
-     "عالي": "أكبر من 3"
-    }
-   },
-   "rsi": 36.0,
-   "rules": [
-    {
-     "id": "donchian20_break",
-     "name_ar": "كسر أعلى ٢٠ جلسة",
-     "n": 4465,
-     "pf": 1.3,
-     "expectancy_pct": 1.035,
-     "family": "اختراق دونشيان",
-     "applicable": true,
-     "triggered": null,
-     "mode": "state",
-     "state_now": 45.8,
-     "state_label_ar": "موقع ٥٢ أسبوع (مش نافذة القاعدة نفسها)",
-     "reason_ar": "موقع المؤشر جوه نطاق ٥٢ أسبوع = 45.8٪؛ نافذة القاعدة نفسها والكسر محتاجين سلسلة."
-    },
-    {
-     "id": "donchian55_break",
-     "name_ar": "كسر أعلى ٥٥ جلسة",
-     "n": 2974,
-     "pf": 1.31,
-     "expectancy_pct": 1.144,
-     "family": "اختراق دونشيان",
-     "applicable": true,
-     "triggered": null,
-     "mode": "state",
-     "state_now": 45.8,
-     "state_label_ar": "موقع ٥٢ أسبوع (مش نافذة القاعدة نفسها)",
-     "reason_ar": "موقع المؤشر جوه نطاق ٥٢ أسبوع = 45.8٪؛ نافذة القاعدة نفسها والكسر محتاجين سلسلة."
-    },
-    {
-     "id": "rsi30_up",
-     "name_ar": "RSI بيرجع فوق ٣٠",
-     "n": 900,
-     "pf": 1.49,
-     "expectancy_pct": 1.628,
-     "family": "تشبع بيعي",
-     "applicable": true,
-     "triggered": null,
-     "mode": "state",
-     "state_now": 36.0,
-     "reason_ar": "القاعدة حدث (RSI بيرجع فوق ٣٠)؛ عندنا مستوى RSI النهاردة = 36.0 بس."
-    },
-    {
-     "id": "rsi70_cont",
-     "name_ar": "RSI بيعدي ٧٠ استمرارًا",
-     "n": 2004,
-     "pf": 1.35,
-     "expectancy_pct": 1.169,
-     "family": "استمرار قوة",
-     "applicable": true,
-     "triggered": null,
-     "mode": "state",
-     "state_now": 36.0,
-     "reason_ar": "القاعدة حدث (RSI بيعدي ٧٠)؛ عندنا مستوى RSI النهاردة = 36.0 بس."
-    },
-    {
-     "id": "gravestone_doji",
-     "name_ar": "دوجي شاهد القبر",
-     "n": 7119,
-     "pf": 1.43,
-     "expectancy_pct": 1.107,
-     "family": "شموع يابانية",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "renko_up",
-     "name_ar": "طوبة رينكو صاعدة",
-     "n": 3034,
-     "pf": 1.33,
-     "expectancy_pct": 1.165,
-     "family": "رينكو",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "adx_new_high",
-     "name_ar": "قمة ٢٠ جلسة مع قوة وحجم",
-     "n": 3923,
-     "pf": 1.32,
-     "expectancy_pct": 1.116,
-     "family": "اتجاه وحجم",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "limit_up_continuation",
-     "name_ar": "استمرار بعد نسبة الحد الأقصى",
-     "n": 1290,
-     "pf": 1.37,
-     "expectancy_pct": 1.867,
-     "family": "حد سعري",
-     "applicable": false,
-     "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
-    },
-    {
-     "id": "murphy_structure_break",
-     "name_ar": "ميرفي: كسر هيكل السوق",
-     "n": 2011,
-     "pf": 1.36,
-     "expectancy_pct": 1.214,
-     "family": "ميرفي",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "weis_effort_result",
-     "name_ar": "وايز: مجهود بلا نتيجة (امتصاص)",
-     "n": 477,
-     "pf": 1.52,
-     "expectancy_pct": 1.489,
-     "family": "وايز",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "donchian100_break",
-     "name_ar": "كسر أعلى ١٠٠ جلسة",
-     "n": 2122,
-     "pf": 1.33,
-     "expectancy_pct": 1.263,
-     "family": "اختراق دونشيان",
-     "applicable": true,
-     "triggered": null,
-     "mode": "state",
-     "state_now": 45.8,
-     "state_label_ar": "موقع ٥٢ أسبوع (مش نافذة القاعدة نفسها)",
-     "reason_ar": "موقع المؤشر جوه نطاق ٥٢ أسبوع = 45.8٪؛ نافذة القاعدة نفسها والكسر محتاجين سلسلة."
-    },
-    {
-     "id": "pattern_inverse_hs",
-     "name_ar": "رأس وكتفين مقلوب",
-     "n": 175,
-     "pf": 1.74,
-     "expectancy_pct": 1.487,
-     "family": "نماذج اليومي",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "pattern_triple_bottom",
-     "name_ar": "قاع ثلاثي",
-     "n": 543,
-     "pf": 1.79,
-     "expectancy_pct": 1.813,
-     "family": "نماذج اليومي",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "bb_lower_revert",
-     "name_ar": "رجوع من باند بولينجر السفلي",
-     "n": 990,
-     "pf": 1.47,
-     "expectancy_pct": 1.458,
-     "family": "التقلب",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "elliott_wave3_proxy",
-     "name_ar": "وكيل إليوت: موجة ٣ (قاع أعلى ثم كسر قمة ٢٠ جلسة)",
-     "n": 1740,
-     "pf": 1.39,
-     "expectancy_pct": 1.356,
-     "family": "إليوت (وكيل مقاس)",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "smc_bos_cont",
-     "name_ar": "SMC: كسر بنية استمراري (BOS)",
-     "n": 838,
-     "pf": 1.42,
-     "expectancy_pct": 1.35,
-     "family": "SMC/ICT",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "pattern_triple_bottom_1d",
-     "name_ar": "قاع ثلاثي — يومي",
-     "n": 2067,
-     "pf": 1.36,
-     "expectancy_pct": 1.077,
-     "family": "نماذج على الفريمات",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "pattern_inverse_hs_1w",
-     "name_ar": "رأس وكتفين مقلوب — أسبوعي",
-     "n": 214,
-     "pf": 2.23,
-     "expectancy_pct": 5.442,
-     "family": "نماذج على الفريمات",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "pattern_triple_bottom_1w",
-     "name_ar": "قاع ثلاثي — أسبوعي",
-     "n": 273,
-     "pf": 2.18,
-     "expectancy_pct": 6.094,
-     "family": "نماذج على الفريمات",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "pattern_wedge_1w",
-     "name_ar": "وتد — أسبوعي",
-     "n": 918,
-     "pf": 2.09,
-     "expectancy_pct": 5.598,
-     "family": "نماذج على الفريمات",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "pattern_continuation_hs_1w",
-     "name_ar": "رأس وكتفين استمراري — أسبوعي",
-     "n": 423,
-     "pf": 2.94,
-     "expectancy_pct": 8.363,
-     "family": "نماذج على الفريمات",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "breadth_thrust_up",
-     "name_ar": "اتساع: اختراق نسبة الأسهم فوق متوسط ٥٠ لـ٤٠٪",
-     "n": 764,
-     "pf": 1.59,
-     "expectancy_pct": 1.51,
-     "family": "اتساع السوق",
-     "applicable": true,
-     "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "sector_leader_break",
-     "name_ar": "قطاع رائد: كسر أعلى ٢٠ جلسة داخل أقوى ٣ قطاعات",
-     "n": 640,
-     "pf": 1.34,
-     "expectancy_pct": 1.284,
-     "family": "قوة القطاع",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "rs_market_break",
-     "name_ar": "قوة نسبية مقابل السوق مع كسر ٢٠ جلسة",
-     "n": 2602,
-     "pf": 1.33,
-     "expectancy_pct": 1.298,
-     "family": "قوة نسبية",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "ma20_100_cross",
-     "name_ar": "تقاطع متوسط ٢٠ فوق ١٠٠",
-     "n": 422,
-     "pf": 1.73,
-     "expectancy_pct": 1.823,
-     "family": "متوسطات متحركة",
-     "applicable": true,
-     "triggered": null,
-     "state_now": false,
-     "mode": "state",
-     "reason_ar": "القاعدة حدث تقاطع؛ بنقرا الحالة النهاردة (متوسط ٢٠ فوق ١٠٠ = لأ) لأن السلسلة مش متاحة."
-    },
-    {
-     "id": "limit_up_close",
-     "name_ar": "إغلاق عند الحد الأعلى",
-     "n": 1274,
-     "pf": 1.37,
-     "expectancy_pct": 1.866,
-     "family": "حد سعري",
-     "applicable": false,
-     "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
-    },
-    {
-     "id": "limit_down_close",
-     "name_ar": "إغلاق عند الحد الأدنى",
-     "n": 350,
-     "pf": 2.22,
-     "expectancy_pct": 5.497,
-     "family": "حد سعري",
-     "applicable": false,
-     "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
-    },
-    {
-     "id": "limit_down_3d",
-     "name_ar": "إغلاق عند الحد الأدنى — أفق ٣ جلسات",
-     "n": 351,
-     "pf": 2.35,
-     "expectancy_pct": 2.433,
-     "family": "حد سعري",
-     "applicable": false,
-     "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
-    },
-    {
-     "id": "vp_accept_above_vah",
-     "name_ar": "قبول فوق منطقة القيمة",
-     "n": 1816,
-     "pf": 1.33,
-     "expectancy_pct": 1.05,
-     "family": "البروفايل الحجمي",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "trix_cross",
-     "name_ar": "تريكس يعبر الصفر",
-     "n": 845,
-     "pf": 1.46,
-     "expectancy_pct": 1.262,
-     "family": "مؤشرات إضافية",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "im_usdegp_down_break",
-     "name_ar": "كسر ٢٠ جلسة والدولار نازل",
-     "n": 2639,
-     "pf": 1.39,
-     "expectancy_pct": 1.336,
-     "family": "إنترماركت",
-     "applicable": true,
-     "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "im_gold_up_break",
-     "name_ar": "كسر ٢٠ جلسة والذهب طالع",
-     "n": 2517,
-     "pf": 1.33,
-     "expectancy_pct": 1.143,
-     "family": "إنترماركت",
-     "applicable": true,
-     "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "dow_market_confirm",
-     "name_ar": "داو: تأكيد السوق مع الكسر",
-     "n": 2418,
-     "pf": 1.54,
-     "expectancy_pct": 1.716,
-     "family": "نظرية داو",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "demark_setup_buy",
-     "name_ar": "ديمارك: اكتمال إعداد ٩",
-     "n": 3350,
-     "pf": 1.31,
-     "expectancy_pct": 0.987,
-     "family": "ديمارك",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "breadth_nh_nl",
-     "name_ar": "اتساع: قمم ٥٢ أسبوع ضعف القيعان",
-     "n": 250,
-     "pf": 1.52,
-     "expectancy_pct": 1.775,
-     "family": "اتساع متقدم",
-     "applicable": true,
-     "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "breadth_mcclellan",
-     "name_ar": "اتساع: ماكليلان موجب",
-     "n": 2766,
-     "pf": 1.42,
-     "expectancy_pct": 1.344,
-     "family": "اتساع متقدم",
-     "applicable": true,
-     "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "breadth_updown_volume",
-     "name_ar": "اتساع: حجم صاعد ≥ ٦٠٪",
-     "n": 2273,
-     "pf": 1.32,
-     "expectancy_pct": 1.1,
-     "family": "اتساع متقدم",
-     "applicable": true,
-     "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "atr_calm_break",
-     "name_ar": "نظام تقلب هادي + كسر",
-     "n": 1324,
-     "pf": 1.5,
-     "expectancy_pct": 1.362,
-     "family": "أنظمة التقلب",
-     "applicable": true,
-     "triggered": null,
-     "mode": "state",
-     "state_now": "متوسط",
-     "reason_ar": "نظام التقلب النهاردة من ATR٪؛ الشرط الكامل (أدنى ٣٠٪ من ١٠٠ جلسة) محتاج سلسلة."
-    }
-   ],
-   "read_ar": "إغلاق EGX70 عند 16,294.10 (+0.81٪)، الاتجاه مختلط: تحت متوسط ٢٠٠ وتحت متوسط ٥٠، موقع الإغلاق في نطاق ٥٢ أسبوع 45.8٪، التقلب متوسط (ATR٪ = 2.29)، RSI 36.0.",
-   "rules_summary_ar": "مشغّلة النهاردة: مفيش. مش مشغّلة: مفيش (كلها محتاجة سلسلة أو حالة). مش منطبقة على مؤشر: limit_down_3d، limit_down_close، limit_up_close، limit_up_continuation.",
-   "shapes": [
-    {
-     "pattern": "inverse_hs",
-     "name_ar": "الرأس والكتفين المقلوب",
-     "frame": "240",
-     "frame_label_ar": "٤ ساعات",
-     "state": "فاشل",
-     "drawable": true,
-     "points": [
-      {
-       "t": "2026-10-18",
-       "bar": 313,
-       "price": 17158.5649,
-       "label_ar": "كتف أيسر"
-      },
-      {
-       "t": "2026-10-29",
-       "bar": 322,
-       "price": 17018.7807,
-       "label_ar": "قمة بين الكتفين"
-      },
-      {
-       "t": "2026-11-02",
-       "bar": 324,
-       "price": 16199.2603,
-       "label_ar": "رأس"
-      },
-      {
-       "t": "2026-11-15",
-       "bar": 333,
-       "price": 18839.456,
-       "label_ar": "قمة بين الكتفين"
-      },
-      {
-       "t": "2026-11-22",
-       "bar": 338,
-       "price": 16853.2367,
-       "label_ar": "كتف أيمن"
-      }
-     ],
-     "neckline": {
-      "anchors": [
-       {
-        "t": "2026-10-29",
-        "bar": 322,
-        "price": 17018.7807
-       },
-       {
-        "t": "2026-11-15",
-        "bar": 333,
-        "price": 18839.456
-       }
-      ],
-      "slope_per_bar": 165.51593454,
-      "value_at_detect_bar": 22315.2907,
-      "detect_t": null
-     },
-     "invalidation": {
-      "price": 16853.2367
-     },
-     "measured_target": {
-      "price": 28431.321
-     },
-     "edge": {},
-     "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم.",
-     "series": "proxy"
-    }
-   ],
-   "geometry": {
-    "D": {
-     "frame": "D",
-     "frame_label": "يومي",
-     "bars_n": 485,
-     "trendlines": [],
-     "channels": [],
-     "dropped_nonpositive": [],
-     "base_close": 16294.1,
-     "base_date": "2026-12-15",
-     "base_note_ar": "إغلاق الفريم نفسه وتاريخه: المسافات كلها بتتحسب من الرقم ده، وهو مطبوع على كل مستوى عشان الرقم يبقى قابل لإعادة الحساب.",
-     "no_geometry_ar": "مفيش خط اتجاه صالح على الفريم: ما فيش قمتين أو قاعين مؤكدتين متباعدتين.",
-     "series": "proxy"
-    },
-    "240": {
-     "frame": "240",
-     "frame_label": "٤ ساعات",
-     "bars_n": 355,
-     "trendlines": [
-      {
-       "id": "240_res",
-       "kind": "مقاومة",
-       "anchors": [
-        {
-         "date": "2026-10-29",
-         "price": 17018.7807,
-         "bar": 322
-        },
-        {
-         "date": "2026-11-15",
-         "price": 18839.456,
-         "bar": 333
-        }
-       ],
-       "slope_per_bar": 165.515935,
-       "current_value": 22315.2907,
-       "distance_pct": 36.95,
-       "base_close": 16294.1,
-       "base_date": "2026-12-14",
-       "frame_last_bar": "2026-12-14",
-       "frame_last_bar_n": 354,
-       "slope_check_ar": "الميل لكل شمعة: (سعر٢ − سعر١) ÷ (bar٢ − bar١)، والقيمة الحالية = سعر٢ + الميل × (آخر شمعة − bar٢).",
-       "status": "محترم",
-       "broken_at": null,
-       "touches_n": 2,
-       "touch_dates": [
-        "2026-10-29",
-        "2026-11-15"
-       ],
-       "basis_ar": "خط عبر مقاومة مؤكدة في 2026-10-29 و2026-11-15، وعدد اللمسات 2."
-      },
-      {
-       "id": "240_sup",
-       "kind": "دعم",
-       "anchors": [
-        {
-         "date": "2026-10-18",
-         "price": 17158.5649,
-         "bar": 313
-        },
-        {
-         "date": "2026-11-22",
-         "price": 16853.2367,
-         "bar": 338
-        }
-       ],
-       "slope_per_bar": -12.213129,
-       "current_value": 16657.8266,
-       "distance_pct": 2.23,
-       "base_close": 16294.1,
-       "base_date": "2026-12-14",
-       "frame_last_bar": "2026-12-14",
-       "frame_last_bar_n": 354,
-       "slope_check_ar": "الميل لكل شمعة: (سعر٢ − سعر١) ÷ (bar٢ − bar١)، والقيمة الحالية = سعر٢ + الميل × (آخر شمعة − bar٢).",
-       "status": "مكسور",
-       "broken_at": "2026-12-14",
-       "touches_n": 2,
-       "touch_dates": [
-        "2026-10-18",
-        "2026-11-22"
-       ],
-       "basis_ar": "خط عبر دعم مؤكدة في 2026-10-18 و2026-11-22، وعدد اللمسات 2."
-      }
-     ],
-     "channels": [
-      {
-       "id": "240_channel",
-       "direction": "صاعدة",
-       "upper": {
-        "anchors": [
-         {
-          "date": "2026-10-29",
-          "price": 17018.7807,
-          "bar": 322
-         },
-         {
-          "date": "2026-11-15",
-          "price": 18839.456,
-          "bar": 333
-         }
-        ],
-        "slope_per_bar": 165.515935,
-        "current_value": 22315.2906
-       },
-       "lower": {
-        "anchors": [
-         {
-          "date": "2026-11-22",
-          "price": 16853.2367
-         },
-         {
-          "date": "2026-12-14",
-          "price": 19501.4916
-         }
-        ],
-        "slope_per_bar": 165.515935,
-        "current_value": 19501.4916
-       },
-       "width_pct": 14.43,
-       "position_pct": -114.0,
-       "price_in_channel": false,
-       "position_status_ar": "تحت القناة",
-       "basis_ar": "-2813.7989790115607 من 2026-10-29 بمعامل 165.515935 لكل شمعة، والحد التاني موازٍ عبر 2026-11-22."
-      }
-     ],
-     "dropped_nonpositive": [],
-     "base_close": 16294.1,
-     "base_date": "2026-12-14",
-     "base_note_ar": "إغلاق الفريم نفسه وتاريخه: المسافات كلها بتتحسب من الرقم ده، وهو مطبوع على كل مستوى عشان الرقم يبقى قابل لإعادة الحساب.",
-     "series": "proxy"
-    },
-    "W": {
-     "frame": "W",
-     "frame_label": "أسبوعي",
-     "bars_n": 397,
-     "trendlines": [
-      {
-       "id": "W_sup",
-       "kind": "دعم",
-       "anchors": [
-        {
-         "date": "2026-03-01",
-         "price": 13053.691,
-         "bar": 356
-        },
-        {
-         "date": "2026-10-25",
-         "price": 14479.0718,
-         "bar": 390
-        }
-       ],
-       "slope_per_bar": 41.922965,
-       "current_value": 14730.6096,
-       "distance_pct": -9.6,
-       "base_close": 16294.1,
-       "base_date": "2026-12-06",
-       "frame_last_bar": "2026-12-06",
-       "frame_last_bar_n": 396,
-       "slope_check_ar": "الميل لكل شمعة: (سعر٢ − سعر١) ÷ (bar٢ − bar١)، والقيمة الحالية = سعر٢ + الميل × (آخر شمعة − bar٢).",
-       "status": "محترم",
-       "broken_at": null,
-       "touches_n": 2,
-       "touch_dates": [
-        "2026-03-01",
-        "2026-10-25"
-       ],
-       "basis_ar": "خط عبر دعم مؤكدة في 2026-03-01 و2026-10-25، وعدد اللمسات 2."
-      }
-     ],
-     "channels": [],
-     "dropped_nonpositive": [],
-     "base_close": 16294.1,
-     "base_date": "2026-12-06",
-     "base_note_ar": "إغلاق الفريم نفسه وتاريخه: المسافات كلها بتتحسب من الرقم ده، وهو مطبوع على كل مستوى عشان الرقم يبقى قابل لإعادة الحساب.",
-     "series": "proxy"
-    }
-   },
-   "series_proxy": {
-    "label_ar": "وكيل مرجّح بالقيمة — مش المؤشر الرسمي",
-    "constituents_n": 60,
-    "weights_basis": "القيمة السوقية الحالية من الفيد (market_cap_basic)",
-    "base_value": 1000.0,
-    "last_value": 16294.1,
-    "sessions": 485,
-    "frames": {
-     "D": 485,
-     "240": 355,
-     "W": 397
-    },
-    "constituents_sample": [
-     "BIOC",
-     "RAYA",
-     "HELI",
-     "FERC",
-     "EXPA",
-     "IRON",
-     "BTFH",
-     "ARCC",
-     "SCEM",
-     "CIRA",
-     "CCAP",
-     "GBCO",
-     "EGCH",
-     "EGSA",
-     "CLHO"
-    ],
-    "constituents_no_bars": [
-     "VLMRA",
-     "IRAX",
-     "VALU",
-     "TAQA",
-     "UBEE",
-     "CPME",
-     "GTHE",
-     "BONY",
-     "SUCE",
-     "NBKE"
-    ],
-    "frames_last_value": {
-     "D": 16294.1,
-     "240": 16294.1,
-     "W": 16294.1
-    },
-    "scale_factor": 7.735704,
-    "frame_base_note_ar": "فريمات ٤ ساعات وأسبوعي متظبطة عشان آخر قيمة فيها تساوي إغلاق اليومي الأخير، فـbase_close على الفريمين دول بيساوي إغلاق اليومي بحكم التعريف، وbase_date بيقول تاريخ آخر شمعة على الفريم نفسه.",
-    "scale_note_ar": "كل الأسعار المشتقة من الوكيل (نقاط النماذج، خطوط العنق، الإبطال، الأهداف، خطوط الاتجاه) اتحوّلت لمقياس المؤشر الرسمي بعامل 7.7357 = الإغلاق الرسمي ÷ إغلاق الوكيل.",
-    "outliers_removed_n": 149,
-    "outliers_removed_sample": [
-     {
-      "symbol": "IFAP",
-      "date": "2025-02-18",
-      "ret_pct": -57.5,
-      "frame": "D"
-     },
-     {
-      "symbol": "ARAB",
-      "date": "2025-03-09",
-      "ret_pct": -30.2,
-      "frame": "D"
-     },
-     {
-      "symbol": "MOIN",
-      "date": "2025-04-27",
-      "ret_pct": -31.8,
-      "frame": "D"
-     },
-     {
-      "symbol": "EGBE",
-      "date": "2025-06-17",
-      "ret_pct": -199.7,
-      "frame": "D"
-     },
-     {
-      "symbol": "EFIC",
-      "date": "2025-07-29",
-      "ret_pct": -27.7,
-      "frame": "D"
-     },
-     {
-      "symbol": "NIPH",
-      "date": "2025-08-03",
-      "ret_pct": -33.4,
-      "frame": "D"
-     },
-     {
-      "symbol": "EXPA",
-      "date": "2025-09-09",
-      "ret_pct": -28.3,
-      "frame": "D"
-     },
-     {
-      "symbol": "FERC",
-      "date": "2025-09-10",
-      "ret_pct": 493.6,
-      "frame": "D"
-     },
-     {
-      "symbol": "HELI",
-      "date": "2025-09-16",
-      "ret_pct": -67.5,
-      "frame": "D"
-     },
-     {
-      "symbol": "SPHT",
-      "date": "2025-09-17",
-      "ret_pct": -25.3,
-      "frame": "D"
-     }
-    ],
-    "outliers_note_ar": "أي عائد سهم أكبر من ٢٥٪ في جلسة واحدة بيتشال من حساب الوكيل ومتسجل هنا. أغلبها فجوات حقوق/تجزئة في بيانات غير معدّلة (زي ADIB -49.5٪)، وساعات حركة حقيقية بعد تعليق — عشان كده العدد مكتوب مش مخفي.",
-    "divergence_note_ar": "الوكيل مش متتبع للمؤشر الرسمي: بيبدأ من 1000 وبيتحرك بعوائد الأسهم بأوزان القيمة الحالية، فمستواه المطلق وتراكمه مختلفين عن المؤشر — بيتقارن شكله واتجاهه، مش رقمه.",
-    "note_ar": "شموع الوكيل مبنية من أسهمنا بوزن القيمة السوقية الحالية، أساس 1000. مفيش رقم من المؤشر الرسمي داخل فيها، والأشكال والهندسة محسوبة بنفس الكاشف المستخدم للأسهم. لو ظهر مصدر تاريخ للمؤشر الرسمي، السلسلة بتتبدل والتبديل بيتكتب هنا.",
-    "official_close": 16294.1
-   },
-   "shapes_conflict_ar": "مفيش تعارض بين نماذج اليومي.",
-   "series_status_ar": "شغالة على وكيل مرجّح بالقيمة — مش المؤشر الرسمي.",
-   "patterns_measurability_ar": "النماذج على المؤشر تتترسم كسياق بس ومش قابلة للقياس كصفقة: المؤشر مالوش سعر دخول واحد ولا ستوب يتنفذ، والدخول الحقيقي بيكون في السهم أو السلة اللي بتقلد المؤشر — فمهما اترسمت مش هتتحول لقاعدة قابلة للقياس.",
-   "shapes_status": "مبنية على سلسلة الوكيل المرجّح بالقيمة (مش المؤشر الرسمي). المؤشر الرسمي نفسه: مفيش سلسلة شموع من المصادر المتاحة (ياهو بيرجع شمعة واحدة لـ^CASE30، TradingView سكانر بياخد لقطة بس، وصفحات التاريخ محجوبة). والنماذج على المؤشر مش قابلة للقياس كصفقة أصلًا: المؤشر مالوش سعر دخول واحد ولا ستوب يتنفذ — تترسم كسياق بس لو السلسلة اتوفرت."
-  },
   {
    "code": "EGX100",
    "name": "EGX 100 EWI",
@@ -1736,6 +106,118 @@
    "rsi": 34.8,
    "rules": [
     {
+     "id": "adx_new_high",
+     "name_ar": "قمة ٢٠ جلسة مع قوة وحجم",
+     "n": 3923,
+     "pf": 1.32,
+     "expectancy_pct": 1.116,
+     "family": "اتجاه وحجم",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "atr_calm_break",
+     "name_ar": "نظام تقلب هادي + كسر",
+     "n": 1324,
+     "pf": 1.5,
+     "expectancy_pct": 1.362,
+     "family": "أنظمة التقلب",
+     "applicable": true,
+     "triggered": null,
+     "mode": "state",
+     "state_now": "متوسط",
+     "reason_ar": "نظام التقلب النهاردة من ATR٪؛ الشرط الكامل (أدنى ٣٠٪ من ١٠٠ جلسة) محتاج سلسلة."
+    },
+    {
+     "id": "bb_lower_revert",
+     "name_ar": "رجوع من باند بولينجر السفلي",
+     "n": 990,
+     "pf": 1.47,
+     "expectancy_pct": 1.458,
+     "family": "التقلب",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "breadth_mcclellan",
+     "name_ar": "اتساع: ماكليلان موجب",
+     "n": 2766,
+     "pf": 1.42,
+     "expectancy_pct": 1.344,
+     "family": "اتساع متقدم",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "breadth_nh_nl",
+     "name_ar": "اتساع: قمم ٥٢ أسبوع ضعف القيعان",
+     "n": 250,
+     "pf": 1.52,
+     "expectancy_pct": 1.775,
+     "family": "اتساع متقدم",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "breadth_thrust_up",
+     "name_ar": "اتساع: اختراق نسبة الأسهم فوق متوسط ٥٠ لـ٤٠٪",
+     "n": 764,
+     "pf": 1.59,
+     "expectancy_pct": 1.51,
+     "family": "اتساع السوق",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "breadth_updown_volume",
+     "name_ar": "اتساع: حجم صاعد ≥ ٦٠٪",
+     "n": 2273,
+     "pf": 1.32,
+     "expectancy_pct": 1.1,
+     "family": "اتساع متقدم",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "demark_setup_buy",
+     "name_ar": "ديمارك: اكتمال إعداد ٩",
+     "n": 3350,
+     "pf": 1.31,
+     "expectancy_pct": 0.987,
+     "family": "ديمارك",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "donchian100_break",
+     "name_ar": "كسر أعلى ١٠٠ جلسة",
+     "n": 2122,
+     "pf": 1.33,
+     "expectancy_pct": 1.263,
+     "family": "اختراق دونشيان",
+     "applicable": true,
+     "triggered": null,
+     "mode": "state",
+     "state_now": 46.4,
+     "state_label_ar": "موقع ٥٢ أسبوع (مش نافذة القاعدة نفسها)",
+     "reason_ar": "موقع المؤشر جوه نطاق ٥٢ أسبوع = 46.4٪؛ نافذة القاعدة نفسها والكسر محتاجين سلسلة."
+    },
+    {
      "id": "donchian20_break",
      "name_ar": "كسر أعلى ٢٠ جلسة",
      "n": 4465,
@@ -1764,140 +246,12 @@
      "reason_ar": "موقع المؤشر جوه نطاق ٥٢ أسبوع = 46.4٪؛ نافذة القاعدة نفسها والكسر محتاجين سلسلة."
     },
     {
-     "id": "rsi30_up",
-     "name_ar": "RSI بيرجع فوق ٣٠",
-     "n": 900,
-     "pf": 1.49,
-     "expectancy_pct": 1.628,
-     "family": "تشبع بيعي",
-     "applicable": true,
-     "triggered": null,
-     "mode": "state",
-     "state_now": 34.8,
-     "reason_ar": "القاعدة حدث (RSI بيرجع فوق ٣٠)؛ عندنا مستوى RSI النهاردة = 34.8 بس."
-    },
-    {
-     "id": "rsi70_cont",
-     "name_ar": "RSI بيعدي ٧٠ استمرارًا",
-     "n": 2004,
-     "pf": 1.35,
-     "expectancy_pct": 1.169,
-     "family": "استمرار قوة",
-     "applicable": true,
-     "triggered": null,
-     "mode": "state",
-     "state_now": 34.8,
-     "reason_ar": "القاعدة حدث (RSI بيعدي ٧٠)؛ عندنا مستوى RSI النهاردة = 34.8 بس."
-    },
-    {
-     "id": "gravestone_doji",
-     "name_ar": "دوجي شاهد القبر",
-     "n": 7119,
-     "pf": 1.43,
-     "expectancy_pct": 1.107,
-     "family": "شموع يابانية",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "renko_up",
-     "name_ar": "طوبة رينكو صاعدة",
-     "n": 3034,
-     "pf": 1.33,
-     "expectancy_pct": 1.165,
-     "family": "رينكو",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "adx_new_high",
-     "name_ar": "قمة ٢٠ جلسة مع قوة وحجم",
-     "n": 3923,
-     "pf": 1.32,
-     "expectancy_pct": 1.116,
-     "family": "اتجاه وحجم",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "limit_up_continuation",
-     "name_ar": "استمرار بعد نسبة الحد الأقصى",
-     "n": 1290,
-     "pf": 1.37,
-     "expectancy_pct": 1.867,
-     "family": "حد سعري",
-     "applicable": false,
-     "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
-    },
-    {
-     "id": "murphy_structure_break",
-     "name_ar": "ميرفي: كسر هيكل السوق",
-     "n": 2011,
-     "pf": 1.36,
-     "expectancy_pct": 1.214,
-     "family": "ميرفي",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "weis_effort_result",
-     "name_ar": "وايز: مجهود بلا نتيجة (امتصاص)",
-     "n": 477,
-     "pf": 1.52,
-     "expectancy_pct": 1.489,
-     "family": "وايز",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "donchian100_break",
-     "name_ar": "كسر أعلى ١٠٠ جلسة",
-     "n": 2122,
-     "pf": 1.33,
-     "expectancy_pct": 1.263,
-     "family": "اختراق دونشيان",
-     "applicable": true,
-     "triggered": null,
-     "mode": "state",
-     "state_now": 46.4,
-     "state_label_ar": "موقع ٥٢ أسبوع (مش نافذة القاعدة نفسها)",
-     "reason_ar": "موقع المؤشر جوه نطاق ٥٢ أسبوع = 46.4٪؛ نافذة القاعدة نفسها والكسر محتاجين سلسلة."
-    },
-    {
-     "id": "pattern_inverse_hs",
-     "name_ar": "رأس وكتفين مقلوب",
-     "n": 175,
-     "pf": 1.74,
-     "expectancy_pct": 1.487,
-     "family": "نماذج اليومي",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "pattern_triple_bottom",
-     "name_ar": "قاع ثلاثي",
-     "n": 543,
-     "pf": 1.79,
-     "expectancy_pct": 1.813,
-     "family": "نماذج اليومي",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "bb_lower_revert",
-     "name_ar": "رجوع من باند بولينجر السفلي",
-     "n": 990,
-     "pf": 1.47,
-     "expectancy_pct": 1.458,
-     "family": "التقلب",
+     "id": "dow_market_confirm",
+     "name_ar": "داو: تأكيد السوق مع الكسر",
+     "n": 2418,
+     "pf": 1.54,
+     "expectancy_pct": 1.716,
+     "family": "نظرية داو",
      "applicable": true,
      "triggered": null,
      "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
@@ -1914,23 +268,128 @@
      "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
     },
     {
-     "id": "smc_bos_cont",
-     "name_ar": "SMC: كسر بنية استمراري (BOS)",
-     "n": 838,
-     "pf": 1.42,
-     "expectancy_pct": 1.35,
-     "family": "SMC/ICT",
+     "id": "gravestone_doji",
+     "name_ar": "دوجي شاهد القبر",
+     "n": 7119,
+     "pf": 1.43,
+     "expectancy_pct": 1.107,
+     "family": "شموع يابانية",
      "applicable": true,
      "triggered": null,
      "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
     },
     {
-     "id": "pattern_triple_bottom_1d",
-     "name_ar": "قاع ثلاثي — يومي",
-     "n": 2067,
+     "id": "im_gold_up_break",
+     "name_ar": "كسر ٢٠ جلسة والذهب طالع",
+     "n": 2517,
+     "pf": 1.33,
+     "expectancy_pct": 1.143,
+     "family": "إنترماركت",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "im_usdegp_down_break",
+     "name_ar": "كسر ٢٠ جلسة والدولار نازل",
+     "n": 2639,
+     "pf": 1.39,
+     "expectancy_pct": 1.336,
+     "family": "إنترماركت",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "limit_down_3d",
+     "name_ar": "إغلاق عند الحد الأدنى — أفق ٣ جلسات",
+     "n": 351,
+     "pf": 2.35,
+     "expectancy_pct": 2.433,
+     "family": "حد سعري",
+     "applicable": false,
+     "triggered": null,
+     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
+    },
+    {
+     "id": "limit_down_close",
+     "name_ar": "إغلاق عند الحد الأدنى",
+     "n": 350,
+     "pf": 2.22,
+     "expectancy_pct": 5.497,
+     "family": "حد سعري",
+     "applicable": false,
+     "triggered": null,
+     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
+    },
+    {
+     "id": "limit_up_close",
+     "name_ar": "إغلاق عند الحد الأعلى",
+     "n": 1274,
+     "pf": 1.37,
+     "expectancy_pct": 1.866,
+     "family": "حد سعري",
+     "applicable": false,
+     "triggered": null,
+     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
+    },
+    {
+     "id": "limit_up_continuation",
+     "name_ar": "استمرار بعد نسبة الحد الأقصى",
+     "n": 1290,
+     "pf": 1.37,
+     "expectancy_pct": 1.867,
+     "family": "حد سعري",
+     "applicable": false,
+     "triggered": null,
+     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
+    },
+    {
+     "id": "ma20_100_cross",
+     "name_ar": "تقاطع متوسط ٢٠ فوق ١٠٠",
+     "n": 422,
+     "pf": 1.73,
+     "expectancy_pct": 1.823,
+     "family": "متوسطات متحركة",
+     "applicable": true,
+     "triggered": null,
+     "state_now": false,
+     "mode": "state",
+     "reason_ar": "القاعدة حدث تقاطع؛ بنقرا الحالة النهاردة (متوسط ٢٠ فوق ١٠٠ = لأ) لأن السلسلة مش متاحة."
+    },
+    {
+     "id": "murphy_structure_break",
+     "name_ar": "ميرفي: كسر هيكل السوق",
+     "n": 2011,
      "pf": 1.36,
-     "expectancy_pct": 1.077,
+     "expectancy_pct": 1.214,
+     "family": "ميرفي",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "pattern_continuation_hs_1w",
+     "name_ar": "رأس وكتفين استمراري — أسبوعي",
+     "n": 423,
+     "pf": 2.94,
+     "expectancy_pct": 8.363,
      "family": "نماذج على الفريمات",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "pattern_inverse_hs",
+     "name_ar": "رأس وكتفين مقلوب",
+     "n": 175,
+     "pf": 1.74,
+     "expectancy_pct": 1.487,
+     "family": "نماذج اليومي",
      "applicable": true,
      "triggered": null,
      "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
@@ -1941,6 +400,28 @@
      "n": 214,
      "pf": 2.23,
      "expectancy_pct": 5.442,
+     "family": "نماذج على الفريمات",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "pattern_triple_bottom",
+     "name_ar": "قاع ثلاثي",
+     "n": 543,
+     "pf": 1.79,
+     "expectancy_pct": 1.813,
+     "family": "نماذج اليومي",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "pattern_triple_bottom_1d",
+     "name_ar": "قاع ثلاثي — يومي",
+     "n": 2067,
+     "pf": 1.36,
+     "expectancy_pct": 1.077,
      "family": "نماذج على الفريمات",
      "applicable": true,
      "triggered": null,
@@ -1969,36 +450,12 @@
      "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
     },
     {
-     "id": "pattern_continuation_hs_1w",
-     "name_ar": "رأس وكتفين استمراري — أسبوعي",
-     "n": 423,
-     "pf": 2.94,
-     "expectancy_pct": 8.363,
-     "family": "نماذج على الفريمات",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "breadth_thrust_up",
-     "name_ar": "اتساع: اختراق نسبة الأسهم فوق متوسط ٥٠ لـ٤٠٪",
-     "n": 764,
-     "pf": 1.59,
-     "expectancy_pct": 1.51,
-     "family": "اتساع السوق",
-     "applicable": true,
-     "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "sector_leader_break",
-     "name_ar": "قطاع رائد: كسر أعلى ٢٠ جلسة داخل أقوى ٣ قطاعات",
-     "n": 640,
-     "pf": 1.34,
-     "expectancy_pct": 1.284,
-     "family": "قوة القطاع",
+     "id": "renko_up",
+     "name_ar": "طوبة رينكو صاعدة",
+     "n": 3034,
+     "pf": 1.33,
+     "expectancy_pct": 1.165,
+     "family": "رينكو",
      "applicable": true,
      "triggered": null,
      "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
@@ -2015,58 +472,49 @@
      "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
     },
     {
-     "id": "ma20_100_cross",
-     "name_ar": "تقاطع متوسط ٢٠ فوق ١٠٠",
-     "n": 422,
-     "pf": 1.73,
-     "expectancy_pct": 1.823,
-     "family": "متوسطات متحركة",
+     "id": "rsi30_up",
+     "name_ar": "RSI بيرجع فوق ٣٠",
+     "n": 900,
+     "pf": 1.49,
+     "expectancy_pct": 1.628,
+     "family": "تشبع بيعي",
      "applicable": true,
      "triggered": null,
-     "state_now": false,
      "mode": "state",
-     "reason_ar": "القاعدة حدث تقاطع؛ بنقرا الحالة النهاردة (متوسط ٢٠ فوق ١٠٠ = لأ) لأن السلسلة مش متاحة."
+     "state_now": 34.8,
+     "reason_ar": "القاعدة حدث (RSI بيرجع فوق ٣٠)؛ عندنا مستوى RSI النهاردة = 34.8 بس."
     },
     {
-     "id": "limit_up_close",
-     "name_ar": "إغلاق عند الحد الأعلى",
-     "n": 1274,
-     "pf": 1.37,
-     "expectancy_pct": 1.866,
-     "family": "حد سعري",
-     "applicable": false,
+     "id": "rsi70_cont",
+     "name_ar": "RSI بيعدي ٧٠ استمرارًا",
+     "n": 2004,
+     "pf": 1.35,
+     "expectancy_pct": 1.169,
+     "family": "استمرار قوة",
+     "applicable": true,
      "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
+     "mode": "state",
+     "state_now": 34.8,
+     "reason_ar": "القاعدة حدث (RSI بيعدي ٧٠)؛ عندنا مستوى RSI النهاردة = 34.8 بس."
     },
     {
-     "id": "limit_down_close",
-     "name_ar": "إغلاق عند الحد الأدنى",
-     "n": 350,
-     "pf": 2.22,
-     "expectancy_pct": 5.497,
-     "family": "حد سعري",
-     "applicable": false,
+     "id": "sector_leader_break",
+     "name_ar": "قطاع رائد: كسر أعلى ٢٠ جلسة داخل أقوى ٣ قطاعات",
+     "n": 640,
+     "pf": 1.34,
+     "expectancy_pct": 1.284,
+     "family": "قوة القطاع",
+     "applicable": true,
      "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
     },
     {
-     "id": "limit_down_3d",
-     "name_ar": "إغلاق عند الحد الأدنى — أفق ٣ جلسات",
-     "n": 351,
-     "pf": 2.35,
-     "expectancy_pct": 2.433,
-     "family": "حد سعري",
-     "applicable": false,
-     "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
-    },
-    {
-     "id": "vp_accept_above_vah",
-     "name_ar": "قبول فوق منطقة القيمة",
-     "n": 1816,
-     "pf": 1.33,
-     "expectancy_pct": 1.05,
-     "family": "البروفايل الحجمي",
+     "id": "smc_bos_cont",
+     "name_ar": "SMC: كسر بنية استمراري (BOS)",
+     "n": 838,
+     "pf": 1.42,
+     "expectancy_pct": 1.35,
+     "family": "SMC/ICT",
      "applicable": true,
      "triggered": null,
      "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
@@ -2083,119 +531,31 @@
      "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
     },
     {
-     "id": "im_usdegp_down_break",
-     "name_ar": "كسر ٢٠ جلسة والدولار نازل",
-     "n": 2639,
-     "pf": 1.39,
-     "expectancy_pct": 1.336,
-     "family": "إنترماركت",
-     "applicable": true,
-     "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "im_gold_up_break",
-     "name_ar": "كسر ٢٠ جلسة والذهب طالع",
-     "n": 2517,
+     "id": "vp_accept_above_vah",
+     "name_ar": "قبول فوق منطقة القيمة",
+     "n": 1816,
      "pf": 1.33,
-     "expectancy_pct": 1.143,
-     "family": "إنترماركت",
-     "applicable": true,
-     "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "dow_market_confirm",
-     "name_ar": "داو: تأكيد السوق مع الكسر",
-     "n": 2418,
-     "pf": 1.54,
-     "expectancy_pct": 1.716,
-     "family": "نظرية داو",
+     "expectancy_pct": 1.05,
+     "family": "البروفايل الحجمي",
      "applicable": true,
      "triggered": null,
      "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
     },
     {
-     "id": "demark_setup_buy",
-     "name_ar": "ديمارك: اكتمال إعداد ٩",
-     "n": 3350,
-     "pf": 1.31,
-     "expectancy_pct": 0.987,
-     "family": "ديمارك",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "breadth_nh_nl",
-     "name_ar": "اتساع: قمم ٥٢ أسبوع ضعف القيعان",
-     "n": 250,
+     "id": "weis_effort_result",
+     "name_ar": "وايز: مجهود بلا نتيجة (امتصاص)",
+     "n": 477,
      "pf": 1.52,
-     "expectancy_pct": 1.775,
-     "family": "اتساع متقدم",
+     "expectancy_pct": 1.489,
+     "family": "وايز",
      "applicable": true,
      "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "breadth_mcclellan",
-     "name_ar": "اتساع: ماكليلان موجب",
-     "n": 2766,
-     "pf": 1.42,
-     "expectancy_pct": 1.344,
-     "family": "اتساع متقدم",
-     "applicable": true,
-     "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "breadth_updown_volume",
-     "name_ar": "اتساع: حجم صاعد ≥ ٦٠٪",
-     "n": 2273,
-     "pf": 1.32,
-     "expectancy_pct": 1.1,
-     "family": "اتساع متقدم",
-     "applicable": true,
-     "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "atr_calm_break",
-     "name_ar": "نظام تقلب هادي + كسر",
-     "n": 1324,
-     "pf": 1.5,
-     "expectancy_pct": 1.362,
-     "family": "أنظمة التقلب",
-     "applicable": true,
-     "triggered": null,
-     "mode": "state",
-     "state_now": "متوسط",
-     "reason_ar": "نظام التقلب النهاردة من ATR٪؛ الشرط الكامل (أدنى ٣٠٪ من ١٠٠ جلسة) محتاج سلسلة."
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
     }
    ],
    "read_ar": "إغلاق EGX100 عند 21,843.50 (+0.55٪)، الاتجاه مختلط: تحت متوسط ٢٠٠ وتحت متوسط ٥٠، موقع الإغلاق في نطاق ٥٢ أسبوع 46.4٪، التقلب متوسط (ATR٪ = 2.03)، RSI 34.8.",
    "rules_summary_ar": "مشغّلة النهاردة: مفيش. مش مشغّلة: مفيش (كلها محتاجة سلسلة أو حالة). مش منطبقة على مؤشر: limit_down_3d، limit_down_close، limit_up_close، limit_up_continuation.",
    "shapes": [
-    {
-     "pattern": "pennant",
-     "name_ar": "الراية",
-     "frame": "240",
-     "frame_label_ar": "٤ ساعات",
-     "state": "قيد التكوين",
-     "drawable": false,
-     "reason_ar": "الكاشف لا يحفظ نقاط الشكل لهذا النموذج، فلا تُرسم له نقاط.",
-     "series": "proxy"
-    },
     {
      "pattern": "pennant",
      "name_ar": "الراية",
@@ -2264,21 +624,21 @@
        "anchors": [
         {
          "date": "2026-10-04",
-         "price": 24374.4165,
-         "bar": 535
+         "price": 24387.5573,
+         "bar": 534
         },
         {
          "date": "2026-10-21",
-         "price": 23177.1808,
-         "bar": 547
+         "price": 23189.4456,
+         "bar": 546
         }
        ],
-       "slope_per_bar": -99.769636,
-       "current_value": 19385.9347,
-       "distance_pct": -11.25,
+       "slope_per_bar": -99.84264,
+       "current_value": 19295.5826,
+       "distance_pct": -11.66,
        "base_close": 21843.5,
-       "base_date": "2026-12-14",
-       "frame_last_bar": "2026-12-14",
+       "base_date": "2026-12-15",
+       "frame_last_bar": "2026-12-15",
        "frame_last_bar_n": 585,
        "slope_check_ar": "الميل لكل شمعة: (سعر٢ − سعر١) ÷ (bar٢ − bar١)، والقيمة الحالية = سعر٢ + الميل × (آخر شمعة − bar٢).",
        "status": "مكسور",
@@ -2296,21 +656,21 @@
        "anchors": [
         {
          "date": "2026-10-18",
-         "price": 22064.4843,
-         "bar": 544
+         "price": 22076.2015,
+         "bar": 543
         },
         {
          "date": "2026-11-02",
-         "price": 21374.3737,
-         "bar": 555
+         "price": 21385.9814,
+         "bar": 554
         }
        ],
-       "slope_per_bar": -62.737325,
-       "current_value": 19492.254,
-       "distance_pct": -10.76,
+       "slope_per_bar": -62.74728,
+       "current_value": 19440.8157,
+       "distance_pct": -11.0,
        "base_close": 21843.5,
-       "base_date": "2026-12-14",
-       "frame_last_bar": "2026-12-14",
+       "base_date": "2026-12-15",
+       "frame_last_bar": "2026-12-15",
        "frame_last_bar_n": 585,
        "slope_check_ar": "الميل لكل شمعة: (سعر٢ − سعر١) ÷ (bar٢ − bar١)، والقيمة الحالية = سعر٢ + الميل × (آخر شمعة − bar٢).",
        "status": "محترم",
@@ -2332,42 +692,42 @@
         "anchors": [
          {
           "date": "2026-10-04",
-          "price": 24374.4165,
-          "bar": 535
+          "price": 24387.5573,
+          "bar": 534
          },
          {
           "date": "2026-10-21",
-          "price": 23177.1808,
-          "bar": 547
+          "price": 23189.4456,
+          "bar": 546
          }
         ],
-        "slope_per_bar": -99.769636,
-        "current_value": 19385.9347
+        "slope_per_bar": -99.84264,
+        "current_value": 19295.5827
        },
        "lower": {
         "anchors": [
          {
           "date": "2026-10-18",
-          "price": 22064.4843
+          "price": 22076.2015
          },
          {
-          "date": "2026-12-14",
-          "price": 17973.9292
+          "date": "2026-12-15",
+          "price": 17882.8106
          }
         ],
-        "slope_per_bar": -99.769636,
-        "current_value": 17973.9292
+        "slope_per_bar": -99.84264,
+        "current_value": 17882.8106
        },
-       "width_pct": 7.86,
-       "position_pct": 274.0,
+       "width_pct": 7.9,
+       "position_pct": 280.3,
        "price_in_channel": false,
        "position_status_ar": "فوق القناة",
-       "basis_ar": "-1412.0054624121258 من 2026-10-04 بمعامل -99.769636 لكل شمعة، والحد التاني موازٍ عبر 2026-10-18."
+       "basis_ar": "-1412.77202048849 من 2026-10-04 بمعامل -99.842640 لكل شمعة، والحد التاني موازٍ عبر 2026-10-18."
       }
      ],
      "dropped_nonpositive": [],
      "base_close": 21843.5,
-     "base_date": "2026-12-14",
+     "base_date": "2026-12-15",
      "base_note_ar": "إغلاق الفريم نفسه وتاريخه: المسافات كلها بتتحسب من الرقم ده، وهو مطبوع على كل مستوى عشان الرقم يبقى قابل لإعادة الحساب.",
      "series": "proxy"
     },
@@ -2472,15 +832,9 @@
     "outliers_removed_n": 186,
     "outliers_removed_sample": [
      {
-      "symbol": "CANA",
-      "date": "2025-01-06",
-      "ret_pct": -25.8,
-      "frame": "D"
-     },
-     {
-      "symbol": "IFAP",
-      "date": "2025-02-18",
-      "ret_pct": -57.5,
+      "symbol": "ADIB",
+      "date": "2025-05-26",
+      "ret_pct": -49.5,
       "frame": "D"
      },
      {
@@ -2490,21 +844,15 @@
       "frame": "D"
      },
      {
-      "symbol": "MOIN",
-      "date": "2025-04-27",
-      "ret_pct": -31.8,
+      "symbol": "CANA",
+      "date": "2025-01-06",
+      "ret_pct": -25.8,
       "frame": "D"
      },
      {
-      "symbol": "EFIH",
-      "date": "2025-05-25",
-      "ret_pct": -31.2,
-      "frame": "D"
-     },
-     {
-      "symbol": "ADIB",
-      "date": "2025-05-26",
-      "ret_pct": -49.5,
+      "symbol": "EFIC",
+      "date": "2025-07-29",
+      "ret_pct": -27.7,
       "frame": "D"
      },
      {
@@ -2514,9 +862,21 @@
       "frame": "D"
      },
      {
+      "symbol": "EFIH",
+      "date": "2025-05-25",
+      "ret_pct": -31.2,
+      "frame": "D"
+     },
+     {
       "symbol": "EGBE",
       "date": "2025-06-17",
       "ret_pct": -199.7,
+      "frame": "D"
+     },
+     {
+      "symbol": "IFAP",
+      "date": "2025-02-18",
+      "ret_pct": -57.5,
       "frame": "D"
      },
      {
@@ -2526,9 +886,9 @@
       "frame": "D"
      },
      {
-      "symbol": "EFIC",
-      "date": "2025-07-29",
-      "ret_pct": -27.7,
+      "symbol": "MOIN",
+      "date": "2025-04-27",
+      "ret_pct": -31.8,
       "frame": "D"
      }
     ],
@@ -2536,6 +896,765 @@
     "divergence_note_ar": "الوكيل مش متتبع للمؤشر الرسمي: بيبدأ من 1000 وبيتحرك بعوائد الأسهم بأوزان القيمة الحالية، فمستواه المطلق وتراكمه مختلفين عن المؤشر — بيتقارن شكله واتجاهه، مش رقمه.",
     "note_ar": "شموع الوكيل مبنية من أسهمنا بوزن القيمة السوقية الحالية، أساس 1000. مفيش رقم من المؤشر الرسمي داخل فيها، والأشكال والهندسة محسوبة بنفس الكاشف المستخدم للأسهم. لو ظهر مصدر تاريخ للمؤشر الرسمي، السلسلة بتتبدل والتبديل بيتكتب هنا.",
     "official_close": 21843.5
+   },
+   "shapes_conflict_ar": "مفيش تعارض بين نماذج اليومي.",
+   "series_status_ar": "شغالة على وكيل مرجّح بالقيمة — مش المؤشر الرسمي.",
+   "patterns_measurability_ar": "النماذج على المؤشر تتترسم كسياق بس ومش قابلة للقياس كصفقة: المؤشر مالوش سعر دخول واحد ولا ستوب يتنفذ، والدخول الحقيقي بيكون في السهم أو السلة اللي بتقلد المؤشر — فمهما اترسمت مش هتتحول لقاعدة قابلة للقياس.",
+   "shapes_status": "مبنية على سلسلة الوكيل المرجّح بالقيمة (مش المؤشر الرسمي). المؤشر الرسمي نفسه: مفيش سلسلة شموع من المصادر المتاحة (ياهو بيرجع شمعة واحدة لـ^CASE30، TradingView سكانر بياخد لقطة بس، وصفحات التاريخ محجوبة). والنماذج على المؤشر مش قابلة للقياس كصفقة أصلًا: المؤشر مالوش سعر دخول واحد ولا ستوب يتنفذ — تترسم كسياق بس لو السلسلة اتوفرت."
+  },
+  {
+   "code": "EGX30",
+   "name": "EGX 30",
+   "ticker": "EGX:EGX30",
+   "close": 49651.5,
+   "change_pct": -0.03,
+   "perf": {
+    "w": -3.28,
+    "1m": -4.6,
+    "3m": -9.65,
+    "y": 17.89
+   },
+   "trend": {
+    "ma": {
+     "SMA20": 50763.56,
+     "SMA50": 50976.39,
+     "SMA100": 52859.35,
+     "SMA200": 51781.38
+    },
+    "above_ma": {
+     "SMA20": false,
+     "SMA50": false,
+     "SMA100": false,
+     "SMA200": false
+    },
+    "dist_from_ma200_pct": -4.11,
+    "donchian_position_pct": 56.4,
+    "dow_phase": "هابط",
+    "at_52w_high": false,
+    "at_52w_low": false
+   },
+   "volatility": {
+    "atr_pct": 1.44,
+    "atr": 713.25,
+    "volatility_d": 1.21,
+    "regime_ar": "هادي",
+    "bands_ar": {
+     "هادي": "ATR٪ أقل من 1.5",
+     "متوسط": "1.5 إلى 3",
+     "عالي": "أكبر من 3"
+    }
+   },
+   "rsi": 38.2,
+   "rules": [
+    {
+     "id": "adx_new_high",
+     "name_ar": "قمة ٢٠ جلسة مع قوة وحجم",
+     "n": 3923,
+     "pf": 1.32,
+     "expectancy_pct": 1.116,
+     "family": "اتجاه وحجم",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "atr_calm_break",
+     "name_ar": "نظام تقلب هادي + كسر",
+     "n": 1324,
+     "pf": 1.5,
+     "expectancy_pct": 1.362,
+     "family": "أنظمة التقلب",
+     "applicable": true,
+     "triggered": null,
+     "mode": "state",
+     "state_now": "هادي",
+     "reason_ar": "نظام التقلب النهاردة من ATR٪؛ الشرط الكامل (أدنى ٣٠٪ من ١٠٠ جلسة) محتاج سلسلة."
+    },
+    {
+     "id": "bb_lower_revert",
+     "name_ar": "رجوع من باند بولينجر السفلي",
+     "n": 990,
+     "pf": 1.47,
+     "expectancy_pct": 1.458,
+     "family": "التقلب",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "breadth_mcclellan",
+     "name_ar": "اتساع: ماكليلان موجب",
+     "n": 2766,
+     "pf": 1.42,
+     "expectancy_pct": 1.344,
+     "family": "اتساع متقدم",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "breadth_nh_nl",
+     "name_ar": "اتساع: قمم ٥٢ أسبوع ضعف القيعان",
+     "n": 250,
+     "pf": 1.52,
+     "expectancy_pct": 1.775,
+     "family": "اتساع متقدم",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "breadth_thrust_up",
+     "name_ar": "اتساع: اختراق نسبة الأسهم فوق متوسط ٥٠ لـ٤٠٪",
+     "n": 764,
+     "pf": 1.59,
+     "expectancy_pct": 1.51,
+     "family": "اتساع السوق",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "breadth_updown_volume",
+     "name_ar": "اتساع: حجم صاعد ≥ ٦٠٪",
+     "n": 2273,
+     "pf": 1.32,
+     "expectancy_pct": 1.1,
+     "family": "اتساع متقدم",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "demark_setup_buy",
+     "name_ar": "ديمارك: اكتمال إعداد ٩",
+     "n": 3350,
+     "pf": 1.31,
+     "expectancy_pct": 0.987,
+     "family": "ديمارك",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "donchian100_break",
+     "name_ar": "كسر أعلى ١٠٠ جلسة",
+     "n": 2122,
+     "pf": 1.33,
+     "expectancy_pct": 1.263,
+     "family": "اختراق دونشيان",
+     "applicable": true,
+     "triggered": null,
+     "mode": "state",
+     "state_now": 56.4,
+     "state_label_ar": "موقع ٥٢ أسبوع (مش نافذة القاعدة نفسها)",
+     "reason_ar": "موقع المؤشر جوه نطاق ٥٢ أسبوع = 56.4٪؛ نافذة القاعدة نفسها والكسر محتاجين سلسلة."
+    },
+    {
+     "id": "donchian20_break",
+     "name_ar": "كسر أعلى ٢٠ جلسة",
+     "n": 4465,
+     "pf": 1.3,
+     "expectancy_pct": 1.035,
+     "family": "اختراق دونشيان",
+     "applicable": true,
+     "triggered": null,
+     "mode": "state",
+     "state_now": 56.4,
+     "state_label_ar": "موقع ٥٢ أسبوع (مش نافذة القاعدة نفسها)",
+     "reason_ar": "موقع المؤشر جوه نطاق ٥٢ أسبوع = 56.4٪؛ نافذة القاعدة نفسها والكسر محتاجين سلسلة."
+    },
+    {
+     "id": "donchian55_break",
+     "name_ar": "كسر أعلى ٥٥ جلسة",
+     "n": 2974,
+     "pf": 1.31,
+     "expectancy_pct": 1.144,
+     "family": "اختراق دونشيان",
+     "applicable": true,
+     "triggered": null,
+     "mode": "state",
+     "state_now": 56.4,
+     "state_label_ar": "موقع ٥٢ أسبوع (مش نافذة القاعدة نفسها)",
+     "reason_ar": "موقع المؤشر جوه نطاق ٥٢ أسبوع = 56.4٪؛ نافذة القاعدة نفسها والكسر محتاجين سلسلة."
+    },
+    {
+     "id": "dow_market_confirm",
+     "name_ar": "داو: تأكيد السوق مع الكسر",
+     "n": 2418,
+     "pf": 1.54,
+     "expectancy_pct": 1.716,
+     "family": "نظرية داو",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "elliott_wave3_proxy",
+     "name_ar": "وكيل إليوت: موجة ٣ (قاع أعلى ثم كسر قمة ٢٠ جلسة)",
+     "n": 1740,
+     "pf": 1.39,
+     "expectancy_pct": 1.356,
+     "family": "إليوت (وكيل مقاس)",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "gravestone_doji",
+     "name_ar": "دوجي شاهد القبر",
+     "n": 7119,
+     "pf": 1.43,
+     "expectancy_pct": 1.107,
+     "family": "شموع يابانية",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "im_gold_up_break",
+     "name_ar": "كسر ٢٠ جلسة والذهب طالع",
+     "n": 2517,
+     "pf": 1.33,
+     "expectancy_pct": 1.143,
+     "family": "إنترماركت",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "im_usdegp_down_break",
+     "name_ar": "كسر ٢٠ جلسة والدولار نازل",
+     "n": 2639,
+     "pf": 1.39,
+     "expectancy_pct": 1.336,
+     "family": "إنترماركت",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "limit_down_3d",
+     "name_ar": "إغلاق عند الحد الأدنى — أفق ٣ جلسات",
+     "n": 351,
+     "pf": 2.35,
+     "expectancy_pct": 2.433,
+     "family": "حد سعري",
+     "applicable": false,
+     "triggered": null,
+     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
+    },
+    {
+     "id": "limit_down_close",
+     "name_ar": "إغلاق عند الحد الأدنى",
+     "n": 350,
+     "pf": 2.22,
+     "expectancy_pct": 5.497,
+     "family": "حد سعري",
+     "applicable": false,
+     "triggered": null,
+     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
+    },
+    {
+     "id": "limit_up_close",
+     "name_ar": "إغلاق عند الحد الأعلى",
+     "n": 1274,
+     "pf": 1.37,
+     "expectancy_pct": 1.866,
+     "family": "حد سعري",
+     "applicable": false,
+     "triggered": null,
+     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
+    },
+    {
+     "id": "limit_up_continuation",
+     "name_ar": "استمرار بعد نسبة الحد الأقصى",
+     "n": 1290,
+     "pf": 1.37,
+     "expectancy_pct": 1.867,
+     "family": "حد سعري",
+     "applicable": false,
+     "triggered": null,
+     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
+    },
+    {
+     "id": "ma20_100_cross",
+     "name_ar": "تقاطع متوسط ٢٠ فوق ١٠٠",
+     "n": 422,
+     "pf": 1.73,
+     "expectancy_pct": 1.823,
+     "family": "متوسطات متحركة",
+     "applicable": true,
+     "triggered": null,
+     "state_now": false,
+     "mode": "state",
+     "reason_ar": "القاعدة حدث تقاطع؛ بنقرا الحالة النهاردة (متوسط ٢٠ فوق ١٠٠ = لأ) لأن السلسلة مش متاحة."
+    },
+    {
+     "id": "murphy_structure_break",
+     "name_ar": "ميرفي: كسر هيكل السوق",
+     "n": 2011,
+     "pf": 1.36,
+     "expectancy_pct": 1.214,
+     "family": "ميرفي",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "pattern_continuation_hs_1w",
+     "name_ar": "رأس وكتفين استمراري — أسبوعي",
+     "n": 423,
+     "pf": 2.94,
+     "expectancy_pct": 8.363,
+     "family": "نماذج على الفريمات",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "pattern_inverse_hs",
+     "name_ar": "رأس وكتفين مقلوب",
+     "n": 175,
+     "pf": 1.74,
+     "expectancy_pct": 1.487,
+     "family": "نماذج اليومي",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "pattern_inverse_hs_1w",
+     "name_ar": "رأس وكتفين مقلوب — أسبوعي",
+     "n": 214,
+     "pf": 2.23,
+     "expectancy_pct": 5.442,
+     "family": "نماذج على الفريمات",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "pattern_triple_bottom",
+     "name_ar": "قاع ثلاثي",
+     "n": 543,
+     "pf": 1.79,
+     "expectancy_pct": 1.813,
+     "family": "نماذج اليومي",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "pattern_triple_bottom_1d",
+     "name_ar": "قاع ثلاثي — يومي",
+     "n": 2067,
+     "pf": 1.36,
+     "expectancy_pct": 1.077,
+     "family": "نماذج على الفريمات",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "pattern_triple_bottom_1w",
+     "name_ar": "قاع ثلاثي — أسبوعي",
+     "n": 273,
+     "pf": 2.18,
+     "expectancy_pct": 6.094,
+     "family": "نماذج على الفريمات",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "pattern_wedge_1w",
+     "name_ar": "وتد — أسبوعي",
+     "n": 918,
+     "pf": 2.09,
+     "expectancy_pct": 5.598,
+     "family": "نماذج على الفريمات",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "renko_up",
+     "name_ar": "طوبة رينكو صاعدة",
+     "n": 3034,
+     "pf": 1.33,
+     "expectancy_pct": 1.165,
+     "family": "رينكو",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "rs_market_break",
+     "name_ar": "قوة نسبية مقابل السوق مع كسر ٢٠ جلسة",
+     "n": 2602,
+     "pf": 1.33,
+     "expectancy_pct": 1.298,
+     "family": "قوة نسبية",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "rsi30_up",
+     "name_ar": "RSI بيرجع فوق ٣٠",
+     "n": 900,
+     "pf": 1.49,
+     "expectancy_pct": 1.628,
+     "family": "تشبع بيعي",
+     "applicable": true,
+     "triggered": null,
+     "mode": "state",
+     "state_now": 38.2,
+     "reason_ar": "القاعدة حدث (RSI بيرجع فوق ٣٠)؛ عندنا مستوى RSI النهاردة = 38.2 بس."
+    },
+    {
+     "id": "rsi70_cont",
+     "name_ar": "RSI بيعدي ٧٠ استمرارًا",
+     "n": 2004,
+     "pf": 1.35,
+     "expectancy_pct": 1.169,
+     "family": "استمرار قوة",
+     "applicable": true,
+     "triggered": null,
+     "mode": "state",
+     "state_now": 38.2,
+     "reason_ar": "القاعدة حدث (RSI بيعدي ٧٠)؛ عندنا مستوى RSI النهاردة = 38.2 بس."
+    },
+    {
+     "id": "sector_leader_break",
+     "name_ar": "قطاع رائد: كسر أعلى ٢٠ جلسة داخل أقوى ٣ قطاعات",
+     "n": 640,
+     "pf": 1.34,
+     "expectancy_pct": 1.284,
+     "family": "قوة القطاع",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "smc_bos_cont",
+     "name_ar": "SMC: كسر بنية استمراري (BOS)",
+     "n": 838,
+     "pf": 1.42,
+     "expectancy_pct": 1.35,
+     "family": "SMC/ICT",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "trix_cross",
+     "name_ar": "تريكس يعبر الصفر",
+     "n": 845,
+     "pf": 1.46,
+     "expectancy_pct": 1.262,
+     "family": "مؤشرات إضافية",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "vp_accept_above_vah",
+     "name_ar": "قبول فوق منطقة القيمة",
+     "n": 1816,
+     "pf": 1.33,
+     "expectancy_pct": 1.05,
+     "family": "البروفايل الحجمي",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "weis_effort_result",
+     "name_ar": "وايز: مجهود بلا نتيجة (امتصاص)",
+     "n": 477,
+     "pf": 1.52,
+     "expectancy_pct": 1.489,
+     "family": "وايز",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    }
+   ],
+   "read_ar": "إغلاق EGX30 عند 49,651.50 (-0.03٪)، الاتجاه الأساسي هابط: تحت متوسط ٢٠٠ ومتوسط ٥٠ تحته، موقع الإغلاق في نطاق ٥٢ أسبوع 56.4٪، التقلب هادي (ATR٪ = 1.44)، RSI 38.2.",
+   "rules_summary_ar": "مشغّلة النهاردة: مفيش. مش مشغّلة: مفيش (كلها محتاجة سلسلة أو حالة). مش منطبقة على مؤشر: limit_down_3d، limit_down_close، limit_up_close، limit_up_continuation.",
+   "shapes": [
+    {
+     "pattern": "pennant",
+     "name_ar": "الراية",
+     "frame": "W",
+     "frame_label_ar": "أسبوعي",
+     "state": "قيد التكوين",
+     "drawable": false,
+     "reason_ar": "الكاشف لا يحفظ نقاط الشكل لهذا النموذج، فلا تُرسم له نقاط.",
+     "series": "proxy"
+    }
+   ],
+   "geometry": {
+    "D": {
+     "frame": "D",
+     "frame_label": "يومي",
+     "bars_n": 485,
+     "trendlines": [
+      {
+       "id": "D_sup",
+       "kind": "دعم",
+       "anchors": [
+        {
+         "date": "2026-09-30",
+         "price": 49718.3524,
+         "bar": 432
+        },
+        {
+         "date": "2026-11-22",
+         "price": 49491.1051,
+         "bar": 467
+        }
+       ],
+       "slope_per_bar": -6.49278,
+       "current_value": 49380.7278,
+       "distance_pct": -0.55,
+       "base_close": 49651.5,
+       "base_date": "2026-12-15",
+       "frame_last_bar": "2026-12-15",
+       "frame_last_bar_n": 484,
+       "slope_check_ar": "الميل لكل شمعة: (سعر٢ − سعر١) ÷ (bar٢ − bar١)، والقيمة الحالية = سعر٢ + الميل × (آخر شمعة − bar٢).",
+       "status": "محترم",
+       "broken_at": null,
+       "touches_n": 2,
+       "touch_dates": [
+        "2026-09-30",
+        "2026-11-22"
+       ],
+       "basis_ar": "خط عبر دعم مؤكدة في 2026-09-30 و2026-11-22، وعدد اللمسات 2."
+      }
+     ],
+     "channels": [],
+     "dropped_nonpositive": [],
+     "base_close": 49651.5,
+     "base_date": "2026-12-15",
+     "base_note_ar": "إغلاق الفريم نفسه وتاريخه: المسافات كلها بتتحسب من الرقم ده، وهو مطبوع على كل مستوى عشان الرقم يبقى قابل لإعادة الحساب.",
+     "series": "proxy"
+    },
+    "240": {
+     "frame": "240",
+     "frame_label": "٤ ساعات",
+     "bars_n": 421,
+     "trendlines": [
+      {
+       "id": "240_res",
+       "kind": "مقاومة",
+       "anchors": [
+        {
+         "date": "2026-10-04",
+         "price": 54189.0743,
+         "bar": 369
+        },
+        {
+         "date": "2026-10-21",
+         "price": 52387.3642,
+         "bar": 381
+        }
+       ],
+       "slope_per_bar": -150.142507,
+       "current_value": 46531.8065,
+       "distance_pct": -6.28,
+       "base_close": 49651.5,
+       "base_date": "2026-12-15",
+       "frame_last_bar": "2026-12-15",
+       "frame_last_bar_n": 420,
+       "slope_check_ar": "الميل لكل شمعة: (سعر٢ − سعر١) ÷ (bar٢ − bar١)، والقيمة الحالية = سعر٢ + الميل × (آخر شمعة − bar٢).",
+       "status": "مكسور",
+       "broken_at": "2026-11-05",
+       "touches_n": 2,
+       "touch_dates": [
+        "2026-10-04",
+        "2026-10-21"
+       ],
+       "basis_ar": "خط عبر مقاومة مؤكدة في 2026-10-04 و2026-10-21، وعدد اللمسات 2."
+      },
+      {
+       "id": "240_sup",
+       "kind": "دعم",
+       "anchors": [
+        {
+         "date": "2026-11-02",
+         "price": 48412.8243,
+         "bar": 389
+        },
+        {
+         "date": "2026-11-26",
+         "price": 50449.9158,
+         "bar": 407
+        }
+       ],
+       "slope_per_bar": 113.17175,
+       "current_value": 51921.1486,
+       "distance_pct": 4.57,
+       "base_close": 49651.5,
+       "base_date": "2026-12-15",
+       "frame_last_bar": "2026-12-15",
+       "frame_last_bar_n": 420,
+       "slope_check_ar": "الميل لكل شمعة: (سعر٢ − سعر١) ÷ (bar٢ − bar١)، والقيمة الحالية = سعر٢ + الميل × (آخر شمعة − bar٢).",
+       "status": "مكسور",
+       "broken_at": "2026-12-09",
+       "touches_n": 3,
+       "touch_dates": [
+        "2026-11-02",
+        "2026-11-22",
+        "2026-11-26"
+       ],
+       "basis_ar": "خط عبر دعم مؤكدة في 2026-11-02 و2026-11-26، وعدد اللمسات 3."
+      }
+     ],
+     "channels": [],
+     "dropped_nonpositive": [],
+     "base_close": 49651.5,
+     "base_date": "2026-12-15",
+     "base_note_ar": "إغلاق الفريم نفسه وتاريخه: المسافات كلها بتتحسب من الرقم ده، وهو مطبوع على كل مستوى عشان الرقم يبقى قابل لإعادة الحساب.",
+     "series": "proxy"
+    },
+    "W": {
+     "frame": "W",
+     "frame_label": "أسبوعي",
+     "bars_n": 339,
+     "trendlines": [],
+     "channels": [],
+     "dropped_nonpositive": [],
+     "base_close": 49651.5,
+     "base_date": "2026-12-06",
+     "base_note_ar": "إغلاق الفريم نفسه وتاريخه: المسافات كلها بتتحسب من الرقم ده، وهو مطبوع على كل مستوى عشان الرقم يبقى قابل لإعادة الحساب.",
+     "no_geometry_ar": "مفيش خط اتجاه صالح على الفريم: ما فيش قمتين أو قاعين مؤكدتين متباعدتين.",
+     "series": "proxy"
+    }
+   },
+   "series_proxy": {
+    "label_ar": "وكيل مرجّح بالقيمة — مش المؤشر الرسمي",
+    "constituents_n": 27,
+    "weights_basis": "القيمة السوقية الحالية من الفيد (market_cap_basic)",
+    "base_value": 1000.0,
+    "last_value": 49651.5,
+    "sessions": 485,
+    "frames": {
+     "D": 485,
+     "240": 421,
+     "W": 339
+    },
+    "constituents_sample": [
+     "COMI",
+     "ETEL",
+     "SWDY",
+     "TMGH",
+     "EGAL",
+     "MFPC",
+     "HDBK",
+     "EAST",
+     "ALCN",
+     "ABUK",
+     "EFIH",
+     "ORAS",
+     "ADIB",
+     "EMFD",
+     "FWRY"
+    ],
+    "constituents_no_bars": [
+     "QNBE",
+     "BQDC",
+     "VLMR"
+    ],
+    "frames_last_value": {
+     "D": 49651.5,
+     "240": 49651.5,
+     "W": 49651.5
+    },
+    "scale_factor": 25.41916,
+    "frame_base_note_ar": "فريمات ٤ ساعات وأسبوعي متظبطة عشان آخر قيمة فيها تساوي إغلاق اليومي الأخير، فـbase_close على الفريمين دول بيساوي إغلاق اليومي بحكم التعريف، وbase_date بيقول تاريخ آخر شمعة على الفريم نفسه.",
+    "scale_note_ar": "كل الأسعار المشتقة من الوكيل (نقاط النماذج، خطوط العنق، الإبطال، الأهداف، خطوط الاتجاه) اتحوّلت لمقياس المؤشر الرسمي بعامل 25.4192 = الإغلاق الرسمي ÷ إغلاق الوكيل.",
+    "outliers_removed_n": 37,
+    "outliers_removed_sample": [
+     {
+      "symbol": "ADIB",
+      "date": "2025-05-26",
+      "ret_pct": -49.5,
+      "frame": "D"
+     },
+     {
+      "symbol": "CANA",
+      "date": "2025-01-06",
+      "ret_pct": -25.8,
+      "frame": "D"
+     },
+     {
+      "symbol": "CANA",
+      "date": "2026-04-06",
+      "ret_pct": -36.4,
+      "frame": "D"
+     },
+     {
+      "symbol": "EFID",
+      "date": "2025-05-26",
+      "ret_pct": -49.9,
+      "frame": "D"
+     },
+     {
+      "symbol": "EFID",
+      "date": "2026-09-20",
+      "ret_pct": -32.7,
+      "frame": "D"
+     },
+     {
+      "symbol": "EFIH",
+      "date": "2025-05-25",
+      "ret_pct": -31.2,
+      "frame": "D"
+     },
+     {
+      "symbol": "HDBK",
+      "date": "2026-06-29",
+      "ret_pct": -49.6,
+      "frame": "D"
+     },
+     {
+      "symbol": "MFPC",
+      "date": "2025-07-14",
+      "ret_pct": -27.5,
+      "frame": "D"
+     },
+     {
+      "symbol": "OCDI",
+      "date": "2025-08-17",
+      "ret_pct": -73.8,
+      "frame": "D"
+     },
+     {
+      "symbol": "ORHD",
+      "date": "2026-09-28",
+      "ret_pct": -69.7,
+      "frame": "D"
+     }
+    ],
+    "outliers_note_ar": "أي عائد سهم أكبر من ٢٥٪ في جلسة واحدة بيتشال من حساب الوكيل ومتسجل هنا. أغلبها فجوات حقوق/تجزئة في بيانات غير معدّلة (زي ADIB -49.5٪)، وساعات حركة حقيقية بعد تعليق — عشان كده العدد مكتوب مش مخفي.",
+    "divergence_note_ar": "الوكيل مش متتبع للمؤشر الرسمي: بيبدأ من 1000 وبيتحرك بعوائد الأسهم بأوزان القيمة الحالية، فمستواه المطلق وتراكمه مختلفين عن المؤشر — بيتقارن شكله واتجاهه، مش رقمه.",
+    "note_ar": "شموع الوكيل مبنية من أسهمنا بوزن القيمة السوقية الحالية، أساس 1000. مفيش رقم من المؤشر الرسمي داخل فيها، والأشكال والهندسة محسوبة بنفس الكاشف المستخدم للأسهم. لو ظهر مصدر تاريخ للمؤشر الرسمي، السلسلة بتتبدل والتبديل بيتكتب هنا.",
+    "official_close": 49651.5
    },
    "shapes_conflict_ar": "مفيش تعارض بين نماذج اليومي.",
    "series_status_ar": "شغالة على وكيل مرجّح بالقيمة — مش المؤشر الرسمي.",
@@ -2590,6 +1709,118 @@
    "trend_source_ar": "من سلسلة الوكيل (485 جلسة) — المؤشر الرسمي مفيش له سلسلة. متوسطات ٢٠/٥٠/١٠٠/٢٠٠ و RSI و ATR كلهم على الوكيل.",
    "rules": [
     {
+     "id": "adx_new_high",
+     "name_ar": "قمة ٢٠ جلسة مع قوة وحجم",
+     "n": 3923,
+     "pf": 1.32,
+     "expectancy_pct": 1.116,
+     "family": "اتجاه وحجم",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "atr_calm_break",
+     "name_ar": "نظام تقلب هادي + كسر",
+     "n": 1324,
+     "pf": 1.5,
+     "expectancy_pct": 1.362,
+     "family": "أنظمة التقلب",
+     "applicable": true,
+     "triggered": null,
+     "mode": "state",
+     "state_now": "عالي",
+     "reason_ar": "نظام التقلب النهاردة من ATR٪؛ الشرط الكامل (أدنى ٣٠٪ من ١٠٠ جلسة) محتاج سلسلة."
+    },
+    {
+     "id": "bb_lower_revert",
+     "name_ar": "رجوع من باند بولينجر السفلي",
+     "n": 990,
+     "pf": 1.47,
+     "expectancy_pct": 1.458,
+     "family": "التقلب",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "breadth_mcclellan",
+     "name_ar": "اتساع: ماكليلان موجب",
+     "n": 2766,
+     "pf": 1.42,
+     "expectancy_pct": 1.344,
+     "family": "اتساع متقدم",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "breadth_nh_nl",
+     "name_ar": "اتساع: قمم ٥٢ أسبوع ضعف القيعان",
+     "n": 250,
+     "pf": 1.52,
+     "expectancy_pct": 1.775,
+     "family": "اتساع متقدم",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "breadth_thrust_up",
+     "name_ar": "اتساع: اختراق نسبة الأسهم فوق متوسط ٥٠ لـ٤٠٪",
+     "n": 764,
+     "pf": 1.59,
+     "expectancy_pct": 1.51,
+     "family": "اتساع السوق",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "breadth_updown_volume",
+     "name_ar": "اتساع: حجم صاعد ≥ ٦٠٪",
+     "n": 2273,
+     "pf": 1.32,
+     "expectancy_pct": 1.1,
+     "family": "اتساع متقدم",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "demark_setup_buy",
+     "name_ar": "ديمارك: اكتمال إعداد ٩",
+     "n": 3350,
+     "pf": 1.31,
+     "expectancy_pct": 0.987,
+     "family": "ديمارك",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "donchian100_break",
+     "name_ar": "كسر أعلى ١٠٠ جلسة",
+     "n": 2122,
+     "pf": 1.33,
+     "expectancy_pct": 1.263,
+     "family": "اختراق دونشيان",
+     "applicable": true,
+     "triggered": null,
+     "mode": "state",
+     "state_now": 69.2,
+     "state_label_ar": "موقع ٥٢ أسبوع (مش نافذة القاعدة نفسها)",
+     "reason_ar": "موقع المؤشر جوه نطاق ٥٢ أسبوع = 69.2٪؛ نافذة القاعدة نفسها والكسر محتاجين سلسلة."
+    },
+    {
      "id": "donchian20_break",
      "name_ar": "كسر أعلى ٢٠ جلسة",
      "n": 4465,
@@ -2618,140 +1849,12 @@
      "reason_ar": "موقع المؤشر جوه نطاق ٥٢ أسبوع = 69.2٪؛ نافذة القاعدة نفسها والكسر محتاجين سلسلة."
     },
     {
-     "id": "rsi30_up",
-     "name_ar": "RSI بيرجع فوق ٣٠",
-     "n": 900,
-     "pf": 1.49,
-     "expectancy_pct": 1.628,
-     "family": "تشبع بيعي",
-     "applicable": true,
-     "triggered": null,
-     "mode": "state",
-     "state_now": 40.4,
-     "reason_ar": "القاعدة حدث (RSI بيرجع فوق ٣٠)؛ عندنا مستوى RSI النهاردة = 40.4 بس."
-    },
-    {
-     "id": "rsi70_cont",
-     "name_ar": "RSI بيعدي ٧٠ استمرارًا",
-     "n": 2004,
-     "pf": 1.35,
-     "expectancy_pct": 1.169,
-     "family": "استمرار قوة",
-     "applicable": true,
-     "triggered": null,
-     "mode": "state",
-     "state_now": 40.4,
-     "reason_ar": "القاعدة حدث (RSI بيعدي ٧٠)؛ عندنا مستوى RSI النهاردة = 40.4 بس."
-    },
-    {
-     "id": "gravestone_doji",
-     "name_ar": "دوجي شاهد القبر",
-     "n": 7119,
-     "pf": 1.43,
-     "expectancy_pct": 1.107,
-     "family": "شموع يابانية",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "renko_up",
-     "name_ar": "طوبة رينكو صاعدة",
-     "n": 3034,
-     "pf": 1.33,
-     "expectancy_pct": 1.165,
-     "family": "رينكو",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "adx_new_high",
-     "name_ar": "قمة ٢٠ جلسة مع قوة وحجم",
-     "n": 3923,
-     "pf": 1.32,
-     "expectancy_pct": 1.116,
-     "family": "اتجاه وحجم",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "limit_up_continuation",
-     "name_ar": "استمرار بعد نسبة الحد الأقصى",
-     "n": 1290,
-     "pf": 1.37,
-     "expectancy_pct": 1.867,
-     "family": "حد سعري",
-     "applicable": false,
-     "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
-    },
-    {
-     "id": "murphy_structure_break",
-     "name_ar": "ميرفي: كسر هيكل السوق",
-     "n": 2011,
-     "pf": 1.36,
-     "expectancy_pct": 1.214,
-     "family": "ميرفي",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "weis_effort_result",
-     "name_ar": "وايز: مجهود بلا نتيجة (امتصاص)",
-     "n": 477,
-     "pf": 1.52,
-     "expectancy_pct": 1.489,
-     "family": "وايز",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "donchian100_break",
-     "name_ar": "كسر أعلى ١٠٠ جلسة",
-     "n": 2122,
-     "pf": 1.33,
-     "expectancy_pct": 1.263,
-     "family": "اختراق دونشيان",
-     "applicable": true,
-     "triggered": null,
-     "mode": "state",
-     "state_now": 69.2,
-     "state_label_ar": "موقع ٥٢ أسبوع (مش نافذة القاعدة نفسها)",
-     "reason_ar": "موقع المؤشر جوه نطاق ٥٢ أسبوع = 69.2٪؛ نافذة القاعدة نفسها والكسر محتاجين سلسلة."
-    },
-    {
-     "id": "pattern_inverse_hs",
-     "name_ar": "رأس وكتفين مقلوب",
-     "n": 175,
-     "pf": 1.74,
-     "expectancy_pct": 1.487,
-     "family": "نماذج اليومي",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "pattern_triple_bottom",
-     "name_ar": "قاع ثلاثي",
-     "n": 543,
-     "pf": 1.79,
-     "expectancy_pct": 1.813,
-     "family": "نماذج اليومي",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "bb_lower_revert",
-     "name_ar": "رجوع من باند بولينجر السفلي",
-     "n": 990,
-     "pf": 1.47,
-     "expectancy_pct": 1.458,
-     "family": "التقلب",
+     "id": "dow_market_confirm",
+     "name_ar": "داو: تأكيد السوق مع الكسر",
+     "n": 2418,
+     "pf": 1.54,
+     "expectancy_pct": 1.716,
+     "family": "نظرية داو",
      "applicable": true,
      "triggered": null,
      "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
@@ -2768,23 +1871,128 @@
      "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
     },
     {
-     "id": "smc_bos_cont",
-     "name_ar": "SMC: كسر بنية استمراري (BOS)",
-     "n": 838,
-     "pf": 1.42,
-     "expectancy_pct": 1.35,
-     "family": "SMC/ICT",
+     "id": "gravestone_doji",
+     "name_ar": "دوجي شاهد القبر",
+     "n": 7119,
+     "pf": 1.43,
+     "expectancy_pct": 1.107,
+     "family": "شموع يابانية",
      "applicable": true,
      "triggered": null,
      "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
     },
     {
-     "id": "pattern_triple_bottom_1d",
-     "name_ar": "قاع ثلاثي — يومي",
-     "n": 2067,
+     "id": "im_gold_up_break",
+     "name_ar": "كسر ٢٠ جلسة والذهب طالع",
+     "n": 2517,
+     "pf": 1.33,
+     "expectancy_pct": 1.143,
+     "family": "إنترماركت",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "im_usdegp_down_break",
+     "name_ar": "كسر ٢٠ جلسة والدولار نازل",
+     "n": 2639,
+     "pf": 1.39,
+     "expectancy_pct": 1.336,
+     "family": "إنترماركت",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "limit_down_3d",
+     "name_ar": "إغلاق عند الحد الأدنى — أفق ٣ جلسات",
+     "n": 351,
+     "pf": 2.35,
+     "expectancy_pct": 2.433,
+     "family": "حد سعري",
+     "applicable": false,
+     "triggered": null,
+     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
+    },
+    {
+     "id": "limit_down_close",
+     "name_ar": "إغلاق عند الحد الأدنى",
+     "n": 350,
+     "pf": 2.22,
+     "expectancy_pct": 5.497,
+     "family": "حد سعري",
+     "applicable": false,
+     "triggered": null,
+     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
+    },
+    {
+     "id": "limit_up_close",
+     "name_ar": "إغلاق عند الحد الأعلى",
+     "n": 1274,
+     "pf": 1.37,
+     "expectancy_pct": 1.866,
+     "family": "حد سعري",
+     "applicable": false,
+     "triggered": null,
+     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
+    },
+    {
+     "id": "limit_up_continuation",
+     "name_ar": "استمرار بعد نسبة الحد الأقصى",
+     "n": 1290,
+     "pf": 1.37,
+     "expectancy_pct": 1.867,
+     "family": "حد سعري",
+     "applicable": false,
+     "triggered": null,
+     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
+    },
+    {
+     "id": "ma20_100_cross",
+     "name_ar": "تقاطع متوسط ٢٠ فوق ١٠٠",
+     "n": 422,
+     "pf": 1.73,
+     "expectancy_pct": 1.823,
+     "family": "متوسطات متحركة",
+     "applicable": true,
+     "triggered": null,
+     "state_now": false,
+     "mode": "state",
+     "reason_ar": "القاعدة حدث تقاطع؛ بنقرا الحالة النهاردة (متوسط ٢٠ فوق ١٠٠ = لأ) لأن السلسلة مش متاحة."
+    },
+    {
+     "id": "murphy_structure_break",
+     "name_ar": "ميرفي: كسر هيكل السوق",
+     "n": 2011,
      "pf": 1.36,
-     "expectancy_pct": 1.077,
+     "expectancy_pct": 1.214,
+     "family": "ميرفي",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "pattern_continuation_hs_1w",
+     "name_ar": "رأس وكتفين استمراري — أسبوعي",
+     "n": 423,
+     "pf": 2.94,
+     "expectancy_pct": 8.363,
      "family": "نماذج على الفريمات",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "pattern_inverse_hs",
+     "name_ar": "رأس وكتفين مقلوب",
+     "n": 175,
+     "pf": 1.74,
+     "expectancy_pct": 1.487,
+     "family": "نماذج اليومي",
      "applicable": true,
      "triggered": null,
      "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
@@ -2795,6 +2003,28 @@
      "n": 214,
      "pf": 2.23,
      "expectancy_pct": 5.442,
+     "family": "نماذج على الفريمات",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "pattern_triple_bottom",
+     "name_ar": "قاع ثلاثي",
+     "n": 543,
+     "pf": 1.79,
+     "expectancy_pct": 1.813,
+     "family": "نماذج اليومي",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "pattern_triple_bottom_1d",
+     "name_ar": "قاع ثلاثي — يومي",
+     "n": 2067,
+     "pf": 1.36,
+     "expectancy_pct": 1.077,
      "family": "نماذج على الفريمات",
      "applicable": true,
      "triggered": null,
@@ -2823,36 +2053,12 @@
      "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
     },
     {
-     "id": "pattern_continuation_hs_1w",
-     "name_ar": "رأس وكتفين استمراري — أسبوعي",
-     "n": 423,
-     "pf": 2.94,
-     "expectancy_pct": 8.363,
-     "family": "نماذج على الفريمات",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "breadth_thrust_up",
-     "name_ar": "اتساع: اختراق نسبة الأسهم فوق متوسط ٥٠ لـ٤٠٪",
-     "n": 764,
-     "pf": 1.59,
-     "expectancy_pct": 1.51,
-     "family": "اتساع السوق",
-     "applicable": true,
-     "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "sector_leader_break",
-     "name_ar": "قطاع رائد: كسر أعلى ٢٠ جلسة داخل أقوى ٣ قطاعات",
-     "n": 640,
-     "pf": 1.34,
-     "expectancy_pct": 1.284,
-     "family": "قوة القطاع",
+     "id": "renko_up",
+     "name_ar": "طوبة رينكو صاعدة",
+     "n": 3034,
+     "pf": 1.33,
+     "expectancy_pct": 1.165,
+     "family": "رينكو",
      "applicable": true,
      "triggered": null,
      "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
@@ -2869,58 +2075,49 @@
      "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
     },
     {
-     "id": "ma20_100_cross",
-     "name_ar": "تقاطع متوسط ٢٠ فوق ١٠٠",
-     "n": 422,
-     "pf": 1.73,
-     "expectancy_pct": 1.823,
-     "family": "متوسطات متحركة",
+     "id": "rsi30_up",
+     "name_ar": "RSI بيرجع فوق ٣٠",
+     "n": 900,
+     "pf": 1.49,
+     "expectancy_pct": 1.628,
+     "family": "تشبع بيعي",
      "applicable": true,
      "triggered": null,
-     "state_now": false,
      "mode": "state",
-     "reason_ar": "القاعدة حدث تقاطع؛ بنقرا الحالة النهاردة (متوسط ٢٠ فوق ١٠٠ = لأ) لأن السلسلة مش متاحة."
+     "state_now": 40.4,
+     "reason_ar": "القاعدة حدث (RSI بيرجع فوق ٣٠)؛ عندنا مستوى RSI النهاردة = 40.4 بس."
     },
     {
-     "id": "limit_up_close",
-     "name_ar": "إغلاق عند الحد الأعلى",
-     "n": 1274,
-     "pf": 1.37,
-     "expectancy_pct": 1.866,
-     "family": "حد سعري",
-     "applicable": false,
+     "id": "rsi70_cont",
+     "name_ar": "RSI بيعدي ٧٠ استمرارًا",
+     "n": 2004,
+     "pf": 1.35,
+     "expectancy_pct": 1.169,
+     "family": "استمرار قوة",
+     "applicable": true,
      "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
+     "mode": "state",
+     "state_now": 40.4,
+     "reason_ar": "القاعدة حدث (RSI بيعدي ٧٠)؛ عندنا مستوى RSI النهاردة = 40.4 بس."
     },
     {
-     "id": "limit_down_close",
-     "name_ar": "إغلاق عند الحد الأدنى",
-     "n": 350,
-     "pf": 2.22,
-     "expectancy_pct": 5.497,
-     "family": "حد سعري",
-     "applicable": false,
+     "id": "sector_leader_break",
+     "name_ar": "قطاع رائد: كسر أعلى ٢٠ جلسة داخل أقوى ٣ قطاعات",
+     "n": 640,
+     "pf": 1.34,
+     "expectancy_pct": 1.284,
+     "family": "قوة القطاع",
+     "applicable": true,
      "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
     },
     {
-     "id": "limit_down_3d",
-     "name_ar": "إغلاق عند الحد الأدنى — أفق ٣ جلسات",
-     "n": 351,
-     "pf": 2.35,
-     "expectancy_pct": 2.433,
-     "family": "حد سعري",
-     "applicable": false,
-     "triggered": null,
-     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
-    },
-    {
-     "id": "vp_accept_above_vah",
-     "name_ar": "قبول فوق منطقة القيمة",
-     "n": 1816,
-     "pf": 1.33,
-     "expectancy_pct": 1.05,
-     "family": "البروفايل الحجمي",
+     "id": "smc_bos_cont",
+     "name_ar": "SMC: كسر بنية استمراري (BOS)",
+     "n": 838,
+     "pf": 1.42,
+     "expectancy_pct": 1.35,
+     "family": "SMC/ICT",
      "applicable": true,
      "triggered": null,
      "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
@@ -2937,104 +2134,26 @@
      "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
     },
     {
-     "id": "im_usdegp_down_break",
-     "name_ar": "كسر ٢٠ جلسة والدولار نازل",
-     "n": 2639,
-     "pf": 1.39,
-     "expectancy_pct": 1.336,
-     "family": "إنترماركت",
-     "applicable": true,
-     "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "im_gold_up_break",
-     "name_ar": "كسر ٢٠ جلسة والذهب طالع",
-     "n": 2517,
+     "id": "vp_accept_above_vah",
+     "name_ar": "قبول فوق منطقة القيمة",
+     "n": 1816,
      "pf": 1.33,
-     "expectancy_pct": 1.143,
-     "family": "إنترماركت",
-     "applicable": true,
-     "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "dow_market_confirm",
-     "name_ar": "داو: تأكيد السوق مع الكسر",
-     "n": 2418,
-     "pf": 1.54,
-     "expectancy_pct": 1.716,
-     "family": "نظرية داو",
+     "expectancy_pct": 1.05,
+     "family": "البروفايل الحجمي",
      "applicable": true,
      "triggered": null,
      "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
     },
     {
-     "id": "demark_setup_buy",
-     "name_ar": "ديمارك: اكتمال إعداد ٩",
-     "n": 3350,
-     "pf": 1.31,
-     "expectancy_pct": 0.987,
-     "family": "ديمارك",
-     "applicable": true,
-     "triggered": null,
-     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
-    },
-    {
-     "id": "breadth_nh_nl",
-     "name_ar": "اتساع: قمم ٥٢ أسبوع ضعف القيعان",
-     "n": 250,
+     "id": "weis_effort_result",
+     "name_ar": "وايز: مجهود بلا نتيجة (امتصاص)",
+     "n": 477,
      "pf": 1.52,
-     "expectancy_pct": 1.775,
-     "family": "اتساع متقدم",
+     "expectancy_pct": 1.489,
+     "family": "وايز",
      "applicable": true,
      "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "breadth_mcclellan",
-     "name_ar": "اتساع: ماكليلان موجب",
-     "n": 2766,
-     "pf": 1.42,
-     "expectancy_pct": 1.344,
-     "family": "اتساع متقدم",
-     "applicable": true,
-     "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "breadth_updown_volume",
-     "name_ar": "اتساع: حجم صاعد ≥ ٦٠٪",
-     "n": 2273,
-     "pf": 1.32,
-     "expectancy_pct": 1.1,
-     "family": "اتساع متقدم",
-     "applicable": true,
-     "triggered": null,
-     "scope": "market",
-     "mode": "market",
-     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
-    },
-    {
-     "id": "atr_calm_break",
-     "name_ar": "نظام تقلب هادي + كسر",
-     "n": 1324,
-     "pf": 1.5,
-     "expectancy_pct": 1.362,
-     "family": "أنظمة التقلب",
-     "applicable": true,
-     "triggered": null,
-     "mode": "state",
-     "state_now": "عالي",
-     "reason_ar": "نظام التقلب النهاردة من ATR٪؛ الشرط الكامل (أدنى ٣٠٪ من ١٠٠ جلسة) محتاج سلسلة."
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
     }
    ],
    "shapes": [
@@ -3097,20 +2216,20 @@
      "points": [
       {
        "t": "2026-10-21",
-       "bar": 136,
-       "price": 6306.4023,
+       "bar": 135,
+       "price": 6291.8749,
        "label_ar": "قمة١"
       },
       {
        "t": "2026-11-02",
-       "bar": 144,
-       "price": 5719.1155,
+       "bar": 143,
+       "price": 5705.9193,
        "label_ar": "قاع بين القمتين"
       },
       {
        "t": "2026-12-01",
-       "bar": 165,
-       "price": 6280.2993,
+       "bar": 164,
+       "price": 6265.772,
        "label_ar": "قمة٢"
       }
      ],
@@ -3118,32 +2237,22 @@
       "anchors": [
        {
         "t": "2026-11-02",
-        "bar": 144,
-        "price": 5719.1155
+        "bar": 143,
+        "price": 5705.9193
        }
       ],
       "slope_per_bar": null,
-      "value_at_detect_bar": 5719.1155,
+      "value_at_detect_bar": 5705.9193,
       "detect_t": null
      },
      "invalidation": {
-      "price": 6306.4023
+      "price": 6291.8749
      },
      "measured_target": {
-      "price": 5131.8287
+      "price": 5119.9637
      },
      "edge": {},
      "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم.",
-     "series": "proxy"
-    },
-    {
-     "pattern": "pennant",
-     "name_ar": "الراية",
-     "frame": "240",
-     "frame_label_ar": "٤ ساعات",
-     "state": "قيد التكوين",
-     "drawable": false,
-     "reason_ar": "الكاشف لا يحفظ نقاط الشكل لهذا النموذج، فلا تُرسم له نقاط.",
      "series": "proxy"
     },
     {
@@ -3286,21 +2395,21 @@
        "anchors": [
         {
          "date": "2026-10-21",
-         "price": 6306.4023,
-         "bar": 136
+         "price": 6291.8749,
+         "bar": 135
         },
         {
          "date": "2026-12-01",
-         "price": 6280.2993,
-         "bar": 165
+         "price": 6265.772,
+         "bar": 164
         }
        ],
        "slope_per_bar": -0.900101,
-       "current_value": 6272.1984,
-       "distance_pct": 5.75,
+       "current_value": 6256.771,
+       "distance_pct": 5.49,
        "base_close": 5931.18,
-       "base_date": "2026-12-14",
-       "frame_last_bar": "2026-12-14",
+       "base_date": "2026-12-15",
+       "frame_last_bar": "2026-12-15",
        "frame_last_bar_n": 174,
        "slope_check_ar": "الميل لكل شمعة: (سعر٢ − سعر١) ÷ (bar٢ − bar١)، والقيمة الحالية = سعر٢ + الميل × (آخر شمعة − bar٢).",
        "status": "محترم",
@@ -3318,21 +2427,21 @@
        "anchors": [
         {
          "date": "2026-11-02",
-         "price": 5719.1155,
-         "bar": 144
+         "price": 5705.9193,
+         "bar": 143
         },
         {
          "date": "2026-12-06",
-         "price": 6073.1255,
-         "bar": 168
+         "price": 6059.1769,
+         "bar": 167
         }
        ],
-       "slope_per_bar": 14.750418,
-       "current_value": 6161.628,
-       "distance_pct": 3.89,
+       "slope_per_bar": 14.719067,
+       "current_value": 6162.2104,
+       "distance_pct": 3.9,
        "base_close": 5931.18,
-       "base_date": "2026-12-14",
-       "frame_last_bar": "2026-12-14",
+       "base_date": "2026-12-15",
+       "frame_last_bar": "2026-12-15",
        "frame_last_bar_n": 174,
        "slope_check_ar": "الميل لكل شمعة: (سعر٢ − سعر١) ÷ (bar٢ − bar١)، والقيمة الحالية = سعر٢ + الميل × (آخر شمعة − bar٢).",
        "status": "مكسور",
@@ -3354,42 +2463,42 @@
         "anchors": [
          {
           "date": "2026-12-01",
-          "price": 6280.2993
+          "price": 6265.772
          },
          {
-          "date": "2026-12-14",
-          "price": 6413.0531
+          "date": "2026-12-15",
+          "price": 6412.9627
          }
         ],
-        "slope_per_bar": 14.750418,
-        "current_value": 6413.0531
+        "slope_per_bar": 14.719067,
+        "current_value": 6412.9627
        },
        "lower": {
         "anchors": [
          {
           "date": "2026-11-02",
-          "price": 5719.1155,
-          "bar": 144
+          "price": 5705.9193,
+          "bar": 143
          },
          {
           "date": "2026-12-06",
-          "price": 6073.1255,
-          "bar": 168
+          "price": 6059.1769,
+          "bar": 167
          }
         ],
-        "slope_per_bar": 14.750418,
-        "current_value": 6161.628
+        "slope_per_bar": 14.719067,
+        "current_value": 6162.2104
        },
-       "width_pct": 4.08,
-       "position_pct": -91.7,
+       "width_pct": 4.07,
+       "position_pct": -92.1,
        "price_in_channel": false,
        "position_status_ar": "تحت القناة",
-       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2026-11-02 بمعامل 14.750418 لكل شمعة، والحد التاني موازٍ عبر 2026-12-01."
+       "basis_ar": "('موازٍ علوي', 'خط الدعم') من 2026-11-02 بمعامل 14.719067 لكل شمعة، والحد التاني موازٍ عبر 2026-12-01."
       }
      ],
      "dropped_nonpositive": [],
      "base_close": 5931.18,
-     "base_date": "2026-12-14",
+     "base_date": "2026-12-15",
      "base_note_ar": "إغلاق الفريم نفسه وتاريخه: المسافات كلها بتتحسب من الرقم ده، وهو مطبوع على كل مستوى عشان الرقم يبقى قابل لإعادة الحساب.",
      "series": "proxy"
     },
@@ -3450,45 +2559,9 @@
     "outliers_removed_n": 48,
     "outliers_removed_sample": [
      {
-      "symbol": "IFAP",
-      "date": "2025-02-18",
-      "ret_pct": -57.5,
-      "frame": "D"
-     },
-     {
-      "symbol": "EFIH",
-      "date": "2025-05-25",
-      "ret_pct": -31.2,
-      "frame": "D"
-     },
-     {
-      "symbol": "EFID",
-      "date": "2025-05-26",
-      "ret_pct": -49.9,
-      "frame": "D"
-     },
-     {
       "symbol": "ADIB",
       "date": "2025-05-26",
       "ret_pct": -49.5,
-      "frame": "D"
-     },
-     {
-      "symbol": "OCDI",
-      "date": "2025-08-17",
-      "ret_pct": -73.8,
-      "frame": "D"
-     },
-     {
-      "symbol": "ICFC",
-      "date": "2025-09-23",
-      "ret_pct": -43.5,
-      "frame": "D"
-     },
-     {
-      "symbol": "MPCO",
-      "date": "2025-10-28",
-      "ret_pct": -37.4,
       "frame": "D"
      },
      {
@@ -3498,15 +2571,51 @@
       "frame": "D"
      },
      {
-      "symbol": "MCQE",
-      "date": "2026-08-11",
-      "ret_pct": 26.9,
+      "symbol": "EFID",
+      "date": "2025-05-26",
+      "ret_pct": -49.9,
       "frame": "D"
      },
      {
       "symbol": "EFID",
       "date": "2026-09-20",
       "ret_pct": -32.7,
+      "frame": "D"
+     },
+     {
+      "symbol": "EFIH",
+      "date": "2025-05-25",
+      "ret_pct": -31.2,
+      "frame": "D"
+     },
+     {
+      "symbol": "ICFC",
+      "date": "2025-09-23",
+      "ret_pct": -43.5,
+      "frame": "D"
+     },
+     {
+      "symbol": "IFAP",
+      "date": "2025-02-18",
+      "ret_pct": -57.5,
+      "frame": "D"
+     },
+     {
+      "symbol": "MCQE",
+      "date": "2026-08-11",
+      "ret_pct": 26.9,
+      "frame": "D"
+     },
+     {
+      "symbol": "MPCO",
+      "date": "2025-10-28",
+      "ret_pct": -37.4,
+      "frame": "D"
+     },
+     {
+      "symbol": "OCDI",
+      "date": "2025-08-17",
+      "ret_pct": -73.8,
       "frame": "D"
      }
     ],
@@ -3523,6 +2632,867 @@
    "read_ar": "إغلاق EGX33 الشريعة عند 5,931.18 (-0.85٪). الاتجاه الأساسي صاعد: الوكيل فوق متوسط ٢٠٠ (5,830.18) وبمسافة 1.73٪ عنه، وموقع الإغلاق في نطاق ٥٢ أسبوع 69.2٪، و RSI 40.4، والتقلب عالي (ATR٪ = 3.05) — كل ده محسوب على سلسلة الوكيل مش المؤشر الرسمي.",
    "patterns_measurability_ar": "النماذج على وكيل المؤشر سياق مش صفقة: مفيش سعر دخول واحد ولا ستوب يتنفذ.",
    "shapes_status": "مبنية على وكيل من مكوّنات المؤشر المعلنة (مش المؤشر الرسمي). سلسلة المؤشر الرسمي نفسه مش متاحة."
+  },
+  {
+   "code": "EGX70",
+   "name": "EGX 70 EWI",
+   "ticker": "EGX:EGX70EWI",
+   "close": 16294.1,
+   "change_pct": 0.81,
+   "perf": {
+    "w": -6.28,
+    "1m": -12.22,
+    "3m": -21.38,
+    "y": 24.95
+   },
+   "trend": {
+    "ma": {
+     "SMA20": 17138.47,
+     "SMA50": 17440.24,
+     "SMA100": 18960.88,
+     "SMA200": 16632.22
+    },
+    "above_ma": {
+     "SMA20": false,
+     "SMA50": false,
+     "SMA100": false,
+     "SMA200": false
+    },
+    "dist_from_ma200_pct": -2.03,
+    "donchian_position_pct": 45.8,
+    "dow_phase": "مختلط",
+    "at_52w_high": false,
+    "at_52w_low": false
+   },
+   "volatility": {
+    "atr_pct": 2.29,
+    "atr": 372.79,
+    "volatility_d": 2.37,
+    "regime_ar": "متوسط",
+    "bands_ar": {
+     "هادي": "ATR٪ أقل من 1.5",
+     "متوسط": "1.5 إلى 3",
+     "عالي": "أكبر من 3"
+    }
+   },
+   "rsi": 36.0,
+   "rules": [
+    {
+     "id": "adx_new_high",
+     "name_ar": "قمة ٢٠ جلسة مع قوة وحجم",
+     "n": 3923,
+     "pf": 1.32,
+     "expectancy_pct": 1.116,
+     "family": "اتجاه وحجم",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "atr_calm_break",
+     "name_ar": "نظام تقلب هادي + كسر",
+     "n": 1324,
+     "pf": 1.5,
+     "expectancy_pct": 1.362,
+     "family": "أنظمة التقلب",
+     "applicable": true,
+     "triggered": null,
+     "mode": "state",
+     "state_now": "متوسط",
+     "reason_ar": "نظام التقلب النهاردة من ATR٪؛ الشرط الكامل (أدنى ٣٠٪ من ١٠٠ جلسة) محتاج سلسلة."
+    },
+    {
+     "id": "bb_lower_revert",
+     "name_ar": "رجوع من باند بولينجر السفلي",
+     "n": 990,
+     "pf": 1.47,
+     "expectancy_pct": 1.458,
+     "family": "التقلب",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "breadth_mcclellan",
+     "name_ar": "اتساع: ماكليلان موجب",
+     "n": 2766,
+     "pf": 1.42,
+     "expectancy_pct": 1.344,
+     "family": "اتساع متقدم",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "breadth_nh_nl",
+     "name_ar": "اتساع: قمم ٥٢ أسبوع ضعف القيعان",
+     "n": 250,
+     "pf": 1.52,
+     "expectancy_pct": 1.775,
+     "family": "اتساع متقدم",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "breadth_thrust_up",
+     "name_ar": "اتساع: اختراق نسبة الأسهم فوق متوسط ٥٠ لـ٤٠٪",
+     "n": 764,
+     "pf": 1.59,
+     "expectancy_pct": 1.51,
+     "family": "اتساع السوق",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "breadth_updown_volume",
+     "name_ar": "اتساع: حجم صاعد ≥ ٦٠٪",
+     "n": 2273,
+     "pf": 1.32,
+     "expectancy_pct": 1.1,
+     "family": "اتساع متقدم",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "demark_setup_buy",
+     "name_ar": "ديمارك: اكتمال إعداد ٩",
+     "n": 3350,
+     "pf": 1.31,
+     "expectancy_pct": 0.987,
+     "family": "ديمارك",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "donchian100_break",
+     "name_ar": "كسر أعلى ١٠٠ جلسة",
+     "n": 2122,
+     "pf": 1.33,
+     "expectancy_pct": 1.263,
+     "family": "اختراق دونشيان",
+     "applicable": true,
+     "triggered": null,
+     "mode": "state",
+     "state_now": 45.8,
+     "state_label_ar": "موقع ٥٢ أسبوع (مش نافذة القاعدة نفسها)",
+     "reason_ar": "موقع المؤشر جوه نطاق ٥٢ أسبوع = 45.8٪؛ نافذة القاعدة نفسها والكسر محتاجين سلسلة."
+    },
+    {
+     "id": "donchian20_break",
+     "name_ar": "كسر أعلى ٢٠ جلسة",
+     "n": 4465,
+     "pf": 1.3,
+     "expectancy_pct": 1.035,
+     "family": "اختراق دونشيان",
+     "applicable": true,
+     "triggered": null,
+     "mode": "state",
+     "state_now": 45.8,
+     "state_label_ar": "موقع ٥٢ أسبوع (مش نافذة القاعدة نفسها)",
+     "reason_ar": "موقع المؤشر جوه نطاق ٥٢ أسبوع = 45.8٪؛ نافذة القاعدة نفسها والكسر محتاجين سلسلة."
+    },
+    {
+     "id": "donchian55_break",
+     "name_ar": "كسر أعلى ٥٥ جلسة",
+     "n": 2974,
+     "pf": 1.31,
+     "expectancy_pct": 1.144,
+     "family": "اختراق دونشيان",
+     "applicable": true,
+     "triggered": null,
+     "mode": "state",
+     "state_now": 45.8,
+     "state_label_ar": "موقع ٥٢ أسبوع (مش نافذة القاعدة نفسها)",
+     "reason_ar": "موقع المؤشر جوه نطاق ٥٢ أسبوع = 45.8٪؛ نافذة القاعدة نفسها والكسر محتاجين سلسلة."
+    },
+    {
+     "id": "dow_market_confirm",
+     "name_ar": "داو: تأكيد السوق مع الكسر",
+     "n": 2418,
+     "pf": 1.54,
+     "expectancy_pct": 1.716,
+     "family": "نظرية داو",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "elliott_wave3_proxy",
+     "name_ar": "وكيل إليوت: موجة ٣ (قاع أعلى ثم كسر قمة ٢٠ جلسة)",
+     "n": 1740,
+     "pf": 1.39,
+     "expectancy_pct": 1.356,
+     "family": "إليوت (وكيل مقاس)",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "gravestone_doji",
+     "name_ar": "دوجي شاهد القبر",
+     "n": 7119,
+     "pf": 1.43,
+     "expectancy_pct": 1.107,
+     "family": "شموع يابانية",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "im_gold_up_break",
+     "name_ar": "كسر ٢٠ جلسة والذهب طالع",
+     "n": 2517,
+     "pf": 1.33,
+     "expectancy_pct": 1.143,
+     "family": "إنترماركت",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "im_usdegp_down_break",
+     "name_ar": "كسر ٢٠ جلسة والدولار نازل",
+     "n": 2639,
+     "pf": 1.39,
+     "expectancy_pct": 1.336,
+     "family": "إنترماركت",
+     "applicable": true,
+     "triggered": null,
+     "scope": "market",
+     "mode": "market",
+     "reason_ar": "قاعدة على مستوى السوق كله — قراءتها في بلوك الاتساع/الإنترماركت مش لكل مؤشر."
+    },
+    {
+     "id": "limit_down_3d",
+     "name_ar": "إغلاق عند الحد الأدنى — أفق ٣ جلسات",
+     "n": 351,
+     "pf": 2.35,
+     "expectancy_pct": 2.433,
+     "family": "حد سعري",
+     "applicable": false,
+     "triggered": null,
+     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
+    },
+    {
+     "id": "limit_down_close",
+     "name_ar": "إغلاق عند الحد الأدنى",
+     "n": 350,
+     "pf": 2.22,
+     "expectancy_pct": 5.497,
+     "family": "حد سعري",
+     "applicable": false,
+     "triggered": null,
+     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
+    },
+    {
+     "id": "limit_up_close",
+     "name_ar": "إغلاق عند الحد الأعلى",
+     "n": 1274,
+     "pf": 1.37,
+     "expectancy_pct": 1.866,
+     "family": "حد سعري",
+     "applicable": false,
+     "triggered": null,
+     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
+    },
+    {
+     "id": "limit_up_continuation",
+     "name_ar": "استمرار بعد نسبة الحد الأقصى",
+     "n": 1290,
+     "pf": 1.37,
+     "expectancy_pct": 1.867,
+     "family": "حد سعري",
+     "applicable": false,
+     "triggered": null,
+     "reason_ar": "قاعدة لكل سهم (نسبة سعرية/توزيعات) — مالهاش معنى على مؤشر."
+    },
+    {
+     "id": "ma20_100_cross",
+     "name_ar": "تقاطع متوسط ٢٠ فوق ١٠٠",
+     "n": 422,
+     "pf": 1.73,
+     "expectancy_pct": 1.823,
+     "family": "متوسطات متحركة",
+     "applicable": true,
+     "triggered": null,
+     "state_now": false,
+     "mode": "state",
+     "reason_ar": "القاعدة حدث تقاطع؛ بنقرا الحالة النهاردة (متوسط ٢٠ فوق ١٠٠ = لأ) لأن السلسلة مش متاحة."
+    },
+    {
+     "id": "murphy_structure_break",
+     "name_ar": "ميرفي: كسر هيكل السوق",
+     "n": 2011,
+     "pf": 1.36,
+     "expectancy_pct": 1.214,
+     "family": "ميرفي",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "pattern_continuation_hs_1w",
+     "name_ar": "رأس وكتفين استمراري — أسبوعي",
+     "n": 423,
+     "pf": 2.94,
+     "expectancy_pct": 8.363,
+     "family": "نماذج على الفريمات",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "pattern_inverse_hs",
+     "name_ar": "رأس وكتفين مقلوب",
+     "n": 175,
+     "pf": 1.74,
+     "expectancy_pct": 1.487,
+     "family": "نماذج اليومي",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "pattern_inverse_hs_1w",
+     "name_ar": "رأس وكتفين مقلوب — أسبوعي",
+     "n": 214,
+     "pf": 2.23,
+     "expectancy_pct": 5.442,
+     "family": "نماذج على الفريمات",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "pattern_triple_bottom",
+     "name_ar": "قاع ثلاثي",
+     "n": 543,
+     "pf": 1.79,
+     "expectancy_pct": 1.813,
+     "family": "نماذج اليومي",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "pattern_triple_bottom_1d",
+     "name_ar": "قاع ثلاثي — يومي",
+     "n": 2067,
+     "pf": 1.36,
+     "expectancy_pct": 1.077,
+     "family": "نماذج على الفريمات",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "pattern_triple_bottom_1w",
+     "name_ar": "قاع ثلاثي — أسبوعي",
+     "n": 273,
+     "pf": 2.18,
+     "expectancy_pct": 6.094,
+     "family": "نماذج على الفريمات",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "pattern_wedge_1w",
+     "name_ar": "وتد — أسبوعي",
+     "n": 918,
+     "pf": 2.09,
+     "expectancy_pct": 5.598,
+     "family": "نماذج على الفريمات",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "renko_up",
+     "name_ar": "طوبة رينكو صاعدة",
+     "n": 3034,
+     "pf": 1.33,
+     "expectancy_pct": 1.165,
+     "family": "رينكو",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "rs_market_break",
+     "name_ar": "قوة نسبية مقابل السوق مع كسر ٢٠ جلسة",
+     "n": 2602,
+     "pf": 1.33,
+     "expectancy_pct": 1.298,
+     "family": "قوة نسبية",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "rsi30_up",
+     "name_ar": "RSI بيرجع فوق ٣٠",
+     "n": 900,
+     "pf": 1.49,
+     "expectancy_pct": 1.628,
+     "family": "تشبع بيعي",
+     "applicable": true,
+     "triggered": null,
+     "mode": "state",
+     "state_now": 36.0,
+     "reason_ar": "القاعدة حدث (RSI بيرجع فوق ٣٠)؛ عندنا مستوى RSI النهاردة = 36.0 بس."
+    },
+    {
+     "id": "rsi70_cont",
+     "name_ar": "RSI بيعدي ٧٠ استمرارًا",
+     "n": 2004,
+     "pf": 1.35,
+     "expectancy_pct": 1.169,
+     "family": "استمرار قوة",
+     "applicable": true,
+     "triggered": null,
+     "mode": "state",
+     "state_now": 36.0,
+     "reason_ar": "القاعدة حدث (RSI بيعدي ٧٠)؛ عندنا مستوى RSI النهاردة = 36.0 بس."
+    },
+    {
+     "id": "sector_leader_break",
+     "name_ar": "قطاع رائد: كسر أعلى ٢٠ جلسة داخل أقوى ٣ قطاعات",
+     "n": 640,
+     "pf": 1.34,
+     "expectancy_pct": 1.284,
+     "family": "قوة القطاع",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "smc_bos_cont",
+     "name_ar": "SMC: كسر بنية استمراري (BOS)",
+     "n": 838,
+     "pf": 1.42,
+     "expectancy_pct": 1.35,
+     "family": "SMC/ICT",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "trix_cross",
+     "name_ar": "تريكس يعبر الصفر",
+     "n": 845,
+     "pf": 1.46,
+     "expectancy_pct": 1.262,
+     "family": "مؤشرات إضافية",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "vp_accept_above_vah",
+     "name_ar": "قبول فوق منطقة القيمة",
+     "n": 1816,
+     "pf": 1.33,
+     "expectancy_pct": 1.05,
+     "family": "البروفايل الحجمي",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    },
+    {
+     "id": "weis_effort_result",
+     "name_ar": "وايز: مجهود بلا نتيجة (امتصاص)",
+     "n": 477,
+     "pf": 1.52,
+     "expectancy_pct": 1.489,
+     "family": "وايز",
+     "applicable": true,
+     "triggered": null,
+     "reason_ar": "محتاجة سلسلة أسعار للمؤشر (شموع يومي/أسبوعي) ودي مش متاحة من المصادر المتاحة."
+    }
+   ],
+   "read_ar": "إغلاق EGX70 عند 16,294.10 (+0.81٪)، الاتجاه مختلط: تحت متوسط ٢٠٠ وتحت متوسط ٥٠، موقع الإغلاق في نطاق ٥٢ أسبوع 45.8٪، التقلب متوسط (ATR٪ = 2.29)، RSI 36.0.",
+   "rules_summary_ar": "مشغّلة النهاردة: مفيش. مش مشغّلة: مفيش (كلها محتاجة سلسلة أو حالة). مش منطبقة على مؤشر: limit_down_3d، limit_down_close، limit_up_close، limit_up_continuation.",
+   "shapes": [
+    {
+     "pattern": "inverse_hs",
+     "name_ar": "الرأس والكتفين المقلوب",
+     "frame": "240",
+     "frame_label_ar": "٤ ساعات",
+     "state": "فاشل",
+     "drawable": true,
+     "points": [
+      {
+       "t": "2026-10-18",
+       "bar": 313,
+       "price": 17135.5899,
+       "label_ar": "كتف أيسر"
+      },
+      {
+       "t": "2026-10-29",
+       "bar": 322,
+       "price": 16996.2698,
+       "label_ar": "قمة بين الكتفين"
+      },
+      {
+       "t": "2026-11-02",
+       "bar": 324,
+       "price": 16177.755,
+       "label_ar": "رأس"
+      },
+      {
+       "t": "2026-11-15",
+       "bar": 333,
+       "price": 18814.6244,
+       "label_ar": "قمة بين الكتفين"
+      },
+      {
+       "t": "2026-11-22",
+       "bar": 338,
+       "price": 16831.0352,
+       "label_ar": "كتف أيمن"
+      }
+     ],
+     "neckline": {
+      "anchors": [
+       {
+        "t": "2026-10-29",
+        "bar": 322,
+        "price": 16996.2698
+       },
+       {
+        "t": "2026-11-15",
+        "bar": 333,
+        "price": 18814.6244
+       }
+      ],
+      "slope_per_bar": 165.3049608,
+      "value_at_detect_bar": 22451.3336,
+      "detect_t": null
+     },
+     "invalidation": {
+      "price": 16831.0352
+     },
+     "measured_target": {
+      "price": 28724.9121
+     },
+     "edge": {},
+     "note_ar": "النقاط هي القمم/القيعان التي استُخدمت في الكشف نفسها، وكل تاريخ من سلسلة شموع الفريم.",
+     "series": "proxy"
+    }
+   ],
+   "geometry": {
+    "D": {
+     "frame": "D",
+     "frame_label": "يومي",
+     "bars_n": 485,
+     "trendlines": [],
+     "channels": [],
+     "dropped_nonpositive": [],
+     "base_close": 16294.1,
+     "base_date": "2026-12-15",
+     "base_note_ar": "إغلاق الفريم نفسه وتاريخه: المسافات كلها بتتحسب من الرقم ده، وهو مطبوع على كل مستوى عشان الرقم يبقى قابل لإعادة الحساب.",
+     "no_geometry_ar": "مفيش خط اتجاه صالح على الفريم: ما فيش قمتين أو قاعين مؤكدتين متباعدتين.",
+     "series": "proxy"
+    },
+    "240": {
+     "frame": "240",
+     "frame_label": "٤ ساعات",
+     "bars_n": 356,
+     "trendlines": [
+      {
+       "id": "240_res",
+       "kind": "مقاومة",
+       "anchors": [
+        {
+         "date": "2026-10-29",
+         "price": 16996.2698,
+         "bar": 322
+        },
+        {
+         "date": "2026-11-15",
+         "price": 18814.6244,
+         "bar": 333
+        }
+       ],
+       "slope_per_bar": 165.304961,
+       "current_value": 22451.3336,
+       "distance_pct": 37.79,
+       "base_close": 16294.1,
+       "base_date": "2026-12-15",
+       "frame_last_bar": "2026-12-15",
+       "frame_last_bar_n": 355,
+       "slope_check_ar": "الميل لكل شمعة: (سعر٢ − سعر١) ÷ (bar٢ − bar١)، والقيمة الحالية = سعر٢ + الميل × (آخر شمعة − bar٢).",
+       "status": "محترم",
+       "broken_at": null,
+       "touches_n": 2,
+       "touch_dates": [
+        "2026-10-29",
+        "2026-11-15"
+       ],
+       "basis_ar": "خط عبر مقاومة مؤكدة في 2026-10-29 و2026-11-15، وعدد اللمسات 2."
+      },
+      {
+       "id": "240_sup",
+       "kind": "دعم",
+       "anchors": [
+        {
+         "date": "2026-10-18",
+         "price": 17135.5899,
+         "bar": 313
+        },
+        {
+         "date": "2026-11-22",
+         "price": 16831.0352,
+         "bar": 338
+        }
+       ],
+       "slope_per_bar": -12.182187,
+       "current_value": 16623.938,
+       "distance_pct": 2.02,
+       "base_close": 16294.1,
+       "base_date": "2026-12-15",
+       "frame_last_bar": "2026-12-15",
+       "frame_last_bar_n": 355,
+       "slope_check_ar": "الميل لكل شمعة: (سعر٢ − سعر١) ÷ (bar٢ − bar١)، والقيمة الحالية = سعر٢ + الميل × (آخر شمعة − bar٢).",
+       "status": "مكسور",
+       "broken_at": "2026-12-14",
+       "touches_n": 2,
+       "touch_dates": [
+        "2026-10-18",
+        "2026-11-22"
+       ],
+       "basis_ar": "خط عبر دعم مؤكدة في 2026-10-18 و2026-11-22، وعدد اللمسات 2."
+      }
+     ],
+     "channels": [
+      {
+       "id": "240_channel",
+       "direction": "صاعدة",
+       "upper": {
+        "anchors": [
+         {
+          "date": "2026-10-29",
+          "price": 16996.2698,
+          "bar": 322
+         },
+         {
+          "date": "2026-11-15",
+          "price": 18814.6244,
+          "bar": 333
+         }
+        ],
+        "slope_per_bar": 165.304961,
+        "current_value": 22451.3335
+       },
+       "lower": {
+        "anchors": [
+         {
+          "date": "2026-11-22",
+          "price": 16831.0352
+         },
+         {
+          "date": "2026-12-15",
+          "price": 19641.2195
+         }
+        ],
+        "slope_per_bar": 165.304961,
+        "current_value": 19641.2195
+       },
+       "width_pct": 14.31,
+       "position_pct": -119.1,
+       "price_in_channel": false,
+       "position_status_ar": "تحت القناة",
+       "basis_ar": "-2810.113965327506 من 2026-10-29 بمعامل 165.304961 لكل شمعة، والحد التاني موازٍ عبر 2026-11-22."
+      }
+     ],
+     "dropped_nonpositive": [],
+     "base_close": 16294.1,
+     "base_date": "2026-12-15",
+     "base_note_ar": "إغلاق الفريم نفسه وتاريخه: المسافات كلها بتتحسب من الرقم ده، وهو مطبوع على كل مستوى عشان الرقم يبقى قابل لإعادة الحساب.",
+     "series": "proxy"
+    },
+    "W": {
+     "frame": "W",
+     "frame_label": "أسبوعي",
+     "bars_n": 397,
+     "trendlines": [
+      {
+       "id": "W_sup",
+       "kind": "دعم",
+       "anchors": [
+        {
+         "date": "2026-03-01",
+         "price": 13053.691,
+         "bar": 356
+        },
+        {
+         "date": "2026-10-25",
+         "price": 14479.0718,
+         "bar": 390
+        }
+       ],
+       "slope_per_bar": 41.922965,
+       "current_value": 14730.6096,
+       "distance_pct": -9.6,
+       "base_close": 16294.1,
+       "base_date": "2026-12-06",
+       "frame_last_bar": "2026-12-06",
+       "frame_last_bar_n": 396,
+       "slope_check_ar": "الميل لكل شمعة: (سعر٢ − سعر١) ÷ (bar٢ − bar١)، والقيمة الحالية = سعر٢ + الميل × (آخر شمعة − bar٢).",
+       "status": "محترم",
+       "broken_at": null,
+       "touches_n": 2,
+       "touch_dates": [
+        "2026-03-01",
+        "2026-10-25"
+       ],
+       "basis_ar": "خط عبر دعم مؤكدة في 2026-03-01 و2026-10-25، وعدد اللمسات 2."
+      }
+     ],
+     "channels": [],
+     "dropped_nonpositive": [],
+     "base_close": 16294.1,
+     "base_date": "2026-12-06",
+     "base_note_ar": "إغلاق الفريم نفسه وتاريخه: المسافات كلها بتتحسب من الرقم ده، وهو مطبوع على كل مستوى عشان الرقم يبقى قابل لإعادة الحساب.",
+     "series": "proxy"
+    }
+   },
+   "series_proxy": {
+    "label_ar": "وكيل مرجّح بالقيمة — مش المؤشر الرسمي",
+    "constituents_n": 60,
+    "weights_basis": "القيمة السوقية الحالية من الفيد (market_cap_basic)",
+    "base_value": 1000.0,
+    "last_value": 16294.1,
+    "sessions": 485,
+    "frames": {
+     "D": 485,
+     "240": 356,
+     "W": 397
+    },
+    "constituents_sample": [
+     "BIOC",
+     "RAYA",
+     "HELI",
+     "FERC",
+     "EXPA",
+     "IRON",
+     "BTFH",
+     "ARCC",
+     "SCEM",
+     "CIRA",
+     "CCAP",
+     "GBCO",
+     "EGCH",
+     "EGSA",
+     "CLHO"
+    ],
+    "constituents_no_bars": [
+     "VLMRA",
+     "IRAX",
+     "VALU",
+     "TAQA",
+     "UBEE",
+     "CPME",
+     "GTHE",
+     "BONY",
+     "SUCE",
+     "NBKE"
+    ],
+    "frames_last_value": {
+     "D": 16294.1,
+     "240": 16294.1,
+     "W": 16294.1
+    },
+    "scale_factor": 7.735704,
+    "frame_base_note_ar": "فريمات ٤ ساعات وأسبوعي متظبطة عشان آخر قيمة فيها تساوي إغلاق اليومي الأخير، فـbase_close على الفريمين دول بيساوي إغلاق اليومي بحكم التعريف، وbase_date بيقول تاريخ آخر شمعة على الفريم نفسه.",
+    "scale_note_ar": "كل الأسعار المشتقة من الوكيل (نقاط النماذج، خطوط العنق، الإبطال، الأهداف، خطوط الاتجاه) اتحوّلت لمقياس المؤشر الرسمي بعامل 7.7357 = الإغلاق الرسمي ÷ إغلاق الوكيل.",
+    "outliers_removed_n": 149,
+    "outliers_removed_sample": [
+     {
+      "symbol": "ARAB",
+      "date": "2025-03-09",
+      "ret_pct": -30.2,
+      "frame": "D"
+     },
+     {
+      "symbol": "EFIC",
+      "date": "2025-07-29",
+      "ret_pct": -27.7,
+      "frame": "D"
+     },
+     {
+      "symbol": "EGBE",
+      "date": "2025-06-17",
+      "ret_pct": -199.7,
+      "frame": "D"
+     },
+     {
+      "symbol": "EXPA",
+      "date": "2025-09-09",
+      "ret_pct": -28.3,
+      "frame": "D"
+     },
+     {
+      "symbol": "FERC",
+      "date": "2025-09-10",
+      "ret_pct": 493.6,
+      "frame": "D"
+     },
+     {
+      "symbol": "HELI",
+      "date": "2025-09-16",
+      "ret_pct": -67.5,
+      "frame": "D"
+     },
+     {
+      "symbol": "IFAP",
+      "date": "2025-02-18",
+      "ret_pct": -57.5,
+      "frame": "D"
+     },
+     {
+      "symbol": "MOIN",
+      "date": "2025-04-27",
+      "ret_pct": -31.8,
+      "frame": "D"
+     },
+     {
+      "symbol": "NIPH",
+      "date": "2025-08-03",
+      "ret_pct": -33.4,
+      "frame": "D"
+     },
+     {
+      "symbol": "SPHT",
+      "date": "2025-09-17",
+      "ret_pct": -25.3,
+      "frame": "D"
+     }
+    ],
+    "outliers_note_ar": "أي عائد سهم أكبر من ٢٥٪ في جلسة واحدة بيتشال من حساب الوكيل ومتسجل هنا. أغلبها فجوات حقوق/تجزئة في بيانات غير معدّلة (زي ADIB -49.5٪)، وساعات حركة حقيقية بعد تعليق — عشان كده العدد مكتوب مش مخفي.",
+    "divergence_note_ar": "الوكيل مش متتبع للمؤشر الرسمي: بيبدأ من 1000 وبيتحرك بعوائد الأسهم بأوزان القيمة الحالية، فمستواه المطلق وتراكمه مختلفين عن المؤشر — بيتقارن شكله واتجاهه، مش رقمه.",
+    "note_ar": "شموع الوكيل مبنية من أسهمنا بوزن القيمة السوقية الحالية، أساس 1000. مفيش رقم من المؤشر الرسمي داخل فيها، والأشكال والهندسة محسوبة بنفس الكاشف المستخدم للأسهم. لو ظهر مصدر تاريخ للمؤشر الرسمي، السلسلة بتتبدل والتبديل بيتكتب هنا.",
+    "official_close": 16294.1
+   },
+   "shapes_conflict_ar": "مفيش تعارض بين نماذج اليومي.",
+   "series_status_ar": "شغالة على وكيل مرجّح بالقيمة — مش المؤشر الرسمي.",
+   "patterns_measurability_ar": "النماذج على المؤشر تتترسم كسياق بس ومش قابلة للقياس كصفقة: المؤشر مالوش سعر دخول واحد ولا ستوب يتنفذ، والدخول الحقيقي بيكون في السهم أو السلة اللي بتقلد المؤشر — فمهما اترسمت مش هتتحول لقاعدة قابلة للقياس.",
+   "shapes_status": "مبنية على سلسلة الوكيل المرجّح بالقيمة (مش المؤشر الرسمي). المؤشر الرسمي نفسه: مفيش سلسلة شموع من المصادر المتاحة (ياهو بيرجع شمعة واحدة لـ^CASE30، TradingView سكانر بياخد لقطة بس، وصفحات التاريخ محجوبة). والنماذج على المؤشر مش قابلة للقياس كصفقة أصلًا: المؤشر مالوش سعر دخول واحد ولا ستوب يتنفذ — تترسم كسياق بس لو السلسلة اتوفرت."
   }
  ],
  "missing_indices": [],
@@ -3632,13 +3602,13 @@
   "participation_state": "ضيقة",
   "rules": [
    {
-    "id": "breadth_thrust_up",
-    "name_ar": "اتساع: اختراق نسبة الأسهم فوق متوسط ٥٠ لـ٤٠٪",
-    "n": 764,
-    "pf": 1.59,
-    "expectancy_pct": 1.51,
+    "id": "breadth_mcclellan",
+    "name_ar": "اتساع: ماكليلان موجب",
+    "n": 2766,
+    "pf": 1.42,
+    "expectancy_pct": 1.344,
     "triggered": false,
-    "evidence": "تغيّر نسبة الأسهم فوق ٥٠ في ١٠ جلسات = -18.3 نقطة (الشرط ٤٠+)."
+    "evidence": "ماكليلان = -11.4 (الشرط: فوق الصفر)."
    },
    {
     "id": "breadth_nh_nl",
@@ -3650,13 +3620,13 @@
     "evidence": "قمم 4 مقابل قيعان 4 (الشرط: قمم ≥ ٢× قيعان)."
    },
    {
-    "id": "breadth_mcclellan",
-    "name_ar": "اتساع: ماكليلان موجب",
-    "n": 2766,
-    "pf": 1.42,
-    "expectancy_pct": 1.344,
+    "id": "breadth_thrust_up",
+    "name_ar": "اتساع: اختراق نسبة الأسهم فوق متوسط ٥٠ لـ٤٠٪",
+    "n": 764,
+    "pf": 1.59,
+    "expectancy_pct": 1.51,
     "triggered": false,
-    "evidence": "ماكليلان = -11.4 (الشرط: فوق الصفر)."
+    "evidence": "تغيّر نسبة الأسهم فوق ٥٠ في ١٠ جلسات = -18.3 نقطة (الشرط ٤٠+)."
    },
    {
     "id": "breadth_updown_volume",
@@ -3681,25 +3651,34 @@
     "low_20d": 52.768
    },
    "gold": {
-    "last": 3717.0,
+    "last": 3715.1,
     "as_of": "2026-12-15",
-    "change_5d_pct": -2.11,
-    "change_20d_pct": -3.53,
+    "change_5d_pct": -2.16,
+    "change_20d_pct": -3.58,
     "direction_20d": "نازل",
     "high_20d": 3864.2,
     "low_20d": 3515.4
    },
    "us10y": {
-    "last": 4.857,
+    "last": 4.861,
     "as_of": "2026-12-15",
-    "change_5d_pct": -2.94,
-    "change_20d_pct": -5.16,
+    "change_5d_pct": -2.86,
+    "change_20d_pct": -5.08,
     "direction_20d": "نازل",
     "high_20d": 5.103,
     "low_20d": 4.848
    }
   },
   "rules": [
+   {
+    "id": "im_gold_up_break",
+    "name_ar": "كسر ٢٠ جلسة والذهب طالع",
+    "n": 2517,
+    "pf": 1.33,
+    "expectancy_pct": 1.143,
+    "triggered": false,
+    "evidence": "الذهب تغيّر ٢٠ جلسة = -3.58٪ (الشرط: موجب)."
+   },
    {
     "id": "im_usdegp_down_break",
     "name_ar": "كسر ٢٠ جلسة والدولار نازل",
@@ -3708,18 +3687,9 @@
     "expectancy_pct": 1.336,
     "triggered": false,
     "evidence": "الدولار/جنيه تغيّر ٢٠ جلسة = 1.02٪ (الشرط: سالب)."
-   },
-   {
-    "id": "im_gold_up_break",
-    "name_ar": "كسر ٢٠ جلسة والذهب طالع",
-    "n": 2517,
-    "pf": 1.33,
-    "expectancy_pct": 1.143,
-    "triggered": false,
-    "evidence": "الذهب تغيّر ٢٠ جلسة = -3.53٪ (الشرط: موجب)."
    }
   ],
-  "read_ar": "الدولار/جنيه صاعد 1.02٪ في ٢٠ جلسة، الذهب نازل -3.53٪، عائد ١٠ سنوات أمريكا نازل -5.16٪."
+  "read_ar": "الدولار/جنيه صاعد 1.02٪ في ٢٠ جلسة، الذهب نازل -3.58٪، عائد ١٠ سنوات أمريكا نازل -5.08٪."
  },
  "market_read_ar": "الاتجاه: مختلط (EGX30 هابط -0.03٪، EGX70 مختلط +0.81٪، EGX100 مختلط +0.55٪، EGX33 صاعد -0.85٪). المشاركة ضيقة: 20.1٪ من 194 سهم فوق متوسط ٥٠. التقلب: EGX30 هادي، EGX70 متوسط، EGX100 متوسط، EGX33 عالي. قواعد السوق المشغّلة النهاردة: breadth_updown_volume.",
  "rules_triggered_today": [

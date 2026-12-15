@@ -1533,8 +1533,7 @@
        "entry": 2.53,
        "stop": 2.1679,
        "target": 3.6164,
-       "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات",
-       "rule_id": "exit_3r_10s"
+       "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات"
       },
       "name_source_ar": "البورصة المصرية (decypha): نوفيدا للاستثمار والتكنولوجيا (AMPI.CA)",
       "name_note_ar": "quotes بيقول «المؤشر» وهو الاسم القديم للشركة (المؤشر للبرمجيات) قبل تغييره، والاسم الإنجليزي في الفيد لسه AL Moasher Pay."
@@ -1597,8 +1596,7 @@
        "entry": 5.94,
        "stop": 5.7179,
        "target": 6.6062,
-       "rule_ar": "ارتداد من البيفوت",
-       "rule_feed": "library-picks"
+       "rule_ar": "ارتداد من البيفوت (library-picks)"
       },
       "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)",
       "name_note_ar": "ده الاسم المختصر اللي السوق بيتعامل بيه، مش الاسم القانوني الكامل للشركة — الاسم الكامل في quotes أو في إفصاحات البورصة."
@@ -1624,8 +1622,7 @@
      "entry": 2.53,
      "stop": 2.1679,
      "target": 3.6164,
-     "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات",
-     "rule_id": "exit_3r_10s"
+     "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات"
     },
     "name_source_ar": "البورصة المصرية (decypha): نوفيدا للاستثمار والتكنولوجيا (AMPI.CA)",
     "name_note_ar": "quotes بيقول «المؤشر» وهو الاسم القديم للشركة (المؤشر للبرمجيات) قبل تغييره، والاسم الإنجليزي في الفيد لسه AL Moasher Pay."
@@ -1647,8 +1644,7 @@
      "entry": 5.94,
      "stop": 5.7179,
      "target": 6.6062,
-     "rule_ar": "ارتداد من البيفوت",
-     "rule_feed": "library-picks"
+     "rule_ar": "ارتداد من البيفوت (library-picks)"
     },
     "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)",
     "name_note_ar": "ده الاسم المختصر اللي السوق بيتعامل بيه، مش الاسم القانوني الكامل للشركة — الاسم الكامل في quotes أو في إفصاحات البورصة."
@@ -1708,13 +1704,12 @@
     "lift_5": 1.3,
     "lift_50": 1.04,
     "strength_10": 6.2,
-    "levels_scope_ar": "مستويات إعداد الانفجارية على شرط الاختراق عند سعر تفعيل الاختراق — مش مستوى السهم المعروض.",
+    "levels_scope_ar": "مستويات إعداد الانفجارية على شرط الاختراق (entry_on_break/target) — مش مستوى السهم المعروض.",
     "canonical_levels": {
      "entry": 18.34,
      "stop": 17.0256,
      "target": 22.2833,
-     "rule_ar": "تقاطع متوسط ٢٠ فوق ٥٠",
-     "rule_feed": "library-picks"
+     "rule_ar": "تقاطع متوسط ٢٠ فوق ٥٠ (library-picks)"
     },
     "levels_differ_ar": "السهم معروض على 18.34 / 17.0256 / 22.2833.",
     "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
@@ -1754,14 +1749,29 @@
      "scope_ar": "مستوى السهم الموحّد",
      "scope_feed": "strategy-picks.symbols"
     },
-    "levels_scope_ar": "مستوى السهم الموحّد",
+    "levels_scope_ar": "مستوى السهم الموحّد (strategy-picks.symbols)",
     "canonical_levels_ar": "المستوى المعروض للسهم من هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات: دخول 2.53 / وقف 2.1679 / هدف 3.6164.",
     "levels_differ_ar": "القاعدة كانت بتقول دخول 2.53 / وقف 2.1777 / هدف 3.5868 — محفوظة ومعلّمة، والشاشة بتعرض المستوى الموحّد.",
-    "canonical_levels_rule_id": "exit_3r_10s",
+    "canonical_levels_rule_id": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات",
     "sources_ids": [
      "spec_break_240"
     ],
-    "levels_scope_feed": "strategy-picks.symbols"
+    "levels_scope_feed": "strategy-picks.symbols",
+    "avg_turnover_egp_20": 257979,
+    "tradability": "سيولة ضعيفة",
+    "target_rule_ar": "الدخول + ٣× المخاطرة (exit_3r_10s، أفق ١٠ جلسات)",
+    "gate": {
+     "state": "avoided",
+     "verdict_ar": "متجاوَز — مش ترشيح",
+     "reasons_ar": [
+      "سيولة ضعيفة — متوسط التداول 257979 جنيه تحت أرضية الترشيح 1000000 جنيه. (risk-gates.json)",
+      "الوقف بعيد 14.3٪ من الدخول — فوق حد 10.0٪.",
+      "هدف 41.8٪ على سهم سيولته سيولة ضعيفة — فوق حد 15.0٪ لسهم مش متداول."
+     ],
+     "ref": "https://usrishoaieb-eng.github.io/egx-reports/risk-gates.json",
+     "note_ar": "حكم واحد لكل سهم من risk-gates.json: strategy-picks بيحسبه، وخطة الجلسة بتقراه ومش بتحسبه تاني. الصف المتجاوَز بيفضل معروض بسبب وجوده، ومش بيتشال من الترتيب."
+    },
+    "gate_rank": null
    },
    {
     "symbol": "SAUD",
@@ -1792,11 +1802,24 @@
      "scope_ar": "مستوى السهم الموحّد",
      "scope_feed": "strategy-picks.symbols"
     },
-    "levels_scope_ar": "مستوى السهم الموحّد",
+    "levels_scope_ar": "مستوى السهم الموحّد (strategy-picks.symbols)",
     "canonical_levels_ar": "المستوى المعروض للسهم من النماذج المسمّاة على فريم ٤ ساعات: دخول 23.0 / وقف 22.3342 / هدف 24.9975.",
     "levels_differ_ar": "القاعدة كانت بتقول دخول 23.0 / وقف 21.7 / هدف 26.9 — محفوظة ومعلّمة، والشاشة بتعرض المستوى الموحّد.",
-    "canonical_levels_rule_id": "patterns_240",
-    "levels_scope_feed": "strategy-picks.symbols"
+    "canonical_levels_rule_id": "النماذج المسمّاة على فريم ٤ ساعات",
+    "levels_scope_feed": "strategy-picks.symbols",
+    "avg_turnover_egp_20": 58838565,
+    "tradability": "متداول",
+    "target_rule_ar": "الدخول + ٣× المخاطرة (exit_3r_10s، أفق ١٠ جلسات)",
+    "gate": {
+     "state": "avoided",
+     "verdict_ar": "متجاوَز — مش ترشيح",
+     "reasons_ar": [
+      "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر»."
+     ],
+     "ref": "https://usrishoaieb-eng.github.io/egx-reports/risk-gates.json",
+     "note_ar": "حكم واحد لكل سهم من risk-gates.json: strategy-picks بيحسبه، وخطة الجلسة بتقراه ومش بتحسبه تاني. الصف المتجاوَز بيفضل معروض بسبب وجوده، ومش بيتشال من الترتيب."
+    },
+    "gate_rank": null
    },
    {
     "symbol": "SNFC",
@@ -1827,11 +1850,25 @@
      "scope_ar": "مستوى السهم الموحّد",
      "scope_feed": "strategy-picks.symbols"
     },
-    "levels_scope_ar": "مستوى السهم الموحّد",
+    "levels_scope_ar": "مستوى السهم الموحّد (strategy-picks.symbols)",
     "canonical_levels_ar": "المستوى المعروض للسهم من نموذج الرأس والكتفين المقلوب: دخول 11.615 / وقف 11.5725 / هدف 11.7425.",
     "levels_differ_ar": "القاعدة كانت بتقول دخول 11.62 / وقف 11.0 / هدف 13.48 — محفوظة ومعلّمة، والشاشة بتعرض المستوى الموحّد.",
-    "canonical_levels_rule_id": "pattern_inverse_hs",
-    "levels_scope_feed": "strategy-picks.symbols"
+    "canonical_levels_rule_id": "نموذج الرأس والكتفين المقلوب",
+    "levels_scope_feed": "strategy-picks.symbols",
+    "avg_turnover_egp_20": 8550997,
+    "tradability": "مرفوض: الوقف جوه السبريد",
+    "target_rule_ar": "الدخول + ٣× المخاطرة (exit_3r_10s، أفق ١٠ جلسات)",
+    "gate": {
+     "state": "avoided",
+     "verdict_ar": "متجاوَز — مش ترشيح",
+     "reasons_ar": [
+      "مرفوض: الوقف جوه السبريد — المخاطرة 0.366٪ من الدخول، أقل من أرضية 1.5٪. (risk-gates.json)",
+      "هدف 16.0٪ على سهم سيولته مرفوض: الوقف جوه السبريد — فوق حد 15.0٪ لسهم مش متداول."
+     ],
+     "ref": "https://usrishoaieb-eng.github.io/egx-reports/risk-gates.json",
+     "note_ar": "حكم واحد لكل سهم من risk-gates.json: strategy-picks بيحسبه، وخطة الجلسة بتقراه ومش بتحسبه تاني. الصف المتجاوَز بيفضل معروض بسبب وجوده، ومش بيتشال من الترتيب."
+    },
+    "gate_rank": null
    },
    {
     "symbol": "CPCI",
@@ -1853,10 +1890,23 @@
     "rank_score": 7.2,
     "rank": 4,
     "currency": "EGP",
-    "levels_scope_ar": "مستوى السهم الموحّد",
+    "levels_scope_ar": "مستوى السهم الموحّد (strategy-picks.symbols)",
     "canonical_levels_ar": "المستوى المعروض للسهم من Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠): دخول 473.56 / وقف 456.718 / هدف 524.086.",
-    "canonical_levels_rule_id": "triple_rsi",
-    "levels_scope_feed": "strategy-picks.symbols"
+    "canonical_levels_rule_id": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠)",
+    "levels_scope_feed": "strategy-picks.symbols",
+    "avg_turnover_egp_20": 2474127,
+    "tradability": "متداول",
+    "target_rule_ar": "الدخول + ٣× المخاطرة (exit_3r_10s، أفق ١٠ جلسات)",
+    "gate": {
+     "state": "avoided",
+     "verdict_ar": "متجاوَز — مش ترشيح",
+     "reasons_ar": [
+      "أقوى قاعدة وراه حكمها «ضعيفة»."
+     ],
+     "ref": "https://usrishoaieb-eng.github.io/egx-reports/risk-gates.json",
+     "note_ar": "حكم واحد لكل سهم من risk-gates.json: strategy-picks بيحسبه، وخطة الجلسة بتقراه ومش بتحسبه تاني. الصف المتجاوَز بيفضل معروض بسبب وجوده، ومش بيتشال من الترتيب."
+    },
+    "gate_rank": null
    },
    {
     "symbol": "ELWA",
@@ -1878,10 +1928,24 @@
     "rank_score": 6.5,
     "rank": 5,
     "currency": "EGP",
-    "levels_scope_ar": "مستوى السهم الموحّد",
+    "levels_scope_ar": "مستوى السهم الموحّد (strategy-picks.symbols)",
     "canonical_levels_ar": "المستوى المعروض للسهم من Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠): دخول 0.93 / وقف 0.9146 / هدف 0.9762.",
-    "canonical_levels_rule_id": "triple_rsi",
-    "levels_scope_feed": "strategy-picks.symbols"
+    "canonical_levels_rule_id": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠)",
+    "levels_scope_feed": "strategy-picks.symbols",
+    "avg_turnover_egp_20": 898060,
+    "tradability": "سيولة ضعيفة",
+    "target_rule_ar": "الدخول + ٣× المخاطرة (exit_3r_10s، أفق ١٠ جلسات)",
+    "gate": {
+     "state": "avoided",
+     "verdict_ar": "متجاوَز — مش ترشيح",
+     "reasons_ar": [
+      "سيولة ضعيفة — متوسط التداول 898060 جنيه تحت أرضية الترشيح 1000000 جنيه. (risk-gates.json)",
+      "أقوى قاعدة وراه حكمها «ضعيفة»."
+     ],
+     "ref": "https://usrishoaieb-eng.github.io/egx-reports/risk-gates.json",
+     "note_ar": "حكم واحد لكل سهم من risk-gates.json: strategy-picks بيحسبه، وخطة الجلسة بتقراه ومش بتحسبه تاني. الصف المتجاوَز بيفضل معروض بسبب وجوده، ومش بيتشال من الترتيب."
+    },
+    "gate_rank": null
    },
    {
     "symbol": "ICID",
@@ -1910,11 +1974,24 @@
      "scope_ar": "مستوى السهم الموحّد",
      "scope_feed": "strategy-picks.symbols"
     },
-    "levels_scope_ar": "مستوى السهم الموحّد",
-    "canonical_levels_ar": "المستوى المعروض للسهم من تقاطع متوسط ٢٠ فوق ٥٠: دخول 18.34 / وقف 17.0256 / هدف 22.2833.",
+    "levels_scope_ar": "مستوى السهم الموحّد (strategy-picks.symbols)",
+    "canonical_levels_ar": "المستوى المعروض للسهم من تقاطع متوسط ٢٠ فوق ٥٠ (library-picks): دخول 18.34 / وقف 17.0256 / هدف 22.2833.",
     "levels_differ_ar": "القاعدة كانت بتقول دخول 18.5185 / وقف 17.0256 / هدف 22.9973 — محفوظة ومعلّمة، والشاشة بتعرض المستوى الموحّد.",
     "levels_scope_feed": "strategy-picks.symbols",
-    "canonical_levels_feed": "library-picks"
+    "canonical_levels_feed": "library-picks",
+    "liquidity_source_ar": "قيمة تداول الجلسة من الماسح (مفيش متوسط ٢٠ جلسة للسهم)",
+    "avg_turnover_egp_20": 5672232,
+    "tradability": "متداول",
+    "target_rule_ar": "الدخول + ٣× المخاطرة (exit_3r_10s، أفق ١٠ جلسات)",
+    "gate": {
+     "state": "passed",
+     "verdict_ar": "عدّى بوابات الخطة",
+     "reasons_ar": [],
+     "ref": "https://usrishoaieb-eng.github.io/egx-reports/risk-gates.json",
+     "note_ar": "حكم واحد لكل سهم من risk-gates.json: strategy-picks بيحسبه، وخطة الجلسة بتقراه ومش بتحسبه تاني. الصف المتجاوَز بيفضل معروض بسبب وجوده، ومش بيتشال من الترتيب."
+    },
+    "gate_rank": 1,
+    "canonical_levels_rule_id": "تقاطع متوسط ٢٠ فوق ٥٠ (library-picks)"
    },
    {
     "symbol": "ADCI",
@@ -1936,10 +2013,23 @@
     "rank_score": 5.7,
     "rank": 7,
     "currency": "EGP",
-    "levels_scope_ar": "مستوى السهم الموحّد",
+    "levels_scope_ar": "مستوى السهم الموحّد (strategy-picks.symbols)",
     "canonical_levels_ar": "المستوى المعروض للسهم من Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠): دخول 215.0 / وقف 208.1034 / هدف 235.6898.",
-    "canonical_levels_rule_id": "triple_rsi",
-    "levels_scope_feed": "strategy-picks.symbols"
+    "canonical_levels_rule_id": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠)",
+    "levels_scope_feed": "strategy-picks.symbols",
+    "avg_turnover_egp_20": 1217015,
+    "tradability": "متداول",
+    "target_rule_ar": "الدخول + ٣× المخاطرة (exit_3r_10s، أفق ١٠ جلسات)",
+    "gate": {
+     "state": "avoided",
+     "verdict_ar": "متجاوَز — مش ترشيح",
+     "reasons_ar": [
+      "أقوى قاعدة وراه حكمها «ضعيفة»."
+     ],
+     "ref": "https://usrishoaieb-eng.github.io/egx-reports/risk-gates.json",
+     "note_ar": "حكم واحد لكل سهم من risk-gates.json: strategy-picks بيحسبه، وخطة الجلسة بتقراه ومش بتحسبه تاني. الصف المتجاوَز بيفضل معروض بسبب وجوده، ومش بيتشال من الترتيب."
+    },
+    "gate_rank": null
    },
    {
     "symbol": "CLHO",
@@ -1961,10 +2051,23 @@
     "rank_score": 5.7,
     "rank": 8,
     "currency": "EGP",
-    "levels_scope_ar": "مستوى السهم الموحّد",
+    "levels_scope_ar": "مستوى السهم الموحّد (strategy-picks.symbols)",
     "canonical_levels_ar": "المستوى المعروض للسهم من Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠): دخول 12.21 / وقف 11.9549 / هدف 12.9752.",
-    "canonical_levels_rule_id": "triple_rsi",
-    "levels_scope_feed": "strategy-picks.symbols"
+    "canonical_levels_rule_id": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠)",
+    "levels_scope_feed": "strategy-picks.symbols",
+    "avg_turnover_egp_20": 21265243,
+    "tradability": "متداول",
+    "target_rule_ar": "الدخول + ٣× المخاطرة (exit_3r_10s، أفق ١٠ جلسات)",
+    "gate": {
+     "state": "avoided",
+     "verdict_ar": "متجاوَز — مش ترشيح",
+     "reasons_ar": [
+      "أقوى قاعدة وراه حكمها «ضعيفة»."
+     ],
+     "ref": "https://usrishoaieb-eng.github.io/egx-reports/risk-gates.json",
+     "note_ar": "حكم واحد لكل سهم من risk-gates.json: strategy-picks بيحسبه، وخطة الجلسة بتقراه ومش بتحسبه تاني. الصف المتجاوَز بيفضل معروض بسبب وجوده، ومش بيتشال من الترتيب."
+    },
+    "gate_rank": null
    },
    {
     "symbol": "EXPA",
@@ -1986,10 +2089,23 @@
     "rank_score": 5.7,
     "rank": 9,
     "currency": "EGP",
-    "levels_scope_ar": "مستوى السهم الموحّد",
+    "levels_scope_ar": "مستوى السهم الموحّد (strategy-picks.symbols)",
     "canonical_levels_ar": "المستوى المعروض للسهم من Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠): دخول 12.8 / وقف 12.5838 / هدف 13.4487.",
-    "canonical_levels_rule_id": "triple_rsi",
-    "levels_scope_feed": "strategy-picks.symbols"
+    "canonical_levels_rule_id": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠)",
+    "levels_scope_feed": "strategy-picks.symbols",
+    "avg_turnover_egp_20": 14207898,
+    "tradability": "متداول",
+    "target_rule_ar": "الدخول + ٣× المخاطرة (exit_3r_10s، أفق ١٠ جلسات)",
+    "gate": {
+     "state": "avoided",
+     "verdict_ar": "متجاوَز — مش ترشيح",
+     "reasons_ar": [
+      "أقوى قاعدة وراه حكمها «ضعيفة»."
+     ],
+     "ref": "https://usrishoaieb-eng.github.io/egx-reports/risk-gates.json",
+     "note_ar": "حكم واحد لكل سهم من risk-gates.json: strategy-picks بيحسبه، وخطة الجلسة بتقراه ومش بتحسبه تاني. الصف المتجاوَز بيفضل معروض بسبب وجوده، ومش بيتشال من الترتيب."
+    },
+    "gate_rank": null
    },
    {
     "symbol": "FAIT",
@@ -2011,10 +2127,23 @@
     "rank_score": 5.5,
     "rank": 10,
     "currency": "EGP",
-    "levels_scope_ar": "مستوى السهم الموحّد",
+    "levels_scope_ar": "مستوى السهم الموحّد (strategy-picks.symbols)",
     "canonical_levels_ar": "المستوى المعروض للسهم من مستويات فيبوناتشي: دخول 47.9918 / وقف 44.6024 / هدف 58.16.",
-    "canonical_levels_rule_id": "fib_levels",
-    "levels_scope_feed": "strategy-picks.symbols"
+    "canonical_levels_rule_id": "مستويات فيبوناتشي",
+    "levels_scope_feed": "strategy-picks.symbols",
+    "avg_turnover_egp_20": 3289186,
+    "tradability": "متداول",
+    "target_rule_ar": "الدخول + ٣× المخاطرة (exit_3r_10s، أفق ١٠ جلسات)",
+    "gate": {
+     "state": "avoided",
+     "verdict_ar": "متجاوَز — مش ترشيح",
+     "reasons_ar": [
+      "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر»."
+     ],
+     "ref": "https://usrishoaieb-eng.github.io/egx-reports/risk-gates.json",
+     "note_ar": "حكم واحد لكل سهم من risk-gates.json: strategy-picks بيحسبه، وخطة الجلسة بتقراه ومش بتحسبه تاني. الصف المتجاوَز بيفضل معروض بسبب وجوده، ومش بيتشال من الترتيب."
+    },
+    "gate_rank": null
    },
    {
     "symbol": "ACGC",
@@ -2036,10 +2165,23 @@
     "rank_score": 5.3,
     "rank": 11,
     "currency": "EGP",
-    "levels_scope_ar": "مستوى السهم الموحّد",
+    "levels_scope_ar": "مستوى السهم الموحّد (strategy-picks.symbols)",
     "canonical_levels_ar": "المستوى المعروض للسهم من مستويات فيبوناتشي: دخول 13.6209 / وقف 12.8071 / هدف 16.062.",
-    "canonical_levels_rule_id": "fib_levels",
-    "levels_scope_feed": "strategy-picks.symbols"
+    "canonical_levels_rule_id": "مستويات فيبوناتشي",
+    "levels_scope_feed": "strategy-picks.symbols",
+    "avg_turnover_egp_20": 8552980,
+    "tradability": "متداول",
+    "target_rule_ar": "الدخول + ٣× المخاطرة (exit_3r_10s، أفق ١٠ جلسات)",
+    "gate": {
+     "state": "avoided",
+     "verdict_ar": "متجاوَز — مش ترشيح",
+     "reasons_ar": [
+      "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر»."
+     ],
+     "ref": "https://usrishoaieb-eng.github.io/egx-reports/risk-gates.json",
+     "note_ar": "حكم واحد لكل سهم من risk-gates.json: strategy-picks بيحسبه، وخطة الجلسة بتقراه ومش بتحسبه تاني. الصف المتجاوَز بيفضل معروض بسبب وجوده، ومش بيتشال من الترتيب."
+    },
+    "gate_rank": null
    },
    {
     "symbol": "CCRS",
@@ -2061,10 +2203,24 @@
     "rank_score": 5.3,
     "rank": 12,
     "currency": "EGP",
-    "levels_scope_ar": "مستوى السهم الموحّد",
+    "levels_scope_ar": "مستوى السهم الموحّد (strategy-picks.symbols)",
     "canonical_levels_ar": "المستوى المعروض للسهم من مستويات فيبوناتشي: دخول 2.4307 / وقف 2.1348 / هدف 3.3185.",
-    "canonical_levels_rule_id": "fib_levels",
-    "levels_scope_feed": "strategy-picks.symbols"
+    "canonical_levels_rule_id": "مستويات فيبوناتشي",
+    "levels_scope_feed": "strategy-picks.symbols",
+    "avg_turnover_egp_20": 22690177,
+    "tradability": "متداول",
+    "target_rule_ar": "الدخول + ٣× المخاطرة (exit_3r_10s، أفق ١٠ جلسات)",
+    "gate": {
+     "state": "avoided",
+     "verdict_ar": "متجاوَز — مش ترشيح",
+     "reasons_ar": [
+      "الوقف بعيد 12.2٪ من الدخول — فوق حد 10.0٪.",
+      "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر»."
+     ],
+     "ref": "https://usrishoaieb-eng.github.io/egx-reports/risk-gates.json",
+     "note_ar": "حكم واحد لكل سهم من risk-gates.json: strategy-picks بيحسبه، وخطة الجلسة بتقراه ومش بتحسبه تاني. الصف المتجاوَز بيفضل معروض بسبب وجوده، ومش بيتشال من الترتيب."
+    },
+    "gate_rank": null
    },
    {
     "symbol": "ICFC",
@@ -2086,10 +2242,24 @@
     "rank_score": 4.3,
     "rank": 13,
     "currency": "EGP",
-    "levels_scope_ar": "مستوى السهم الموحّد",
+    "levels_scope_ar": "مستوى السهم الموحّد (strategy-picks.symbols)",
     "canonical_levels_ar": "المستوى المعروض للسهم من مستويات فيبوناتشي: دخول 27.932 / وقف 26.8132 / هدف 31.2883.",
-    "canonical_levels_rule_id": "fib_levels",
-    "levels_scope_feed": "strategy-picks.symbols"
+    "canonical_levels_rule_id": "مستويات فيبوناتشي",
+    "levels_scope_feed": "strategy-picks.symbols",
+    "avg_turnover_egp_20": 29043083,
+    "tradability": "متداول",
+    "target_rule_ar": "الدخول + ٣× المخاطرة (exit_3r_10s، أفق ١٠ جلسات)",
+    "gate": {
+     "state": "avoided",
+     "verdict_ar": "متجاوَز — مش ترشيح",
+     "reasons_ar": [
+      "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر».",
+      "مصدر واحد ودرجة 4.3 فقط."
+     ],
+     "ref": "https://usrishoaieb-eng.github.io/egx-reports/risk-gates.json",
+     "note_ar": "حكم واحد لكل سهم من risk-gates.json: strategy-picks بيحسبه، وخطة الجلسة بتقراه ومش بتحسبه تاني. الصف المتجاوَز بيفضل معروض بسبب وجوده، ومش بيتشال من الترتيب."
+    },
+    "gate_rank": null
    },
    {
     "symbol": "CSAG",
@@ -2111,10 +2281,24 @@
     "rank_score": 4.0,
     "rank": 14,
     "currency": "EGP",
-    "levels_scope_ar": "مستوى السهم الموحّد",
+    "levels_scope_ar": "مستوى السهم الموحّد (strategy-picks.symbols)",
     "canonical_levels_ar": "المستوى المعروض للسهم من مستويات فيبوناتشي: دخول 35.3185 / وقف 34.0048 / هدف 39.2595.",
-    "canonical_levels_rule_id": "fib_levels",
-    "levels_scope_feed": "strategy-picks.symbols"
+    "canonical_levels_rule_id": "مستويات فيبوناتشي",
+    "levels_scope_feed": "strategy-picks.symbols",
+    "avg_turnover_egp_20": 10086156,
+    "tradability": "متداول",
+    "target_rule_ar": "الدخول + ٣× المخاطرة (exit_3r_10s، أفق ١٠ جلسات)",
+    "gate": {
+     "state": "avoided",
+     "verdict_ar": "متجاوَز — مش ترشيح",
+     "reasons_ar": [
+      "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر».",
+      "مصدر واحد ودرجة 4.0 فقط."
+     ],
+     "ref": "https://usrishoaieb-eng.github.io/egx-reports/risk-gates.json",
+     "note_ar": "حكم واحد لكل سهم من risk-gates.json: strategy-picks بيحسبه، وخطة الجلسة بتقراه ومش بتحسبه تاني. الصف المتجاوَز بيفضل معروض بسبب وجوده، ومش بيتشال من الترتيب."
+    },
+    "gate_rank": null
    },
    {
     "symbol": "ETEL",
@@ -2143,11 +2327,25 @@
      "scope_ar": "مستوى السهم الموحّد",
      "scope_feed": "strategy-picks.symbols"
     },
-    "levels_scope_ar": "مستوى السهم الموحّد",
+    "levels_scope_ar": "مستوى السهم الموحّد (strategy-picks.symbols)",
     "canonical_levels_ar": "المستوى المعروض للسهم من قوة + تصحيح ضحل: دخول 136.0 / وقف 129.6533 / هدف 155.0401.",
     "levels_differ_ar": "القاعدة كانت بتقول دخول 136.0 / وقف 126.8886 / هدف 147.0 — محفوظة ومعلّمة، والشاشة بتعرض المستوى الموحّد.",
-    "canonical_levels_rule_id": "quwwa_shallow_pullback",
-    "levels_scope_feed": "strategy-picks.symbols"
+    "canonical_levels_rule_id": "قوة + تصحيح ضحل",
+    "levels_scope_feed": "strategy-picks.symbols",
+    "avg_turnover_egp_20": 481540261,
+    "tradability": "متداول",
+    "target_rule_ar": "الدخول + ٣× المخاطرة (exit_3r_10s، أفق ١٠ جلسات)",
+    "gate": {
+     "state": "avoided",
+     "verdict_ar": "متجاوَز — مش ترشيح",
+     "reasons_ar": [
+      "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر».",
+      "مصدر واحد ودرجة 3.5 فقط."
+     ],
+     "ref": "https://usrishoaieb-eng.github.io/egx-reports/risk-gates.json",
+     "note_ar": "حكم واحد لكل سهم من risk-gates.json: strategy-picks بيحسبه، وخطة الجلسة بتقراه ومش بتحسبه تاني. الصف المتجاوَز بيفضل معروض بسبب وجوده، ومش بيتشال من الترتيب."
+    },
+    "gate_rank": null
    },
    {
     "symbol": "MAAL",
@@ -2175,18 +2373,39 @@
      "scope_ar": "مستوى السهم الموحّد",
      "scope_feed": "strategy-picks.symbols"
     },
-    "levels_scope_ar": "مستوى السهم الموحّد",
-    "canonical_levels_ar": "المستوى المعروض للسهم من ارتداد من البيفوت: دخول 5.94 / وقف 5.7179 / هدف 6.6062.",
+    "levels_scope_ar": "مستوى السهم الموحّد (strategy-picks.symbols)",
+    "canonical_levels_ar": "المستوى المعروض للسهم من ارتداد من البيفوت (library-picks): دخول 5.94 / وقف 5.7179 / هدف 6.6062.",
     "levels_differ_ar": "القاعدة كانت بتقول دخول 5.96 / وقف 5.7765 / هدف 6.5106 — محفوظة ومعلّمة، والشاشة بتعرض المستوى الموحّد.",
     "sources_ids": [
      "spec_gap_240"
     ],
     "levels_scope_feed": "strategy-picks.symbols",
-    "canonical_levels_feed": "library-picks"
+    "canonical_levels_feed": "library-picks",
+    "liquidity_source_ar": "قيمة تداول الجلسة من الماسح (مفيش متوسط ٢٠ جلسة للسهم)",
+    "avg_turnover_egp_20": 60068262,
+    "tradability": "متداول",
+    "target_rule_ar": "الدخول + ٣× المخاطرة (exit_3r_10s، أفق ١٠ جلسات)",
+    "gate": {
+     "state": "avoided",
+     "verdict_ar": "متجاوَز — مش ترشيح",
+     "reasons_ar": [
+      "مصدر واحد ودرجة مش محسوبة."
+     ],
+     "ref": "https://usrishoaieb-eng.github.io/egx-reports/risk-gates.json",
+     "note_ar": "حكم واحد لكل سهم من risk-gates.json: strategy-picks بيحسبه، وخطة الجلسة بتقراه ومش بتحسبه تاني. الصف المتجاوَز بيفضل معروض بسبب وجوده، ومش بيتشال من الترتيب."
+    },
+    "gate_rank": null,
+    "canonical_levels_rule_id": "ارتداد من البيفوت (library-picks)"
    }
   ],
   "ranking_rule_ar": "rank_score = درجة السهم (٠-١٠) + ١.٥ × (عدد المصادر − ١). يعني سهم بمصدرين يسبق سهمًا بنفس الدرجة بمصدر واحد بفارق ١.٥، والترتيب تنازليًا ثم أبجديًا عند التساوي.",
-  "note_ar": "الخلاصة مش قائمة جديدة: هي تجميع لكل سهم ظهر في أي مصدر النهاردة، ومعاه هدفه الربحي والمصادر المتفقة عليه."
+  "note_ar": "الخلاصة مش قائمة جديدة: هي تجميع لكل سهم ظهر في أي مصدر النهاردة، ومعاه هدفه الربحي والمصادر المتفقة عليه.",
+  "gate_counts": {
+   "rows_n": 16,
+   "passed_n": 1,
+   "avoided_n": 15,
+   "note_ar": "عدد الصفوف اللي عدّت بوابات risk-gates.json من إجمالي صفوف الخلاصة. الصفوف المتجاوَزة بتفضل معروضة بسببها — مش بتتشال من الترتيب."
+  }
  },
  "candidates": [
   {
@@ -2483,7 +2702,7 @@
    }
   }
  },
- "updated_at": "2026-12-15T06:41:30+02:00",
+ "updated_at": "2026-12-15T07:38:00+02:00",
  "session": "2026-12-14",
  "for_session": "2026-12-15",
  "universe_note": "الأسهم من كون الجلسة نفسه (188 سهمًا بشموع كافية). كل صف يحمل نفس المستويات المستخدمة في بقية الملفات: دخول عند الإغلاق، وقف أدنى قاع ٥ جلسات ناقص ٠.٣×ATR، وهدف ٣×المخاطرة، إلا حيث للقاعدة مستوياتها الخاصة.",
@@ -2683,8 +2902,7 @@
       "entry": 2.53,
       "stop": 2.1679,
       "target": 3.6164,
-      "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات",
-      "rule_id": "exit_3r_10s"
+      "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
      "levels_differ_ar": "قاعدتها هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات على فريمها: دخول 2.41 / وقف 2.16 / هدف 3.16. الشاشة بتعرض مستوى السهم الموحّد: 2.53 / 2.1679 / 3.6164.",
@@ -2889,8 +3107,7 @@
       "entry": 2.53,
       "stop": 2.1679,
       "target": 3.6164,
-      "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات",
-      "rule_id": "exit_3r_10s"
+      "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
      "levels_differ_ar": "قاعدتها هدف ٣ أضعاف المخاطرة وأفق ٢٠ جلسة على فريمها: دخول 2.41 / وقف 2.16 / هدف 3.16. الشاشة بتعرض مستوى السهم الموحّد: 2.53 / 2.1679 / 3.6164.",
@@ -3130,8 +3347,7 @@
       "entry": 2.53,
       "stop": 2.1679,
       "target": 3.6164,
-      "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات",
-      "rule_id": "exit_3r_10s"
+      "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
      "name_source_ar": "البورصة المصرية (decypha): نوفيدا للاستثمار والتكنولوجيا (AMPI.CA)",
@@ -3372,8 +3588,7 @@
       "entry": 2.53,
       "stop": 2.1679,
       "target": 3.6164,
-      "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات",
-      "rule_id": "exit_3r_10s"
+      "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
      "levels_differ_ar": "قاعدتها نموذج الرأس والكتفين المقلوب على فريمها: دخول 2.28 / وقف 2.23 / هدف 2.43. الشاشة بتعرض مستوى السهم الموحّد: 2.53 / 2.1679 / 3.6164.",
@@ -3460,8 +3675,7 @@
       "entry": 11.615,
       "stop": 11.5725,
       "target": 11.7425,
-      "rule_ar": "نموذج الرأس والكتفين المقلوب",
-      "rule_id": "pattern_inverse_hs"
+      "rule_ar": "نموذج الرأس والكتفين المقلوب"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
      "levels_differ_ar": "قاعدتها نموذج الرأس والكتفين المقلوب على فريمها: دخول 11.62 / وقف 11.0 / هدف 13.48. الشاشة بتعرض مستوى السهم الموحّد: 11.615 / 11.5725 / 11.7425.",
@@ -3570,8 +3784,7 @@
       "entry": 23.0,
       "stop": 22.3342,
       "target": 24.9975,
-      "rule_ar": "النماذج المسمّاة على فريم ٤ ساعات",
-      "rule_id": "patterns_240"
+      "rule_ar": "النماذج المسمّاة على فريم ٤ ساعات"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
      "levels_differ_ar": "قاعدتها النماذج المسمّاة على فريم ٤ ساعات على فريمها: دخول 23.0 / وقف 21.7 / هدف 26.9. الشاشة بتعرض مستوى السهم الموحّد: 23.0 / 22.3342 / 24.9975.",
@@ -3758,8 +3971,7 @@
       "entry": 2.53,
       "stop": 2.1679,
       "target": 3.6164,
-      "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات",
-      "rule_id": "exit_3r_10s"
+      "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
      "levels_differ_ar": "قاعدتها النماذج المسمّاة على فريم ٤ ساعات على فريمها: دخول 2.34 / وقف 2.2 / هدف 2.76. الشاشة بتعرض مستوى السهم الموحّد: 2.53 / 2.1679 / 3.6164.",
@@ -3847,8 +4059,7 @@
       "entry": 11.615,
       "stop": 11.5725,
       "target": 11.7425,
-      "rule_ar": "نموذج الرأس والكتفين المقلوب",
-      "rule_id": "pattern_inverse_hs"
+      "rule_ar": "نموذج الرأس والكتفين المقلوب"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
      "levels_differ_ar": "قاعدتها النماذج المسمّاة على فريم ٤ ساعات على فريمها: دخول 11.44 / وقف 11.16 / هدف 12.28. الشاشة بتعرض مستوى السهم الموحّد: 11.615 / 11.5725 / 11.7425.",
@@ -3941,8 +4152,7 @@
       "entry": 47.9918,
       "stop": 44.6024,
       "target": 58.16,
-      "rule_ar": "مستويات فيبوناتشي",
-      "rule_id": "fib_levels"
+      "rule_ar": "مستويات فيبوناتشي"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
      "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
@@ -4038,8 +4248,7 @@
       "entry": 2.4307,
       "stop": 2.1348,
       "target": 3.3185,
-      "rule_ar": "مستويات فيبوناتشي",
-      "rule_id": "fib_levels"
+      "rule_ar": "مستويات فيبوناتشي"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
      "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
@@ -4135,8 +4344,7 @@
       "entry": 35.3185,
       "stop": 34.0048,
       "target": 39.2595,
-      "rule_ar": "مستويات فيبوناتشي",
-      "rule_id": "fib_levels"
+      "rule_ar": "مستويات فيبوناتشي"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
      "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
@@ -4209,8 +4417,7 @@
       "entry": 27.932,
       "stop": 26.8132,
       "target": 31.2883,
-      "rule_ar": "مستويات فيبوناتشي",
-      "rule_id": "fib_levels"
+      "rule_ar": "مستويات فيبوناتشي"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
      "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
@@ -4306,8 +4513,7 @@
       "entry": 13.6209,
       "stop": 12.8071,
       "target": 16.062,
-      "rule_ar": "مستويات فيبوناتشي",
-      "rule_id": "fib_levels"
+      "rule_ar": "مستويات فيبوناتشي"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
      "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
@@ -4527,8 +4733,7 @@
       "entry": 2.53,
       "stop": 2.1679,
       "target": 3.6164,
-      "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات",
-      "rule_id": "exit_3r_10s"
+      "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
      "name_source_ar": "البورصة المصرية (decypha): نوفيدا للاستثمار والتكنولوجيا (AMPI.CA)",
@@ -4623,8 +4828,7 @@
       "entry": 473.56,
       "stop": 456.718,
       "target": 524.086,
-      "rule_ar": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠)",
-      "rule_id": "triple_rsi"
+      "rule_ar": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠)"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
      "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
@@ -4699,8 +4903,7 @@
       "entry": 0.93,
       "stop": 0.9146,
       "target": 0.9762,
-      "rule_ar": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠)",
-      "rule_id": "triple_rsi"
+      "rule_ar": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠)"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
      "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)",
@@ -4776,8 +4979,7 @@
       "entry": 12.8,
       "stop": 12.5838,
       "target": 13.4487,
-      "rule_ar": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠)",
-      "rule_id": "triple_rsi"
+      "rule_ar": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠)"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
      "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
@@ -4828,8 +5030,7 @@
       "entry": 215.0,
       "stop": 208.1034,
       "target": 235.6898,
-      "rule_ar": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠)",
-      "rule_id": "triple_rsi"
+      "rule_ar": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠)"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
      "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)",
@@ -4905,8 +5106,7 @@
       "entry": 12.21,
       "stop": 11.9549,
       "target": 12.9752,
-      "rule_ar": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠)",
-      "rule_id": "triple_rsi"
+      "rule_ar": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠)"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
      "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)"
@@ -4975,8 +5175,7 @@
       "entry": 136.0,
       "stop": 129.6533,
       "target": 155.0401,
-      "rule_ar": "قوة + تصحيح ضحل",
-      "rule_id": "quwwa_shallow_pullback"
+      "rule_ar": "قوة + تصحيح ضحل"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
      "levels_differ_ar": "قاعدتها قوة + تصحيح ضحل على فريمها: دخول 136.0 / وقف 126.8886 / هدف 147.0. الشاشة بتعرض مستوى السهم الموحّد: 136.0 / 129.6533 / 155.0401.",
@@ -5180,8 +5379,7 @@
       "entry": 2.53,
       "stop": 2.1679,
       "target": 3.6164,
-      "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات",
-      "rule_id": "exit_3r_10s"
+      "rule_ar": "هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
      "levels_differ_ar": "قاعدتها فلتر النماذج على القائمة المؤكدة على فريمها: دخول 2.41 / وقف 2.16 / هدف 3.16. الشاشة بتعرض مستوى السهم الموحّد: 2.53 / 2.1679 / 3.6164.",
@@ -5287,5 +5485,11 @@
  "field_rename_note_ar": "families وsignal هما الأسماء المفضلة، وfamilies_ar وsignal_ar بيتنشروا معاهم بنفس القيمة كأسماء توافق مؤقتة عشان التطبيق المبني على الأسماء القديمة ميفضلش خانة فاضية. الحقلين القديمين بيتشالوا بعد الجلسة لما البناء يتبع الأسماء الجديدة. القيم نفسها ما اتغيرتش.",
  "name_rule_ar": "الأسماء العربية من quotes.json (الاسم المعلن)، وأي اسم اتصحح من البورصة المصرية مكتوب عليه مصدره في name_source_ar ومعه name_note_ar. الاسم المختصر السوقي معلّم إنه مختصر، ومفيش ترجمة مخترعة لأي اسم.",
  "display_rule_ar": "كل نص بيتعرض جنب رقم مكتوب بالعربي بس. أكواد القواعد والفريمات بتتخزن في حقول *_id جوه نفس الصف، مش في الجملة اللي بتتعرض.",
- "unreliable_excluded_note_ar": "الرموز اللي سلسلتها اليومية مش موثوقة (DCCC، EGBE، ORAS) متشالة من قوائم الفرص (candidates، mix، المضاربة، الانفجار) لأن مفيش لها شارت ولا مستويات. سعرها لسه منشور في quotes ومكانها في السوق ما اتغيرش."
+ "unreliable_excluded_note_ar": "الرموز اللي سلسلتها اليومية مش موثوقة (DCCC، EGBE، ORAS) متشالة من قوائم الفرص (candidates، mix، المضاربة، الانفجار) لأن مفيش لها شارت ولا مستويات. سعرها لسه منشور في quotes ومكانها في السوق ما اتغيرش.",
+ "target_authority_ar": {
+  "target_1": "symbol-record.target1 — الهدف الأول المنشور لأي سهم",
+  "rule_ar": "هدف ١ = الدخول + ٣ × (الدخول − الوقف)، أفق ١٠ جلسات. ده اللي في symbol-record.target1 وفي عمود target هنا، وده الرقم اللي أي شاشة لازم تعرضه كهدف أول.",
+  "target_2_rule_ar": "هدف ٢ = الدخول + ٢ × المخاطرة لما مفيش هدف تاني مستقل من فيد — الرقم ده مش هدف أول ومينفعش يتعرض كهدف ١.",
+  "spec_note_ar": "قائمة المضاربة (spec) بتستخدم هدف ٢× المخاطرة بأفق ٣ جلسات على دخول إعادة اختبار مختلف عن دخول القائمة السوينية — ده صفقة تانية مش هدف أول تاني لنفس الصفقة، والرقم بتاعها بيتكتب مع أفقها في نفس الصف."
+ }
 }

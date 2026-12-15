@@ -1,8 +1,8 @@
 {
  "v": 1,
  "kind": "session-plan",
- "generated_at": "2026-12-15T02:39:53+02:00",
- "updated_at": "2026-12-15T06:40:11+02:00",
+ "generated_at": "2026-12-15T07:38:05+02:00",
+ "updated_at": "2026-12-15T07:38:05+02:00",
  "stamp_note_ar": "الطابع ده وقت كتابة الملف نفسه، والرقمين من نفس الساعة.",
  "for_session": "2026-12-15",
  "session": "2026-12-14",
@@ -19,7 +19,7 @@
    "target_pct": 21.5,
    "risk_pct": 7.17,
    "rr": 3.0,
-   "levels_source_ar": "سجل السهم",
+   "levels_source_ar": "سجل السهم (symbol-record)",
    "sources_ar": [
     "انفجارية: قوة 6.2"
    ],
@@ -28,10 +28,15 @@
    "tradability": "متداول",
    "avg_turnover_egp_20": 2852755,
    "frames_ar": null,
+   "gate_state": "passed",
+   "gate_verdict_ar": "عدّى بوابات الخطة",
+   "gate_source_ar": "strategy-picks.gate",
    "session": "2026-12-14",
    "for_session": "2026-12-15"
   }
  ],
+ "top5_limit_n": 5,
+ "top5_note_ar": "top5 حد أقصى ٥ صفوف، والنهاردة عدّى 1. الـ٢٢ الباقيين في avoid لأن عليهم سبب تجنّب واحد على الأقل — العدد الحقيقي في counts.top وcounts.avoid، ومفيش صف اتظبط عشان يكمل الخمسة.",
  "avoid": [
   {
    "symbol": "AMPI",
@@ -45,7 +50,7 @@
    "target_pct": 42.94,
    "risk_pct": 14.31,
    "rr": 3.0,
-   "levels_source_ar": "الخلاصة",
+   "levels_source_ar": "الخلاصة (strategy-picks)",
    "sources_ar": [
     "استراتيجية: هدف ٣ أضعاف المخاطرة وأفق ١٠ جلسات، هدف ٣ أضعاف المخاطرة وأفق ٢٠ جلسة، كاشف الانفجار على الاختراق، نموذج الرأس والكتفين المقلوب، النماذج المسمّاة على فريم ٤ ساعات، إغلاق فوق الباند العلوي، فلتر النماذج على القائمة المؤكدة",
     "نماذج: رأس وكتفين مقلوب (يومي، انتهت إشارته)، القاع الثلاثي (٤ ساعات، مؤكد)",
@@ -57,18 +62,17 @@
    "tradability": "سيولة ضعيفة",
    "avg_turnover_egp_20": 257979,
    "frames_ar": "يومي + ٤ ساعات",
+   "gate_state": "avoided",
+   "gate_verdict_ar": "متجاوَز — مش ترشيح",
+   "gate_source_ar": "strategy-picks.gate",
    "reasons_ar": [
     "سيولة ضعيفة — متوسط التداول 257979 جنيه تحت أرضية الترشيح 1000000 جنيه. (risk-gates.json)",
     "الوقف بعيد 14.3٪ من الدخول — فوق حد 10.0٪.",
     "هدف 41.8٪ على سهم سيولته سيولة ضعيفة — فوق حد 15.0٪ لسهم مش متداول."
    ],
-   "rank_group_ar": "مرتبة بالدرجة",
-   "sources_ids": [
-    "spec_break_240"
-   ],
-   "levels_source_feed": "strategy-picks",
    "session": "2026-12-14",
-   "for_session": "2026-12-15"
+   "for_session": "2026-12-15",
+   "rank_group_ar": "مرتبة بالدرجة"
   },
   {
    "symbol": "SAUD",
@@ -82,7 +86,7 @@
    "target_pct": 8.68,
    "risk_pct": 2.89,
    "rr": 3.0,
-   "levels_source_ar": "سجل السهم",
+   "levels_source_ar": "سجل السهم (symbol-record)",
    "sources_ar": [
     "استراتيجية: النماذج المسمّاة على فريم ٤ ساعات",
     "نماذج: القاع الثلاثي (٤ ساعات، مؤكد)"
@@ -92,12 +96,15 @@
    "tradability": "متداول",
    "avg_turnover_egp_20": 58838565,
    "frames_ar": "٤ ساعات",
+   "gate_state": "avoided",
+   "gate_verdict_ar": "متجاوَز — مش ترشيح",
+   "gate_source_ar": "strategy-picks.gate",
    "reasons_ar": [
     "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر»."
    ],
-   "rank_group_ar": "مرتبة بالدرجة",
    "session": "2026-12-14",
-   "for_session": "2026-12-15"
+   "for_session": "2026-12-15",
+   "rank_group_ar": "مرتبة بالدرجة"
   },
   {
    "symbol": "SNFC",
@@ -111,7 +118,7 @@
    "target_pct": 1.1,
    "risk_pct": 0.37,
    "rr": 3.0,
-   "levels_source_ar": "الخلاصة",
+   "levels_source_ar": "الخلاصة (strategy-picks)",
    "sources_ar": [
     "استراتيجية: نموذج الرأس والكتفين المقلوب، النماذج المسمّاة على فريم ٤ ساعات",
     "نماذج: رأس وكتفين مقلوب (يومي، للمراقبة)، القاع الثلاثي (٤ ساعات، مؤكد)"
@@ -121,14 +128,16 @@
    "tradability": "مرفوض: الوقف جوه السبريد",
    "avg_turnover_egp_20": 8550997,
    "frames_ar": "يومي + أسبوعي",
+   "gate_state": "avoided",
+   "gate_verdict_ar": "متجاوَز — مش ترشيح",
+   "gate_source_ar": "strategy-picks.gate",
    "reasons_ar": [
     "مرفوض: الوقف جوه السبريد — المخاطرة 0.366٪ من الدخول، أقل من أرضية 1.5٪. (risk-gates.json)",
     "هدف 16.0٪ على سهم سيولته مرفوض: الوقف جوه السبريد — فوق حد 15.0٪ لسهم مش متداول."
    ],
-   "rank_group_ar": "مرتبة بالدرجة",
-   "levels_source_feed": "strategy-picks",
    "session": "2026-12-14",
-   "for_session": "2026-12-15"
+   "for_session": "2026-12-15",
+   "rank_group_ar": "مرتبة بالدرجة"
   },
   {
    "symbol": "CPCI",
@@ -142,7 +151,7 @@
    "target_pct": 10.67,
    "risk_pct": 3.56,
    "rr": 3.0,
-   "levels_source_ar": "سجل السهم",
+   "levels_source_ar": "سجل السهم (symbol-record)",
    "sources_ar": [
     "استراتيجية: Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠)"
    ],
@@ -151,12 +160,15 @@
    "tradability": "متداول",
    "avg_turnover_egp_20": 2474127,
    "frames_ar": "يومي + ٤ ساعات",
+   "gate_state": "avoided",
+   "gate_verdict_ar": "متجاوَز — مش ترشيح",
+   "gate_source_ar": "strategy-picks.gate",
    "reasons_ar": [
     "أقوى قاعدة وراه حكمها «ضعيفة»."
    ],
-   "rank_group_ar": "مرتبة بالدرجة",
    "session": "2026-12-14",
-   "for_session": "2026-12-15"
+   "for_session": "2026-12-15",
+   "rank_group_ar": "مرتبة بالدرجة"
   },
   {
    "symbol": "ELWA",
@@ -170,7 +182,7 @@
    "target_pct": 4.97,
    "risk_pct": 1.66,
    "rr": 3.0,
-   "levels_source_ar": "سجل السهم",
+   "levels_source_ar": "سجل السهم (symbol-record)",
    "sources_ar": [
     "استراتيجية: Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠)"
    ],
@@ -179,13 +191,16 @@
    "tradability": "سيولة ضعيفة",
    "avg_turnover_egp_20": 898060,
    "frames_ar": "يومي + أسبوعي",
+   "gate_state": "avoided",
+   "gate_verdict_ar": "متجاوَز — مش ترشيح",
+   "gate_source_ar": "strategy-picks.gate",
    "reasons_ar": [
     "سيولة ضعيفة — متوسط التداول 898060 جنيه تحت أرضية الترشيح 1000000 جنيه. (risk-gates.json)",
     "أقوى قاعدة وراه حكمها «ضعيفة»."
    ],
-   "rank_group_ar": "مرتبة بالدرجة",
    "session": "2026-12-14",
-   "for_session": "2026-12-15"
+   "for_session": "2026-12-15",
+   "rank_group_ar": "مرتبة بالدرجة"
   },
   {
    "symbol": "ADCI",
@@ -199,7 +214,7 @@
    "target_pct": 9.62,
    "risk_pct": 3.21,
    "rr": 3.0,
-   "levels_source_ar": "الخلاصة",
+   "levels_source_ar": "الخلاصة (strategy-picks)",
    "sources_ar": [
     "استراتيجية: Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠)"
    ],
@@ -208,13 +223,15 @@
    "tradability": "متداول",
    "avg_turnover_egp_20": 1217015,
    "frames_ar": "يومي",
+   "gate_state": "avoided",
+   "gate_verdict_ar": "متجاوَز — مش ترشيح",
+   "gate_source_ar": "strategy-picks.gate",
    "reasons_ar": [
     "أقوى قاعدة وراه حكمها «ضعيفة»."
    ],
-   "rank_group_ar": "مرتبة بالدرجة",
-   "levels_source_feed": "strategy-picks",
    "session": "2026-12-14",
-   "for_session": "2026-12-15"
+   "for_session": "2026-12-15",
+   "rank_group_ar": "مرتبة بالدرجة"
   },
   {
    "symbol": "CLHO",
@@ -228,7 +245,7 @@
    "target_pct": 6.27,
    "risk_pct": 2.09,
    "rr": 3.0,
-   "levels_source_ar": "سجل السهم",
+   "levels_source_ar": "سجل السهم (symbol-record)",
    "sources_ar": [
     "استراتيجية: Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠)"
    ],
@@ -237,12 +254,15 @@
    "tradability": "متداول",
    "avg_turnover_egp_20": 21265243,
    "frames_ar": "يومي + ٤ ساعات",
+   "gate_state": "avoided",
+   "gate_verdict_ar": "متجاوَز — مش ترشيح",
+   "gate_source_ar": "strategy-picks.gate",
    "reasons_ar": [
     "أقوى قاعدة وراه حكمها «ضعيفة»."
    ],
-   "rank_group_ar": "مرتبة بالدرجة",
    "session": "2026-12-14",
-   "for_session": "2026-12-15"
+   "for_session": "2026-12-15",
+   "rank_group_ar": "مرتبة بالدرجة"
   },
   {
    "symbol": "EXPA",
@@ -256,7 +276,7 @@
    "target_pct": 5.07,
    "risk_pct": 1.69,
    "rr": 3.0,
-   "levels_source_ar": "سجل السهم",
+   "levels_source_ar": "سجل السهم (symbol-record)",
    "sources_ar": [
     "استراتيجية: Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠)"
    ],
@@ -265,12 +285,15 @@
    "tradability": "متداول",
    "avg_turnover_egp_20": 14207898,
    "frames_ar": "يومي + ٤ ساعات",
+   "gate_state": "avoided",
+   "gate_verdict_ar": "متجاوَز — مش ترشيح",
+   "gate_source_ar": "strategy-picks.gate",
    "reasons_ar": [
     "أقوى قاعدة وراه حكمها «ضعيفة»."
    ],
-   "rank_group_ar": "مرتبة بالدرجة",
    "session": "2026-12-14",
-   "for_session": "2026-12-15"
+   "for_session": "2026-12-15",
+   "rank_group_ar": "مرتبة بالدرجة"
   },
   {
    "symbol": "FAIT",
@@ -284,7 +307,7 @@
    "target_pct": 21.19,
    "risk_pct": 7.06,
    "rr": 3.0,
-   "levels_source_ar": "سجل السهم",
+   "levels_source_ar": "سجل السهم (symbol-record)",
    "sources_ar": [
     "استراتيجية: مستويات فيبوناتشي"
    ],
@@ -293,12 +316,15 @@
    "tradability": "متداول",
    "avg_turnover_egp_20": 3289186,
    "frames_ar": "يومي + ٤ ساعات",
+   "gate_state": "avoided",
+   "gate_verdict_ar": "متجاوَز — مش ترشيح",
+   "gate_source_ar": "strategy-picks.gate",
    "reasons_ar": [
     "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر»."
    ],
-   "rank_group_ar": "مرتبة بالدرجة",
    "session": "2026-12-14",
-   "for_session": "2026-12-15"
+   "for_session": "2026-12-15",
+   "rank_group_ar": "مرتبة بالدرجة"
   },
   {
    "symbol": "ACGC",
@@ -312,7 +338,7 @@
    "target_pct": 17.92,
    "risk_pct": 5.97,
    "rr": 3.0,
-   "levels_source_ar": "سجل السهم",
+   "levels_source_ar": "سجل السهم (symbol-record)",
    "sources_ar": [
     "استراتيجية: مستويات فيبوناتشي"
    ],
@@ -321,12 +347,15 @@
    "tradability": "متداول",
    "avg_turnover_egp_20": 8552980,
    "frames_ar": "يومي + ٤ ساعات + أسبوعي",
+   "gate_state": "avoided",
+   "gate_verdict_ar": "متجاوَز — مش ترشيح",
+   "gate_source_ar": "strategy-picks.gate",
    "reasons_ar": [
     "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر»."
    ],
-   "rank_group_ar": "مرتبة بالدرجة",
    "session": "2026-12-14",
-   "for_session": "2026-12-15"
+   "for_session": "2026-12-15",
+   "rank_group_ar": "مرتبة بالدرجة"
   },
   {
    "symbol": "CCRS",
@@ -340,7 +369,7 @@
    "target_pct": 36.52,
    "risk_pct": 12.17,
    "rr": 3.0,
-   "levels_source_ar": "سجل السهم",
+   "levels_source_ar": "سجل السهم (symbol-record)",
    "sources_ar": [
     "استراتيجية: مستويات فيبوناتشي"
    ],
@@ -349,13 +378,16 @@
    "tradability": "متداول",
    "avg_turnover_egp_20": 22690177,
    "frames_ar": "يومي + ٤ ساعات + أسبوعي",
+   "gate_state": "avoided",
+   "gate_verdict_ar": "متجاوَز — مش ترشيح",
+   "gate_source_ar": "strategy-picks.gate",
    "reasons_ar": [
     "الوقف بعيد 12.2٪ من الدخول — فوق حد 10.0٪.",
     "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر»."
    ],
-   "rank_group_ar": "مرتبة بالدرجة",
    "session": "2026-12-14",
-   "for_session": "2026-12-15"
+   "for_session": "2026-12-15",
+   "rank_group_ar": "مرتبة بالدرجة"
   },
   {
    "symbol": "ICFC",
@@ -369,7 +401,7 @@
    "target_pct": 12.02,
    "risk_pct": 4.01,
    "rr": 3.0,
-   "levels_source_ar": "سجل السهم",
+   "levels_source_ar": "سجل السهم (symbol-record)",
    "sources_ar": [
     "استراتيجية: مستويات فيبوناتشي"
    ],
@@ -378,13 +410,16 @@
    "tradability": "متداول",
    "avg_turnover_egp_20": 29043083,
    "frames_ar": "يومي + ٤ ساعات",
+   "gate_state": "avoided",
+   "gate_verdict_ar": "متجاوَز — مش ترشيح",
+   "gate_source_ar": "strategy-picks.gate",
    "reasons_ar": [
     "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر».",
     "مصدر واحد ودرجة 4.3 فقط."
    ],
-   "rank_group_ar": "مرتبة بالدرجة",
    "session": "2026-12-14",
-   "for_session": "2026-12-15"
+   "for_session": "2026-12-15",
+   "rank_group_ar": "مرتبة بالدرجة"
   },
   {
    "symbol": "CSAG",
@@ -398,7 +433,7 @@
    "target_pct": 11.16,
    "risk_pct": 3.72,
    "rr": 3.0,
-   "levels_source_ar": "سجل السهم",
+   "levels_source_ar": "سجل السهم (symbol-record)",
    "sources_ar": [
     "استراتيجية: مستويات فيبوناتشي"
    ],
@@ -407,13 +442,16 @@
    "tradability": "متداول",
    "avg_turnover_egp_20": 10086156,
    "frames_ar": "يومي + ٤ ساعات + أسبوعي",
+   "gate_state": "avoided",
+   "gate_verdict_ar": "متجاوَز — مش ترشيح",
+   "gate_source_ar": "strategy-picks.gate",
    "reasons_ar": [
     "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر».",
     "مصدر واحد ودرجة 4.0 فقط."
    ],
-   "rank_group_ar": "مرتبة بالدرجة",
    "session": "2026-12-14",
-   "for_session": "2026-12-15"
+   "for_session": "2026-12-15",
+   "rank_group_ar": "مرتبة بالدرجة"
   },
   {
    "symbol": "ETEL",
@@ -427,7 +465,7 @@
    "target_pct": 14.0,
    "risk_pct": 4.67,
    "rr": 3.0,
-   "levels_source_ar": "سجل السهم",
+   "levels_source_ar": "سجل السهم (symbol-record)",
    "sources_ar": [
     "استراتيجية: قوة + تصحيح ضحل"
    ],
@@ -436,13 +474,16 @@
    "tradability": "متداول",
    "avg_turnover_egp_20": 481540261,
    "frames_ar": "يومي",
+   "gate_state": "avoided",
+   "gate_verdict_ar": "متجاوَز — مش ترشيح",
+   "gate_source_ar": "strategy-picks.gate",
    "reasons_ar": [
     "أقوى قاعدة وراه حكمها «اتقاست وطلعت صفر».",
     "مصدر واحد ودرجة 3.5 فقط."
    ],
-   "rank_group_ar": "مرتبة بالدرجة",
    "session": "2026-12-14",
-   "for_session": "2026-12-15"
+   "for_session": "2026-12-15",
+   "rank_group_ar": "مرتبة بالدرجة"
   },
   {
    "symbol": "MAAL",
@@ -456,7 +497,7 @@
    "target_pct": 11.22,
    "risk_pct": 3.74,
    "rr": 3.0,
-   "levels_source_ar": "سجل السهم",
+   "levels_source_ar": "سجل السهم (symbol-record)",
    "sources_ar": [
     "مضاربة: فجوة صاعدة على ٤ ساعات على فريم ٤ ساعات"
    ],
@@ -465,46 +506,15 @@
    "tradability": "متداول",
    "avg_turnover_egp_20": 60068262,
    "frames_ar": null,
+   "gate_state": "avoided",
+   "gate_verdict_ar": "متجاوَز — مش ترشيح",
+   "gate_source_ar": "strategy-picks.gate",
    "reasons_ar": [
     "مصدر واحد ودرجة مش محسوبة."
    ],
-   "rank_group_ar": "مرتبة بالدرجة",
-   "sources_ids": [
-    "spec_gap_240"
-   ],
    "session": "2026-12-14",
-   "for_session": "2026-12-15"
-  },
-  {
-   "symbol": "ORAS",
-   "name_ar": "اوراسكوم كونستراكشون ليميتد",
-   "name_source_ar": "عربي من quotes.json (اسم السهم المعلن)",
-   "rank_score": 0.0,
-   "score_10": null,
-   "entry": 715.49,
-   "stop": 701.4196,
-   "target": 757.7011,
-   "target_pct": 5.9,
-   "risk_pct": 1.97,
-   "rr": 3.0,
-   "levels_source_ar": "سجل السهم",
-   "sources_ar": [
-    "مضاربة: فجوة صاعدة على ٤ ساعات على فريم ٤ ساعات"
-   ],
-   "sources_n": 1,
-   "strongest_verdict_ar": null,
-   "tradability": "متداول",
-   "avg_turnover_egp_20": 503041825,
-   "frames_ar": null,
-   "reasons_ar": [
-    "مصدر واحد ودرجة مش محسوبة."
-   ],
-   "rank_group_ar": "مرتبة بالدرجة",
-   "sources_ids": [
-    "spec_gap_240"
-   ],
-   "session": "2026-12-14",
-   "for_session": "2026-12-15"
+   "for_session": "2026-12-15",
+   "rank_group_ar": "مرتبة بالدرجة"
   },
   {
    "symbol": "COMI",
@@ -530,14 +540,12 @@
    "reasons_ar": [
     "مصادر فريم الساعة اللي رشّحته في البناء الأول رجعت صفر في البناء الأخير (المضاربة الحالية كلها ٤ ساعات، وترشيحات فريم الساعة صفر)، فمفيش مستويات محدّثة أكتبها."
    ],
-   "levels_source_ar": "سجل السهم — مستوى موحّد (مطرقة)",
+   "levels_source_ar": "سجل السهم — مستوى موحّد (مطرقة (library-picks))",
    "levels_scope_ar": "مستوى السهم المعروض",
-   "canonical_levels_ar": "المستوى المعروض للسهم من مطرقة: دخول 124.98 / وقف 122.3775 / هدف 132.7874.",
-   "rank_group_ar": "بلا ترتيب — السهم ده مش داخل الترتيب النهاردة",
-   "levels_source_feed": "library-picks",
-   "canonical_levels_feed": "library-picks",
+   "canonical_levels_ar": "المستوى المعروض للسهم من مطرقة (library-picks): دخول 124.98 / وقف 122.3775 / هدف 132.7874.",
    "session": "2026-12-14",
-   "for_session": "2026-12-15"
+   "for_session": "2026-12-15",
+   "rank_group_ar": "بلا ترتيب — السهم ده مش داخل الترتيب النهاردة"
   },
   {
    "symbol": "EBSC",
@@ -564,9 +572,9 @@
    "reasons_ar": [
     "مصادر فريم الساعة اللي رشّحته في البناء الأول رجعت صفر في البناء الأخير (المضاربة الحالية كلها ٤ ساعات، وترشيحات فريم الساعة صفر)، فمفيش مستويات محدّثة أكتبها."
    ],
-   "rank_group_ar": "بلا ترتيب — السهم ده مش داخل الترتيب النهاردة",
    "session": "2026-12-14",
-   "for_session": "2026-12-15"
+   "for_session": "2026-12-15",
+   "rank_group_ar": "بلا ترتيب — السهم ده مش داخل الترتيب النهاردة"
   },
   {
    "symbol": "GIHD",
@@ -593,14 +601,12 @@
    "reasons_ar": [
     "مصادر فريم الساعة اللي رشّحته في البناء الأول رجعت صفر في البناء الأخير (المضاربة الحالية كلها ٤ ساعات، وترشيحات فريم الساعة صفر)، فمفيش مستويات محدّثة أكتبها."
    ],
-   "levels_source_ar": "سجل السهم — مستوى موحّد (قمة أعلى وقاع أعلى (داو))",
+   "levels_source_ar": "سجل السهم — مستوى موحّد (قمة أعلى وقاع أعلى (داو) (library-picks))",
    "levels_scope_ar": "مستوى السهم المعروض",
-   "canonical_levels_ar": "المستوى المعروض للسهم من قمة أعلى وقاع أعلى (داو): دخول 50.05 / وقف 46.0778 / هدف 61.9665.",
-   "rank_group_ar": "بلا ترتيب — السهم ده مش داخل الترتيب النهاردة",
-   "levels_source_feed": "library-picks",
-   "canonical_levels_feed": "library-picks",
+   "canonical_levels_ar": "المستوى المعروض للسهم من قمة أعلى وقاع أعلى (داو) (library-picks): دخول 50.05 / وقف 46.0778 / هدف 61.9665.",
    "session": "2026-12-14",
-   "for_session": "2026-12-15"
+   "for_session": "2026-12-15",
+   "rank_group_ar": "بلا ترتيب — السهم ده مش داخل الترتيب النهاردة"
   },
   {
    "symbol": "MMAT",
@@ -626,9 +632,37 @@
    "reasons_ar": [
     "مصادر فريم الساعة اللي رشّحته في البناء الأول رجعت صفر في البناء الأخير (المضاربة الحالية كلها ٤ ساعات، وترشيحات فريم الساعة صفر)، فمفيش مستويات محدّثة أكتبها."
    ],
-   "rank_group_ar": "بلا ترتيب — السهم ده مش داخل الترتيب النهاردة",
    "session": "2026-12-14",
-   "for_session": "2026-12-15"
+   "for_session": "2026-12-15",
+   "rank_group_ar": "بلا ترتيب — السهم ده مش داخل الترتيب النهاردة"
+  },
+  {
+   "symbol": "ORAS",
+   "name_ar": "اوراسكوم كونستراكشون ليميتد",
+   "name_source_ar": "عربي من quotes.json",
+   "rank_score": null,
+   "score_10": null,
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "target_pct": null,
+   "risk_pct": null,
+   "rr": null,
+   "sources_ar": [
+    "مضاربة: spec_gap_240 (٤ ساعات)"
+   ],
+   "sources_n": null,
+   "strongest_verdict_ar": null,
+   "tradability": "متداول بلا مستويات",
+   "avg_turnover_egp_20": 503041825,
+   "frames_ar": null,
+   "carried_ar": "كان في مرشحي نفس الجلسة في بناء سابق واتسقط في إعادة البناء — الصف للعرض، ومفيش مستويات محدّثة عليه.",
+   "reasons_ar": [
+    "مصادر فريم الساعة اللي رشّحته في البناء الأول رجعت صفر في البناء الأخير (المضاربة الحالية كلها ٤ ساعات، وترشيحات فريم الساعة صفر)، فمفيش مستويات محدّثة أكتبها."
+   ],
+   "session": "2026-12-14",
+   "for_session": "2026-12-15",
+   "rank_group_ar": "بلا ترتيب — السهم ده مش داخل الترتيب النهاردة"
   },
   {
    "symbol": "RREI",
@@ -655,14 +689,12 @@
    "reasons_ar": [
     "مصادر فريم الساعة اللي رشّحته في البناء الأول رجعت صفر في البناء الأخير (المضاربة الحالية كلها ٤ ساعات، وترشيحات فريم الساعة صفر)، فمفيش مستويات محدّثة أكتبها."
    ],
-   "levels_source_ar": "سجل السهم — مستوى موحّد (CCI بيعدي ١٠٠)",
+   "levels_source_ar": "سجل السهم — مستوى موحّد (CCI بيعدي ١٠٠ (library-picks))",
    "levels_scope_ar": "مستوى السهم المعروض",
-   "canonical_levels_ar": "المستوى المعروض للسهم من CCI بيعدي ١٠٠: دخول 2.73 / وقف 2.5032 / هدف 3.4105.",
-   "rank_group_ar": "بلا ترتيب — السهم ده مش داخل الترتيب النهاردة",
-   "levels_source_feed": "library-picks",
-   "canonical_levels_feed": "library-picks",
+   "canonical_levels_ar": "المستوى المعروض للسهم من CCI بيعدي ١٠٠ (library-picks): دخول 2.73 / وقف 2.5032 / هدف 3.4105.",
    "session": "2026-12-14",
-   "for_session": "2026-12-15"
+   "for_session": "2026-12-15",
+   "rank_group_ar": "بلا ترتيب — السهم ده مش داخل الترتيب النهاردة"
   },
   {
    "symbol": "VERT",
@@ -688,18 +720,18 @@
    "reasons_ar": [
     "مصادر فريم الساعة اللي رشّحته في البناء الأول رجعت صفر في البناء الأخير (المضاربة الحالية كلها ٤ ساعات، وترشيحات فريم الساعة صفر)، فمفيش مستويات محدّثة أكتبها."
    ],
-   "rank_group_ar": "بلا ترتيب — السهم ده مش داخل الترتيب النهاردة",
    "session": "2026-12-14",
-   "for_session": "2026-12-15"
+   "for_session": "2026-12-15",
+   "rank_group_ar": "بلا ترتيب — السهم ده مش داخل الترتيب النهاردة"
   }
  ],
  "counts": {
-  "candidates": 20,
-  "candidates_no_levels": 3,
+  "candidates": 19,
+  "candidates_no_levels": 4,
   "rows_total": 23,
   "top": 1,
   "avoid": 22,
-  "carried_n": 6,
+  "carried_n": 7,
   "counts_note_ar": "candidates = الصفوف اللي ليها دخول ووقف وهدف (اللي ينفع يتصرف عليها). الصفوف اللي بلا مستويات بتتعدّ في candidates_no_levels وبتفضل معروضة في avoid بسببها، عشان الرقم اللي تقرأه يبقى اللي تقدر تتصرف عليه."
  },
  "method_ar": "الخطة مش قائمة جديدة: بتقرا نفس أرقام الخلاصة (mix) والمستويات المنشورة، وبتستبعد أي سهم عليه سبب تجنّب واحد على الأقل. الترتيب في top5 وفي avoid بـrank_score تنازليًا، والصفوف اللي ملهاش rank_score بتتجمّع في آخر avoid بمجموعتها المسمّاة، ومش بتتداخل مع المرتّبة. والأسباب كلها من قياس: سيولة، بُعد الوقف، حكم أقوى قاعدة، عدد المصادر والدرجة.",
@@ -715,7 +747,5 @@
   "أقوى قاعدة وراه حكمها غير «شغالة»",
   "مصدر واحد ودرجة أقل من ٥"
  ],
- "note_ar": "كل الأرقام من الفيدات المنشورة، مفيش حساب على التطبيق ومفيش تقدير في الملف.",
- "top5_limit_n": 5,
- "top5_note_ar": "top5 حد أقصى ٥ صفوف، والنهاردة عدّى 1. الـ22 الباقيين في avoid لأن عليهم سبب تجنّب واحد على الأقل — العدد الحقيقي في counts.top وcounts.avoid، ومفيش صف اتظبط عشان يكمل الخمسة."
+ "note_ar": "كل الأرقام من الفيدات المنشورة، مفيش حساب على التطبيق ومفيش تقدير في الملف."
 }

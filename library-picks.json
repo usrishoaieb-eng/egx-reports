@@ -1,17 +1,24 @@
 {
  "v": 1,
  "kind": "library-picks",
- "updated_at": "2026-12-15T07:47:57+02:00",
- "session": "2026-12-14",
+ "frame_verdicts_ar": {
+  "D": "شغالة",
+  "240": "مفيش ميزة",
+  "60": "خاسر",
+  "W": "مش مثبتة"
+ },
+ "updated_at": "2026-12-15T14:30:00+02:00",
+ "session": "2026-12-15",
  "universe_note": "قواعد المكتبة المقاسة (179 قاعدة غير النماذج) على كون الجلسة نفسه. المستويات: دخول عند الإغلاق، وقف أدنى قاع ٥ جلسات ناقص ٠.٣×ATR، وهدف ٣×المخاطرة.",
  "in_sample_note": "كل الأرقام داخل العينة (١٨ شهرًا) وليست خارجها.",
  "gates": {
   "min_risk_pct": 1.5,
-  "min_avg_turnover_egp_20": 1000000,
-  "rule_ar": "الترشيح محكوم بأرضيتين منشورتين في risk-gates.json: مخاطرة ≥ 1.5٪ من سعر الدخول، ومتوسط قيمة تداول ٢٠ جلسة ≥ 1,000,000 جنيه. أي سهم تحت أي أرضية بيظهر في rules بحكمه ومش بيدخل picks خالص."
+  "min_avg_turnover_egp_20": 1000000.0,
+  "rule_ar": "الترشيح محكوم بأرضيتين مكتوبتين: مخاطرة ≥ ١.٥٪ من سعر الدخول، ومتوسط قيمة تداول ٢٠ جلسة ≥ ١ مليون جنيه (سهم «متداول»). السهم اللي تحت أي أرضية بيظهر في rules بحكمه ومش بيدخل picks خالص. أرضية المخاطرة دي أرضيتنا هنا؛ pattern-alerts.json المنشور مفيهوش بوابة مخاطرة مكتوبة، فمفيش إحالة عليها."
  },
+ "currency_note_ar": "الكون جنيه مصري فقط. من 298 سهمًا في الماسح: 282 بالجنيه دخلوا الحساب، وبعد فلاتر البيانات بقي 249. استُبعد 16 سهمًا بعملة غير الجنيه (CFGH USD، EGBE USD، EGSA USD، ELAB USD، ENPI USD، FAITA USD، GPPL USD، GTEX USD، MOIL USD، NAHO USD، NDRL USD، PMSC USD، SAIB USD، SPHT USD، TRTO USD، VLMR USD)، و0 سهمًا عملته غير معروفة (يُستبعد ولا يُخمَّن). العملة مقروءة من عمود currency في الماسح، لا مفترضة.",
  "count": 179,
- "with_picks": 10,
+ "with_picks": 20,
  "rules": [
   {
    "id": "ad_line_up",
@@ -50,14 +57,102 @@
    "reason_ar": "توقع موجب 0.110٪ لكن دون شرط الشغل (معامل ربح 1.03، رفع 0.94).",
    "frame": "يومي",
    "frame_verdict_ar": "ضعيفة",
-   "qualified_n": 0,
+   "qualified_n": 4,
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
-   "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "empty_note_ar": null,
    "gated_out": [],
    "gated_out_n": 0,
-   "picks": []
+   "picks": [
+    {
+     "symbol": "RUBX",
+     "close": 13.03,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 26528049,
+     "avg_volume_20": 2069484,
+     "tradability": "متداول",
+     "volume_ratio": 2.31,
+     "entry": 13.03,
+     "stop": 11.7827,
+     "target": 16.772,
+     "rr": 3.0,
+     "risk_pct": 9.57,
+     "canonical_levels": {
+      "entry": 13.03,
+      "stop": 11.4477,
+      "target": 17.7769,
+      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+    },
+    {
+     "symbol": "SUGR",
+     "close": 52.07,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 20227632,
+     "avg_volume_20": 377989,
+     "tradability": "متداول",
+     "volume_ratio": 0.59,
+     "entry": 52.07,
+     "stop": 49.8593,
+     "target": 58.702,
+     "rr": 3.0,
+     "risk_pct": 4.25,
+     "canonical_levels": {
+      "entry": 49.3293,
+      "stop": 49.12,
+      "target": 49.9572,
+      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+    },
+    {
+     "symbol": "NCCW",
+     "close": 5.29,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 16565295,
+     "avg_volume_20": 3038173,
+     "tradability": "متداول",
+     "volume_ratio": 0.57,
+     "entry": 5.29,
+     "stop": 5.0306,
+     "target": 6.0683,
+     "rr": 3.0,
+     "risk_pct": 4.9,
+     "canonical_levels": {
+      "entry": 5.29,
+      "stop": 5.0306,
+      "target": 6.0683,
+      "rule_ar": "ADX بيعدي ٢٥ مع اتجاه صاعد (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "ALUM",
+     "close": 18.5,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 2884129,
+     "avg_volume_20": 145957,
+     "tradability": "متداول",
+     "volume_ratio": 0.55,
+     "entry": 18.5,
+     "stop": 17.731,
+     "target": 20.8069,
+     "rr": 3.0,
+     "risk_pct": 4.16,
+     "canonical_levels": {
+      "entry": 17.84,
+      "stop": 14.81,
+      "target": 26.93,
+      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+    }
+   ]
   },
   {
    "id": "adx_new_high",
@@ -487,14 +582,133 @@
    "reason_ar": "توقع موجب 0.405٪ لكن دون شرط الشغل (معامل ربح 1.12، رفع 1.08).",
    "frame": "يومي",
    "frame_verdict_ar": "ضعيفة",
-   "qualified_n": 0,
+   "qualified_n": 7,
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
-   "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
-   "gated_out": [],
-   "gated_out_n": 0,
-   "picks": []
+   "empty_note_ar": null,
+   "gated_out": [
+    {
+     "symbol": "PHTV",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 930,468 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
+    },
+    {
+     "symbol": "IBCT",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 384,114 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
+    }
+   ],
+   "gated_out_n": 2,
+   "picks": [
+    {
+     "symbol": "RUBX",
+     "close": 13.03,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 26528049,
+     "avg_volume_20": 2069484,
+     "tradability": "متداول",
+     "volume_ratio": 2.31,
+     "entry": 13.03,
+     "stop": 11.7827,
+     "target": 16.772,
+     "rr": 3.0,
+     "risk_pct": 9.57,
+     "canonical_levels": {
+      "entry": 13.03,
+      "stop": 11.4477,
+      "target": 17.7769,
+      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+    },
+    {
+     "symbol": "CRST",
+     "close": 1.012,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 496048074,
+     "avg_volume_20": 365844321,
+     "tradability": "متداول",
+     "volume_ratio": 1.35,
+     "entry": 1.012,
+     "stop": 0.7113,
+     "target": 1.9141,
+     "rr": 3.0,
+     "risk_pct": 29.71,
+     "canonical_levels": {
+      "entry": 1.012,
+      "stop": 0.7113,
+      "target": 1.9141,
+      "rule_ar": "ابتلاع صاعد (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "SIPC",
+     "close": 4.36,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 13503561,
+     "avg_volume_20": 2877972,
+     "tradability": "متداول",
+     "volume_ratio": 1.15,
+     "entry": 4.36,
+     "stop": 3.9303,
+     "target": 5.649,
+     "rr": 3.0,
+     "risk_pct": 9.85,
+     "canonical_levels": {
+      "entry": 4.36,
+      "stop": 3.9303,
+      "target": 5.649,
+      "rule_ar": "ابتلاع صاعد (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "CNFN",
+     "close": 3.75,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 3341531,
+     "avg_volume_20": 859360,
+     "tradability": "متداول",
+     "volume_ratio": 0.82,
+     "entry": 3.75,
+     "stop": 3.5755,
+     "target": 4.2735,
+     "rr": 3.0,
+     "risk_pct": 4.65,
+     "canonical_levels": {
+      "entry": 3.75,
+      "stop": 3.5755,
+      "target": 4.2735,
+      "rule_ar": "ابتلاع صاعد (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "EAST",
+     "close": 34.0,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 353009804,
+     "avg_volume_20": 10445101,
+     "tradability": "متداول",
+     "volume_ratio": 0.08,
+     "entry": 34.0,
+     "stop": 32.6995,
+     "target": 37.9015,
+     "rr": 3.0,
+     "risk_pct": 3.83,
+     "canonical_levels": {
+      "entry": 33.9471,
+      "stop": 32.835,
+      "target": 37.2834,
+      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+    }
+   ]
   },
   {
    "id": "camarilla_h3_break",
@@ -533,42 +747,35 @@
    "reason_ar": "توقع موجب 0.818٪ لكن دون شرط الشغل (معامل ربح 1.26، رفع 1.26).",
    "frame": "يومي",
    "frame_verdict_ar": "ضعيفة",
-   "qualified_n": 2,
+   "qualified_n": 1,
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": null,
-   "gated_out": [
-    {
-     "symbol": "MMAT",
-     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 597,915 جنيه — أقل من ١ مليون."
-    }
-   ],
-   "gated_out_n": 1,
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": [
     {
-     "symbol": "RREI",
-     "close": 2.73,
+     "symbol": "AIFI",
+     "close": 2.84,
      "currency": "EGP",
-     "avg_turnover_egp_20": 8078234,
-     "avg_volume_20": 3006535,
+     "avg_turnover_egp_20": 32460475,
+     "avg_volume_20": 12498100,
      "tradability": "متداول",
-     "volume_ratio": 4.28,
-     "entry": 2.73,
-     "stop": 2.6566,
-     "target": 2.9502,
+     "volume_ratio": 0.58,
+     "entry": 2.84,
+     "stop": 2.5163,
+     "target": 3.8112,
      "rr": 3.0,
-     "risk_pct": 2.69,
+     "risk_pct": 11.4,
      "canonical_levels": {
-      "entry": 2.73,
-      "stop": 2.6566,
-      "target": 2.9502,
-      "rule_ar": "CCI بيعدي ١٠٠ (library-picks)"
+      "entry": 2.84,
+      "stop": 2.6367,
+      "target": 3.4499,
+      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 2.67 ناقص 0.5٪ = 2.6566.",
-     "tradability_reason_ar": "متوسط التداول 8078234 جنيه فوق أرضية 1000000 جنيه."
+     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
     }
    ]
   },
@@ -793,19 +1000,70 @@
    "reason_ar": "توقع 1.035٪، معامل ربح 1.30، رفع 1.57.",
    "frame": "يومي",
    "frame_verdict_ar": "شغالة",
-   "qualified_n": 1,
+   "qualified_n": 4,
    "cap": 10,
    "recommendable": true,
    "label_ar": null,
-   "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "empty_note_ar": null,
    "gated_out": [
     {
      "symbol": "AMPI",
-     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 257,979 جنيه — أقل من ١ مليون."
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 298,126 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
+    },
+    {
+     "symbol": "MMAT",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 687,214 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
     }
    ],
-   "gated_out_n": 1,
-   "picks": []
+   "gated_out_n": 2,
+   "picks": [
+    {
+     "symbol": "ICID",
+     "close": 19.2,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 3126829,
+     "avg_volume_20": 174542,
+     "tradability": "متداول",
+     "volume_ratio": 2.39,
+     "entry": 19.2,
+     "stop": 17.0106,
+     "target": 25.7681,
+     "rr": 3.0,
+     "risk_pct": 11.4,
+     "canonical_levels": {
+      "entry": 19.2893,
+      "stop": 17.7408,
+      "target": 23.9348,
+      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+    },
+    {
+     "symbol": "AIFI",
+     "close": 2.84,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 32460475,
+     "avg_volume_20": 12498100,
+     "tradability": "متداول",
+     "volume_ratio": 0.58,
+     "entry": 2.84,
+     "stop": 2.5163,
+     "target": 3.8112,
+     "rr": 3.0,
+     "risk_pct": 11.4,
+     "canonical_levels": {
+      "entry": 2.84,
+      "stop": 2.6367,
+      "target": 3.4499,
+      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+    }
+   ]
   },
   {
    "id": "donchian55_break",
@@ -821,14 +1079,37 @@
    "reason_ar": "توقع 1.144٪، معامل ربح 1.31، رفع 1.75.",
    "frame": "يومي",
    "frame_verdict_ar": "شغالة",
-   "qualified_n": 0,
+   "qualified_n": 1,
    "cap": 10,
    "recommendable": true,
    "label_ar": null,
-   "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "empty_note_ar": null,
    "gated_out": [],
    "gated_out_n": 0,
-   "picks": []
+   "picks": [
+    {
+     "symbol": "AIFI",
+     "close": 2.84,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 32460475,
+     "avg_volume_20": 12498100,
+     "tradability": "متداول",
+     "volume_ratio": 0.58,
+     "entry": 2.84,
+     "stop": 2.5163,
+     "target": 3.8112,
+     "rr": 3.0,
+     "risk_pct": 11.4,
+     "canonical_levels": {
+      "entry": 2.84,
+      "stop": 2.6367,
+      "target": 3.4499,
+      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+    }
+   ]
   },
   {
    "id": "dow_hh_hl",
@@ -844,138 +1125,77 @@
    "reason_ar": "توقع موجب 0.328٪ لكن دون شرط الشغل (معامل ربح 1.10، رفع 1.06).",
    "frame": "يومي",
    "frame_verdict_ar": "ضعيفة",
-   "qualified_n": 13,
+   "qualified_n": 3,
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": null,
-   "gated_out": [
-    {
-     "symbol": "AMPI",
-     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 257,979 جنيه — أقل من ١ مليون."
-    }
-   ],
-   "gated_out_n": 1,
+   "gated_out": [],
+   "gated_out_n": 0,
    "picks": [
     {
-     "symbol": "EHDR",
-     "close": 1.95,
+     "symbol": "AMER",
+     "close": 3.67,
      "currency": "EGP",
-     "avg_turnover_egp_20": 5320074,
-     "avg_volume_20": 2573862,
+     "avg_turnover_egp_20": 88340630,
+     "avg_volume_20": 23143318,
      "tradability": "متداول",
-     "volume_ratio": 1.39,
-     "entry": 1.95,
-     "stop": 1.9204,
-     "target": 2.0388,
+     "volume_ratio": 0.82,
+     "entry": 3.67,
+     "stop": 3.3089,
+     "target": 4.7533,
      "rr": 3.0,
-     "risk_pct": 1.52,
+     "risk_pct": 9.84,
      "canonical_levels": {
-      "entry": 1.95,
-      "stop": 1.9204,
-      "target": 2.0388,
+      "entry": 3.67,
+      "stop": 3.3089,
+      "target": 4.7533,
       "rule_ar": "قمة أعلى وقاع أعلى (داو) (library-picks)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 1.93 ناقص 0.5٪ = 1.9204.",
-     "tradability_reason_ar": "متوسط التداول 5320074 جنيه فوق أرضية 1000000 جنيه."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
     },
     {
-     "symbol": "GIHD",
-     "close": 50.05,
+     "symbol": "AIFI",
+     "close": 2.84,
      "currency": "EGP",
-     "avg_turnover_egp_20": 15825934,
-     "avg_volume_20": 311835,
+     "avg_turnover_egp_20": 32460475,
+     "avg_volume_20": 12498100,
      "tradability": "متداول",
-     "volume_ratio": 1.23,
-     "entry": 50.05,
-     "stop": 48.357,
-     "target": 55.129,
+     "volume_ratio": 0.58,
+     "entry": 2.84,
+     "stop": 2.5163,
+     "target": 3.8112,
      "rr": 3.0,
-     "risk_pct": 3.38,
+     "risk_pct": 11.4,
      "canonical_levels": {
-      "entry": 50.05,
-      "stop": 48.357,
-      "target": 55.129,
-      "rule_ar": "قمة أعلى وقاع أعلى (داو) (library-picks)"
+      "entry": 2.84,
+      "stop": 2.6367,
+      "target": 3.4499,
+      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 48.6 ناقص 0.5٪ = 48.357.",
-     "tradability_reason_ar": "متوسط التداول 15825934 جنيه فوق أرضية 1000000 جنيه."
+     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
     },
     {
-     "symbol": "IFAP",
-     "close": 16.13,
+     "symbol": "NCCW",
+     "close": 5.29,
      "currency": "EGP",
-     "avg_turnover_egp_20": 6766058,
-     "avg_volume_20": 419978,
+     "avg_turnover_egp_20": 16565295,
+     "avg_volume_20": 3038173,
      "tradability": "متداول",
-     "volume_ratio": 1.21,
-     "entry": 16.13,
-     "stop": 15.721,
-     "target": 17.357,
+     "volume_ratio": 0.57,
+     "entry": 5.29,
+     "stop": 5.0306,
+     "target": 6.0683,
      "rr": 3.0,
-     "risk_pct": 2.54,
+     "risk_pct": 4.9,
      "canonical_levels": {
-      "entry": 16.13,
-      "stop": 15.721,
-      "target": 17.357,
-      "rule_ar": "قمة أعلى وقاع أعلى (داو) (library-picks)"
+      "entry": 5.29,
+      "stop": 5.0306,
+      "target": 6.0683,
+      "rule_ar": "ADX بيعدي ٢٥ مع اتجاه صاعد (library-picks)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 15.8 ناقص 0.5٪ = 15.721.",
-     "tradability_reason_ar": "متوسط التداول 6766058 جنيه فوق أرضية 1000000 جنيه."
-    },
-    {
-     "symbol": "GDWA",
-     "close": 0.49,
-     "currency": "EGP",
-     "avg_turnover_egp_20": 5897383,
-     "avg_volume_20": 11227459,
-     "tradability": "متداول",
-     "volume_ratio": 1.16,
-     "entry": 0.49,
-     "stop": 0.4826,
-     "target": 0.5122,
-     "rr": 3.0,
-     "risk_pct": 1.51,
-     "canonical_levels": {
-      "entry": 0.49,
-      "stop": 0.4826,
-      "target": 0.5122,
-      "rule_ar": "قمة أعلى وقاع أعلى (داو) (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 0.485 ناقص 0.5٪ = 0.4826.",
-     "tradability_reason_ar": "متوسط التداول 5897383 جنيه فوق أرضية 1000000 جنيه."
-    },
-    {
-     "symbol": "PRCL",
-     "close": 16.8,
-     "currency": "EGP",
-     "avg_turnover_egp_20": 14369591,
-     "avg_volume_20": 773382,
-     "tradability": "مرفوض: الوقف جوه السبريد",
-     "volume_ratio": 1.08,
-     "entry": 16.8,
-     "stop": 16.716,
-     "target": 17.052,
-     "rr": 3.0,
-     "risk_pct": 0.5,
-     "canonical_levels": {
-      "entry": 16.8,
-      "stop": 16.716,
-      "target": 17.052,
-      "rule_ar": "قمة أعلى وقاع أعلى (داو) (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 16.8 ناقص 0.5٪ = 16.716.",
-     "tradability_reason_ar": "المخاطرة 0.5٪ من الدخول، أقل من أرضية 1.5٪."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
     }
    ]
   },
@@ -1637,42 +1857,61 @@
    "reason_ar": "توقع موجب 0.084٪ لكن دون شرط الشغل (معامل ربح 1.03، رفع 0.78).",
    "frame": "يومي",
    "frame_verdict_ar": "ضعيفة",
-   "qualified_n": 2,
+   "qualified_n": 3,
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": null,
    "gated_out": [
     {
-     "symbol": "MMAT",
-     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 597,915 جنيه — أقل من ١ مليون."
+     "symbol": "ELWA",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 877,482 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
     }
    ],
    "gated_out_n": 1,
    "picks": [
     {
-     "symbol": "EFIH",
-     "close": 23.59,
+     "symbol": "SPMD",
+     "close": 0.311,
      "currency": "EGP",
-     "avg_turnover_egp_20": 45252141,
-     "avg_volume_20": 1856731,
+     "avg_turnover_egp_20": 4675527,
+     "avg_volume_20": 14612458,
      "tradability": "متداول",
-     "volume_ratio": 0.42,
-     "entry": 23.59,
-     "stop": 22.895,
-     "target": 25.675,
+     "volume_ratio": 0.93,
+     "entry": 0.311,
+     "stop": 0.3004,
+     "target": 0.3429,
      "rr": 3.0,
-     "risk_pct": 2.95,
+     "risk_pct": 3.41,
      "canonical_levels": {
-      "entry": 23.59,
-      "stop": 22.895,
-      "target": 25.675,
+      "entry": 0.311,
+      "stop": 0.3004,
+      "target": 0.3429,
       "rule_ar": "سد فجوة لتحت (library-picks)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 23.01 ناقص 0.5٪ = 22.895.",
-     "tradability_reason_ar": "متوسط التداول 45252141 جنيه فوق أرضية 1000000 جنيه."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "MEPA",
+     "close": 1.24,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 5310566,
+     "avg_volume_20": 4040367,
+     "tradability": "متداول",
+     "volume_ratio": 0.54,
+     "entry": 1.24,
+     "stop": 1.1952,
+     "target": 1.3744,
+     "rr": 3.0,
+     "risk_pct": 3.61,
+     "canonical_levels": {
+      "entry": 1.24,
+      "stop": 1.1952,
+      "target": 1.3744,
+      "rule_ar": "سد فجوة لتحت (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
     }
    ]
   },
@@ -1759,144 +1998,139 @@
    "reason_ar": "توقع سالب أو صفر: -0.313٪.",
    "frame": "يومي",
    "frame_verdict_ar": "اتقاست وطلعت صفر",
-   "qualified_n": 9,
+   "qualified_n": 23,
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": null,
    "gated_out": [
     {
-     "symbol": "IBCT",
-     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 391,968 جنيه — أقل من ١ مليون."
+     "symbol": "UEFM",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 579,984 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
     },
     {
-     "symbol": "WCDF",
-     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 572,493 جنيه — أقل من ١ مليون."
+     "symbol": "IBCT",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 384,114 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
+    },
+    {
+     "symbol": "BIGP",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 467,550 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
+    },
+    {
+     "symbol": "APSW",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 276,956 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
     }
    ],
-   "gated_out_n": 2,
+   "gated_out_n": 4,
    "picks": [
     {
      "symbol": "SAUD",
      "close": 23.29,
      "currency": "EGP",
-     "avg_turnover_egp_20": 58838565,
+     "avg_turnover_egp_20": 58838566,
      "avg_volume_20": 2528047,
      "tradability": "متداول",
      "volume_ratio": 12.52,
      "entry": 23.29,
-     "stop": 22.3875,
-     "target": 25.9975,
+     "stop": 22.2399,
+     "target": 26.4403,
      "rr": 3.0,
-     "risk_pct": 3.88,
+     "risk_pct": 4.51,
      "canonical_levels": {
-      "entry": 23.0,
-      "stop": 22.3875,
-      "target": 24.8375,
-      "rule_ar": "النماذج المسمّاة على فريم ٤ ساعات"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 22.5 ناقص 0.5٪ = 22.3875.",
-     "tradability_reason_ar": "متوسط التداول 58838565 جنيه فوق أرضية 1000000 جنيه."
-    },
-    {
-     "symbol": "FAIT",
-     "close": 47.89,
-     "currency": "EGP",
-     "avg_turnover_egp_20": 3289186,
-     "avg_volume_20": 68785,
-     "tradability": "متداول",
-     "volume_ratio": 2.0,
-     "entry": 47.89,
-     "stop": 44.8247,
-     "target": 57.0859,
-     "rr": 3.0,
-     "risk_pct": 6.4,
-     "canonical_levels": {
-      "entry": 47.9918,
-      "stop": 44.8247,
-      "target": 57.4931,
-      "rule_ar": "مستويات فيبوناتشي"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 45.05 ناقص 0.5٪ = 44.8247.",
-     "tradability_reason_ar": "متوسط التداول 3289186 جنيه فوق أرضية 1000000 جنيه."
-    },
-    {
-     "symbol": "COMI",
-     "close": 124.98,
-     "currency": "EGP",
-     "avg_turnover_egp_20": 299980261,
-     "avg_volume_20": 2379928,
-     "tradability": "متداول",
-     "volume_ratio": 1.32,
-     "entry": 124.98,
-     "stop": 122.375,
-     "target": 132.795,
-     "rr": 3.0,
-     "risk_pct": 2.08,
-     "canonical_levels": {
-      "entry": 124.98,
-      "stop": 122.375,
-      "target": 132.795,
+      "entry": 23.29,
+      "stop": 22.2399,
+      "target": 26.4403,
       "rule_ar": "مطرقة (library-picks)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 122.99 ناقص 0.5٪ = 122.375.",
-     "tradability_reason_ar": "متوسط التداول 299980261 جنيه فوق أرضية 1000000 جنيه."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
     },
     {
-     "symbol": "MPCO",
-     "close": 2.22,
+     "symbol": "BTFH",
+     "close": 2.07,
      "currency": "EGP",
-     "avg_turnover_egp_20": 94648153,
-     "avg_volume_20": 45889213,
+     "avg_turnover_egp_20": 70671455,
+     "avg_volume_20": 32504417,
      "tradability": "متداول",
-     "volume_ratio": 0.98,
-     "entry": 2.22,
-     "stop": 2.1193,
-     "target": 2.5221,
+     "volume_ratio": 1.17,
+     "entry": 2.07,
+     "stop": 1.997,
+     "target": 2.2889,
      "rr": 3.0,
-     "risk_pct": 4.54,
+     "risk_pct": 3.53,
      "canonical_levels": {
-      "entry": 2.22,
-      "stop": 2.1193,
-      "target": 2.5221,
+      "entry": 2.07,
+      "stop": 1.997,
+      "target": 2.2889,
       "rule_ar": "مطرقة (library-picks)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 2.13 ناقص 0.5٪ = 2.1193.",
-     "tradability_reason_ar": "متوسط التداول 94648153 جنيه فوق أرضية 1000000 جنيه."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
     },
     {
-     "symbol": "KABO",
-     "close": 7.1,
+     "symbol": "ISMQ",
+     "close": 6.41,
      "currency": "EGP",
-     "avg_turnover_egp_20": 26102084,
-     "avg_volume_20": 3433000,
+     "avg_turnover_egp_20": 7931421,
+     "avg_volume_20": 1170293,
      "tradability": "متداول",
-     "volume_ratio": 0.76,
-     "entry": 7.1,
-     "stop": 6.7859,
-     "target": 8.0423,
+     "volume_ratio": 1.17,
+     "entry": 6.41,
+     "stop": 6.2344,
+     "target": 6.9367,
      "rr": 3.0,
-     "risk_pct": 4.42,
+     "risk_pct": 2.74,
      "canonical_levels": {
-      "entry": 7.1,
-      "stop": 6.7859,
-      "target": 8.0423,
+      "entry": 6.41,
+      "stop": 6.2344,
+      "target": 6.9367,
       "rule_ar": "مطرقة (library-picks)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 6.82 ناقص 0.5٪ = 6.7859.",
-     "tradability_reason_ar": "متوسط التداول 26102084 جنيه فوق أرضية 1000000 جنيه."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "UEGC",
+     "close": 1.35,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 15113155,
+     "avg_volume_20": 10609649,
+     "tradability": "متداول",
+     "volume_ratio": 1.13,
+     "entry": 1.35,
+     "stop": 1.2912,
+     "target": 1.5264,
+     "rr": 3.0,
+     "risk_pct": 4.36,
+     "canonical_levels": {
+      "entry": 1.35,
+      "stop": 1.2912,
+      "target": 1.5264,
+      "rule_ar": "مطرقة (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "CLHO",
+     "close": 12.42,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 21528558,
+     "avg_volume_20": 1576192,
+     "tradability": "متداول",
+     "volume_ratio": 1.09,
+     "entry": 12.42,
+     "stop": 11.6179,
+     "target": 14.8264,
+     "rr": 3.0,
+     "risk_pct": 6.46,
+     "canonical_levels": {
+      "entry": 12.42,
+      "stop": 11.6179,
+      "target": 14.8264,
+      "rule_ar": "مطرقة (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
     }
    ]
   },
@@ -2052,66 +2286,107 @@
    "reason_ar": "توقع موجب 0.443٪ لكن دون شرط الشغل (معامل ربح 1.14، رفع 1.01).",
    "frame": "يومي",
    "frame_verdict_ar": "ضعيفة",
-   "qualified_n": 3,
+   "qualified_n": 5,
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": null,
    "gated_out": [
     {
-     "symbol": "MMAT",
-     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 597,915 جنيه — أقل من ١ مليون."
+     "symbol": "PHTV",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 930,468 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
     }
    ],
    "gated_out_n": 1,
    "picks": [
     {
-     "symbol": "ETEL",
-     "close": 136.0,
+     "symbol": "RREI",
+     "close": 2.71,
      "currency": "EGP",
-     "avg_turnover_egp_20": 481540261,
-     "avg_volume_20": 3556550,
+     "avg_turnover_egp_20": 8422174,
+     "avg_volume_20": 3131650,
      "tradability": "متداول",
-     "volume_ratio": 0.71,
-     "entry": 136.0,
-     "stop": 130.3649,
-     "target": 152.9053,
+     "volume_ratio": 1.58,
+     "entry": 2.71,
+     "stop": 2.2054,
+     "target": 4.2239,
      "rr": 3.0,
-     "risk_pct": 4.14,
+     "risk_pct": 18.62,
      "canonical_levels": {
-      "entry": 136.0,
-      "stop": 130.3649,
-      "target": 152.9053,
-      "rule_ar": "قوة + تصحيح ضحل"
+      "entry": 2.68,
+      "stop": 2.53,
+      "target": 3.13,
+      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 131.02 ناقص 0.5٪ = 130.3649.",
-     "tradability_reason_ar": "متوسط التداول 481540261 جنيه فوق أرضية 1000000 جنيه."
+     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
     },
     {
-     "symbol": "CICH",
-     "close": 9.93,
+     "symbol": "GIHD",
+     "close": 52.4,
      "currency": "EGP",
-     "avg_turnover_egp_20": 2305764,
-     "avg_volume_20": 229445,
+     "avg_turnover_egp_20": 15613656,
+     "avg_volume_20": 307143,
      "tradability": "متداول",
-     "volume_ratio": 0.66,
-     "entry": 9.93,
-     "stop": 9.2037,
-     "target": 12.1089,
+     "volume_ratio": 0.65,
+     "entry": 52.4,
+     "stop": 46.4346,
+     "target": 70.2961,
      "rr": 3.0,
-     "risk_pct": 7.31,
+     "risk_pct": 11.38,
      "canonical_levels": {
-      "entry": 9.93,
-      "stop": 9.2037,
-      "target": 12.1089,
-      "rule_ar": "كسر سحابة إيشيموكو (library-picks)"
+      "entry": 52.4,
+      "stop": 45.6309,
+      "target": 72.7073,
+      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
      },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 9.25 ناقص 0.5٪ = 9.2037.",
-     "tradability_reason_ar": "متوسط التداول 2305764 جنيه فوق أرضية 1000000 جنيه."
+     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+    },
+    {
+     "symbol": "ARAB",
+     "close": 0.269,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 73413853,
+     "avg_volume_20": 277459638,
+     "tradability": "متداول",
+     "volume_ratio": 0.57,
+     "entry": 0.269,
+     "stop": 0.2547,
+     "target": 0.312,
+     "rr": 3.0,
+     "risk_pct": 5.33,
+     "canonical_levels": {
+      "entry": 0.268,
+      "stop": 0.2567,
+      "target": 0.3019,
+      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+    },
+    {
+     "symbol": "EAST",
+     "close": 34.0,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 353009804,
+     "avg_volume_20": 10445101,
+     "tradability": "متداول",
+     "volume_ratio": 0.08,
+     "entry": 34.0,
+     "stop": 32.6995,
+     "target": 37.9015,
+     "rr": 3.0,
+     "risk_pct": 3.83,
+     "canonical_levels": {
+      "entry": 33.9471,
+      "stop": 32.835,
+      "target": 37.2834,
+      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
     }
    ]
   },
@@ -2428,14 +2703,43 @@
    "reason_ar": "توقع موجب 0.878٪ لكن دون شرط الشغل (معامل ربح 1.25، رفع 1.58).",
    "frame": "يومي",
    "frame_verdict_ar": "ضعيفة",
-   "qualified_n": 0,
+   "qualified_n": 2,
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
-   "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
-   "gated_out": [],
-   "gated_out_n": 0,
-   "picks": []
+   "empty_note_ar": null,
+   "gated_out": [
+    {
+     "symbol": "AMPI",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 298,126 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
+    }
+   ],
+   "gated_out_n": 1,
+   "picks": [
+    {
+     "symbol": "AIFI",
+     "close": 2.84,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 32460475,
+     "avg_volume_20": 12498100,
+     "tradability": "متداول",
+     "volume_ratio": 0.58,
+     "entry": 2.84,
+     "stop": 2.5163,
+     "target": 3.8112,
+     "rr": 3.0,
+     "risk_pct": 11.4,
+     "canonical_levels": {
+      "entry": 2.84,
+      "stop": 2.6367,
+      "target": 3.4499,
+      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+    }
+   ]
   },
   {
    "id": "limit_down_3d",
@@ -2658,39 +2962,14 @@
    "reason_ar": "توقع سالب أو صفر: -0.065٪.",
    "frame": "يومي",
    "frame_verdict_ar": "اتقاست وطلعت صفر",
-   "qualified_n": 1,
+   "qualified_n": 0,
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
-   "empty_note_ar": null,
+   "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
    "gated_out": [],
    "gated_out_n": 0,
-   "picks": [
-    {
-     "symbol": "NCCW",
-     "close": 5.27,
-     "currency": "EGP",
-     "avg_turnover_egp_20": 17044015,
-     "avg_volume_20": 3117988,
-     "tradability": "متداول",
-     "volume_ratio": 0.91,
-     "entry": 5.27,
-     "stop": 5.184,
-     "target": 5.528,
-     "rr": 3.0,
-     "risk_pct": 1.63,
-     "canonical_levels": {
-      "entry": 5.27,
-      "stop": 5.184,
-      "target": 5.528,
-      "rule_ar": "تقاطع متوسط ١٠ فوق ٢٠ (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 5.21 ناقص 0.5٪ = 5.184.",
-     "tradability_reason_ar": "متوسط التداول 17044015 جنيه فوق أرضية 1000000 جنيه."
-    }
-   ]
+   "picks": []
   },
   {
    "id": "ma200_slope_up",
@@ -2752,7 +3031,7 @@
    "reason_ar": "توقع موجب 0.764٪ لكن دون شرط الشغل (معامل ربح 1.26، رفع 1.15).",
    "frame": "يومي",
    "frame_verdict_ar": "ضعيفة",
-   "qualified_n": 3,
+   "qualified_n": 7,
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
@@ -2761,76 +3040,110 @@
    "gated_out_n": 0,
    "picks": [
     {
-     "symbol": "ICID",
-     "close": 18.34,
-     "currency": "EGP",
-     "avg_turnover_egp_20": 2852755,
-     "avg_volume_20": 160961,
-     "tradability": "متداول",
-     "volume_ratio": 1.92,
-     "entry": 18.34,
-     "stop": 17.4324,
-     "target": 21.0628,
-     "rr": 3.0,
-     "risk_pct": 4.95,
-     "canonical_levels": {
-      "entry": 18.34,
-      "stop": 17.4324,
-      "target": 21.0628,
-      "rule_ar": "تقاطع متوسط ٢٠ فوق ٥٠ (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 17.52 ناقص 0.5٪ = 17.4324.",
-     "tradability_reason_ar": "متوسط التداول 2852755 جنيه فوق أرضية 1000000 جنيه."
-    },
-    {
      "symbol": "PRDC",
-     "close": 6.18,
+     "close": 6.15,
      "currency": "EGP",
-     "avg_turnover_egp_20": 10197511,
+     "avg_turnover_egp_20": 10195882,
      "avg_volume_20": 1593732,
      "tradability": "متداول",
      "volume_ratio": 0.68,
-     "entry": 6.18,
-     "stop": 5.9799,
-     "target": 6.7803,
+     "entry": 6.15,
+     "stop": 5.9215,
+     "target": 6.8356,
      "rr": 3.0,
-     "risk_pct": 3.24,
+     "risk_pct": 3.72,
      "canonical_levels": {
-      "entry": 6.18,
-      "stop": 5.9799,
-      "target": 6.7803,
+      "entry": 6.15,
+      "stop": 5.9215,
+      "target": 6.8356,
       "rule_ar": "تقاطع متوسط ٢٠ فوق ٥٠ (library-picks)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 6.01 ناقص 0.5٪ = 5.9799.",
-     "tradability_reason_ar": "متوسط التداول 10197511 جنيه فوق أرضية 1000000 جنيه."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
     },
     {
-     "symbol": "COPR",
-     "close": 0.429,
+     "symbol": "MCQE",
+     "close": 164.97,
      "currency": "EGP",
-     "avg_turnover_egp_20": 44692134,
-     "avg_volume_20": 98239197,
+     "avg_turnover_egp_20": 21012402,
+     "avg_volume_20": 120175,
      "tradability": "متداول",
-     "volume_ratio": 0.52,
-     "entry": 0.429,
-     "stop": 0.4179,
-     "target": 0.4623,
+     "volume_ratio": 0.67,
+     "entry": 164.97,
+     "stop": 158.1146,
+     "target": 185.5361,
      "rr": 3.0,
-     "risk_pct": 2.59,
+     "risk_pct": 4.16,
      "canonical_levels": {
-      "entry": 0.429,
-      "stop": 0.4179,
-      "target": 0.4623,
+      "entry": 164.97,
+      "stop": 158.1146,
+      "target": 185.5361,
       "rule_ar": "تقاطع متوسط ٢٠ فوق ٥٠ (library-picks)"
      },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "GIHD",
+     "close": 52.4,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 15613656,
+     "avg_volume_20": 307143,
+     "tradability": "متداول",
+     "volume_ratio": 0.65,
+     "entry": 52.4,
+     "stop": 46.4346,
+     "target": 70.2961,
+     "rr": 3.0,
+     "risk_pct": 11.38,
+     "canonical_levels": {
+      "entry": 52.4,
+      "stop": 45.6309,
+      "target": 72.7073,
+      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
+     },
      "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 0.42 ناقص 0.5٪ = 0.4179.",
-     "tradability_reason_ar": "متوسط التداول 44692134 جنيه فوق أرضية 1000000 جنيه."
+     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+    },
+    {
+     "symbol": "UNIP",
+     "close": 0.295,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 4301891,
+     "avg_volume_20": 13756556,
+     "tradability": "متداول",
+     "volume_ratio": 0.49,
+     "entry": 0.295,
+     "stop": 0.2808,
+     "target": 0.3377,
+     "rr": 3.0,
+     "risk_pct": 4.83,
+     "canonical_levels": {
+      "entry": 0.295,
+      "stop": 0.2808,
+      "target": 0.3377,
+      "rule_ar": "تقاطع متوسط ٢٠ فوق ٥٠ (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "MPCO",
+     "close": 2.21,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 93471696,
+     "avg_volume_20": 45166822,
+     "tradability": "متداول",
+     "volume_ratio": 0.42,
+     "entry": 2.21,
+     "stop": 1.9671,
+     "target": 2.9386,
+     "rr": 3.0,
+     "risk_pct": 10.99,
+     "canonical_levels": {
+      "entry": 2.21,
+      "stop": 1.9671,
+      "target": 2.9386,
+      "rule_ar": "تقاطع متوسط ٢٠ فوق ٥٠ (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
     }
    ]
   },
@@ -2871,19 +3184,58 @@
    "reason_ar": "توقع موجب 0.715٪ لكن دون شرط الشغل (معامل ربح 1.24، رفع 1.17).",
    "frame": "يومي",
    "frame_verdict_ar": "ضعيفة",
-   "qualified_n": 1,
+   "qualified_n": 2,
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
-   "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
-   "gated_out": [
+   "empty_note_ar": null,
+   "gated_out": [],
+   "gated_out_n": 0,
+   "picks": [
     {
-     "symbol": "MMAT",
-     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 597,915 جنيه — أقل من ١ مليون."
+     "symbol": "HRHO",
+     "close": 25.24,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 175110505,
+     "avg_volume_20": 6668543,
+     "tradability": "متداول",
+     "volume_ratio": 0.45,
+     "entry": 25.24,
+     "stop": 23.9859,
+     "target": 29.0022,
+     "rr": 3.0,
+     "risk_pct": 4.97,
+     "canonical_levels": {
+      "entry": 25.24,
+      "stop": 23.9859,
+      "target": 29.0022,
+      "rule_ar": "متوسط ٥٠ بيطلع والسعر فوقه (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "EFIH",
+     "close": 23.9,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 44293359,
+     "avg_volume_20": 1819081,
+     "tradability": "متداول",
+     "volume_ratio": 0.23,
+     "entry": 23.9,
+     "stop": 22.7749,
+     "target": 27.2754,
+     "rr": 3.0,
+     "risk_pct": 4.71,
+     "canonical_levels": {
+      "entry": 22.8114,
+      "stop": 22.1014,
+      "target": 24.9414,
+      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
     }
-   ],
-   "gated_out_n": 1,
-   "picks": []
+   ]
   },
   {
    "id": "ma5_20_cross",
@@ -3041,15 +3393,32 @@
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
-   "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
-   "gated_out": [
+   "empty_note_ar": null,
+   "gated_out": [],
+   "gated_out_n": 0,
+   "picks": [
     {
-     "symbol": "MMAT",
-     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 597,915 جنيه — أقل من ١ مليون."
+     "symbol": "MAAL",
+     "close": 6.12,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 29560811,
+     "avg_volume_20": 4819878,
+     "tradability": "متداول",
+     "volume_ratio": 0.77,
+     "entry": 6.12,
+     "stop": 5.7212,
+     "target": 7.3163,
+     "rr": 3.0,
+     "risk_pct": 6.52,
+     "canonical_levels": {
+      "entry": 6.12,
+      "stop": 5.7212,
+      "target": 7.3163,
+      "rule_ar": "نجمة الصباح (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
     }
-   ],
-   "gated_out_n": 1,
-   "picks": []
+   ]
   },
   {
    "id": "mtf_d_w_up",
@@ -3364,138 +3733,145 @@
    "reason_ar": "توقع موجب 0.622٪ لكن دون شرط الشغل (معامل ربح 1.20، رفع 1.05).",
    "frame": "يومي",
    "frame_verdict_ar": "ضعيفة",
-   "qualified_n": 7,
+   "qualified_n": 57,
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": null,
    "gated_out": [
     {
-     "symbol": "MMAT",
-     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 597,915 جنيه — أقل من ١ مليون."
+     "symbol": "PHTV",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 930,468 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
+    },
+    {
+     "symbol": "UEFM",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 579,984 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
+    },
+    {
+     "symbol": "FTNS",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 610,234 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
+    },
+    {
+     "symbol": "FNAR",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 563,067 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
+    },
+    {
+     "symbol": "WCDF",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 502,936 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
     }
    ],
-   "gated_out_n": 1,
+   "gated_out_n": 5,
    "picks": [
     {
-     "symbol": "MAAL",
-     "close": 5.94,
+     "symbol": "RUBX",
+     "close": 13.03,
      "currency": "EGP",
-     "avg_turnover_egp_20": 30154291,
-     "avg_volume_20": 4899541,
+     "avg_turnover_egp_20": 26528049,
+     "avg_volume_20": 2069484,
      "tradability": "متداول",
-     "volume_ratio": 2.06,
-     "entry": 5.94,
-     "stop": 5.8207,
-     "target": 6.2979,
+     "volume_ratio": 2.31,
+     "entry": 13.03,
+     "stop": 11.7827,
+     "target": 16.772,
      "rr": 3.0,
-     "risk_pct": 2.01,
+     "risk_pct": 9.57,
      "canonical_levels": {
-      "entry": 5.94,
-      "stop": 5.8207,
-      "target": 6.2979,
+      "entry": 13.03,
+      "stop": 11.4477,
+      "target": 17.7769,
+      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+    },
+    {
+     "symbol": "CERA",
+     "close": 0.929,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 15354503,
+     "avg_volume_20": 15311752,
+     "tradability": "متداول",
+     "volume_ratio": 1.72,
+     "entry": 0.929,
+     "stop": 0.889,
+     "target": 1.0491,
+     "rr": 3.0,
+     "risk_pct": 4.31,
+     "canonical_levels": {
+      "entry": 0.929,
+      "stop": 0.889,
+      "target": 1.0491,
       "rule_ar": "ارتداد من البيفوت (library-picks)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 5.85 ناقص 0.5٪ = 5.8207.",
-     "tradability_reason_ar": "متوسط التداول 30154291 جنيه فوق أرضية 1000000 جنيه."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
     },
     {
-     "symbol": "EFID",
-     "close": 21.2,
+     "symbol": "ADIB",
+     "close": 45.5,
      "currency": "EGP",
-     "avg_turnover_egp_20": 40394349,
-     "avg_volume_20": 1902065,
+     "avg_turnover_egp_20": 50252981,
+     "avg_volume_20": 1059124,
      "tradability": "متداول",
-     "volume_ratio": 0.83,
-     "entry": 21.2,
-     "stop": 20.7258,
-     "target": 22.6226,
+     "volume_ratio": 1.56,
+     "entry": 45.5,
+     "stop": 44.4321,
+     "target": 48.7037,
      "rr": 3.0,
-     "risk_pct": 2.24,
+     "risk_pct": 2.35,
      "canonical_levels": {
-      "entry": 21.2,
-      "stop": 20.7258,
-      "target": 22.6226,
+      "entry": 45.5,
+      "stop": 44.4321,
+      "target": 48.7037,
       "rule_ar": "ارتداد من البيفوت (library-picks)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 20.83 ناقص 0.5٪ = 20.7258.",
-     "tradability_reason_ar": "متوسط التداول 40394349 جنيه فوق أرضية 1000000 جنيه."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
     },
     {
-     "symbol": "ETEL",
-     "close": 136.0,
+     "symbol": "BIOC",
+     "close": 330.48,
      "currency": "EGP",
-     "avg_turnover_egp_20": 481540261,
-     "avg_volume_20": 3556550,
+     "avg_turnover_egp_20": 93749125,
+     "avg_volume_20": 254837,
      "tradability": "متداول",
-     "volume_ratio": 0.71,
-     "entry": 136.0,
-     "stop": 130.3649,
-     "target": 152.9053,
+     "volume_ratio": 1.38,
+     "entry": 330.48,
+     "stop": 293.8659,
+     "target": 440.3224,
      "rr": 3.0,
-     "risk_pct": 4.14,
+     "risk_pct": 11.08,
      "canonical_levels": {
-      "entry": 136.0,
-      "stop": 130.3649,
-      "target": 152.9053,
-      "rule_ar": "قوة + تصحيح ضحل"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 131.02 ناقص 0.5٪ = 130.3649.",
-     "tradability_reason_ar": "متوسط التداول 481540261 جنيه فوق أرضية 1000000 جنيه."
-    },
-    {
-     "symbol": "CICH",
-     "close": 9.93,
-     "currency": "EGP",
-     "avg_turnover_egp_20": 2305764,
-     "avg_volume_20": 229445,
-     "tradability": "متداول",
-     "volume_ratio": 0.66,
-     "entry": 9.93,
-     "stop": 9.2037,
-     "target": 12.1089,
-     "rr": 3.0,
-     "risk_pct": 7.31,
-     "canonical_levels": {
-      "entry": 9.93,
-      "stop": 9.2037,
-      "target": 12.1089,
-      "rule_ar": "كسر سحابة إيشيموكو (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 9.25 ناقص 0.5٪ = 9.2037.",
-     "tradability_reason_ar": "متوسط التداول 2305764 جنيه فوق أرضية 1000000 جنيه."
-    },
-    {
-     "symbol": "EMFD",
-     "close": 12.36,
-     "currency": "EGP",
-     "avg_turnover_egp_20": 47962397,
-     "avg_volume_20": 3853387,
-     "tradability": "متداول",
-     "volume_ratio": 0.54,
-     "entry": 12.36,
-     "stop": 11.8405,
-     "target": 13.9185,
-     "rr": 3.0,
-     "risk_pct": 4.2,
-     "canonical_levels": {
-      "entry": 12.36,
-      "stop": 11.8405,
-      "target": 13.9185,
+      "entry": 330.48,
+      "stop": 293.8659,
+      "target": 440.3224,
       "rule_ar": "ارتداد من البيفوت (library-picks)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 11.9 ناقص 0.5٪ = 11.8405.",
-     "tradability_reason_ar": "متوسط التداول 47962397 جنيه فوق أرضية 1000000 جنيه."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "MASR",
+     "close": 6.12,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 21559385,
+     "avg_volume_20": 3372586,
+     "tradability": "متداول",
+     "volume_ratio": 1.3,
+     "entry": 6.12,
+     "stop": 5.8433,
+     "target": 6.95,
+     "rr": 3.0,
+     "risk_pct": 4.52,
+     "canonical_levels": {
+      "entry": 6.12,
+      "stop": 5.8433,
+      "target": 6.95,
+      "rule_ar": "ارتداد من البيفوت (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
     }
    ]
   },
@@ -3605,14 +3981,105 @@
    "reason_ar": "توقع موجب 0.482٪ لكن دون شرط الشغل (معامل ربح 1.15، رفع 1.04).",
    "frame": "يومي",
    "frame_verdict_ar": "ضعيفة",
-   "qualified_n": 0,
+   "qualified_n": 5,
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
-   "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
-   "gated_out": [],
-   "gated_out_n": 0,
-   "picks": []
+   "empty_note_ar": null,
+   "gated_out": [
+    {
+     "symbol": "AMPI",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 298,126 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
+    }
+   ],
+   "gated_out_n": 1,
+   "picks": [
+    {
+     "symbol": "SIPC",
+     "close": 4.36,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 13503561,
+     "avg_volume_20": 2877972,
+     "tradability": "متداول",
+     "volume_ratio": 1.15,
+     "entry": 4.36,
+     "stop": 3.9303,
+     "target": 5.649,
+     "rr": 3.0,
+     "risk_pct": 9.85,
+     "canonical_levels": {
+      "entry": 4.36,
+      "stop": 3.9303,
+      "target": 5.649,
+      "rule_ar": "ابتلاع صاعد (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "AMER",
+     "close": 3.67,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 88340630,
+     "avg_volume_20": 23143318,
+     "tradability": "متداول",
+     "volume_ratio": 0.82,
+     "entry": 3.67,
+     "stop": 3.3089,
+     "target": 4.7533,
+     "rr": 3.0,
+     "risk_pct": 9.84,
+     "canonical_levels": {
+      "entry": 3.67,
+      "stop": 3.3089,
+      "target": 4.7533,
+      "rule_ar": "قمة أعلى وقاع أعلى (داو) (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "NIPH",
+     "close": 224.0,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 81095740,
+     "avg_volume_20": 301298,
+     "tradability": "متداول",
+     "volume_ratio": 0.8,
+     "entry": 224.0,
+     "stop": 210.6218,
+     "target": 264.1346,
+     "rr": 3.0,
+     "risk_pct": 5.97,
+     "canonical_levels": {
+      "entry": 224.0,
+      "stop": 210.6218,
+      "target": 264.1346,
+      "rule_ar": "أول إغلاق فوق متوسط ٢٠٠ (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "CAED",
+     "close": 93.01,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 11598925,
+     "avg_volume_20": 116119,
+     "tradability": "متداول",
+     "volume_ratio": 0.41,
+     "entry": 93.01,
+     "stop": 86.3326,
+     "target": 113.0421,
+     "rr": 3.0,
+     "risk_pct": 7.18,
+     "canonical_levels": {
+      "entry": 93.01,
+      "stop": 86.3326,
+      "target": 113.0421,
+      "rule_ar": "أول إغلاق فوق متوسط ٢٠٠ (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    }
+   ]
   },
   {
    "id": "price_above_ma20_first",
@@ -3858,19 +4325,126 @@
    "reason_ar": "توقع 1.628٪، معامل ربح 1.49، رفع 1.25.",
    "frame": "يومي",
    "frame_verdict_ar": "شغالة",
-   "qualified_n": 1,
+   "qualified_n": 6,
    "cap": 10,
    "recommendable": true,
    "label_ar": null,
-   "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "empty_note_ar": null,
    "gated_out": [
     {
      "symbol": "FTNS",
-     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 698,232 جنيه — أقل من ١ مليون."
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 610,234 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
     }
    ],
    "gated_out_n": 1,
-   "picks": []
+   "picks": [
+    {
+     "symbol": "CERA",
+     "close": 0.929,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 15354503,
+     "avg_volume_20": 15311752,
+     "tradability": "متداول",
+     "volume_ratio": 1.72,
+     "entry": 0.929,
+     "stop": 0.889,
+     "target": 1.0491,
+     "rr": 3.0,
+     "risk_pct": 4.31,
+     "canonical_levels": {
+      "entry": 0.929,
+      "stop": 0.889,
+      "target": 1.0491,
+      "rule_ar": "ارتداد من البيفوت (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "CRST",
+     "close": 1.012,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 496048074,
+     "avg_volume_20": 365844321,
+     "tradability": "متداول",
+     "volume_ratio": 1.35,
+     "entry": 1.012,
+     "stop": 0.7113,
+     "target": 1.9141,
+     "rr": 3.0,
+     "risk_pct": 29.71,
+     "canonical_levels": {
+      "entry": 1.012,
+      "stop": 0.7113,
+      "target": 1.9141,
+      "rule_ar": "ابتلاع صاعد (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "DTPP",
+     "close": 50.89,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 20949830,
+     "avg_volume_20": 369474,
+     "tradability": "متداول",
+     "volume_ratio": 1.05,
+     "entry": 50.89,
+     "stop": 47.7901,
+     "target": 60.1896,
+     "rr": 3.0,
+     "risk_pct": 6.09,
+     "canonical_levels": {
+      "entry": 50.89,
+      "stop": 47.7901,
+      "target": 60.1896,
+      "rule_ar": "RSI بيرجع فوق ٣٠ (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "NIPH",
+     "close": 224.0,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 81095740,
+     "avg_volume_20": 301298,
+     "tradability": "متداول",
+     "volume_ratio": 0.8,
+     "entry": 224.0,
+     "stop": 210.6218,
+     "target": 264.1346,
+     "rr": 3.0,
+     "risk_pct": 5.97,
+     "canonical_levels": {
+      "entry": 224.0,
+      "stop": 210.6218,
+      "target": 264.1346,
+      "rule_ar": "أول إغلاق فوق متوسط ٢٠٠ (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "KZPC",
+     "close": 9.33,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 12443997,
+     "avg_volume_20": 1157755,
+     "tradability": "متداول",
+     "volume_ratio": 0.55,
+     "entry": 9.33,
+     "stop": 8.743,
+     "target": 11.0909,
+     "rr": 3.0,
+     "risk_pct": 6.29,
+     "canonical_levels": {
+      "entry": 9.33,
+      "stop": 8.743,
+      "target": 11.0909,
+      "rule_ar": "RSI بيرجع فوق ٣٠ (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    }
+   ]
   },
   {
    "id": "rsi50_cross",
@@ -3909,14 +4483,43 @@
    "reason_ar": "توقع 1.169٪، معامل ربح 1.35، رفع 1.66.",
    "frame": "يومي",
    "frame_verdict_ar": "شغالة",
-   "qualified_n": 0,
+   "qualified_n": 2,
    "cap": 10,
    "recommendable": true,
    "label_ar": null,
-   "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
-   "gated_out": [],
-   "gated_out_n": 0,
-   "picks": []
+   "empty_note_ar": null,
+   "gated_out": [
+    {
+     "symbol": "AMPI",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 298,126 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
+    }
+   ],
+   "gated_out_n": 1,
+   "picks": [
+    {
+     "symbol": "AIFI",
+     "close": 2.84,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 32460475,
+     "avg_volume_20": 12498100,
+     "tradability": "متداول",
+     "volume_ratio": 0.58,
+     "entry": 2.84,
+     "stop": 2.5163,
+     "target": 3.8112,
+     "rr": 3.0,
+     "risk_pct": 11.4,
+     "canonical_levels": {
+      "entry": 2.84,
+      "stop": 2.6367,
+      "target": 3.4499,
+      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+    }
+   ]
   },
   {
    "id": "sector_laggard_revert",
@@ -4162,133 +4765,135 @@
    "reason_ar": "توقع موجب 0.153٪ لكن دون شرط الشغل (معامل ربح 1.05، رفع 0.89).",
    "frame": "يومي",
    "frame_verdict_ar": "ضعيفة",
-   "qualified_n": 6,
+   "qualified_n": 39,
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": null,
-   "gated_out": [],
-   "gated_out_n": 0,
+   "gated_out": [
+    {
+     "symbol": "BIGP",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 467,550 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
+    },
+    {
+     "symbol": "FTNS",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 610,234 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
+    },
+    {
+     "symbol": "FNAR",
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 563,067 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
+    }
+   ],
+   "gated_out_n": 3,
    "picks": [
     {
-     "symbol": "MAAL",
-     "close": 5.94,
+     "symbol": "RUBX",
+     "close": 13.03,
      "currency": "EGP",
-     "avg_turnover_egp_20": 30154291,
-     "avg_volume_20": 4899541,
+     "avg_turnover_egp_20": 26528049,
+     "avg_volume_20": 2069484,
      "tradability": "متداول",
-     "volume_ratio": 2.06,
-     "entry": 5.94,
-     "stop": 5.8207,
-     "target": 6.2979,
+     "volume_ratio": 2.31,
+     "entry": 13.03,
+     "stop": 11.7827,
+     "target": 16.772,
      "rr": 3.0,
-     "risk_pct": 2.01,
+     "risk_pct": 9.57,
      "canonical_levels": {
-      "entry": 5.94,
-      "stop": 5.8207,
-      "target": 6.2979,
+      "entry": 13.03,
+      "stop": 11.4477,
+      "target": 17.7769,
+      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
+     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+    },
+    {
+     "symbol": "EHDR",
+     "close": 1.93,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 5613895,
+     "avg_volume_20": 2734696,
+     "tradability": "متداول",
+     "volume_ratio": 1.85,
+     "entry": 1.93,
+     "stop": 1.824,
+     "target": 2.2479,
+     "rr": 3.0,
+     "risk_pct": 5.49,
+     "canonical_levels": {
+      "entry": 1.93,
+      "stop": 1.824,
+      "target": 2.2479,
+      "rule_ar": "ستوكاستك بيطلع من ٢٠ (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "BIOC",
+     "close": 330.48,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 93749125,
+     "avg_volume_20": 254837,
+     "tradability": "متداول",
+     "volume_ratio": 1.38,
+     "entry": 330.48,
+     "stop": 293.8659,
+     "target": 440.3224,
+     "rr": 3.0,
+     "risk_pct": 11.08,
+     "canonical_levels": {
+      "entry": 330.48,
+      "stop": 293.8659,
+      "target": 440.3224,
       "rule_ar": "ارتداد من البيفوت (library-picks)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 5.85 ناقص 0.5٪ = 5.8207.",
-     "tradability_reason_ar": "متوسط التداول 30154291 جنيه فوق أرضية 1000000 جنيه."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
     },
     {
-     "symbol": "MICH",
-     "close": 41.86,
+     "symbol": "CRST",
+     "close": 1.012,
      "currency": "EGP",
-     "avg_turnover_egp_20": 12961047,
-     "avg_volume_20": 290224,
+     "avg_turnover_egp_20": 496048074,
+     "avg_volume_20": 365844321,
      "tradability": "متداول",
-     "volume_ratio": 1.32,
-     "entry": 41.86,
-     "stop": 39.8,
-     "target": 48.04,
+     "volume_ratio": 1.35,
+     "entry": 1.012,
+     "stop": 0.7113,
+     "target": 1.9141,
      "rr": 3.0,
-     "risk_pct": 4.92,
+     "risk_pct": 29.71,
      "canonical_levels": {
-      "entry": 41.86,
-      "stop": 39.8,
-      "target": 48.04,
-      "rule_ar": "ستوكاستك بيطلع من ٢٠ (library-picks)"
+      "entry": 1.012,
+      "stop": 0.7113,
+      "target": 1.9141,
+      "rule_ar": "ابتلاع صاعد (library-picks)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 40.0 ناقص 0.5٪ = 39.8.",
-     "tradability_reason_ar": "متوسط التداول 12961047 جنيه فوق أرضية 1000000 جنيه."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
     },
     {
-     "symbol": "AXPH",
-     "close": 1230.01,
+     "symbol": "MASR",
+     "close": 6.12,
      "currency": "EGP",
-     "avg_turnover_egp_20": 3033957,
-     "avg_volume_20": 2297,
+     "avg_turnover_egp_20": 21559385,
+     "avg_volume_20": 3372586,
      "tradability": "متداول",
-     "volume_ratio": 1.26,
-     "entry": 1230.01,
-     "stop": 1194.0,
-     "target": 1338.04,
+     "volume_ratio": 1.3,
+     "entry": 6.12,
+     "stop": 5.8433,
+     "target": 6.95,
      "rr": 3.0,
-     "risk_pct": 2.93,
+     "risk_pct": 4.52,
      "canonical_levels": {
-      "entry": 1230.01,
-      "stop": 1194.0,
-      "target": 1338.04,
-      "rule_ar": "ستوكاستك بيطلع من ٢٠ (library-picks)"
+      "entry": 6.12,
+      "stop": 5.8433,
+      "target": 6.95,
+      "rule_ar": "ارتداد من البيفوت (library-picks)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 1200.0 ناقص 0.5٪ = 1194.0.",
-     "tradability_reason_ar": "متوسط التداول 3033957 جنيه فوق أرضية 1000000 جنيه."
-    },
-    {
-     "symbol": "ALCN",
-     "close": 28.9,
-     "currency": "EGP",
-     "avg_turnover_egp_20": 8040015,
-     "avg_volume_20": 256804,
-     "tradability": "متداول",
-     "volume_ratio": 0.89,
-     "entry": 28.9,
-     "stop": 27.8899,
-     "target": 31.9303,
-     "rr": 3.0,
-     "risk_pct": 3.5,
-     "canonical_levels": {
-      "entry": 28.9,
-      "stop": 27.8899,
-      "target": 31.9303,
-      "rule_ar": "ستوكاستك بيطلع من ٢٠ (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 28.03 ناقص 0.5٪ = 27.8899.",
-     "tradability_reason_ar": "متوسط التداول 8040015 جنيه فوق أرضية 1000000 جنيه."
-    },
-    {
-     "symbol": "EFIH",
-     "close": 23.59,
-     "currency": "EGP",
-     "avg_turnover_egp_20": 45252141,
-     "avg_volume_20": 1856731,
-     "tradability": "متداول",
-     "volume_ratio": 0.42,
-     "entry": 23.59,
-     "stop": 22.895,
-     "target": 25.675,
-     "rr": 3.0,
-     "risk_pct": 2.95,
-     "canonical_levels": {
-      "entry": 23.59,
-      "stop": 22.895,
-      "target": 25.675,
-      "rule_ar": "سد فجوة لتحت (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 23.01 ناقص 0.5٪ = 22.895.",
-     "tradability_reason_ar": "متوسط التداول 45252141 جنيه فوق أرضية 1000000 جنيه."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
     }
    ]
   },
@@ -4352,14 +4957,120 @@
    "reason_ar": "توقع سالب أو صفر: -0.013٪.",
    "frame": "يومي",
    "frame_verdict_ar": "اتقاست وطلعت صفر",
-   "qualified_n": 0,
+   "qualified_n": 18,
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
-   "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
+   "empty_note_ar": null,
    "gated_out": [],
    "gated_out_n": 0,
-   "picks": []
+   "picks": [
+    {
+     "symbol": "ODIN",
+     "close": 1.9,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 4468359,
+     "avg_volume_20": 2169563,
+     "tradability": "متداول",
+     "volume_ratio": 1.95,
+     "entry": 1.9,
+     "stop": 1.809,
+     "target": 2.1731,
+     "rr": 3.0,
+     "risk_pct": 4.79,
+     "canonical_levels": {
+      "entry": 1.9,
+      "stop": 1.809,
+      "target": 2.1731,
+      "rule_ar": "انقلاب SuperTrend (٣×ATR) (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "SIPC",
+     "close": 4.36,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 13503561,
+     "avg_volume_20": 2877972,
+     "tradability": "متداول",
+     "volume_ratio": 1.15,
+     "entry": 4.36,
+     "stop": 3.9303,
+     "target": 5.649,
+     "rr": 3.0,
+     "risk_pct": 9.85,
+     "canonical_levels": {
+      "entry": 4.36,
+      "stop": 3.9303,
+      "target": 5.649,
+      "rule_ar": "ابتلاع صاعد (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "ECAP",
+     "close": 26.99,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 1231850,
+     "avg_volume_20": 44305,
+     "tradability": "متداول",
+     "volume_ratio": 1.04,
+     "entry": 26.99,
+     "stop": 24.4414,
+     "target": 34.6357,
+     "rr": 3.0,
+     "risk_pct": 9.44,
+     "canonical_levels": {
+      "entry": 26.99,
+      "stop": 24.4414,
+      "target": 34.6357,
+      "rule_ar": "انقلاب SuperTrend (٣×ATR) (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "MPCI",
+     "close": 289.22,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 74040391,
+     "avg_volume_20": 233955,
+     "tradability": "متداول",
+     "volume_ratio": 1.0,
+     "entry": 289.22,
+     "stop": 275.6571,
+     "target": 329.9086,
+     "rr": 3.0,
+     "risk_pct": 4.69,
+     "canonical_levels": {
+      "entry": 289.22,
+      "stop": 275.6571,
+      "target": 329.9086,
+      "rule_ar": "انقلاب SuperTrend (٣×ATR) (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "ZMID",
+     "close": 6.3,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 80729812,
+     "avg_volume_20": 12490238,
+     "tradability": "متداول",
+     "volume_ratio": 0.92,
+     "entry": 6.3,
+     "stop": 5.8163,
+     "target": 7.7511,
+     "rr": 3.0,
+     "risk_pct": 7.68,
+     "canonical_levels": {
+      "entry": 6.3,
+      "stop": 5.8163,
+      "target": 7.7511,
+      "rule_ar": "انقلاب SuperTrend (٣×ATR) (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    }
+   ]
   },
   {
    "id": "support_retest",
@@ -4674,7 +5385,7 @@
    "reason_ar": "توقع موجب 0.371٪ لكن دون شرط الشغل (معامل ربح 1.12، رفع 1.01).",
    "frame": "يومي",
    "frame_verdict_ar": "ضعيفة",
-   "qualified_n": 3,
+   "qualified_n": 15,
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
@@ -4682,58 +5393,116 @@
    "gated_out": [
     {
      "symbol": "MMAT",
-     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 597,915 جنيه — أقل من ١ مليون."
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 687,214 جنيه — أقل من ١ مليون.",
+     "currency": "EGP"
     }
    ],
    "gated_out_n": 1,
    "picks": [
     {
-     "symbol": "EFID",
-     "close": 21.2,
+     "symbol": "MASR",
+     "close": 6.12,
      "currency": "EGP",
-     "avg_turnover_egp_20": 40394349,
-     "avg_volume_20": 1902065,
+     "avg_turnover_egp_20": 21559385,
+     "avg_volume_20": 3372586,
      "tradability": "متداول",
-     "volume_ratio": 0.83,
-     "entry": 21.2,
-     "stop": 20.7258,
-     "target": 22.6226,
+     "volume_ratio": 1.3,
+     "entry": 6.12,
+     "stop": 5.8433,
+     "target": 6.95,
      "rr": 3.0,
-     "risk_pct": 2.24,
+     "risk_pct": 4.52,
      "canonical_levels": {
-      "entry": 21.2,
-      "stop": 20.7258,
-      "target": 22.6226,
+      "entry": 6.12,
+      "stop": 5.8433,
+      "target": 6.95,
       "rule_ar": "ارتداد من البيفوت (library-picks)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 20.83 ناقص 0.5٪ = 20.7258.",
-     "tradability_reason_ar": "متوسط التداول 40394349 جنيه فوق أرضية 1000000 جنيه."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
     },
     {
-     "symbol": "EMFD",
-     "close": 12.36,
+     "symbol": "ZMID",
+     "close": 6.3,
      "currency": "EGP",
-     "avg_turnover_egp_20": 47962397,
-     "avg_volume_20": 3853387,
+     "avg_turnover_egp_20": 80729812,
+     "avg_volume_20": 12490238,
      "tradability": "متداول",
-     "volume_ratio": 0.54,
-     "entry": 12.36,
-     "stop": 11.8405,
-     "target": 13.9185,
+     "volume_ratio": 0.92,
+     "entry": 6.3,
+     "stop": 5.8163,
+     "target": 7.7511,
      "rr": 3.0,
-     "risk_pct": 4.2,
+     "risk_pct": 7.68,
      "canonical_levels": {
-      "entry": 12.36,
-      "stop": 11.8405,
-      "target": 13.9185,
-      "rule_ar": "ارتداد من البيفوت (library-picks)"
+      "entry": 6.3,
+      "stop": 5.8163,
+      "target": 7.7511,
+      "rule_ar": "انقلاب SuperTrend (٣×ATR) (library-picks)"
      },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "stop_state_ar": "last_low",
-     "stop_rule_ar": "الوقف = قاع آخر جلسة 11.9 ناقص 0.5٪ = 11.8405.",
-     "tradability_reason_ar": "متوسط التداول 47962397 جنيه فوق أرضية 1000000 جنيه."
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "CIRA",
+     "close": 36.94,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 9504187,
+     "avg_volume_20": 250087,
+     "tradability": "متداول",
+     "volume_ratio": 0.87,
+     "entry": 36.94,
+     "stop": 35.6472,
+     "target": 40.8185,
+     "rr": 3.0,
+     "risk_pct": 3.5,
+     "canonical_levels": {
+      "entry": 36.94,
+      "stop": 35.6472,
+      "target": 40.8185,
+      "rule_ar": "تباعد سعر/حجم (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "AMER",
+     "close": 3.67,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 88340630,
+     "avg_volume_20": 23143318,
+     "tradability": "متداول",
+     "volume_ratio": 0.82,
+     "entry": 3.67,
+     "stop": 3.3089,
+     "target": 4.7533,
+     "rr": 3.0,
+     "risk_pct": 9.84,
+     "canonical_levels": {
+      "entry": 3.67,
+      "stop": 3.3089,
+      "target": 4.7533,
+      "rule_ar": "قمة أعلى وقاع أعلى (داو) (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+    },
+    {
+     "symbol": "CNFN",
+     "close": 3.75,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 3341531,
+     "avg_volume_20": 859360,
+     "tradability": "متداول",
+     "volume_ratio": 0.82,
+     "entry": 3.75,
+     "stop": 3.5755,
+     "target": 4.2735,
+     "rr": 3.0,
+     "risk_pct": 4.65,
+     "canonical_levels": {
+      "entry": 3.75,
+      "stop": 3.5755,
+      "target": 4.2735,
+      "rule_ar": "ابتلاع صاعد (library-picks)"
+     },
+     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
     }
    ]
   },
@@ -4922,25 +5691,83 @@
    "picks": []
   }
  ],
- "gates_ref": {
-  "ref": "https://usrishoaieb-eng.github.io/egx-reports/risk-gates.json",
-  "min_risk_pct": 1.5,
-  "min_avg_turnover_egp_20": 1000000
- },
  "stamp_note_ar": "الطابع ده وقت كتابة الملف نفسه.",
- "for_session": "2026-12-15",
- "session_fields_note_ar": "نفس session/for_session اللي في باقي الفيدات: الجلسة المكتملة والجلسة الجاية.",
- "frame_verdicts_ar": {
-  "D": "شغالة",
-  "240": "مفيش ميزة",
-  "60": "خاسر",
-  "W": "مش مثبتة"
+ "currency": {
+  "rule_ar": "الجنيه المصري فقط: أي سهم بعملة أخرى يُستبعد من الكون قبل أي حساب.",
+  "source_column": "currency (TradingView scanner)",
+  "scanner_rows": 298,
+  "egp_rows": 282,
+  "analyzed_rows": 249,
+  "excluded_n": 16,
+  "excluded": [
+   {
+    "symbol": "CFGH",
+    "currency": "USD"
+   },
+   {
+    "symbol": "EGBE",
+    "currency": "USD"
+   },
+   {
+    "symbol": "EGSA",
+    "currency": "USD"
+   },
+   {
+    "symbol": "ELAB",
+    "currency": "USD"
+   },
+   {
+    "symbol": "ENPI",
+    "currency": "USD"
+   },
+   {
+    "symbol": "FAITA",
+    "currency": "USD"
+   },
+   {
+    "symbol": "GPPL",
+    "currency": "USD"
+   },
+   {
+    "symbol": "GTEX",
+    "currency": "USD"
+   },
+   {
+    "symbol": "MOIL",
+    "currency": "USD"
+   },
+   {
+    "symbol": "NAHO",
+    "currency": "USD"
+   },
+   {
+    "symbol": "NDRL",
+    "currency": "USD"
+   },
+   {
+    "symbol": "PMSC",
+    "currency": "USD"
+   },
+   {
+    "symbol": "SAIB",
+    "currency": "USD"
+   },
+   {
+    "symbol": "SPHT",
+    "currency": "USD"
+   },
+   {
+    "symbol": "TRTO",
+    "currency": "USD"
+   },
+   {
+    "symbol": "VLMR",
+    "currency": "USD"
+   }
+  ],
+  "unknown_n": 0,
+  "unknown": []
  },
- "frame_verdict_note_ar": "frame_verdict_ar على صف القاعدة بقى نفس حكم القاعدة نفسها (verdict) — المصدر مبيعطيش حكم لكل قاعدة على حدة على الفريم، واللي كان بيتكتب قبل كده كان حكم الفريم على مستوى السوق ومتكرر على ١٧٩ قاعدة فبيتناقض مع الصف. حكم الفريم على مستوى السوق مكتوب مرة واحدة فوق في frame_verdicts_ar: {\"D\": \"شغالة\", \"240\": \"مفيش ميزة\", \"60\": \"خاسر\", \"W\": \"مش مثبتة\"}.",
- "stop_rule_ar": {
-  "rule_ar": "الوقف = قاع آخر شمعة مقفولة − 0.5٪. لو جه عند الدخول أو فوقه: قاع الشمعة اللي قبلها − نفس الهامش. ولو برضه عند الدخول أو فوقه: مفيش وقف صالح، والصف بلا وقف ومتشال من الترشيح.",
-  "target_1_ar": "هدف ١ = الدخول + ٣× المخاطرة (بتتحرك مع الوقف الجديد).",
-  "target_2_ar": "هدف ٢ = الدخول + ٢× المخاطرة.",
-  "why_ar": "قاعدة صاحب الحساب ١٥ ديسمبر ٢٠٢٦: وقف عند قاع آخر شمعة بدل إبطال النموذج، لأن إبطال النموذج كان ساعات قريب جدًا وساعات بعيد جدًا."
- }
+ "for_session": "2026-12-16",
+ "built_at": "2026-12-15T17:40:13+02:00"
 }

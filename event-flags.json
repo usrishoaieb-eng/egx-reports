@@ -1,0 +1,623 @@
+{
+ "generated_at": "2026-12-15",
+ "window": {
+  "from": "2026-09-16",
+  "to": "2026-12-15",
+  "days": 90
+ },
+ "purpose_ar": "طبقة استبعاد للترتيب: كل سهم هنا عليه حدث سلبي موثق في آخر 90 يوماً. السهم اللي مش موجود هنا معناه مفيش حدث موثق، مش إنه سهم آمن.",
+ "inclusion_rule_ar": "يدخل السهم لو عليه إيقاف تداول أو شطب أو حكم قضائي أو شك في استمرارية النشاط أو امتناع مراقب حسابات أو غرامة 40 ألف جنيه فأكثر أو غرامات متكررة في أكثر من جلسة لجنة قيد أو مخالفة ضوابط المطلعين. الغرامات الصغيرة المنفردة (5-20 ألف جنيه لتأخر قوائم فترة واحدة) مستبعدة. كل صف مصدره رابط تم فتحه والتحقق منه.",
+ "severity_scale_ar": {
+  "critical": "خطر على استمرارية التداول أو إدارة الشركة: شطب إجباري، حكم جنائي على رئيس المجلس، شك في الاستمرارية",
+  "high": "إيقاف تداول، أو إجمالي غرامات 70 ألف جنيه فأكثر داخل النافذة، أو غرامات في 3 جلسات لجنة قيد أو أكثر مع غرامة 40 ألف، أو مخالفة ضوابط المطلعين بغرامة 20 ألف فأكثر",
+  "medium": "غرامات 40 ألف جنيه أو مخالفات إفصاح متكررة بدون إيقاف أو خطر على الاستمرارية"
+ },
+ "notes_ar": "غرامات 5-20 ألف جنيه لتأخر قوائم فترة واحدة مستبعدة (منها 30 شركة بغرامة 5 آلاف في جلسة 24 نوفمبر). جلسة 8 سبتمبر (غرامات 40 ألف جنيه على 19 شركة منها اوراسكوم للاستثمار وسبيد ميديكال وكابو وحليج الأقطان وأسيك للتعدين) خارج نافذة الـ90 يوم بفارق 8 أيام، وأحداثها مشمولة هنا فقط لو تكررت في جلسة داخل النافذة.",
+ "counts": {
+  "total": 35,
+  "by_severity": {
+   "critical": 5,
+   "high": 15,
+   "medium": 15
+  },
+  "by_event_type": {
+   "forced_delisting": 2,
+   "going_concern": 1,
+   "management_legal": 2,
+   "late_financial_statements": 26,
+   "trading_halt": 1,
+   "insider_rules_violation": 2,
+   "regulatory_fine": 1
+  }
+ },
+ "flags": [
+  {
+   "symbol": "DGTZ",
+   "name_ar": "ديجيتايز للاستثمار والتقنية",
+   "event_type": "forced_delisting",
+   "reason_ar": "البورصة بدأت إجراءات الشطب الإجباري من سوق الشركات الصغيرة والمتوسطة لعدم تصحيح المخالفات، والسهم في السوق غير النشط وموقوف من 4 نوفمبر وعليه غرامات متكررة 40 و45 ألف جنيه",
+   "event_date": "2026-12-08",
+   "source_url": "https://almalnews.com/2152469/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D9%82%D8%B1%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D8%B1-%D9%81%D9%8A-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%B7%D8%A8-%D8%A7%D9%84%D8%A5%D8%AC%D8%A8%D8%A7%D8%B1%D9%8A/",
+   "severity": "critical",
+   "other_events": [
+    {
+     "event_type": "trading_halt",
+     "event_date": "2026-11-04",
+     "source_url": "https://almalnews.com/2145278/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D9%82%D8%B1%D8%B1-%D8%A5%D9%8A%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D8%B9%D9%84%D9%89-%D8%A3%D8%B3%D9%87%D9%85-%D8%AF%D9%8A%D8%AC%D9%8A%D8%AA%D8%A7%D9%8A%D8%B2/"
+    },
+    {
+     "event_type": "late_financial_statements",
+     "event_date": "2026-12-02",
+     "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914"
+    }
+   ]
+  },
+  {
+   "symbol": "ELNA",
+   "name_ar": "النصر لتصنيع الحاصلات الزراعية",
+   "event_type": "forced_delisting",
+   "reason_ar": "لجنة القيد بدأت إجراءات الشطب الإجباري من السوق الرئيسي لعدم تصحيح المخالفات المنسوبة للشركة، والسهم في السوق غير النشط",
+   "event_date": "2026-12-08",
+   "source_url": "https://almalnews.com/2152472/%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%82%D9%8A%D8%AF-%D8%AA%D8%A8%D8%AF%D8%A3-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%B4%D8%B7%D8%A8-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D8%B9/",
+   "severity": "critical",
+   "other_events": [
+    {
+     "event_type": "trading_halt",
+     "event_date": "2026-10-21",
+     "source_url": "https://souqalmal-eg.com/42542/%d8%a7%d9%84%d8%a8%d9%88%d8%b1%d8%b5%d8%a9-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a%d8%a9-%d8%aa%d8%b1%d8%a7%d9%82%d8%a8-%d8%aa%d8%ad%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d8%b3%d9%87%d9%85-%d8%a8/"
+    }
+   ]
+  },
+  {
+   "symbol": "EPPK",
+   "name_ar": "الاهرام للطباعة و التغليف",
+   "event_type": "going_concern",
+   "reason_ar": "الرقابة المالية قررت 7 سبتمبر إيقاف التداول 15 يوماً لشكوك في استمرارية النشاط (خسائر متراكمة 156.9 مليون مقابل رأس مال 41.6 مليون ورأس مال عامل سالب 107 ملايين) ولجنة القيد قررت 27 سبتمبر استمرار الإيقاف، وفي نفس اليوم حُكم على مجلس الإدارة الأسبق بالحبس وغرامات بالملايين",
+   "event_date": "2026-09-27",
+   "source_url": "https://www.almasryalyoum.com/news/details/4369362",
+   "severity": "critical",
+   "other_events": []
+  },
+  {
+   "symbol": "PHGC",
+   "name_ar": "بريميم هيلثكير جروب",
+   "event_type": "management_legal",
+   "reason_ar": "حكم اقتصادي بحبس رئيس مجلس الإدارة السابق عامين وتغريمه 20 مليون جنيه: إفصاحات مضللة، مراقب حسابات غير مقيد، استخدام حصيلة زيادة رأس المال في غير أغراضها، والتأثير على تداول السهم",
+   "event_date": "2026-12-05",
+   "source_url": "https://www.alwafd.news/6017444",
+   "severity": "critical",
+   "other_events": [
+    {
+     "event_type": "late_financial_statements",
+     "event_date": "2026-12-02",
+     "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914"
+    }
+   ]
+  },
+  {
+   "symbol": "RTVC",
+   "name_ar": "رمكو لانشاء القرى السياحيه",
+   "event_type": "management_legal",
+   "reason_ar": "رئيس مجلس الإدارة عليه 10 قضايا بينها 7 أحكام حبس غيابية وغرامات 1.332 مليون جنيه، والسهم موقوف من 12 نوفمبر وعاد للتداول 13 ديسمبر، ولم تقدم الشركة قوائم 7 فترات متتالية وتقرير مراقب الحسابات عن 2024 امتنع عن إبداء الرأي",
+   "event_date": "2026-12-13",
+   "source_url": "https://www.youm7.com/story/2026/12/13/%D8%B1%D9%85%D9%83%D9%88-%D8%AA%D9%83%D8%B4%D9%81-%D9%85%D9%88%D9%82%D9%81-10-%D9%82%D8%B6%D8%A7%D9%8A%D8%A7-%D8%B6%D8%AF-%D8%A3%D9%8A%D9%88%D8%A8-%D8%B9%D8%AF%D9%84%D9%8A-%D9%88%D8%AA%D8%A4%D9%83%D8%AF-%D8%A7%D9%84%D8%AD%D8%A8%D8%B3/7653690",
+   "severity": "critical",
+   "other_events": [
+    {
+     "event_type": "trading_halt",
+     "event_date": "2026-11-12",
+     "source_url": "https://www.youm7.com/story/2026/11/12/%D8%A5%D9%8A%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D9%88%D9%84-%D8%B9%D9%84%D9%89-%D8%B3%D9%87%D9%85-%D8%B1%D9%85%D9%83%D9%88-%D8%A8%D8%B9%D8%AF-%D8%A3%D9%86%D8%A8%D8%A7%D8%A1-%D8%A7%D9%84%D9%82%D8%A8%D8%B6-%D8%B9%D9%84%D9%89-%D8%B1%D8%A6%D9%8A%D8%B3/7615873"
+    },
+    {
+     "event_type": "late_financial_statements",
+     "event_date": "2026-12-13",
+     "source_url": "https://amwalalghad.com/2026/12/13/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%AD%D8%B0%D8%B1-%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D9%8A%D9%86-%D8%A8%D8%B4%D8%A3%D9%86-%D8%B3%D9%87%D9%85-%D8%B1%D9%85%D9%83/"
+    },
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-11-25",
+     "source_url": "https://www.cairo24.com/2535561"
+    }
+   ]
+  },
+  {
+   "symbol": "ACGC",
+   "name_ar": "العربية لحليج الأقطان",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامات 40 ألف جنيه في أربع جلسات لجنة قيد من سبتمبر إلى ديسمبر لتأخر القوائم المالية المستقلة والمجمعة",
+   "event_date": "2026-12-02",
+   "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914",
+   "severity": "high",
+   "other_events": [
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-10-20",
+     "source_url": "https://www.egypttelegraph.com/article/288808/%D8%A8%D8%A5%D8%AC%D9%85%D8%A7%D9%84%D9%8A-900-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%BA%D8%B1%D9%85-29"
+    },
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-11-25",
+     "source_url": "https://www.banker.news/162792"
+    }
+   ]
+  },
+  {
+   "symbol": "AIFI",
+   "name_ar": "اطلس للاستثمار والصناعات الغذائية",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامات 40 ألف جنيه في أكتوبر وديسمبر لتأخر القوائم المجمعة والمستقلة",
+   "event_date": "2026-12-02",
+   "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914",
+   "severity": "high",
+   "other_events": [
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-10-20",
+     "source_url": "https://www.egypttelegraph.com/article/288808/%D8%A8%D8%A5%D8%AC%D9%85%D8%A7%D9%84%D9%8A-900-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%BA%D8%B1%D9%85-29"
+    }
+   ]
+  },
+  {
+   "symbol": "AJWA",
+   "name_ar": "اجواء للصناعات الغذائية - مصر",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامات 40 ألف جنيه متكررة في سبتمبر وأكتوبر وديسمبر لعدم تقديم قوائم مجمعة عن 2025 وثلاثة أرباع 2026، وإيقاف للتداول في نوفمبر بعد تأجيل جمعيتها العمومية لعدم اكتمال النصاب",
+   "event_date": "2026-12-02",
+   "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914",
+   "severity": "high",
+   "other_events": [
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-09-23",
+     "source_url": "https://www.cairo24.com/2499477"
+    },
+    {
+     "event_type": "trading_halt",
+     "event_date": "2026-11-10",
+     "source_url": "https://amwalalghad.com/2026/11/10/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D9%88%D9%84-%D8%B9%D9%84%D9%89-%D8%A3%D8%B3%D9%87%D9%85-%D8%A3%D8%AC%D9%88%D8%A7%D8%A1-%D9%84/"
+    }
+   ]
+  },
+  {
+   "symbol": "ARAB",
+   "name_ar": "المطورون العرب القابضة",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامة 40 ألف جنيه في أربع جلسات لجنة قيد (سبتمبر وأكتوبر ونوفمبر وديسمبر) لتأخر قوائم 2026، وإنذار بشأن عدم الإفصاح عن استخدام متحصلات زيادة رأس المال",
+   "event_date": "2026-11-25",
+   "source_url": "https://www.almezan.news/262277",
+   "severity": "high",
+   "other_events": [
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-10-20",
+     "source_url": "https://www.egypttelegraph.com/article/288808/%D8%A8%D8%A5%D8%AC%D9%85%D8%A7%D9%84%D9%8A-900-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%BA%D8%B1%D9%85-29"
+    },
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-12-02",
+     "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914"
+    }
+   ]
+  },
+  {
+   "symbol": "BIDI",
+   "name_ar": "بي اي دي - البدر للاستثمار والتنمية",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامات 40 ألف جنيه في سبتمبر وأكتوبر وديسمبر لتأخر القوائم عن خمس فترات من سبتمبر 2025 إلى سبتمبر 2026، وتأخر انعقاد الجمعية العامة",
+   "event_date": "2026-12-02",
+   "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914",
+   "severity": "high",
+   "other_events": [
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-10-20",
+     "source_url": "https://www.egypttelegraph.com/article/288808/%D8%A8%D8%A5%D8%AC%D9%85%D8%A7%D9%84%D9%8A-900-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%BA%D8%B1%D9%85-29"
+    },
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-09-22",
+     "source_url": "https://amwalalghad.com/2026/09/22/%D8%A7%D9%84%D9%82%D9%8A%D8%AF-%D8%AA%D9%88%D9%82%D8%B9-%D8%BA%D8%B1%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-15-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A8%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9/"
+    }
+   ]
+  },
+  {
+   "symbol": "CRST",
+   "name_ar": "كرستمارك للمقاولات والتطوير العقاري",
+   "event_type": "trading_halt",
+   "reason_ar": "توقف التداول جلستي 13 و14 ديسمبر لحين توضيح موقف تمويل مشروع الجرولة، وقبله إيقاف من 18 إلى 22 نوفمبر بسبب خلاف على 3 مليارات جنيه أرصدة دائنة لرمكو",
+   "event_date": "2026-12-14",
+   "source_url": "https://afaq.news/80222/",
+   "severity": "high",
+   "other_events": [
+    {
+     "event_type": "trading_halt",
+     "event_date": "2026-11-22",
+     "source_url": "https://www.sfegypt.com/59472"
+    }
+   ]
+  },
+  {
+   "symbol": "EFIC",
+   "name_ar": "المالية و الصناعية المصرية",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامات 20 و40 ألف جنيه في سبتمبر وأكتوبر وديسمبر لتأخر القوائم المالية",
+   "event_date": "2026-10-20",
+   "source_url": "https://www.aleqaria.com.eg/post/details/355179/%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+   "severity": "high",
+   "other_events": [
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-09-22",
+     "source_url": "https://amwalalghad.com/2026/09/22/%D8%A7%D9%84%D9%82%D9%8A%D8%AF-%D8%AA%D9%88%D9%82%D8%B9-%D8%BA%D8%B1%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-15-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A8%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9/"
+    },
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-12-02",
+     "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914"
+    }
+   ]
+  },
+  {
+   "symbol": "FCMD",
+   "name_ar": "فيوتشر كير للصناعات الطبية",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامات 20 و40 ألف جنيه في سبتمبر وأكتوبر وديسمبر لتأخر القوائم، وإنذار في نوفمبر بشأن إفصاح زيادة رأس المال",
+   "event_date": "2026-10-20",
+   "source_url": "https://www.aleqaria.com.eg/post/details/355179/%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+   "severity": "high",
+   "other_events": [
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-09-22",
+     "source_url": "https://amwalalghad.com/2026/09/22/%D8%A7%D9%84%D9%82%D9%8A%D8%AF-%D8%AA%D9%88%D9%82%D8%B9-%D8%BA%D8%B1%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-15-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A8%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9/"
+    },
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-12-02",
+     "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914"
+    }
+   ]
+  },
+  {
+   "symbol": "FIRE",
+   "name_ar": "الاولى للاستثمار والتنمية العقارية",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامات 40 ألف جنيه في أكتوبر وديسمبر لتأخر قوائم السنة المالية 2025 والربعين الأول والثاني 2026",
+   "event_date": "2026-12-02",
+   "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914",
+   "severity": "high",
+   "other_events": [
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-10-20",
+     "source_url": "https://www.egypttelegraph.com/article/288808/%D8%A8%D8%A5%D8%AC%D9%85%D8%A7%D9%84%D9%8A-900-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%BA%D8%B1%D9%85-29"
+    }
+   ]
+  },
+  {
+   "symbol": "GPPL",
+   "name_ar": "جولدن بيراميدز بلازا",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامات 40 ألف جنيه لتأخر القوائم المالية المجمعة ربع السنوية عن مارس ويونيو وسبتمبر 2026",
+   "event_date": "2026-12-02",
+   "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914",
+   "severity": "high",
+   "other_events": [
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-10-20",
+     "source_url": "https://www.egypttelegraph.com/article/288808/%D8%A8%D8%A5%D8%AC%D9%85%D8%A7%D9%84%D9%8A-900-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%BA%D8%B1%D9%85-29"
+    }
+   ]
+  },
+  {
+   "symbol": "INFI",
+   "name_ar": "الاسماعيلية الوطنية للصناعات الغذائية (فوديكو)",
+   "event_type": "insider_rules_violation",
+   "reason_ar": "غرامة 20 ألف جنيه في ديسمبر لمخالفة ضوابط تعاملات المطلعين (المادة 38)",
+   "event_date": "2026-12-08",
+   "source_url": "https://www.youm7.com/story/2026/12/8/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%AD%D8%A7%D8%B3%D8%A8-70-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-5-%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D9%85%D9%82%D9%8A%D8%AF%D8%A9/7647978",
+   "severity": "high",
+   "other_events": []
+  },
+  {
+   "symbol": "KABO",
+   "name_ar": "النصر للملابس والمنسوجات - كابو",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامات 40 و50 ألف جنيه متكررة من سبتمبر إلى ديسمبر لتأخر القوائم المالية عن ديسمبر 2025 ومارس ويونيو وسبتمبر 2026",
+   "event_date": "2026-12-02",
+   "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914",
+   "severity": "high",
+   "other_events": [
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-11-03",
+     "source_url": "https://www.youm7.com/story/2026/11/3/%E2%80%8B%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D9%80-23-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D9%85%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8/7604803"
+    }
+   ]
+  },
+  {
+   "symbol": "OIH",
+   "name_ar": "اوراسكوم للاستثمار القابضه",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامة 40 ألف جنيه في أكتوبر و20 ألف في سبتمبر لتأخر القوائم المستقلة والمجمعة، و10 آلاف جنيه لمخالفتي المادتين 27 و34",
+   "event_date": "2026-10-20",
+   "source_url": "https://www.aleqaria.com.eg/post/details/355179/%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+   "severity": "high",
+   "other_events": [
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-09-22",
+     "source_url": "https://amwalalghad.com/2026/09/22/%D8%A7%D9%84%D9%82%D9%8A%D8%AF-%D8%AA%D9%88%D9%82%D8%B9-%D8%BA%D8%B1%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-15-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A8%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9/"
+    }
+   ]
+  },
+  {
+   "symbol": "SPIN",
+   "name_ar": "الاسكندرية للغزل والنسيج (سبينالكس)",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامات 40 ألف جنيه لتأخر القوائم في نوفمبر وديسمبر، وغرامة 20 ألف جنيه في ديسمبر لمخالفة ضوابط تعاملات المطلعين (المادة 38)",
+   "event_date": "2026-12-02",
+   "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914",
+   "severity": "high",
+   "other_events": [
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-11-24",
+     "source_url": "https://beta.egx.com.eg/ar/news/298613"
+    },
+    {
+     "event_type": "insider_rules_violation",
+     "event_date": "2026-12-08",
+     "source_url": "https://www.youm7.com/story/2026/12/8/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%AD%D8%A7%D8%B3%D8%A8-70-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-5-%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D9%85%D9%82%D9%8A%D8%AF%D8%A9/7647978"
+    }
+   ]
+  },
+  {
+   "symbol": "SPMD",
+   "name_ar": "سبيد ميديكال",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامات 20 و40 ألف جنيه في ثلاث جلسات لجنة قيد (سبتمبر وأكتوبر وديسمبر) لتأخر القوائم المالية المستقلة والمجمعة",
+   "event_date": "2026-12-02",
+   "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914",
+   "severity": "high",
+   "other_events": [
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-10-20",
+     "source_url": "https://www.aleqaria.com.eg/post/details/355179/%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+    }
+   ]
+  },
+  {
+   "symbol": "AALR",
+   "name_ar": "العامة لاستصلاح الاراضي و التنمية و التعمير",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامة 40 ألف جنيه في ديسمبر و10 آلاف في أكتوبر لتأخر القوائم المالية ربع السنوية",
+   "event_date": "2026-12-02",
+   "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914",
+   "severity": "medium",
+   "other_events": [
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-10-20",
+     "source_url": "https://www.egypttelegraph.com/article/288808/%D8%A8%D8%A5%D8%AC%D9%85%D8%A7%D9%84%D9%8A-900-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%BA%D8%B1%D9%85-29"
+    }
+   ]
+  },
+  {
+   "symbol": "ACAMD",
+   "name_ar": "الشركة العربية لادارة وتطوير الاصول",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامات 20 ألف جنيه في أكتوبر وديسمبر، وتكليف بتقديم تقارير إفصاح عن هيكل المساهمين ومجلس الإدارة",
+   "event_date": "2026-12-02",
+   "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914",
+   "severity": "medium",
+   "other_events": [
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-10-20",
+     "source_url": "https://www.aleqaria.com.eg/post/details/355179/%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+    }
+   ]
+  },
+  {
+   "symbol": "AFDI",
+   "name_ar": "الاهلي للتنمية والاستثمار",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامة 40 ألف جنيه في سبتمبر لتأخر القوائم المالية، وتنبيه في أكتوبر لعدم تقديم محضر الجمعية العامة",
+   "event_date": "2026-09-23",
+   "source_url": "https://www.cairo24.com/2499477",
+   "severity": "medium",
+   "other_events": [
+    {
+     "event_type": "disclosure_warning",
+     "event_date": "2026-10-20",
+     "source_url": "https://www.egypttelegraph.com/article/288808/%D8%A8%D8%A5%D8%AC%D9%85%D8%A7%D9%84%D9%8A-900-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%BA%D8%B1%D9%85-29"
+    }
+   ]
+  },
+  {
+   "symbol": "AMII",
+   "name_ar": "العربية للصناعات المعدنية والاستثمارات الصناعية",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامة 40 ألف جنيه في أكتوبر و10 آلاف جنيه في ديسمبر لتأخر القوائم المالية",
+   "event_date": "2026-10-20",
+   "source_url": "https://www.egypttelegraph.com/article/288808/%D8%A8%D8%A5%D8%AC%D9%85%D8%A7%D9%84%D9%8A-900-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%BA%D8%B1%D9%85-29",
+   "severity": "medium",
+   "other_events": [
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-12-02",
+     "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914"
+    }
+   ]
+  },
+  {
+   "symbol": "AREH",
+   "name_ar": "المجموعه المصريه العقاريه",
+   "event_type": "regulatory_fine",
+   "reason_ar": "غرامة 50 ألف جنيه لتكرار مخالفة المادة 34 من قواعد القيد والإفصاح",
+   "event_date": "2026-11-03",
+   "source_url": "https://www.youm7.com/story/2026/11/3/%E2%80%8B%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D9%80-23-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D9%85%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8/7604803",
+   "severity": "medium",
+   "other_events": []
+  },
+  {
+   "symbol": "ASPI",
+   "name_ar": "اسباير كابيتال القابضة للاستثمارات المالية",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامات في ثلاث جلسات لجنة قيد (سبتمبر ونوفمبر وديسمبر) لتأخر القوائم، وإنذار بشأن إفصاح زيادة رأس المال",
+   "event_date": "2026-12-02",
+   "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914",
+   "severity": "medium",
+   "other_events": [
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-09-22",
+     "source_url": "https://amwalalghad.com/2026/09/22/%D8%A7%D9%84%D9%82%D9%8A%D8%AF-%D8%AA%D9%88%D9%82%D8%B9-%D8%BA%D8%B1%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-15-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A8%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9/"
+    },
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-11-24",
+     "source_url": "https://beta.egx.com.eg/ar/news/298613"
+    }
+   ]
+  },
+  {
+   "symbol": "CCAP",
+   "name_ar": "القلعة للاستثمارات المالية",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامة 40 ألف جنيه مضاعفة في سبتمبر لتأخر القوائم المالية",
+   "event_date": "2026-09-23",
+   "source_url": "https://www.cairo24.com/2499477",
+   "severity": "medium",
+   "other_events": []
+  },
+  {
+   "symbol": "DOMT",
+   "name_ar": "الصناعات الغذائية العربية-دومتى",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامات في ثلاث جلسات لجنة قيد (سبتمبر ونوفمبر وديسمبر) لتأخر القوائم المالية",
+   "event_date": "2026-12-02",
+   "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914",
+   "severity": "medium",
+   "other_events": [
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-09-22",
+     "source_url": "https://amwalalghad.com/2026/09/22/%D8%A7%D9%84%D9%82%D9%8A%D8%AF-%D8%AA%D9%88%D9%82%D8%B9-%D8%BA%D8%B1%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-15-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A8%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9/"
+    },
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-11-24",
+     "source_url": "https://beta.egx.com.eg/ar/news/298613"
+    }
+   ]
+  },
+  {
+   "symbol": "EALR",
+   "name_ar": "العربية لاستصلاح الاراضي",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامة 40 ألف جنيه في سبتمبر لتأخر القوائم المستقلة ربع السنوية، وغرامات أصغر في أكتوبر وديسمبر",
+   "event_date": "2026-09-23",
+   "source_url": "https://www.cairo24.com/2499477",
+   "severity": "medium",
+   "other_events": [
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-10-20",
+     "source_url": "https://www.egypttelegraph.com/article/288808/%D8%A8%D8%A5%D8%AC%D9%85%D8%A7%D9%84%D9%8A-900-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%BA%D8%B1%D9%85-29"
+    },
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-12-02",
+     "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914"
+    }
+   ]
+  },
+  {
+   "symbol": "EAST",
+   "name_ar": "الشرقية - ايسترن كومباني",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامة 40 ألف جنيه في سبتمبر لتأخر القوائم المجمعة عن مارس ويونيو 2026",
+   "event_date": "2026-09-23",
+   "source_url": "https://www.cairo24.com/2499477",
+   "severity": "medium",
+   "other_events": []
+  },
+  {
+   "symbol": "EGTS",
+   "name_ar": "المصرية للمنتجعات السياحية",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامة 40 ألف جنيه لتأخر القوائم المستقلة والمجمعة عن يونيو وسبتمبر 2026",
+   "event_date": "2026-12-02",
+   "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914",
+   "severity": "medium",
+   "other_events": []
+  },
+  {
+   "symbol": "GMCI",
+   "name_ar": "مجموعة جى . أم . سى للاستثمارات الصناعية و التجارية المالية",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامة 40 ألف جنيه في أكتوبر و10 آلاف في ديسمبر لتأخر القوائم ومخالفات الإفصاح",
+   "event_date": "2026-10-20",
+   "source_url": "https://www.egypttelegraph.com/article/288808/%D8%A8%D8%A5%D8%AC%D9%85%D8%A7%D9%84%D9%8A-900-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%BA%D8%B1%D9%85-29",
+   "severity": "medium",
+   "other_events": [
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-12-02",
+     "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914"
+    }
+   ]
+  },
+  {
+   "symbol": "RREI",
+   "name_ar": "الاستثمار العقاري العربي - اليكو",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامة 40 ألف جنيه في أكتوبر و10 آلاف في ديسمبر لتأخر القوائم ومخالفات إفصاح",
+   "event_date": "2026-10-20",
+   "source_url": "https://www.egypttelegraph.com/article/288808/%D8%A8%D8%A5%D8%AC%D9%85%D8%A7%D9%84%D9%8A-900-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%BA%D8%B1%D9%85-29",
+   "severity": "medium",
+   "other_events": [
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-12-08",
+     "source_url": "https://www.youm7.com/story/2026/12/8/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%AD%D8%A7%D8%B3%D8%A8-70-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-5-%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D9%85%D9%82%D9%8A%D8%AF%D8%A9/7647978"
+    }
+   ]
+  },
+  {
+   "symbol": "SVCE",
+   "name_ar": "جنوب الوادى للاسمنت",
+   "event_type": "late_financial_statements",
+   "reason_ar": "غرامة 40 ألف جنيه في أكتوبر لتأخر القوائم المجمعة، وغرامات أصغر في نوفمبر وديسمبر",
+   "event_date": "2026-10-20",
+   "source_url": "https://www.aleqaria.com.eg/post/details/355179/%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+   "severity": "medium",
+   "other_events": [
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-11-24",
+     "source_url": "https://beta.egx.com.eg/ar/news/298613"
+    },
+    {
+     "event_type": "regulatory_fine",
+     "event_date": "2026-12-02",
+     "source_url": "https://www.youm7.com/story/2026/12/2/845-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-41-%D8%B4%D8%B1%D9%83%D8%A9-%D9%8843-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AD%D8%AA/7640914"
+    }
+   ]
+  },
+  {
+   "symbol": "UEFM",
+   "name_ar": "مطاحن مصر العليا",
+   "event_type": "insider_rules_violation",
+   "reason_ar": "غرامة 10 آلاف جنيه في ديسمبر لمخالفة ضوابط تعاملات المطلعين (المادة 38)",
+   "event_date": "2026-12-08",
+   "source_url": "https://www.youm7.com/story/2026/12/8/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%AD%D8%A7%D8%B3%D8%A8-70-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-5-%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D9%85%D9%82%D9%8A%D8%AF%D8%A9/7647978",
+   "severity": "medium",
+   "other_events": []
+  }
+ ]
+}

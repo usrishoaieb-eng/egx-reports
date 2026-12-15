@@ -107,22 +107,22 @@
    "turnover_session_egp": 503041825,
    "liquidity_class_ar": "متداول",
    "avg_turnover_egp_20": null,
-   "entry": 715.49,
-   "stop": 701.4196,
-   "target1": 757.7011,
-   "target2": 743.6308,
-   "rule_id": "levels_equation_atr",
-   "rule_name_ar": "معادلة ATR (٣×المخاطرة)",
-   "frame_ar": "يومي",
-   "levels_source": "strategy-picks",
+   "entry": null,
+   "stop": null,
+   "target1": null,
+   "target2": null,
+   "rule_id": null,
+   "rule_name_ar": null,
+   "frame_ar": null,
+   "levels_source": null,
    "sources_n": 1,
    "score_10": null,
    "rank": 17,
-   "levels_note_ar": "المستويات من معادلة ATR (٣×المخاطرة) مش من قاعدة بعينها.",
-   "target2_source": "computed_2r",
-   "target2_note_ar": "هدف تاني محسوب: الدخول + ٢ × (الدخول − الوقف) = 715.49 + ٢ × (715.49 − 701.4196). مفيش هدف مستقل تاني في الفيدات.",
-   "risk_pct": 1.97,
-   "pick_eligible": true,
+   "levels_note_ar": "سلسلة الشموع عندنا بمقياس مختلف عن سعر السوق (سعر الماسح 715.0 مقابل آخر إغلاق عندنا 71.05000305175781، فرق ×10.06) — سلسلة مش موثوقة، فمفيش شارت ولا مستوى بيتنشر لها.",
+   "target2_source": null,
+   "target2_note_ar": null,
+   "risk_pct": null,
+   "pick_eligible": false,
    "tradability": "متداول",
    "tradability_reason_ar": "متوسط التداول 503041825 جنيه فوق أرضية 1000000 جنيه.",
    "gate_ar": "متداول",
@@ -137,7 +137,10 @@
    "news_next_event_date": "2026-12-23",
    "news_next_event_type_ar": "توزيعات: تاريخ استحقاق",
    "news_stale_ar": null,
-   "news_flag": false
+   "news_flag": false,
+   "series_unreliable": true,
+   "series_unreliable_ar": "سلسلة الشموع عندنا بمقياس مختلف عن سعر السوق (سعر الماسح 715.0 مقابل آخر إغلاق عندنا 71.05000305175781، فرق ×10.06) — سلسلة مش موثوقة، فمفيش شارت ولا مستوى بيتنشر لها.",
+   "target2_rule_ar": null
   },
   "COMI": {
    "symbol": "COMI",
@@ -354,7 +357,13 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": "مفيش أخبار حديثة — أحدث بند بتاريخ 2025-09-22 (قبل 448 يوم).",
-   "news_flag": false
+   "news_flag": false,
+   "series_gap": {
+    "date": "2026-09-28",
+    "prev_date": "2026-09-27",
+    "ratio": 0.3034
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×0.3034 بتاريخ 2026-09-28 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "ZMID": {
    "symbol": "ZMID",
@@ -647,7 +656,13 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "series_gap": {
+    "date": "2026-08-10",
+    "prev_date": "2026-08-09",
+    "ratio": 1.3075
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×1.3075 بتاريخ 2026-08-10 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "GTWL": {
    "symbol": "GTWL",
@@ -688,7 +703,13 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": true
+   "news_flag": true,
+   "series_gap": {
+    "date": "2026-11-29",
+    "prev_date": "2026-11-26",
+    "ratio": 0.3368
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×0.3368 بتاريخ 2026-11-29 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "HRHO": {
    "symbol": "HRHO",
@@ -893,7 +914,13 @@
    "news_next_event_date": "2026-12-17",
    "news_next_event_type_ar": "توزيعات: تاريخ استحقاق",
    "news_stale_ar": "مفيش أخبار حديثة — أحدث بند بتاريخ 2026-04-15 (قبل 243 يوم).",
-   "news_flag": false
+   "news_flag": false,
+   "series_gap": {
+    "date": "2026-08-11",
+    "prev_date": "2026-08-10",
+    "ratio": 1.2956
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×1.2956 بتاريخ 2026-08-11 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "MPCI": {
    "symbol": "MPCI",
@@ -934,7 +961,13 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "series_gap": {
+    "date": "2026-08-11",
+    "prev_date": "2026-08-10",
+    "ratio": 1.2698
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×1.2698 بتاريخ 2026-08-11 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "PHDC": {
    "symbol": "PHDC",
@@ -1399,7 +1432,13 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": "مفيش أخبار حديثة — أحدث بند بتاريخ 2026-04-29 (قبل 229 يوم).",
-   "news_flag": false
+   "news_flag": false,
+   "series_gap": {
+    "date": "2026-09-28",
+    "prev_date": "2026-09-27",
+    "ratio": 0.2542
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×0.2542 بتاريخ 2026-09-28 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "MFPC": {
    "symbol": "MFPC",
@@ -1651,7 +1690,13 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "series_gap": {
+    "date": "2026-08-23",
+    "prev_date": "2026-08-20",
+    "ratio": 0.5738
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×0.5738 بتاريخ 2026-08-23 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "KORA": {
    "symbol": "KORA",
@@ -2026,7 +2071,13 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": "مفيش أخبار حديثة — أحدث بند بتاريخ 2026-05-07 (قبل 221 يوم).",
-   "news_flag": false
+   "news_flag": false,
+   "series_gap": {
+    "date": "2026-08-11",
+    "prev_date": "2026-08-10",
+    "ratio": 1.2688
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×1.2688 بتاريخ 2026-08-11 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "SVCE": {
    "symbol": "SVCE",
@@ -2114,7 +2165,13 @@
    "news_flag": true,
    "levels_rule_ar": "ارتداد من البيفوت",
    "levels_source_ar": "library-picks",
-   "levels_rule_feed": "library-picks"
+   "levels_rule_feed": "library-picks",
+   "series_gap": {
+    "date": "2026-09-20",
+    "prev_date": "2026-09-17",
+    "ratio": 0.6731
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×0.6731 بتاريخ 2026-09-20 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "VLMRA": {
    "symbol": "VLMRA",
@@ -2829,7 +2886,13 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": true
+   "news_flag": true,
+   "series_gap": {
+    "date": "2026-11-03",
+    "prev_date": "2026-11-02",
+    "ratio": 0.6714
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×0.6714 بتاريخ 2026-11-03 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "SCEM": {
    "symbol": "SCEM",
@@ -3034,7 +3097,13 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": "مفيش أخبار حديثة — أحدث بند بتاريخ 2026-04-21 (قبل 237 يوم).",
-   "news_flag": false
+   "news_flag": false,
+   "series_gap": {
+    "date": "2026-06-29",
+    "prev_date": "2026-06-28",
+    "ratio": 0.5035
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×0.5035 بتاريخ 2026-06-29 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "MBSC": {
    "symbol": "MBSC",
@@ -3075,7 +3144,13 @@
    "news_next_event_date": "2026-12-18",
    "news_next_event_type_ar": "توزيعات: تاريخ استحقاق",
    "news_stale_ar": "مفيش أخبار حديثة — أحدث بند بتاريخ 2025-12-23 (قبل 356 يوم).",
-   "news_flag": false
+   "news_flag": false,
+   "series_gap": {
+    "date": "2026-08-11",
+    "prev_date": "2026-08-10",
+    "ratio": 1.2502
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×1.2502 بتاريخ 2026-08-11 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "GOUR": {
    "symbol": "GOUR",
@@ -4435,7 +4510,13 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": "مفيش أخبار حديثة — أحدث بند بتاريخ 2026-05-14 (قبل 214 يوم).",
-   "news_flag": false
+   "news_flag": false,
+   "series_gap": {
+    "date": "2026-07-28",
+    "prev_date": "2026-07-27",
+    "ratio": 0.7855
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×0.7855 بتاريخ 2026-07-28 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "ELKA": {
    "symbol": "ELKA",
@@ -4517,7 +4598,13 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "series_gap": {
+    "date": "2026-10-13",
+    "prev_date": "2026-10-12",
+    "ratio": 0.2344
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×0.2344 بتاريخ 2026-10-13 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "TAQA": {
    "symbol": "TAQA",
@@ -4681,7 +4768,13 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "series_gap": {
+    "date": "2026-08-03",
+    "prev_date": "2026-08-02",
+    "ratio": 0.8
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×0.8 بتاريخ 2026-08-03 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "ELSH": {
    "symbol": "ELSH",
@@ -5257,7 +5350,7 @@
    "sources_n": null,
    "score_10": null,
    "rank": null,
-   "levels_note_ar": "مفيش قاعدة ولا نموذج رشّحه النهاردة، وسيولته متداول — الصف في كون الأسهم بس.",
+   "levels_note_ar": "السلسلة اليومية فيها إغلاق بالسالب (-0.3369520306587219) بتاريخ 2026-07-12 — سلسلة مش موثوقة، فمفيش شارت ولا مستوى بيتنشر لها.",
    "tradability": "متداول",
    "pick_eligible": false,
    "tradability_reason_ar": "متوسط التداول 7841944.526712893 جنيه فوق أرضية 1000000 جنيه.",
@@ -5273,7 +5366,13 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "series_unreliable": true,
+   "series_unreliable_ar": "السلسلة اليومية فيها إغلاق بالسالب (-0.3369520306587219) بتاريخ 2026-07-12 — سلسلة مش موثوقة، فمفيش شارت ولا مستوى بيتنشر لها.",
+   "target2_source": null,
+   "target2_rule_ar": null,
+   "target2_note_ar": null,
+   "risk_pct": null
   },
   "KZPC": {
    "symbol": "KZPC",
@@ -5924,7 +6023,13 @@
    "news_flag": false,
    "levels_rule_ar": "Triple RSI (ثلاثة إغلاقات هابطة وRSI تحت ٣٠)",
    "levels_source_ar": "strategy-picks.symbols",
-   "levels_rule_id": "triple_rsi"
+   "levels_rule_id": "triple_rsi",
+   "series_gap": {
+    "date": "2026-09-28",
+    "prev_date": "2026-09-27",
+    "ratio": 0.7421
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×0.7421 بتاريخ 2026-09-28 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "NINH": {
    "symbol": "NINH",
@@ -6312,7 +6417,13 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": false
+   "news_flag": false,
+   "series_gap": {
+    "date": "2026-11-15",
+    "prev_date": "2026-11-12",
+    "ratio": 0.6191
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×0.6191 بتاريخ 2026-11-15 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "CAED": {
    "symbol": "CAED",
@@ -7056,7 +7167,13 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "series_gap": {
+    "date": "2026-08-11",
+    "prev_date": "2026-08-10",
+    "ratio": 1.2655
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×1.2655 بتاريخ 2026-08-11 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "VERT": {
    "symbol": "VERT",
@@ -7261,7 +7378,13 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": true
+   "news_flag": true,
+   "series_gap": {
+    "date": "2026-09-01",
+    "prev_date": "2026-08-31",
+    "ratio": 0.7646
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×0.7646 بتاريخ 2026-09-01 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "AFDI": {
    "symbol": "AFDI",
@@ -7589,7 +7712,13 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "series_gap": {
+    "date": "2026-10-26",
+    "prev_date": "2026-10-25",
+    "ratio": 0.6089
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×0.6089 بتاريخ 2026-10-26 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "AALR": {
    "symbol": "AALR",
@@ -7671,7 +7800,13 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "series_gap": {
+    "date": "2026-10-25",
+    "prev_date": "2026-10-22",
+    "ratio": 0.8
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×0.8 بتاريخ 2026-10-25 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "ACAP": {
    "symbol": "ACAP",
@@ -7753,7 +7888,13 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "series_gap": {
+    "date": "2026-08-11",
+    "prev_date": "2026-08-10",
+    "ratio": 1.3188
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×1.3188 بتاريخ 2026-08-11 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "NARE": {
    "symbol": "NARE",
@@ -8380,7 +8521,13 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": false
+   "news_flag": false,
+   "series_gap": {
+    "date": "2026-06-29",
+    "prev_date": "2026-06-28",
+    "ratio": 0.5134
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×0.5134 بتاريخ 2026-06-29 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "SUCE": {
    "symbol": "SUCE",
@@ -8544,7 +8691,13 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "series_gap": {
+    "date": "2026-07-28",
+    "prev_date": "2026-07-27",
+    "ratio": 0.5075
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×0.5075 بتاريخ 2026-07-28 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "WCDF": {
    "symbol": "WCDF",
@@ -10360,7 +10513,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "SMPP": {
    "symbol": "SMPP",
@@ -10368,7 +10522,7 @@
    "session": "2026-12-14",
    "for_session": "2026-12-15",
    "close": 90.0,
-   "change_pct": 0,
+   "change_pct": null,
    "currency": "EGP",
    "volume_session": 0,
    "turnover_session_egp": 0,
@@ -10401,7 +10555,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "NDRL": {
    "symbol": "NDRL",
@@ -10409,7 +10564,7 @@
    "session": "2026-12-14",
    "for_session": "2026-12-15",
    "close": 4.69,
-   "change_pct": -16.55,
+   "change_pct": null,
    "currency": "USD",
    "volume_session": 0,
    "turnover_session_egp": 0,
@@ -10442,7 +10597,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "ENPI": {
    "symbol": "ENPI",
@@ -10483,7 +10639,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "RMTV": {
    "symbol": "RMTV",
@@ -10524,7 +10681,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "DCCC": {
    "symbol": "DCCC",
@@ -10549,7 +10707,7 @@
    "sources_n": null,
    "score_10": null,
    "rank": null,
-   "levels_note_ar": "مفيش تداول عليه في الجلسة (حجم صفر) ومفيش مصدر رشّحه.",
+   "levels_note_ar": "سلسلة الشموع عندنا بمقياس مختلف عن سعر السوق (سعر الماسح 10.0 مقابل آخر إغلاق عندنا 1.7000000476837158، فرق ×5.88) — سلسلة مش موثوقة، فمفيش شارت ولا مستوى بيتنشر لها.",
    "tradability": "غير قابل للتداول",
    "pick_eligible": false,
    "tradability_reason_ar": "متوسط التداول 0 جنيه تحت حد 250000 جنيه.",
@@ -10565,7 +10723,14 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة",
+   "series_unreliable": true,
+   "series_unreliable_ar": "سلسلة الشموع عندنا بمقياس مختلف عن سعر السوق (سعر الماسح 10.0 مقابل آخر إغلاق عندنا 1.7000000476837158، فرق ×5.88) — سلسلة مش موثوقة، فمفيش شارت ولا مستوى بيتنشر لها.",
+   "target2_source": null,
+   "target2_rule_ar": null,
+   "target2_note_ar": null,
+   "risk_pct": null
   },
   "ACFR": {
    "symbol": "ACFR",
@@ -10606,7 +10771,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "EGS3E071C013-EGP": {
    "symbol": "EGS3E071C013-EGP",
@@ -10614,7 +10780,7 @@
    "session": "2026-12-14",
    "for_session": "2026-12-15",
    "close": 84.98,
-   "change_pct": 0,
+   "change_pct": null,
    "currency": "EGP",
    "volume_session": 0,
    "turnover_session_egp": 0,
@@ -10647,7 +10813,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "DEIN": {
    "symbol": "DEIN",
@@ -10655,7 +10822,7 @@
    "session": "2026-12-14",
    "for_session": "2026-12-15",
    "close": 8.66,
-   "change_pct": 0.04,
+   "change_pct": null,
    "currency": "EGP",
    "volume_session": 0,
    "turnover_session_egp": 0,
@@ -10688,7 +10855,14 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": true
+   "news_flag": true,
+   "change_state_ar": "مفيش تداول النهاردة",
+   "series_gap": {
+    "date": "2026-11-25",
+    "prev_date": "2026-11-24",
+    "ratio": 1.311
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×1.311 بتاريخ 2026-11-25 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "NAMI": {
    "symbol": "NAMI",
@@ -10729,7 +10903,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "ELAB": {
    "symbol": "ELAB",
@@ -10770,7 +10945,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "MEGM": {
    "symbol": "MEGM",
@@ -10778,7 +10954,7 @@
    "session": "2026-12-14",
    "for_session": "2026-12-15",
    "close": 12.54,
-   "change_pct": 0,
+   "change_pct": null,
    "currency": "EGP",
    "volume_session": 0,
    "turnover_session_egp": 0,
@@ -10811,7 +10987,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "SAIB": {
    "symbol": "SAIB",
@@ -10819,7 +10996,7 @@
    "session": "2026-12-14",
    "for_session": "2026-12-15",
    "close": 2.53,
-   "change_pct": -16.5,
+   "change_pct": null,
    "currency": "USD",
    "volume_session": 0,
    "turnover_session_egp": 0,
@@ -10852,7 +11029,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "NBCC": {
    "symbol": "NBCC",
@@ -10860,7 +11038,7 @@
    "session": "2026-12-14",
    "for_session": "2026-12-15",
    "close": 5.0,
-   "change_pct": 0,
+   "change_pct": null,
    "currency": "EGP",
    "volume_session": 0,
    "turnover_session_egp": 0,
@@ -10893,7 +11071,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "TOUR": {
    "symbol": "TOUR",
@@ -10901,7 +11080,7 @@
    "session": "2026-12-14",
    "for_session": "2026-12-15",
    "close": 10.0,
-   "change_pct": 45.99,
+   "change_pct": null,
    "currency": "EGP",
    "volume_session": 0,
    "turnover_session_egp": 0,
@@ -10934,7 +11113,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "KNGC": {
    "symbol": "KNGC",
@@ -10975,7 +11155,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "NFCI": {
    "symbol": "NFCI",
@@ -11016,7 +11197,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "ALXD": {
    "symbol": "ALXD",
@@ -11024,7 +11206,7 @@
    "session": "2026-12-14",
    "for_session": "2026-12-15",
    "close": 5.0,
-   "change_pct": 0,
+   "change_pct": null,
    "currency": "EGP",
    "volume_session": 0,
    "turnover_session_egp": 0,
@@ -11057,7 +11239,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "EGS65861C014": {
    "symbol": "EGS65861C014",
@@ -11098,7 +11281,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "CID": {
    "symbol": "CID",
@@ -11139,7 +11323,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "BIDI": {
    "symbol": "BIDI",
@@ -11147,7 +11332,7 @@
    "session": "2026-12-14",
    "for_session": "2026-12-15",
    "close": 2.12,
-   "change_pct": 0,
+   "change_pct": null,
    "currency": "EGP",
    "volume_session": 0,
    "turnover_session_egp": 0,
@@ -11180,7 +11365,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "YAYT": {
    "symbol": "YAYT",
@@ -11221,7 +11407,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "POCO": {
    "symbol": "POCO",
@@ -11262,7 +11449,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "ANCC": {
    "symbol": "ANCC",
@@ -11303,7 +11491,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "EPPK": {
    "symbol": "EPPK",
@@ -11311,7 +11500,7 @@
    "session": "2026-12-14",
    "for_session": "2026-12-15",
    "close": 9.78,
-   "change_pct": 0,
+   "change_pct": null,
    "currency": "EGP",
    "volume_session": 0,
    "turnover_session_egp": 0,
@@ -11344,7 +11533,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": true
+   "news_flag": true,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "MMHC": {
    "symbol": "MMHC",
@@ -11385,7 +11575,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "ELNA": {
    "symbol": "ELNA",
@@ -11393,7 +11584,7 @@
    "session": "2026-12-14",
    "for_session": "2026-12-15",
    "close": 41.28,
-   "change_pct": 5.25,
+   "change_pct": null,
    "currency": "EGP",
    "volume_session": 0,
    "turnover_session_egp": 0,
@@ -11426,7 +11617,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": true
+   "news_flag": true,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "NMIN": {
    "symbol": "NMIN",
@@ -11467,7 +11659,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "OCAP": {
    "symbol": "OCAP",
@@ -11508,7 +11701,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "GROV": {
    "symbol": "GROV",
@@ -11549,7 +11743,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "ICLE": {
    "symbol": "ICLE",
@@ -11557,7 +11752,7 @@
    "session": "2026-12-14",
    "for_session": "2026-12-15",
    "close": 15.76,
-   "change_pct": -16.66,
+   "change_pct": null,
    "currency": "EGP",
    "volume_session": 0,
    "turnover_session_egp": 0,
@@ -11590,7 +11785,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "GEOS": {
    "symbol": "GEOS",
@@ -11631,7 +11827,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "EFAC": {
    "symbol": "EFAC",
@@ -11672,7 +11869,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "TRTO": {
    "symbol": "TRTO",
@@ -11680,7 +11878,7 @@
    "session": "2026-12-14",
    "for_session": "2026-12-15",
    "close": 0.06,
-   "change_pct": 0,
+   "change_pct": null,
    "currency": "USD",
    "volume_session": 0,
    "turnover_session_egp": 0,
@@ -11713,7 +11911,14 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة",
+   "series_gap": {
+    "date": "2026-08-17",
+    "prev_date": "2026-08-16",
+    "ratio": 1.4286
+   },
+   "series_gap_ar": "السلسلة اليومية فيها فرق جلسة واحدة ×1.4286 بتاريخ 2026-08-17 (تعديل أسهم/تجزئة مش مطبّق) — المستويات المرسومة قبل التاريخ ده مش مستويات حقيقية."
   },
   "PMSC": {
    "symbol": "PMSC",
@@ -11754,7 +11959,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "EEP": {
    "symbol": "EEP",
@@ -11795,7 +12001,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "SPRK": {
    "symbol": "SPRK",
@@ -11836,7 +12043,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "EGS65101C015": {
    "symbol": "EGS65101C015",
@@ -11877,7 +12085,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "GPPL": {
    "symbol": "GPPL",
@@ -11885,7 +12094,7 @@
    "session": "2026-12-14",
    "for_session": "2026-12-15",
    "close": 1.4,
-   "change_pct": 5.26,
+   "change_pct": null,
    "currency": "USD",
    "volume_session": 0,
    "turnover_session_egp": 0,
@@ -11918,7 +12127,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": true
+   "news_flag": true,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "EGOTH": {
    "symbol": "EGOTH",
@@ -11959,7 +12169,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "EGS65621C012": {
    "symbol": "EGS65621C012",
@@ -12000,7 +12211,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "SIEG": {
    "symbol": "SIEG",
@@ -12041,7 +12253,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "NCGC": {
    "symbol": "NCGC",
@@ -12049,7 +12262,7 @@
    "session": "2026-12-14",
    "for_session": "2026-12-15",
    "close": 52.0,
-   "change_pct": 0,
+   "change_pct": null,
    "currency": "EGP",
    "volume_session": 0,
    "turnover_session_egp": 0,
@@ -12082,7 +12295,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "EGS72L31C011": {
    "symbol": "EGS72L31C011",
@@ -12123,7 +12337,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "SINA": {
    "symbol": "SINA",
@@ -12164,7 +12379,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "APPF": {
    "symbol": "APPF",
@@ -12205,7 +12421,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "NBKE": {
    "symbol": "NBKE",
@@ -12213,7 +12430,7 @@
    "session": "2026-12-14",
    "for_session": "2026-12-15",
    "close": 33.01,
-   "change_pct": 0,
+   "change_pct": null,
    "currency": "EGP",
    "volume_session": 0,
    "turnover_session_egp": 0,
@@ -12246,7 +12463,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "SPHT": {
    "symbol": "SPHT",
@@ -12254,7 +12472,7 @@
    "session": "2026-12-14",
    "for_session": "2026-12-15",
    "close": 1.42,
-   "change_pct": 2.9,
+   "change_pct": null,
    "currency": "USD",
    "volume_session": 0,
    "turnover_session_egp": 0,
@@ -12287,7 +12505,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "HDST": {
    "symbol": "HDST",
@@ -12328,7 +12547,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "PACH": {
    "symbol": "PACH",
@@ -12336,7 +12556,7 @@
    "session": "2026-12-14",
    "for_session": "2026-12-15",
    "close": 85.0,
-   "change_pct": 0,
+   "change_pct": null,
    "currency": "EGP",
    "volume_session": 0,
    "turnover_session_egp": 0,
@@ -12369,7 +12589,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "MISR": {
    "symbol": "MISR",
@@ -12377,7 +12598,7 @@
    "session": "2026-12-14",
    "for_session": "2026-12-15",
    "close": 5.51,
-   "change_pct": -4.67,
+   "change_pct": null,
    "currency": "EGP",
    "volume_session": 0,
    "turnover_session_egp": 0,
@@ -12410,7 +12631,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   },
   "MITR": {
    "symbol": "MITR",
@@ -12451,7 +12673,8 @@
    "news_next_event_date": null,
    "news_next_event_type_ar": null,
    "news_stale_ar": null,
-   "news_flag": null
+   "news_flag": null,
+   "change_state_ar": "مفيش تداول النهاردة"
   }
  },
  "counts": {
@@ -12461,7 +12684,11 @@
   "no_levels_n": 262,
   "annotated_records_n": 266,
   "target2_independent_n": 2,
-  "target2_computed_2r_n": 34
+  "target2_computed_2r_n": 34,
+  "change_null_n": 52,
+  "zero_turnover_n": 52,
+  "series_gap_n": 26,
+  "series_unreliable_n": 3
  },
  "precedence_ar": "مستويات القاعدة نفسها من strategy-picks.readings، ثم معادلة ATR من strategy-picks، ثم library-picks، ثم pattern-picks. سهم واحد = مجموعة واحدة؛ لو مصدرين اختلفوا السجل بيحمل مجموعة واحدة واسم مصدرها، والاختلاف مش بينشر كمجموعة تانية.",
  "fields_ar": {
@@ -12472,7 +12699,9 @@
   "liquidity_class_ar": "من قيمة تداول الجلسة نفسها: متداول ≥ ١ مليون جنيه، سيولة ضعيفة ≥ ٢٥٠ ألف، غير قابل للتداول أقل من كده. مش متوسط ٢٠ جلسة.",
   "tradability": "حالة السهم للتداول: التصنيف السوقي، ومكتوب «بلا مستويات» لو مفيش مستويات كاملة.",
   "levels_note_ar": "سبب مكتوب لأي شيء ناقص أو مشتق أو تحت بوابة المخاطرة.",
-  "news_*": "حقول مسطّحة مش كائن متداخل: news_n عدد البنود المنشورة، news_latest_item_date أحدث بند حدث بالفعل (مش تاريخ مستقبلي)، news_next_event_date أقرب حدث معلن ولسه جاي، news_latest_item_age_days عمر أحدث بند بالأيام، news_stale_ar بيتكتب لو أحدث بند أقدم من ١٢٠ يوم، news_flag = فيه بند مادي في آخر ٥ جلسات."
+  "news_*": "حقول مسطّحة مش كائن متداخل: news_n عدد البنود المنشورة، news_latest_item_date أحدث بند حدث بالفعل (مش تاريخ مستقبلي)، news_next_event_date أقرب حدث معلن ولسه جاي، news_latest_item_age_days عمر أحدث بند بالأيام، news_stale_ar بيتكتب لو أحدث بند أقدم من ١٢٠ يوم، news_flag = فيه بند مادي في آخر ٥ جلسات.",
+  "change_pct": "نسبة التغير من إغلاق الجلسة السابقة. null على سهم كمية تداوله صفر: مفيش تداول النهاردة، وأي نسبة كانت هتطلع هي الحركة من آخر إغلاق متداول — فبتتشال.",
+  "change_state_ar": "«مفيش تداول النهاردة» على صفوف صفر كمية، وnull على اللي اتداول."
  },
  "note_ar": "ملف واحد لكل سهم: أي شاشة تقرا منه الأرقام بدل ما تعيد حسابها.",
  "gates_ref": {
@@ -12481,6 +12710,7 @@
   "min_avg_turnover_egp_20": 1000000
  },
  "canonical_rule_ar": "مستوى واحد لكل سهم: strategy-picks.symbols (الفريم اليومي للقاعدة الأعلى)، ثم library-picks، ثم pattern-picks. أي اختلاف مع قاعدة بعينها معلَّم في source_levels.",
- "updated_at": "2026-12-15T04:21:01+02:00",
- "stamp_note_ar": "الطابع ده وقت كتابة الملف نفسه."
+ "updated_at": "2026-12-15T06:26:56+02:00",
+ "stamp_note_ar": "الطابع ده وقت كتابة الملف نفسه.",
+ "series_gaps_note_ar": "الرموز اللي سلسلتها اليومية فيها فرق جلسة واحدة أكبر من ٢٠٪ (تعديل أسهم/تجزئة مش مطبّق) موسومة بـseries_gap وتاريخ الفرق ونسبته. والرمز اللي سلسلته مش موثوقة (مقياس مختلف عن السوق أو إغلاق بالسالب) مفيش له مستويات خالص ومش مرشَّح، والسبب في levels_note_ar. مفيش سعر ولا نسبة اتغيرت."
 }

@@ -1,16 +1,16 @@
 {
  "v": 1,
  "kind": "pick-scoreboard",
- "updated_at": "2026-12-16T15:33:05+02:00",
+ "updated_at": "2026-12-16T16:07:38+02:00",
  "life_cap_sessions": 10,
  "method_ar": "كل ترشيح بيتسجل مرة واحدة يوم النشر بسعره ومستوياته، وبيتقيم على أعلى/أدنى الإغلاقات الحقيقية بعده: لمس الهدف أولًا = هدف، لمس الوقف أولًا = وقف، وبعد 10 جلسات = انتهت المدة بسعر آخر إغلاق. المفتوح ما بيتحسبش نجاح أبدًا. الافتراض المعلن: التنفيذ عند سعر الدخول المنشور (مستوى)، مش عند افتتاح الجلسة.",
  "no_retro_fit_ar": "السجل يبدأ من أول تشغيل بعد إطلاقه؛ الصفوف التاريخية المستعادة (أرشيف ٩٩٢ استدعاءً) مش ترشيحات منشورة، فمش داخلة في السجل.",
- "rows_before_collapse": 207,
- "rows_n": 50,
+ "rows_before_collapse": 209,
+ "rows_n": 51,
  "levels_basis_ar": "البورد بيقيّم المستويات المنشورة في الفيدات (strategy-picks / library-picks / pattern-picks) مش المحفوظة وقت التسجيل. عدد الصفوف اللي اتصحّحت مستوياتها: 16. النسخة القديمة محفوظة في out/track/scoreboard_legacy.json للمراجعة.",
  "levels_overridden_n": 16,
- "count": 50,
- "open_n": 49,
+ "count": 51,
+ "open_n": 50,
  "closed_n": 1,
  "avg_closed_return_pct": 2.37,
  "rows": [
@@ -34,7 +34,7 @@
    "return_pct": 0.75,
    "sessions_open": 1,
    "closed_at": null,
-   "rules_n": 21,
+   "rules_n": 22,
    "rules_ar": [
     "exit_3r_10s",
     "exit_3r_20s",
@@ -56,7 +56,8 @@
     "patterns_240",
     "patterns_60",
     "bollinger_upper_break",
-    "donchian20_break"
+    "donchian20_break",
+    "pattern_triple_bottom_filtered"
    ],
    "rule_ids": [
     "exit_3r_10s",
@@ -79,9 +80,10 @@
     "patterns_240",
     "patterns_60",
     "bollinger_upper_break",
-    "donchian20_break"
+    "donchian20_break",
+    "pattern_triple_bottom_filtered"
    ],
-   "duplicate_rows_n": 20
+   "duplicate_rows_n": 21
   },
   {
    "for_session": "2026-12-15",
@@ -982,13 +984,6 @@
    "entry": 33.9471,
    "stop": 32.835,
    "target": 37.2835,
-   "journal_levels": {
-    "entry": 33.9471,
-    "stop": 32.835,
-    "target": 37.2835,
-    "scope_ar": "المستويات اللي السطر اتسجل بيها."
-   },
-   "graded_levels_source_ar": "المستوى المعروض للسهم (سجل السهم)",
    "status": "مفتوح",
    "return_pct": null,
    "sessions_open": 0,
@@ -1558,6 +1553,17 @@
    "expectancy_pct": null
   },
   {
+   "rule_id": "pattern_inverse_hs",
+   "n": 3,
+   "target": 0,
+   "stop": 0,
+   "open": 3,
+   "expired": 0,
+   "hit_rate_pct": null,
+   "avg_return_pct": 0.0,
+   "expectancy_pct": null
+  },
+  {
    "rule_id": "triple_rsi",
    "n": 3,
    "target": 0,
@@ -1610,17 +1616,6 @@
    "expired": 0,
    "hit_rate_pct": null,
    "avg_return_pct": null,
-   "expectancy_pct": null
-  },
-  {
-   "rule_id": "pattern_inverse_hs",
-   "n": 2,
-   "target": 0,
-   "stop": 0,
-   "open": 2,
-   "expired": 0,
-   "hit_rate_pct": null,
-   "avg_return_pct": 0.0,
    "expectancy_pct": null
   },
   {
@@ -1802,6 +1797,17 @@
    "expectancy_pct": null
   },
   {
+   "family": "نموذج الرأس والكتفين المقلوب",
+   "n": 3,
+   "target": 0,
+   "stop": 0,
+   "open": 3,
+   "expired": 0,
+   "hit_rate_pct": null,
+   "avg_return_pct": 0.0,
+   "expectancy_pct": null
+  },
+  {
    "family": "spec_momentum_60",
    "n": 2,
    "target": 0,
@@ -1868,17 +1874,6 @@
    "expectancy_pct": null
   },
   {
-   "family": "نموذج الرأس والكتفين المقلوب",
-   "n": 2,
-   "target": 0,
-   "stop": 0,
-   "open": 2,
-   "expired": 0,
-   "hit_rate_pct": null,
-   "avg_return_pct": 0.0,
-   "expectancy_pct": null
-  },
-  {
    "family": "spec_pullback_240",
    "n": 1,
    "target": 0,
@@ -1926,10 +1921,10 @@
  "by_source": [
   {
    "source": "استراتيجية",
-   "n": 24,
+   "n": 25,
    "target": 1,
    "stop": 0,
-   "open": 23,
+   "open": 24,
    "expired": 0,
    "hit_rate_pct": 100.0,
    "avg_return_pct": -0.07,

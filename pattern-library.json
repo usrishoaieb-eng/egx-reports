@@ -1,13 +1,13 @@
 {
  "v": 1,
  "kind": "pattern-library-feed",
- "generated": "2026-12-14T18:08:52+02:00",
- "for_session": "2026-12-15",
- "session_date": "2026-12-14",
+ "generated": "2026-12-16T06:59:11+02:00",
+ "for_session": "2026-12-16",
+ "session_date": "2026-12-15",
  "basis": {
-  "engine_feed": "pattern-alerts.json",
-  "engine_updated": "2026-12-14T14:48:03+02:00",
-  "symbols_scanned": 298,
+  "engine_feed": "pattern-shapes.json",
+  "engine_updated": "2026-12-16T06:59:11+02:00",
+  "symbols_scanned": 297,
   "frames": [
    "60",
    "240",
@@ -22,429 +22,76 @@
   "library_positive": 94,
   "library_negative": 41,
   "library_all": 135,
-  "matched_pattern_types": 9,
-  "zero_match_pattern_types": 85,
-  "matched_rows": 11,
-  "positive_with_backtest": 8,
-  "positive_without_backtest": 86,
+  "matched_pattern_types": 52,
+  "zero_match_pattern_types": 83,
+  "matched_rows": 117,
+  "positive_with_backtest": 80,
+  "positive_without_backtest": 14,
   "positive_approx_definition": 23,
-  "rows_state_known": 1,
-  "rows_confirmed": 1,
-  "rows_forming": 0,
+  "rows_state_known": 117,
+  "rows_confirmed": 25,
+  "rows_forming": 79,
   "positive_by_family": {
+   "هارمونيك": 23,
    "نماذج سعرية": 37,
-   "شموع": 34,
-   "هارمونيك": 23
+   "شموع": 34
   }
  },
  "library": [
   {
-   "k": "baby",
-   "name": "طفل مهجور صاعد",
-   "family": "شموع",
-   "approx_definition": false,
+   "k": "abat",
+   "name": "هارمونيك Alt Bat صاعد - تعريف تقريبي",
+   "family": "هارمونيك",
+   "approx_definition": true,
    "has_backtest": false,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
   },
   {
-   "k": "belt",
-   "name": "Belt Hold صاعد",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "beng",
-   "name": "ابتلاع صاعد",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": true,
-   "status": "matched",
-   "match_count": 1,
-   "matches": [
-    {
-     "symbol": "VERT",
-     "frame": "1D",
-     "state": null
-    }
-   ],
-   "note": null
-  },
-  {
-   "k": "bhar",
-   "name": "هارامي صاعد",
-   "family": "شموع",
+   "k": "abcd",
+   "name": "هارمونيك ABCD صاعد",
+   "family": "هارمونيك",
    "approx_definition": false,
    "has_backtest": true,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": null
-  },
-  {
-   "k": "cbs",
-   "name": "بلعة الطفل المخفي",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "dfly",
-   "name": "دوجي اليعسوب",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "dstar",
-   "name": "نجمة دوجي صاعدة",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "hammer",
-   "name": "مطرقة",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": true,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": null
-  },
-  {
-   "k": "hcross",
-   "name": "هارامي كروس",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "hpig",
-   "name": "حمامة الهدى (Homing Pigeon)",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "ihammer",
-   "name": "مطرقة مقلوبة",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "kick",
-   "name": "Kicker صاعد",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "krev",
-   "name": "انعكاس رئيسي صاعد (Key Reversal)",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "ladder",
-   "name": "قاع السلم",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "llDoji",
-   "name": "دوجي طويل الأرجل عند دعم",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "maru",
-   "name": "ماروبوزو صاعد",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "mathold",
-   "name": "Mat Hold",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "mdoji",
-   "name": "نجمة الصباح دوجي",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "meet",
-   "name": "خطوط ملتقية صاعدة",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "mlow",
-   "name": "قاع متطابق",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "mstar",
-   "name": "نجمة الصباح",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": true,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": null
-  },
-  {
-   "k": "pierc",
-   "name": "رمح مخترق (Piercing)",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "r3m",
-   "name": "ثلاث طرق صاعدة",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "sbs",
-   "name": "خطين أبيضين متجاورين",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "sepl",
-   "name": "خطوط فاصلة صاعدة",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "sitn",
-   "name": "ثلاث نجوم الجنوب",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "stick",
-   "name": "ساندويتش العصا",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "tasuki",
-   "name": "فجوة تاسوكي صاعدة",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "tiu",
-   "name": "ثلاثة داخل صاعد",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "tls",
-   "name": "ثلاث خطوط ضاربة (Three Line Strike)",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "tou",
-   "name": "ثلاثة خارج صاعد",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "tristar",
-   "name": "ثلاث نجوم دوجي (Tri-Star) صاعد",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "tweez",
-   "name": "قاع الملقاط",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "matched",
-   "match_count": 1,
-   "matches": [
-    {
-     "symbol": "SUGR",
-     "frame": "1W",
-     "state": null
-    }
-   ],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "u3r",
-   "name": "ثلاثة أنهار فريدة",
-   "family": "شموع",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
   },
   {
    "k": "achan",
    "name": "قناة صاعدة (ارتداد)",
    "family": "نماذج سعرية",
    "approx_definition": false,
-   "has_backtest": false,
+   "has_backtest": true,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
   },
   {
    "k": "adam",
    "name": "آدم وحواء (قاع مزدوج)",
    "family": "نماذج سعرية",
    "approx_definition": false,
-   "has_backtest": false,
+   "has_backtest": true,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "adv",
+   "name": "كتلة التقدم (Advance Block)",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
   },
   {
    "k": "atri",
@@ -455,85 +102,465 @@
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": null
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "babn",
+   "name": "طفل مهجور هابط",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": false,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "baby",
+   "name": "طفل مهجور صاعد",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": false,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
   },
   {
    "k": "barr",
    "name": "انعكاس النتوء والركض (Bump & Run)",
    "family": "نماذج سعرية",
    "approx_definition": false,
-   "has_backtest": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "bat",
+   "name": "هارمونيك Bat صاعد",
+   "family": "هارمونيك",
+   "approx_definition": false,
+   "has_backtest": true,
    "status": "matched",
-   "match_count": 1,
+   "match_count": 10,
    "matches": [
     {
-     "symbol": "MAAL",
-     "frame": "1D",
-     "state": null
+     "symbol": "ABUK",
+     "frame": "1D"
+    },
+    {
+     "symbol": "ALCN",
+     "frame": "1D"
+    },
+    {
+     "symbol": "ARAB",
+     "frame": "1D"
+    },
+    {
+     "symbol": "CFGH",
+     "frame": "1D"
+    },
+    {
+     "symbol": "GBCO",
+     "frame": "1D"
+    },
+    {
+     "symbol": "GGCC",
+     "frame": "1D"
+    },
+    {
+     "symbol": "NHPS",
+     "frame": "1D"
+    },
+    {
+     "symbol": "RMDA",
+     "frame": "1D"
+    },
+    {
+     "symbol": "SPMD",
+     "frame": "1D"
+    },
+    {
+     "symbol": "UEFM",
+     "frame": "1D"
     }
    ],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "bbat",
+   "name": "الخفاش الهابط",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": false,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "bbelt",
+   "name": "حزام هابط (Belt Hold)",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "bbox",
+   "name": "كسر صندوق لتحت",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "bbutterfly",
+   "name": "الفراشة الهابطة",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
   },
   {
    "k": "bcast",
    "name": "قاع متوسع (ميجافون)",
    "family": "نماذج سعرية",
    "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "bcnt",
+   "name": "هجوم مضاد هابط",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
    "has_backtest": false,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "bcrab",
+   "name": "السلطعون الهابط",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": false,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
   },
   {
    "k": "bdiv",
    "name": "دايفرجنس صاعد (RSI)",
    "family": "نماذج سعرية",
    "approx_definition": false,
-   "has_backtest": false,
+   "has_backtest": true,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "bdvg",
+   "name": "تباعد هابط مع RSI",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "belt",
+   "name": "Belt Hold صاعد",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "beng",
+   "name": "ابتلاع صاعد",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 14,
+   "matches": [
+    {
+     "symbol": "AMPI",
+     "frame": "240"
+    },
+    {
+     "symbol": "CIEB",
+     "frame": "240"
+    },
+    {
+     "symbol": "EGBE",
+     "frame": "1D"
+    },
+    {
+     "symbol": "FTNS",
+     "frame": "240"
+    },
+    {
+     "symbol": "ICID",
+     "frame": "1D"
+    },
+    {
+     "symbol": "IFAP",
+     "frame": "1D"
+    },
+    {
+     "symbol": "NCCW",
+     "frame": "240"
+    },
+    {
+     "symbol": "NEDA",
+     "frame": "240"
+    },
+    {
+     "symbol": "TWSA",
+     "frame": "1D"
+    },
+    {
+     "symbol": "VERT",
+     "frame": "1D"
+    },
+    {
+     "symbol": "AIFI",
+     "frame": "240"
+    },
+    {
+     "symbol": "CCAP",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "bflag",
+   "name": "علم هابط (Bear Flag)",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
   },
   {
    "k": "bgap",
    "name": "فجوة انفصالية صاعدة",
    "family": "نماذج سعرية",
    "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "bgartley",
+   "name": "جارتلي هابط",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "bhar",
+   "name": "هارامي صاعد",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 7,
+   "matches": [
+    {
+     "symbol": "AMES",
+     "frame": "240"
+    },
+    {
+     "symbol": "EFIH",
+     "frame": "240"
+    },
+    {
+     "symbol": "FTNS",
+     "frame": "1D"
+    },
+    {
+     "symbol": "MPCO",
+     "frame": "240"
+    },
+    {
+     "symbol": "NCCW",
+     "frame": "1D"
+    },
+    {
+     "symbol": "VERT",
+     "frame": "240"
+    },
+    {
+     "symbol": "IBCT",
+     "frame": "1D"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "bkick",
+   "name": "ركلة هابطة (Kicker)",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
    "has_backtest": false,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "bmaru",
+   "name": "ماروبوزو هابط",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 93,
+   "matches": [
+    {
+     "symbol": "ADCI",
+     "frame": "240"
+    },
+    {
+     "symbol": "AFDI",
+     "frame": "240"
+    },
+    {
+     "symbol": "AFMC",
+     "frame": "240"
+    },
+    {
+     "symbol": "AMIA",
+     "frame": "240"
+    },
+    {
+     "symbol": "AMII",
+     "frame": "240"
+    },
+    {
+     "symbol": "APSW",
+     "frame": "240"
+    },
+    {
+     "symbol": "AREH",
+     "frame": "240"
+    },
+    {
+     "symbol": "ASPI",
+     "frame": "240"
+    },
+    {
+     "symbol": "ATLC",
+     "frame": "240"
+    },
+    {
+     "symbol": "ATQA",
+     "frame": "240"
+    },
+    {
+     "symbol": "BINV",
+     "frame": "240"
+    },
+    {
+     "symbol": "CIEB",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
   },
   {
    "k": "bob",
    "name": "قاعدة فوق قاعدة",
    "family": "نماذج سعرية",
    "approx_definition": false,
-   "has_backtest": false,
+   "has_backtest": true,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
   },
   {
    "k": "box",
    "name": "اختراق صندوق (مستطيل)",
    "family": "نماذج سعرية",
    "approx_definition": false,
-   "has_backtest": false,
+   "has_backtest": true,
    "status": "matched",
-   "match_count": 1,
+   "match_count": 9,
    "matches": [
     {
-     "symbol": "AMPI",
-     "frame": "240",
-     "state": "اكتمل من شمعة واحدة"
+     "symbol": "CIRA",
+     "frame": "1D"
+    },
+    {
+     "symbol": "CIRA",
+     "frame": "240"
+    },
+    {
+     "symbol": "EGSA",
+     "frame": "240"
+    },
+    {
+     "symbol": "EOSB",
+     "frame": "240"
+    },
+    {
+     "symbol": "MEPA",
+     "frame": "240"
+    },
+    {
+     "symbol": "ODIN",
+     "frame": "240"
+    },
+    {
+     "symbol": "PHGC",
+     "frame": "1D"
+    },
+    {
+     "symbol": "RUBX",
+     "frame": "1D"
+    },
+    {
+     "symbol": "ICLE",
+     "frame": "240"
     }
    ],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مطابقة في جلسة 2026-12-16"
   },
   {
    "k": "brk5",
@@ -544,29 +571,193 @@
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "bro",
+   "name": "قمة متسعة (Broadening Top)",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "bsep",
+   "name": "خطوط فاصلة هابطة",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 77,
+   "matches": [
+    {
+     "symbol": "ACTF",
+     "frame": "1D"
+    },
+    {
+     "symbol": "AFDI",
+     "frame": "1D"
+    },
+    {
+     "symbol": "ALUM",
+     "frame": "1D"
+    },
+    {
+     "symbol": "AMER",
+     "frame": "1D"
+    },
+    {
+     "symbol": "AMII",
+     "frame": "1D"
+    },
+    {
+     "symbol": "ATLC",
+     "frame": "240"
+    },
+    {
+     "symbol": "ATQA",
+     "frame": "1D"
+    },
+    {
+     "symbol": "CICH",
+     "frame": "1D"
+    },
+    {
+     "symbol": "CIRA",
+     "frame": "240"
+    },
+    {
+     "symbol": "DGTZ",
+     "frame": "1D"
+    },
+    {
+     "symbol": "DTPP",
+     "frame": "1D"
+    },
+    {
+     "symbol": "EASB",
+     "frame": "1D"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "btri",
+   "name": "ثلاث دوجي هابطة (Tri-Star)",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": false,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "butterfly",
+   "name": "هارمونيك Butterfly صاعد",
+   "family": "هارمونيك",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 8,
+   "matches": [
+    {
+     "symbol": "ACAMD",
+     "frame": "1D"
+    },
+    {
+     "symbol": "ORWE",
+     "frame": "1D"
+    },
+    {
+     "symbol": "PHTV",
+     "frame": "1D"
+    },
+    {
+     "symbol": "PRCL",
+     "frame": "1D"
+    },
+    {
+     "symbol": "RAKT",
+     "frame": "1D"
+    },
+    {
+     "symbol": "ROTO",
+     "frame": "1D"
+    },
+    {
+     "symbol": "RTVC",
+     "frame": "1D"
+    },
+    {
+     "symbol": "SNFI",
+     "frame": "1D"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "cbs",
+   "name": "بلعة الطفل المخفي",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": false,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
   },
   {
    "k": "cgap",
    "name": "فجوة استمرارية صاعدة",
    "family": "نماذج سعرية",
    "approx_definition": false,
-   "has_backtest": false,
+   "has_backtest": true,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "crab",
+   "name": "هارمونيك Crab صاعد",
+   "family": "هارمونيك",
+   "approx_definition": false,
+   "has_backtest": false,
+   "status": "matched",
+   "match_count": 1,
+   "matches": [
+    {
+     "symbol": "EFIH",
+     "frame": "1D"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
   },
   {
    "k": "cuph",
    "name": "كوب وعروة",
    "family": "نماذج سعرية",
    "approx_definition": false,
-   "has_backtest": false,
+   "has_backtest": true,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "cypher",
+   "name": "هارمونيك Cypher صاعد",
+   "family": "هارمونيك",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
   },
   {
    "k": "dbot",
@@ -574,71 +765,433 @@
    "family": "نماذج سعرية",
    "approx_definition": false,
    "has_backtest": true,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": null
+   "status": "matched",
+   "match_count": 22,
+   "matches": [
+    {
+     "symbol": "ALUM",
+     "frame": "240"
+    },
+    {
+     "symbol": "AREH",
+     "frame": "1D"
+    },
+    {
+     "symbol": "AREH",
+     "frame": "240"
+    },
+    {
+     "symbol": "COMI",
+     "frame": "1D"
+    },
+    {
+     "symbol": "COMI",
+     "frame": "240"
+    },
+    {
+     "symbol": "EFIC",
+     "frame": "240"
+    },
+    {
+     "symbol": "ELEC",
+     "frame": "240"
+    },
+    {
+     "symbol": "EPCO",
+     "frame": "240"
+    },
+    {
+     "symbol": "EXPA",
+     "frame": "1D"
+    },
+    {
+     "symbol": "FERC",
+     "frame": "240"
+    },
+    {
+     "symbol": "GDWA",
+     "frame": "240"
+    },
+    {
+     "symbol": "GSSC",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
   },
   {
    "k": "dbw",
    "name": "وتد توسعي هابط (كسر لفوق) - تعريف تقريبي",
    "family": "نماذج سعرية",
    "approx_definition": true,
-   "has_backtest": false,
+   "has_backtest": true,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "dcc",
+   "name": "غطاء السحابة الداكنة",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": false,
+   "status": "matched",
+   "match_count": 41,
+   "matches": [
+    {
+     "symbol": "ABUK",
+     "frame": "240"
+    },
+    {
+     "symbol": "ACAMD",
+     "frame": "240"
+    },
+    {
+     "symbol": "AFDI",
+     "frame": "240"
+    },
+    {
+     "symbol": "AFMC",
+     "frame": "240"
+    },
+    {
+     "symbol": "AIH",
+     "frame": "240"
+    },
+    {
+     "symbol": "ALUM",
+     "frame": "240"
+    },
+    {
+     "symbol": "AMOC",
+     "frame": "240"
+    },
+    {
+     "symbol": "ARAB",
+     "frame": "240"
+    },
+    {
+     "symbol": "BINV",
+     "frame": "240"
+    },
+    {
+     "symbol": "CIRA",
+     "frame": "240"
+    },
+    {
+     "symbol": "CNFN",
+     "frame": "240"
+    },
+    {
+     "symbol": "DTPP",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "dcrab",
+   "name": "هارمونيك Deep Crab صاعد - تعريف تقريبي",
+   "family": "هارمونيك",
+   "approx_definition": true,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "delib",
+   "name": "تروّي (Deliberation)",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 2,
+   "matches": [
+    {
+     "symbol": "AFMC",
+     "frame": "240"
+    },
+    {
+     "symbol": "FAIT",
+     "frame": "1D"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "dfly",
+   "name": "دوجي اليعسوب",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 16,
+   "matches": [
+    {
+     "symbol": "AMPI",
+     "frame": "1D"
+    },
+    {
+     "symbol": "AMPI",
+     "frame": "240"
+    },
+    {
+     "symbol": "BIOC",
+     "frame": "240"
+    },
+    {
+     "symbol": "EBSC",
+     "frame": "240"
+    },
+    {
+     "symbol": "GOUR",
+     "frame": "240"
+    },
+    {
+     "symbol": "ICID",
+     "frame": "1D"
+    },
+    {
+     "symbol": "PHGC",
+     "frame": "240"
+    },
+    {
+     "symbol": "VERT",
+     "frame": "240"
+    },
+    {
+     "symbol": "VLMR",
+     "frame": "240"
+    },
+    {
+     "symbol": "ACGC",
+     "frame": "240"
+    },
+    {
+     "symbol": "AIFI",
+     "frame": "1D"
+    },
+    {
+     "symbol": "AIFI",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
   },
   {
    "k": "diamond",
    "name": "قاع الماسة",
    "family": "نماذج سعرية",
    "approx_definition": false,
-   "has_backtest": false,
+   "has_backtest": true,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "drives",
+   "name": "ثلاث دفعات (Three Drives) صاعد",
+   "family": "هارمونيك",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "dstar",
+   "name": "نجمة دوجي صاعدة",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
   },
   {
    "k": "dtl",
    "name": "كسر خط اتجاه هابط (بحجم)",
    "family": "نماذج سعرية",
    "approx_definition": false,
-   "has_backtest": false,
+   "has_backtest": true,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "dtop",
+   "name": "قمة مزدوجة",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 6,
+   "matches": [
+    {
+     "symbol": "AFDI",
+     "frame": "1W"
+    },
+    {
+     "symbol": "ARAB",
+     "frame": "1W"
+    },
+    {
+     "symbol": "ATLC",
+     "frame": "1W"
+    },
+    {
+     "symbol": "CIEB",
+     "frame": "240"
+    },
+    {
+     "symbol": "EGSA",
+     "frame": "240"
+    },
+    {
+     "symbol": "MOSC",
+     "frame": "1W"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "dtri",
+   "name": "مثلث هابط (كسر)",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
   },
   {
    "k": "dtriup",
    "name": "مثلث هابط انكسر لفوق (Descending Triangle) - تعريف تقريبي",
    "family": "نماذج سعرية",
    "approx_definition": true,
-   "has_backtest": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 1,
+   "matches": [
+    {
+     "symbol": "COPR",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "edstar",
+   "name": "نجمة المساء دوجي",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "estar",
+   "name": "نجمة المساء",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 10,
+   "matches": [
+    {
+     "symbol": "ASCM",
+     "frame": "240"
+    },
+    {
+     "symbol": "CIRA",
+     "frame": "240"
+    },
+    {
+     "symbol": "COPR",
+     "frame": "240"
+    },
+    {
+     "symbol": "EGTS",
+     "frame": "240"
+    },
+    {
+     "symbol": "ENGC",
+     "frame": "240"
+    },
+    {
+     "symbol": "EPCO",
+     "frame": "240"
+    },
+    {
+     "symbol": "AXPH",
+     "frame": "240"
+    },
+    {
+     "symbol": "CEFM",
+     "frame": "240"
+    },
+    {
+     "symbol": "OCPH",
+     "frame": "240"
+    },
+    {
+     "symbol": "SCEM",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "fall3",
+   "name": "ثلاث طرق هابطة",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": false,
+   "status": "matched",
+   "match_count": 2,
+   "matches": [
+    {
+     "symbol": "ACTF",
+     "frame": "240"
+    },
+    {
+     "symbol": "AREH",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
   },
   {
    "k": "fchan",
    "name": "قناة هابطة (كسر لفوق)",
    "family": "نماذج سعرية",
    "approx_definition": false,
-   "has_backtest": false,
-   "status": "matched",
-   "match_count": 1,
-   "matches": [
-    {
-     "symbol": "TWSA",
-     "frame": "240",
-     "state": null
-    }
-   ],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "fifty",
+   "name": "هارمونيك 5-0 صاعد (Carney) - تعريف تقريبي",
+   "family": "هارمونيك",
+   "approx_definition": true,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
   },
   {
    "k": "flag",
@@ -647,351 +1200,194 @@
    "approx_definition": false,
    "has_backtest": true,
    "status": "matched",
-   "match_count": 1,
+   "match_count": 5,
    "matches": [
     {
-     "symbol": "MMAT",
-     "frame": "1D",
-     "state": null
+     "symbol": "ADRI",
+     "frame": "1D"
+    },
+    {
+     "symbol": "EGS3I0S1C019",
+     "frame": "1W"
+    },
+    {
+     "symbol": "IRAX",
+     "frame": "1D"
+    },
+    {
+     "symbol": "SEIG",
+     "frame": "1W"
+    },
+    {
+     "symbol": "SUCE",
+     "frame": "1W"
     }
    ],
-   "note": null
+   "note": "مطابقة في جلسة 2026-12-16"
   },
   {
    "k": "fwedge",
    "name": "وتد هابط (صاعد بعد الكسر)",
    "family": "نماذج سعرية",
    "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "hikk",
-   "name": "هيكاكي صاعد (Hikkake) - تعريف تقريبي",
-   "family": "نماذج سعرية",
-   "approx_definition": true,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "horn",
-   "name": "قاع القرن (Horn Bottom) - تعريف تقريبي",
-   "family": "نماذج سعرية",
-   "approx_definition": true,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "htflag",
-   "name": "علم عالي ضيق (High-Tight Flag)",
-   "family": "نماذج سعرية",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "ihs",
-   "name": "رأس وكتفين مقلوب",
-   "family": "نماذج سعرية",
-   "approx_definition": false,
    "has_backtest": true,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": null
-  },
-  {
-   "k": "island",
-   "name": "جزيرة انعكاس صاعدة",
-   "family": "نماذج سعرية",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "lebot",
-   "name": "قاع الابتلاع الأخير (Last Engulfing Bottom) - تعريف تقريبي",
-   "family": "نماذج سعرية",
-   "approx_definition": true,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "pennant",
-   "name": "راية مثلثة صاعدة",
-   "family": "نماذج سعرية",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "pipe",
-   "name": "قاع الأنبوب (Pipe Bottom)",
-   "family": "نماذج سعرية",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "rbot",
-   "name": "قاع دائري",
-   "family": "نماذج سعرية",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "spring",
-   "name": "نابض وايكوف (Spring)",
-   "family": "نماذج سعرية",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "symtri",
-   "name": "مثلث متماثل (كسر لفوق)",
-   "family": "نماذج سعرية",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "tbot",
-   "name": "قاع ثلاثي",
-   "family": "نماذج سعرية",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "trval",
-   "name": "ثلاث قيعان صاعدة (Three Rising Valleys) - تعريف تقريبي",
-   "family": "نماذج سعرية",
-   "approx_definition": true,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "tws",
-   "name": "ثلاث جنود بيض",
-   "family": "نماذج سعرية",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "ugtm",
-   "name": "ثلاث طرق بفجوة صاعدة (Upside Gap Three Methods) - تعريف تقريبي",
-   "family": "نماذج سعرية",
-   "approx_definition": true,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "vbot",
-   "name": "قاع V",
-   "family": "نماذج سعرية",
-   "approx_definition": false,
-   "has_backtest": false,
    "status": "matched",
-   "match_count": 3,
+   "match_count": 30,
    "matches": [
     {
-     "symbol": "MBEG",
-     "frame": "1W",
-     "state": null
+     "symbol": "ABUK",
+     "frame": "1D"
     },
     {
-     "symbol": "INFI",
-     "frame": "1W",
-     "state": null
+     "symbol": "ADIB",
+     "frame": "1W"
     },
     {
-     "symbol": "SAUD",
-     "frame": "1W",
-     "state": null
-    }
-   ],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "wolfe",
-   "name": "موجة وولف صاعدة (Wolfe Wave) - تعريف تقريبي",
-   "family": "نماذج سعرية",
-   "approx_definition": true,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "abat",
-   "name": "هارمونيك Alt Bat صاعد - تعريف تقريبي",
-   "family": "هارمونيك",
-   "approx_definition": true,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "abcd",
-   "name": "هارمونيك ABCD صاعد",
-   "family": "هارمونيك",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "matched",
-   "match_count": 1,
-   "matches": [
+     "symbol": "AFMC",
+     "frame": "240"
+    },
     {
-     "symbol": "ACGC",
-     "frame": "240",
-     "state": null
+     "symbol": "AMER",
+     "frame": "240"
+    },
+    {
+     "symbol": "AMOC",
+     "frame": "1D"
+    },
+    {
+     "symbol": "APPC",
+     "frame": "1D"
+    },
+    {
+     "symbol": "APPC",
+     "frame": "240"
+    },
+    {
+     "symbol": "APSW",
+     "frame": "M"
+    },
+    {
+     "symbol": "AREH",
+     "frame": "240"
+    },
+    {
+     "symbol": "ATQA",
+     "frame": "240"
+    },
+    {
+     "symbol": "BINV",
+     "frame": "1D"
+    },
+    {
+     "symbol": "DAPH",
+     "frame": "240"
     }
    ],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "bat",
-   "name": "هارمونيك Bat صاعد",
-   "family": "هارمونيك",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "butterfly",
-   "name": "هارمونيك Butterfly صاعد",
-   "family": "هارمونيك",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "crab",
-   "name": "هارمونيك Crab صاعد",
-   "family": "هارمونيك",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "cypher",
-   "name": "هارمونيك Cypher صاعد",
-   "family": "هارمونيك",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "dcrab",
-   "name": "هارمونيك Deep Crab صاعد - تعريف تقريبي",
-   "family": "هارمونيك",
-   "approx_definition": true,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "drives",
-   "name": "ثلاث دفعات (Three Drives) صاعد",
-   "family": "هارمونيك",
-   "approx_definition": false,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
-  },
-  {
-   "k": "fifty",
-   "name": "هارمونيك 5-0 صاعد (Carney) - تعريف تقريبي",
-   "family": "هارمونيك",
-   "approx_definition": true,
-   "has_backtest": false,
-   "status": "zero",
-   "match_count": 0,
-   "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مطابقة في جلسة 2026-12-16"
   },
   {
    "k": "gartley",
    "name": "هارمونيك Gartley صاعد",
    "family": "هارمونيك",
    "approx_definition": false,
-   "has_backtest": false,
+   "has_backtest": true,
    "status": "matched",
-   "match_count": 1,
+   "match_count": 8,
    "matches": [
     {
-     "symbol": "UEFM",
-     "frame": "240",
-     "state": null
+     "symbol": "APPC",
+     "frame": "1D"
+    },
+    {
+     "symbol": "EHDR",
+     "frame": "1D"
+    },
+    {
+     "symbol": "ICFC",
+     "frame": "1D"
+    },
+    {
+     "symbol": "MOSC",
+     "frame": "1D"
+    },
+    {
+     "symbol": "RUBX",
+     "frame": "1D"
+    },
+    {
+     "symbol": "SWDY",
+     "frame": "1D"
+    },
+    {
+     "symbol": "TMGH",
+     "frame": "1D"
+    },
+    {
+     "symbol": "UBEE",
+     "frame": "1D"
     }
    ],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "gdoji",
+   "name": "دوجي شاهد القبر",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 82,
+   "matches": [
+    {
+     "symbol": "ADCI",
+     "frame": "240"
+    },
+    {
+     "symbol": "ALCN",
+     "frame": "240"
+    },
+    {
+     "symbol": "AMES",
+     "frame": "240"
+    },
+    {
+     "symbol": "AREH",
+     "frame": "240"
+    },
+    {
+     "symbol": "ASPI",
+     "frame": "240"
+    },
+    {
+     "symbol": "BTFH",
+     "frame": "240"
+    },
+    {
+     "symbol": "CIEB",
+     "frame": "240"
+    },
+    {
+     "symbol": "CNFN",
+     "frame": "240"
+    },
+    {
+     "symbol": "COPR",
+     "frame": "240"
+    },
+    {
+     "symbol": "CSAG",
+     "frame": "240"
+    },
+    {
+     "symbol": "DAPH",
+     "frame": "240"
+    },
+    {
+     "symbol": "DSCW",
+     "frame": "1D"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
   },
   {
    "k": "habat",
@@ -1002,18 +1398,18 @@
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
   },
   {
    "k": "habfly",
    "name": "هارمونيك Anti Butterfly صاعد - تعريف تقريبي",
    "family": "هارمونيك",
    "approx_definition": true,
-   "has_backtest": false,
+   "has_backtest": true,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
   },
   {
    "k": "hacrab",
@@ -1024,339 +1420,4342 @@
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
   },
   {
    "k": "hagart",
    "name": "هارمونيك Anti Gartley صاعد - تعريف تقريبي",
    "family": "هارمونيك",
    "approx_definition": true,
-   "has_backtest": false,
+   "has_backtest": true,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "hammer",
+   "name": "مطرقة",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 11,
+   "matches": [
+    {
+     "symbol": "AMPI",
+     "frame": "240"
+    },
+    {
+     "symbol": "COMI",
+     "frame": "240"
+    },
+    {
+     "symbol": "CPME",
+     "frame": "240"
+    },
+    {
+     "symbol": "CRST",
+     "frame": "1D"
+    },
+    {
+     "symbol": "EFID",
+     "frame": "1D"
+    },
+    {
+     "symbol": "PHGC",
+     "frame": "240"
+    },
+    {
+     "symbol": "TWSA",
+     "frame": "1D"
+    },
+    {
+     "symbol": "ACGC",
+     "frame": "240"
+    },
+    {
+     "symbol": "CCRS",
+     "frame": "240"
+    },
+    {
+     "symbol": "IBCT",
+     "frame": "1D"
+    },
+    {
+     "symbol": "NARE",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "hang",
+   "name": "رجل مشنوق (Hanging Man)",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 15,
+   "matches": [
+    {
+     "symbol": "ARAB",
+     "frame": "240"
+    },
+    {
+     "symbol": "CIEB",
+     "frame": "240"
+    },
+    {
+     "symbol": "COSG",
+     "frame": "240"
+    },
+    {
+     "symbol": "DOMT",
+     "frame": "240"
+    },
+    {
+     "symbol": "EGBE",
+     "frame": "1D"
+    },
+    {
+     "symbol": "EPCO",
+     "frame": "240"
+    },
+    {
+     "symbol": "IDRE",
+     "frame": "240"
+    },
+    {
+     "symbol": "MPCO",
+     "frame": "240"
+    },
+    {
+     "symbol": "NHPS",
+     "frame": "240"
+    },
+    {
+     "symbol": "NINH",
+     "frame": "240"
+    },
+    {
+     "symbol": "GMCI",
+     "frame": "240"
+    },
+    {
+     "symbol": "LKGP",
+     "frame": "1D"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
   },
   {
    "k": "hbswan",
    "name": "هارمونيك Black Swan صاعد - تعريف تقريبي",
    "family": "هارمونيك",
    "approx_definition": true,
-   "has_backtest": false,
+   "has_backtest": true,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "hcross",
+   "name": "هارامي كروس",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 35,
+   "matches": [
+    {
+     "symbol": "AIH",
+     "frame": "240"
+    },
+    {
+     "symbol": "AMES",
+     "frame": "240"
+    },
+    {
+     "symbol": "AREH",
+     "frame": "240"
+    },
+    {
+     "symbol": "BTFH",
+     "frame": "240"
+    },
+    {
+     "symbol": "CIEB",
+     "frame": "240"
+    },
+    {
+     "symbol": "CNFN",
+     "frame": "240"
+    },
+    {
+     "symbol": "COSG",
+     "frame": "240"
+    },
+    {
+     "symbol": "DSCW",
+     "frame": "1D"
+    },
+    {
+     "symbol": "EASB",
+     "frame": "240"
+    },
+    {
+     "symbol": "EFIC",
+     "frame": "240"
+    },
+    {
+     "symbol": "ELEC",
+     "frame": "240"
+    },
+    {
+     "symbol": "ELWA",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "hikk",
+   "name": "هيكاكي صاعد (Hikkake) - تعريف تقريبي",
+   "family": "نماذج سعرية",
+   "approx_definition": true,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
   },
   {
    "k": "hleo",
    "name": "هارمونيك Leonardo صاعد - تعريف تقريبي",
    "family": "هارمونيك",
    "approx_definition": true,
-   "has_backtest": false,
+   "has_backtest": true,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
   },
   {
    "k": "hmbat",
    "name": "هارمونيك Max Bat صاعد - تعريف تقريبي",
    "family": "هارمونيك",
    "approx_definition": true,
-   "has_backtest": false,
+   "has_backtest": true,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
   },
   {
    "k": "hmbfly",
    "name": "هارمونيك Max Butterfly صاعد - تعريف تقريبي",
    "family": "هارمونيك",
    "approx_definition": true,
-   "has_backtest": false,
+   "has_backtest": true,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
   },
   {
    "k": "hmgart",
    "name": "هارمونيك Max Gartley صاعد - تعريف تقريبي",
    "family": "هارمونيك",
    "approx_definition": true,
-   "has_backtest": false,
+   "has_backtest": true,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
   },
   {
    "k": "hnav",
    "name": "هارمونيك Navarro 200 صاعد - تعريف تقريبي",
    "family": "هارمونيك",
    "approx_definition": true,
-   "has_backtest": false,
+   "has_backtest": true,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "horn",
+   "name": "قاع القرن (Horn Bottom) - تعريف تقريبي",
+   "family": "نماذج سعرية",
+   "approx_definition": true,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "hpig",
+   "name": "حمامة الهدى (Homing Pigeon)",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 33,
+   "matches": [
+    {
+     "symbol": "ALCN",
+     "frame": "240"
+    },
+    {
+     "symbol": "ALUM",
+     "frame": "240"
+    },
+    {
+     "symbol": "BIOC",
+     "frame": "240"
+    },
+    {
+     "symbol": "COMI",
+     "frame": "240"
+    },
+    {
+     "symbol": "EALR",
+     "frame": "240"
+    },
+    {
+     "symbol": "EGAS",
+     "frame": "240"
+    },
+    {
+     "symbol": "EGREF",
+     "frame": "240"
+    },
+    {
+     "symbol": "FERC",
+     "frame": "240"
+    },
+    {
+     "symbol": "GDWA",
+     "frame": "240"
+    },
+    {
+     "symbol": "IRON",
+     "frame": "240"
+    },
+    {
+     "symbol": "JUFO",
+     "frame": "240"
+    },
+    {
+     "symbol": "MBSC",
+     "frame": "1D"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "hs",
+   "name": "رأس وكتفين",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 26,
+   "matches": [
+    {
+     "symbol": "ADIB",
+     "frame": "1W"
+    },
+    {
+     "symbol": "ADRI",
+     "frame": "1W"
+    },
+    {
+     "symbol": "AMIA",
+     "frame": "1W"
+    },
+    {
+     "symbol": "ASPI",
+     "frame": "1W"
+    },
+    {
+     "symbol": "BINV",
+     "frame": "1W"
+    },
+    {
+     "symbol": "BIOC",
+     "frame": "1D"
+    },
+    {
+     "symbol": "CSAG",
+     "frame": "1D"
+    },
+    {
+     "symbol": "DOMT",
+     "frame": "1D"
+    },
+    {
+     "symbol": "EBSC",
+     "frame": "1W"
+    },
+    {
+     "symbol": "EGAL",
+     "frame": "1W"
+    },
+    {
+     "symbol": "EGAL",
+     "frame": "M"
+    },
+    {
+     "symbol": "EGREF",
+     "frame": "1D"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "htflag",
+   "name": "علم عالي ضيق (High-Tight Flag)",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
   },
   {
    "k": "hwswan",
    "name": "هارمونيك White Swan صاعد - تعريف تقريبي",
    "family": "هارمونيك",
    "approx_definition": true,
-   "has_backtest": false,
+   "has_backtest": true,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "ihammer",
+   "name": "مطرقة مقلوبة",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": false,
+   "status": "matched",
+   "match_count": 15,
+   "matches": [
+    {
+     "symbol": "EGCH",
+     "frame": "240"
+    },
+    {
+     "symbol": "ETEL",
+     "frame": "240"
+    },
+    {
+     "symbol": "EXPA",
+     "frame": "240"
+    },
+    {
+     "symbol": "HBCO",
+     "frame": "240"
+    },
+    {
+     "symbol": "ICID",
+     "frame": "240"
+    },
+    {
+     "symbol": "IEEC",
+     "frame": "240"
+    },
+    {
+     "symbol": "MOSC",
+     "frame": "240"
+    },
+    {
+     "symbol": "NCCW",
+     "frame": "240"
+    },
+    {
+     "symbol": "RREI",
+     "frame": "240"
+    },
+    {
+     "symbol": "UTOP",
+     "frame": "1D"
+    },
+    {
+     "symbol": "AIDC",
+     "frame": "240"
+    },
+    {
+     "symbol": "IBCT",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "ihs",
+   "name": "رأس وكتفين مقلوب",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 15,
+   "matches": [
+    {
+     "symbol": "AFDI",
+     "frame": "1D"
+    },
+    {
+     "symbol": "AMII",
+     "frame": "240"
+    },
+    {
+     "symbol": "ASCM",
+     "frame": "1D"
+    },
+    {
+     "symbol": "ASPI",
+     "frame": "240"
+    },
+    {
+     "symbol": "CIEB",
+     "frame": "1D"
+    },
+    {
+     "symbol": "EBSC",
+     "frame": "240"
+    },
+    {
+     "symbol": "HELI",
+     "frame": "1D"
+    },
+    {
+     "symbol": "ISMA",
+     "frame": "1W"
+    },
+    {
+     "symbol": "JUFO",
+     "frame": "1D"
+    },
+    {
+     "symbol": "KORA",
+     "frame": "240"
+    },
+    {
+     "symbol": "MCRO",
+     "frame": "240"
+    },
+    {
+     "symbol": "QNBE",
+     "frame": "1D"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "island",
+   "name": "جزيرة انعكاس صاعدة",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "isle",
+   "name": "جزيرة قمة (Island Top)",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "kick",
+   "name": "Kicker صاعد",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "krev",
+   "name": "انعكاس رئيسي صاعد (Key Reversal)",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "ladder",
+   "name": "قاع السلم",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": false,
+   "status": "matched",
+   "match_count": 29,
+   "matches": [
+    {
+     "symbol": "ATQA",
+     "frame": "1D"
+    },
+    {
+     "symbol": "BIOC",
+     "frame": "240"
+    },
+    {
+     "symbol": "COMI",
+     "frame": "240"
+    },
+    {
+     "symbol": "CPME",
+     "frame": "240"
+    },
+    {
+     "symbol": "EFIC",
+     "frame": "240"
+    },
+    {
+     "symbol": "EGAS",
+     "frame": "240"
+    },
+    {
+     "symbol": "EGTS",
+     "frame": "240"
+    },
+    {
+     "symbol": "ICFC",
+     "frame": "240"
+    },
+    {
+     "symbol": "NHPS",
+     "frame": "240"
+    },
+    {
+     "symbol": "PRDC",
+     "frame": "1D"
+    },
+    {
+     "symbol": "SCFM",
+     "frame": "1D"
+    },
+    {
+     "symbol": "SWDY",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "lebot",
+   "name": "قاع الابتلاع الأخير (Last Engulfing Bottom) - تعريف تقريبي",
+   "family": "نماذج سعرية",
+   "approx_definition": true,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "llDoji",
+   "name": "دوجي طويل الأرجل عند دعم",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 63,
+   "matches": [
+    {
+     "symbol": "ABUK",
+     "frame": "240"
+    },
+    {
+     "symbol": "ACTF",
+     "frame": "240"
+    },
+    {
+     "symbol": "ADCI",
+     "frame": "240"
+    },
+    {
+     "symbol": "ALCN",
+     "frame": "240"
+    },
+    {
+     "symbol": "AMER",
+     "frame": "240"
+    },
+    {
+     "symbol": "AMIA",
+     "frame": "240"
+    },
+    {
+     "symbol": "ASPI",
+     "frame": "240"
+    },
+    {
+     "symbol": "CICH",
+     "frame": "240"
+    },
+    {
+     "symbol": "CLHO",
+     "frame": "240"
+    },
+    {
+     "symbol": "COPR",
+     "frame": "240"
+    },
+    {
+     "symbol": "COSG",
+     "frame": "240"
+    },
+    {
+     "symbol": "CRST",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "maru",
+   "name": "ماروبوزو صاعد",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 9,
+   "matches": [
+    {
+     "symbol": "AMPI",
+     "frame": "240"
+    },
+    {
+     "symbol": "FTNS",
+     "frame": "240"
+    },
+    {
+     "symbol": "IRON",
+     "frame": "1D"
+    },
+    {
+     "symbol": "MENA",
+     "frame": "240"
+    },
+    {
+     "symbol": "NCCW",
+     "frame": "240"
+    },
+    {
+     "symbol": "DEIN",
+     "frame": "1D"
+    },
+    {
+     "symbol": "AJWA",
+     "frame": "240"
+    },
+    {
+     "symbol": "CCAP",
+     "frame": "240"
+    },
+    {
+     "symbol": "MMAT",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "mathold",
+   "name": "Mat Hold",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "mdoji",
+   "name": "نجمة الصباح دوجي",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "meet",
+   "name": "خطوط ملتقية صاعدة",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 20,
+   "matches": [
+    {
+     "symbol": "ADIB",
+     "frame": "240"
+    },
+    {
+     "symbol": "DTPP",
+     "frame": "1D"
+    },
+    {
+     "symbol": "EBSC",
+     "frame": "240"
+    },
+    {
+     "symbol": "GSSC",
+     "frame": "240"
+    },
+    {
+     "symbol": "MENA",
+     "frame": "240"
+    },
+    {
+     "symbol": "MFSC",
+     "frame": "1D"
+    },
+    {
+     "symbol": "RMDA",
+     "frame": "240"
+    },
+    {
+     "symbol": "ROTO",
+     "frame": "240"
+    },
+    {
+     "symbol": "SDTI",
+     "frame": "1D"
+    },
+    {
+     "symbol": "SNFC",
+     "frame": "240"
+    },
+    {
+     "symbol": "SVCE",
+     "frame": "1D"
+    },
+    {
+     "symbol": "VALU",
+     "frame": "1D"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "mlow",
+   "name": "قاع متطابق",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 39,
+   "matches": [
+    {
+     "symbol": "ACAMD",
+     "frame": "240"
+    },
+    {
+     "symbol": "AFMC",
+     "frame": "240"
+    },
+    {
+     "symbol": "ALCN",
+     "frame": "240"
+    },
+    {
+     "symbol": "CLHO",
+     "frame": "240"
+    },
+    {
+     "symbol": "COMI",
+     "frame": "240"
+    },
+    {
+     "symbol": "CPCI",
+     "frame": "240"
+    },
+    {
+     "symbol": "CRST",
+     "frame": "240"
+    },
+    {
+     "symbol": "EALR",
+     "frame": "240"
+    },
+    {
+     "symbol": "EGAL",
+     "frame": "1D"
+    },
+    {
+     "symbol": "EGAS",
+     "frame": "240"
+    },
+    {
+     "symbol": "EGREF",
+     "frame": "240"
+    },
+    {
+     "symbol": "EGTS",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "mstar",
+   "name": "نجمة الصباح",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 2,
+   "matches": [
+    {
+     "symbol": "ACGC",
+     "frame": "240"
+    },
+    {
+     "symbol": "MMAT",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
   },
   {
    "k": "nen",
    "name": "هارمونيك Nen Star صاعد (Carney) - تعريف تقريبي",
    "family": "هارمونيك",
    "approx_definition": true,
-   "has_backtest": false,
+   "has_backtest": true,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "تعريف تقريبي في المكتبة نفسها: النموذج مقيّم لكن تعريفه غير دقيق; لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "pennant",
+   "name": "راية مثلثة صاعدة",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "pierc",
+   "name": "رمح مخترق (Piercing)",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 2,
+   "matches": [
+    {
+     "symbol": "VERT",
+     "frame": "1D"
+    },
+    {
+     "symbol": "CCAP",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "pipe",
+   "name": "قاع الأنبوب (Pipe Bottom)",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "r3m",
+   "name": "ثلاث طرق صاعدة",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "rbot",
+   "name": "قاع دائري",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "rwedge",
+   "name": "وتد صاعد (كسر لتحت)",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "sbs",
+   "name": "خطين أبيضين متجاورين",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "sepl",
+   "name": "خطوط فاصلة صاعدة",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 31,
+   "matches": [
+    {
+     "symbol": "ADRI",
+     "frame": "240"
+    },
+    {
+     "symbol": "CICH",
+     "frame": "1D"
+    },
+    {
+     "symbol": "CPME",
+     "frame": "240"
+    },
+    {
+     "symbol": "CPME",
+     "frame": "1D"
+    },
+    {
+     "symbol": "DOMT",
+     "frame": "1D"
+    },
+    {
+     "symbol": "DOMT",
+     "frame": "240"
+    },
+    {
+     "symbol": "EGREF",
+     "frame": "1D"
+    },
+    {
+     "symbol": "IDRE",
+     "frame": "240"
+    },
+    {
+     "symbol": "IFAP",
+     "frame": "1D"
+    },
+    {
+     "symbol": "KORA",
+     "frame": "1D"
+    },
+    {
+     "symbol": "MBEG",
+     "frame": "1D"
+    },
+    {
+     "symbol": "PHDC",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "shar",
+   "name": "هارامي هابط",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 26,
+   "matches": [
+    {
+     "symbol": "AMIA",
+     "frame": "1D"
+    },
+    {
+     "symbol": "ARAB",
+     "frame": "240"
+    },
+    {
+     "symbol": "BINV",
+     "frame": "1D"
+    },
+    {
+     "symbol": "BIOC",
+     "frame": "240"
+    },
+    {
+     "symbol": "DGTZ",
+     "frame": "240"
+    },
+    {
+     "symbol": "EPCO",
+     "frame": "1D"
+    },
+    {
+     "symbol": "FAIT",
+     "frame": "240"
+    },
+    {
+     "symbol": "GSSC",
+     "frame": "240"
+    },
+    {
+     "symbol": "IDRE",
+     "frame": "240"
+    },
+    {
+     "symbol": "IFAP",
+     "frame": "240"
+    },
+    {
+     "symbol": "INEG",
+     "frame": "1D"
+    },
+    {
+     "symbol": "LUTS",
+     "frame": "1D"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
   },
   {
    "k": "shark",
    "name": "هارمونيك القرش (Shark) صاعد",
    "family": "هارمونيك",
    "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "sheng",
+   "name": "ابتلاع هابط",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 114,
+   "matches": [
+    {
+     "symbol": "ABUK",
+     "frame": "240"
+    },
+    {
+     "symbol": "ACAMD",
+     "frame": "240"
+    },
+    {
+     "symbol": "ACTF",
+     "frame": "1D"
+    },
+    {
+     "symbol": "ADIB",
+     "frame": "240"
+    },
+    {
+     "symbol": "AFDI",
+     "frame": "1D"
+    },
+    {
+     "symbol": "AFDI",
+     "frame": "240"
+    },
+    {
+     "symbol": "AIH",
+     "frame": "240"
+    },
+    {
+     "symbol": "ALUM",
+     "frame": "240"
+    },
+    {
+     "symbol": "ALUM",
+     "frame": "1D"
+    },
+    {
+     "symbol": "AMER",
+     "frame": "240"
+    },
+    {
+     "symbol": "AMER",
+     "frame": "1D"
+    },
+    {
+     "symbol": "AMII",
+     "frame": "1D"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "sitn",
+   "name": "ثلاث نجوم الجنوب",
+   "family": "شموع",
+   "approx_definition": false,
    "has_backtest": false,
    "status": "zero",
    "match_count": 0,
    "matches": [],
-   "note": "لا يوجد اختبار تاريخي منشور لهذا النموذج في المكتبة"
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "spring",
+   "name": "نابض وايكوف (Spring)",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "star",
+   "name": "شهاب (Shooting Star)",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 43,
+   "matches": [
+    {
+     "symbol": "ACAMD",
+     "frame": "240"
+    },
+    {
+     "symbol": "ACTF",
+     "frame": "240"
+    },
+    {
+     "symbol": "ADCI",
+     "frame": "240"
+    },
+    {
+     "symbol": "ADRI",
+     "frame": "240"
+    },
+    {
+     "symbol": "AFMC",
+     "frame": "240"
+    },
+    {
+     "symbol": "ARAB",
+     "frame": "1D"
+    },
+    {
+     "symbol": "ASCM",
+     "frame": "240"
+    },
+    {
+     "symbol": "EALR",
+     "frame": "240"
+    },
+    {
+     "symbol": "EBSC",
+     "frame": "240"
+    },
+    {
+     "symbol": "EFIH",
+     "frame": "240"
+    },
+    {
+     "symbol": "EHDR",
+     "frame": "240"
+    },
+    {
+     "symbol": "ENGC",
+     "frame": "1D"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "stick",
+   "name": "ساندويتش العصا",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 9,
+   "matches": [
+    {
+     "symbol": "BTFH",
+     "frame": "240"
+    },
+    {
+     "symbol": "DOMT",
+     "frame": "240"
+    },
+    {
+     "symbol": "KABO",
+     "frame": "1D"
+    },
+    {
+     "symbol": "MEPA",
+     "frame": "240"
+    },
+    {
+     "symbol": "PHDC",
+     "frame": "240"
+    },
+    {
+     "symbol": "POUL",
+     "frame": "1D"
+    },
+    {
+     "symbol": "VLMRA",
+     "frame": "1D"
+    },
+    {
+     "symbol": "ADPC",
+     "frame": "240"
+    },
+    {
+     "symbol": "ZEOT",
+     "frame": "1D"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "strid",
+   "name": "كسر مثلث متماثل لتحت",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "symtri",
+   "name": "مثلث متماثل (كسر لفوق)",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 1,
+   "matches": [
+    {
+     "symbol": "EGAS",
+     "frame": "1W"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "tasuki",
+   "name": "فجوة تاسوكي صاعدة",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": false,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "tbc",
+   "name": "ثلاث غربان سود",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 50,
+   "matches": [
+    {
+     "symbol": "ACAMD",
+     "frame": "1D"
+    },
+    {
+     "symbol": "ACAMD",
+     "frame": "240"
+    },
+    {
+     "symbol": "AMOC",
+     "frame": "240"
+    },
+    {
+     "symbol": "ASCM",
+     "frame": "1D"
+    },
+    {
+     "symbol": "ASCM",
+     "frame": "240"
+    },
+    {
+     "symbol": "ATLC",
+     "frame": "240"
+    },
+    {
+     "symbol": "CLHO",
+     "frame": "240"
+    },
+    {
+     "symbol": "COMI",
+     "frame": "1D"
+    },
+    {
+     "symbol": "CPCI",
+     "frame": "1D"
+    },
+    {
+     "symbol": "CPCI",
+     "frame": "240"
+    },
+    {
+     "symbol": "CPME",
+     "frame": "240"
+    },
+    {
+     "symbol": "EALR",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "tbot",
+   "name": "قاع ثلاثي",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 13,
+   "matches": [
+    {
+     "symbol": "CPME",
+     "frame": "240"
+    },
+    {
+     "symbol": "DSCW",
+     "frame": "1D"
+    },
+    {
+     "symbol": "EALR",
+     "frame": "240"
+    },
+    {
+     "symbol": "ELKA",
+     "frame": "240"
+    },
+    {
+     "symbol": "EMFD",
+     "frame": "240"
+    },
+    {
+     "symbol": "GOUR",
+     "frame": "240"
+    },
+    {
+     "symbol": "HBCO",
+     "frame": "240"
+    },
+    {
+     "symbol": "NAHO",
+     "frame": "1D"
+    },
+    {
+     "symbol": "NAHO",
+     "frame": "240"
+    },
+    {
+     "symbol": "NEDA",
+     "frame": "240"
+    },
+    {
+     "symbol": "OCDI",
+     "frame": "1D"
+    },
+    {
+     "symbol": "SKPC",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "tcrow",
+   "name": "غرابين (Two Crows)",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": false,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "tid",
+   "name": "ثلاثة داخلية هابطة",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": false,
+   "status": "matched",
+   "match_count": 28,
+   "matches": [
+    {
+     "symbol": "ADRI",
+     "frame": "240"
+    },
+    {
+     "symbol": "AMES",
+     "frame": "1D"
+    },
+    {
+     "symbol": "ATQA",
+     "frame": "240"
+    },
+    {
+     "symbol": "BINV",
+     "frame": "1D"
+    },
+    {
+     "symbol": "BIOC",
+     "frame": "240"
+    },
+    {
+     "symbol": "COPR",
+     "frame": "240"
+    },
+    {
+     "symbol": "DOMT",
+     "frame": "240"
+    },
+    {
+     "symbol": "EGCH",
+     "frame": "240"
+    },
+    {
+     "symbol": "EPCO",
+     "frame": "240"
+    },
+    {
+     "symbol": "HBCO",
+     "frame": "1D"
+    },
+    {
+     "symbol": "IDRE",
+     "frame": "240"
+    },
+    {
+     "symbol": "INEG",
+     "frame": "1D"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "tiu",
+   "name": "ثلاثة داخل صاعد",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 1,
+   "matches": [
+    {
+     "symbol": "VERT",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "tls",
+   "name": "ثلاث خطوط ضاربة (Three Line Strike)",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": false,
+   "status": "matched",
+   "match_count": 5,
+   "matches": [
+    {
+     "symbol": "CPME",
+     "frame": "240"
+    },
+    {
+     "symbol": "EGREF",
+     "frame": "1D"
+    },
+    {
+     "symbol": "GSSC",
+     "frame": "240"
+    },
+    {
+     "symbol": "UEFM",
+     "frame": "240"
+    },
+    {
+     "symbol": "WKOL",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "tod",
+   "name": "ثلاثة خارجية هابطة",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 45,
+   "matches": [
+    {
+     "symbol": "ADIB",
+     "frame": "240"
+    },
+    {
+     "symbol": "ALUM",
+     "frame": "1D"
+    },
+    {
+     "symbol": "AMII",
+     "frame": "240"
+    },
+    {
+     "symbol": "AMOC",
+     "frame": "1D"
+    },
+    {
+     "symbol": "AMOC",
+     "frame": "240"
+    },
+    {
+     "symbol": "ARAB",
+     "frame": "240"
+    },
+    {
+     "symbol": "CLHO",
+     "frame": "1D"
+    },
+    {
+     "symbol": "EFIC",
+     "frame": "240"
+    },
+    {
+     "symbol": "EFID",
+     "frame": "240"
+    },
+    {
+     "symbol": "ELEC",
+     "frame": "1D"
+    },
+    {
+     "symbol": "EXPA",
+     "frame": "240"
+    },
+    {
+     "symbol": "GBCO",
+     "frame": "1D"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "tou",
+   "name": "ثلاثة خارج صاعد",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 1,
+   "matches": [
+    {
+     "symbol": "IFAP",
+     "frame": "1D"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "tristar",
+   "name": "ثلاث نجوم دوجي (Tri-Star) صاعد",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": false,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "trval",
+   "name": "ثلاث قيعان صاعدة (Three Rising Valleys) - تعريف تقريبي",
+   "family": "نماذج سعرية",
+   "approx_definition": true,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "ttop",
+   "name": "قمة ثلاثية",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 4,
+   "matches": [
+    {
+     "symbol": "AIH",
+     "frame": "1W"
+    },
+    {
+     "symbol": "CPCI",
+     "frame": "1W"
+    },
+    {
+     "symbol": "EGSA",
+     "frame": "1W"
+    },
+    {
+     "symbol": "MOIL",
+     "frame": "1W"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "tweez",
+   "name": "قاع الملقاط",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 10,
+   "matches": [
+    {
+     "symbol": "ADRI",
+     "frame": "240"
+    },
+    {
+     "symbol": "CRST",
+     "frame": "1D"
+    },
+    {
+     "symbol": "HBCO",
+     "frame": "1D"
+    },
+    {
+     "symbol": "ICID",
+     "frame": "240"
+    },
+    {
+     "symbol": "IFAP",
+     "frame": "1D"
+    },
+    {
+     "symbol": "NEDA",
+     "frame": "240"
+    },
+    {
+     "symbol": "RUBX",
+     "frame": "1D"
+    },
+    {
+     "symbol": "VERT",
+     "frame": "1D"
+    },
+    {
+     "symbol": "CCRS",
+     "frame": "1D"
+    },
+    {
+     "symbol": "ZEOT",
+     "frame": "1D"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "tws",
+   "name": "ثلاث جنود بيض",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 2,
+   "matches": [
+    {
+     "symbol": "ICID",
+     "frame": "1D"
+    },
+    {
+     "symbol": "MPCO",
+     "frame": "1D"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "twtop",
+   "name": "قمة ملقط (Tweezer Top)",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "matched",
+   "match_count": 43,
+   "matches": [
+    {
+     "symbol": "ABUK",
+     "frame": "240"
+    },
+    {
+     "symbol": "AFDI",
+     "frame": "240"
+    },
+    {
+     "symbol": "CIRA",
+     "frame": "240"
+    },
+    {
+     "symbol": "COSG",
+     "frame": "240"
+    },
+    {
+     "symbol": "DAPH",
+     "frame": "240"
+    },
+    {
+     "symbol": "DGTZ",
+     "frame": "240"
+    },
+    {
+     "symbol": "DGTZ",
+     "frame": "1D"
+    },
+    {
+     "symbol": "EBSC",
+     "frame": "240"
+    },
+    {
+     "symbol": "EGBE",
+     "frame": "240"
+    },
+    {
+     "symbol": "EGS3I0S1C019",
+     "frame": "240"
+    },
+    {
+     "symbol": "ELKA",
+     "frame": "240"
+    },
+    {
+     "symbol": "ELKA",
+     "frame": "1D"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "u3r",
+   "name": "ثلاثة أنهار فريدة",
+   "family": "شموع",
+   "approx_definition": false,
+   "has_backtest": false,
+   "status": "matched",
+   "match_count": 10,
+   "matches": [
+    {
+     "symbol": "FTNS",
+     "frame": "1D"
+    },
+    {
+     "symbol": "ISMA",
+     "frame": "1D"
+    },
+    {
+     "symbol": "MBEG",
+     "frame": "1D"
+    },
+    {
+     "symbol": "PRCL",
+     "frame": "1D"
+    },
+    {
+     "symbol": "RMDA",
+     "frame": "240"
+    },
+    {
+     "symbol": "SCFM",
+     "frame": "1D"
+    },
+    {
+     "symbol": "EAST",
+     "frame": "240"
+    },
+    {
+     "symbol": "KWIN",
+     "frame": "1D"
+    },
+    {
+     "symbol": "MOED",
+     "frame": "240"
+    },
+    {
+     "symbol": "WCDF",
+     "frame": "240"
+    }
+   ],
+   "note": "مطابقة في جلسة 2026-12-16"
+  },
+  {
+   "k": "ugtm",
+   "name": "ثلاث طرق بفجوة صاعدة (Upside Gap Three Methods) - تعريف تقريبي",
+   "family": "نماذج سعرية",
+   "approx_definition": true,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "upth",
+   "name": "اختراق كاذب لأعلى (Upthrust)",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "utl",
+   "name": "كسر خط اتجاه صاعد",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "vbot",
+   "name": "قاع V",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "vtop",
+   "name": "قمة حرف V",
+   "family": "نماذج سعرية",
+   "approx_definition": false,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
+  },
+  {
+   "k": "wolfe",
+   "name": "موجة وولف صاعدة (Wolfe Wave) - تعريف تقريبي",
+   "family": "نماذج سعرية",
+   "approx_definition": true,
+   "has_backtest": true,
+   "status": "zero",
+   "match_count": 0,
+   "matches": [],
+   "note": "مفيش مطابقة النهاردة"
   }
  ],
  "rows": [
   {
-   "pat_key": "barr",
-   "pattern": "انعكاس النتوء والركض (Bump & Run)",
-   "symbol": "MAAL",
-   "company": "Marseilla Al Masreia Al Khalegeya for Holding Investment",
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "ABUK",
+   "company": "Abou Kir Fertilizers & Chemical Industries Co.",
    "frame": "1D",
    "frame_ar": "يومي",
-   "state": null,
-   "tier": "متشتريش",
-   "entry": 5.872,
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 67.62,
    "entry_kind": "breakout",
-   "stop": 5.801,
-   "t1": 6.17,
-   "t2": 6.45,
-   "rr": 4.2,
-   "stop_pct": 1.21,
-   "backtest_rate": "اختبار اليومي 70.7٪",
-   "reason": "دخول الكسر · متشتريش · الوقف قريب أوي · دخول الكسر · اتأكد على آخر شمعة مقفولة على فريم اليومي. دخول 5.87 · وقف 5.80 · هدف 6.17 · هدف ٢ 6.45",
-   "matched_at": "2026-12-14T14:48:03+02:00"
+   "stop": 65.17,
+   "t1": 79.05,
+   "t2": null,
+   "rr": 4.67,
+   "stop_pct": 3.62,
+   "backtest_rate": "اختبار يومي 65.9٪",
+   "reason": "دخول الكسر · قوي · دخول 67.62 · وقف 65.17 · هدف 79.05",
+   "matched_at": "2026-12-16T06:59:11+02:00"
   },
   {
-   "pat_key": "box",
-   "pattern": "اختراق صندوق (مستطيل)",
-   "symbol": "AMPI",
-   "company": "AL Moasher Pay for Electronic Payment and Collection (S.A.E)",
-   "frame": "240",
-   "frame_ar": "٤ ساعات",
-   "state": "اكتمل من شمعة واحدة",
-   "tier": "قوي",
-   "entry": 2.41,
+   "pat_key": "hs",
+   "pattern": "رأس وكتفين",
+   "symbol": "ADIB",
+   "company": "Abu Dhabi Islamic Bank-Egypt",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "قيد التكوين",
+   "tier": "مقبول",
+   "entry": 42.9,
    "entry_kind": "breakout",
-   "stop": 2.353,
-   "t1": 2.6,
-   "t2": 2.76,
-   "rr": 3.33,
-   "stop_pct": 2.37,
-   "backtest_rate": "اختبار ٤ ساعات 73.6٪",
-   "reason": "دخول الكسر · اتأكد من شمعة على فريم ٤ ساعات. دخول 2.41 · وقف 2.35 · هدف 2.60 · هدف ٢ 2.76",
-   "matched_at": "2026-12-14T14:48:03+02:00"
+   "stop": 50.49,
+   "t1": 30.16,
+   "t2": null,
+   "rr": 1.68,
+   "stop_pct": 17.69,
+   "backtest_rate": null,
+   "reason": "كسر لتحت · مقبول · دخول 42.90 · وقف 50.49 · هدف 30.16",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "ADIB",
+   "company": "Abu Dhabi Islamic Bank-Egypt",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 48.14,
+   "entry_kind": "breakout",
+   "stop": 42.9,
+   "t1": 64.48,
+   "t2": null,
+   "rr": 3.12,
+   "stop_pct": 10.88,
+   "backtest_rate": "اختبار أسبوعي 43.6٪",
+   "reason": "دخول الكسر · قوي · دخول 48.14 · وقف 42.90 · هدف 64.48",
+   "matched_at": "2026-12-16T06:59:11+02:00"
   },
   {
    "pat_key": "flag",
    "pattern": "علم صاعد (Bull Flag)",
-   "symbol": "MMAT",
-   "company": "Marsa Marsa Alam for Tourism Development",
+   "symbol": "ADRI",
+   "company": "Arab Development & Real Estate Investment",
    "frame": "1D",
    "frame_ar": "يومي",
-   "state": null,
-   "tier": "متوسط",
-   "entry": 4.95,
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 10.84,
    "entry_kind": "breakout",
-   "stop": 4.776,
-   "t1": 5.2,
-   "t2": 5.55,
-   "rr": 1.44,
-   "stop_pct": 3.52,
-   "backtest_rate": "اختبار اليومي 68.3٪",
-   "reason": "دخول الكسر · اتأكد على آخر شمعة مقفولة على فريم اليومي. دخول 4.95 · وقف 4.78 · هدف 5.20 · هدف ٢ 5.55",
-   "matched_at": "2026-12-14T14:48:03+02:00"
+   "stop": 10.27,
+   "t1": 13.79,
+   "t2": null,
+   "rr": 5.18,
+   "stop_pct": 5.26,
+   "backtest_rate": "اختبار يومي 68.3٪",
+   "reason": "دخول الكسر · قوي · دخول 10.84 · وقف 10.27 · هدف 13.79",
+   "matched_at": "2026-12-16T06:59:11+02:00"
   },
   {
-   "pat_key": "abcd",
-   "pattern": "هارمونيك ABCD صاعد",
-   "symbol": "ACGC",
-   "company": "Arab Cotton Ginning Co.",
-   "frame": "240",
-   "frame_ar": "٤ ساعات",
-   "state": null,
-   "tier": "متوسط",
-   "entry": 13.5,
+   "pat_key": "ihs",
+   "pattern": "رأس وكتفين مقلوب",
+   "symbol": "AFDI",
+   "company": "Alahly For Development & Investment",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "فاشل",
+   "tier": "مقبول",
+   "entry": 49.0,
    "entry_kind": "breakout",
-   "stop": 13.194,
-   "t1": 13.87,
-   "t2": 14.32,
-   "rr": 1.21,
-   "stop_pct": 2.27,
-   "backtest_rate": "اختبار ٤ ساعات 65.4٪",
-   "reason": "دخول الكسر · اتأكد على آخر شمعة مقفولة على فريم ٤ ساعات. دخول 13.50 · وقف 13.19 · هدف 13.87 · هدف ٢ 14.32",
-   "matched_at": "2026-12-14T14:48:03+02:00"
+   "stop": 44.1,
+   "t1": 58.0,
+   "t2": null,
+   "rr": 1.84,
+   "stop_pct": 10.0,
+   "backtest_rate": "اختبار يومي 63.6٪",
+   "reason": "دخول الكسر · مقبول · دخول 49.00 · وقف 44.10 · هدف 58.00",
+   "matched_at": "2026-12-16T06:59:11+02:00"
   },
   {
-   "pat_key": "gartley",
-   "pattern": "هارمونيك Gartley صاعد",
-   "symbol": "UEFM",
-   "company": "Upper Egypt Flour Mills Co.",
-   "frame": "240",
-   "frame_ar": "٤ ساعات",
-   "state": null,
-   "tier": "ضعيف",
-   "entry": 464,
-   "entry_kind": "breakout",
-   "stop": 453.72,
-   "t1": 474.68,
-   "t2": 484.99,
-   "rr": 1.04,
-   "stop_pct": 2.22,
-   "backtest_rate": "اختبار ٤ ساعات 69.8٪",
-   "reason": "دخول الكسر · اتأكد على آخر شمعة مقفولة على فريم ٤ ساعات. دخول 464.00 · وقف 453.72 · هدف 474.68 · هدف ٢ 484.99",
-   "matched_at": "2026-12-14T14:48:03+02:00"
-  },
-  {
-   "pat_key": "vbot",
-   "pattern": "قاع V",
-   "symbol": "MBEG",
-   "company": "MB for Engineering & Contracting",
+   "pat_key": "dtop",
+   "pattern": "قمة مزدوجة",
+   "symbol": "AFDI",
+   "company": "Alahly For Development & Investment",
    "frame": "1W",
    "frame_ar": "أسبوعي",
-   "state": null,
+   "state": "قيد التكوين",
    "tier": "ضعيف",
-   "entry": 6.236,
+   "entry": 34.8,
    "entry_kind": "breakout",
-   "stop": 5.813,
-   "t1": 6.625,
-   "t2": 7,
-   "rr": 0.92,
-   "stop_pct": 6.79,
-   "backtest_rate": "اختبار الأسبوعي 86.8٪",
-   "reason": "دخول الكسر · اتأكد على آخر شمعة مقفولة على فريم الأسبوعي. دخول 6.24 · وقف 5.81 · هدف 6.63 · هدف ٢ 7.00",
-   "matched_at": "2026-12-14T14:48:03+02:00"
+   "stop": 54.9,
+   "t1": 17.74,
+   "t2": null,
+   "rr": 0.85,
+   "stop_pct": 57.76,
+   "backtest_rate": "اختبار أسبوعي 39.3٪",
+   "reason": "كسر لتحت · ضعيف · دخول 34.80 · وقف 54.90 · هدف 17.74",
+   "matched_at": "2026-12-16T06:59:11+02:00"
   },
   {
-   "pat_key": "vbot",
-   "pattern": "قاع V",
-   "symbol": "INFI",
-   "company": "Ismailia National Food Industries",
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "AFMC",
+   "company": "Alexandria Flour Mills Co.",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "مؤكد",
+   "tier": "قوي",
+   "entry": 75.78,
+   "entry_kind": "breakout",
+   "stop": 22.1,
+   "t1": 224.92,
+   "t2": null,
+   "rr": 2.78,
+   "stop_pct": 70.84,
+   "backtest_rate": "اختبار ٤ ساعات 63.4٪",
+   "reason": "دخول الكسر · قوي · دخول 75.78 · وقف 22.10 · هدف 224.92",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "ttop",
+   "pattern": "قمة ثلاثية",
+   "symbol": "AIH",
+   "company": "Arabia Investments Holding SAE",
    "frame": "1W",
    "frame_ar": "أسبوعي",
-   "state": null,
+   "state": "قيد التكوين",
    "tier": "ضعيف",
-   "entry": 141.776,
+   "entry": 0.8,
    "entry_kind": "breakout",
-   "stop": 131.893,
-   "t1": 150.329,
-   "t2": 158.838,
+   "stop": 0.91,
+   "t1": 0.7,
+   "t2": null,
+   "rr": 0.91,
+   "stop_pct": 13.75,
+   "backtest_rate": null,
+   "reason": "كسر لتحت · ضعيف · دخول 0.80 · وقف 0.91 · هدف 0.70",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dbot",
+   "pattern": "قاع مزدوج",
+   "symbol": "ALUM",
+   "company": "Arab Aluminum Co. SAE",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 22.5,
+   "entry_kind": "breakout",
+   "stop": 17.13,
+   "t1": 27.87,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 23.87,
+   "backtest_rate": "اختبار ٤ ساعات 69.1٪",
+   "reason": "دخول الكسر · ضعيف · دخول 22.50 · وقف 17.13 · هدف 27.87",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "AMER",
+   "company": "Amer Group Holding",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 3.68,
+   "entry_kind": "breakout",
+   "stop": 2.98,
+   "t1": 5.69,
+   "t2": null,
+   "rr": 2.87,
+   "stop_pct": 19.02,
+   "backtest_rate": "اختبار ٤ ساعات 63.4٪",
+   "reason": "دخول الكسر · قوي · دخول 3.68 · وقف 2.98 · هدف 5.69",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "ihs",
+   "pattern": "رأس وكتفين مقلوب",
+   "symbol": "AMII",
+   "company": "Arabian Metal Industries and Industrial Investments",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "مؤكد",
+   "tier": "قوي",
+   "entry": 8.52,
+   "entry_kind": "breakout",
+   "stop": 7.6,
+   "t1": 11.95,
+   "t2": null,
+   "rr": 3.73,
+   "stop_pct": 10.8,
+   "backtest_rate": "اختبار ٤ ساعات 71.2٪",
+   "reason": "دخول الكسر · قوي · دخول 8.52 · وقف 7.60 · هدف 11.95",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "AMOC",
+   "company": "Alexandria Mineral Oils Co.",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 11.46,
+   "entry_kind": "breakout",
+   "stop": 8.78,
+   "t1": 17.73,
+   "t2": null,
+   "rr": 2.34,
+   "stop_pct": 23.39,
+   "backtest_rate": "اختبار يومي 65.9٪",
+   "reason": "دخول الكسر · قوي · دخول 11.46 · وقف 8.78 · هدف 17.73",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "APPC",
+   "company": "Advanced Pharmaceutical Packaging Co.",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "مؤكد",
+   "tier": "قوي",
+   "entry": 0.88,
+   "entry_kind": "breakout",
+   "stop": 0.75,
+   "t1": 1.26,
+   "t2": null,
+   "rr": 2.92,
+   "stop_pct": 14.77,
+   "backtest_rate": "اختبار يومي 65.9٪",
+   "reason": "دخول الكسر · قوي · دخول 0.88 · وقف 0.75 · هدف 1.26",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "APPC",
+   "company": "Advanced Pharmaceutical Packaging Co.",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "مؤكد",
+   "tier": "قوي",
+   "entry": 0.92,
+   "entry_kind": "breakout",
+   "stop": 0.78,
+   "t1": 1.31,
+   "t2": null,
+   "rr": 2.79,
+   "stop_pct": 15.22,
+   "backtest_rate": "اختبار ٤ ساعات 63.4٪",
+   "reason": "دخول الكسر · قوي · دخول 0.92 · وقف 0.78 · هدف 1.31",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "APSW",
+   "company": "Arab Polvara Spinning & Weaving Co.",
+   "frame": "M",
+   "frame_ar": "شهري",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 8.39,
+   "entry_kind": "breakout",
+   "stop": 6.12,
+   "t1": 14.24,
+   "t2": null,
+   "rr": 2.58,
+   "stop_pct": 27.06,
+   "backtest_rate": "اختبار شهري 36.4٪",
+   "reason": "دخول الكسر · قوي · دخول 8.39 · وقف 6.12 · هدف 14.24",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dtop",
+   "pattern": "قمة مزدوجة",
+   "symbol": "ARAB",
+   "company": "Arab Developers Holding",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 0.2,
+   "entry_kind": "breakout",
+   "stop": 0.29,
+   "t1": 0.14,
+   "t2": null,
+   "rr": 0.67,
+   "stop_pct": 45.0,
+   "backtest_rate": "اختبار أسبوعي 39.3٪",
+   "reason": "كسر لتحت · ضعيف · دخول 0.20 · وقف 0.29 · هدف 0.14",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dbot",
+   "pattern": "قاع مزدوج",
+   "symbol": "AREH",
+   "company": "Egyptian Real Estate Group",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 1.33,
+   "entry_kind": "breakout",
+   "stop": 0.97,
+   "t1": 1.69,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 27.07,
+   "backtest_rate": "اختبار يومي 68٪",
+   "reason": "دخول الكسر · ضعيف · دخول 1.33 · وقف 0.97 · هدف 1.69",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dbot",
+   "pattern": "قاع مزدوج",
+   "symbol": "AREH",
+   "company": "Egyptian Real Estate Group",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 1.33,
+   "entry_kind": "breakout",
+   "stop": 0.97,
+   "t1": 1.69,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 27.07,
+   "backtest_rate": "اختبار ٤ ساعات 69.1٪",
+   "reason": "دخول الكسر · ضعيف · دخول 1.33 · وقف 0.97 · هدف 1.69",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "AREH",
+   "company": "Egyptian Real Estate Group",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "مؤكد",
+   "tier": "قوي",
+   "entry": 0.84,
+   "entry_kind": "breakout",
+   "stop": 0.11,
+   "t1": 2.58,
+   "t2": null,
+   "rr": 2.38,
+   "stop_pct": 86.9,
+   "backtest_rate": "اختبار ٤ ساعات 63.4٪",
+   "reason": "دخول الكسر · قوي · دخول 0.84 · وقف 0.11 · هدف 2.58",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "ihs",
+   "pattern": "رأس وكتفين مقلوب",
+   "symbol": "ASCM",
+   "company": "ASEC Co. for Mining",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "فاشل",
+   "tier": "ضعيف",
+   "entry": 70.51,
+   "entry_kind": "breakout",
+   "stop": 42.51,
+   "t1": 99.87,
+   "t2": null,
+   "rr": 1.05,
+   "stop_pct": 39.71,
+   "backtest_rate": "اختبار يومي 63.6٪",
+   "reason": "دخول الكسر · ضعيف · دخول 70.51 · وقف 42.51 · هدف 99.87",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "ihs",
+   "pattern": "رأس وكتفين مقلوب",
+   "symbol": "ASPI",
+   "company": "Aspire Capital Holding for Financial Investments",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "فاشل",
+   "tier": "ضعيف",
+   "entry": 0.55,
+   "entry_kind": "breakout",
+   "stop": 0.29,
+   "t1": 0.81,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 47.27,
+   "backtest_rate": "اختبار ٤ ساعات 71.2٪",
+   "reason": "دخول الكسر · ضعيف · دخول 0.55 · وقف 0.29 · هدف 0.81",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "hs",
+   "pattern": "رأس وكتفين",
+   "symbol": "ASPI",
+   "company": "Aspire Capital Holding for Financial Investments",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "مؤكد",
+   "tier": "قوي",
+   "entry": 0.43,
+   "entry_kind": "breakout",
+   "stop": 0.48,
+   "t1": 0.28,
+   "t2": null,
+   "rr": 3.0,
+   "stop_pct": 11.63,
+   "backtest_rate": null,
+   "reason": "كسر لتحت · قوي · دخول 0.43 · وقف 0.48 · هدف 0.28",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dtop",
+   "pattern": "قمة مزدوجة",
+   "symbol": "ATLC",
+   "company": "Al Tawfeek Leasing Company-A.T.LEASE",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 3.93,
+   "entry_kind": "breakout",
+   "stop": 5.73,
+   "t1": 2.42,
+   "t2": null,
+   "rr": 0.84,
+   "stop_pct": 45.8,
+   "backtest_rate": "اختبار أسبوعي 39.3٪",
+   "reason": "كسر لتحت · ضعيف · دخول 3.93 · وقف 5.73 · هدف 2.42",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "ATQA",
+   "company": "Misr National Steel",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 9.48,
+   "entry_kind": "breakout",
+   "stop": 8.83,
+   "t1": 11.35,
+   "t2": null,
+   "rr": 2.88,
+   "stop_pct": 6.86,
+   "backtest_rate": "اختبار ٤ ساعات 63.4٪",
+   "reason": "دخول الكسر · قوي · دخول 9.48 · وقف 8.83 · هدف 11.35",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "BINV",
+   "company": "B Investments Holding SAE",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 52.44,
+   "entry_kind": "breakout",
+   "stop": 47.57,
+   "t1": 65.23,
+   "t2": null,
+   "rr": 2.63,
+   "stop_pct": 9.29,
+   "backtest_rate": "اختبار يومي 65.9٪",
+   "reason": "دخول الكسر · قوي · دخول 52.44 · وقف 47.57 · هدف 65.23",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "hs",
+   "pattern": "رأس وكتفين",
+   "symbol": "BIOC",
+   "company": "GlaxoSmithKline S.A.E.",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "فاشل",
+   "tier": "متوسط",
+   "entry": 329.92,
+   "entry_kind": "breakout",
+   "stop": 424.18,
+   "t1": 213.71,
+   "t2": null,
+   "rr": 1.23,
+   "stop_pct": 28.57,
+   "backtest_rate": "اختبار يومي 36.5٪",
+   "reason": "كسر لتحت · متوسط · دخول 329.92 · وقف 424.18 · هدف 213.71",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "ihs",
+   "pattern": "رأس وكتفين مقلوب",
+   "symbol": "CIEB",
+   "company": "Credit Agricole Egypt",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "فاشل",
+   "tier": "ضعيف",
+   "entry": 29.4,
+   "entry_kind": "breakout",
+   "stop": 22.21,
+   "t1": 37.45,
+   "t2": null,
+   "rr": 1.12,
+   "stop_pct": 24.46,
+   "backtest_rate": "اختبار يومي 63.6٪",
+   "reason": "دخول الكسر · ضعيف · دخول 29.40 · وقف 22.21 · هدف 37.45",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dtop",
+   "pattern": "قمة مزدوجة",
+   "symbol": "CIEB",
+   "company": "Credit Agricole Egypt",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "مؤكد",
+   "tier": "ضعيف",
+   "entry": 23.3,
+   "entry_kind": "breakout",
+   "stop": 23.95,
+   "t1": 22.65,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 2.79,
+   "backtest_rate": "اختبار ٤ ساعات 58.3٪",
+   "reason": "كسر لتحت · ضعيف · دخول 23.30 · وقف 23.95 · هدف 22.65",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "box",
+   "pattern": "اختراق صندوق (مستطيل)",
+   "symbol": "CIRA",
+   "company": "Cairo For Investment And Real Estate Developments -CIRA Education",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 38.55,
+   "entry_kind": "breakout",
+   "stop": 35.68,
+   "t1": 41.04,
+   "t2": null,
    "rr": 0.87,
-   "stop_pct": 6.97,
-   "backtest_rate": "اختبار الأسبوعي 86.8٪",
-   "reason": "دخول الكسر · اتأكد على آخر شمعة مقفولة على فريم الأسبوعي. دخول 141.78 · وقف 131.89 · هدف 150.33 · هدف ٢ 158.84",
-   "matched_at": "2026-12-14T14:48:03+02:00"
+   "stop_pct": 7.44,
+   "backtest_rate": "اختبار يومي 63.2٪",
+   "reason": "دخول الكسر · ضعيف · دخول 38.55 · وقف 35.68 · هدف 41.04",
+   "matched_at": "2026-12-16T06:59:11+02:00"
   },
   {
-   "pat_key": "beng",
-   "pattern": "ابتلاع صاعد",
-   "symbol": "VERT",
-   "company": "Vertika for Industry & Trade",
+   "pat_key": "box",
+   "pattern": "اختراق صندوق (مستطيل)",
+   "symbol": "CIRA",
+   "company": "Cairo For Investment And Real Estate Developments -CIRA Education",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "مؤكد",
+   "tier": "ضعيف",
+   "entry": 35.78,
+   "entry_kind": "breakout",
+   "stop": 38.6,
+   "t1": 33.29,
+   "t2": null,
+   "rr": 0.88,
+   "stop_pct": 7.88,
+   "backtest_rate": "اختبار ٤ ساعات 73.6٪",
+   "reason": "دخول الكسر · ضعيف · دخول 35.78 · وقف 38.60 · هدف 33.29",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dbot",
+   "pattern": "قاع مزدوج",
+   "symbol": "COMI",
+   "company": "Commercial International Bank - Egypt (CIB) S.A.E.",
    "frame": "1D",
    "frame_ar": "يومي",
-   "state": null,
+   "state": "قيد التكوين",
    "tier": "ضعيف",
-   "entry": 3.5,
+   "entry": 131.36,
    "entry_kind": "breakout",
-   "stop": 3.255,
-   "t1": 3.71,
-   "t2": 3.92,
-   "rr": 0.86,
-   "stop_pct": 7,
-   "backtest_rate": "اختبار اليومي 65.9٪",
-   "reason": "دخول الكسر · اتأكد على آخر شمعة مقفولة على فريم اليومي. دخول 3.50 · وقف 3.26 · هدف 3.71 · هدف ٢ 3.92",
-   "matched_at": "2026-12-14T14:48:03+02:00"
+   "stop": 117.41,
+   "t1": 145.31,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 10.62,
+   "backtest_rate": "اختبار يومي 68٪",
+   "reason": "دخول الكسر · ضعيف · دخول 131.36 · وقف 117.41 · هدف 145.31",
+   "matched_at": "2026-12-16T06:59:11+02:00"
   },
   {
-   "pat_key": "vbot",
-   "pattern": "قاع V",
-   "symbol": "SAUD",
-   "company": "Al Baraka Bank Egypt",
+   "pat_key": "dbot",
+   "pattern": "قاع مزدوج",
+   "symbol": "COMI",
+   "company": "Commercial International Bank - Egypt (CIB) S.A.E.",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 129.49,
+   "entry_kind": "breakout",
+   "stop": 118.06,
+   "t1": 140.92,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 8.83,
+   "backtest_rate": "اختبار ٤ ساعات 69.1٪",
+   "reason": "دخول الكسر · ضعيف · دخول 129.49 · وقف 118.06 · هدف 140.92",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "ttop",
+   "pattern": "قمة ثلاثية",
+   "symbol": "CPCI",
+   "company": "Kahira Pharmaceuticals & Chemical Industries Co.",
    "frame": "1W",
    "frame_ar": "أسبوعي",
-   "state": null,
+   "state": "قيد التكوين",
    "tier": "ضعيف",
-   "entry": 23.53,
+   "entry": 484.55,
    "entry_kind": "breakout",
-   "stop": 22.041,
-   "t1": 24.6,
-   "t2": 25.1,
-   "rr": 0.72,
-   "stop_pct": 6.33,
-   "backtest_rate": "اختبار الأسبوعي 86.8٪",
-   "reason": "دخول الكسر · اتأكد على آخر شمعة مقفولة على فريم الأسبوعي. دخول 23.53 · وقف 22.04 · هدف 24.60 · هدف ٢ 25.10",
-   "matched_at": "2026-12-14T14:48:03+02:00"
+   "stop": 620.0,
+   "t1": 325.1,
+   "t2": null,
+   "rr": 1.18,
+   "stop_pct": 27.95,
+   "backtest_rate": null,
+   "reason": "كسر لتحت · ضعيف · دخول 484.55 · وقف 620.00 · هدف 325.10",
+   "matched_at": "2026-12-16T06:59:11+02:00"
   },
   {
-   "pat_key": "fchan",
-   "pattern": "قناة هابطة (كسر لفوق)",
+   "pat_key": "tbot",
+   "pattern": "قاع ثلاثي",
+   "symbol": "CPME",
+   "company": "Catalyst Partners Middle East",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 34.88,
+   "entry_kind": "breakout",
+   "stop": 33.03,
+   "t1": 38.74,
+   "t2": null,
+   "rr": 2.09,
+   "stop_pct": 5.3,
+   "backtest_rate": "اختبار ٤ ساعات 69٪",
+   "reason": "دخول الكسر · قوي · دخول 34.88 · وقف 33.03 · هدف 38.74",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "hs",
+   "pattern": "رأس وكتفين",
+   "symbol": "CSAG",
+   "company": "Canal Shipping Agencies Co.",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "قيد التكوين",
+   "tier": "متوسط",
+   "entry": 33.83,
+   "entry_kind": "breakout",
+   "stop": 37.69,
+   "t1": 28.91,
+   "t2": null,
+   "rr": 1.27,
+   "stop_pct": 11.41,
+   "backtest_rate": "اختبار يومي 36.5٪",
+   "reason": "كسر لتحت · متوسط · دخول 33.83 · وقف 37.69 · هدف 28.91",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "DAPH",
+   "company": "Development & Engineering Consultants",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "مؤكد",
+   "tier": "قوي",
+   "entry": 59.25,
+   "entry_kind": "breakout",
+   "stop": 41.51,
+   "t1": 111.25,
+   "t2": null,
+   "rr": 2.93,
+   "stop_pct": 29.94,
+   "backtest_rate": "اختبار ٤ ساعات 63.4٪",
+   "reason": "دخول الكسر · قوي · دخول 59.25 · وقف 41.51 · هدف 111.25",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "DAPH",
+   "company": "Development & Engineering Consultants",
+   "frame": "M",
+   "frame_ar": "شهري",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 78.47,
+   "entry_kind": "breakout",
+   "stop": 36.54,
+   "t1": 520.54,
+   "t2": null,
+   "rr": 10.54,
+   "stop_pct": 53.43,
+   "backtest_rate": "اختبار شهري 36.4٪",
+   "reason": "دخول الكسر · قوي · دخول 78.47 · وقف 36.54 · هدف 520.54",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "hs",
+   "pattern": "رأس وكتفين",
+   "symbol": "DOMT",
+   "company": "Arabian Food Industries Co.",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "قيد التكوين",
+   "tier": "متوسط",
+   "entry": 23.5,
+   "entry_kind": "breakout",
+   "stop": 25.99,
+   "t1": 20.49,
+   "t2": null,
+   "rr": 1.21,
+   "stop_pct": 10.6,
+   "backtest_rate": "اختبار يومي 36.5٪",
+   "reason": "كسر لتحت · متوسط · دخول 23.50 · وقف 25.99 · هدف 20.49",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "tbot",
+   "pattern": "قاع ثلاثي",
+   "symbol": "DSCW",
+   "company": "Dice Sports & Casual Wear Manufacturers SAE",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 1.39,
+   "entry_kind": "breakout",
+   "stop": 1.36,
+   "t1": 1.41,
+   "t2": null,
+   "rr": 0.67,
+   "stop_pct": 2.16,
+   "backtest_rate": "اختبار يومي 75٪",
+   "reason": "دخول الكسر · ضعيف · دخول 1.39 · وقف 1.36 · هدف 1.41",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "DSCW",
+   "company": "Dice Sports & Casual Wear Manufacturers SAE",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 1.54,
+   "entry_kind": "breakout",
+   "stop": 1.1,
+   "t1": 2.51,
+   "t2": null,
+   "rr": 2.2,
+   "stop_pct": 28.57,
+   "backtest_rate": "اختبار أسبوعي 43.6٪",
+   "reason": "دخول الكسر · قوي · دخول 1.54 · وقف 1.10 · هدف 2.51",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "tbot",
+   "pattern": "قاع ثلاثي",
+   "symbol": "EALR",
+   "company": "El Arabia for Land Reclamation",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 363.48,
+   "entry_kind": "breakout",
+   "stop": 274.0,
+   "t1": 456.95,
+   "t2": null,
+   "rr": 1.04,
+   "stop_pct": 24.62,
+   "backtest_rate": "اختبار ٤ ساعات 69٪",
+   "reason": "دخول الكسر · ضعيف · دخول 363.48 · وقف 274.00 · هدف 456.95",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "EALR",
+   "company": "El Arabia for Land Reclamation",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 284.31,
+   "entry_kind": "breakout",
+   "stop": 255.14,
+   "t1": 343.01,
+   "t2": null,
+   "rr": 2.01,
+   "stop_pct": 10.26,
+   "backtest_rate": "اختبار ٤ ساعات 63.4٪",
+   "reason": "دخول الكسر · قوي · دخول 284.31 · وقف 255.14 · هدف 343.01",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "ihs",
+   "pattern": "رأس وكتفين مقلوب",
+   "symbol": "EBSC",
+   "company": "Osool ESB Securities Brokerage",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "فاشل",
+   "tier": "ضعيف",
+   "entry": 2.03,
+   "entry_kind": "breakout",
+   "stop": 1.33,
+   "t1": 2.86,
+   "t2": null,
+   "rr": 1.19,
+   "stop_pct": 34.48,
+   "backtest_rate": "اختبار ٤ ساعات 71.2٪",
+   "reason": "دخول الكسر · ضعيف · دخول 2.03 · وقف 1.33 · هدف 2.86",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dbot",
+   "pattern": "قاع مزدوج",
+   "symbol": "EFIC",
+   "company": "Egyptian Financial & Industrial Co.",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 174.88,
+   "entry_kind": "breakout",
+   "stop": 140.0,
+   "t1": 209.76,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 19.95,
+   "backtest_rate": "اختبار ٤ ساعات 69.1٪",
+   "reason": "دخول الكسر · ضعيف · دخول 174.88 · وقف 140.00 · هدف 209.76",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "hs",
+   "pattern": "رأس وكتفين",
+   "symbol": "EGAL",
+   "company": "Egypt Aluminum",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 276.19,
+   "entry_kind": "breakout",
+   "stop": 334.0,
+   "t1": 157.38,
+   "t2": null,
+   "rr": 2.06,
+   "stop_pct": 20.93,
+   "backtest_rate": null,
+   "reason": "كسر لتحت · قوي · دخول 276.19 · وقف 334.00 · هدف 157.38",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "hs",
+   "pattern": "رأس وكتفين",
+   "symbol": "EGAL",
+   "company": "Egypt Aluminum",
+   "frame": "M",
+   "frame_ar": "شهري",
+   "state": "قيد التكوين",
+   "tier": "مقبول",
+   "entry": 262.84,
+   "entry_kind": "breakout",
+   "stop": 326.99,
+   "t1": 150.0,
+   "t2": null,
+   "rr": 1.76,
+   "stop_pct": 24.41,
+   "backtest_rate": null,
+   "reason": "كسر لتحت · مقبول · دخول 262.84 · وقف 326.99 · هدف 150.00",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "EGAS",
+   "company": "Egypt Gas Co.",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 46.79,
+   "entry_kind": "breakout",
+   "stop": 36.2,
+   "t1": 75.28,
+   "t2": null,
+   "rr": 2.69,
+   "stop_pct": 22.63,
+   "backtest_rate": "اختبار يومي 65.9٪",
+   "reason": "دخول الكسر · قوي · دخول 46.79 · وقف 36.20 · هدف 75.28",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "symtri",
+   "pattern": "مثلث متماثل (كسر لفوق)",
+   "symbol": "EGAS",
+   "company": "Egypt Gas Co.",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 59.96,
+   "entry_kind": "breakout",
+   "stop": 40.23,
+   "t1": 112.4,
+   "t2": null,
+   "rr": 2.66,
+   "stop_pct": 32.91,
+   "backtest_rate": null,
+   "reason": "دخول الكسر · قوي · دخول 59.96 · وقف 40.23 · هدف 112.40",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "hs",
+   "pattern": "رأس وكتفين",
+   "symbol": "EGREF",
+   "company": "Egyptians Real Estate Fund",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "مؤكد",
+   "tier": "مقبول",
+   "entry": 23.67,
+   "entry_kind": "breakout",
+   "stop": 25.52,
+   "t1": 20.03,
+   "t2": null,
+   "rr": 1.97,
+   "stop_pct": 7.82,
+   "backtest_rate": "اختبار يومي 36.5٪",
+   "reason": "كسر لتحت · مقبول · دخول 23.67 · وقف 25.52 · هدف 20.03",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "flag",
+   "pattern": "علم صاعد (Bull Flag)",
+   "symbol": "EGS3I0S1C019",
+   "company": "Future Care For Medical Industries",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 9.95,
+   "entry_kind": "breakout",
+   "stop": 8.53,
+   "t1": 14.33,
+   "t2": null,
+   "rr": 3.08,
+   "stop_pct": 14.27,
+   "backtest_rate": "اختبار أسبوعي 82.4٪",
+   "reason": "دخول الكسر · قوي · دخول 9.95 · وقف 8.53 · هدف 14.33",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dtop",
+   "pattern": "قمة مزدوجة",
+   "symbol": "EGSA",
+   "company": "Egyptian Satellite Co.",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 8.7,
+   "entry_kind": "breakout",
+   "stop": 9.07,
+   "t1": 8.33,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 4.25,
+   "backtest_rate": "اختبار ٤ ساعات 58.3٪",
+   "reason": "كسر لتحت · ضعيف · دخول 8.70 · وقف 9.07 · هدف 8.33",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "box",
+   "pattern": "اختراق صندوق (مستطيل)",
+   "symbol": "EGSA",
+   "company": "Egyptian Satellite Co.",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 8.86,
+   "entry_kind": "breakout",
+   "stop": 8.51,
+   "t1": 9.18,
+   "t2": null,
+   "rr": 0.91,
+   "stop_pct": 3.95,
+   "backtest_rate": "اختبار ٤ ساعات 73.6٪",
+   "reason": "دخول الكسر · ضعيف · دخول 8.86 · وقف 8.51 · هدف 9.18",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "hs",
+   "pattern": "رأس وكتفين",
+   "symbol": "EGSA",
+   "company": "Egyptian Satellite Co.",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "فاشل",
+   "tier": "متوسط",
+   "entry": 8.84,
+   "entry_kind": "breakout",
+   "stop": 9.1,
+   "t1": 8.47,
+   "t2": null,
+   "rr": 1.42,
+   "stop_pct": 2.94,
+   "backtest_rate": null,
+   "reason": "كسر لتحت · متوسط · دخول 8.84 · وقف 9.10 · هدف 8.47",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "ttop",
+   "pattern": "قمة ثلاثية",
+   "symbol": "EGSA",
+   "company": "Egyptian Satellite Co.",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "قيد التكوين",
+   "tier": "متوسط",
+   "entry": 8.84,
+   "entry_kind": "breakout",
+   "stop": 9.1,
+   "t1": 8.47,
+   "t2": null,
+   "rr": 1.42,
+   "stop_pct": 2.94,
+   "backtest_rate": null,
+   "reason": "كسر لتحت · متوسط · دخول 8.84 · وقف 9.10 · هدف 8.47",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "EGTS",
+   "company": "Egyptian for Tourism Resorts",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 12.04,
+   "entry_kind": "breakout",
+   "stop": 10.82,
+   "t1": 14.91,
+   "t2": null,
+   "rr": 2.35,
+   "stop_pct": 10.13,
+   "backtest_rate": "اختبار ٤ ساعات 63.4٪",
+   "reason": "دخول الكسر · قوي · دخول 12.04 · وقف 10.82 · هدف 14.91",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dbot",
+   "pattern": "قاع مزدوج",
+   "symbol": "ELEC",
+   "company": "Electro Cable Egypt",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 1.64,
+   "entry_kind": "breakout",
+   "stop": 1.46,
+   "t1": 1.77,
+   "t2": null,
+   "rr": 0.72,
+   "stop_pct": 10.98,
+   "backtest_rate": "اختبار ٤ ساعات 69.1٪",
+   "reason": "دخول الكسر · ضعيف · دخول 1.64 · وقف 1.46 · هدف 1.77",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "tbot",
+   "pattern": "قاع ثلاثي",
+   "symbol": "EMFD",
+   "company": "Emaar Misr for Development SAE",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "متشتريش",
+   "entry": 12.01,
+   "entry_kind": "breakout",
+   "stop": 11.9,
+   "t1": 13.02,
+   "t2": null,
+   "rr": 9.18,
+   "stop_pct": 0.92,
+   "backtest_rate": "اختبار ٤ ساعات 69٪",
+   "reason": "دخول الكسر · متشتريش · دخول 12.01 · وقف 11.90 · هدف 13.02",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "ENGC",
+   "company": "Industrial Engineering Co. for Construction & Development",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "مؤكد",
+   "tier": "مقبول",
+   "entry": 25.84,
+   "entry_kind": "breakout",
+   "stop": 18.9,
+   "t1": 38.7,
+   "t2": null,
+   "rr": 1.85,
+   "stop_pct": 26.86,
+   "backtest_rate": "اختبار يومي 65.9٪",
+   "reason": "دخول الكسر · مقبول · دخول 25.84 · وقف 18.90 · هدف 38.70",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "box",
+   "pattern": "اختراق صندوق (مستطيل)",
+   "symbol": "EOSB",
+   "company": "El Orouba Securities Brokerage",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "مؤكد",
+   "tier": "ضعيف",
+   "entry": 1.6,
+   "entry_kind": "breakout",
+   "stop": 1.68,
+   "t1": 1.52,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 5.0,
+   "backtest_rate": "اختبار ٤ ساعات 73.6٪",
+   "reason": "دخول الكسر · ضعيف · دخول 1.60 · وقف 1.68 · هدف 1.52",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dbot",
+   "pattern": "قاع مزدوج",
+   "symbol": "EPCO",
+   "company": "Egypt for Poultry Co.",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 9.24,
+   "entry_kind": "breakout",
+   "stop": 8.03,
+   "t1": 10.45,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 13.1,
+   "backtest_rate": "اختبار ٤ ساعات 69.1٪",
+   "reason": "دخول الكسر · ضعيف · دخول 9.24 · وقف 8.03 · هدف 10.45",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "EPCO",
+   "company": "Egypt for Poultry Co.",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 8.85,
+   "entry_kind": "breakout",
+   "stop": 6.59,
+   "t1": 17.33,
+   "t2": null,
+   "rr": 3.75,
+   "stop_pct": 25.54,
+   "backtest_rate": "اختبار أسبوعي 43.6٪",
+   "reason": "دخول الكسر · قوي · دخول 8.85 · وقف 6.59 · هدف 17.33",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "hs",
+   "pattern": "رأس وكتفين",
+   "symbol": "ETEL",
+   "company": "Telecom Egypt",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 94.0,
+   "entry_kind": "breakout",
+   "stop": 147.0,
+   "t1": 32.0,
+   "t2": null,
+   "rr": 1.17,
+   "stop_pct": 56.38,
+   "backtest_rate": null,
+   "reason": "كسر لتحت · ضعيف · دخول 94.00 · وقف 147.00 · هدف 32.00",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dbot",
+   "pattern": "قاع مزدوج",
+   "symbol": "EXPA",
+   "company": "Export Development Bank of Egypt",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 15.0,
+   "entry_kind": "breakout",
+   "stop": 12.7,
+   "t1": 16.87,
+   "t2": null,
+   "rr": 0.81,
+   "stop_pct": 15.33,
+   "backtest_rate": "اختبار يومي 68٪",
+   "reason": "دخول الكسر · ضعيف · دخول 15.00 · وقف 12.70 · هدف 16.87",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dbot",
+   "pattern": "قاع مزدوج",
+   "symbol": "FERC",
+   "company": "Ferchem Misr Co. for Fertilizers & Chemicals",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 73.99,
+   "entry_kind": "breakout",
+   "stop": 53.57,
+   "t1": 94.41,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 27.6,
+   "backtest_rate": "اختبار ٤ ساعات 69.1٪",
+   "reason": "دخول الكسر · ضعيف · دخول 73.99 · وقف 53.57 · هدف 94.41",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dbot",
+   "pattern": "قاع مزدوج",
+   "symbol": "GDWA",
+   "company": "Gadwa For Industrial Development",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 0.56,
+   "entry_kind": "breakout",
+   "stop": 0.48,
+   "t1": 0.62,
+   "t2": null,
+   "rr": 0.75,
+   "stop_pct": 14.29,
+   "backtest_rate": "اختبار ٤ ساعات 69.1٪",
+   "reason": "دخول الكسر · ضعيف · دخول 0.56 · وقف 0.48 · هدف 0.62",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "tbot",
+   "pattern": "قاع ثلاثي",
+   "symbol": "GOUR",
+   "company": "Gourmet Egypt.Com Foods",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 13.95,
+   "entry_kind": "breakout",
+   "stop": 12.32,
+   "t1": 15.58,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 11.68,
+   "backtest_rate": "اختبار ٤ ساعات 69٪",
+   "reason": "دخول الكسر · ضعيف · دخول 13.95 · وقف 12.32 · هدف 15.58",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dbot",
+   "pattern": "قاع مزدوج",
+   "symbol": "GSSC",
+   "company": "General Silos & Storage Co.",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 239.85,
+   "entry_kind": "breakout",
+   "stop": 215.4,
+   "t1": 254.69,
+   "t2": null,
+   "rr": 0.61,
+   "stop_pct": 10.19,
+   "backtest_rate": "اختبار ٤ ساعات 69.1٪",
+   "reason": "دخول الكسر · ضعيف · دخول 239.85 · وقف 215.40 · هدف 254.69",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "tbot",
+   "pattern": "قاع ثلاثي",
+   "symbol": "HBCO",
+   "company": "Heibco for Commercial Investments & Real Estate Development",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "مقبول",
+   "entry": 9.45,
+   "entry_kind": "breakout",
+   "stop": 8.52,
+   "t1": 10.86,
+   "t2": null,
+   "rr": 1.52,
+   "stop_pct": 9.84,
+   "backtest_rate": "اختبار ٤ ساعات 69٪",
+   "reason": "دخول الكسر · مقبول · دخول 9.45 · وقف 8.52 · هدف 10.86",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "ihs",
+   "pattern": "رأس وكتفين مقلوب",
+   "symbol": "HELI",
+   "company": "Heliopolis Housing",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "فاشل",
+   "tier": "ضعيف",
+   "entry": 9.3,
+   "entry_kind": "breakout",
+   "stop": 6.03,
+   "t1": 12.67,
+   "t2": null,
+   "rr": 1.03,
+   "stop_pct": 35.16,
+   "backtest_rate": "اختبار يومي 63.6٪",
+   "reason": "دخول الكسر · ضعيف · دخول 9.30 · وقف 6.03 · هدف 12.67",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dbot",
+   "pattern": "قاع مزدوج",
+   "symbol": "IEEC",
+   "company": "Industrial & Engineering Enterprises Co.",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 0.77,
+   "entry_kind": "breakout",
+   "stop": 0.61,
+   "t1": 0.93,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 20.78,
+   "backtest_rate": "اختبار ٤ ساعات 69.1٪",
+   "reason": "دخول الكسر · ضعيف · دخول 0.77 · وقف 0.61 · هدف 0.93",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dbot",
+   "pattern": "قاع مزدوج",
+   "symbol": "IFAP",
+   "company": "International Agricultural Products",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 19.4,
+   "entry_kind": "breakout",
+   "stop": 15.51,
+   "t1": 23.29,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 20.05,
+   "backtest_rate": "اختبار يومي 68٪",
+   "reason": "دخول الكسر · ضعيف · دخول 19.40 · وقف 15.51 · هدف 23.29",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "ihs",
+   "pattern": "رأس وكتفين مقلوب",
+   "symbol": "ISMA",
+   "company": "Ismailia Misr Poultry",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 21.34,
+   "entry_kind": "breakout",
+   "stop": 18.1,
+   "t1": 28.57,
+   "t2": null,
+   "rr": 2.23,
+   "stop_pct": 15.18,
+   "backtest_rate": "اختبار أسبوعي 93.3٪",
+   "reason": "دخول الكسر · قوي · دخول 21.34 · وقف 18.10 · هدف 28.57",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "ihs",
+   "pattern": "رأس وكتفين مقلوب",
+   "symbol": "JUFO",
+   "company": "Juhayna Food Industries",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 21.54,
+   "entry_kind": "breakout",
+   "stop": 20.25,
+   "t1": 22.3,
+   "t2": null,
+   "rr": 0.59,
+   "stop_pct": 5.99,
+   "backtest_rate": "اختبار يومي 63.6٪",
+   "reason": "دخول الكسر · ضعيف · دخول 21.54 · وقف 20.25 · هدف 22.30",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "hs",
+   "pattern": "رأس وكتفين",
+   "symbol": "KABO",
+   "company": "El Nasr Clothing & Textiles Co.",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "مؤكد",
+   "tier": "مقبول",
+   "entry": 8.11,
+   "entry_kind": "breakout",
+   "stop": 9.3,
+   "t1": 6.04,
+   "t2": null,
+   "rr": 1.74,
+   "stop_pct": 14.67,
+   "backtest_rate": null,
+   "reason": "كسر لتحت · مقبول · دخول 8.11 · وقف 9.30 · هدف 6.04",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "ihs",
+   "pattern": "رأس وكتفين مقلوب",
+   "symbol": "KORA",
+   "company": "KORRA",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "فاشل",
+   "tier": "ضعيف",
+   "entry": 4.3,
+   "entry_kind": "breakout",
+   "stop": 1.61,
+   "t1": 7.1,
+   "t2": null,
+   "rr": 1.04,
+   "stop_pct": 62.56,
+   "backtest_rate": "اختبار ٤ ساعات 71.2٪",
+   "reason": "دخول الكسر · ضعيف · دخول 4.30 · وقف 1.61 · هدف 7.10",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "MASR",
+   "company": "Madinet Masr for Housing & Development",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "مؤكد",
+   "tier": "قوي",
+   "entry": 5.3,
+   "entry_kind": "breakout",
+   "stop": 4.96,
+   "t1": 6.41,
+   "t2": null,
+   "rr": 3.26,
+   "stop_pct": 6.42,
+   "backtest_rate": "اختبار ٤ ساعات 63.4٪",
+   "reason": "دخول الكسر · قوي · دخول 5.30 · وقف 4.96 · هدف 6.41",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "hs",
+   "pattern": "رأس وكتفين",
+   "symbol": "MCQE",
+   "company": "Misr Cement Co. (Qena)",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "قيد التكوين",
+   "tier": "متوسط",
+   "entry": 124.89,
+   "entry_kind": "breakout",
+   "stop": 183.4,
+   "t1": 44.77,
+   "t2": null,
+   "rr": 1.37,
+   "stop_pct": 46.85,
+   "backtest_rate": "اختبار يومي 36.5٪",
+   "reason": "كسر لتحت · متوسط · دخول 124.89 · وقف 183.40 · هدف 44.77",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "MCQE",
+   "company": "Misr Cement Co. (Qena)",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "مؤكد",
+   "tier": "مقبول",
+   "entry": 161.8,
+   "entry_kind": "breakout",
+   "stop": 140.33,
+   "t1": 203.69,
+   "t2": null,
+   "rr": 1.95,
+   "stop_pct": 13.27,
+   "backtest_rate": "اختبار يومي 65.9٪",
+   "reason": "دخول الكسر · مقبول · دخول 161.80 · وقف 140.33 · هدف 203.69",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "box",
+   "pattern": "اختراق صندوق (مستطيل)",
+   "symbol": "MEPA",
+   "company": "Medical Packaging Company",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "مؤكد",
+   "tier": "مقبول",
+   "entry": 1.29,
+   "entry_kind": "breakout",
+   "stop": 1.34,
+   "t1": 1.21,
+   "t2": null,
+   "rr": 1.6,
+   "stop_pct": 3.88,
+   "backtest_rate": "اختبار ٤ ساعات 73.6٪",
+   "reason": "دخول الكسر · مقبول · دخول 1.29 · وقف 1.34 · هدف 1.21",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "MFSC",
+   "company": "Misr Duty Free Shops Co.",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 37.55,
+   "entry_kind": "breakout",
+   "stop": 4.22,
+   "t1": 150.28,
+   "t2": null,
+   "rr": 3.38,
+   "stop_pct": 88.76,
+   "backtest_rate": "اختبار أسبوعي 43.6٪",
+   "reason": "دخول الكسر · قوي · دخول 37.55 · وقف 4.22 · هدف 150.28",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "hs",
+   "pattern": "رأس وكتفين",
+   "symbol": "MOIL",
+   "company": "Maridive & Oil Services SAE",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "فاشل",
+   "tier": "متوسط",
+   "entry": 0.55,
+   "entry_kind": "breakout",
+   "stop": 0.68,
+   "t1": 0.38,
+   "t2": null,
+   "rr": 1.31,
+   "stop_pct": 23.64,
+   "backtest_rate": "اختبار يومي 36.5٪",
+   "reason": "كسر لتحت · متوسط · دخول 0.55 · وقف 0.68 · هدف 0.38",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "ttop",
+   "pattern": "قمة ثلاثية",
+   "symbol": "MOIL",
+   "company": "Maridive & Oil Services SAE",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 0.51,
+   "entry_kind": "breakout",
+   "stop": 0.72,
+   "t1": 0.3,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 41.18,
+   "backtest_rate": null,
+   "reason": "كسر لتحت · ضعيف · دخول 0.51 · وقف 0.72 · هدف 0.30",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dtop",
+   "pattern": "قمة مزدوجة",
+   "symbol": "MOSC",
+   "company": "Misr Oils & Soap Co.",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 198.01,
+   "entry_kind": "breakout",
+   "stop": 330.0,
+   "t1": 66.02,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 66.66,
+   "backtest_rate": "اختبار أسبوعي 39.3٪",
+   "reason": "كسر لتحت · ضعيف · دخول 198.01 · وقف 330.00 · هدف 66.02",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "hs",
+   "pattern": "رأس وكتفين",
+   "symbol": "MPRC",
+   "company": "Egyptian Media Production City",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "مؤكد",
+   "tier": "متوسط",
+   "entry": 34.88,
+   "entry_kind": "breakout",
+   "stop": 39.38,
+   "t1": 29.06,
+   "t2": null,
+   "rr": 1.29,
+   "stop_pct": 12.9,
+   "backtest_rate": "اختبار يومي 36.5٪",
+   "reason": "كسر لتحت · متوسط · دخول 34.88 · وقف 39.38 · هدف 29.06",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "MPRC",
+   "company": "Egyptian Media Production City",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "مؤكد",
+   "tier": "قوي",
+   "entry": 30.11,
+   "entry_kind": "breakout",
+   "stop": 27.13,
+   "t1": 39.06,
+   "t2": null,
+   "rr": 3.0,
+   "stop_pct": 9.9,
+   "backtest_rate": "اختبار يومي 65.9٪",
+   "reason": "دخول الكسر · قوي · دخول 30.11 · وقف 27.13 · هدف 39.06",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "tbot",
+   "pattern": "قاع ثلاثي",
+   "symbol": "NAHO",
+   "company": "Naeem Holding Co.",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 0.14,
+   "entry_kind": "breakout",
+   "stop": 0.12,
+   "t1": 0.15,
+   "t2": null,
+   "rr": 0.5,
+   "stop_pct": 14.29,
+   "backtest_rate": "اختبار يومي 75٪",
+   "reason": "دخول الكسر · ضعيف · دخول 0.14 · وقف 0.12 · هدف 0.15",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "tbot",
+   "pattern": "قاع ثلاثي",
+   "symbol": "NEDA",
+   "company": "Northern Upper Egypt Development & Agricultural Production",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "متشتريش",
+   "entry": 2.35,
+   "entry_kind": "breakout",
+   "stop": 2.32,
+   "t1": 2.39,
+   "t2": null,
+   "rr": 1.33,
+   "stop_pct": 1.28,
+   "backtest_rate": "اختبار ٤ ساعات 69٪",
+   "reason": "دخول الكسر · متشتريش · دخول 2.35 · وقف 2.32 · هدف 2.39",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dbot",
+   "pattern": "قاع مزدوج",
+   "symbol": "NHPS",
+   "company": "National Housing for Professional Syndicates",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 63.88,
+   "entry_kind": "breakout",
+   "stop": 54.13,
+   "t1": 73.63,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 15.26,
+   "backtest_rate": "اختبار ٤ ساعات 69.1٪",
+   "reason": "دخول الكسر · ضعيف · دخول 63.88 · وقف 54.13 · هدف 73.63",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "tbot",
+   "pattern": "قاع ثلاثي",
+   "symbol": "OCDI",
+   "company": "Six of October Development & Investment (SODIC)",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 30.32,
+   "entry_kind": "breakout",
+   "stop": 22.16,
+   "t1": 39.64,
+   "t2": null,
+   "rr": 1.14,
+   "stop_pct": 26.91,
+   "backtest_rate": "اختبار يومي 75٪",
+   "reason": "دخول الكسر · ضعيف · دخول 30.32 · وقف 22.16 · هدف 39.64",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "box",
+   "pattern": "اختراق صندوق (مستطيل)",
+   "symbol": "ODIN",
+   "company": "ODIN Investments",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "مؤكد",
+   "tier": "ضعيف",
+   "entry": 2.02,
+   "entry_kind": "breakout",
+   "stop": 2.18,
+   "t1": 1.84,
+   "t2": null,
+   "rr": 1.12,
+   "stop_pct": 7.92,
+   "backtest_rate": "اختبار ٤ ساعات 73.6٪",
+   "reason": "دخول الكسر · ضعيف · دخول 2.02 · وقف 2.18 · هدف 1.84",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "OIH",
+   "company": "Orascom Investment Holding SAE",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "مؤكد",
+   "tier": "قوي",
+   "entry": 1.39,
+   "entry_kind": "breakout",
+   "stop": 1.28,
+   "t1": 1.7,
+   "t2": null,
+   "rr": 2.82,
+   "stop_pct": 7.91,
+   "backtest_rate": "اختبار يومي 65.9٪",
+   "reason": "دخول الكسر · قوي · دخول 1.39 · وقف 1.28 · هدف 1.70",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dbot",
+   "pattern": "قاع مزدوج",
+   "symbol": "PHGC",
+   "company": "Premium Healthcare Group",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 0.1,
+   "entry_kind": "breakout",
+   "stop": 0.08,
+   "t1": 0.12,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 20.0,
+   "backtest_rate": "اختبار أسبوعي 88.7٪",
+   "reason": "دخول الكسر · ضعيف · دخول 0.10 · وقف 0.08 · هدف 0.12",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dbot",
+   "pattern": "قاع مزدوج",
+   "symbol": "PRDC",
+   "company": "Pioneers Properties for Urban Development",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 6.41,
+   "entry_kind": "breakout",
+   "stop": 5.71,
+   "t1": 7.11,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 10.92,
+   "backtest_rate": "اختبار ٤ ساعات 69.1٪",
+   "reason": "دخول الكسر · ضعيف · دخول 6.41 · وقف 5.71 · هدف 7.11",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "ihs",
+   "pattern": "رأس وكتفين مقلوب",
+   "symbol": "QNBE",
+   "company": "Qatar National Bank",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "فاشل",
+   "tier": "مقبول",
+   "entry": 55.52,
+   "entry_kind": "breakout",
+   "stop": 52.5,
+   "t1": 61.54,
+   "t2": null,
+   "rr": 1.99,
+   "stop_pct": 5.44,
+   "backtest_rate": "اختبار يومي 63.6٪",
+   "reason": "دخول الكسر · مقبول · دخول 55.52 · وقف 52.50 · هدف 61.54",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "hs",
+   "pattern": "رأس وكتفين",
+   "symbol": "QNBE",
+   "company": "Qatar National Bank",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "مؤكد",
+   "tier": "مقبول",
+   "entry": 56.5,
+   "entry_kind": "breakout",
+   "stop": 60.9,
+   "t1": 49.0,
+   "t2": null,
+   "rr": 1.7,
+   "stop_pct": 7.79,
+   "backtest_rate": null,
+   "reason": "كسر لتحت · مقبول · دخول 56.50 · وقف 60.90 · هدف 49.00",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "ihs",
+   "pattern": "رأس وكتفين مقلوب",
+   "symbol": "RAYA",
+   "company": "Raya Holding for Financial Investments SAE",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "مؤكد",
+   "tier": "قوي",
+   "entry": 5.9,
+   "entry_kind": "breakout",
+   "stop": 5.56,
+   "t1": 6.78,
+   "t2": null,
+   "rr": 2.59,
+   "stop_pct": 5.76,
+   "backtest_rate": "اختبار أسبوعي 93.3٪",
+   "reason": "دخول الكسر · قوي · دخول 5.90 · وقف 5.56 · هدف 6.78",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "RREI",
+   "company": "Arab Real Estate Investment Co.",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 2.66,
+   "entry_kind": "breakout",
+   "stop": 2.52,
+   "t1": 3.23,
+   "t2": null,
+   "rr": 4.07,
+   "stop_pct": 5.26,
+   "backtest_rate": "اختبار ٤ ساعات 63.4٪",
+   "reason": "دخول الكسر · قوي · دخول 2.66 · وقف 2.52 · هدف 3.23",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "box",
+   "pattern": "اختراق صندوق (مستطيل)",
+   "symbol": "RUBX",
+   "company": "Rubex International for Plastic & Acrylic Manufacturing",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 13.56,
+   "entry_kind": "breakout",
+   "stop": 12.02,
+   "t1": 14.99,
+   "t2": null,
+   "rr": 0.93,
+   "stop_pct": 11.36,
+   "backtest_rate": "اختبار يومي 63.2٪",
+   "reason": "دخول الكسر · ضعيف · دخول 13.56 · وقف 12.02 · هدف 14.99",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "SDTI",
+   "company": "Sharm Dreams Co. for Tourism Investment",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "مؤكد",
+   "tier": "قوي",
+   "entry": 82.62,
+   "entry_kind": "breakout",
+   "stop": 78.53,
+   "t1": 94.19,
+   "t2": null,
+   "rr": 2.83,
+   "stop_pct": 4.95,
+   "backtest_rate": "اختبار يومي 65.9٪",
+   "reason": "دخول الكسر · قوي · دخول 82.62 · وقف 78.53 · هدف 94.19",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "flag",
+   "pattern": "علم صاعد (Bull Flag)",
+   "symbol": "SEIG",
+   "company": "Saudi Egyptian Investment & Finance Co. SAE",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 250.0,
+   "entry_kind": "breakout",
+   "stop": 211.5,
+   "t1": 388.0,
+   "t2": null,
+   "rr": 3.58,
+   "stop_pct": 15.4,
+   "backtest_rate": "اختبار أسبوعي 82.4٪",
+   "reason": "دخول الكسر · قوي · دخول 250.00 · وقف 211.50 · هدف 388.00",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "ihs",
+   "pattern": "رأس وكتفين مقلوب",
+   "symbol": "SKPC",
+   "company": "Sidi Kerir Petrochemicals",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "متوسط",
+   "entry": 15.59,
+   "entry_kind": "breakout",
+   "stop": 14.27,
+   "t1": 17.32,
+   "t2": null,
+   "rr": 1.31,
+   "stop_pct": 8.47,
+   "backtest_rate": "اختبار ٤ ساعات 71.2٪",
+   "reason": "دخول الكسر · متوسط · دخول 15.59 · وقف 14.27 · هدف 17.32",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "tbot",
+   "pattern": "قاع ثلاثي",
+   "symbol": "SKPC",
+   "company": "Sidi Kerir Petrochemicals",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "متوسط",
+   "entry": 15.59,
+   "entry_kind": "breakout",
+   "stop": 14.27,
+   "t1": 17.32,
+   "t2": null,
+   "rr": 1.31,
+   "stop_pct": 8.47,
+   "backtest_rate": "اختبار ٤ ساعات 69٪",
+   "reason": "دخول الكسر · متوسط · دخول 15.59 · وقف 14.27 · هدف 17.32",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "SMFR",
+   "company": "Samad Misr-EGYFERT",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 250.15,
+   "entry_kind": "breakout",
+   "stop": 164.76,
+   "t1": 571.65,
+   "t2": null,
+   "rr": 3.77,
+   "stop_pct": 34.14,
+   "backtest_rate": "اختبار أسبوعي 43.6٪",
+   "reason": "دخول الكسر · قوي · دخول 250.15 · وقف 164.76 · هدف 571.65",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "tbot",
+   "pattern": "قاع ثلاثي",
+   "symbol": "SNFC",
+   "company": "Sharkia National Food",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "قيد التكوين",
+   "tier": "مقبول",
+   "entry": 12.12,
+   "entry_kind": "breakout",
+   "stop": 11.0,
+   "t1": 14.1,
+   "t2": null,
+   "rr": 1.77,
+   "stop_pct": 9.24,
+   "backtest_rate": "اختبار يومي 75٪",
+   "reason": "دخول الكسر · مقبول · دخول 12.12 · وقف 11.00 · هدف 14.10",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "flag",
+   "pattern": "علم صاعد (Bull Flag)",
+   "symbol": "SUCE",
+   "company": "Suez Cement Co.",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 129.0,
+   "entry_kind": "breakout",
+   "stop": 101.7,
+   "t1": 270.84,
+   "t2": null,
+   "rr": 5.2,
+   "stop_pct": 21.16,
+   "backtest_rate": "اختبار أسبوعي 82.4٪",
+   "reason": "دخول الكسر · قوي · دخول 129.00 · وقف 101.70 · هدف 270.84",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "ihs",
+   "pattern": "رأس وكتفين مقلوب",
+   "symbol": "TALM",
+   "company": "Taaleem Management Services S.A.E",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "فاشل",
+   "tier": "ضعيف",
+   "entry": 25.64,
+   "entry_kind": "breakout",
+   "stop": 19.15,
+   "t1": 33.38,
+   "t2": null,
+   "rr": 1.19,
+   "stop_pct": 25.31,
+   "backtest_rate": "اختبار ٤ ساعات 71.2٪",
+   "reason": "دخول الكسر · ضعيف · دخول 25.64 · وقف 19.15 · هدف 33.38",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dbot",
+   "pattern": "قاع مزدوج",
+   "symbol": "TALM",
+   "company": "Taaleem Management Services S.A.E",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 20.41,
+   "entry_kind": "breakout",
+   "stop": 19.11,
+   "t1": 21.21,
+   "t2": null,
+   "rr": 0.62,
+   "stop_pct": 6.37,
+   "backtest_rate": "اختبار ٤ ساعات 69.1٪",
+   "reason": "دخول الكسر · ضعيف · دخول 20.41 · وقف 19.11 · هدف 21.21",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dbot",
+   "pattern": "قاع مزدوج",
+   "symbol": "TORA",
+   "company": "Tourah Cement Co",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 70.0,
+   "entry_kind": "breakout",
+   "stop": 51.2,
+   "t1": 88.8,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 26.86,
+   "backtest_rate": "اختبار يومي 68٪",
+   "reason": "دخول الكسر · ضعيف · دخول 70.00 · وقف 51.20 · هدف 88.80",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dbot",
+   "pattern": "قاع مزدوج",
+   "symbol": "TORA",
+   "company": "Tourah Cement Co",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 70.0,
+   "entry_kind": "breakout",
+   "stop": 51.2,
+   "t1": 88.8,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 26.86,
+   "backtest_rate": "اختبار ٤ ساعات 69.1٪",
+   "reason": "دخول الكسر · ضعيف · دخول 70.00 · وقف 51.20 · هدف 88.80",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
    "symbol": "TWSA",
    "company": "Tawasoa Factoring",
-   "frame": "240",
-   "frame_ar": "٤ ساعات",
-   "state": null,
-   "tier": "ضعيف",
-   "entry": 6.161,
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "مؤكد",
+   "tier": "قوي",
+   "entry": 5.52,
    "entry_kind": "breakout",
-   "stop": 5.757,
-   "t1": 6.37,
-   "t2": 6.51,
-   "rr": 0.52,
-   "stop_pct": 6.56,
-   "backtest_rate": "اختبار ٤ ساعات 62.9٪",
-   "reason": "دخول الكسر · اتأكد من شمعة على فريم ٤ ساعات. دخول 6.16 · وقف 5.76 · هدف 6.37 · هدف ٢ 6.51",
-   "matched_at": "2026-12-14T14:48:03+02:00"
+   "stop": 3.65,
+   "t1": 9.95,
+   "t2": null,
+   "rr": 2.37,
+   "stop_pct": 33.88,
+   "backtest_rate": "اختبار يومي 65.9٪",
+   "reason": "دخول الكسر · قوي · دخول 5.52 · وقف 3.65 · هدف 9.95",
+   "matched_at": "2026-12-16T06:59:11+02:00"
   },
   {
-   "pat_key": "tweez",
-   "pattern": "قاع الملقاط",
-   "symbol": "SUGR",
-   "company": "Delta Sugar",
+   "pat_key": "hs",
+   "pattern": "رأس وكتفين",
+   "symbol": "UNIP",
+   "company": "Universal Co. for Paper & Packaging Materials-Unipack",
    "frame": "1W",
    "frame_ar": "أسبوعي",
-   "state": null,
-   "tier": "ضعيف",
-   "entry": 55.33,
+   "state": "فاشل",
+   "tier": "متوسط",
+   "entry": 0.26,
    "entry_kind": "breakout",
-   "stop": 51.457,
-   "t1": 56.5,
-   "t2": 58.5,
-   "rr": 0.3,
-   "stop_pct": 7,
-   "backtest_rate": "اختبار الأسبوعي 56.5٪",
-   "reason": "دخول الكسر · اتأكد على آخر شمعة مقفولة على فريم الأسبوعي. دخول 55.33 · وقف 51.46 · هدف 56.50 · هدف ٢ 58.50",
-   "matched_at": "2026-12-14T14:48:03+02:00"
+   "stop": 0.41,
+   "t1": 0.08,
+   "t2": null,
+   "rr": 1.2,
+   "stop_pct": 57.69,
+   "backtest_rate": null,
+   "reason": "كسر لتحت · متوسط · دخول 0.26 · وقف 0.41 · هدف 0.08",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dbot",
+   "pattern": "قاع مزدوج",
+   "symbol": "UNIT",
+   "company": "United Housing Construction SA",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 18.23,
+   "entry_kind": "breakout",
+   "stop": 14.73,
+   "t1": 21.73,
+   "t2": null,
+   "rr": 1.0,
+   "stop_pct": 19.2,
+   "backtest_rate": "اختبار ٤ ساعات 69.1٪",
+   "reason": "دخول الكسر · ضعيف · دخول 18.23 · وقف 14.73 · هدف 21.73",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "UPMS",
+   "company": "Union Pharmacist Company For Medical Services And Investment",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 9.34,
+   "entry_kind": "breakout",
+   "stop": 8.65,
+   "t1": 10.97,
+   "t2": null,
+   "rr": 2.36,
+   "stop_pct": 7.39,
+   "backtest_rate": "اختبار ٤ ساعات 63.4٪",
+   "reason": "دخول الكسر · قوي · دخول 9.34 · وقف 8.65 · هدف 10.97",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "hs",
+   "pattern": "رأس وكتفين",
+   "symbol": "VALU",
+   "company": "U Consumer Finance S.A.E",
+   "frame": "1W",
+   "frame_ar": "أسبوعي",
+   "state": "مؤكد",
+   "tier": "متوسط",
+   "entry": 9.26,
+   "entry_kind": "breakout",
+   "stop": 11.89,
+   "t1": 5.52,
+   "t2": null,
+   "rr": 1.42,
+   "stop_pct": 28.4,
+   "backtest_rate": null,
+   "reason": "كسر لتحت · متوسط · دخول 9.26 · وقف 11.89 · هدف 5.52",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "dbot",
+   "pattern": "قاع مزدوج",
+   "symbol": "VLMR",
+   "company": "Valmore Holding",
+   "frame": "1D",
+   "frame_ar": "يومي",
+   "state": "قيد التكوين",
+   "tier": "متوسط",
+   "entry": 0.65,
+   "entry_kind": "breakout",
+   "stop": 0.62,
+   "t1": 0.69,
+   "t2": null,
+   "rr": 1.33,
+   "stop_pct": 4.62,
+   "backtest_rate": "اختبار يومي 68٪",
+   "reason": "دخول الكسر · متوسط · دخول 0.65 · وقف 0.62 · هدف 0.69",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "fwedge",
+   "pattern": "وتد هابط (صاعد بعد الكسر)",
+   "symbol": "WKOL",
+   "company": "Wadi Kom Ombo Land Reclamation",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "قوي",
+   "entry": 165.84,
+   "entry_kind": "breakout",
+   "stop": 156.5,
+   "t1": 198.16,
+   "t2": null,
+   "rr": 3.46,
+   "stop_pct": 5.63,
+   "backtest_rate": "اختبار ٤ ساعات 63.4٪",
+   "reason": "دخول الكسر · قوي · دخول 165.84 · وقف 156.50 · هدف 198.16",
+   "matched_at": "2026-12-16T06:59:11+02:00"
+  },
+  {
+   "pat_key": "box",
+   "pattern": "اختراق صندوق (مستطيل)",
+   "symbol": "ICLE",
+   "company": "International Co. for Leasing SAE",
+   "frame": "240",
+   "frame_ar": "٤ ساعات",
+   "state": "قيد التكوين",
+   "tier": "ضعيف",
+   "entry": 19.07,
+   "entry_kind": "breakout",
+   "stop": 15.38,
+   "t1": 22.48,
+   "t2": null,
+   "rr": 0.92,
+   "stop_pct": 19.35,
+   "backtest_rate": "اختبار ٤ ساعات 73.6٪",
+   "reason": "دخول الكسر · ضعيف · دخول 19.07 · وقف 15.38 · هدف 22.48",
+   "matched_at": "2026-12-16T06:59:11+02:00"
   }
  ],
  "not_published_by_engine": {
@@ -1373,5 +5772,47 @@
    "hsf"
   ],
   "note": "مفاتيح يعرفها جدول أشكال التطبيق (pattern-shapes.js) ولا تغطيها جداول أسماء المكتبة، فالمحرك قد يرسلها بلا اسم. لم أتحقق من أنها تعمل."
- }
+ },
+ "unmapped": [
+  {
+   "shape_kind": "doji",
+   "shapes_n": 139,
+   "why_ar": "نوع مش مربوط بمفتاح مكتبة — مش بيتحسب مطابقة لحد ما يتربط"
+  },
+  {
+   "shape_kind": "spinning_top",
+   "shapes_n": 114,
+   "why_ar": "نوع مش مربوط بمفتاح مكتبة — مش بيتحسب مطابقة لحد ما يتربط"
+  },
+  {
+   "shape_kind": "meeting_lines_bear",
+   "shapes_n": 23,
+   "why_ar": "نوع مش مربوط بمفتاح مكتبة — مش بيتحسب مطابقة لحد ما يتربط"
+  },
+  {
+   "shape_kind": "falling_window",
+   "shapes_n": 7,
+   "why_ar": "نوع مش مربوط بمفتاح مكتبة — مش بيتحسب مطابقة لحد ما يتربط"
+  },
+  {
+   "shape_kind": "thrusting",
+   "shapes_n": 6,
+   "why_ar": "نوع مش مربوط بمفتاح مكتبة — مش بيتحسب مطابقة لحد ما يتربط"
+  },
+  {
+   "shape_kind": "three_line_strike_bear",
+   "shapes_n": 4,
+   "why_ar": "نوع مش مربوط بمفتاح مكتبة — مش بيتحسب مطابقة لحد ما يتربط"
+  },
+  {
+   "shape_kind": "in_neck",
+   "shapes_n": 1,
+   "why_ar": "نوع مش مربوط بمفتاح مكتبة — مش بيتحسب مطابقة لحد ما يتربط"
+  },
+  {
+   "shape_kind": "rising_window",
+   "shapes_n": 1,
+   "why_ar": "نوع مش مربوط بمفتاح مكتبة — مش بيتحسب مطابقة لحد ما يتربط"
+  }
+ ]
 }

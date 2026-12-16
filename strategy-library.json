@@ -1,15 +1,14 @@
 {
  "v": 1,
  "kind": "strategy-library",
- "updated_at": "2026-12-16T15:45:17+02:00",
+ "updated_at": "2026-12-16",
  "count": 245,
  "verdict_counts": {
-  "غير محكوم بإدخال واقعي": 183,
-  "مش شغالة": 44,
-  "غير قابلة للحكم": 11,
-  "ضعيفة": 3,
-  "غير قابلة للقياس": 2,
-  "معلوماتي": 2
+  "غير محكوم بإدخال موثق": 149,
+  "مش قابلة للقياس": 59,
+  "مش شغالة": 34,
+  "ضعيفة": 2,
+  "غير قابلة للقياس": 1
  },
  "family_counts": {
   "متوسطات متحركة": 14,
@@ -87,7 +86,7 @@
    "pf": 0.98,
    "hit15_pct": 16.3,
    "lift": 0.93,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.065٪.",
    "family": "متوسطات متحركة",
    "batch": "batch1",
@@ -95,7 +94,7 @@
    "rule_ar": "يتقاطع متوسط ١٠ جلسات فوق متوسط ٢٠ جلسة لأول مرة.",
    "book": "أنظمة تتبع اتجاه",
    "expectancy_ideal_entry": -0.065,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "ma20_50_cross": {
    "n": 922,
@@ -104,7 +103,7 @@
    "pf": 1.26,
    "hit15_pct": 20.2,
    "lift": 1.15,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.764٪ لكن دون شرط الشغل (معامل ربح 1.26، رفع 1.15).",
    "family": "متوسطات متحركة",
    "batch": "batch1",
@@ -112,7 +111,7 @@
    "rule_ar": "يتقاطع متوسط ٢٠ فوق متوسط ٥٠ لأول مرة.",
    "book": "أنظمة تتبع اتجاه",
    "expectancy_ideal_entry": 0.764,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "ma50_200_golden": {
    "n": 132,
@@ -121,7 +120,7 @@
    "pf": 1.69,
    "hit15_pct": 20.5,
    "lift": 1.17,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "أقل من 150 صفقة: مفيش إحصاء يُقرأ، الرقم n=132 بس.",
    "family": "متوسطات متحركة",
    "batch": "batch1",
@@ -129,7 +128,8 @@
    "rule_ar": "يتقاطع متوسط ٥٠ فوق متوسط ٢٠٠ لأول مرة.",
    "book": "أنظمة تتبع اتجاه",
    "expectancy_ideal_entry": 1.629,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "price_above_ma200_first": {
    "n": 965,
@@ -138,7 +138,7 @@
    "pf": 1.15,
    "hit15_pct": 18.2,
    "lift": 1.04,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.482٪ لكن دون شرط الشغل (معامل ربح 1.15، رفع 1.04).",
    "family": "متوسطات متحركة",
    "batch": "batch1",
@@ -146,7 +146,7 @@
    "rule_ar": "أول إغلاق فوق متوسط ٢٠٠ جلسة بعد ما كان تحته.",
    "book": "أنظمة تتبع اتجاه",
    "expectancy_ideal_entry": 0.482,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "ma50_slope_up": {
    "n": 1885,
@@ -155,7 +155,7 @@
    "pf": 1.24,
    "hit15_pct": 20.5,
    "lift": 1.17,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.715٪ لكن دون شرط الشغل (معامل ربح 1.24، رفع 1.17).",
    "family": "متوسطات متحركة",
    "batch": "batch1",
@@ -163,7 +163,7 @@
    "rule_ar": "متوسط ٥٠ أعلى من قيمته قبل ١٠ جلسات والسعر فوقه، وأول يوم تتحقق فيه.",
    "book": "أنظمة تتبع اتجاه",
    "expectancy_ideal_entry": 0.715,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "donchian20_break": {
    "n": 3888,
@@ -197,7 +197,7 @@
     "harness_ar": "كل إشارة صفقة مستقلة (نفس أداة المكتبة)، مش محفظة"
    },
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "donchian55_break": {
    "n": 1932,
@@ -231,7 +231,7 @@
     "harness_ar": "كل إشارة صفقة مستقلة (نفس أداة المكتبة)، مش محفظة"
    },
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "keltner_break": {
    "n": 2292,
@@ -240,7 +240,7 @@
    "pf": 1.25,
    "hit15_pct": 27.7,
    "lift": 1.58,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع موجب 0.878٪ لكن دون شرط الشغل (معامل ربح 1.25، رفع 1.58).",
    "family": "قنوات ATR",
    "batch": "batch1",
@@ -248,7 +248,8 @@
    "rule_ar": "إغلاق فوق متوسط ٢٠ زائد ٢×ATR لأول مرة.",
    "book": "أنظمة تتبع اتجاه",
    "expectancy_ideal_entry": 0.878,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "stoch20_up": {
    "n": 4824,
@@ -257,7 +258,7 @@
    "pf": 1.05,
    "hit15_pct": 15.7,
    "lift": 0.89,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.153٪ لكن دون شرط الشغل (معامل ربح 1.05، رفع 0.89).",
    "family": "مؤشرات",
    "batch": "batch1",
@@ -265,7 +266,7 @@
    "rule_ar": "مؤشر ستوكاستك (١٤) يعبر فوق ٢٠ من تحت.",
    "book": "كلاسيكي",
    "expectancy_ideal_entry": 0.153,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "cci100_up": {
    "n": 4070,
@@ -274,7 +275,7 @@
    "pf": 1.26,
    "hit15_pct": 22.1,
    "lift": 1.26,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.818٪ لكن دون شرط الشغل (معامل ربح 1.26، رفع 1.26).",
    "family": "مؤشرات",
    "batch": "batch1",
@@ -282,7 +283,7 @@
    "rule_ar": "مؤشر CCI (٢٠) يعبر فوق ١٠٠ من تحت.",
    "book": "كلاسيكي",
    "expectancy_ideal_entry": 0.818,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "adx25_trend": {
    "n": 3589,
@@ -291,7 +292,7 @@
    "pf": 1.03,
    "hit15_pct": 16.4,
    "lift": 0.94,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.110٪ لكن دون شرط الشغل (معامل ربح 1.03، رفع 0.94).",
    "family": "مؤشرات",
    "batch": "batch1",
@@ -299,7 +300,7 @@
    "rule_ar": "ADX يعبر فوق ٢٥ و+DI أكبر من −DI.",
    "book": "كلاسيكي",
    "expectancy_ideal_entry": 0.11,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "rsi30_up": {
    "n": 1012,
@@ -333,7 +334,7 @@
     "harness_ar": "كل إشارة صفقة مستقلة (نفس أداة المكتبة)، مش محفظة"
    },
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "rsi70_cont": {
    "n": 1858,
@@ -367,7 +368,7 @@
     "harness_ar": "كل إشارة صفقة مستقلة (نفس أداة المكتبة)، مش محفظة"
    },
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "bull_engulf": {
    "n": 7151,
@@ -376,7 +377,7 @@
    "pf": 1.12,
    "hit15_pct": 19.0,
    "lift": 1.08,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.405٪ لكن دون شرط الشغل (معامل ربح 1.12، رفع 1.08).",
    "family": "شموع يابانية",
    "batch": "batch1",
@@ -384,7 +385,7 @@
    "rule_ar": "شمعة خضراء جسمها يغطي جسم الشمعة الحمراء اللي قبلها.",
    "book": "شموع يابانية",
    "expectancy_ideal_entry": 0.405,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "hammer": {
    "n": 2231,
@@ -393,7 +394,7 @@
    "pf": 0.91,
    "hit15_pct": 15.2,
    "lift": 0.87,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.313٪.",
    "family": "شموع يابانية",
    "batch": "batch1",
@@ -401,7 +402,7 @@
    "rule_ar": "ظل سفلي ضعف الجسم على الأقل وظل علوي صغير.",
    "book": "شموع يابانية",
    "expectancy_ideal_entry": -0.313,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "morning_star": {
    "n": 2243,
@@ -410,7 +411,7 @@
    "pf": 1.18,
    "hit15_pct": 17.1,
    "lift": 0.98,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.565٪ لكن دون شرط الشغل (معامل ربح 1.18، رفع 0.98).",
    "family": "شموع يابانية",
    "batch": "batch1",
@@ -418,7 +419,7 @@
    "rule_ar": "شمعة حمراء ثم شمعة صغيرة ثم شمعة خضراء تغلق فوق منتصف الأولى.",
    "book": "شموع يابانية",
    "expectancy_ideal_entry": 0.565,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "gap_up_breakaway": {
    "n": 121,
@@ -427,7 +428,7 @@
    "pf": 1.21,
    "hit15_pct": 20.7,
    "lift": 1.18,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "أقل من 150 صفقة: مفيش إحصاء يُقرأ، الرقم n=121 بس.",
    "family": "فجوات",
    "batch": "batch1",
@@ -435,7 +436,7 @@
    "rule_ar": "افتتاح فوق أعلى سعر أمس مع إغلاق أخضر بعد اتجاه هابط.",
    "book": "كلاسيكي",
    "expectancy_ideal_entry": 0.629,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "gap_fill_up": {
    "n": 528,
@@ -444,7 +445,7 @@
    "pf": 1.03,
    "hit15_pct": 13.6,
    "lift": 0.78,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.084٪ لكن دون شرط الشغل (معامل ربح 1.03، رفع 0.78).",
    "family": "فجوات",
    "batch": "batch1",
@@ -452,7 +453,7 @@
    "rule_ar": "افتتاح تحت أدنى سعر أمس ثم إغلاق فوقه.",
    "book": "كلاسيكي",
    "expectancy_ideal_entry": 0.084,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pivot_bounce": {
    "n": 15593,
@@ -461,7 +462,7 @@
    "pf": 1.2,
    "hit15_pct": 18.4,
    "lift": 1.05,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.622٪ لكن دون شرط الشغل (معامل ربح 1.20، رفع 1.05).",
    "family": "دعم ومقاومة",
    "batch": "batch1",
@@ -469,7 +470,7 @@
    "rule_ar": "إغلاق يعبر فوق بيفوت أمس ((أعلى+أدنى+إغلاق)÷٣).",
    "book": "كلاسيكي",
    "expectancy_ideal_entry": 0.622,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "ichimoku_break": {
    "n": 5185,
@@ -478,7 +479,7 @@
    "pf": 1.14,
    "hit15_pct": 17.6,
    "lift": 1.01,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.443٪ لكن دون شرط الشغل (معامل ربح 1.14، رفع 1.01).",
    "family": "إيشيموكو",
    "batch": "batch1",
@@ -486,7 +487,7 @@
    "rule_ar": "إغلاق يعبر فوق سحابة إيشيموكو (متوسط سبان A وB).",
    "book": "أنظمة تتبع اتجاه",
    "expectancy_ideal_entry": 0.443,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "vp_divergence": {
    "n": 5080,
@@ -495,7 +496,7 @@
    "pf": 1.12,
    "hit15_pct": 17.7,
    "lift": 1.01,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.371٪ لكن دون شرط الشغل (معامل ربح 1.12، رفع 1.01).",
    "family": "تباعد",
    "batch": "batch1",
@@ -503,7 +504,7 @@
    "rule_ar": "السعر يعمل قمة أعلى ١٠ جلسات والحجم أقل من العشر اللي قبلها.",
    "book": "كلاسيكي",
    "expectancy_ideal_entry": 0.371,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "dow_hh_hl": {
    "n": 2754,
@@ -512,7 +513,7 @@
    "pf": 1.1,
    "hit15_pct": 18.5,
    "lift": 1.06,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.328٪ لكن دون شرط الشغل (معامل ربح 1.10، رفع 1.06).",
    "family": "نظرية داو",
    "batch": "batch1",
@@ -520,7 +521,7 @@
    "rule_ar": "قمة ١٠ جلسات أعلى من السابقة وقاعها أعلى، وأول يوم تتحقق فيه.",
    "book": "كلاسيكي",
    "expectancy_ideal_entry": 0.328,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "supertrend_flip": {
    "n": 3084,
@@ -529,7 +530,7 @@
    "pf": 1.0,
    "hit15_pct": 15.7,
    "lift": 0.89,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.013٪.",
    "family": "SuperTrend",
    "batch": "batch1",
@@ -537,7 +538,7 @@
    "rule_ar": "إغلاق يعبر فوق خط SuperTrend = أعلى ١٠ جلسات ناقص ٣×ATR.",
    "book": "أنظمة تتبع اتجاه",
    "expectancy_ideal_entry": -0.013,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "doji": {
    "n": 14346,
@@ -546,7 +547,7 @@
    "pf": 1.18,
    "hit15_pct": 16.6,
    "lift": 0.94,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.504٪ لكن دون شرط الشغل (معامل ربح 1.18، رفع 0.94).",
    "family": "شموع يابانية",
    "batch": "batch2",
@@ -554,7 +555,7 @@
    "rule_ar": "جسم الشمعة ١٠٪ من مداها أو أقل.",
    "book": "شموع يابانية",
    "expectancy_ideal_entry": 0.504,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "dragonfly_doji": {
    "n": 4094,
@@ -563,7 +564,7 @@
    "pf": 0.88,
    "hit15_pct": 14.2,
    "lift": 0.81,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.393٪.",
    "family": "شموع يابانية",
    "batch": "batch2",
@@ -571,7 +572,7 @@
    "rule_ar": "جسم صغير جدًا وظل سفلي ٦٠٪ من المدى.",
    "book": "شموع يابانية",
    "expectancy_ideal_entry": -0.393,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "gravestone_doji": {
    "n": 11170,
@@ -605,7 +606,7 @@
     "harness_ar": "كل إشارة صفقة مستقلة (نفس أداة المكتبة)، مش محفظة"
    },
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "shooting_star": {
    "n": 4147,
@@ -614,7 +615,7 @@
    "pf": 0.96,
    "hit15_pct": 15.5,
    "lift": 0.88,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.121٪.",
    "family": "شموع يابانية",
    "batch": "batch2",
@@ -622,7 +623,7 @@
    "rule_ar": "ظل علوي ضعف الجسم مع إغلاق تحت أمس.",
    "book": "شموع يابانية",
    "expectancy_ideal_entry": -0.121,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "hanging_man": {
    "n": 385,
@@ -631,7 +632,7 @@
    "pf": 0.85,
    "hit15_pct": 15.8,
    "lift": 0.9,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.523٪.",
    "family": "شموع يابانية",
    "batch": "batch2",
@@ -639,7 +640,7 @@
    "rule_ar": "ظل سفلي ضعف الجسم وإغلاق أخضر بعد صعود.",
    "book": "شموع يابانية",
    "expectancy_ideal_entry": -0.523,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "bearish_engulf": {
    "n": 6346,
@@ -648,7 +649,7 @@
    "pf": 0.91,
    "hit15_pct": 14.8,
    "lift": 0.84,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.315٪.",
    "family": "شموع يابانية",
    "batch": "batch2",
@@ -656,7 +657,7 @@
    "rule_ar": "شمعة حمراء جسمها يغطي جسم الشمعة الخضراء اللي قبلها.",
    "book": "شموع يابانية",
    "expectancy_ideal_entry": -0.315,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "harami_bull": {
    "n": 4854,
@@ -665,7 +666,7 @@
    "pf": 0.99,
    "hit15_pct": 15.9,
    "lift": 0.91,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.042٪.",
    "family": "شموع يابانية",
    "batch": "batch2",
@@ -673,7 +674,7 @@
    "rule_ar": "شمعة خضراء صغيرة جوه جسم الشمعة الحمراء الكبيرة اللي قبلها.",
    "book": "شموع يابانية",
    "expectancy_ideal_entry": -0.042,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "piercing": {
    "n": 1856,
@@ -682,7 +683,7 @@
    "pf": 1.31,
    "hit15_pct": 17.3,
    "lift": 0.99,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع موجب 0.861٪ لكن دون شرط الشغل (معامل ربح 1.31، رفع 0.99).",
    "family": "شموع يابانية",
    "batch": "batch2",
@@ -690,7 +691,8 @@
    "rule_ar": "شمعة خضراء تغلق فوق منتصف الشمعة الحمراء اللي قبلها.",
    "book": "شموع يابانية",
    "expectancy_ideal_entry": 0.861,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "dark_cloud": {
    "n": 1724,
@@ -699,7 +701,7 @@
    "pf": 1.18,
    "hit15_pct": 14.9,
    "lift": 0.85,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.514٪ لكن دون شرط الشغل (معامل ربح 1.18، رفع 0.85).",
    "family": "شموع يابانية",
    "batch": "batch2",
@@ -707,7 +709,7 @@
    "rule_ar": "شمعة حمراء تغلق تحت منتصف الشمعة الخضراء اللي قبلها.",
    "book": "شموع يابانية",
    "expectancy_ideal_entry": 0.514,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "three_white_soldiers": {
    "n": 6686,
@@ -716,7 +718,7 @@
    "pf": 1.21,
    "hit15_pct": 21.4,
    "lift": 1.22,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.677٪ لكن دون شرط الشغل (معامل ربح 1.21، رفع 1.22).",
    "family": "شموع يابانية",
    "batch": "batch2",
@@ -724,7 +726,7 @@
    "rule_ar": "ثلاث شموع خضراء متتالية كل واحدة تغلق أعلى من اللي قبلها.",
    "book": "شموع يابانية",
    "expectancy_ideal_entry": 0.677,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "three_black_crows": {
    "n": 8925,
@@ -733,7 +735,7 @@
    "pf": 0.94,
    "hit15_pct": 15.5,
    "lift": 0.88,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.206٪.",
    "family": "شموع يابانية",
    "batch": "batch2",
@@ -741,7 +743,7 @@
    "rule_ar": "ثلاث شموع حمراء متتالية كل واحدة تغلق أقل من اللي قبلها.",
    "book": "شموع يابانية",
    "expectancy_ideal_entry": -0.206,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "tweezer_bottom": {
    "n": 3395,
@@ -750,7 +752,7 @@
    "pf": 1.1,
    "hit15_pct": 14.8,
    "lift": 0.84,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.291٪ لكن دون شرط الشغل (معامل ربح 1.10، رفع 0.84).",
    "family": "شموع يابانية",
    "batch": "batch2",
@@ -758,7 +760,7 @@
    "rule_ar": "قاعين متساويين تقريبًا وشمعة خضراء بعد الحمراء.",
    "book": "شموع يابانية",
    "expectancy_ideal_entry": 0.291,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "inside_up": {
    "n": 7368,
@@ -767,7 +769,7 @@
    "pf": 1.19,
    "hit15_pct": 17.1,
    "lift": 0.97,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.570٪ لكن دون شرط الشغل (معامل ربح 1.19، رفع 0.97).",
    "family": "شموع يابانية",
    "batch": "batch2",
@@ -775,7 +777,7 @@
    "rule_ar": "الشمعة جوه مدى أمس وتغلق خضراء فوق إغلاق أمس.",
    "book": "شموع يابانية",
    "expectancy_ideal_entry": 0.57,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "outside_up": {
    "n": 1562,
@@ -784,7 +786,7 @@
    "pf": 1.05,
    "hit15_pct": 19.1,
    "lift": 1.09,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.172٪ لكن دون شرط الشغل (معامل ربح 1.05، رفع 1.09).",
    "family": "شموع يابانية",
    "batch": "batch2",
@@ -792,7 +794,7 @@
    "rule_ar": "أعلى من أمس وأدنى منه وتغلق فوق أعلى أمس.",
    "book": "شموع يابانية",
    "expectancy_ideal_entry": 0.172,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "marubozu_bull": {
    "n": 4125,
@@ -801,7 +803,7 @@
    "pf": 1.2,
    "hit15_pct": 21.3,
    "lift": 1.21,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.654٪ لكن دون شرط الشغل (معامل ربح 1.20، رفع 1.21).",
    "family": "شموع يابانية",
    "batch": "batch2",
@@ -809,7 +811,7 @@
    "rule_ar": "شمعة خضراء جسمها ٩٠٪ من المدى.",
    "book": "شموع يابانية",
    "expectancy_ideal_entry": 0.654,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "long_lower_shadow": {
    "n": 1460,
@@ -818,7 +820,7 @@
    "pf": 1.02,
    "hit15_pct": 15.1,
    "lift": 0.86,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.063٪ لكن دون شرط الشغل (معامل ربح 1.02، رفع 0.86).",
    "family": "شموع يابانية",
    "batch": "batch2",
@@ -826,7 +828,7 @@
    "rule_ar": "ظل سفلي ٦٠٪ من المدى مع إغلاق أخضر.",
    "book": "شموع يابانية",
    "expectancy_ideal_entry": 0.063,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "dow_sunday": {
    "n": 17518,
@@ -835,7 +837,7 @@
    "pf": 1.12,
    "hit15_pct": 17.1,
    "lift": 0.98,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.350٪ لكن دون شرط الشغل (معامل ربح 1.12، رفع 0.98).",
    "family": "موسم يوم الأسبوع",
    "batch": "batch2",
@@ -843,7 +845,7 @@
    "rule_ar": "شراء عند إغلاق كل جلسة أحد.",
    "book": "مواسم",
    "expectancy_ideal_entry": 0.35,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "dow_monday": {
    "n": 17658,
@@ -852,7 +854,7 @@
    "pf": 1.08,
    "hit15_pct": 16.8,
    "lift": 0.96,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.243٪ لكن دون شرط الشغل (معامل ربح 1.08، رفع 0.96).",
    "family": "موسم يوم الأسبوع",
    "batch": "batch2",
@@ -860,7 +862,7 @@
    "rule_ar": "شراء عند إغلاق كل جلسة اثنين.",
    "book": "مواسم",
    "expectancy_ideal_entry": 0.243,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "dow_tuesday": {
    "n": 18384,
@@ -869,7 +871,7 @@
    "pf": 1.04,
    "hit15_pct": 16.7,
    "lift": 0.95,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.135٪ لكن دون شرط الشغل (معامل ربح 1.04، رفع 0.95).",
    "family": "موسم يوم الأسبوع",
    "batch": "batch2",
@@ -877,7 +879,7 @@
    "rule_ar": "شراء عند إغلاق كل جلسة ثلاثاء.",
    "book": "مواسم",
    "expectancy_ideal_entry": 0.135,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "dow_wednesday": {
    "n": 18336,
@@ -886,7 +888,7 @@
    "pf": 1.07,
    "hit15_pct": 16.7,
    "lift": 0.95,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.222٪ لكن دون شرط الشغل (معامل ربح 1.07، رفع 0.95).",
    "family": "موسم يوم الأسبوع",
    "batch": "batch2",
@@ -894,7 +896,7 @@
    "rule_ar": "شراء عند إغلاق كل جلسة أربعاء.",
    "book": "مواسم",
    "expectancy_ideal_entry": 0.222,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "dow_thursday": {
    "n": 15173,
@@ -903,7 +905,7 @@
    "pf": 1.01,
    "hit15_pct": 16.7,
    "lift": 0.95,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.047٪ لكن دون شرط الشغل (معامل ربح 1.01، رفع 0.95).",
    "family": "موسم يوم الأسبوع",
    "batch": "batch2",
@@ -911,7 +913,7 @@
    "rule_ar": "شراء عند إغلاق كل جلسة خميس.",
    "book": "مواسم",
    "expectancy_ideal_entry": 0.047,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "rs_market_20d": {
    "n": 3704,
@@ -920,7 +922,7 @@
    "pf": 1.06,
    "hit15_pct": 19.1,
    "lift": 1.09,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.187٪ لكن دون شرط الشغل (معامل ربح 1.06، رفع 1.09).",
    "family": "قوة نسبية",
    "batch": "batch3",
@@ -928,7 +930,7 @@
    "rule_ar": "عائد ٢٠ جلسة للسهم أعلى من عائد مؤشر السوق المتساوي الأوزان، وأول يوم.",
    "book": "كلاسيكي",
    "expectancy_ideal_entry": 0.187,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "gap_runaway": {
    "n": 478,
@@ -937,7 +939,7 @@
    "pf": 1.01,
    "hit15_pct": 20.5,
    "lift": 1.17,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.038٪ لكن دون شرط الشغل (معامل ربح 1.01، رفع 1.17).",
    "family": "فجوات",
    "batch": "batch3",
@@ -945,7 +947,7 @@
    "name_ar": "فجوة استمرار لفوق",
    "rule_ar": "افتتاح فوق أعلى سعر أمس وإغلاق أخضر والسعر فوق متوسط ٥٠.",
    "expectancy_ideal_entry": 0.038,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "gap_exhaustion": {
    "n": 101,
@@ -954,7 +956,7 @@
    "pf": 0.53,
    "hit15_pct": 25.7,
    "lift": 1.47,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "أقل من 150 صفقة: مفيش إحصاء يُقرأ، الرقم n=101 بس.",
    "family": "فجوات",
    "batch": "batch3",
@@ -962,7 +964,7 @@
    "name_ar": "فجوة إنهاك",
    "rule_ar": "افتتاح فوق أعلى أمس بعد صعود ٢٠٪ في ٢٠ جلسة وإغلاق أحمر.",
    "expectancy_ideal_entry": -3.401,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pnf_break": {
    "n": 2459,
@@ -971,7 +973,7 @@
    "pf": 1.24,
    "hit15_pct": 27.5,
    "lift": 1.56,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع موجب 0.860٪ لكن دون شرط الشغل (معامل ربح 1.24، رفع 1.56).",
    "family": "نقطة وشكل",
    "batch": "batch3",
@@ -979,7 +981,8 @@
    "rule_ar": "إغلاق فوق أعلى ١٠ جلسات بنصف صندوق ATR لأول مرة.",
    "book": "كلاسيكي",
    "expectancy_ideal_entry": 0.86,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "renko_up": {
    "n": 3270,
@@ -1013,7 +1016,7 @@
     "harness_ar": "كل إشارة صفقة مستقلة (نفس أداة المكتبة)، مش محفظة"
    },
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "heikin_trend": {
    "n": 14185,
@@ -1022,7 +1025,7 @@
    "pf": 1.2,
    "hit15_pct": 20.9,
    "lift": 1.19,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.661٪ لكن دون شرط الشغل (معامل ربح 1.20، رفع 1.19).",
    "family": "هيكن أشي",
    "batch": "batch3",
@@ -1030,7 +1033,7 @@
    "rule_ar": "إغلاق أخضر مع ثلاث شموع هيكن أشي صاعدة متتالية.",
    "book": "شموع يابانية",
    "expectancy_ideal_entry": 0.661,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "gann_1x1_break": {
    "n": 358,
@@ -1054,7 +1057,7 @@
     "source": "out/strategy-bench/gann-1x1.json"
    },
    "expectancy_ideal_entry": -1.279,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "atr_channel_break": {
    "n": 2493,
@@ -1063,7 +1066,7 @@
    "pf": 1.18,
    "hit15_pct": 25.6,
    "lift": 1.46,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.619٪ لكن دون شرط الشغل (معامل ربح 1.18، رفع 1.46).",
    "family": "قنوات ATR",
    "batch": "batch3",
@@ -1071,7 +1074,7 @@
    "rule_ar": "إغلاق فوق متوسط ٢٠ زائد ٢×ATR بعد ما كان تحته.",
    "book": "أنظمة تتبع اتجاه",
    "expectancy_ideal_entry": 0.619,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "trendline_break": {
    "n": 4572,
@@ -1080,7 +1083,7 @@
    "pf": 1.19,
    "hit15_pct": 20.4,
    "lift": 1.16,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.591٪ لكن دون شرط الشغل (معامل ربح 1.19، رفع 1.16).",
    "family": "خطوط اتجاه",
    "batch": "batch3",
@@ -1088,7 +1091,7 @@
    "rule_ar": "إغلاق فوق متوسط ٢٠ زائد انحراف معياري بعد ما كان تحته.",
    "book": "كلاسيكي",
    "expectancy_ideal_entry": 0.591,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "support_retest": {
    "n": 7106,
@@ -1097,7 +1100,7 @@
    "pf": 0.99,
    "hit15_pct": 13.5,
    "lift": 0.77,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.028٪.",
    "family": "دعم ومقاومة",
    "batch": "batch3",
@@ -1105,7 +1108,7 @@
    "name_ar": "إعادة اختبار الدعم",
    "rule_ar": "أدنى اليوم يلمس متوسط ٥٠ في حدود ١٪ والإغلاق فوقه.",
    "expectancy_ideal_entry": -0.028,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "macd_hist_turn": {
    "n": 1302,
@@ -1114,7 +1117,7 @@
    "pf": 1.13,
    "hit15_pct": 19.6,
    "lift": 1.12,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.403٪ لكن دون شرط الشغل (معامل ربح 1.13، رفع 1.12).",
    "family": "مؤشرات",
    "batch": "batch3",
@@ -1122,7 +1125,7 @@
    "rule_ar": "الفرق بين MACD وإشارته يتحول من سالب لموجب.",
    "book": "كلاسيكي",
    "expectancy_ideal_entry": 0.403,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "adx_new_high": {
    "n": 4655,
@@ -1151,7 +1154,7 @@
    "measured_at": "ياهو (196 سهماً، 2018–2023 بناء / 2024–2026 اختبار)",
    "source": "ADX شائع — الحدود اختيارنا",
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "volume_climax_reversal": {
    "n": 70,
@@ -1160,7 +1163,7 @@
    "pf": 0.64,
    "hit15_pct": 21.4,
    "lift": 1.22,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "أقل من 150 صفقة: مفيش إحصاء يُقرأ، الرقم n=70 بس.",
    "family": "حجم وتدفق",
    "batch": "batch3",
@@ -1168,7 +1171,7 @@
    "rule_ar": "حجم ٣× المتوسط وإغلاق في النص العلوي بعد ٥ جلسات هابطة.",
    "book": "حجم وتدفق",
    "expectancy_ideal_entry": -1.745,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "limit_up_continuation": {
    "n": 1230,
@@ -1202,7 +1205,7 @@
     "harness_ar": "كل إشارة صفقة مستقلة (نفس أداة المكتبة)، مش محفظة"
    },
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "inside_day_breakout": {
    "n": 5992,
@@ -1211,7 +1214,7 @@
    "pf": 1.29,
    "hit15_pct": 19.4,
    "lift": 1.11,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع موجب 0.883٪ لكن دون شرط الشغل (معامل ربح 1.29، رفع 1.11).",
    "family": "شموع يابانية",
    "batch": "batch3",
@@ -1219,7 +1222,8 @@
    "rule_ar": "جلسة داخلية (أعلى وأدنى جوه أمس) وبعدها كسر لأعلى بإغلاق أخضر.",
    "book": "شموع يابانية",
    "expectancy_ideal_entry": 0.883,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "month_start": {
    "n": 4340,
@@ -1228,7 +1232,7 @@
    "pf": 1.29,
    "hit15_pct": 18.2,
    "lift": 1.04,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.810٪ لكن دون شرط الشغل (معامل ربح 1.29، رفع 1.04).",
    "family": "موسم شهري",
    "batch": "batch3",
@@ -1236,7 +1240,7 @@
    "rule_ar": "شراء في أول جلسة من كل شهر ميلادي.",
    "book": "مواسم",
    "expectancy_ideal_entry": 0.81,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "murphy_ma10_30_cross": {
    "n": 1632,
@@ -1245,7 +1249,7 @@
    "pf": 1.16,
    "hit15_pct": 18.4,
    "lift": 1.05,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.486٪ لكن دون شرط الشغل (معامل ربح 1.16، رفع 1.05).",
    "book": "ميرفي",
    "family": "متوسطات متحركة",
@@ -1253,7 +1257,7 @@
    "name_ar": "ميرفي: تقاطع ١٠ فوق ٣٠",
    "rule_ar": "متوسط ١٠ يتقاطع فوق متوسط ٣٠ لأول مرة.",
    "expectancy_ideal_entry": 0.486,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "murphy_price_ma50_cross": {
    "n": 2611,
@@ -1262,7 +1266,7 @@
    "pf": 1.08,
    "hit15_pct": 17.2,
    "lift": 0.98,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.239٪ لكن دون شرط الشغل (معامل ربح 1.08، رفع 0.98).",
    "book": "ميرفي",
    "family": "متوسطات متحركة",
@@ -1270,7 +1274,7 @@
    "name_ar": "ميرفي: كسر متوسط ٥٠",
    "rule_ar": "إغلاق يعبر فوق متوسط ٥٠ من تحت.",
    "expectancy_ideal_entry": 0.239,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "murphy_key_reversal": {
    "n": 9124,
@@ -1279,7 +1283,7 @@
    "pf": 1.13,
    "hit15_pct": 20.8,
    "lift": 1.18,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.457٪ لكن دون شرط الشغل (معامل ربح 1.13، رفع 1.18).",
    "book": "ميرفي",
    "family": "ميرفي",
@@ -1287,7 +1291,7 @@
    "name_ar": "ميرفي: شمعة انعكاس مفتاحية",
    "rule_ar": "إغلاق فوق أعلى سعر أمس وفي أعلى ثلث مدى الشمعة.",
    "expectancy_ideal_entry": 0.457,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "murphy_outside_reversal": {
    "n": 1330,
@@ -1296,7 +1300,7 @@
    "pf": 1.07,
    "hit15_pct": 17.2,
    "lift": 0.98,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.233٪ لكن دون شرط الشغل (معامل ربح 1.07، رفع 0.98).",
    "book": "ميرفي",
    "family": "ميرفي",
@@ -1304,7 +1308,7 @@
    "name_ar": "ميرفي: يوم خارجي انعكاسي",
    "rule_ar": "أعلى من أمس وأدنى منه مع إغلاق أخضر بعد هبوط.",
    "expectancy_ideal_entry": 0.233,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "murphy_structure_break": {
    "n": 2011,
@@ -1313,7 +1317,7 @@
    "pf": 1.36,
    "hit15_pct": 26.9,
    "lift": 1.53,
-   "verdict": "غير قابلة للحكم",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع 1.214٪، معامل ربح 1.36، رفع 1.53.",
    "book": "ميرفي",
    "family": "ميرفي",
@@ -1327,7 +1331,8 @@
    "verdict_prev": "غير قابلة للحكم",
    "verdict_patch_ar": "غير قابلة للقياس",
    "expectancy_ideal_entry": 1.214,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "murphy_rsi_divergence": {
    "n": 646,
@@ -1336,7 +1341,7 @@
    "pf": 1.03,
    "hit15_pct": 23.8,
    "lift": 1.36,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.116٪ لكن دون شرط الشغل (معامل ربح 1.03، رفع 1.36).",
    "book": "ميرفي",
    "family": "تباعد",
@@ -1344,7 +1349,7 @@
    "name_ar": "ميرفي: تباعد RSI",
    "rule_ar": "السعر يعمل قمة ٢٠ جلسة أعلى وRSI أقل من قيمته قبل ١٠ جلسات.",
    "expectancy_ideal_entry": 0.116,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "murphy_adx_di_cross": {
    "n": 1017,
@@ -1353,7 +1358,7 @@
    "pf": 1.0,
    "hit15_pct": 17.0,
    "lift": 0.97,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.007٪ لكن دون شرط الشغل (معامل ربح 1.00، رفع 0.97).",
    "book": "ميرفي",
    "family": "مؤشرات",
@@ -1361,7 +1366,7 @@
    "name_ar": "ميرفي: تقاطع DI مع ADX",
    "rule_ar": "+DI يعبر فوق −DI وADX فوق ٢٠.",
    "expectancy_ideal_entry": 0.007,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "murphy_williams_r": {
    "n": 4824,
@@ -1370,7 +1375,7 @@
    "pf": 1.05,
    "hit15_pct": 15.7,
    "lift": 0.89,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.153٪ لكن دون شرط الشغل (معامل ربح 1.05، رفع 0.89).",
    "book": "ميرفي",
    "family": "مؤشرات",
@@ -1378,7 +1383,7 @@
    "name_ar": "ميرفي: Williams %R من −٨٠",
    "rule_ar": "مؤشر %R يعبر فوق −٨٠ من تحت.",
    "expectancy_ideal_entry": 0.153,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "weis_spring": {
    "n": 2402,
@@ -1387,7 +1392,7 @@
    "pf": 0.99,
    "hit15_pct": 16.4,
    "lift": 0.93,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.026٪.",
    "book": "وايز",
    "family": "وايز",
@@ -1395,7 +1400,7 @@
    "name_ar": "وايز: سبرينغ وايكوف",
    "rule_ar": "أدنى اليوم تحت أدنى ٢٠ جلسة والإغلاق فوقه — اختبار فاشل للدعم.",
    "expectancy_ideal_entry": -0.026,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "weis_effort_result": {
    "n": 261,
@@ -1404,7 +1409,7 @@
    "pf": 1.02,
    "hit15_pct": 14.1,
    "lift": 0.82,
-   "verdict": "ضعيفة",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع 0.058%، معامل ربح 1.02، رفع 0.82 — بإدخال واقعي (أسوأ سعر بين الافتتاح والإغلاق).",
    "book": "وايز",
    "family": "وايز",
@@ -1429,7 +1434,7 @@
     "harness_ar": "كل إشارة صفقة مستقلة (نفس أداة المكتبة)، مش محفظة"
    },
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "weis_wave_ratio": {
    "n": 17513,
@@ -1438,7 +1443,7 @@
    "pf": 1.19,
    "hit15_pct": 21.6,
    "lift": 1.23,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.634٪ لكن دون شرط الشغل (معامل ربح 1.19، رفع 1.23).",
    "book": "وايز",
    "family": "وايز",
@@ -1446,7 +1451,7 @@
    "name_ar": "وايز: حجم الموجة الصاعدة أغلب",
    "rule_ar": "حجم ١٠ جلسات الصاعدة ١.٥× حجم الهابطة والإغلاق صاعد.",
    "expectancy_ideal_entry": 0.634,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "weis_range_break": {
    "n": 240,
@@ -1455,7 +1460,7 @@
    "pf": 0.98,
    "hit15_pct": 9.6,
    "lift": 0.55,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.049٪.",
    "book": "وايز",
    "family": "وايز",
@@ -1463,7 +1468,7 @@
    "name_ar": "وايز: كسر نطاق ضيق",
    "rule_ar": "نطاق ٢٠ جلسة أقل من ١٠٪ ثم إغلاق فوق أعلاها بحجم فوق المتوسط.",
    "expectancy_ideal_entry": -0.049,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "barmawi_ma5_20_cross": {
    "n": 2588,
@@ -1472,7 +1477,7 @@
    "pf": 1.11,
    "hit15_pct": 17.4,
    "lift": 0.99,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.344٪ لكن دون شرط الشغل (معامل ربح 1.11، رفع 0.99).",
    "book": "برماوي",
    "family": "متوسطات متحركة",
@@ -1480,7 +1485,7 @@
    "name_ar": "برماوي: تقاطع ٥ فوق ٢٠",
    "rule_ar": "متوسط ٥ يتقاطع فوق متوسط ٢٠ لأول مرة.",
    "expectancy_ideal_entry": 0.344,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "barmawi_rsi50_cross": {
    "n": 2685,
@@ -1489,7 +1494,7 @@
    "pf": 1.05,
    "hit15_pct": 16.9,
    "lift": 0.97,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.169٪ لكن دون شرط الشغل (معامل ربح 1.05، رفع 0.97).",
    "book": "برماوي",
    "family": "مؤشرات",
@@ -1497,7 +1502,7 @@
    "name_ar": "برماوي: RSI يعبر ٥٠",
    "rule_ar": "RSI يعبر فوق ٥٠ والسعر فوق متوسط ٥٠.",
    "expectancy_ideal_entry": 0.169,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "barmawi_macd_zero_cross": {
    "n": 1308,
@@ -1506,7 +1511,7 @@
    "pf": 1.13,
    "hit15_pct": 19.6,
    "lift": 1.12,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.395٪ لكن دون شرط الشغل (معامل ربح 1.13، رفع 1.12).",
    "book": "برماوي",
    "family": "مؤشرات",
@@ -1514,7 +1519,7 @@
    "name_ar": "برماوي: MACD يعبر الصفر",
    "rule_ar": "MACD يتحول من سالب لموجب.",
    "expectancy_ideal_entry": 0.395,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "barmawi_stoch_cross": {
    "n": 6221,
@@ -1523,7 +1528,7 @@
    "pf": 0.98,
    "hit15_pct": 16.2,
    "lift": 0.92,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.056٪.",
    "book": "برماوي",
    "family": "مؤشرات",
@@ -1531,7 +1536,7 @@
    "name_ar": "برماوي: تقاطع ستوكاستك",
    "rule_ar": "%K يعبر فوق %D تحت ٨٠.",
    "expectancy_ideal_entry": -0.056,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "obv_confirm": {
    "n": 12705,
@@ -1540,7 +1545,7 @@
    "pf": 1.28,
    "hit15_pct": 23.4,
    "lift": 1.34,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع موجب 0.894٪ لكن دون شرط الشغل (معامل ربح 1.28، رفع 1.34).",
    "book": "حجم وتدفق",
    "family": "حجم وتدفق",
@@ -1548,7 +1553,8 @@
    "name_ar": "تأكيد OBV",
    "rule_ar": "OBV عند أعلى ٢٠ جلسة والسعر فوق متوسط ٢٠.",
    "expectancy_ideal_entry": 0.894,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "ad_line_up": {
    "n": 2775,
@@ -1557,7 +1563,7 @@
    "pf": 1.25,
    "hit15_pct": 22.8,
    "lift": 1.3,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.796٪ لكن دون شرط الشغل (معامل ربح 1.25، رفع 1.3).",
    "book": "حجم وتدفق",
    "family": "حجم وتدفق",
@@ -1565,7 +1571,7 @@
    "name_ar": "خط التراكم/التصريف صاعد",
    "rule_ar": "خط A/D أعلى من قيمته قبل ١٠ جلسات والسعر فوق متوسط ٥٠، وأول يوم.",
    "expectancy_ideal_entry": 0.796,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "volume_dryup_break": {
    "n": 233,
@@ -1574,7 +1580,7 @@
    "pf": 1.13,
    "hit15_pct": 23.2,
    "lift": 1.32,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.455٪ لكن دون شرط الشغل (معامل ربح 1.13، رفع 1.32).",
    "book": "حجم وتدفق",
    "family": "حجم وتدفق",
@@ -1582,7 +1588,7 @@
    "name_ar": "كسر بعد جفاف حجم",
    "rule_ar": "حجم ٥ جلسات أقل من ٠.٨× متوسط ٣٠ ثم كسر أعلى ٢٠ بحجم فوق المتوسط.",
    "expectancy_ideal_entry": 0.455,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "vsa_no_supply": {
    "n": 2118,
@@ -1591,7 +1597,7 @@
    "pf": 1.14,
    "hit15_pct": 16.5,
    "lift": 0.94,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.416٪ لكن دون شرط الشغل (معامل ربح 1.14، رفع 0.94).",
    "book": "حجم وتدفق",
    "family": "حجم وتدفق",
@@ -1599,7 +1605,7 @@
    "name_ar": "VSA: مفيش عرض",
    "rule_ar": "حجم أقل من ٠.٧× المتوسط ومدى صغير وإغلاق أخضر فوق متوسط ٢٠.",
    "expectancy_ideal_entry": 0.416,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "psar_flip": {
    "n": 5070,
@@ -1608,7 +1614,7 @@
    "pf": 1.07,
    "hit15_pct": 17.2,
    "lift": 0.98,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.222٪ لكن دون شرط الشغل (معامل ربح 1.07، رفع 0.98).",
    "family": "PSAR",
    "batch": "batch5",
@@ -1616,7 +1622,7 @@
    "rule_ar": "إغلاق يعبر فوق نقاط البارابوليك SAR لأول مرة.",
    "book": "أنظمة تتبع اتجاه",
    "expectancy_ideal_entry": 0.222,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "supertrend_2x": {
    "n": 5798,
@@ -1625,7 +1631,7 @@
    "pf": 1.03,
    "hit15_pct": 17.1,
    "lift": 0.97,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.096٪ لكن دون شرط الشغل (معامل ربح 1.03، رفع 0.97).",
    "family": "SuperTrend",
    "batch": "batch5",
@@ -1633,7 +1639,7 @@
    "rule_ar": "إغلاق يعبر فوق أعلى ١٠ جلسات ناقص ٢×ATR.",
    "book": "أنظمة تتبع اتجاه",
    "expectancy_ideal_entry": 0.096,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "supertrend_3x": {
    "n": 3084,
@@ -1642,7 +1648,7 @@
    "pf": 1.0,
    "hit15_pct": 15.7,
    "lift": 0.89,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.013٪.",
    "family": "SuperTrend",
    "batch": "batch5",
@@ -1650,7 +1656,7 @@
    "rule_ar": "إغلاق يعبر فوق أعلى ١٠ جلسات ناقص ٣×ATR.",
    "book": "أنظمة تتبع اتجاه",
    "expectancy_ideal_entry": -0.013,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "donchian10_break": {
    "n": 6093,
@@ -1659,7 +1665,7 @@
    "pf": 1.2,
    "hit15_pct": 24.6,
    "lift": 1.4,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.687٪ لكن دون شرط الشغل (معامل ربح 1.20، رفع 1.4).",
    "family": "اختراق دونشيان",
    "batch": "batch5",
@@ -1667,7 +1673,7 @@
    "rule_ar": "إغلاق فوق أعلى سعر في آخر ١٠ جلسات.",
    "book": "أنظمة تتبع اتجاه",
    "expectancy_ideal_entry": 0.687,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "donchian100_break": {
    "n": 1026,
@@ -1701,7 +1707,7 @@
     "harness_ar": "كل إشارة صفقة مستقلة (نفس أداة المكتبة)، مش محفظة"
    },
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "keltner_1_5": {
    "n": 3129,
@@ -1710,7 +1716,7 @@
    "pf": 1.13,
    "hit15_pct": 22.8,
    "lift": 1.3,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.455٪ لكن دون شرط الشغل (معامل ربح 1.13، رفع 1.3).",
    "family": "قنوات ATR",
    "batch": "batch5",
@@ -1718,7 +1724,7 @@
    "rule_ar": "إغلاق فوق متوسط ٢٠ زائد ١.٥×ATR لأول مرة.",
    "book": "أنظمة تتبع اتجاه",
    "expectancy_ideal_entry": 0.455,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "ramadan_sessions": {
    "n": 4346,
@@ -1727,7 +1733,7 @@
    "pf": 0.75,
    "hit15_pct": 11.4,
    "lift": 0.65,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.773٪.",
    "family": "موسم رمضان",
    "batch": "batch5",
@@ -1735,7 +1741,7 @@
    "rule_ar": "شراء في كل جلسة داخل نافذة رمضان (تواريخ تقريبية ±يوم).",
    "book": "مواسم",
    "expectancy_ideal_entry": -0.773,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "eid_fitr_window": {
    "n": 621,
@@ -1744,7 +1750,7 @@
    "pf": 1.03,
    "hit15_pct": 10.8,
    "lift": 0.61,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.079٪ لكن دون شرط الشغل (معامل ربح 1.03، رفع 0.61).",
    "family": "موسم العيدين",
    "batch": "batch5",
@@ -1752,7 +1758,7 @@
    "rule_ar": "شراء في الجلسات حول عيد الفطر (نافذة تقريبية ±يوم).",
    "book": "مواسم",
    "expectancy_ideal_entry": 0.079,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "eid_adha_window": {
    "n": 413,
@@ -1761,7 +1767,7 @@
    "pf": 0.87,
    "hit15_pct": 12.8,
    "lift": 0.73,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.375٪.",
    "family": "موسم العيدين",
    "batch": "batch5",
@@ -1769,7 +1775,7 @@
    "rule_ar": "شراء في الجلسات حول عيد الأضحى (نافذة تقريبية ±يوم).",
    "book": "مواسم",
    "expectancy_ideal_entry": -0.375,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "year_end_window": {
    "n": 1239,
@@ -1778,7 +1784,7 @@
    "pf": 0.36,
    "hit15_pct": 9.0,
    "lift": 0.51,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -2.574٪.",
    "family": "موسم نهاية السنة",
    "batch": "batch5",
@@ -1786,14 +1792,14 @@
    "rule_ar": "شراء من ٢٤ ديسمبر لآخر السنة.",
    "book": "مواسم",
    "expectancy_ideal_entry": -2.574,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_ascending_triangle": {
    "n": 14,
    "win_pct": 50.0,
    "expectancy": 0.791,
    "pf": 1.21,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "أقل من 150 صفقة: مفيش إحصاء يُقرأ، الرقم n=14 بس.",
    "batch": "patterns_D",
    "family": "نماذج اليومي",
@@ -1802,14 +1808,14 @@
    "book": "نماذج هندسية",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "expectancy_ideal_entry": 0.791,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_descending_triangle": {
    "n": 5,
    "win_pct": 20.0,
    "expectancy": -0.152,
    "pf": 0.95,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "أقل من 150 صفقة: مفيش إحصاء يُقرأ، الرقم n=5 بس.",
    "batch": "patterns_D",
    "family": "نماذج اليومي",
@@ -1818,14 +1824,14 @@
    "book": "نماذج هندسية",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "expectancy_ideal_entry": -0.152,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_double_bottom": {
    "n": 6,
    "win_pct": 66.7,
    "expectancy": 1.23,
    "pf": 2.63,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "أقل من 150 صفقة: مفيش إحصاء يُقرأ، الرقم n=6 بس.",
    "batch": "patterns_D",
    "family": "نماذج اليومي",
@@ -1834,14 +1840,15 @@
    "book": "نماذج هندسية",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "expectancy_ideal_entry": 1.23,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "pattern_falling_wedge": {
    "n": 216,
    "win_pct": 43.1,
    "expectancy": 0.587,
    "pf": 1.23,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.587٪ لكن دون شرط الشغل (معامل ربح 1.23، رفع None).",
    "batch": "patterns_D",
    "family": "نماذج اليومي",
@@ -1850,14 +1857,14 @@
    "book": "نماذج هندسية",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "expectancy_ideal_entry": 0.587,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_flag": {
    "n": 3,
    "win_pct": 33.3,
    "expectancy": -3.369,
    "pf": 0.25,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "أقل من 150 صفقة: مفيش إحصاء يُقرأ، الرقم n=3 بس.",
    "batch": "patterns_D",
    "family": "نماذج اليومي",
@@ -1866,14 +1873,14 @@
    "book": "نماذج هندسية",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "expectancy_ideal_entry": -3.369,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_inverse_hs": {
    "n": 238,
    "win_pct": 31.5,
    "expectancy": 0.039,
    "pf": 1.01,
-   "verdict": "ضعيفة",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع 1.487٪، معامل ربح 1.74، رفع None.",
    "batch": "patterns_D",
    "family": "نماذج اليومي",
@@ -1897,14 +1904,14 @@
    "measured_at": "ياهو (196 سهماً، 2018–2023 بناء / 2024–2026 اختبار)",
    "source": "Bulkowski — Head-and-Shoulders Bottom (فشل 11%، صعود 45%)",
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_rectangle": {
-   "n": 1,
-   "win_pct": 100.0,
-   "expectancy": 3.404,
-   "pf": null,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "n": 1449,
+   "win_pct": 39.5,
+   "expectancy": 0.152,
+   "pf": 1.07,
+   "verdict": "ضعيفة",
    "reason_ar": "أقل من 150 صفقة: مفيش إحصاء يُقرأ، الرقم n=1 بس.",
    "batch": "patterns_D",
    "family": "نماذج اليومي",
@@ -1913,14 +1920,20 @@
    "book": "نماذج هندسية",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "expectancy_ideal_entry": 3.404,
-   "entry_basis": "ideal"
+   "entry_basis": "documented",
+   "portfolio_pct": -27.6,
+   "stress_worst_fill_expectancy": 0.8,
+   "benchmark_expectancy": 0.167,
+   "verdict_prev_measured": "ضعيفة",
+   "measured_at": "2026-12-16",
+   "source": "بياناتنا (data/daily) — إدخال موثق: افتتاح الجلسة التالية بحد مطاردة ٢٪"
   },
   "pattern_rising_wedge": {
    "n": 55,
    "win_pct": 41.8,
    "expectancy": 0.935,
    "pf": 1.21,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "أقل من 150 صفقة: مفيش إحصاء يُقرأ، الرقم n=55 بس.",
    "batch": "patterns_D",
    "family": "نماذج اليومي",
@@ -1929,14 +1942,15 @@
    "book": "نماذج هندسية",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "expectancy_ideal_entry": 0.935,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "pattern_sym_triangle": {
    "n": 10,
    "win_pct": 40.0,
    "expectancy": -1.201,
    "pf": 0.4,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "أقل من 150 صفقة: مفيش إحصاء يُقرأ، الرقم n=10 بس.",
    "batch": "patterns_D",
    "family": "نماذج اليومي",
@@ -1945,7 +1959,7 @@
    "book": "نماذج هندسية",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "expectancy_ideal_entry": -1.201,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_triple_bottom": {
    "n": 334,
@@ -1975,7 +1989,7 @@
    "measured_at": "ياهو (196 سهماً، 2018–2023 بناء / 2024–2026 اختبار)",
    "source": "Bulkowski — Triple Bottoms (فشل 13%، صعود 46%)",
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "roc20_up": {
    "n": 3908,
@@ -1984,7 +1998,7 @@
    "pf": 1.17,
    "hit15_pct": 16.7,
    "lift": 0.95,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.504٪ لكن دون شرط الشغل (معامل ربح 1.17، رفع 0.95).",
    "family": "الزخم",
    "book": "كلاسيكي",
@@ -1992,7 +2006,7 @@
    "rule_ar": "معدل التغير لـ٢٠ جلسة يبقى موجب لأول مرة (الزخم اتحول لفوق).",
    "batch": "batch6",
    "expectancy_ideal_entry": 0.504,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "macd_signal_cross": {
    "n": 2930,
@@ -2001,7 +2015,7 @@
    "pf": 1.19,
    "hit15_pct": 19.1,
    "lift": 1.09,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.574٪ لكن دون شرط الشغل (معامل ربح 1.19، رفع 1.09).",
    "family": "الزخم",
    "book": "بيرماوي",
@@ -2009,7 +2023,7 @@
    "rule_ar": "خط الماكد (١٢−٢٦) يتقاطع فوق متوسطه ٩ لأول مرة.",
    "batch": "batch6",
    "expectancy_ideal_entry": 0.574,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "rsi50_cross": {
    "n": 4050,
@@ -2018,7 +2032,7 @@
    "pf": 1.01,
    "hit15_pct": 16.1,
    "lift": 0.92,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.030٪ لكن دون شرط الشغل (معامل ربح 1.01، رفع 0.92).",
    "family": "الزخم",
    "book": "بيرماوي",
@@ -2026,7 +2040,7 @@
    "rule_ar": "مؤشر القوة النسبية ١٤ يعبر مستوى ٥٠ لفوق.",
    "batch": "batch6",
    "expectancy_ideal_entry": 0.03,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "bb_lower_revert": {
    "n": 1751,
@@ -2060,7 +2074,7 @@
     "harness_ar": "كل إشارة صفقة مستقلة (نفس أداة المكتبة)، مش محفظة"
    },
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "fib382_bounce": {
    "n": 9735,
@@ -2069,7 +2083,7 @@
    "pf": 1.17,
    "hit15_pct": 19.1,
    "lift": 1.09,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.546٪ لكن دون شرط الشغل (معامل ربح 1.17، رفع 1.09).",
    "family": "دعوم ومقاومات",
    "book": "كلاسيكي",
@@ -2077,7 +2091,7 @@
    "rule_ar": "السعر ينزل لمستوى ٣٨.٢٪ من آخر موجة صاعدة ويغلق فوقه.",
    "batch": "batch6",
    "expectancy_ideal_entry": 0.546,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "fib618_bounce": {
    "n": 4999,
@@ -2086,7 +2100,7 @@
    "pf": 1.08,
    "hit15_pct": 16.5,
    "lift": 0.94,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.242٪ لكن دون شرط الشغل (معامل ربح 1.08، رفع 0.94).",
    "family": "دعوم ومقاومات",
    "book": "كلاسيكي",
@@ -2094,7 +2108,7 @@
    "rule_ar": "السعر ينزل لمستوى ٦١.٨٪ من آخر موجة صاعدة ويغلق فوقه.",
    "batch": "batch6",
    "expectancy_ideal_entry": 0.242,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pivot_point_break": {
    "n": 15731,
@@ -2103,7 +2117,7 @@
    "pf": 1.14,
    "hit15_pct": 18.0,
    "lift": 1.02,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.436٪ لكن دون شرط الشغل (معامل ربح 1.14، رفع 1.02).",
    "family": "دعوم ومقاومات",
    "book": "كلاسيكي",
@@ -2111,7 +2125,7 @@
    "rule_ar": "إغلاق يعبر فوق المحور (أعلى+أدنى+إغلاق)÷٣ للجلسة السابقة.",
    "batch": "batch6",
    "expectancy_ideal_entry": 0.436,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "round_number_break": {
    "n": 1213,
@@ -2120,7 +2134,7 @@
    "pf": 0.9,
    "hit15_pct": 18.5,
    "lift": 1.06,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.387٪.",
    "family": "دعوم ومقاومات",
    "book": "كلاسيكي",
@@ -2128,7 +2142,7 @@
    "rule_ar": "إغلاق يعبر فوق رقم مدوّر (١ للأسعار فوق ١٠، ٠.٥ من ١ إلى ١٠، ٠.١ تحت ١).",
    "batch": "batch6",
    "expectancy_ideal_entry": -0.387,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "mtf_d_w_up": {
    "n": 663,
@@ -2137,7 +2151,7 @@
    "pf": 1.01,
    "hit15_pct": 17.6,
    "lift": 1.01,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.041٪ لكن دون شرط الشغل (معامل ربح 1.01، رفع 1.01).",
    "family": "توافق الفريمات",
    "book": "كلاسيكي",
@@ -2145,7 +2159,7 @@
    "rule_ar": "الإغلاق اليومي فوق متوسط ٢٠، والإغلاق الأسبوعي فوق متوسط ١٠ أسابيع، لأول مرة.",
    "batch": "batch6",
    "expectancy_ideal_entry": 0.041,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "elliott_wave3_proxy": {
    "n": 2372,
@@ -2179,7 +2193,7 @@
     "harness_ar": "كل إشارة صفقة مستقلة (نفس أداة المكتبة)، مش محفظة"
    },
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "wyckoff_accum_proxy": {
    "n": 20,
@@ -2188,7 +2202,7 @@
    "pf": 0.84,
    "hit15_pct": 20.0,
    "lift": 1.14,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "أقل من 150 صفقة: مفيش إحصاء يُقرأ، الرقم n=20 بس.",
    "family": "وايكوف (وكيل مقاس)",
    "book": "وايكوف",
@@ -2196,7 +2210,7 @@
    "rule_ar": "نطاق ٣٠ جلسة عرضه أقل من ٨٪، ومتوسط حجم آخر ١٠ جلسات أقل من ٠.٨× متوسط ٥٠، وإغلاق فوق أعلى النطاق.",
    "batch": "batch6",
    "expectancy_ideal_entry": -0.386,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "gann_sq9_proxy": {
    "n": 1589,
@@ -2205,7 +2219,7 @@
    "pf": 1.2,
    "hit15_pct": 18.8,
    "lift": 1.07,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.635٪ لكن دون شرط الشغل (معامل ربح 1.20، رفع 1.07).",
    "family": "رقمية",
    "book": "جان",
@@ -2213,7 +2227,7 @@
    "rule_ar": "إغلاق يعبر فوق (جذر أدنى ٦٠ جلسة + ٠.٢٥)² — درجة ٩٠ على المربع.",
    "batch": "batch6",
    "expectancy_ideal_entry": 0.635,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "smc_order_block_bull": {
    "n": 9139,
@@ -2222,7 +2236,7 @@
    "pf": 1.09,
    "hit15_pct": 20.1,
    "lift": 1.14,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.326٪ لكن دون شرط الشغل (معامل ربح 1.09، رفع 1.14).",
    "family": "SMC/ICT",
    "book": "SMC",
@@ -2231,7 +2245,7 @@
    "levels_ar": "وقف: أدنى الكتلة. هدف: أعلى قمة سوينج سابقة (سيولة).",
    "batch": "batch7",
    "expectancy_ideal_entry": 0.326,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "smc_fvg_bull": {
    "n": 8595,
@@ -2240,7 +2254,7 @@
    "pf": 1.02,
    "hit15_pct": 16.1,
    "lift": 0.92,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.067٪ لكن دون شرط الشغل (معامل ربح 1.02، رفع 0.92).",
    "family": "SMC/ICT",
    "book": "SMC",
@@ -2249,7 +2263,7 @@
    "levels_ar": "وقف: أدنى الفجوة. هدف: أعلى قمة سوينج سابقة.",
    "batch": "batch7",
    "expectancy_ideal_entry": 0.067,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "smc_bos_cont": {
    "n": 1271,
@@ -2279,7 +2293,7 @@
    "measured_at": "ياهو (196 سهماً، 2018–2023 بناء / 2024–2026 اختبار)",
    "source": "SMC/ICT — تعريفنا",
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "smc_choch_bull_rev": {
    "n": 654,
@@ -2288,7 +2302,7 @@
    "pf": 1.18,
    "hit15_pct": 20.9,
    "lift": 1.19,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.572٪ لكن دون شرط الشغل (معامل ربح 1.18، رفع 1.19).",
    "family": "SMC/ICT",
    "book": "SMC",
@@ -2297,7 +2311,7 @@
    "levels_ar": "وقف: آخر قاع سوينج. هدف: القمة اللي قبل آخر هبوط.",
    "batch": "batch7",
    "expectancy_ideal_entry": 0.572,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "smc_liquidity_sweep_bull": {
    "n": 2343,
@@ -2306,7 +2320,7 @@
    "pf": 1.03,
    "hit15_pct": 16.7,
    "lift": 0.95,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.107٪ لكن دون شرط الشغل (معامل ربح 1.03، رفع 0.95).",
    "family": "SMC/ICT",
    "book": "SMC",
@@ -2315,7 +2329,7 @@
    "levels_ar": "وقف: أدنى الشمعة الكانسة. هدف: أعلى ٢٠ جلسة.",
    "batch": "batch7",
    "expectancy_ideal_entry": 0.107,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "smc_premium_discount": {
    "n": 448,
@@ -2324,7 +2338,7 @@
    "pf": 1.31,
    "hit15_pct": 14.5,
    "lift": 0.83,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.709٪ لكن دون شرط الشغل (معامل ربح 1.31، رفع 0.83).",
    "family": "SMC/ICT",
    "book": "SMC",
@@ -2333,7 +2347,7 @@
    "levels_ar": "وقف: منتصف النطاق ناقص ربع عرضه. هدف: أعلى النطاق.",
    "batch": "batch7",
    "expectancy_ideal_entry": 0.709,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "smc_prior_day_high": {
    "n": 14771,
@@ -2342,7 +2356,7 @@
    "pf": 1.16,
    "hit15_pct": 20.9,
    "lift": 1.19,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.544٪ لكن دون شرط الشغل (معامل ربح 1.16، رفع 1.19).",
    "family": "SMC/ICT",
    "book": "SMC",
@@ -2351,7 +2365,7 @@
    "levels_ar": "وقف: أدنى الجلسة السابقة. هدف: امتداد ١× ارتفاع الجلسة السابقة.",
    "batch": "batch7",
    "expectancy_ideal_entry": 0.544,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_hs_1d": {
    "n": 874,
@@ -2361,7 +2375,7 @@
    "hit15_pct": 13.2,
    "base_pct": 17.2,
    "lift": 0.76,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.462٪ لكن دون شرط الشغل (معامل ربح 1.19، رفع 0.76).",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -2372,7 +2386,7 @@
    "rule_ar": "يتحقق قمم/قيعان متقاربة مع رأس أوسط متطرف وكسر خط العنق على فريم يومي ويُكسر خط العنق بتأكيد.",
    "levels_ar": "دخول عند الكسر، وقف عند إبطال النموذج، هدف ٣×المخاطرة (وهدف النموذج المقاس منفصل).",
    "expectancy_ideal_entry": 0.462,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_inverse_hs_1d": {
    "n": 1017,
@@ -2382,7 +2396,7 @@
    "hit15_pct": 19.6,
    "base_pct": 17.2,
    "lift": 1.14,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.685٪ لكن دون شرط الشغل (معامل ربح 1.25، رفع 1.14).",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -2393,7 +2407,7 @@
    "rule_ar": "يتحقق قاع أوسط أدنى من كتفين وكسر خط العنق على فريم يومي ويُكسر خط العنق بتأكيد.",
    "levels_ar": "دخول عند الكسر، وقف عند إبطال النموذج، هدف ٣×المخاطرة (وهدف النموذج المقاس منفصل).",
    "expectancy_ideal_entry": 0.685,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_triple_top_1d": {
    "n": 1170,
@@ -2403,7 +2417,7 @@
    "hit15_pct": 10.7,
    "base_pct": 17.2,
    "lift": 0.62,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.076٪.",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -2414,7 +2428,7 @@
    "rule_ar": "يتحقق ثلاث قمم متقاربة وكسر الدعم بينها على فريم يومي ويُكسر خط العنق بتأكيد.",
    "levels_ar": "دخول عند الكسر، وقف عند إبطال النموذج، هدف ٣×المخاطرة (وهدف النموذج المقاس منفصل).",
    "expectancy_ideal_entry": -0.076,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_triple_bottom_1d": {
    "n": 334,
@@ -2447,11 +2461,11 @@
    "measured_at": "ياهو (196 سهماً، 2018–2023 بناء / 2024–2026 اختبار)",
    "source": "نفس تعريف Triple Bottom اليومي",
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_double_top_1d": {
    "n": 143,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع -0.413٪، معامل ربح 0.88، رفع 0.65. قاعدة القياس أقل من ٢٠٠ صفقة: الرقم إشارة مش دليل.",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -2477,7 +2491,7 @@
     "source": "out/patterns/frame_measure_fix.json"
    },
    "expectancy_ideal_entry": -0.413,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_double_bottom_1d": {
    "n": 688,
@@ -2519,7 +2533,7 @@
    "measured_at": "ياهو (196 سهماً، 2018–2023 بناء / 2024–2026 اختبار)",
    "source": "Bulkowski — Double Bottoms (فشل 4–5%)",
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_triangle_1d": {
    "n": 293,
@@ -2529,7 +2543,7 @@
    "hit15_pct": 21.8,
    "base_pct": 17.2,
    "lift": 1.27,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.419٪.",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -2540,11 +2554,11 @@
    "rule_ar": "يتحقق حدّان بميل متقارب ونقطة كسر قبل رأس المثلث على فريم يومي ويُكسر خط العنق بتأكيد.",
    "levels_ar": "دخول عند الكسر، وقف عند إبطال النموذج، هدف ٣×المخاطرة (وهدف النموذج المقاس منفصل).",
    "expectancy_ideal_entry": -0.419,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_rectangle_1d": {
    "n": 64,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع -2.792٪، معامل ربح 0.42، رفع 0.72. قاعدة القياس أقل من ٢٠٠ صفقة: الرقم إشارة مش دليل.",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -2570,7 +2584,7 @@
     "source": "out/patterns/frame_measure_fix.json"
    },
    "expectancy_ideal_entry": -2.792,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_flag_1d": {
    "n": 1130,
@@ -2580,7 +2594,7 @@
    "hit15_pct": 27.3,
    "base_pct": 17.1,
    "lift": 1.6,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع 0.288٪، معامل ربح 1.07، رفع 1.6. ",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -2599,7 +2613,7 @@
     "source": "out/patterns/frame_measure_fix.json"
    },
    "expectancy_ideal_entry": 0.288,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_wedge_1d": {
    "n": 2810,
@@ -2609,7 +2623,7 @@
    "hit15_pct": 19.1,
    "base_pct": 17.2,
    "lift": 1.11,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.393٪ لكن دون شرط الشغل (معامل ربح 1.11، رفع 1.11).",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -2620,7 +2634,7 @@
    "rule_ar": "يتحقق حدّان بنفس اتجاه الميل وكسر أحدهما على فريم يومي ويُكسر خط العنق بتأكيد.",
    "levels_ar": "دخول عند الكسر، وقف عند إبطال النموذج، هدف ٣×المخاطرة (وهدف النموذج المقاس منفصل).",
    "expectancy_ideal_entry": 0.393,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_continuation_hs_1d": {
    "n": 2422,
@@ -2630,7 +2644,7 @@
    "hit15_pct": 16.4,
    "base_pct": 17.2,
    "lift": 0.95,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.479٪ لكن دون شرط الشغل (معامل ربح 1.17، رفع 0.95).",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -2641,7 +2655,7 @@
    "rule_ar": "يتحقق رأس وكتفين داخل اتجاه صاعد وكسر خط العنق على فريم يومي ويُكسر خط العنق بتأكيد.",
    "levels_ar": "دخول عند الكسر، وقف عند إبطال النموذج، هدف ٣×المخاطرة (وهدف النموذج المقاس منفصل).",
    "expectancy_ideal_entry": 0.479,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_hs_240": {
    "n": 596,
@@ -2651,7 +2665,7 @@
    "hit15_pct": 6.0,
    "base_pct": 9.9,
    "lift": 0.61,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.857٪.",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -2662,7 +2676,7 @@
    "rule_ar": "يتحقق قمم/قيعان متقاربة مع رأس أوسط متطرف وكسر خط العنق على فريم ٤ ساعات ويُكسر خط العنق بتأكيد.",
    "levels_ar": "دخول عند الكسر، وقف عند إبطال النموذج، هدف ٣×المخاطرة (وهدف النموذج المقاس منفصل).",
    "expectancy_ideal_entry": -0.857,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_inverse_hs_240": {
    "n": 538,
@@ -2672,7 +2686,7 @@
    "hit15_pct": 9.9,
    "base_pct": 9.9,
    "lift": 1.0,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.354٪ لكن دون شرط الشغل (معامل ربح 1.16، رفع 1.0).",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -2683,7 +2697,7 @@
    "rule_ar": "يتحقق قاع أوسط أدنى من كتفين وكسر خط العنق على فريم ٤ ساعات ويُكسر خط العنق بتأكيد.",
    "levels_ar": "دخول عند الكسر، وقف عند إبطال النموذج، هدف ٣×المخاطرة (وهدف النموذج المقاس منفصل).",
    "expectancy_ideal_entry": 0.354,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_triple_top_240": {
    "n": 1014,
@@ -2693,7 +2707,7 @@
    "hit15_pct": 5.2,
    "base_pct": 9.9,
    "lift": 0.53,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -1.153٪.",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -2704,7 +2718,7 @@
    "rule_ar": "يتحقق ثلاث قمم متقاربة وكسر الدعم بينها على فريم ٤ ساعات ويُكسر خط العنق بتأكيد.",
    "levels_ar": "دخول عند الكسر، وقف عند إبطال النموذج، هدف ٣×المخاطرة (وهدف النموذج المقاس منفصل).",
    "expectancy_ideal_entry": -1.153,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_triple_bottom_240": {
    "n": 1079,
@@ -2714,7 +2728,7 @@
    "hit15_pct": 13.9,
    "base_pct": 9.9,
    "lift": 1.41,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.028٪ لكن دون شرط الشغل (معامل ربح 1.01، رفع 1.41).",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -2725,11 +2739,11 @@
    "rule_ar": "يتحقق ثلاثة قيعان متقاربة وكسر المقاومة بينها على فريم ٤ ساعات ويُكسر خط العنق بتأكيد.",
    "levels_ar": "دخول عند الكسر، وقف عند إبطال النموذج، هدف ٣×المخاطرة (وهدف النموذج المقاس منفصل).",
    "expectancy_ideal_entry": 0.028,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_double_top_240": {
    "n": 157,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع 0.119٪، معامل ربح 1.04، رفع 1.06. قاعدة القياس أقل من ٢٠٠ صفقة: الرقم إشارة مش دليل.",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -2755,11 +2769,11 @@
     "source": "out/patterns/frame_measure_fix.json"
    },
    "expectancy_ideal_entry": 0.119,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_double_bottom_240": {
    "n": 289,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع 0.046٪، معامل ربح 1.02، رفع 1.5. ",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -2785,7 +2799,7 @@
     "source": "out/patterns/frame_measure_fix.json"
    },
    "expectancy_ideal_entry": 0.046,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_triangle_240": {
    "n": 150,
@@ -2795,7 +2809,7 @@
    "hit15_pct": 14.7,
    "base_pct": 9.9,
    "lift": 1.49,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.083٪ لكن دون شرط الشغل (معامل ربح 1.03، رفع 1.49).",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -2807,7 +2821,7 @@
    "levels_ar": "دخول عند الكسر، وقف عند إبطال النموذج، هدف ٣×المخاطرة (وهدف النموذج المقاس منفصل).",
    "under_200_note_ar": "العينة 150 صفقة: فوق العتبة (150) لكن أقل من ٢٠٠ — الرقم مقروء ومش إثبات قوي.",
    "expectancy_ideal_entry": 0.083,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_rectangle_240": {
    "n": 69,
@@ -2817,7 +2831,7 @@
    "hit15_pct": 9.9,
    "base_pct": 10.0,
    "lift": 0.99,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع -1.136٪، معامل ربح 0.59، رفع 0.99. قاعدة القياس أقل من ٢٠٠ صفقة: الرقم إشارة مش دليل.",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -2836,11 +2850,11 @@
     "source": "out/patterns/frame_measure_fix.json"
    },
    "expectancy_ideal_entry": -1.136,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_flag_240": {
    "n": 786,
-   "verdict": "غير قابلة للحكم",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع 1.100٪، معامل ربح 1.37، رفع 2.51. ",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -2866,13 +2880,14 @@
     "source": "out/patterns/frame_measure_fix.json"
    },
    "fix_status": "مش قابلة للقياس",
-   "verdict_prev": "شغالة",
+   "verdict_prev": "غير قابلة للحكم",
    "verdict_patch_ar": "غير قابلة للقياس",
    "unjudgeable": true,
    "unjudgeable_note_ar": "يحتاج فريم ٤ ساعات، وبياناتنا يومية فقط. مش هنخلط فريمين.",
    "measured_at": null,
    "expectancy_ideal_entry": 1.1,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "pattern_wedge_240": {
    "n": 1293,
@@ -2882,7 +2897,7 @@
    "hit15_pct": 12.0,
    "base_pct": 9.9,
    "lift": 1.21,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.702٪.",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -2893,7 +2908,7 @@
    "rule_ar": "يتحقق حدّان بنفس اتجاه الميل وكسر أحدهما على فريم ٤ ساعات ويُكسر خط العنق بتأكيد.",
    "levels_ar": "دخول عند الكسر، وقف عند إبطال النموذج، هدف ٣×المخاطرة (وهدف النموذج المقاس منفصل).",
    "expectancy_ideal_entry": -0.702,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_continuation_hs_240": {
    "n": 1458,
@@ -2903,7 +2918,7 @@
    "hit15_pct": 9.5,
    "base_pct": 9.9,
    "lift": 0.96,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.854٪.",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -2914,7 +2929,7 @@
    "rule_ar": "يتحقق رأس وكتفين داخل اتجاه صاعد وكسر خط العنق على فريم ٤ ساعات ويُكسر خط العنق بتأكيد.",
    "levels_ar": "دخول عند الكسر، وقف عند إبطال النموذج، هدف ٣×المخاطرة (وهدف النموذج المقاس منفصل).",
    "expectancy_ideal_entry": -0.854,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_hs_1w": {
    "n": 158,
@@ -2924,7 +2939,7 @@
    "hit15_pct": 50.6,
    "base_pct": 50.4,
    "lift": 1.0,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع موجب 7.405٪ لكن دون شرط الشغل (معامل ربح 3.51، رفع 1.0).",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -2937,7 +2952,8 @@
    "drift_flag_ar": "على الأسبوعي الاحتفاظ ١٠ أسابيع لوحده بيرفع احتمال +١٥٪ للأساس 50.4٪، والرفع هنا 1.00× بس — الحكم إحصائيًا صحيح لكن الميزة شبه كلها انجراف سوق مش النموذج.",
    "under_200_note_ar": "العينة 158 صفقة: فوق العتبة (150) لكن أقل من ٢٠٠ — الرقم مقروء ومش إثبات قوي.",
    "expectancy_ideal_entry": 7.405,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "pattern_inverse_hs_1w": {
    "n": 137,
@@ -2971,7 +2987,7 @@
    "measured_at": "ياهو (196 سهماً، 2018–2023 بناء / 2024–2026 اختبار)",
    "source": "Bulkowski — HSB على فريم أسبوعي",
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_triple_top_1w": {
    "n": 54,
@@ -2981,7 +2997,7 @@
    "hit15_pct": 35.2,
    "base_pct": 50.4,
    "lift": 0.7,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "أقل من 150 صفقة: مفيش إحصاء يُقرأ، الرقم n=54 بس.",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -2993,7 +3009,8 @@
    "levels_ar": "دخول عند الكسر، وقف عند إبطال النموذج، هدف ٣×المخاطرة (وهدف النموذج المقاس منفصل).",
    "drift_flag_ar": "على الأسبوعي الاحتفاظ ١٠ أسابيع لوحده بيرفع احتمال +١٥٪ للأساس 50.4٪، والرفع هنا 0.70× بس — الحكم إحصائيًا صحيح لكن الميزة شبه كلها انجراف سوق مش النموذج.",
    "expectancy_ideal_entry": 3.194,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "pattern_triple_bottom_1w": {
    "n": 238,
@@ -3027,11 +3044,11 @@
    "measured_at": "ياهو (196 سهماً، 2018–2023 بناء / 2024–2026 اختبار)",
    "source": "Bulkowski — Triple Bottom على فريم أسبوعي",
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_double_top_1w": {
    "n": 1,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع -7.095٪، معامل ربح 0.0، رفع 1.98. قاعدة القياس أقل من ٢٠٠ صفقة: الرقم إشارة مش دليل.",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -3057,11 +3074,11 @@
     "source": "out/patterns/frame_measure_fix.json"
    },
    "expectancy_ideal_entry": -7.095,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_double_bottom_1w": {
    "n": 100,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع -1.972٪، معامل ربح 0.77، رفع 1.07. قاعدة القياس أقل من ٢٠٠ صفقة: الرقم إشارة مش دليل.",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -3087,7 +3104,7 @@
     "source": "out/patterns/frame_measure_fix.json"
    },
    "expectancy_ideal_entry": -1.972,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_triangle_1w": {
    "n": 58,
@@ -3097,7 +3114,7 @@
    "hit15_pct": 51.7,
    "base_pct": 50.4,
    "lift": 1.03,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "أقل من 150 صفقة: مفيش إحصاء يُقرأ، الرقم n=58 بس.",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -3109,7 +3126,7 @@
    "levels_ar": "دخول عند الكسر، وقف عند إبطال النموذج، هدف ٣×المخاطرة (وهدف النموذج المقاس منفصل).",
    "drift_flag_ar": "على الأسبوعي الاحتفاظ ١٠ أسابيع لوحده بيرفع احتمال +١٥٪ للأساس 50.4٪، والرفع هنا 1.03× بس — الحكم إحصائيًا صحيح لكن الميزة شبه كلها انجراف سوق مش النموذج.",
    "expectancy_ideal_entry": 0.629,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_rectangle_1w": {
    "n": 0,
@@ -3132,7 +3149,7 @@
     "source": "out/patterns/frame_measure_fix.json"
    },
    "expectancy_ideal_entry": null,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured"
   },
   "pattern_flag_1w": {
    "n": 582,
@@ -3174,7 +3191,7 @@
    "measured_at": "ياهو (196 سهماً، 2018–2023 بناء / 2024–2026 اختبار)",
    "source": "Bulkowski — High Tight Flag (فشل 15%، صعود 39%)",
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_wedge_1w": {
    "n": 173,
@@ -3208,7 +3225,7 @@
    "measured_at": "ياهو (196 سهماً، 2018–2023 بناء / 2024–2026 اختبار)",
    "source": "تعريفنا — مفيش مصدر بأرقام",
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_continuation_hs_1w": {
    "n": 423,
@@ -3218,7 +3235,7 @@
    "hit15_pct": 55.3,
    "base_pct": 50.4,
    "lift": 1.1,
-   "verdict": "غير قابلة للحكم",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع 8.363٪، معامل ربح 2.94، رفع 1.1.",
    "family": "نماذج على الفريمات",
    "book": "نماذج هندسية",
@@ -3230,13 +3247,14 @@
    "levels_ar": "دخول عند الكسر، وقف عند إبطال النموذج، هدف ٣×المخاطرة (وهدف النموذج المقاس منفصل).",
    "drift_flag_ar": "على الأسبوعي الاحتفاظ ١٠ أسابيع لوحده بيرفع احتمال +١٥٪ للأساس 50.4٪، والرفع هنا 1.10× بس — الحكم إحصائيًا صحيح لكن الميزة شبه كلها انجراف سوق مش النموذج.",
    "fix_status": "مش قابلة للقياس",
-   "verdict_prev": "شغالة",
+   "verdict_prev": "مش قابلة للقياس",
    "verdict_patch_ar": "غير قابلة للقياس",
    "unjudgeable": true,
    "unjudgeable_note_ar": "رأس وكتفين استمراري إشارة هبوطية، والمكتبة شراء فقط — مش قابلة للقياس كإشارة شراء.",
    "measured_at": null,
    "expectancy_ideal_entry": 8.363,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "breadth_thrust_up": {
    "n": 1547,
@@ -3265,7 +3283,7 @@
    "measured_at": "ياهو (196 سهماً، 2018–2023 بناء / 2024–2026 اختبار)",
    "source": "اتساع السوق — عتبة اختيارنا",
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "breadth_deep_rebound": {
    "n": 593,
@@ -3274,7 +3292,7 @@
    "pf": 0.44,
    "hit15_pct": 19.2,
    "lift": 1.1,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -2.940٪.",
    "family": "اتساع السوق",
    "book": "كلاسيكي",
@@ -3282,7 +3300,7 @@
    "rule_ar": "نسبة الأسهم فوق متوسط ٥٠ تحت ٢٠٪ وبدأت ترتفع، والدخول في الأسهم اللي إغلاقها فوق متوسط ٢٠.",
    "batch": "batch9",
    "expectancy_ideal_entry": -2.94,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "sector_leader_break": {
    "n": 640,
@@ -3291,7 +3309,7 @@
    "pf": 1.34,
    "hit15_pct": 34.7,
    "lift": 1.98,
-   "verdict": "غير قابلة للحكم",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع 1.284٪، معامل ربح 1.34، رفع 1.98.",
    "family": "قوة القطاع",
    "book": "كلاسيكي",
@@ -3299,13 +3317,14 @@
    "rule_ar": "القطاع من أقوى ٣ قطاعات بمتوسط عائد ٢٠ جلسة، والسهم أسبق من متوسط قطاعه، وإغلاق يكسر أعلى ٢٠ جلسة.",
    "batch": "batch9",
    "fix_status": "مش قابلة للقياس",
-   "verdict_prev": "شغالة",
+   "verdict_prev": "غير قابلة للحكم",
    "verdict_patch_ar": "غير قابلة للقياس",
    "unjudgeable": true,
    "unjudgeable_note_ar": "يحتاج تصنيف قطاعات، وبياناتنا مفيهاش قطاعات. مش هخمّن التصنيف.",
    "measured_at": null,
    "expectancy_ideal_entry": 1.284,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "sector_laggard_revert": {
    "n": 138,
@@ -3314,7 +3333,7 @@
    "pf": 1.37,
    "hit15_pct": 22.5,
    "lift": 1.28,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "أقل من 150 صفقة: مفيش إحصاء يُقرأ، الرقم n=138 بس.",
    "family": "قوة القطاع",
    "book": "كلاسيكي",
@@ -3322,7 +3341,8 @@
    "rule_ar": "القطاع صاعد، والسهم متأخر عن قطاعه بأكثر من ١٠ نقاط، وإغلاق يعبر متوسط ٢٠.",
    "batch": "batch9",
    "expectancy_ideal_entry": 1.106,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "rs_market_break": {
    "n": 3253,
@@ -3351,7 +3371,7 @@
    "measured_at": "ياهو (196 سهماً، 2018–2023 بناء / 2024–2026 اختبار)",
    "source": "قوة نسبية — تعريفنا",
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "ma5_20_cross": {
    "n": 2505,
@@ -3360,7 +3380,7 @@
    "pf": 1.11,
    "hit15_pct": 17.7,
    "lift": 1.01,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.365٪ لكن دون شرط الشغل (معامل ربح 1.11، رفع 1.01).",
    "family": "متوسطات متحركة",
    "book": "أنظمة تتبع اتجاه",
@@ -3368,7 +3388,7 @@
    "rule_ar": "متوسط ٥ جلسات يتقاطع فوق متوسط ٢٠ لأول مرة.",
    "batch": "batch10",
    "expectancy_ideal_entry": 0.365,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "ma20_100_cross": {
    "n": 235,
@@ -3377,7 +3397,7 @@
    "pf": 1.03,
    "hit15_pct": 22.0,
    "lift": 1.27,
-   "verdict": "ضعيفة",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع 0.094%، معامل ربح 1.03، رفع 1.27 — بإدخال واقعي (أسوأ سعر بين الافتتاح والإغلاق).",
    "family": "متوسطات متحركة",
    "book": "أنظمة تتبع اتجاه",
@@ -3402,7 +3422,7 @@
     "harness_ar": "كل إشارة صفقة مستقلة (نفس أداة المكتبة)، مش محفظة"
    },
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "ma100_200_cross": {
    "n": 116,
@@ -3411,7 +3431,7 @@
    "pf": 1.24,
    "hit15_pct": 19.8,
    "lift": 1.13,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "أقل من 150 صفقة: مفيش إحصاء يُقرأ، الرقم n=116 بس.",
    "family": "متوسطات متحركة",
    "book": "أنظمة تتبع اتجاه",
@@ -3419,7 +3439,7 @@
    "rule_ar": "متوسط ١٠٠ جلسة يتقاطع فوق متوسط ٢٠٠ لأول مرة.",
    "batch": "batch10",
    "expectancy_ideal_entry": 0.812,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "price_above_ma20_first": {
    "n": 4270,
@@ -3428,7 +3448,7 @@
    "pf": 1.06,
    "hit15_pct": 17.3,
    "lift": 0.98,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.205٪ لكن دون شرط الشغل (معامل ربح 1.06، رفع 0.98).",
    "family": "متوسطات متحركة",
    "book": "أنظمة تتبع اتجاه",
@@ -3436,7 +3456,7 @@
    "rule_ar": "إغلاق يعبر فوق متوسط ٢٠ جلسة لأول مرة.",
    "batch": "batch10",
    "expectancy_ideal_entry": 0.205,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "price_above_ma50_first": {
    "n": 2519,
@@ -3445,7 +3465,7 @@
    "pf": 1.08,
    "hit15_pct": 17.6,
    "lift": 1.0,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.267٪ لكن دون شرط الشغل (معامل ربح 1.08، رفع 1.0).",
    "family": "متوسطات متحركة",
    "book": "أنظمة تتبع اتجاه",
@@ -3453,7 +3473,7 @@
    "rule_ar": "إغلاق يعبر فوق متوسط ٥٠ جلسة لأول مرة.",
    "batch": "batch10",
    "expectancy_ideal_entry": 0.267,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "ma200_slope_up": {
    "n": 759,
@@ -3462,7 +3482,7 @@
    "pf": 0.82,
    "hit15_pct": 16.5,
    "lift": 0.94,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع سالب أو صفر: -0.669٪.",
    "family": "متوسطات متحركة",
    "book": "أنظمة تتبع اتجاه",
@@ -3470,7 +3490,7 @@
    "rule_ar": "متوسط ٢٠٠ أعلى من قيمته قبل ٢٠ جلسة والسعر فوقه لأول مرة.",
    "batch": "batch10",
    "expectancy_ideal_entry": -0.669,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "limit_up_close": {
    "n": 1233,
@@ -3505,14 +3525,14 @@
     "harness_ar": "كل إشارة صفقة مستقلة (نفس أداة المكتبة)، مش محفظة"
    },
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "limit_down_close": {
    "n": 337,
    "win_pct": 44.5,
-   "expectancy": -2.567,
+   "expectancy": 2.125,
    "pf": 1.35,
-   "verdict": "مش شغالة",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع 2.125%، معامل ربح 1.35، رفع 2.25 — بإدخال واقعي (أسوأ سعر بين الافتتاح والإغلاق).",
    "family": "حد سعري",
    "book": "كلاسيكي",
@@ -3546,16 +3566,17 @@
    "portfolio_test_pct": -24.1,
    "reference_build_pct": 202.0,
    "reference_test_pct": 198.8,
-   "entry_basis": "realistic",
+   "entry_basis": "stress_worst_fill",
    "verdict_prev_realistic": "شغالة",
-   "verdict_basis_ar": "إدخال واقعي (أسوأ سعر بين الافتتاح والإغلاق). محفظتها -64.7٪ بناء و-24.1٪ اختبار مقابل مرجع +202.0٪ و+198.8٪ — توقعها موجب هامشيًا لكن محفظتها متخلفة عن المرجع بفارق كبير، فمش «شغالة»."
+   "verdict_basis_ar": "إدخال واقعي (أسوأ سعر بين الافتتاح والإغلاق). محفظتها -64.7٪ بناء و-24.1٪ اختبار مقابل مرجع +202.0٪ و+198.8٪ — توقعها موجب هامشيًا لكن محفظتها متخلفة عن المرجع بفارق كبير، فمش «شغالة».",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "limit_up_3d": {
    "n": 1275,
    "win_pct": 41.8,
    "expectancy": 0.739,
    "pf": 1.26,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.739٪ لكن معامل الربح 1.26 أقل من 1.3.",
    "family": "حد سعري",
    "book": "كلاسيكي",
@@ -3564,7 +3585,7 @@
    "batch": "batch11",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "expectancy_ideal_entry": 0.739,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "limit_down_3d": {
    "n": 534,
@@ -3594,7 +3615,7 @@
    "measured_at": "ياهو (196 سهماً، 2018–2023 بناء / 2024–2026 اختبار)",
    "source": "الحد السعري — تعريفنا",
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "limit_up_repeat": {
    "n": 1274,
@@ -3604,12 +3625,13 @@
    "batch": "batch11",
    "name_ar": "تكرار الحد الأعلى في الجلسة التالية",
    "rule_ar": "نسبة إغلاقات الحد الأعلى اللي بعدها إغلاق حد أعلى تاني.",
-   "verdict": "معلوماتي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "نسبة تكرار مقاسة، مش صفقة.",
    "metric_kind": "hit_rate",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "expectancy_ideal_entry": null,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "limit_up_next_open_gap": {
    "n": 1274,
@@ -3620,7 +3642,7 @@
    "batch": "batch11",
    "name_ar": "فجوة افتتاح الغد بعد إغلاق الحد الأعلى",
    "rule_ar": "نسبة الحالات اللي الافتتاح فيها يفتح أعلى من ٢٪ فوق إغلاق الحد.",
-   "verdict": "غير قابلة للقياس",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "وصف قابلية التنفيذ، مش صفقة.",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "not_measurable_reason_ar": "القاعدة بتشترط دخولًا عند فتح أعلى بـ٢٪ من إغلاق النسبة، وده بالظبط اللي حاجز المطاردة (٢٪) بيرفضه ⇒ n=0 بالبناء مش بالسوق. قرار المستخدم: الحاجز يفضل زي ما هو، ومش هيوسّع عشان قاعدة تبقى قابلة للقياس — حماية من المطاردة أهم من قياس قاعدة.",
@@ -3631,14 +3653,15 @@
    },
    "measured_at": "2026-12-15T13:55:10+02:00",
    "expectancy_ideal_entry": null,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "vp_break_above_vah": {
    "n": 2741,
    "win_pct": 42.1,
    "expectancy": 0.713,
    "pf": 1.21,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع موجب 0.713٪ لكن معامل الربح 1.21 أقل من 1.3.",
    "family": "البروفايل الحجمي",
    "book": "حجم وتدفق",
@@ -3647,14 +3670,15 @@
    "batch": "batch12",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "expectancy_ideal_entry": 0.713,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "vp_bounce_at_poc": {
    "n": 3765,
    "win_pct": 42.2,
    "expectancy": 0.369,
    "pf": 1.13,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع موجب 0.369٪ لكن معامل الربح 1.13 أقل من 1.3.",
    "family": "البروفايل الحجمي",
    "book": "حجم وتدفق",
@@ -3663,14 +3687,15 @@
    "batch": "batch12",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "expectancy_ideal_entry": 0.369,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "vp_accept_above_vah": {
    "n": 15003,
    "win_pct": 30.7,
    "expectancy": -1.718,
    "pf": 0.62,
-   "verdict": "مش شغالة",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع 1.050٪، معامل ربح 1.33 (الرفع مش محسوب في الدفعة دي).",
    "family": "البروفايل الحجمي",
    "book": "حجم وتدفق",
@@ -3693,14 +3718,15 @@
    "measured_at": "ياهو (196 سهماً، 2018–2023 بناء / 2024–2026 اختبار)",
    "source": "Volume Profile — تعريفنا",
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "pairs_spread_revert_long_leg": {
    "n": 2515,
    "win_pct": 44.2,
    "expectancy": 0.636,
    "pf": 1.21,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع موجب 0.636٪ لكن معامل الربح 1.21 أقل من 1.3.",
    "family": "الأزواج",
    "book": "إحصائي",
@@ -3709,7 +3735,8 @@
    "rule_ar": "داخل نفس القطاع: لو انحراف لوغاريتم نسبة السعرين عن متوسط ٦٠ جلسة ≥٢ انحراف، وارتباط العائدين ≥٠.٥، ندخل شراء في الفرع الرخيص ونقيس عائده بالخروج المرجعي.",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "expectancy_ideal_entry": 0.636,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "ichimoku_tk_cross": {
    "n": 2010,
@@ -3718,7 +3745,7 @@
    "pf": 1.16,
    "hit15_pct": 18.2,
    "lift": 1.03,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.512٪ لكن دون شرط الشغل (معامل ربح 1.16، رفع 1.03×).",
    "family": "إيشيموكو",
    "book": "إيشيموكو",
@@ -3726,7 +3753,7 @@
    "rule_ar": "تينكان (٩) يتقاطع فوق كيجون (٢٦) لأول مرة.",
    "batch": "batch14",
    "expectancy_ideal_entry": 0.512,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "ichimoku_above_cloud": {
    "n": 2681,
@@ -3735,7 +3762,7 @@
    "pf": 1.19,
    "hit15_pct": 22.7,
    "lift": 1.29,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.621٪ لكن دون شرط الشغل (معامل ربح 1.19، رفع 1.29×).",
    "family": "إيشيموكو",
    "book": "إيشيموكو",
@@ -3743,7 +3770,7 @@
    "rule_ar": "إغلاق يعبر فوق أعلى السحابة (كومو) لأول مرة.",
    "batch": "batch14",
    "expectancy_ideal_entry": 0.621,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "ichimoku_cloud_thick_break": {
    "n": 413,
@@ -3752,7 +3779,7 @@
    "pf": 1.04,
    "hit15_pct": 26.4,
    "lift": 1.5,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.151٪ لكن دون شرط الشغل (معامل ربح 1.04، رفع 1.50×).",
    "family": "إيشيموكو",
    "book": "إيشيموكو",
@@ -3760,7 +3787,7 @@
    "rule_ar": "إغلاق فوق السحابة وسُمكها ≥ ٣٪ من السعر (سحابة قوية).",
    "batch": "batch14",
    "expectancy_ideal_entry": 0.151,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "ichimoku_chikou_confirm": {
    "n": 3158,
@@ -3769,7 +3796,7 @@
    "pf": 1.18,
    "hit15_pct": 17.4,
    "lift": 0.99,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.561٪ لكن دون شرط الشغل (معامل ربح 1.18، رفع 0.99×).",
    "family": "إيشيموكو",
    "book": "إيشيموكو",
@@ -3777,7 +3804,7 @@
    "rule_ar": "إغلاق اليوم أعلى من إغلاق قبل ٢٦ جلسة (تشيكو فوق السعر).",
    "batch": "batch14",
    "expectancy_ideal_entry": 0.561,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "ichimoku_kumo_twist": {
    "n": 1307,
@@ -3786,7 +3813,7 @@
    "pf": 1.29,
    "hit15_pct": 18.7,
    "lift": 1.06,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع موجب 0.847٪ لكن دون شرط الشغل (معامل ربح 1.29، رفع 1.06×).",
    "family": "إيشيموكو",
    "book": "إيشيموكو",
@@ -3794,7 +3821,8 @@
    "rule_ar": "سينكو B يعبر فوق سينكو A (كومو توِست) والإغلاق فوق السحابة.",
    "batch": "batch14",
    "expectancy_ideal_entry": 0.847,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "williams_r_reversal": {
    "n": 4362,
@@ -3803,7 +3831,7 @@
    "pf": 1.03,
    "hit15_pct": 15.8,
    "lift": 0.9,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.089٪ لكن دون شرط الشغل (معامل ربح 1.03، رفع 0.90×).",
    "family": "مؤشرات إضافية",
    "book": "كلاسيكي",
@@ -3811,7 +3839,7 @@
    "rule_ar": "مؤشر ويليامز (١٤) يعبر فوق −٨٠ من تحت.",
    "batch": "batch14",
    "expectancy_ideal_entry": 0.089,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "aroon_up_cross": {
    "n": 2253,
@@ -3820,7 +3848,7 @@
    "pf": 1.17,
    "hit15_pct": 21.3,
    "lift": 1.21,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.572٪ لكن دون شرط الشغل (معامل ربح 1.17، رفع 1.21×).",
    "family": "مؤشرات إضافية",
    "book": "كلاسيكي",
@@ -3828,7 +3856,7 @@
    "rule_ar": "أرون أب (٢٥) يعبر ٧٠ لفوق.",
    "batch": "batch14",
    "expectancy_ideal_entry": 0.572,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "vortex_bull_cross": {
    "n": 4137,
@@ -3837,7 +3865,7 @@
    "pf": 1.09,
    "hit15_pct": 16.6,
    "lift": 0.95,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.293٪ لكن دون شرط الشغل (معامل ربح 1.09، رفع 0.95×).",
    "family": "مؤشرات إضافية",
    "book": "كلاسيكي",
@@ -3845,7 +3873,7 @@
    "rule_ar": "فورتكس الإيجابي يتقاطع فوق السلبي.",
    "batch": "batch14",
    "expectancy_ideal_entry": 0.293,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "trix_cross": {
    "n": 1203,
@@ -3874,7 +3902,7 @@
    "measured_at": "ياهو (196 سهماً، 2018–2023 بناء / 2024–2026 اختبار)",
    "source": "TRIX(15) — تعريف شائع",
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "hull_ma_cross": {
    "n": 6954,
@@ -3883,7 +3911,7 @@
    "pf": 1.2,
    "hit15_pct": 18.7,
    "lift": 1.06,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.624٪ لكن دون شرط الشغل (معامل ربح 1.20، رفع 1.06×).",
    "family": "مؤشرات إضافية",
    "book": "كلاسيكي",
@@ -3891,7 +3919,7 @@
    "rule_ar": "إغلاق يعبر فوق متوسط هال (٢٠) لأول مرة.",
    "batch": "batch14",
    "expectancy_ideal_entry": 0.624,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "kama_cross": {
    "n": 5026,
@@ -3900,7 +3928,7 @@
    "pf": 1.07,
    "hit15_pct": 17.1,
    "lift": 0.97,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.242٪ لكن دون شرط الشغل (معامل ربح 1.07، رفع 0.97×).",
    "family": "مؤشرات إضافية",
    "book": "كلاسيكي",
@@ -3908,7 +3936,7 @@
    "rule_ar": "إغلاق يعبر فوق المتوسط التكيفي (١٠) لأول مرة.",
    "batch": "batch14",
    "expectancy_ideal_entry": 0.242,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "dema_cross": {
    "n": 6118,
@@ -3917,7 +3945,7 @@
    "pf": 1.2,
    "hit15_pct": 18.2,
    "lift": 1.04,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.625٪ لكن دون شرط الشغل (معامل ربح 1.20، رفع 1.04×).",
    "family": "مؤشرات إضافية",
    "book": "كلاسيكي",
@@ -3925,7 +3953,7 @@
    "rule_ar": "إغلاق يعبر فوق المتوسط الأسي المزدوج (٢٠).",
    "batch": "batch14",
    "expectancy_ideal_entry": 0.625,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "tema_cross": {
    "n": 7174,
@@ -3934,7 +3962,7 @@
    "pf": 1.15,
    "hit15_pct": 18.4,
    "lift": 1.05,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.483٪ لكن دون شرط الشغل (معامل ربح 1.15، رفع 1.05×).",
    "family": "مؤشرات إضافية",
    "book": "كلاسيكي",
@@ -3942,7 +3970,7 @@
    "rule_ar": "إغلاق يعبر فوق المتوسط الأسي الثلاثي (٢٠).",
    "batch": "batch14",
    "expectancy_ideal_entry": 0.483,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "im_usdegp_down_break": {
    "n": 2639,
@@ -3951,7 +3979,7 @@
    "pf": 1.39,
    "hit15_pct": 28.6,
    "lift": 1.63,
-   "verdict": "غير قابلة للحكم",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع 1.336٪، معامل ربح 1.39، رفع 1.63×.",
    "family": "إنترماركت",
    "book": "كلاسيكي",
@@ -3959,13 +3987,14 @@
    "rule_ar": "إغلاق يكسر أعلى ٢٠ جلسة وتغير الدولار/جنيه في ٢٠ جلسة سالب (الجنيه بيتقوى).",
    "batch": "batch15",
    "fix_status": "مش قابلة للقياس",
-   "verdict_prev": "شغالة",
+   "verdict_prev": "غير قابلة للحكم",
    "verdict_patch_ar": "غير قابلة للقياس",
    "unjudgeable": true,
    "unjudgeable_note_ar": "يحتاج سلسلة USD/EGP مش موجودة في مجموعة القياس (مصدر واحد = ياهو أسهم).",
    "measured_at": null,
    "expectancy_ideal_entry": 1.336,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "im_usdegp_up_break": {
    "n": 1614,
@@ -3974,7 +4003,7 @@
    "pf": 1.23,
    "hit15_pct": 28.1,
    "lift": 1.6,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.819٪ لكن دون شرط الشغل (معامل ربح 1.23، رفع 1.60×).",
    "family": "إنترماركت",
    "book": "كلاسيكي",
@@ -3982,7 +4011,7 @@
    "rule_ar": "نفس الكسر والدولار/جنيه صاعد (ريح عكسية) — للمقارنة.",
    "batch": "batch15",
    "expectancy_ideal_entry": 0.819,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "im_gold_up_break": {
    "n": 2517,
@@ -3991,7 +4020,7 @@
    "pf": 1.33,
    "hit15_pct": 28.4,
    "lift": 1.62,
-   "verdict": "غير قابلة للحكم",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع 1.143٪، معامل ربح 1.33، رفع 1.62×.",
    "family": "إنترماركت",
    "book": "كلاسيكي",
@@ -3999,13 +4028,14 @@
    "rule_ar": "كسر أعلى ٢٠ جلسة وتغير الذهب ٢٠ جلسة موجب.",
    "batch": "batch15",
    "fix_status": "مش قابلة للقياس",
-   "verdict_prev": "شغالة",
+   "verdict_prev": "غير قابلة للحكم",
    "verdict_patch_ar": "غير قابلة للقياس",
    "unjudgeable": true,
    "unjudgeable_note_ar": "يحتاج سلسلة ذهب مش موجودة في مجموعة القياس.",
    "measured_at": null,
    "expectancy_ideal_entry": 1.143,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "im_brent_up_break": {
    "n": 1885,
@@ -4014,7 +4044,7 @@
    "pf": 1.18,
    "hit15_pct": 28.2,
    "lift": 1.61,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.657٪ لكن دون شرط الشغل (معامل ربح 1.18، رفع 1.61×).",
    "family": "إنترماركت",
    "book": "كلاسيكي",
@@ -4022,7 +4052,7 @@
    "rule_ar": "كسر أعلى ٢٠ جلسة وتغير برنت ٢٠ جلسة موجب.",
    "batch": "batch15",
    "expectancy_ideal_entry": 0.657,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "im_us10y_down_break": {
    "n": 1702,
@@ -4031,7 +4061,7 @@
    "pf": 1.28,
    "hit15_pct": 27.7,
    "lift": 1.58,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع موجب 0.990٪ لكن دون شرط الشغل (معامل ربح 1.28، رفع 1.58×).",
    "family": "إنترماركت",
    "book": "كلاسيكي",
@@ -4039,7 +4069,8 @@
    "rule_ar": "كسر أعلى ٢٠ جلسة وتغير عائد ١٠ سنوات أمريكي ٢٠ جلسة سالب.",
    "batch": "batch15",
    "expectancy_ideal_entry": 0.99,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "dow_phase2_participation": {
    "n": 199,
@@ -4048,7 +4079,7 @@
    "pf": 1.12,
    "hit15_pct": 26.6,
    "lift": 1.52,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.402٪ لكن دون شرط الشغل (معامل ربح 1.12، رفع 1.52×).",
    "family": "نظرية داو",
    "book": "داو",
@@ -4056,7 +4087,7 @@
    "rule_ar": "السعر فوق متوسط ٢٠٠ بعد ما كان تحته ٢٠ جلسة، ويكسر أعلى ٢٠ جلسة.",
    "batch": "batch16",
    "expectancy_ideal_entry": 0.402,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "dow_market_confirm": {
    "n": 2987,
@@ -4085,7 +4116,7 @@
    "measured_at": "ياهو (196 سهماً، 2018–2023 بناء / 2024–2026 اختبار)",
    "source": "نظرية داو + اتساع — اختيارنا",
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "dow_non_confirm": {
    "n": 494,
@@ -4094,7 +4125,7 @@
    "pf": 1.24,
    "hit15_pct": 27.9,
    "lift": 1.59,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع موجب 0.897٪ لكن دون شرط الشغل (معامل ربح 1.24، رفع 1.59×).",
    "family": "نظرية داو",
    "book": "داو",
@@ -4102,7 +4133,8 @@
    "rule_ar": "كسر أعلى ٢٠ جلسة ونسبة الأسهم فوق متوسط ٢٠ أقل من ٤٠٪ (تباعد) — للمقارنة.",
    "batch": "batch16",
    "expectancy_ideal_entry": 0.897,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "pnf_double_top_break": {
    "n": 1780,
@@ -4111,7 +4143,7 @@
    "pf": 1.24,
    "hit15_pct": 28.1,
    "lift": 1.6,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع موجب 0.862٪ لكن دون شرط الشغل (معامل ربح 1.24، رفع 1.60×).",
    "family": "نقطة وشكل",
    "book": "كلاسيكي",
@@ -4119,7 +4151,8 @@
    "rule_ar": "إغلاق يتجاوز أعلى قمة عمود X سابق بمقدار صندوق واحد.",
    "batch": "batch16",
    "expectancy_ideal_entry": 0.862,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "pnf_reversal_column": {
    "n": 2525,
@@ -4128,7 +4161,7 @@
    "pf": 1.02,
    "hit15_pct": 16.1,
    "lift": 0.92,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.062٪ لكن دون شرط الشغل (معامل ربح 1.02، رفع 0.92×).",
    "family": "نقطة وشكل",
    "book": "كلاسيكي",
@@ -4136,7 +4169,7 @@
    "rule_ar": "بعد عمود هابط، صعود ٣ صناديق (الصندوق = ٠.٥×ATR٪).",
    "batch": "batch16",
    "expectancy_ideal_entry": 0.062,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "demark_setup_buy": {
    "n": 3689,
@@ -4170,7 +4203,7 @@
     "harness_ar": "كل إشارة صفقة مستقلة (نفس أداة المكتبة)، مش محفظة"
    },
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "demark_countdown_buy": {
    "n": 5855,
@@ -4179,7 +4212,7 @@
    "pf": 1.3,
    "hit15_pct": 16.2,
    "lift": 0.92,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.820٪ لكن دون شرط الشغل (معامل ربح 1.30، رفع 0.92×).",
    "family": "ديمارك",
    "book": "ديمارك",
@@ -4187,7 +4220,7 @@
    "rule_ar": "١٣ إغلاقًا أقل من أعلى سعر قبلها بجلستين (عد تنازلي مكتمل).",
    "batch": "batch16",
    "expectancy_ideal_entry": 0.82,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "heikin_reversal_up": {
    "n": 6295,
@@ -4196,7 +4229,7 @@
    "pf": 1.12,
    "hit15_pct": 16.9,
    "lift": 0.96,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.393٪ لكن دون شرط الشغل (معامل ربح 1.12، رفع 0.96×).",
    "family": "هيكن آشي",
    "book": "كلاسيكي",
@@ -4204,7 +4237,7 @@
    "rule_ar": "شمعة هيكن آشي تتحول من أحمر لأخضر بعد ٣ حمراء على الأقل.",
    "batch": "batch16",
    "expectancy_ideal_entry": 0.393,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "renko_reversal_up": {
    "n": 3688,
@@ -4213,7 +4246,7 @@
    "pf": 1.06,
    "hit15_pct": 15.9,
    "lift": 0.9,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.199٪ لكن دون شرط الشغل (معامل ربح 1.06، رفع 0.90×).",
    "family": "رينكو",
    "book": "كلاسيكي",
@@ -4221,7 +4254,7 @@
    "rule_ar": "طوب رينكو يتحول من هابط لصاعد (الطوب = ٠.٥×ATR٪).",
    "batch": "batch16",
    "expectancy_ideal_entry": 0.199,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "breadth_nh_nl": {
    "n": 513,
@@ -4250,7 +4283,7 @@
    "measured_at": "ياهو (196 سهماً، 2018–2023 بناء / 2024–2026 اختبار)",
    "source": "اتساع السوق — نسبة اختيارنا",
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "breadth_mcclellan": {
    "n": 34657,
@@ -4279,7 +4312,7 @@
    "measured_at": "ياهو (196 سهماً، 2018–2023 بناء / 2024–2026 اختبار)",
    "source": "McClellan Oscillator (19/39)",
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "breadth_updown_volume": {
    "n": 24181,
@@ -4308,7 +4341,7 @@
    "measured_at": "ياهو (196 سهماً، 2018–2023 بناء / 2024–2026 اختبار)",
    "source": "حجم صاعد — عتبة اختيارنا",
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "mansfield_rs_break": {
    "n": 3004,
@@ -4317,7 +4350,7 @@
    "pf": 1.28,
    "hit15_pct": 29.7,
    "lift": 1.69,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع موجب 1.019٪ لكن دون شرط الشغل (معامل ربح 1.28، رفع 1.69×).",
    "family": "قوة نسبية",
    "book": "كلاسيكي",
@@ -4325,7 +4358,8 @@
    "rule_ar": "قوة نسبية مقابل السوق (عائد ٢٦ أسبوع ÷ انحرافه) موجبة، وكسر أعلى ٢٠ جلسة.",
    "batch": "batch17",
    "expectancy_ideal_entry": 1.019,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "atr_calm_break": {
    "n": 490,
@@ -4359,7 +4393,7 @@
     "harness_ar": "كل إشارة صفقة مستقلة (نفس أداة المكتبة)، مش محفظة"
    },
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "atr_volatile_break": {
    "n": 1131,
@@ -4368,7 +4402,7 @@
    "pf": 1.23,
    "hit15_pct": 31.9,
    "lift": 1.82,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع موجب 0.950٪ لكن دون شرط الشغل (معامل ربح 1.23، رفع 1.82×).",
    "family": "أنظمة التقلب",
    "book": "كلاسيكي",
@@ -4376,7 +4410,8 @@
    "rule_ar": "ATR٪ في أعلى ٣٠٪ من آخر ١٠٠ جلسة، وكسر أعلى ٢٠ جلسة.",
    "batch": "batch17",
    "expectancy_ideal_entry": 0.95,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "camarilla_h3_break": {
    "n": 21062,
@@ -4385,7 +4420,7 @@
    "pf": 1.15,
    "hit15_pct": 19.5,
    "lift": 1.11,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.501٪ لكن دون شرط الشغل (معامل ربح 1.15، رفع 1.11×).",
    "family": "دعوم ومقاومات",
    "book": "كلاسيكي",
@@ -4394,7 +4429,7 @@
    "batch": "batch18",
    "kelly_fraction": 0.0562,
    "expectancy_ideal_entry": 0.501,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "fib_pivot_r1_break": {
    "n": 16968,
@@ -4403,7 +4438,7 @@
    "pf": 1.15,
    "hit15_pct": 20.1,
    "lift": 1.15,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.500٪ لكن دون شرط الشغل (معامل ربح 1.15، رفع 1.15×).",
    "family": "دعوم ومقاومات",
    "book": "كلاسيكي",
@@ -4412,7 +4447,7 @@
    "batch": "batch18",
    "kelly_fraction": 0.0549,
    "expectancy_ideal_entry": 0.5,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "fib_time_zone_break": {
    "n": 1633,
@@ -4421,7 +4456,7 @@
    "pf": 1.28,
    "hit15_pct": 28.5,
    "lift": 1.62,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع موجب 1.010٪ لكن دون شرط الشغل (معامل ربح 1.28، رفع 1.62×).",
    "family": "الدورات الزمنية",
    "book": "كلاسيكي",
@@ -4430,7 +4465,8 @@
    "batch": "batch18",
    "kelly_fraction": 0.0896,
    "expectancy_ideal_entry": 1.01,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "anchored_vwap_break": {
    "n": 3419,
@@ -4439,7 +4475,7 @@
    "pf": 1.23,
    "hit15_pct": 19.0,
    "lift": 1.08,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.738٪ لكن دون شرط الشغل (معامل ربح 1.23، رفع 1.08×).",
    "family": "حجم وتدفق",
    "book": "كلاسيكي",
@@ -4448,7 +4484,7 @@
    "batch": "batch18",
    "kelly_fraction": 0.0832,
    "expectancy_ideal_entry": 0.738,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "elliott_1618_ext": {
    "n": 1369,
@@ -4457,7 +4493,7 @@
    "pf": 1.23,
    "hit15_pct": 25.4,
    "lift": 1.45,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "توقع موجب 0.798٪ لكن دون شرط الشغل (معامل ربح 1.23، رفع 1.45×).",
    "family": "إليوت (وكيل مقاس)",
    "book": "إليوت",
@@ -4466,7 +4502,7 @@
    "batch": "batch18",
    "kelly_fraction": 0.0773,
    "expectancy_ideal_entry": 0.798,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "exit_upthrust": {
    "n": 3609,
@@ -4483,11 +4519,12 @@
    "neg_pct_5d": 51.7,
    "fwd_10d_pct": 2.149,
    "neg_pct_10d": 49.6,
-   "verdict": "مش شغالة",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "مش تحذير نافع: متوسط العائد بعد ١٠ جلسات 2.149.",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "expectancy_ideal_entry": null,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "exit_shooting_star": {
    "n": 3948,
@@ -4504,11 +4541,12 @@
    "neg_pct_5d": 49.9,
    "fwd_10d_pct": 1.295,
    "neg_pct_10d": 49.7,
-   "verdict": "مش شغالة",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "مش تحذير نافع: متوسط العائد بعد ١٠ جلسات 1.295.",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "expectancy_ideal_entry": null,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "exit_bearish_engulf": {
    "n": 5964,
@@ -4525,11 +4563,12 @@
    "neg_pct_5d": 51.8,
    "fwd_10d_pct": 1.165,
    "neg_pct_10d": 49.3,
-   "verdict": "مش شغالة",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "مش تحذير نافع: متوسط العائد بعد ١٠ جلسات 1.165.",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "expectancy_ideal_entry": null,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "exit_dark_cloud": {
    "n": 1587,
@@ -4546,11 +4585,12 @@
    "neg_pct_5d": 49.6,
    "fwd_10d_pct": 1.997,
    "neg_pct_10d": 46.4,
-   "verdict": "مش شغالة",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "مش تحذير نافع: متوسط العائد بعد ١٠ جلسات 1.997.",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "expectancy_ideal_entry": null,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "exit_three_black_crows": {
    "n": 4123,
@@ -4567,11 +4607,12 @@
    "neg_pct_5d": 42.7,
    "fwd_10d_pct": 1.119,
    "neg_pct_10d": 46.6,
-   "verdict": "مش شغالة",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "مش تحذير نافع: متوسط العائد بعد ١٠ جلسات 1.119.",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "expectancy_ideal_entry": null,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "exit_triple_top": {
    "n": 2234,
@@ -4588,11 +4629,12 @@
    "neg_pct_5d": 45.2,
    "fwd_10d_pct": 0.639,
    "neg_pct_10d": 45.4,
-   "verdict": "مش شغالة",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "مش تحذير نافع: متوسط العائد بعد ١٠ جلسات 0.639.",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "expectancy_ideal_entry": null,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "exit_hs_top": {
    "n": 1708,
@@ -4609,11 +4651,12 @@
    "neg_pct_5d": 45.3,
    "fwd_10d_pct": 1.621,
    "neg_pct_10d": 43.4,
-   "verdict": "مش شغالة",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "مش تحذير نافع: متوسط العائد بعد ١٠ جلسات 1.621.",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "expectancy_ideal_entry": null,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "ex_date_gap": {
    "n": 69,
@@ -4625,11 +4668,12 @@
    "name_ar": "فجوة الاستحقاق",
    "rule_ar": "متوسط تغير السعر يوم الاستحقاق (تاريخ الحق).",
    "metric_kind": "event_gap",
-   "verdict": "معلوماتي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "وصف سلوك السعر عند الاستحقاق، مش صفقة.",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "expectancy_ideal_entry": null,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "dividend_drift_5d": {
    "n": 69,
@@ -4640,12 +4684,13 @@
    "batch": "batch20",
    "name_ar": "انحراف بعد الاستحقاق (٥ جلسات)",
    "rule_ar": "شراء بإغلاق يوم الاستحقاق والخروج بعد ٥ جلسات.",
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "العينة 69 حدث فقط (أقل من عتبة 150) ومفيش معامل ربح محسوب — الانحراف الموجب مش صافي من أساس السوق فمش إثبات.",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "under_200": true,
    "expectancy_ideal_entry": 1.529,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "dividend_drift_10d": {
    "n": 69,
@@ -4656,12 +4701,13 @@
    "batch": "batch20",
    "name_ar": "انحراف بعد الاستحقاق (١٠ جلسات)",
    "rule_ar": "شراء بإغلاق يوم الاستحقاق والخروج بعد ١٠ جلسات.",
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "العينة 69 حدث فقط (أقل من عتبة 150) ومفيش معامل ربح محسوب — الانحراف الموجب مش صافي من أساس السوق فمش إثبات.",
    "lift_note_ar": "مفيش رفع: القاعدة مقاسة بخروجها الخاص (خط العنق/الإبطال) مش باحتمال +١٥٪ في ١٠ جلسات، فالمقام مش موجود.",
    "under_200": true,
    "expectancy_ideal_entry": 2.327,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "exit_3r_10s": {
    "n": 306,
@@ -4670,7 +4716,7 @@
    "pf": 1.32,
    "hit15_pct": null,
    "lift": null,
-   "verdict": "غير قابلة للحكم",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "المخروج المعتمد: 306 صفقة، تراجع 659 نقطة مئوية تراكمية.",
    "family": "أساسيات المحرك",
    "batch": "strategies-core",
@@ -4681,12 +4727,13 @@
    "measured_at": "2026-12-14T19:14:33+02:00",
    "source": "out/sweep/signals.json + tools_strategies.py",
    "fix_status": "مش قابلة للقياس",
-   "verdict_prev": "شغالة",
+   "verdict_prev": "مش قابلة للقياس",
    "verdict_patch_ar": "غير قابلة للقياس",
    "unjudgeable": true,
    "unjudgeable_note_ar": "بند خروج مش قاعدة دخول — مطبّق على كل القواعد (هدف 3×المخاطرة، 10 جلسات).",
    "expectancy_ideal_entry": 1.551,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "exit_3r_20s": {
    "n": 306,
@@ -4695,7 +4742,7 @@
    "pf": 1.35,
    "hit15_pct": null,
    "lift": null,
-   "verdict": "غير قابلة للحكم",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "توقع أعلى (+2.30 مقابل +1.55) لكن التراجع يقفز من 659 إلى 1121 — مقايضة واضحة لا تحسين.",
    "family": "أساسيات المحرك",
    "batch": "strategies-core",
@@ -4706,12 +4753,13 @@
    "measured_at": "2026-12-14T19:14:33+02:00",
    "source": "out/sweep/signals.json + tools_strategies.py",
    "fix_status": "مش قابلة للقياس",
-   "verdict_prev": "شغالة",
+   "verdict_prev": "مش قابلة للقياس",
    "verdict_patch_ar": "غير قابلة للقياس",
    "unjudgeable": true,
    "unjudgeable_note_ar": "بند خروج مش قاعدة دخول — نسخة 20 جلسة.",
    "expectancy_ideal_entry": 2.303,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "entry_3pct": {
    "n": 222,
@@ -4720,7 +4768,7 @@
    "pf": 0.73,
    "hit15_pct": null,
    "lift": null,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "الانتظار خسّر أكثر مما حمى: الدخول بالافتتاح أعطى +1.55٪ على 306 صفقة، والدخول بطلب محدود -1.72٪ على 222 صفقة.",
    "family": "أساسيات المحرك",
    "batch": "strategies-core",
@@ -4731,7 +4779,8 @@
    "measured_at": "2026-12-14T19:14:33+02:00",
    "source": "out/sweep/signals.json + tools_strategies.py",
    "expectancy_ideal_entry": -1.722,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "rule_52w_high": {
    "n": 564,
@@ -4740,7 +4789,7 @@
    "pf": null,
    "hit15_pct": 36.88,
    "lift": 2.1,
-   "verdict": "غير قابلة للحكم",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "احتمال +١٥٪ في ١٠ جلسات: 36.88٪ مقابل أساس 17.55٪، أي رفع 2.10×، بمعدل 2.6 إشارة يوميًا.",
    "family": "أساسيات المحرك",
    "batch": "strategies-core",
@@ -4756,7 +4805,8 @@
    "verdict_prev": "غير قابلة للحكم",
    "verdict_patch_ar": "غير قابلة للقياس",
    "expectancy_ideal_entry": null,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "explosive_breakout": {
    "n": 297,
@@ -4765,7 +4815,7 @@
    "pf": null,
    "hit15_pct": 40.4,
    "lift": 2.3,
-   "verdict": "غير قابلة للحكم",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "40.40٪ مقابل أساس 17.55٪، رفع 2.30×، بمعدل 1.4 إشارة يوميًا.",
    "family": "أساسيات المحرك",
    "batch": "strategies-core",
@@ -4781,7 +4831,8 @@
    "verdict_prev": "غير قابلة للحكم",
    "verdict_patch_ar": "غير قابلة للقياس",
    "expectancy_ideal_entry": null,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "explosive_compression": {
    "n": 451,
@@ -4790,7 +4841,7 @@
    "pf": null,
    "hit15_pct": 12.42,
    "lift": 0.71,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "الشرط يصيب 12.42٪ مقابل أساس 17.55٪، رفع 0.71× — أضعف من العشوائية، والانضغاط في مصر يسبق نطاقًا أضيق لا أوسع.",
    "family": "أساسيات المحرك",
    "batch": "strategies-core",
@@ -4801,7 +4852,8 @@
    "measured_at": "2026-12-14T19:14:33+02:00",
    "source": "tools_strategies.py",
    "expectancy_ideal_entry": null,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "patterns_240": {
    "n": 525,
@@ -4810,7 +4862,7 @@
    "pf": 1.0,
    "hit15_pct": null,
    "lift": null,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "525 صفقة، نجاح 38.9٪، متوسط -0.009٪، معامل ربح 1.0 — سالب على هذا الفريم، فلا يُنشئ صفوفًا.",
    "family": "أساسيات المحرك",
    "batch": "strategies-core",
@@ -4821,7 +4873,8 @@
    "measured_at": "2026-12-14T19:14:33+02:00",
    "source": "out/patterns/frames.json",
    "expectancy_ideal_entry": -0.009,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "fib_levels": {
    "n": 2625,
@@ -4830,7 +4883,7 @@
    "pf": 0.4,
    "hit15_pct": null,
    "lift": null,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "كل المستويات خرجت سالبة؛ أفضل مستوى 0.786 توقع -2.07٪ وصمود 5.9٪ فقط.",
    "family": "أساسيات المحرك",
    "batch": "strategies-core",
@@ -4841,7 +4894,8 @@
    "measured_at": "2026-12-14T19:14:33+02:00",
    "source": "tools_strategies.py (fib_test)",
    "expectancy_ideal_entry": -2.071,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "bollinger_squeeze": {
    "n": 17792,
@@ -4850,7 +4904,7 @@
    "pf": null,
    "hit15_pct": null,
    "lift": null,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "الانضغاط يسبق نطاقًا أضيق لا أوسع: 11.51٪ في ١٠ جلسات مقابل 15.65٪ للحالة العادية — الفكرة مقلوبة.",
    "family": "أساسيات المحرك",
    "batch": "strategies-core",
@@ -4861,7 +4915,8 @@
    "measured_at": "2026-12-14T19:14:33+02:00",
    "source": "tools_strategies.py (bollinger_test)",
    "expectancy_ideal_entry": null,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "bollinger_upper_break": {
    "n": 3154,
@@ -4870,7 +4925,7 @@
    "pf": 1.0,
    "hit15_pct": null,
    "lift": null,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "أعيد قياسها مرة واحدة بعد الدمج: فائض مقابل مرجع نفس اليوم، 3R/١٠ جلسات، تكلفة ٠٫٧٪.",
    "family": "أساسيات المحرك",
    "batch": "strategies-core",
@@ -4893,7 +4948,8 @@
     0.493
    ],
    "expectancy_ideal_entry": 0.008,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "triple_rsi": {
    "n": 768,
@@ -4902,7 +4958,7 @@
    "pf": 1.33,
    "hit15_pct": null,
    "lift": null,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "على بياناتنا: 768 صفقة، نجاح 53.9٪، متوسط 0.587٪، معامل ربح 1.33. والادعاء الأصلي (٩٠.١٪ على SPY) أُعيد إنتاجه في مراجعتين مستقلتين، لكن نفس المراجعة وجدت أن حسابًا تداولها ٣٣ سنة انتهى بأقل من ربع شراء المؤشر والانتظار، ومتوسط ربح الصفقة ١.٢٪ فقط — نسبة نجاح عالية بلا فلوس.",
    "family": "أساسيات المحرك",
    "batch": "strategies-core",
@@ -4913,7 +4969,8 @@
    "measured_at": "2026-12-14T19:14:33+02:00",
    "source": "tools_strategies.py + مراجعات مستقلة (quantifiedstrategies, pastperformancelab, nulliusresearch)",
    "expectancy_ideal_entry": 0.587,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "quwwa_shallow_pullback": {
    "n": 409,
@@ -4922,7 +4979,7 @@
    "pf": 0.79,
    "hit15_pct": null,
    "lift": null,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "على بياناتنا: 409 صفقة، نجاح 54.3٪، متوسط -0.746٪، معامل ربح 0.79. وشروط فشلها الموثقة: سوق هابط أو عرضي يقطع الإشارات شهورًا، والسيولة الضعيفة تقفز بالوقف فوق ٢×ATR، والتصحيح الناتج عن خبر يكون أول الهبوط لا فرصة، وسهم مسيطر على قطاعه يضلل ترتيب القوة النسبية، وATR الصغير يجعل الوقف أقرب من التكاليف.",
    "family": "أساسيات المحرك",
    "batch": "strategies-core",
@@ -4933,7 +4990,8 @@
    "measured_at": "2026-12-14T19:14:33+02:00",
    "source": "tools_strategies.py (quwwa_shallow)",
    "expectancy_ideal_entry": -0.746,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "pattern_filter_main_list": {
    "n": 170,
@@ -4942,7 +5000,7 @@
    "pf": 1.55,
    "hit15_pct": null,
    "lift": null,
-   "verdict": "غير قابلة للحكم",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "متوسط الجلسة 1.031٪ مع الفلتر مقابل -1.240٪ بدونه (١٧٠ استدعاءً مقابل ٣٠٦). وتوقع الصفقة 1.102٪ قريب من الأساس +1.177٪ لا فوقه: الفلتر يصلح ما أفسده ترتيب القائمة، ولا يضيف ميزة جديدة. والثمن: ٣١ جلسة من ١١٢ بلا صف، و٣٣ فقط بثلاثة. ومقيس داخل العينة.",
    "family": "أساسيات المحرك",
    "batch": "strategies-core",
@@ -4953,12 +5011,13 @@
    "measured_at": "2026-12-14T19:14:33+02:00",
    "source": "out/patterns/isolate.json",
    "fix_status": "مش قابلة للقياس",
-   "verdict_prev": "شغالة",
+   "verdict_prev": "غير قابلة للحكم",
    "verdict_patch_ar": "غير قابلة للقياس",
    "unjudgeable": true,
    "unjudgeable_note_ar": "فلتر عرض على الشاشة مش إشارة دخول — مفيش صفقة تُقاس.",
    "expectancy_ideal_entry": 1.102,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا"
   },
   "patterns_60": {
    "n": 1735,
@@ -4967,7 +5026,7 @@
    "pf": 0.82,
    "hit15_pct": null,
    "lift": null,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "أضيفت بند ٥ج: كانت مذكورة في البورد ومش موجودة في المكتبة، واتقاست مرة واحدة.",
    "family": "أساسيات المحرك",
    "batch": "rule-ids",
@@ -4981,7 +5040,8 @@
     0.236
    ],
    "expectancy_ideal_entry": -0.27,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "pre_breakout_20": {
    "n": 4405,
@@ -4990,7 +5050,7 @@
    "pf": 1.07,
    "hit15_pct": null,
    "lift": null,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "أضيفت بند ٥ج: كانت مذكورة في البورد ومش موجودة في المكتبة، واتقاست مرة واحدة.",
    "family": "أساسيات المحرك",
    "batch": "rule-ids",
@@ -5004,7 +5064,8 @@
     0.704
    ],
    "expectancy_ideal_entry": 0.206,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "spec_break_240": {
    "n": 1724,
@@ -5013,7 +5074,7 @@
    "pf": 1.06,
    "hit15_pct": null,
    "lift": null,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "أضيفت بند ٥ج: كانت مذكورة في البورد ومش موجودة في المكتبة، واتقاست مرة واحدة.",
    "family": "أساسيات المحرك",
    "batch": "rule-ids",
@@ -5027,7 +5088,8 @@
     0.661
    ],
    "expectancy_ideal_entry": 0.147,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "spec_gap_240": {
    "n": 788,
@@ -5036,7 +5098,7 @@
    "pf": 0.99,
    "hit15_pct": null,
    "lift": null,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "أضيفت بند ٥ج: كانت مذكورة في البورد ومش موجودة في المكتبة، واتقاست مرة واحدة.",
    "family": "أساسيات المحرك",
    "batch": "rule-ids",
@@ -5050,7 +5112,8 @@
     0.535
    ],
    "expectancy_ideal_entry": -0.021,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "spec_momentum_60": {
    "n": 10197,
@@ -5059,7 +5122,7 @@
    "pf": 0.71,
    "hit15_pct": null,
    "lift": null,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "مش قابلة للقياس",
    "reason_ar": "أضيفت بند ٥ج: كانت مذكورة في البورد ومش موجودة في المكتبة، واتقاست مرة واحدة.",
    "family": "أساسيات المحرك",
    "batch": "rule-ids",
@@ -5073,7 +5136,8 @@
     0.084
    ],
    "expectancy_ideal_entry": -0.456,
-   "entry_basis": "ideal"
+   "entry_basis": "not_measured",
+   "no_detector_note_ar": "مفيش كاشف قابل للتشغيل على بياناتنا — محتاجة كود قبل القياس"
   },
   "pattern_cup_handle_1d": {
    "n": 805,
@@ -5112,7 +5176,7 @@
    "measured_at": "ياهو (196 سهماً، 2018–2023 بناء / 2024–2026 اختبار)",
    "source": "Bulkowski — Cup with Handle (فشل 5%، صعود 54%)",
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_broadening_forward_1d": {
    "n": 258,
@@ -5167,14 +5231,14 @@
    "measured_at": "ياهو (196 سهماً، 2018–2023 بناء / 2024–2026 اختبار)",
    "source": "Bulkowski — Broadening (فشل 15%/28%)",
    "patch_batch": "batch-measured-2026-12-16",
-   "entry_basis": "realistic"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_pennant_1d": {
    "n": 1310,
    "win_pct": 39.7,
    "expectancy": 0.127,
    "pf": 1.03,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "reason_ar": "1310 صفقة من 34020 شكل: توقع +0.127 بالمئة، معامل ربح 1.03 — مفيش ميزة تُذكر. الراية كشكل منفصل عن العلم مش بتضيف حاجة.",
    "family": "نماذج على الفريمات",
    "book": "مورفي ف6 ص103-104",
@@ -5192,7 +5256,7 @@
     "source": "out/strategy-bench/patterns-new-keys.json"
    },
    "expectancy_ideal_entry": 0.127,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_spike_v_1d": {
    "n": 115,
@@ -5217,14 +5281,14 @@
     "source": "out/strategy-bench/patterns-new-keys.json"
    },
    "expectancy_ideal_entry": -0.366,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_saucer_ours_1d": {
    "n": 4901,
    "win_pct": 42.4,
    "expectancy": 0.474,
    "pf": 1.14,
-   "verdict": "غير محكوم بإدخال واقعي",
+   "verdict": "غير محكوم بإدخال موثق",
    "name_ar": "نسختنا من الصحفة/الطبق — يومي",
    "family": "نماذج على الفريمات",
    "book": "مفيش — الشكل ده نسختنا مش مورفي",
@@ -5292,7 +5356,7 @@
     "source": "out/strategy-bench/saucer.json"
    },
    "expectancy_ideal_entry": 0.474,
-   "entry_basis": "ideal"
+   "entry_basis": "stress_worst_fill"
   },
   "pattern_triple_bottom_filtered": {
    "id": "pattern_triple_bottom_filtered",
@@ -5300,20 +5364,20 @@
    "rule_ar": "ثلاث قيعان متقاربة وكسر خط العنق لأعلى، بشرط حجم الجلسة ≥١.٥× متوسط ٢٠ جلسة، والإغلاق فوق MA60، وسقف مخاطرة ٢٠٪ من سعر الدخول. الدخول بافتتاح الجلسة التالية، الوقف عند إبطال النموذج، الهدف ٣× المخاطرة، الأفق ١٠ جلسات.",
    "book": "نماذج هندسية",
    "family": "نماذج اليومي",
-   "n": 4213,
+   "n": 3486,
    "days": 403,
-   "win_pct": 48.0,
-   "expectancy": 0.139,
-   "pf": null,
+   "win_pct": 41.3,
+   "expectancy": 0.447,
+   "pf": 1.15,
    "hit15_pct": null,
    "lift": null,
-   "verdict": "مش شغالة",
+   "verdict": "ضعيفة",
    "verdict_basis_ar": "إدخال واقعي (أسوأ سعر بين الافتتاح والإغلاق). محفظتها 66.8٪ بناء و63.9٪ اختبار مقابل مرجع +202.0٪ و+198.8٪ — توقعها موجب هامشيًا لكن محفظتها متخلفة عن المرجع بفارق كبير، فمش «شغالة».",
    "reason_ar": "توقع +1.609٪ للصفقة على 4,213 صفقة في 403 يوم، و+0.161٪ لكل جلسة، bootstrap t=4.88 p<0.00025 → يعدّي بونفيروني حتى 200 اختبار. 2026: 2,234 صفقة/212 يوم · فوز 52.1٪ · +2.124٪ · صافي/١٠ +21.2٪. 2025: 1,978 صفقة/190 يوم · فوز 43.4٪ · +1.035٪ · صافي/١٠ +10.3٪.",
    "variant_of": "pattern_triple_bottom",
    "variant_note_ar": "نفس نموذج القاع الثلاثي الخام، بإصدار مفلتر بالحجم وMA60 وسقف المخاطرة. الخام مقاس على 334 صفقة بتوقع −1.536٪، والمفلتر على 4,213 صفقة بتوقع +1.609٪ — الفرق هو الفلتر مش النموذج.",
    "measured_at": "2026-12-16",
-   "source": "بياناتنا (data/daily) — كون 120 شمعة · 245 سهم · CALIBRATION بلوك ٢٠/٢٥",
+   "source": "بياناتنا (data/daily) — إدخال موثق: افتتاح الجلسة التالية بحد مطاردة ٢٪",
    "scanner": "tools_triplebottom_scan.py",
    "batch": "filtered-variant-2026-12-16",
    "expectancy_ideal_entry": 1.609,
@@ -5322,8 +5386,12 @@
    "portfolio_test_pct": 63.9,
    "reference_build_pct": 202.0,
    "reference_test_pct": 198.8,
-   "entry_basis": "realistic",
-   "verdict_prev_realistic": "شغالة"
+   "entry_basis": "documented",
+   "verdict_prev_realistic": "شغالة",
+   "portfolio_pct": 3183.8,
+   "stress_worst_fill_expectancy": 1.556,
+   "benchmark_expectancy": 0.893,
+   "verdict_prev_measured": "مش شغالة"
   }
  },
  "naming_note_ar": "كل قاعدة اسمها بالعربي المصري وشرطها مكتوب بجملة واحدة، والكتاب/المدرسة مذكورة لكل قاعدة. الرفع = احتمال +١٥٪ في ١٠ جلسات ÷ الأساس 17.55٪، وبيغيب لما القاعدة بتتقاس بخروج مختلف.",
@@ -7266,15 +7334,64 @@
    "unjudgeable_n": 11,
    "verdict_changed_n": 29,
    "apply_rule_ar": "باتش على المكتبة المنشورة (244 قاعدة). كل قاعدة هنا تُدمج بمفتاحها: تُستبدل n/win_pct/expectancy/pf/hit15_pct/lift/verdict، وتُحفظ باقي حقول المكتبة زي ما هي. الصفوف اللي fix_status = «مش قابلة للقياس» تُسجَّل بحالتها وسببها ولا تُشال من المكتبة، وأرقامها القديمة تُترك كما هي."
+  },
+  {
+   "patch_kind": "strategy-library-corrections",
+   "count": 19,
+   "applied_n": 16,
+   "unjudgeable_n": 3,
+   "verdict_changed_n": 5,
+   "apply_rule_ar": "الصفوف اللي fix_status = «مقاسة» تُستبدل بها أرقام الكارت. الصفوف اللي fix_status = «مش قابلة للحكم» معلوماتية فقط وممنوع تستبدل الرقم القديم."
+  },
+  {
+   "patch_kind": "strategy-library-corrections",
+   "count": 48,
+   "applied_n": 37,
+   "unjudgeable_n": 11,
+   "verdict_changed_n": 5,
+   "apply_rule_ar": "باتش على المكتبة المنشورة (244 قاعدة). كل قاعدة هنا تُدمج بمفتاحها: تُستبدل n/win_pct/expectancy/pf/hit15_pct/lift/verdict، وتُحفظ باقي حقول المكتبة زي ما هي. الصفوف اللي fix_status = «مش قابلة للقياس» تُسجَّل بحالتها وسببها ولا تُشال من المكتبة، وأرقامها القديمة تُترك كما هي."
+  },
+  {
+   "patch_kind": "strategy-library-corrections",
+   "count": 19,
+   "applied_n": 16,
+   "unjudgeable_n": 3,
+   "verdict_changed_n": 0,
+   "apply_rule_ar": "الصفوف اللي fix_status = «مقاسة» تُستبدل بها أرقام الكارت. الصفوف اللي fix_status = «مش قابلة للحكم» معلوماتية فقط وممنوع تستبدل الرقم القديم."
+  },
+  {
+   "patch_kind": "strategy-library-corrections",
+   "count": 48,
+   "applied_n": 37,
+   "unjudgeable_n": 11,
+   "verdict_changed_n": 0,
+   "apply_rule_ar": "باتش على المكتبة المنشورة (244 قاعدة). كل قاعدة هنا تُدمج بمفتاحها: تُستبدل n/win_pct/expectancy/pf/hit15_pct/lift/verdict، وتُحفظ باقي حقول المكتبة زي ما هي. الصفوف اللي fix_status = «مش قابلة للقياس» تُسجَّل بحالتها وسببها ولا تُشال من المكتبة، وأرقامها القديمة تُترك كما هي."
+  },
+  {
+   "patch_kind": "strategy-library-corrections",
+   "count": 19,
+   "applied_n": 16,
+   "unjudgeable_n": 3,
+   "verdict_changed_n": 5,
+   "apply_rule_ar": "الصفوف اللي fix_status = «مقاسة» تُستبدل بها أرقام الكارت. الصفوف اللي fix_status = «مش قابلة للحكم» معلوماتية فقط وممنوع تستبدل الرقم القديم."
+  },
+  {
+   "patch_kind": "strategy-library-corrections",
+   "count": 48,
+   "applied_n": 37,
+   "unjudgeable_n": 11,
+   "verdict_changed_n": 5,
+   "apply_rule_ar": "باتش على المكتبة المنشورة (244 قاعدة). كل قاعدة هنا تُدمج بمفتاحها: تُستبدل n/win_pct/expectancy/pf/hit15_pct/lift/verdict، وتُحفظ باقي حقول المكتبة زي ما هي. الصفوف اللي fix_status = «مش قابلة للقياس» تُسجَّل بحالتها وسببها ولا تُشال من المكتبة، وأرقامها القديمة تُترك كما هي."
   }
  ],
  "entry_basis_counts": {
-  "ideal": 207,
-  "realistic": 38
+  "stress_worst_fill": 207,
+  "documented": 2,
+  "not_measured": 36
  },
  "reference_portfolio": {
   "build_pct": 202.0,
   "test_pct": 198.8
  },
- "entry_basis_rule_ar": "الحكم على أي قاعدة مبني على **إدخال واقعي**: أسوأ سعر بين افتتاح الجلسة التالية وإغلاقها (حد مطاردة ٢٪)، مش على إدخال الافتتاح. الرقم المثالي محفوظ في expectancy_ideal_entry للمقارنة فقط ومش بيحدد حكم. وكل قاعدة عدّت بوابة التوقع بتتقارن محفظتها بالمرجع: +202.0٪ في فترة البناء و+198.8٪ في فترة الاختبار؛ قاعدة توقعها موجب ومحفظتها أقل من المرجع بفارق كبير = «ضعيفة» مش «شغالة». أرضية السيولة ٢٥٠,٠٠٠ جنيه وأرضية المخاطرة ٢٪ (src/gates.py)."
+ "entry_basis_rule_ar": "الحكم على أي قاعدة على **الإطار الرسمي (documented)**: دخول بافتتاح الجلسة التالية بحد مطاردة ٢٪، تكاليف ٠.٧٪، وقف ١.٥×ATR أو إبطال النموذج، هدف ٣× المخاطرة، أفق ١٠ جلسات. وعمود `stress_worst_fill` (أسوأ سعر بين الافتتاح والإغلاق) هو اختبار ضغط منشور للمقارنة — **مش سعر تنفيذ وممنوع يحدد حكم**. وكل قاعدة لازم تغلب `benchmark` (شراء واحتفاظ ١٠ جلسات بنفس الدخول والتكاليف) عشان تبقى «شغالة». أرضية السيولة ٢٥٠,٠٠٠ جنيه وأرضية المخاطرة ٢٪."
 }

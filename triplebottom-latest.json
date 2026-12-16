@@ -1,0 +1,171 @@
+{
+ "v": 1,
+ "kind": "triplebottom-signals",
+ "feed": "triplebottom-latest",
+ "generated_at": "2026-12-16T11:12:27+02:00",
+ "session": "2026-12-15",
+ "universe": "full",
+ "universe_n": 236,
+ "rule_ar": "قاع ثلاثي مكتمل + حجم ≥1.5× متوسط 20 يوم + السعر فوق MA60",
+ "stats_ar": {
+  "n": 4195,
+  "days": 402,
+  "win_trade_pct": 47.9,
+  "win_day_pct": 61.9,
+  "expectancy_pct": 1.589,
+  "per_session_pct": 0.159,
+  "net_per_10_pct": 15.9,
+  "y2025": {
+   "n": 1978,
+   "days": 190,
+   "win_pct": 43.4,
+   "expectancy_pct": 1.035,
+   "net_per_10_pct": 10.3
+  },
+  "y2026": {
+   "n": 2216,
+   "days": 211,
+   "win_pct": 51.9,
+   "expectancy_pct": 2.089,
+   "net_per_10_pct": 20.9
+  },
+  "risk_le10_2026": {
+   "n": 1406,
+   "win_pct": 50.7,
+   "expectancy_pct": 2.006,
+   "net_per_10_pct": 20.1
+  },
+  "risk_10_20_2026": {
+   "n": 810,
+   "win_pct": 54.0,
+   "expectancy_pct": 2.234,
+   "net_per_10_pct": 22.3
+  },
+  "bootstrap": {
+   "t": 4.77,
+   "p": 0.00025,
+   "bonferroni_ok_to_n": 200
+  },
+  "universe_ar": "data/daily الكامل (402 يوم) — نفس كون السكانر"
+ },
+ "signals_n": 1,
+ "signals": [
+  {
+   "symbol": "AMPI",
+   "pattern": "triple_bottom",
+   "pattern_ar": "قاع ثلاثي",
+   "name_ar": "نوفيدا للاستثمار والتكنولوجيا",
+   "name_previous_ar": "المؤشر للبرمجيات ونشر المعلومات",
+   "name_source_ar": "البورصة المصرية (decypha): نوفيدا للاستثمار والتكنولوجيا (AMPI.CA)",
+   "name_note_ar": "quotes بيقول «المؤشر» وهو الاسم القديم للشركة (المؤشر للبرمجيات) قبل تغييره، والاسم الإنجليزي في الفيد لسه AL Moasher Pay.",
+   "signal_date": "2026-12-15",
+   "entry_session": "2026-12-16",
+   "horizon_ar": "10 جلسات (سوينج)",
+   "pivots_ar": [
+    {
+     "t": "2026-11-23",
+     "price": 2.12,
+     "label_ar": "قاع1"
+    },
+    {
+     "t": "2026-12-01",
+     "price": 2.23,
+     "label_ar": "قاع2"
+    },
+    {
+     "t": "2026-12-10",
+     "price": 2.2,
+     "label_ar": "قاع3"
+    }
+   ],
+   "neckline": 2.325,
+   "close": 2.65,
+   "volume": 357232.0,
+   "volume_vs_avg20": 3.04,
+   "ma60": 2.4613,
+   "entry_rule_ar": "افتتاح الجلسة التالية",
+   "stop": 2.2,
+   "target": 4.0,
+   "risk_pct": 16.98,
+   "max_risk_pct": 20.0,
+   "hold_sessions": 10,
+   "rule_ar": "قاع ثلاثي مكتمل + حجم ≥1.5× متوسط 20 يوم + السعر فوق MA60",
+   "alt_config": {
+    "name_ar": "تحت التجربة: هدف 4× · أفق 15 · وقف ×1.5",
+    "stop": 1.975,
+    "target": 5.35,
+    "hold_sessions": 15
+   },
+   "display": {
+    "net_per_10_pct": 22.3,
+    "net_per_10_basis_ar": "شريحة مخاطرة 10-20%",
+    "win_trade_2026_pct": 54.0,
+    "win_trade_2025_pct": 43.4,
+    "expectancy_pct": 2.234,
+    "horizon_ar": "سوينج - أفق 10 جلسات",
+    "use_this_not_rule_stats_ar": "الكارت يعرض أرقام display (شريحة الإشارة)، مش net_per_10_all_slices_pct"
+   },
+   "net_per_10_ar": "الصافي كل 10 صفقات +22.3% (متوسط كسب +10.20% · متوسط خسارة −7.10%)",
+   "rule_stats": {
+    "win_2026_pct": 51.9,
+    "win_2025_pct": 43.4,
+    "expectancy_pct": 2.089,
+    "net_per_10_all_slices_pct": 20.9,
+    "slice_win_pct": 54.0,
+    "slice_expectancy_pct": 2.234,
+    "slice_net_per_10_pct": 22.3,
+    "days_2026": 211,
+    "days_all": 402,
+    "trades_all": 4195,
+    "bootstrap_t": 4.77,
+    "bootstrap_p": 0.00025,
+    "gate_ar": "عدّت بونفيروني حتى 200 اختبار"
+   },
+   "win_rate_ar": "فوز الصفقة 54.0% (2026 · شريحة مخاطرة 10-20%) · 43.4% (2025 كل الشرائح) · متوسط +2.23% للصفقة · صافي +22.3% لكل 10 صفقات — الرقم مش ضمان، نص الصفقات تقريبًا بتخسر."
+  }
+ ],
+ "skipped_n": 10,
+ "skipped": [
+  {
+   "symbol": "DCRC",
+   "why": "فجوة 137 يوم بين شمعتين (الحد 30); حجم آخر شمعة 1.0 سهم (الحد 100)"
+  },
+  {
+   "symbol": "EGS30AJ1C016-EGP",
+   "why": "فجوة 70 يوم بين شمعتين (الحد 30)"
+  },
+  {
+   "symbol": "EGSA",
+   "why": "حجم آخر شمعة 10.0 سهم (الحد 100)"
+  },
+  {
+   "symbol": "EITP",
+   "why": "فجوة 180 يوم بين شمعتين (الحد 30); حجم آخر شمعة 90.0 سهم (الحد 100)"
+  },
+  {
+   "symbol": "GMCI",
+   "why": "فجوة 31 يوم بين شمعتين (الحد 30)"
+  },
+  {
+   "symbol": "NAHO",
+   "why": "حجم آخر شمعة 15.0 سهم (الحد 100)"
+  },
+  {
+   "symbol": "NBKE",
+   "why": "حجم آخر شمعة 0 سهم (الحد 100)"
+  },
+  {
+   "symbol": "PACH",
+   "why": "فجوة 76 يوم بين شمعتين (الحد 30); حجم آخر شمعة 0 سهم (الحد 100)"
+  },
+  {
+   "symbol": "RTVC",
+   "why": "فجوة 32 يوم بين شمعتين (الحد 30)"
+  },
+  {
+   "symbol": "SUCE",
+   "why": "فجوة 98 يوم بين شمعتين (الحد 30)"
+  }
+ ],
+ "note_ar": null
+}

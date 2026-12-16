@@ -2,111 +2,37 @@
  "v": 1,
  "kind": "triplebottom-signals",
  "feed": "triplebottom-latest",
- "generated_at": "2026-12-16T11:15:43+02:00",
+ "generated_at": "2026-12-16T11:38:34+02:00",
  "session": "2026-12-15",
  "universe": "full",
- "replaces_whole_feed": true,
- "replaces_whole_feed_ar": "الملف بيتبدل بالكامل كل جلسة — مفيش إشارة قديمة بتفضل فيه",
- "stats_all_slices": {
-  "win_2026_pct": 51.9,
-  "win_2025_pct": 43.4,
-  "expectancy_2026_pct": 2.089,
-  "net_per_10_2026_pct": 20.9,
-  "note_ar": "أرقام كل الشرائح — للتصحيح الداخلي فقط، متتعرضش في التطبيق"
- },
  "universe_n": 236,
  "rule_ar": "قاع ثلاثي مكتمل + حجم ≥1.5× متوسط 20 يوم + السعر فوق MA60",
- "stats_ar": {
-  "n": 4195,
-  "days": 402,
-  "win_trade_pct": 47.9,
-  "win_day_pct": 61.9,
-  "expectancy_pct": 1.589,
-  "per_session_pct": 0.159,
-  "net_per_10_pct": 15.9,
-  "y2025": {
-   "n": 1978,
-   "days": 190,
-   "win_pct": 43.4,
-   "expectancy_pct": 1.035,
-   "net_per_10_pct": 10.3
-  },
-  "y2026": {
-   "n": 2216,
-   "days": 211,
-   "win_pct": 51.9,
-   "expectancy_pct": 2.089,
-   "net_per_10_pct": 20.9
-  },
-  "risk_le10_2026": {
-   "n": 1406,
-   "win_pct": 50.7,
-   "expectancy_pct": 2.006,
-   "net_per_10_pct": 20.1
-  },
-  "risk_10_20_2026": {
-   "n": 810,
-   "win_pct": 54.0,
-   "expectancy_pct": 2.234,
-   "net_per_10_pct": 22.3
-  },
-  "bootstrap": {
-   "t": 4.77,
-   "p": 0.00025,
-   "bonferroni_ok_to_n": 200
-  },
-  "universe_ar": "data/daily الكامل (402 يوم) — نفس كون السكانر"
- },
  "signals_n": 1,
  "signals": [
   {
    "symbol": "AMPI",
-   "pattern": "triple_bottom",
-   "pattern_ar": "قاع ثلاثي",
    "name_ar": "نوفيدا للاستثمار والتكنولوجيا",
    "name_previous_ar": "المؤشر للبرمجيات ونشر المعلومات",
    "name_source_ar": "البورصة المصرية (decypha): نوفيدا للاستثمار والتكنولوجيا (AMPI.CA)",
    "name_note_ar": "quotes بيقول «المؤشر» وهو الاسم القديم للشركة (المؤشر للبرمجيات) قبل تغييره، والاسم الإنجليزي في الفيد لسه AL Moasher Pay.",
+   "pattern": "triple_bottom",
+   "pattern_ar": "قاع ثلاثي",
    "signal_date": "2026-12-15",
    "entry_session": "2026-12-16",
-   "actionable": false,
-   "actionable_ar": "فات وقت الدخول — الإشارة دي مش قابلة للتنفيذ",
-   "horizon_ar": "10 جلسات (سوينج)",
-   "pivots_ar": [
-    {
-     "t": "2026-11-23",
-     "price": 2.12,
-     "label_ar": "قاع1"
-    },
-    {
-     "t": "2026-12-01",
-     "price": 2.23,
-     "label_ar": "قاع2"
-    },
-    {
-     "t": "2026-12-10",
-     "price": 2.2,
-     "label_ar": "قاع3"
-    }
-   ],
-   "neckline": 2.325,
-   "close": 2.65,
-   "volume": 357232.0,
-   "volume_vs_avg20": 3.04,
-   "ma60": 2.4613,
    "entry_rule_ar": "افتتاح الجلسة التالية",
+   "close": 2.65,
    "stop": 2.2,
    "target": 4.0,
+   "target_note_ar": "هدف 3x المخاطرة",
    "risk_pct": 16.98,
    "max_risk_pct": 20.0,
    "hold_sessions": 10,
-   "rule_ar": "قاع ثلاثي مكتمل + حجم ≥1.5× متوسط 20 يوم + السعر فوق MA60",
-   "alt_config": {
-    "name_ar": "تحت التجربة: هدف 4× · أفق 15 · وقف ×1.5",
-    "stop": 1.975,
-    "target": 5.35,
-    "hold_sessions": 15
-   },
+   "horizon_ar": "10 جلسات (سوينج)",
+   "exit_rule_ar": "الخروج بعد 10 جلسات أو عند الوقف أو الهدف، أيهما أسبق",
+   "actionable": false,
+   "actionable_ar": "فات وقت الدخول - الإشارة دي مش قابلة للتنفيذ",
+   "status_key": "entry_passed",
+   "status_ar": "فات وقت الدخول",
    "display": {
     "net_per_10_pct": 22.3,
     "net_per_10_basis_ar": "شريحة مخاطرة 10-20%",
@@ -116,9 +42,10 @@
     "expectancy_2025_pct": 2.135,
     "net_per_10_2025_pct": 21.3,
     "horizon_ar": "سوينج - أفق 10 جلسات",
-    "use_this_not_rule_stats_ar": "الكارت يعرض أرقام display (شريحة الإشارة)، مش net_per_10_all_slices_pct"
+    "use_this_not_rule_stats_ar": "الكارت يعرض أرقام display (شريحة الإشارة)"
    },
-   "net_per_10_ar": "الصافي كل 10 صفقات +22.3% (متوسط كسب +10.20% · متوسط خسارة −7.10%)",
+   "net_per_10_ar": "الصافي كل 10 صفقات +22.3% (متوسط كسب +10.20% · متوسط خسارة -7.10%)",
+   "win_rate_ar": "فوز الصفقة 54.0% (2026) · 46.4% (2025) · متوسط +2.23% للصفقة · صافي +22.3% لكل 10 صفقات — شريحة مخاطرة 10-20%. الرقم مش ضمان، نص الصفقات تقريبًا بتخسر.",
    "rule_stats": {
     "basis_ar": "شريحة مخاطرة 10-20%",
     "slice_win_2026_pct": 54.0,
@@ -131,10 +58,38 @@
     "slice_trades_2025": 642,
     "bootstrap_t": 4.77,
     "bootstrap_p": 0.00025,
-    "gate_ar": "عدّت بونفيروني حتى 200 اختبار",
-    "no_all_slices_numbers_ar": "الأرقام العامة (كل الشرائح) متتعرضش — مكانها مستوى الفيد"
+    "gate_ar": "عدّت بونفيروني حتى 200 اختبار"
    },
-   "win_rate_ar": "فوز الصفقة 54.0% (2026) · 46.4% (2025) · متوسط +2.23% للصفقة · صافي +22.3% لكل 10 صفقات — شريحة مخاطرة 10-20%. الرقم مش ضمان، نص الصفقات تقريبًا بتخسر."
+   "rule_ar": "قاع ثلاثي مكتمل + حجم ≥1.5× متوسط 20 يوم + السعر فوق MA60",
+   "details": {
+    "pivots_ar": [
+     {
+      "t": "2026-11-23",
+      "price": 2.12,
+      "label_ar": "قاع1"
+     },
+     {
+      "t": "2026-12-01",
+      "price": 2.23,
+      "label_ar": "قاع2"
+     },
+     {
+      "t": "2026-12-10",
+      "price": 2.2,
+      "label_ar": "قاع3"
+     }
+    ],
+    "neckline": 2.325,
+    "volume": 357232.0,
+    "volume_vs_avg20": 3.04,
+    "ma60": 2.4613,
+    "alt_config": {
+     "name_ar": "تحت التجربة: هدف 4x · أفق 15 · وقف x1.5",
+     "stop": 1.975,
+     "target": 5.35,
+     "hold_sessions": 15
+    }
+   }
   }
  ],
  "skipped_n": 10,
@@ -180,5 +135,55 @@
    "why": "فجوة 98 يوم بين شمعتين (الحد 30)"
   }
  ],
- "note_ar": null
+ "stats_ar": {
+  "n": 4195,
+  "days": 402,
+  "win_trade_pct": 47.9,
+  "win_day_pct": 61.9,
+  "expectancy_pct": 1.589,
+  "per_session_pct": 0.159,
+  "net_per_10_pct": 15.9,
+  "y2025": {
+   "n": 1978,
+   "days": 190,
+   "win_pct": 43.4,
+   "expectancy_pct": 1.035,
+   "net_per_10_pct": 10.3
+  },
+  "y2026": {
+   "n": 2216,
+   "days": 211,
+   "win_pct": 51.9,
+   "expectancy_pct": 2.089,
+   "net_per_10_pct": 20.9
+  },
+  "risk_le10_2026": {
+   "n": 1406,
+   "win_pct": 50.7,
+   "expectancy_pct": 2.006,
+   "net_per_10_pct": 20.1
+  },
+  "risk_10_20_2026": {
+   "n": 810,
+   "win_pct": 54.0,
+   "expectancy_pct": 2.234,
+   "net_per_10_pct": 22.3
+  },
+  "bootstrap": {
+   "t": 4.77,
+   "p": 0.00025,
+   "bonferroni_ok_to_n": 200
+  },
+  "universe_ar": "data/daily الكامل (402 يوم) — نفس كون السكانر"
+ },
+ "note_ar": "إشارة واحدة على إغلاق 2026-12-15",
+ "replaces_whole_feed": true,
+ "replaces_whole_feed_ar": "الملف بيتبدل بالكامل كل جلسة — مفيش إشارة قديمة بتفضل فيه",
+ "stats_all_slices": {
+  "win_2026_pct": 51.9,
+  "win_2025_pct": 43.4,
+  "expectancy_2026_pct": 2.089,
+  "net_per_10_2026_pct": 20.9,
+  "note_ar": "أرقام كل الشرائح — للتصحيح الداخلي فقط، متتعرضش في التطبيق"
+ }
 }

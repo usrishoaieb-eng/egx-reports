@@ -7,7 +7,7 @@
   "60": "خاسر",
   "W": "مش مثبتة"
  },
- "updated_at": "2026-12-16T15:31:18+02:00",
+ "updated_at": "2026-12-16T15:38:48+02:00",
  "session": "2026-12-16",
  "universe_note": "قواعد المكتبة المقاسة (195 قاعدة غير النماذج) على كون الجلسة نفسه. المستويات: دخول عند الإغلاق، وقف أدنى قاع ٥ جلسات ناقص ٠.٣×ATR، وهدف ٣×المخاطرة.",
  "in_sample_note": "كل الأرقام داخل العينة (١٨ شهرًا) وليست خارجها.",
@@ -16,7 +16,7 @@
   "min_avg_turnover_egp_20": 250000.0,
   "rule_ar": "الترشيح محكوم بأرضيتين مكتوبتين: مخاطرة ≥ 2٪ من سعر الدخول، ومتوسط قيمة تداول ٢٠ جلسة ≥ 250,000 جنيه (سهم «متداول»). السهم اللي تحت أي أرضية بيظهر في rules بحكمه ومش بيدخل picks خالص. أرضية المخاطرة دي أرضيتنا هنا؛ pattern-alerts.json المنشور مفيهوش بوابة مخاطرة مكتوبة، فمفيش إحالة عليها."
  },
- "currency_note_ar": "الكون جنيه مصري فقط. من 298 سهمًا في الماسح: 282 بالجنيه دخلوا الحساب، وبعد فلاتر البيانات بقي 253. استُبعد 16 سهمًا بعملة غير الجنيه (CFGH USD، EGBE USD، EGSA USD، ELAB USD، ENPI USD، FAITA USD، GPPL USD، GTEX USD، MOIL USD، NAHO USD، NDRL USD، PMSC USD، SAIB USD، SPHT USD، TRTO USD، VLMR USD)، و0 سهمًا عملته غير معروفة (يُستبعد ولا يُخمَّن). العملة مقروءة من عمود currency في الماسح، لا مفترضة.",
+ "currency_note_ar": "كل صف ترشيح بيحمل عملته. الكون جنيه مصري، والاستثناءات من كون strategy-picks نفسه: 3 سهم بعملة تانية (ELAB USD، ENPI USD، PMSC USD).",
  "count": 195,
  "with_picks": 19,
  "rules": [
@@ -57,7 +57,7 @@
    "reason_ar": "توقع موجب 0.110٪ لكن دون شرط الشغل (معامل ربح 1.03، رفع 0.94).",
    "frame": "يومي",
    "frame_verdict_ar": "ضعيفة",
-   "qualified_n": 8,
+   "qualified_n": 7,
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
@@ -65,27 +65,6 @@
    "gated_out": [],
    "gated_out_n": 0,
    "picks": [
-    {
-     "symbol": "IEEC",
-     "close": 0.658,
-     "currency": "EGP",
-     "avg_turnover_egp_20": 28183999,
-     "avg_volume_20": 41162473,
-     "tradability": "متداول",
-     "volume_ratio": 4.29,
-     "entry": 0.658,
-     "stop": 0.6093,
-     "target": 0.8042,
-     "rr": 3.0,
-     "risk_pct": 7.4,
-     "canonical_levels": {
-      "entry": 0.658,
-      "stop": 0.6093,
-      "target": 0.8042,
-      "rule_ar": "ADX بيعدي ٢٥ مع اتجاه صاعد (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
-    },
     {
      "symbol": "NHPS",
      "close": 55.97,
@@ -98,14 +77,7 @@
      "stop": 54.5663,
      "target": 60.1811,
      "rr": 3.0,
-     "risk_pct": 2.51,
-     "canonical_levels": {
-      "entry": 55.97,
-      "stop": 54.5663,
-      "target": 60.1811,
-      "rule_ar": "ADX بيعدي ٢٥ مع اتجاه صاعد (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 2.51
     },
     {
      "symbol": "AMII",
@@ -119,15 +91,7 @@
      "stop": 8.12,
      "target": 9.8001,
      "rr": 3.0,
-     "risk_pct": 4.92,
-     "canonical_levels": {
-      "entry": 8.38,
-      "stop": 7.96,
-      "target": 9.64,
-      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+     "risk_pct": 4.92
     },
     {
      "symbol": "AREH",
@@ -141,14 +105,7 @@
      "stop": 0.9627,
      "target": 1.1119,
      "rr": 3.0,
-     "risk_pct": 3.73,
-     "canonical_levels": {
-      "entry": 1.0,
-      "stop": 0.9627,
-      "target": 1.1119,
-      "rule_ar": "ADX بيعدي ٢٥ مع اتجاه صاعد (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 3.73
     },
     {
      "symbol": "MFPC",
@@ -162,14 +119,21 @@
      "stop": 34.1726,
      "target": 37.4822,
      "rr": 3.0,
-     "risk_pct": 2.36,
-     "canonical_levels": {
-      "entry": 35.0,
-      "stop": 34.1726,
-      "target": 37.4822,
-      "rule_ar": "ADX بيعدي ٢٥ مع اتجاه صاعد (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 2.36
+    },
+    {
+     "symbol": "AIDC",
+     "close": 0.507,
+     "currency": "EGP",
+     "avg_turnover_egp_20": 19307311,
+     "avg_volume_20": 36619527,
+     "tradability": "متداول",
+     "volume_ratio": 0.35,
+     "entry": 0.507,
+     "stop": 0.4814,
+     "target": 0.5837,
+     "rr": 3.0,
+     "risk_pct": 5.04
     }
    ]
   },
@@ -179,18 +143,18 @@
    "rule_ar": "إغلاق عند أعلى ٢٠ جلسة وRSI فوق ٥٥ وحجم فوق المتوسط.",
    "book": "حجم وتدفق",
    "family": "اتجاه وحجم",
-   "verdict": "شغالة",
-   "n": 3923,
-   "expectancy_pct": 1.116,
-   "pf": 1.32,
-   "lift_x": 1.6,
+   "verdict": "مش شغالة",
+   "n": 4655,
+   "expectancy_pct": -2.045,
+   "pf": 0.55,
+   "lift_x": 1.27,
    "reason_ar": "توقع 1.116٪، معامل ربح 1.32، رفع 1.6.",
    "frame": "يومي",
-   "frame_verdict_ar": "شغالة",
+   "frame_verdict_ar": "مش شغالة",
    "qualified_n": 0,
-   "cap": 10,
-   "recommendable": true,
-   "label_ar": null,
+   "cap": 5,
+   "recommendable": false,
+   "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
    "gated_out": [],
    "gated_out_n": 0,
@@ -524,18 +488,18 @@
    "rule_ar": "ماكليلان (EMA19−EMA39 للصاعد−الهابط) فوق الصفر، وإغلاق فوق متوسط ٢٠.",
    "book": "كلاسيكي",
    "family": "اتساع متقدم",
-   "verdict": "شغالة",
-   "n": 2766,
-   "expectancy_pct": 1.344,
-   "pf": 1.42,
-   "lift_x": 1.55,
+   "verdict": "مش شغالة",
+   "n": 34657,
+   "expectancy_pct": -0.918,
+   "pf": 0.75,
+   "lift_x": 0.93,
    "reason_ar": "توقع 1.344٪، معامل ربح 1.42، رفع 1.55×.",
    "frame": "يومي",
-   "frame_verdict_ar": "شغالة",
+   "frame_verdict_ar": "مش شغالة",
    "qualified_n": 0,
-   "cap": 10,
-   "recommendable": true,
-   "label_ar": null,
+   "cap": 5,
+   "recommendable": false,
+   "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
    "gated_out": [],
    "gated_out_n": 0,
@@ -547,18 +511,18 @@
    "rule_ar": "نسبة أسهم عند قمة ٥٢ أسبوع ≥ ٢× أسهم عند القاع، وكسر أعلى ٢٠ جلسة.",
    "book": "كلاسيكي",
    "family": "اتساع متقدم",
-   "verdict": "شغالة",
-   "n": 250,
-   "expectancy_pct": 1.775,
-   "pf": 1.52,
-   "lift_x": 1.82,
+   "verdict": "مش شغالة",
+   "n": 513,
+   "expectancy_pct": -1.099,
+   "pf": 0.74,
+   "lift_x": 2.01,
    "reason_ar": "توقع 1.775٪، معامل ربح 1.52، رفع 1.82×.",
    "frame": "يومي",
-   "frame_verdict_ar": "شغالة",
+   "frame_verdict_ar": "مش شغالة",
    "qualified_n": 0,
-   "cap": 10,
-   "recommendable": true,
-   "label_ar": null,
+   "cap": 5,
+   "recommendable": false,
+   "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
    "gated_out": [],
    "gated_out_n": 0,
@@ -570,18 +534,18 @@
    "rule_ar": "نسبة الأسهم فوق متوسط ٥٠ جلسة تعبر ٤٠٪ لفوق، والدخول في الأسهم اللي إغلاقها فوق متوسط ٢٠.",
    "book": "كلاسيكي",
    "family": "اتساع السوق",
-   "verdict": "شغالة",
-   "n": 764,
-   "expectancy_pct": 1.51,
-   "pf": 1.59,
-   "lift_x": 1.04,
+   "verdict": "مش شغالة",
+   "n": 1547,
+   "expectancy_pct": -0.296,
+   "pf": 0.91,
+   "lift_x": 0.84,
    "reason_ar": "توقع 1.510٪، معامل ربح 1.59، رفع 1.04.",
    "frame": "يومي",
-   "frame_verdict_ar": "شغالة",
+   "frame_verdict_ar": "مش شغالة",
    "qualified_n": 0,
-   "cap": 10,
-   "recommendable": true,
-   "label_ar": null,
+   "cap": 5,
+   "recommendable": false,
+   "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
    "gated_out": [],
    "gated_out_n": 0,
@@ -593,18 +557,18 @@
    "rule_ar": "نسبة حجم الأسهم الصاعدة ≥ ٦٠٪ في الجلسة، وإغلاق فوق متوسط ٢٠.",
    "book": "كلاسيكي",
    "family": "اتساع متقدم",
-   "verdict": "شغالة",
-   "n": 2273,
-   "expectancy_pct": 1.1,
-   "pf": 1.32,
-   "lift_x": 1.57,
+   "verdict": "مش شغالة",
+   "n": 24181,
+   "expectancy_pct": -1.253,
+   "pf": 0.68,
+   "lift_x": 0.93,
    "reason_ar": "توقع 1.100٪، معامل ربح 1.32، رفع 1.57×.",
    "frame": "يومي",
-   "frame_verdict_ar": "شغالة",
+   "frame_verdict_ar": "مش شغالة",
    "qualified_n": 0,
-   "cap": 10,
-   "recommendable": true,
-   "label_ar": null,
+   "cap": 5,
+   "recommendable": false,
+   "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
    "gated_out": [],
    "gated_out_n": 0,
@@ -644,14 +608,7 @@
      "stop": 105.3183,
      "target": 120.0451,
      "rr": 3.0,
-     "risk_pct": 3.38,
-     "canonical_levels": {
-      "entry": 109.0,
-      "stop": 105.3183,
-      "target": 120.0451,
-      "rule_ar": "ابتلاع صاعد (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 3.38
     },
     {
      "symbol": "CPCI",
@@ -665,14 +622,7 @@
      "stop": 425.5515,
      "target": 671.0255,
      "rr": 3.0,
-     "risk_pct": 12.6,
-     "canonical_levels": {
-      "entry": 486.92,
-      "stop": 425.5515,
-      "target": 671.0255,
-      "rule_ar": "ابتلاع صاعد (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 12.6
     },
     {
      "symbol": "SNFC",
@@ -686,14 +636,7 @@
      "stop": 11.6359,
      "target": 13.9723,
      "rr": 3.0,
-     "risk_pct": 4.78,
-     "canonical_levels": {
-      "entry": 12.22,
-      "stop": 11.6359,
-      "target": 13.9723,
-      "rule_ar": "ابتلاع صاعد (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 4.78
     },
     {
      "symbol": "EALR",
@@ -707,14 +650,7 @@
      "stop": 273.8016,
      "target": 300.7553,
      "rr": 3.0,
-     "risk_pct": 2.4,
-     "canonical_levels": {
-      "entry": 280.54,
-      "stop": 273.8016,
-      "target": 300.7553,
-      "rule_ar": "ابتلاع صاعد (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 2.4
     },
     {
      "symbol": "CICH",
@@ -728,14 +664,7 @@
      "stop": 9.1388,
      "target": 12.4237,
      "rr": 3.0,
-     "risk_pct": 8.25,
-     "canonical_levels": {
-      "entry": 9.96,
-      "stop": 9.1388,
-      "target": 12.4237,
-      "rule_ar": "ابتلاع صاعد (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 8.25
     }
    ]
   },
@@ -796,14 +725,7 @@
      "stop": 11.7749,
      "target": 18.8753,
      "rr": 3.0,
-     "risk_pct": 13.1,
-     "canonical_levels": {
-      "entry": 13.55,
-      "stop": 11.7749,
-      "target": 18.8753,
-      "rule_ar": "CCI بيعدي ١٠٠ (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 13.1
     },
     {
      "symbol": "ARAB",
@@ -817,15 +739,7 @@
      "stop": 0.2544,
      "target": 0.3889,
      "rr": 3.0,
-     "risk_pct": 11.68,
-     "canonical_levels": {
-      "entry": 0.2933,
-      "stop": 0.2667,
-      "target": 0.3731,
-      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+     "risk_pct": 11.68
     },
     {
      "symbol": "SNFC",
@@ -839,14 +753,7 @@
      "stop": 11.6359,
      "target": 13.9723,
      "rr": 3.0,
-     "risk_pct": 4.78,
-     "canonical_levels": {
-      "entry": 12.22,
-      "stop": 11.6359,
-      "target": 13.9723,
-      "rule_ar": "ابتلاع صاعد (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 4.78
     }
    ]
   },
@@ -1091,14 +998,7 @@
      "stop": 11.6359,
      "target": 13.9723,
      "rr": 3.0,
-     "risk_pct": 4.78,
-     "canonical_levels": {
-      "entry": 12.22,
-      "stop": 11.6359,
-      "target": 13.9723,
-      "rule_ar": "ابتلاع صاعد (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 4.78
     },
     {
      "symbol": "TWSA",
@@ -1112,15 +1012,7 @@
      "stop": 5.5899,
      "target": 11.6302,
      "rr": 3.0,
-     "risk_pct": 21.27,
-     "canonical_levels": {
-      "entry": 6.7,
-      "stop": 6.1093,
-      "target": 8.4721,
-      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+     "risk_pct": 21.27
     },
     {
      "symbol": "AMPI",
@@ -1134,15 +1026,7 @@
      "stop": 2.1655,
      "target": 4.1836,
      "rr": 3.0,
-     "risk_pct": 18.9,
-     "canonical_levels": {
-      "entry": 2.65,
-      "stop": 2.5273,
-      "target": 3.0181,
-      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+     "risk_pct": 18.9
     }
    ]
   },
@@ -1180,14 +1064,7 @@
      "stop": 11.6359,
      "target": 13.9723,
      "rr": 3.0,
-     "risk_pct": 4.78,
-     "canonical_levels": {
-      "entry": 12.22,
-      "stop": 11.6359,
-      "target": 13.9723,
-      "rule_ar": "ابتلاع صاعد (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 4.78
     }
    ]
   },
@@ -1225,15 +1102,7 @@
      "stop": 0.2544,
      "target": 0.3889,
      "rr": 3.0,
-     "risk_pct": 11.68,
-     "canonical_levels": {
-      "entry": 0.2933,
-      "stop": 0.2667,
-      "target": 0.3731,
-      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+     "risk_pct": 11.68
     },
     {
      "symbol": "SAUD",
@@ -1247,14 +1116,7 @@
      "stop": 22.246,
      "target": 24.6621,
      "rr": 3.0,
-     "risk_pct": 2.64,
-     "canonical_levels": {
-      "entry": 22.85,
-      "stop": 22.246,
-      "target": 24.6621,
-      "rule_ar": "قمة أعلى وقاع أعلى (داو) (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 2.64
     }
    ]
   },
@@ -1264,18 +1126,18 @@
    "rule_ar": "كسر أعلى ٢٠ جلسة ونسبة الأسهم فوق متوسط ٢٠ في السوق ≥ ٦٠٪.",
    "book": "داو",
    "family": "نظرية داو",
-   "verdict": "شغالة",
-   "n": 2418,
-   "expectancy_pct": 1.716,
-   "pf": 1.54,
-   "lift_x": 1.69,
+   "verdict": "مش شغالة",
+   "n": 2987,
+   "expectancy_pct": -1.208,
+   "pf": 0.74,
+   "lift_x": 2.01,
    "reason_ar": "توقع 1.716٪، معامل ربح 1.54، رفع 1.69×.",
    "frame": "يومي",
-   "frame_verdict_ar": "شغالة",
+   "frame_verdict_ar": "مش شغالة",
    "qualified_n": 0,
-   "cap": 10,
-   "recommendable": true,
-   "label_ar": null,
+   "cap": 5,
+   "recommendable": false,
+   "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
    "gated_out": [],
    "gated_out_n": 0,
@@ -1609,18 +1471,18 @@
    "rule_ar": "ادخل، وضع الهدف عند ٣×المسافة إلى الوقف، واخرج عند الهدف أو الوقف أو بعد ١٠ جلسات.",
    "book": "",
    "family": "أساسيات المحرك",
-   "verdict": "شغالة",
+   "verdict": "غير قابلة للحكم",
    "n": 306,
    "expectancy_pct": 1.551,
    "pf": 1.32,
    "lift_x": null,
    "reason_ar": "المخروج المعتمد: 306 صفقة، تراجع 659 نقطة مئوية تراكمية.",
    "frame": "يومي",
-   "frame_verdict_ar": "شغالة",
+   "frame_verdict_ar": "غير قابلة للحكم",
    "qualified_n": 0,
-   "cap": 10,
-   "recommendable": true,
-   "label_ar": null,
+   "cap": 5,
+   "recommendable": false,
+   "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
    "gated_out": [],
    "gated_out_n": 0,
@@ -1632,18 +1494,18 @@
    "rule_ar": "نفس الهدف ٣×المخاطرة لكن الاحتفاظ ٢٠ جلسة بدل ١٠.",
    "book": "",
    "family": "أساسيات المحرك",
-   "verdict": "شغالة",
+   "verdict": "غير قابلة للحكم",
    "n": 306,
    "expectancy_pct": 2.303,
    "pf": 1.35,
    "lift_x": null,
    "reason_ar": "توقع أعلى (+2.30 مقابل +1.55) لكن التراجع يقفز من 659 إلى 1121 — مقايضة واضحة لا تحسين.",
    "frame": "يومي",
-   "frame_verdict_ar": "شغالة",
+   "frame_verdict_ar": "غير قابلة للحكم",
    "qualified_n": 0,
-   "cap": 10,
-   "recommendable": true,
-   "label_ar": null,
+   "cap": 5,
+   "recommendable": false,
+   "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
    "gated_out": [],
    "gated_out_n": 0,
@@ -2154,8 +2016,7 @@
    "gated_out": [
     {
      "symbol": "UPMS",
-     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 116,466 جنيه — أقل من 250,000 جنيه.",
-     "currency": "EGP"
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 116,466 جنيه — أقل من 250,000 جنيه."
     }
    ],
    "gated_out_n": 1,
@@ -2172,15 +2033,7 @@
      "stop": 17.0606,
      "target": 25.0183,
      "rr": 3.0,
-     "risk_pct": 10.44,
-     "canonical_levels": {
-      "entry": 19.2893,
-      "stop": 18.5767,
-      "target": 21.4271,
-      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+     "risk_pct": 10.44
     },
     {
      "symbol": "VERT",
@@ -2194,14 +2047,7 @@
      "stop": 2.8389,
      "target": 5.1633,
      "rr": 3.0,
-     "risk_pct": 16.99,
-     "canonical_levels": {
-      "entry": 3.42,
-      "stop": 2.8389,
-      "target": 5.1633,
-      "rule_ar": "مطرقة (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 16.99
     },
     {
      "symbol": "ADRI",
@@ -2215,15 +2061,7 @@
      "stop": 10.0096,
      "target": 12.1311,
      "rr": 3.0,
-     "risk_pct": 5.03,
-     "canonical_levels": {
-      "entry": 10.5103,
-      "stop": 10.2485,
-      "target": 11.2957,
-      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+     "risk_pct": 5.03
     }
    ]
   },
@@ -2399,14 +2237,7 @@
      "stop": 11.7749,
      "target": 18.8753,
      "rr": 3.0,
-     "risk_pct": 13.1,
-     "canonical_levels": {
-      "entry": 13.55,
-      "stop": 11.7749,
-      "target": 18.8753,
-      "rule_ar": "CCI بيعدي ١٠٠ (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 13.1
     },
     {
      "symbol": "CICH",
@@ -2420,14 +2251,7 @@
      "stop": 9.1388,
      "target": 12.4237,
      "rr": 3.0,
-     "risk_pct": 8.25,
-     "canonical_levels": {
-      "entry": 9.96,
-      "stop": 9.1388,
-      "target": 12.4237,
-      "rule_ar": "ابتلاع صاعد (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 8.25
     },
     {
      "symbol": "MIPH",
@@ -2441,14 +2265,7 @@
      "stop": 721.7829,
      "target": 904.7713,
      "rr": 3.0,
-     "risk_pct": 5.96,
-     "canonical_levels": {
-      "entry": 767.53,
-      "stop": 721.7829,
-      "target": 904.7713,
-      "rule_ar": "كسر سحابة إيشيموكو (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 5.96
     },
     {
      "symbol": "RTVC",
@@ -2462,14 +2279,7 @@
      "stop": 2.9235,
      "target": 3.6696,
      "rr": 3.0,
-     "risk_pct": 6.0,
-     "canonical_levels": {
-      "entry": 3.11,
-      "stop": 2.9235,
-      "target": 3.6696,
-      "rule_ar": "كسر سحابة إيشيموكو (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 6.0
     }
    ]
   },
@@ -2594,18 +2404,18 @@
    "rule_ar": "كسر أعلى ٢٠ جلسة وتغير الذهب ٢٠ جلسة موجب.",
    "book": "كلاسيكي",
    "family": "إنترماركت",
-   "verdict": "شغالة",
+   "verdict": "غير قابلة للحكم",
    "n": 2517,
    "expectancy_pct": 1.143,
    "pf": 1.33,
    "lift_x": 1.62,
    "reason_ar": "توقع 1.143٪، معامل ربح 1.33، رفع 1.62×.",
    "frame": "يومي",
-   "frame_verdict_ar": "شغالة",
+   "frame_verdict_ar": "غير قابلة للحكم",
    "qualified_n": 0,
-   "cap": 10,
-   "recommendable": true,
-   "label_ar": null,
+   "cap": 5,
+   "recommendable": false,
+   "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
    "gated_out": [],
    "gated_out_n": 0,
@@ -2640,18 +2450,18 @@
    "rule_ar": "إغلاق يكسر أعلى ٢٠ جلسة وتغير الدولار/جنيه في ٢٠ جلسة سالب (الجنيه بيتقوى).",
    "book": "كلاسيكي",
    "family": "إنترماركت",
-   "verdict": "شغالة",
+   "verdict": "غير قابلة للحكم",
    "n": 2639,
    "expectancy_pct": 1.336,
    "pf": 1.39,
    "lift_x": 1.63,
    "reason_ar": "توقع 1.336٪، معامل ربح 1.39، رفع 1.63×.",
    "frame": "يومي",
-   "frame_verdict_ar": "شغالة",
+   "frame_verdict_ar": "غير قابلة للحكم",
    "qualified_n": 0,
-   "cap": 10,
-   "recommendable": true,
-   "label_ar": null,
+   "cap": 5,
+   "recommendable": false,
+   "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
    "gated_out": [],
    "gated_out_n": 0,
@@ -2806,14 +2616,7 @@
      "stop": 11.6359,
      "target": 13.9723,
      "rr": 3.0,
-     "risk_pct": 4.78,
-     "canonical_levels": {
-      "entry": 12.22,
-      "stop": 11.6359,
-      "target": 13.9723,
-      "rule_ar": "ابتلاع صاعد (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 4.78
     }
    ]
   },
@@ -2823,18 +2626,18 @@
    "rule_ar": "نفس الإشارة، والخروج بإغلاق الجلسة الثالثة.",
    "book": "كلاسيكي",
    "family": "حد سعري",
-   "verdict": "شغالة",
-   "n": 351,
-   "expectancy_pct": 2.433,
-   "pf": 2.35,
-   "lift_x": null,
+   "verdict": "مش شغالة",
+   "n": 534,
+   "expectancy_pct": -1.661,
+   "pf": 0.62,
+   "lift_x": 0.67,
    "reason_ar": "توقع 2.433٪، معامل ربح 2.35 (الرفع مش محسوب في الدفعة دي).",
    "frame": "يومي",
-   "frame_verdict_ar": "شغالة",
+   "frame_verdict_ar": "مش شغالة",
    "qualified_n": 0,
-   "cap": 10,
-   "recommendable": true,
-   "label_ar": null,
+   "cap": 5,
+   "recommendable": false,
+   "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
    "gated_out": [],
    "gated_out_n": 0,
@@ -3058,15 +2861,7 @@
      "stop": 5.5899,
      "target": 11.6302,
      "rr": 3.0,
-     "risk_pct": 21.27,
-     "canonical_levels": {
-      "entry": 6.7,
-      "stop": 6.1093,
-      "target": 8.4721,
-      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+     "risk_pct": 21.27
     },
     {
      "symbol": "EPCO",
@@ -3080,14 +2875,7 @@
      "stop": 7.8992,
      "target": 9.2623,
      "rr": 3.0,
-     "risk_pct": 4.14,
-     "canonical_levels": {
-      "entry": 8.24,
-      "stop": 7.8992,
-      "target": 9.2623,
-      "rule_ar": "تقاطع متوسط ١٠ فوق ٢٠ (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 4.14
     },
     {
      "symbol": "RTVC",
@@ -3101,14 +2889,7 @@
      "stop": 2.9235,
      "target": 3.6696,
      "rr": 3.0,
-     "risk_pct": 6.0,
-     "canonical_levels": {
-      "entry": 3.11,
-      "stop": 2.9235,
-      "target": 3.6696,
-      "rule_ar": "كسر سحابة إيشيموكو (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 6.0
     }
    ]
   },
@@ -3192,14 +2973,7 @@
      "stop": 6.7091,
      "target": 7.9126,
      "rr": 3.0,
-     "risk_pct": 4.29,
-     "canonical_levels": {
-      "entry": 7.01,
-      "stop": 6.7091,
-      "target": 7.9126,
-      "rule_ar": "تقاطع متوسط ٢٠ فوق ٥٠ (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 4.29
     },
     {
      "symbol": "MPCO",
@@ -3213,14 +2987,7 @@
      "stop": 2.0265,
      "target": 2.7204,
      "rr": 3.0,
-     "risk_pct": 7.88,
-     "canonical_levels": {
-      "entry": 2.2,
-      "stop": 2.0265,
-      "target": 2.7204,
-      "rule_ar": "تقاطع متوسط ٢٠ فوق ٥٠ (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 7.88
     },
     {
      "symbol": "EBSC",
@@ -3234,14 +3001,7 @@
      "stop": 1.5318,
      "target": 1.8046,
      "rr": 3.0,
-     "risk_pct": 4.26,
-     "canonical_levels": {
-      "entry": 1.6,
-      "stop": 1.5318,
-      "target": 1.8046,
-      "rule_ar": "تقاطع متوسط ٢٠ فوق ٥٠ (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 4.26
     }
    ]
   },
@@ -3463,14 +3223,7 @@
      "stop": 167.1372,
      "target": 224.2285,
      "rr": 3.0,
-     "risk_pct": 7.87,
-     "canonical_levels": {
-      "entry": 181.41,
-      "stop": 167.1372,
-      "target": 224.2285,
-      "rule_ar": "نجمة الصباح (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 7.87
     },
     {
      "symbol": "ADCI",
@@ -3484,14 +3237,7 @@
      "stop": 207.8141,
      "target": 244.4377,
      "rr": 3.0,
-     "risk_pct": 4.22,
-     "canonical_levels": {
-      "entry": 216.97,
-      "stop": 207.8141,
-      "target": 244.4377,
-      "rule_ar": "نجمة الصباح (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 4.22
     },
     {
      "symbol": "INFI",
@@ -3505,14 +3251,7 @@
      "stop": 125.7373,
      "target": 176.9881,
      "rr": 3.0,
-     "risk_pct": 9.25,
-     "canonical_levels": {
-      "entry": 138.55,
-      "stop": 125.7373,
-      "target": 176.9881,
-      "rule_ar": "نجمة الصباح (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 9.25
     }
    ]
   },
@@ -3875,7 +3614,7 @@
    "reason_ar": "توقع موجب 0.622٪ لكن دون شرط الشغل (معامل ربح 1.20، رفع 1.05).",
    "frame": "يومي",
    "frame_verdict_ar": "ضعيفة",
-   "qualified_n": 32,
+   "qualified_n": 31,
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
@@ -3883,8 +3622,7 @@
    "gated_out": [
     {
      "symbol": "UTOP",
-     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 227,831 جنيه — أقل من 250,000 جنيه.",
-     "currency": "EGP"
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 227,831 جنيه — أقل من 250,000 جنيه."
     }
    ],
    "gated_out_n": 2,
@@ -3901,14 +3639,7 @@
      "stop": 105.3183,
      "target": 120.0451,
      "rr": 3.0,
-     "risk_pct": 3.38,
-     "canonical_levels": {
-      "entry": 109.0,
-      "stop": 105.3183,
-      "target": 120.0451,
-      "rule_ar": "ابتلاع صاعد (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 3.38
     },
     {
      "symbol": "CPCI",
@@ -3922,14 +3653,7 @@
      "stop": 425.5515,
      "target": 671.0255,
      "rr": 3.0,
-     "risk_pct": 12.6,
-     "canonical_levels": {
-      "entry": 486.92,
-      "stop": 425.5515,
-      "target": 671.0255,
-      "rule_ar": "ابتلاع صاعد (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 12.6
     },
     {
      "symbol": "OCPH",
@@ -3943,14 +3667,7 @@
      "stop": 167.1372,
      "target": 224.2285,
      "rr": 3.0,
-     "risk_pct": 7.87,
-     "canonical_levels": {
-      "entry": 181.41,
-      "stop": 167.1372,
-      "target": 224.2285,
-      "rule_ar": "نجمة الصباح (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 7.87
     },
     {
      "symbol": "EASB",
@@ -3964,14 +3681,7 @@
      "stop": 5.0916,
      "target": 6.6052,
      "rr": 3.0,
-     "risk_pct": 6.92,
-     "canonical_levels": {
-      "entry": 5.47,
-      "stop": 5.0916,
-      "target": 6.6052,
-      "rule_ar": "ارتداد من البيفوت (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 6.92
     },
     {
      "symbol": "SNFC",
@@ -3985,14 +3695,7 @@
      "stop": 11.6359,
      "target": 13.9723,
      "rr": 3.0,
-     "risk_pct": 4.78,
-     "canonical_levels": {
-      "entry": 12.22,
-      "stop": 11.6359,
-      "target": 13.9723,
-      "rule_ar": "ابتلاع صاعد (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 4.78
     }
    ]
   },
@@ -4145,14 +3848,7 @@
      "stop": 694.8019,
      "target": 773.5943,
      "rr": 3.0,
-     "risk_pct": 2.76,
-     "canonical_levels": {
-      "entry": 714.5,
-      "stop": 694.8019,
-      "target": 773.5943,
-      "rule_ar": "أول إغلاق فوق متوسط ٢٠٠ (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 2.76
     }
    ]
   },
@@ -4392,18 +4088,18 @@
    "rule_ar": "عائد السهم ٢٠ جلسة يزيد على متوسط السوق بـ١٠ نقاط، وإغلاق يكسر أعلى ٢٠ جلسة.",
    "book": "كلاسيكي",
    "family": "قوة نسبية",
-   "verdict": "شغالة",
-   "n": 2602,
-   "expectancy_pct": 1.298,
-   "pf": 1.33,
-   "lift_x": 1.93,
+   "verdict": "مش شغالة",
+   "n": 3253,
+   "expectancy_pct": -2.182,
+   "pf": 0.61,
+   "lift_x": 2.2,
    "reason_ar": "توقع 1.298٪، معامل ربح 1.33، رفع 1.93.",
    "frame": "يومي",
-   "frame_verdict_ar": "شغالة",
+   "frame_verdict_ar": "مش شغالة",
    "qualified_n": 0,
-   "cap": 10,
-   "recommendable": true,
-   "label_ar": null,
+   "cap": 5,
+   "recommendable": false,
+   "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
    "gated_out": [],
    "gated_out_n": 0,
@@ -4443,14 +4139,7 @@
      "stop": 425.5515,
      "target": 671.0255,
      "rr": 3.0,
-     "risk_pct": 12.6,
-     "canonical_levels": {
-      "entry": 486.92,
-      "stop": 425.5515,
-      "target": 671.0255,
-      "rule_ar": "ابتلاع صاعد (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 12.6
     },
     {
      "symbol": "LCSW",
@@ -4464,14 +4153,7 @@
      "stop": 29.5318,
      "target": 38.6045,
      "rr": 3.0,
-     "risk_pct": 7.13,
-     "canonical_levels": {
-      "entry": 31.8,
-      "stop": 29.5318,
-      "target": 38.6045,
-      "rule_ar": "RSI بيرجع فوق ٣٠ (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 7.13
     },
     {
      "symbol": "EXPA",
@@ -4485,14 +4167,7 @@
      "stop": 12.5889,
      "target": 14.6334,
      "rr": 3.0,
-     "risk_pct": 3.9,
-     "canonical_levels": {
-      "entry": 13.1,
-      "stop": 12.5889,
-      "target": 14.6334,
-      "rule_ar": "RSI بيرجع فوق ٣٠ (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 3.9
     }
    ]
   },
@@ -4553,14 +4228,7 @@
      "stop": 11.6359,
      "target": 13.9723,
      "rr": 3.0,
-     "risk_pct": 4.78,
-     "canonical_levels": {
-      "entry": 12.22,
-      "stop": 11.6359,
-      "target": 13.9723,
-      "rule_ar": "ابتلاع صاعد (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 4.78
     }
    ]
   },
@@ -4616,18 +4284,18 @@
    "rule_ar": "القطاع من أقوى ٣ قطاعات بمتوسط عائد ٢٠ جلسة، والسهم أسبق من متوسط قطاعه، وإغلاق يكسر أعلى ٢٠ جلسة.",
    "book": "كلاسيكي",
    "family": "قوة القطاع",
-   "verdict": "شغالة",
+   "verdict": "غير قابلة للحكم",
    "n": 640,
    "expectancy_pct": 1.284,
    "pf": 1.34,
    "lift_x": 1.98,
    "reason_ar": "توقع 1.284٪، معامل ربح 1.34، رفع 1.98.",
    "frame": "يومي",
-   "frame_verdict_ar": "شغالة",
+   "frame_verdict_ar": "غير قابلة للحكم",
    "qualified_n": 0,
-   "cap": 10,
-   "recommendable": true,
-   "label_ar": null,
+   "cap": 5,
+   "recommendable": false,
+   "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
    "gated_out": [],
    "gated_out_n": 0,
@@ -4662,18 +4330,18 @@
    "rule_ar": "بنية صاعدة (قمم وقيعان صاعدة) وإغلاق يكسر آخر قمة سوينج مؤكدة لأول مرة.",
    "book": "SMC",
    "family": "SMC/ICT",
-   "verdict": "شغالة",
-   "n": 838,
-   "expectancy_pct": 1.35,
-   "pf": 1.42,
-   "lift_x": 1.48,
+   "verdict": "مش شغالة",
+   "n": 1271,
+   "expectancy_pct": -2.56,
+   "pf": 0.53,
+   "lift_x": 1.61,
    "reason_ar": "توقع 1.350٪، معامل ربح 1.42، رفع 1.48.",
    "frame": "يومي",
-   "frame_verdict_ar": "شغالة",
+   "frame_verdict_ar": "مش شغالة",
    "qualified_n": 0,
-   "cap": 10,
-   "recommendable": true,
-   "label_ar": null,
+   "cap": 5,
+   "recommendable": false,
+   "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
    "gated_out": [],
    "gated_out_n": 0,
@@ -4908,8 +4576,7 @@
    "gated_out": [
     {
      "symbol": "UTOP",
-     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 227,831 جنيه — أقل من 250,000 جنيه.",
-     "currency": "EGP"
+     "gate_ar": "أرضية السيولة: متوسط تداول ٢٠ جلسة 227,831 جنيه — أقل من 250,000 جنيه."
     }
    ],
    "gated_out_n": 2,
@@ -4926,14 +4593,7 @@
      "stop": 425.5515,
      "target": 671.0255,
      "rr": 3.0,
-     "risk_pct": 12.6,
-     "canonical_levels": {
-      "entry": 486.92,
-      "stop": 425.5515,
-      "target": 671.0255,
-      "rule_ar": "ابتلاع صاعد (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 12.6
     },
     {
      "symbol": "OCPH",
@@ -4947,14 +4607,7 @@
      "stop": 167.1372,
      "target": 224.2285,
      "rr": 3.0,
-     "risk_pct": 7.87,
-     "canonical_levels": {
-      "entry": 181.41,
-      "stop": 167.1372,
-      "target": 224.2285,
-      "rule_ar": "نجمة الصباح (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 7.87
     },
     {
      "symbol": "EASB",
@@ -4968,14 +4621,7 @@
      "stop": 5.0916,
      "target": 6.6052,
      "rr": 3.0,
-     "risk_pct": 6.92,
-     "canonical_levels": {
-      "entry": 5.47,
-      "stop": 5.0916,
-      "target": 6.6052,
-      "rule_ar": "ارتداد من البيفوت (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 6.92
     },
     {
      "symbol": "PRCL",
@@ -4989,14 +4635,7 @@
      "stop": 16.2037,
      "target": 21.389,
      "rr": 3.0,
-     "risk_pct": 7.41,
-     "canonical_levels": {
-      "entry": 17.5,
-      "stop": 16.2037,
-      "target": 21.389,
-      "rule_ar": "ستوكاستك بيطلع من ٢٠ (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 7.41
     },
     {
      "symbol": "EXPA",
@@ -5010,14 +4649,7 @@
      "stop": 12.5889,
      "target": 14.6334,
      "rr": 3.0,
-     "risk_pct": 3.9,
-     "canonical_levels": {
-      "entry": 13.1,
-      "stop": 12.5889,
-      "target": 14.6334,
-      "rule_ar": "RSI بيرجع فوق ٣٠ (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 3.9
     }
    ]
   },
@@ -5101,14 +4733,7 @@
      "stop": 105.3183,
      "target": 120.0451,
      "rr": 3.0,
-     "risk_pct": 3.38,
-     "canonical_levels": {
-      "entry": 109.0,
-      "stop": 105.3183,
-      "target": 120.0451,
-      "rule_ar": "ابتلاع صاعد (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 3.38
     },
     {
      "symbol": "ADCI",
@@ -5122,14 +4747,7 @@
      "stop": 207.8141,
      "target": 244.4377,
      "rr": 3.0,
-     "risk_pct": 4.22,
-     "canonical_levels": {
-      "entry": 216.97,
-      "stop": 207.8141,
-      "target": 244.4377,
-      "rule_ar": "نجمة الصباح (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 4.22
     },
     {
      "symbol": "NINH",
@@ -5143,14 +4761,7 @@
      "stop": 12.8066,
      "target": 14.2202,
      "rr": 3.0,
-     "risk_pct": 2.69,
-     "canonical_levels": {
-      "entry": 13.16,
-      "stop": 12.8066,
-      "target": 14.2202,
-      "rule_ar": "انقلاب SuperTrend (٣×ATR) (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 2.69
     },
     {
      "symbol": "ORAS",
@@ -5164,14 +4775,7 @@
      "stop": 694.8019,
      "target": 773.5943,
      "rr": 3.0,
-     "risk_pct": 2.76,
-     "canonical_levels": {
-      "entry": 714.5,
-      "stop": 694.8019,
-      "target": 773.5943,
-      "rule_ar": "أول إغلاق فوق متوسط ٢٠٠ (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 2.76
     },
     {
      "symbol": "EXPA",
@@ -5185,14 +4789,7 @@
      "stop": 12.5889,
      "target": 14.6334,
      "rr": 3.0,
-     "risk_pct": 3.9,
-     "canonical_levels": {
-      "entry": 13.1,
-      "stop": 12.5889,
-      "target": 14.6334,
-      "rule_ar": "RSI بيرجع فوق ٣٠ (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
+     "risk_pct": 3.9
     }
    ]
   },
@@ -5340,18 +4937,18 @@
    "rule_ar": "تريكس (١٥) يعبر فوق الصفر.",
    "book": "كلاسيكي",
    "family": "مؤشرات إضافية",
-   "verdict": "شغالة",
-   "n": 845,
-   "expectancy_pct": 1.262,
-   "pf": 1.46,
-   "lift_x": 1.23,
+   "verdict": "مش شغالة",
+   "n": 1203,
+   "expectancy_pct": -1.037,
+   "pf": 0.71,
+   "lift_x": 1.07,
    "reason_ar": "توقع 1.262٪، معامل ربح 1.46، رفع 1.23×.",
    "frame": "يومي",
-   "frame_verdict_ar": "شغالة",
+   "frame_verdict_ar": "مش شغالة",
    "qualified_n": 0,
-   "cap": 10,
-   "recommendable": true,
-   "label_ar": null,
+   "cap": 5,
+   "recommendable": false,
+   "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
    "gated_out": [],
    "gated_out_n": 0,
@@ -5455,18 +5052,18 @@
    "rule_ar": "٣ إغلاقات متتالية فوق أعلى منطقة القيمة.",
    "book": "حجم وتدفق",
    "family": "البروفايل الحجمي",
-   "verdict": "شغالة",
-   "n": 1816,
-   "expectancy_pct": 1.05,
-   "pf": 1.33,
-   "lift_x": null,
+   "verdict": "مش شغالة",
+   "n": 15003,
+   "expectancy_pct": -1.718,
+   "pf": 0.62,
+   "lift_x": 1.1,
    "reason_ar": "توقع 1.050٪، معامل ربح 1.33 (الرفع مش محسوب في الدفعة دي).",
    "frame": "يومي",
-   "frame_verdict_ar": "شغالة",
+   "frame_verdict_ar": "مش شغالة",
    "qualified_n": 0,
-   "cap": 10,
-   "recommendable": true,
-   "label_ar": null,
+   "cap": 5,
+   "recommendable": false,
+   "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
    "empty_note_ar": "مفيش سهم حقق شرط القاعدة النهاردة.",
    "gated_out": [],
    "gated_out_n": 0,
@@ -5532,7 +5129,7 @@
    "reason_ar": "توقع موجب 0.371٪ لكن دون شرط الشغل (معامل ربح 1.12، رفع 1.01).",
    "frame": "يومي",
    "frame_verdict_ar": "ضعيفة",
-   "qualified_n": 4,
+   "qualified_n": 3,
    "cap": 5,
    "recommendable": false,
    "label_ar": "قاعدة مقاسة غير رابحة — للمتابعة فقط، مش توصية.",
@@ -5552,15 +5149,7 @@
      "stop": 10.0096,
      "target": 12.1311,
      "rr": 3.0,
-     "risk_pct": 5.03,
-     "canonical_levels": {
-      "entry": 10.5103,
-      "stop": 10.2485,
-      "target": 11.2957,
-      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+     "risk_pct": 5.03
     },
     {
      "symbol": "ACAP",
@@ -5574,36 +5163,7 @@
      "stop": 5.9445,
      "target": 7.5664,
      "rr": 3.0,
-     "risk_pct": 6.39,
-     "canonical_levels": {
-      "entry": 6.35,
-      "stop": 5.9445,
-      "target": 7.5664,
-      "rule_ar": "تباعد سعر/حجم (library-picks)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم."
-    },
-    {
-     "symbol": "MMAT",
-     "close": 5.29,
-     "currency": "EGP",
-     "avg_turnover_egp_20": 674423,
-     "avg_volume_20": 137665,
-     "tradability": "متداول",
-     "volume_ratio": 0.13,
-     "entry": 5.29,
-     "stop": 4.739,
-     "target": 6.943,
-     "rr": 3.0,
-     "risk_pct": 10.42,
-     "canonical_levels": {
-      "entry": 5.27,
-      "stop": 5.0347,
-      "target": 5.9759,
-      "rule_ar": "مستوى موحّد من الخلاصة (mix)"
-     },
-     "levels_scope_ar": "مستويات القاعدة نفسها على فريمها — مش المستوى المعروض للسهم.",
-     "levels_differ_ar": "قاعدة المكتبة ليها مستوياتها على شمعتها، والمستوى المعروض هو مستوى السهم الموحّد — الأرقام في حقول الصف."
+     "risk_pct": 6.39
     }
    ]
   },
@@ -5792,31 +5352,6 @@
    "picks": []
   }
  ],
- "stamp_note_ar": "الطابع ده وقت كتابة الملف نفسه.",
- "currency": {
-  "rule_ar": "الجنيه المصري فقط: أي سهم بعملة أخرى يُستبعد من الكون قبل أي حساب.",
-  "source_column": "currency (TradingView scanner)",
-  "scanner_rows": 298,
-  "egp_rows": 282,
-  "analyzed_rows": 253,
-  "excluded_n": 16,
-  "excluded": [
-   {
-    "symbol": "ELAB",
-    "currency": "USD"
-   },
-   {
-    "symbol": "ENPI",
-    "currency": "USD"
-   },
-   {
-    "symbol": "PMSC",
-    "currency": "USD"
-   }
-  ],
-  "unknown_n": 0,
-  "unknown": []
- },
  "universe_n": 228,
  "universe_excluded_n": 40,
  "universe_total_n": 268,

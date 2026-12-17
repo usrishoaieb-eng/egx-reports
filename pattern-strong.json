@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-17T12:31:38.487Z",
+ "updated": "2026-12-17T13:02:00.969Z",
  "frames": [
   "60",
   "240",
@@ -17,22 +17,22 @@
  },
  "counts": {
   "symbols": 298,
-  "rows": 2,
+  "rows": 7,
   "byFrame": {
    "60": {
-    "det": 17,
-    "gated": 17,
-    "fresh": 15
+    "det": 28,
+    "gated": 27,
+    "fresh": 25
    },
    "240": {
-    "det": 9,
-    "gated": 8,
-    "fresh": 3
+    "det": 15,
+    "gated": 14,
+    "fresh": 13
    },
    "1D": {
-    "det": 12,
-    "gated": 11,
-    "fresh": 10
+    "det": 15,
+    "gated": 15,
+    "fresh": 5
    },
    "1W": {
     "det": 18,
@@ -46,48 +46,111 @@
    }
   },
   "forming": 0,
-  "strong": 1,
-  "qualifying": 2,
+  "strong": 2,
+  "qualifying": 7,
   "suspect": 0
  },
  "items": [
   {
-   "sym": "ETEL",
-   "name": "Telecom Egypt",
-   "k": "dtl",
-   "pat": "كسر خط اتجاه هابط (بحجم)",
+   "sym": "ELEC",
+   "name": "Electro Cable Egypt",
+   "k": "ihs",
+   "pat": "رأس وكتفين مقلوب",
+   "shape": "∧",
+   "tf": "1D",
+   "tfAr": "يومي",
+   "state": "مؤكد",
+   "cd": "2026-12-17",
+   "entry": 1.488,
+   "stop": 1.453,
+   "t1": 1.6,
+   "t2": 1.64,
+   "rr": 3.17,
+   "stopPct": 2.37,
+   "entryKind": "breakout",
+   "frameCount": 1,
+   "also": [],
+   "frames": [
+    {
+     "tf": "1D",
+     "tfAr": "يومي",
+     "cd": "2026-12-17",
+     "state": "مؤكد",
+     "entry": 1.488,
+     "stop": 1.453,
+     "t1": 1.6,
+     "t2": 1.64,
+     "rr": 3.17,
+     "stopPct": 2.37,
+     "entryKind": "breakout",
+     "pats": [
+      {
+       "k": "ihs",
+       "pat": "رأس وكتفين مقلوب",
+       "rr": 3.17,
+       "state": "مؤكد",
+       "approx": false
+      }
+     ]
+    }
+   ],
+   "tier": "قوي",
+   "suspect": false,
+   "suspectReason": null,
+   "forming": false,
+   "approx": false
+  },
+  {
+   "sym": "PRMH",
+   "name": "Prime Holding",
+   "k": "fchan",
+   "pat": "قناة هابطة (كسر لفوق)",
    "shape": "↗",
    "tf": "60",
    "tfAr": "ساعة",
    "state": "اكتمل من شمعة واحدة",
    "cd": "2026-12-17",
-   "entry": 138.081,
-   "stop": 135.429,
-   "t1": 144.2,
-   "t2": 150.12,
-   "rr": 2.31,
-   "stopPct": 1.92,
+   "entry": 1.925,
+   "stop": 1.861,
+   "t1": 2.06,
+   "t2": 2.12,
+   "rr": 2.1,
+   "stopPct": 3.34,
    "entryKind": "breakout",
    "frameCount": 1,
-   "also": [],
+   "also": [
+    {
+     "k": "dtl",
+     "pat": "كسر خط اتجاه هابط (بحجم)",
+     "rr": 2.1,
+     "tf": "60"
+    }
+   ],
    "frames": [
     {
      "tf": "60",
      "tfAr": "ساعة",
      "cd": "2026-12-17",
      "state": "اكتمل من شمعة واحدة",
-     "entry": 138.081,
-     "stop": 135.429,
-     "t1": 144.2,
-     "t2": 150.12,
-     "rr": 2.31,
-     "stopPct": 1.92,
+     "entry": 1.925,
+     "stop": 1.861,
+     "t1": 2.06,
+     "t2": 2.12,
+     "rr": 2.1,
+     "stopPct": 3.34,
      "entryKind": "breakout",
      "pats": [
       {
+       "k": "fchan",
+       "pat": "قناة هابطة (كسر لفوق)",
+       "rr": 2.1,
+       "state": "اكتمل من شمعة واحدة",
+       "approx": false
+      },
+      {
        "k": "dtl",
        "pat": "كسر خط اتجاه هابط (بحجم)",
-       "rr": 2.31,
+       "rr": 2.1,
        "state": "اكتمل من شمعة واحدة",
        "approx": false
       }
@@ -101,56 +164,267 @@
    "approx": false
   },
   {
-   "sym": "EASB",
-   "name": "Egyptian Arabian Company for Securities Brokerage EAC",
-   "k": "pierc",
-   "pat": "رمح مخترق (Piercing)",
-   "shape": "▮",
-   "tf": "1D",
-   "tfAr": "يومي",
+   "sym": "TRTO",
+   "name": "TransOceans Tours",
+   "k": "dtl",
+   "pat": "كسر خط اتجاه هابط (بحجم)",
+   "shape": "↗",
+   "tf": "240",
+   "tfAr": "٤ ساعات",
    "state": "مؤكد",
-   "cd": "2026-12-16",
-   "entry": 5.47,
-   "stop": 5.164,
-   "t1": 5.95,
-   "t2": 6.47,
-   "rr": 1.57,
-   "stopPct": 5.59,
+   "cd": "2026-12-17",
+   "entry": 0.059,
+   "stop": 0.056,
+   "t1": 0.065,
+   "t2": 0.067,
+   "rr": 1.88,
+   "stopPct": 5.42,
    "entryKind": "breakout",
-   "frameCount": 1,
+   "frameCount": 2,
    "also": [
     {
-     "k": "tweez",
-     "pat": "قاع الملقاط",
-     "rr": 1.57,
-     "tf": "1D"
+     "k": "island",
+     "pat": "جزيرة انعكاس صاعدة",
+     "rr": 1.56,
+     "tf": "60"
     }
    ],
    "frames": [
     {
-     "tf": "1D",
-     "tfAr": "يومي",
-     "cd": "2026-12-16",
+     "tf": "240",
+     "tfAr": "٤ ساعات",
+     "cd": "2026-12-17",
      "state": "مؤكد",
-     "entry": 5.47,
-     "stop": 5.164,
-     "t1": 5.95,
-     "t2": 6.47,
-     "rr": 1.57,
-     "stopPct": 5.59,
+     "entry": 0.059,
+     "stop": 0.056,
+     "t1": 0.065,
+     "t2": 0.067,
+     "rr": 1.88,
+     "stopPct": 5.42,
      "entryKind": "breakout",
      "pats": [
       {
-       "k": "pierc",
-       "pat": "رمح مخترق (Piercing)",
-       "rr": 1.57,
+       "k": "dtl",
+       "pat": "كسر خط اتجاه هابط (بحجم)",
+       "rr": 1.88,
        "state": "مؤكد",
        "approx": false
-      },
+      }
+     ]
+    },
+    {
+     "tf": "60",
+     "tfAr": "ساعة",
+     "cd": "2026-12-17",
+     "state": "مؤكد",
+     "entry": 0.059,
+     "stop": 0.056,
+     "t1": 0.064,
+     "t2": 0.067,
+     "rr": 1.56,
+     "stopPct": 5.42,
+     "entryKind": "breakout",
+     "pats": [
       {
-       "k": "tweez",
-       "pat": "قاع الملقاط",
-       "rr": 1.57,
+       "k": "island",
+       "pat": "جزيرة انعكاس صاعدة",
+       "rr": 1.56,
+       "state": "مؤكد",
+       "approx": false
+      }
+     ]
+    }
+   ],
+   "tier": "مقبول",
+   "suspect": false,
+   "suspectReason": null,
+   "forming": false,
+   "approx": false
+  },
+  {
+   "sym": "CLHO",
+   "name": "Cleopatra Hospital Company",
+   "k": "dtl",
+   "pat": "كسر خط اتجاه هابط (بحجم)",
+   "shape": "↗",
+   "tf": "60",
+   "tfAr": "ساعة",
+   "state": "مؤكد",
+   "cd": "2026-12-17",
+   "entry": 12.006,
+   "stop": 11.741,
+   "t1": 12.5,
+   "t2": 12.89,
+   "rr": 1.86,
+   "stopPct": 2.21,
+   "entryKind": "breakout",
+   "frameCount": 1,
+   "also": [],
+   "frames": [
+    {
+     "tf": "60",
+     "tfAr": "ساعة",
+     "cd": "2026-12-17",
+     "state": "مؤكد",
+     "entry": 12.006,
+     "stop": 11.741,
+     "t1": 12.5,
+     "t2": 12.89,
+     "rr": 1.86,
+     "stopPct": 2.21,
+     "entryKind": "breakout",
+     "pats": [
+      {
+       "k": "dtl",
+       "pat": "كسر خط اتجاه هابط (بحجم)",
+       "rr": 1.86,
+       "state": "مؤكد",
+       "approx": false
+      }
+     ]
+    }
+   ],
+   "tier": "مقبول",
+   "suspect": false,
+   "suspectReason": null,
+   "forming": false,
+   "approx": false
+  },
+  {
+   "sym": "ODIN",
+   "name": "ODIN Investments",
+   "k": "hnav",
+   "pat": "هارمونيك Navarro 200 صاعد - تعريف تقريبي",
+   "shape": "◆",
+   "tf": "240",
+   "tfAr": "٤ ساعات",
+   "state": "مؤكد",
+   "cd": "2026-12-17",
+   "entry": 1.95,
+   "stop": 1.861,
+   "t1": 2.11,
+   "t2": 2.28,
+   "rr": 1.79,
+   "stopPct": 4.58,
+   "entryKind": "breakout",
+   "frameCount": 1,
+   "also": [],
+   "frames": [
+    {
+     "tf": "240",
+     "tfAr": "٤ ساعات",
+     "cd": "2026-12-17",
+     "state": "مؤكد",
+     "entry": 1.95,
+     "stop": 1.861,
+     "t1": 2.11,
+     "t2": 2.28,
+     "rr": 1.79,
+     "stopPct": 4.58,
+     "entryKind": "breakout",
+     "pats": [
+      {
+       "k": "hnav",
+       "pat": "هارمونيك Navarro 200 صاعد - تعريف تقريبي",
+       "rr": 1.79,
+       "state": "مؤكد",
+       "approx": true
+      }
+     ]
+    }
+   ],
+   "tier": "مقبول",
+   "suspect": false,
+   "suspectReason": null,
+   "forming": false,
+   "approx": true
+  },
+  {
+   "sym": "GGCC",
+   "name": "Giza General Contracting & Real Estate Investment",
+   "k": "dtl",
+   "pat": "كسر خط اتجاه هابط (بحجم)",
+   "shape": "↗",
+   "tf": "240",
+   "tfAr": "٤ ساعات",
+   "state": "مؤكد",
+   "cd": "2026-12-17",
+   "entry": 0.483,
+   "stop": 0.459,
+   "t1": 0.524,
+   "t2": 0.552,
+   "rr": 1.69,
+   "stopPct": 5.03,
+   "entryKind": "breakout",
+   "frameCount": 1,
+   "also": [],
+   "frames": [
+    {
+     "tf": "240",
+     "tfAr": "٤ ساعات",
+     "cd": "2026-12-17",
+     "state": "مؤكد",
+     "entry": 0.483,
+     "stop": 0.459,
+     "t1": 0.524,
+     "t2": 0.552,
+     "rr": 1.69,
+     "stopPct": 5.03,
+     "entryKind": "breakout",
+     "pats": [
+      {
+       "k": "dtl",
+       "pat": "كسر خط اتجاه هابط (بحجم)",
+       "rr": 1.69,
+       "state": "مؤكد",
+       "approx": false
+      }
+     ]
+    }
+   ],
+   "tier": "مقبول",
+   "suspect": false,
+   "suspectReason": null,
+   "forming": false,
+   "approx": false
+  },
+  {
+   "sym": "QNBE",
+   "name": "Qatar National Bank",
+   "k": "dtl",
+   "pat": "كسر خط اتجاه هابط (بحجم)",
+   "shape": "↗",
+   "tf": "1D",
+   "tfAr": "يومي",
+   "state": "مؤكد",
+   "cd": "2026-12-17",
+   "entry": 55.317,
+   "stop": 53.74,
+   "t1": 57.9,
+   "t2": 59.8,
+   "rr": 1.64,
+   "stopPct": 2.85,
+   "entryKind": "breakout",
+   "frameCount": 1,
+   "also": [],
+   "frames": [
+    {
+     "tf": "1D",
+     "tfAr": "يومي",
+     "cd": "2026-12-17",
+     "state": "مؤكد",
+     "entry": 55.317,
+     "stop": 53.74,
+     "t1": 57.9,
+     "t2": 59.8,
+     "rr": 1.64,
+     "stopPct": 2.85,
+     "entryKind": "breakout",
+     "pats": [
+      {
+       "k": "dtl",
+       "pat": "كسر خط اتجاه هابط (بحجم)",
+       "rr": 1.64,
        "state": "مؤكد",
        "approx": false
       }

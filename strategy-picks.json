@@ -15492,5 +15492,24 @@
  "universe_total_n": 268,
  "universe_rule_ar": "كون التداول: أسهم الجنيه اللي بتتداول يومي (متوسط جلسات فيها كمية لكل أسبوع > ٢٫٠)",
  "closes_normalized_n": 9,
- "closes_normalized_ar": "9 صف إغلاقه كان من فريم أقدم — اتصحح لإغلاق شمعة الجلسة (الأصلي في frame_close)."
+ "closes_normalized_ar": "9 صف إغلاقه كان من فريم أقدم — اتصحح لإغلاق شمعة الجلسة (الأصلي في frame_close).",
+ "pre_breakout_watch": {
+  "watch_band_pct": 2.0,
+  "compression_window": 30,
+  "compression_ratio_max": 0.6,
+  "volume_min_x": 1.5,
+  "liquidity_min_egp": 1000000,
+  "funnel": {
+   "universe_n": 222,
+   "compressed_n": 5,
+   "vol_ok_n": 0,
+   "in_band_n": 0
+  },
+  "watch_note_ar": "مراقبة — لسه ما كسرش. الشرط زي الصارم بالحرف (انضغاط ≤ 60٪ من متوسط سنة + حجم ≥ 1.5×)، والسهم لسه داخل 2٪ تحت قمة نافذته. **مش إشارة تنفيذ**: بيتحول لصف في «كسر النهاردة» بس لو أغلق فوق القمة.",
+  "criterion_ar": "انضغاط ≤ 60٪ من متوسط نفس المدى على سنة · حجم ≥ 1.5× · ٠ < مسافة الكسر ≤ 2٪.",
+  "session": "2026-12-16",
+  "count": 0,
+  "screen_kind_ar": "قرب الكسر (مراقبة — مش إشارة)",
+  "rows": []
+ }
 }

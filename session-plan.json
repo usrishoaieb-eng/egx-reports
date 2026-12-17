@@ -3259,13 +3259,16 @@
   }
  ],
  "counts": {
-  "candidates": 48,
-  "candidates_no_levels": 49,
-  "rows_total": 97,
+  "candidates": 42,
+  "candidates_no_levels": 40,
+  "rows_total": 82,
   "top": 5,
-  "avoid": 90,
+  "avoid": 77,
   "carried_n": 20,
-  "counts_note_ar": "candidates = الصفوف اللي ليها دخول ووقف وهدف (اللي ينفع يتصرف عليها). الصفوف اللي بلا مستويات بتتعدّ في candidates_no_levels وبتفضل معروضة في avoid بسببها، عشان الرقم اللي تقرأه يبقى اللي تقدر تتصرف عليه."
+  "counts_note_ar": "كل عدّاد = طول مصفوفته بعد فلتر الكون. rows_total = top5 + top_rest + avoid = arrays_sum.",
+  "top5": 5,
+  "top_rest": 0,
+  "arrays_sum": 82
  },
  "method_ar": "الخطة مش قائمة جديدة: بتقرا نفس أرقام الخلاصة (mix) والمستويات المنشورة، وبتستبعد أي سهم عليه سبب تجنّب واحد على الأقل. الترتيب في top5 وفي avoid بـrank_score تنازليًا، والصفوف اللي ملهاش rank_score بتتجمّع في آخر avoid بمجموعتها المُحدّدة، ومش بتتداخل مع المرتّبة. والأسباب كلها من قياس: سيولة، بُعد الوقف، حكم أقوى قاعدة، عدد المصادر والدرجة.",
  "gates_ref": {

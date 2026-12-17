@@ -253,7 +253,7 @@
   }
  ],
  "top5_limit_n": 5,
- "top5_note_ar": "top5 حد أقصى ٥ صفوف، والنهاردة عدّى 5. الـ٢٢ الباقيين في avoid لأن عليهم سبب تجنّب واحد على الأقل — العدد الحقيقي في counts.top وcounts.avoid، ومفيش صف اتظبط عشان يكمل الخمسة.",
+ "top5_note_ar": "top5 حد أقصى ٥ صفوف، والنهاردة عدّى 5: 5 في top5 و0 في top_rest (الصفوف اللي عدّت ومش في الخمسة). والباقي 77 في avoid لأن عليهم سبب تجنّب واحد على الأقل — مفيش صف اتظبط عشان يكمل الخمسة.",
  "avoid": [
   {
    "symbol": "MENA",
@@ -3259,13 +3259,10 @@
   }
  ],
  "counts": {
-  "candidates": 42,
-  "candidates_no_levels": 40,
   "rows_total": 82,
-  "top": 5,
   "avoid": 77,
   "carried_n": 20,
-  "counts_note_ar": "كل عدّاد = طول مصفوفته بعد فلتر الكون. rows_total = top5 + top_rest + avoid = arrays_sum.",
+  "counts_note_ar": "كل عدّاد هنا = طول مصفوفة بنفس الاسم. rows_total = top5 + top_rest + avoid = arrays_sum. مفيش عدّاد «candidates» منفصل.",
   "top5": 5,
   "top_rest": 0,
   "arrays_sum": 82
@@ -3312,5 +3309,7 @@
  "universe_n": 228,
  "universe_excluded_n": 40,
  "universe_total_n": 268,
- "universe_rule_ar": "كون التداول: أسهم الجنيه اللي بتتداول يومي (متوسط جلسات فيها كمية لكل أسبوع > ٢٫٠)"
+ "universe_rule_ar": "كون التداول: أسهم الجنيه اللي بتتداول يومي (متوسط جلسات فيها كمية لكل أسبوع > ٢٫٠)",
+ "levels_breakdown_ar": "من 82 صف معروض: 42 بمستويات كاملة (دخول/وقف/هدف) و40 بلا مستويات — تقسيم للمجموع كله، مش عدّادات مستقلة.",
+ "top_rest": []
 }

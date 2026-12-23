@@ -581,7 +581,13 @@
     "GTHE",
     "ICLE",
     "MISR",
-    "MMAT"
+    "MMAT",
+    "MOIL",
+    "NDRL",
+    "SAIB",
+    "SMPP",
+    "SNFI",
+    "WATP"
    ]
   },
   {
@@ -2816,236 +2822,429 @@
  "pattern_coverage_n": 24,
  "rows": [
   {
-   "sym": "MPCI",
-   "name_ar": "ممفيس للادوية",
+   "sym": "MEPA",
+   "name_ar": "العبوات الطبية",
    "pattern_ids": [
-    "fchan",
-    "maru",
-    "dtl"
+    "tbot"
    ],
-   "pattern_name_ar": "قناة هابطة (كسر لفوق) · ماروبوزو صاعد · كسر خط اتجاه هابط بحجم",
-   "hits": 3,
-   "price": 304.0,
-   "stop": 268.3264,
-   "stop_pct": 11.73,
-   "position_size_pct": 8.5,
+   "pattern_name_ar": "قاع ثلاثي",
+   "hits": 1,
+   "price": 1.3,
+   "stop": 1.2143,
+   "stop_pct": 6.59,
+   "position_size_pct": 15.2,
    "risk_per_trade_pct": 1.0,
-   "session": "2026-12-21",
-   "for_session": "2026-12-22",
-   "rule_name_ar": "ماروبوزو صاعد",
-   "rule_id": "maru",
-   "edge_pct": 1.48,
-   "t_stat": 2.53,
-   "rule_sample_n": 4622,
-   "rank_score": 1.48,
-   "measure_source_ar": "وقف 2.5×ATR14 بأرضية 2% وبدون سقف · بدون هدف · أفق 10 جلسات · تكلفة 1% · كون 246 · 2021-12-20 إلى 2026-12-21",
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "rule_name_ar": "قاع ثلاثي",
+   "rule_id": "tbot",
+   "edge_pct": 1.233,
+   "t_stat": 2.92,
+   "rule_sample_n": 783,
+   "rank_score": 1.233,
    "rank": 1
+  }
+ ],
+ "rows_n": 1,
+ "matched_not_recommended": [
+  {
+   "sym": "ADPC",
+   "name_ar": "آراب ديري-باندا",
+   "pattern_ids": [
+    "maru",
+    "fchan"
+   ],
+   "pattern_name_ar": "ماروبوزو صاعد · قناة هابطة (كسر لفوق)",
+   "hits": 2,
+   "price": 2.86,
+   "stop": 2.6743,
+   "stop_pct": 6.49,
+   "position_size_pct": 15.4,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
   },
   {
-   "sym": "CCAP",
-   "name_ar": "القلعة للاستشارات المالية",
+   "sym": "APPC",
+   "name_ar": "العبوات الدوائية المتطورة",
    "pattern_ids": [
     "maru"
    ],
    "pattern_name_ar": "ماروبوزو صاعد",
    "hits": 1,
-   "price": 5.78,
-   "stop": 5.2328,
-   "stop_pct": 9.47,
-   "position_size_pct": 10.6,
+   "price": 1.18,
+   "stop": 0.9389,
+   "stop_pct": 20.43,
+   "position_size_pct": 4.9,
    "risk_per_trade_pct": 1.0,
-   "session": "2026-12-21",
-   "for_session": "2026-12-22",
-   "rule_name_ar": "ماروبوزو صاعد",
-   "rule_id": "maru",
-   "edge_pct": 1.48,
-   "t_stat": 2.53,
-   "rule_sample_n": 4622,
-   "rank_score": 1.48,
-   "measure_source_ar": "وقف 2.5×ATR14 بأرضية 2% وبدون سقف · بدون هدف · أفق 10 جلسات · تكلفة 1% · كون 246 · 2021-12-20 إلى 2026-12-21",
-   "rank": 2
-  },
-  {
-   "sym": "ICID",
-   "name_ar": "العالمية للاستثمار والتنمية",
-   "pattern_ids": [
-    "cuph_oniel",
-    "cuph_wide"
-   ],
-   "pattern_name_ar": "كوب بمقبض — مقبض 8-12% وميل ≤ +2% · كوب بمقبض — مقبض 3-12% وميل ≤ +2%",
-   "hits": 2,
-   "price": 19.15,
-   "stop": 17.1424,
-   "stop_pct": 10.48,
-   "position_size_pct": 9.5,
-   "risk_per_trade_pct": 1.0,
-   "session": "2026-12-21",
-   "for_session": "2026-12-22",
-   "rule_name_ar": "كوب بمقبض — مقبض 3-12% وميل ≤ +2%",
-   "rule_id": "cuph_wide",
-   "edge_pct": 0.86,
-   "t_stat": 2.11,
-   "rule_sample_n": 2475,
-   "rank_score": 0.86,
-   "measure_source_ar": "وقف 2.5×ATR14 بأرضية 2% وبدون سقف · بدون هدف · أفق 10 جلسات · تكلفة 1% · كون 246 · 2021-12-20 إلى 2026-12-21",
-   "rank": 3
-  }
- ],
- "rows_n": 3,
- "matched_not_recommended": [
-  {
-   "sym": "AIFI",
-   "name_ar": "اطلس لاستصلاح الاراضى",
-   "pattern_ids": [
-    "cuph",
-    "cuph_filtered",
-    "pennant"
-   ],
-   "pattern_name_ar": "كوب وعروة · كوب بمقبض بعد فلتر المقبض · راية مثلثة صاعدة",
-   "hits": 3,
-   "price": 2.8,
-   "stop": 2.5132,
-   "stop_pct": 10.24,
-   "position_size_pct": 9.8,
-   "risk_per_trade_pct": 1.0,
-   "session": "2026-12-21",
-   "for_session": "2026-12-22",
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
    "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
   },
   {
-   "sym": "ACTF",
-   "name_ar": "أكت فاينانشال للاستشارات ش م م",
+   "sym": "BIDI",
+   "name_ar": "البدر للبلاستيك",
    "pattern_ids": [
-    "fchan"
+    "maru",
+    "tws"
    ],
-   "pattern_name_ar": "قناة هابطة (كسر لفوق)",
-   "hits": 1,
-   "price": 1.94,
+   "pattern_name_ar": "ماروبوزو صاعد · ثلاثة جنود بيض",
+   "hits": 2,
+   "price": 2.12,
    "stop": 1.7789,
+   "stop_pct": 16.09,
+   "position_size_pct": 6.2,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "CFGH",
+   "name_ar": "العرفة القابضة",
+   "pattern_ids": [
+    "maru"
+   ],
+   "pattern_name_ar": "ماروبوزو صاعد",
+   "hits": 1,
+   "price": 0.104,
+   "stop": 0.0999,
+   "stop_pct": 3.95,
+   "position_size_pct": 25.3,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "DEIN",
+   "name_ar": "الدلتا للتأمين",
+   "pattern_ids": [
+    "maru"
+   ],
+   "pattern_name_ar": "ماروبوزو صاعد",
+   "hits": 1,
+   "price": 8.66,
+   "stop": 4.6453,
+   "stop_pct": 46.36,
+   "position_size_pct": 2.2,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "EGS30AJ1C016-EGP",
+   "name_ar": "الدولية للثلج الجاف",
+   "pattern_ids": [
+    "maru"
+   ],
+   "pattern_name_ar": "ماروبوزو صاعد",
+   "hits": 1,
+   "price": 14.45,
+   "stop": 8.2875,
+   "stop_pct": 42.65,
+   "position_size_pct": 2.3,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "EGS3E071C013-EGP",
+   "name_ar": "أكرو مصر للشدات والسقالات المعدنية",
+   "pattern_ids": [
+    "maru"
+   ],
+   "pattern_name_ar": "ماروبوزو صاعد",
+   "hits": 1,
+   "price": 84.98,
+   "stop": 75.5639,
+   "stop_pct": 11.08,
+   "position_size_pct": 9.0,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "EGSA",
+   "name_ar": "نايل سات",
+   "pattern_ids": [
+    "maru"
+   ],
+   "pattern_name_ar": "ماروبوزو صاعد",
+   "hits": 1,
+   "price": 9.0,
+   "stop": 8.8089,
+   "stop_pct": 2.12,
+   "position_size_pct": 47.2,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "GTHE",
+   "name_ar": "جلوبال تيلكوم",
+   "pattern_ids": [
+    "maru"
+   ],
+   "pattern_name_ar": "ماروبوزو صاعد",
+   "hits": 1,
+   "price": 3.46,
+   "stop": 2.3511,
+   "stop_pct": 32.05,
+   "position_size_pct": 3.1,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "ICLE",
+   "name_ar": "انكوليس",
+   "pattern_ids": [
+    "maru"
+   ],
+   "pattern_name_ar": "ماروبوزو صاعد",
+   "hits": 1,
+   "price": 15.76,
+   "stop": 9.4425,
+   "stop_pct": 40.09,
+   "position_size_pct": 2.5,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "MISR",
+   "name_ar": "ايجى ستون",
+   "pattern_ids": [
+    "maru"
+   ],
+   "pattern_name_ar": "ماروبوزو صاعد",
+   "hits": 1,
+   "price": 5.64,
+   "stop": 5.1721,
    "stop_pct": 8.3,
    "position_size_pct": 12.0,
    "risk_per_trade_pct": 1.0,
-   "session": "2026-12-21",
-   "for_session": "2026-12-22",
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
    "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
   },
   {
-   "sym": "EGAL",
-   "name_ar": "مصر للالومنيوم",
+   "sym": "MMAT",
+   "name_ar": "مرسى مرسى علم للتنمية السياحية ش م م",
    "pattern_ids": [
+    "maru",
+    "tws"
+   ],
+   "pattern_name_ar": "ماروبوزو صاعد · ثلاثة جنود بيض",
+   "hits": 2,
+   "price": 6.12,
+   "stop": 5.4004,
+   "stop_pct": 11.76,
+   "position_size_pct": 8.5,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "MOIL",
+   "name_ar": "ماريدايف",
+   "pattern_ids": [
+    "maru"
+   ],
+   "pattern_name_ar": "ماروبوزو صاعد",
+   "hits": 1,
+   "price": 0.679,
+   "stop": 0.651,
+   "stop_pct": 4.13,
+   "position_size_pct": 24.2,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "NDRL",
+   "name_ar": "الحفر الوطنية",
+   "pattern_ids": [
+    "maru"
+   ],
+   "pattern_name_ar": "ماروبوزو صاعد",
+   "hits": 1,
+   "price": 4.69,
+   "stop": 3.1079,
+   "stop_pct": 33.73,
+   "position_size_pct": 3.0,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "SAIB",
+   "name_ar": "بنك الشركة المصرفية العربية الدولية",
+   "pattern_ids": [
+    "maru"
+   ],
+   "pattern_name_ar": "ماروبوزو صاعد",
+   "hits": 1,
+   "price": 2.53,
+   "stop": 1.3371,
+   "stop_pct": 47.15,
+   "position_size_pct": 2.1,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "SMPP",
+   "name_ar": "الشروق الحديثة للطباعة والتغليف",
+   "pattern_ids": [
+    "maru",
+    "tallnarrow",
     "fchan"
    ],
-   "pattern_name_ar": "قناة هابطة (كسر لفوق)",
-   "hits": 1,
-   "price": 279.0,
-   "stop": 259.8289,
-   "stop_pct": 6.87,
-   "position_size_pct": 14.6,
+   "pattern_name_ar": "ماروبوزو صاعد · TALLNARROW · قناة هابطة (كسر لفوق)",
+   "hits": 3,
+   "price": 100.0,
+   "stop": 89.9857,
+   "stop_pct": 10.01,
+   "position_size_pct": 10.0,
    "risk_per_trade_pct": 1.0,
-   "session": "2026-12-21",
-   "for_session": "2026-12-22",
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
    "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
   },
   {
-   "sym": "COSG",
-   "name_ar": "القاهرة للزيوت والصابون",
+   "sym": "SNFI",
+   "name_ar": "سوهاج الوطنية للصناعات الغذائية",
    "pattern_ids": [
+    "maru"
+   ],
+   "pattern_name_ar": "ماروبوزو صاعد",
+   "hits": 1,
+   "price": 8.8,
+   "stop": 7.575,
+   "stop_pct": 13.92,
+   "position_size_pct": 7.2,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "WATP",
+   "name_ar": "الحديثة للمواد العازلة",
+   "pattern_ids": [
+    "maru"
+   ],
+   "pattern_name_ar": "ماروبوزو صاعد",
+   "hits": 1,
+   "price": 36.0,
+   "stop": -47.6607,
+   "stop_pct": 232.39,
+   "position_size_pct": 0.4,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "BONY",
+   "name_ar": "بنيان للتنمية والتجارة",
+   "pattern_ids": [
+    "dtl",
     "fchan"
    ],
-   "pattern_name_ar": "قناة هابطة (كسر لفوق)",
-   "hits": 1,
-   "price": 1.35,
-   "stop": 1.2132,
-   "stop_pct": 10.13,
-   "position_size_pct": 9.9,
+   "pattern_name_ar": "كسر خط اتجاه هابط بحجم · قناة هابطة (كسر لفوق)",
+   "hits": 2,
+   "price": 3.97,
+   "stop": 3.7218,
+   "stop_pct": 6.25,
+   "position_size_pct": 16.0,
    "risk_per_trade_pct": 1.0,
-   "session": "2026-12-21",
-   "for_session": "2026-12-22",
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
    "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
   },
   {
-   "sym": "EBSC",
-   "name_ar": "اصول إى إس بى للوساطة في الاوراق المالية",
+   "sym": "HDBK",
+   "name_ar": "بنك التعمير والاسكان",
    "pattern_ids": [
-    "pennant"
+    "dtl",
+    "fchan"
    ],
-   "pattern_name_ar": "راية مثلثة صاعدة",
-   "hits": 1,
-   "price": 1.61,
-   "stop": 1.3805,
-   "stop_pct": 14.25,
-   "position_size_pct": 7.0,
+   "pattern_name_ar": "كسر خط اتجاه هابط بحجم · قناة هابطة (كسر لفوق)",
+   "hits": 2,
+   "price": 98.28,
+   "stop": 93.0246,
+   "stop_pct": 5.35,
+   "position_size_pct": 18.7,
    "risk_per_trade_pct": 1.0,
-   "session": "2026-12-21",
-   "for_session": "2026-12-22",
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
    "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
   },
   {
-   "sym": "ARAB",
-   "name_ar": "المطورون العرب القابضة",
+   "sym": "SPIN",
+   "name_ar": "سبينالكس",
    "pattern_ids": [
-    "pennant"
+    "dtl",
+    "fchan"
    ],
-   "pattern_name_ar": "راية مثلثة صاعدة",
-   "hits": 1,
-   "price": 0.294,
-   "stop": 0.2635,
-   "stop_pct": 10.38,
-   "position_size_pct": 9.6,
+   "pattern_name_ar": "كسر خط اتجاه هابط بحجم · قناة هابطة (كسر لفوق)",
+   "hits": 2,
+   "price": 15.5,
+   "stop": 14.2018,
+   "stop_pct": 8.38,
+   "position_size_pct": 11.9,
    "risk_per_trade_pct": 1.0,
-   "session": "2026-12-21",
-   "for_session": "2026-12-22",
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
    "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
   },
   {
-   "sym": "EFIH",
-   "name_ar": "اي فاينانس للاستثمارات المالية والرقمية",
+   "sym": "AMOC",
+   "name_ar": "أموك",
    "pattern_ids": [
-    "rbot"
+    "tws",
+    "fchan"
    ],
-   "pattern_name_ar": "قاع دائري",
-   "hits": 1,
-   "price": 24.01,
-   "stop": 22.1131,
-   "stop_pct": 7.9,
-   "position_size_pct": 12.7,
+   "pattern_name_ar": "ثلاثة جنود بيض · قناة هابطة (كسر لفوق)",
+   "hits": 2,
+   "price": 11.1,
+   "stop": 10.4054,
+   "stop_pct": 6.26,
+   "position_size_pct": 16.0,
    "risk_per_trade_pct": 1.0,
-   "session": "2026-12-21",
-   "for_session": "2026-12-22",
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
    "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
   },
   {
-   "sym": "EAST",
-   "name_ar": "ايسترن كومباني",
-   "pattern_ids": [
-    "rbot"
-   ],
-   "pattern_name_ar": "قاع دائري",
-   "hits": 1,
-   "price": 33.5,
-   "stop": 31.1621,
-   "stop_pct": 6.98,
-   "position_size_pct": 14.3,
-   "risk_per_trade_pct": 1.0,
-   "session": "2026-12-21",
-   "for_session": "2026-12-22",
-   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
-  },
-  {
-   "sym": "PRMH",
-   "name_ar": "برايم القابضة",
+   "sym": "EGCH",
+   "name_ar": "كيما",
    "pattern_ids": [
     "tws"
    ],
    "pattern_name_ar": "ثلاثة جنود بيض",
    "hits": 1,
-   "price": 2.04,
-   "stop": 1.7637,
-   "stop_pct": 13.55,
-   "position_size_pct": 7.4,
+   "price": 9.62,
+   "stop": 9.0325,
+   "stop_pct": 6.11,
+   "position_size_pct": 16.4,
    "risk_per_trade_pct": 1.0,
-   "session": "2026-12-21",
-   "for_session": "2026-12-22",
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
    "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
   },
   {
@@ -3056,51 +3255,340 @@
    ],
    "pattern_name_ar": "ثلاثة جنود بيض",
    "hits": 1,
-   "price": 145.85,
-   "stop": 134.6984,
-   "stop_pct": 7.65,
-   "position_size_pct": 13.1,
+   "price": 147.0,
+   "stop": 135.0661,
+   "stop_pct": 8.12,
+   "position_size_pct": 12.3,
    "risk_per_trade_pct": 1.0,
-   "session": "2026-12-21",
-   "for_session": "2026-12-22",
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
    "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
   },
   {
-   "sym": "BINV",
-   "name_ar": "بى بى اى القابضة",
+   "sym": "GBCO",
+   "name_ar": "جي بي اوتو",
+   "pattern_ids": [
+    "tws"
+   ],
+   "pattern_name_ar": "ثلاثة جنود بيض",
+   "hits": 1,
+   "price": 18.78,
+   "stop": 17.5443,
+   "stop_pct": 6.58,
+   "position_size_pct": 15.2,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "IFAP",
+   "name_ar": "الدولية للمحاصيل الزراعية",
+   "pattern_ids": [
+    "tws"
+   ],
+   "pattern_name_ar": "ثلاثة جنود بيض",
+   "hits": 1,
+   "price": 15.89,
+   "stop": 14.6043,
+   "stop_pct": 8.09,
+   "position_size_pct": 12.4,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "KABO",
+   "name_ar": "كابو",
+   "pattern_ids": [
+    "tws"
+   ],
+   "pattern_name_ar": "ثلاثة جنود بيض",
+   "hits": 1,
+   "price": 8.3,
+   "stop": 7.3893,
+   "stop_pct": 10.97,
+   "position_size_pct": 9.1,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "MLIC",
+   "name_ar": "مصر لتأمينات الحياة",
+   "pattern_ids": [
+    "tws"
+   ],
+   "pattern_name_ar": "ثلاثة جنود بيض",
+   "hits": 1,
+   "price": 11.0,
+   "stop": 10.225,
+   "stop_pct": 7.05,
+   "position_size_pct": 14.2,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "RACC",
+   "name_ar": "راية لخدمات مراكز الاتصالات",
+   "pattern_ids": [
+    "tws"
+   ],
+   "pattern_name_ar": "ثلاثة جنود بيض",
+   "hits": 1,
+   "price": 8.14,
+   "stop": 7.5704,
+   "stop_pct": 7.0,
+   "position_size_pct": 14.3,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "CPME",
+   "name_ar": "كاتليست بارتنرز ميديل ايست",
+   "pattern_ids": [
+    "pennant"
+   ],
+   "pattern_name_ar": "راية مثلثة صاعدة",
+   "hits": 1,
+   "price": 36.5,
+   "stop": 33.9214,
+   "stop_pct": 7.06,
+   "position_size_pct": 14.2,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "POUL",
+   "name_ar": "القاهرة للدواجن",
+   "pattern_ids": [
+    "tallnarrow"
+   ],
+   "pattern_name_ar": "TALLNARROW",
+   "hits": 1,
+   "price": 6.26,
+   "stop": 5.9368,
+   "stop_pct": 5.16,
+   "position_size_pct": 19.4,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "ACGC",
+   "name_ar": "العربية لحليج الأقطان",
+   "pattern_ids": [
+    "fchan"
+   ],
+   "pattern_name_ar": "قناة هابطة (كسر لفوق)",
+   "hits": 1,
+   "price": 13.32,
+   "stop": 12.3271,
+   "stop_pct": 7.45,
+   "position_size_pct": 13.4,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "DSCW",
+   "name_ar": "دايس",
+   "pattern_ids": [
+    "fchan"
+   ],
+   "pattern_name_ar": "قناة هابطة (كسر لفوق)",
+   "hits": 1,
+   "price": 1.35,
+   "stop": 1.2821,
+   "stop_pct": 5.03,
+   "position_size_pct": 19.9,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "GOUR",
+   "name_ar": "جورميه ايجيبت دوت كوم للاغذية",
+   "pattern_ids": [
+    "fchan"
+   ],
+   "pattern_name_ar": "قناة هابطة (كسر لفوق)",
+   "hits": 1,
+   "price": 12.84,
+   "stop": 11.7739,
+   "stop_pct": 8.3,
+   "position_size_pct": 12.0,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "MASR",
+   "name_ar": "مدينة نصر للاسكان",
+   "pattern_ids": [
+    "fchan"
+   ],
+   "pattern_name_ar": "قناة هابطة (كسر لفوق)",
+   "hits": 1,
+   "price": 6.03,
+   "stop": 5.6871,
+   "stop_pct": 5.69,
+   "position_size_pct": 17.6,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "RAYA",
+   "name_ar": "راية",
+   "pattern_ids": [
+    "fchan"
+   ],
+   "pattern_name_ar": "قناة هابطة (كسر لفوق)",
+   "hits": 1,
+   "price": 5.8,
+   "stop": 5.275,
+   "stop_pct": 9.05,
+   "position_size_pct": 11.0,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "BIOC",
+   "name_ar": "جلاكسو سميثكلاين",
+   "pattern_ids": [
+    "rbot"
+   ],
+   "pattern_name_ar": "قاع دائري",
+   "hits": 1,
+   "price": 313.0,
+   "stop": 271.9893,
+   "stop_pct": 13.1,
+   "position_size_pct": 7.6,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "EAST",
+   "name_ar": "ايسترن كومباني",
+   "pattern_ids": [
+    "rbot"
+   ],
+   "pattern_name_ar": "قاع دائري",
+   "hits": 1,
+   "price": 33.3,
+   "stop": 31.6821,
+   "stop_pct": 4.86,
+   "position_size_pct": 20.6,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "EFIH",
+   "name_ar": "اي فاينانس للاستثمارات المالية والرقمية",
+   "pattern_ids": [
+    "rbot"
+   ],
+   "pattern_name_ar": "قاع دائري",
+   "hits": 1,
+   "price": 24.09,
+   "stop": 22.4846,
+   "stop_pct": 6.66,
+   "position_size_pct": 15.0,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "HBCO",
+   "name_ar": "هيبكو للاستثمارات التجارية والتنمية العقارية",
+   "pattern_ids": [
+    "rbot"
+   ],
+   "pattern_name_ar": "قاع دائري",
+   "hits": 1,
+   "price": 8.56,
+   "stop": 7.035,
+   "stop_pct": 17.82,
+   "position_size_pct": 5.6,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "SEIG",
+   "name_ar": "السعودية المصرية للاستثمار والتمويل",
+   "pattern_ids": [
+    "rbot"
+   ],
+   "pattern_name_ar": "قاع دائري",
+   "hits": 1,
+   "price": 206.5,
+   "stop": 183.1375,
+   "stop_pct": 11.31,
+   "position_size_pct": 8.8,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "TWSA",
+   "name_ar": "توسع للتخصيم",
+   "pattern_ids": [
+    "rbot"
+   ],
+   "pattern_name_ar": "قاع دائري",
+   "hits": 1,
+   "price": 8.25,
+   "stop": 6.7804,
+   "stop_pct": 17.81,
+   "position_size_pct": 5.6,
+   "risk_per_trade_pct": 1.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
+  },
+  {
+   "sym": "RUBX",
+   "name_ar": "روبكس",
    "pattern_ids": [
     "dtridown"
    ],
    "pattern_name_ar": "المثلث المتماثل الهابط",
    "hits": 1,
-   "price": 48.09,
-   "stop": 43.2503,
-   "stop_pct": 10.06,
-   "position_size_pct": 9.9,
+   "price": 7.17,
+   "stop": 5.9932,
+   "stop_pct": 16.41,
+   "position_size_pct": 6.1,
    "risk_per_trade_pct": 1.0,
-   "session": "2026-12-21",
-   "for_session": "2026-12-22",
-   "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
-  },
-  {
-   "sym": "MOED",
-   "name_ar": "المصرية لنظم التعليم الحديثة",
-   "pattern_ids": [
-    "dtridown"
-   ],
-   "pattern_name_ar": "المثلث المتماثل الهابط",
-   "hits": 1,
-   "price": 0.441,
-   "stop": 0.3919,
-   "stop_pct": 11.13,
-   "position_size_pct": 9.0,
-   "risk_per_trade_pct": 1.0,
-   "session": "2026-12-21",
-   "for_session": "2026-12-22",
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
    "not_recommended_reason_ar": "كل النماذج اللي ضربت عليه مرفوضة (حافة أقل من 0.5 نقطة أو t أقل من 2)، فالسهم للتغطية ومش توصية"
   }
  ],
- "matched_not_recommended_n": 12,
+ "matched_not_recommended_n": 43,
  "summary": {
   "accepted": [
    "dtriup",
@@ -3261,5 +3749,6 @@
  "sessions_per_symbol": 1105,
  "edge_window_ar": "أرقام edge_pct / t_stat / rule_sample_n قياس تاريخي على نافذة 2021-12-20 → 2026-12-21 — مش متأثرة بإغلاق النهاردة ومش «قديمة».",
  "matched_n_ar": "matched_n محسوب على شمعة إغلاق 2026-12-23 من الملفين المنشورين.",
- "stale_fields_ar": "rows و matched_not_recommended لسه على جلسة 2026-12-21 — مش اتعاد توليدهم في التحديث ده."
+ "stale_fields_ar": "",
+ "regenerated_ar": "rows و matched_not_recommended اتعاد توليدهم على شمعة 2026-12-23."
 }

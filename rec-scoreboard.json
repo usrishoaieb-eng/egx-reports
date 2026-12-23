@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "rec-scoreboard",
- "generated_at": "2026-12-23T15:56:23+02:00",
+ "generated_at": "2026-12-23T20:28:43+02:00",
  "as_of_session": "2026-12-23",
  "policy_ar": {
   "log": "السجل append-only: كل صف بيتكتب مرة واحدة يوم النشر بمستوياته، ومفيش صف بيتعدل بعد كده. اللي بيتضاف بعد كده هو نتيجة الحل بس.",
@@ -1732,7 +1732,11 @@
  ],
  "engines": {
   "المحرك القديم": {
-   "rows_n": 115,
+   "journal_rows_n": 195,
+   "merged_duplicates_n": 80,
+   "recs_n": 115,
+   "starts_from_session": "2026-12-14",
+   "state": "نشط",
    "closed_n": 10,
    "target_n": 2,
    "bad_target_n": 1,
@@ -1741,8 +1745,35 @@
    "not_triggered_n": 4,
    "win_rate_pct": 22.2,
    "avg_closed_pct": -2.21
+  },
+  "إشارات v2": {
+   "journal_rows_n": 0,
+   "merged_duplicates_n": 0,
+   "recs_n": 0,
+   "starts_from_session": null,
+   "state": "لسه ما بدأش",
+   "closed_n": null,
+   "target_n": null,
+   "bad_target_n": null,
+   "stop_n": null,
+   "open_n": null,
+   "not_triggered_n": null,
+   "win_rate_pct": null,
+   "avg_closed_pct": null
   }
  },
+ "engines_reconciliation": {
+  "journal_rows_n": 208,
+  "watch_rows_n": 13,
+  "confirmed_rows_n": 195,
+  "assigned_rows_n": 195,
+  "unassigned_rows_n": 0,
+  "merged_duplicates_n": 80,
+  "recs_n": 115,
+  "ties_out": true
+ },
+ "engines_incomplete": false,
+ "engines_incomplete_reason_ar": null,
  "engines_note_ar": "كل محرك له سجله وحسابه. مقارنة الـ٣٠ جلسة بتتعمل جوه المحرك الواحد، وممنوع جمع محركين في نفس النسبة.",
  "session_reads": [
   {

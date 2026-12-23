@@ -7,11 +7,11 @@
  "tab_title_ar": "طفرة بكرة",
  "session": "2026-12-23",
  "for_session": "2026-12-24",
- "generated_at": "2026-12-23T14:43:41+02:00",
+ "generated_at": "2026-12-23T14:48:30+02:00",
  "bar_asof": "2026-12-23",
- "basis_ar": "مرتبة بقوة القاعدة المقاسة — مكتبة v16 (١١٢ نشطة). المكتبة الجديدة (٢٥٢/١٤) فيها ٩ قواعد نشطة لسه من غير كود، فمش داخلة الحساب.",
+ "basis_ar": "مرتبة بقوة القاعدة المقاسة — مكتبة v16 (١١٢ نشطة) · أفق ٦ جلسات بقرار صاحبي. المكتبة الجديدة (٢٥٢/١٤) فيها ٩ قواعد نشطة لسه من غير كود منشور، فمش داخلة الحساب.",
  "rank_rule_ar": "الترتيب تنازلي بـ test_edge_pct × min(1, test_n/1000). التعادل: test_n الأعلى، ثم عدد القواعد، ثم R/R. مفيش R/R تحت ١٫٢.",
- "filter_rule_ar": "هدف أول ≥٣٪ (أقرب مقاومة حقيقية، بلا تخطي) · وقف قاعدة المالك ≤٨٪ · R/R ≥١٫٢ · أفق ≤٤ جلسات من سعر النهاردة · دخول ≤٣٪ من السعر · سيولة ≥١ مليون.",
+ "filter_rule_ar": "هدف أول ≥٣٪ (أقرب مقاومة حقيقية، بلا تخطي) · وقف قاعدة المالك ≤٨٪ · R/R ≥١٫٢ · أفق ≤٦ جلسات من سعر النهاردة · دخول ≤٣٪ من السعر · سيولة ≥١ مليون.",
  "rows": [
   {
    "rank": 1,
@@ -88,11 +88,88 @@
     "D"
    ],
    "frames_n": 1,
-   "basis_ar": "مرتبة بقوة القاعدة المقاسة — مكتبة v16 (١١٢ نشطة)",
+   "basis_ar": "مرتبة بقوة القاعدة المقاسة — مكتبة v16 (١١٢ نشطة) · أفق ٦ جلسات بقرار صاحبي",
    "tab": "burst"
   },
   {
    "rank": 2,
+   "sym": "ACAMD",
+   "name_ar": "العربية لإدارة وتطوير الأصول",
+   "price": 1.6,
+   "change_pct": 0.63,
+   "entry": 1.6,
+   "entry_kind": "session_close",
+   "entry_date": "2026-12-23",
+   "stop": 1.5268,
+   "stop_dist_pct": 4.58,
+   "stop_source_ar": "قاعدة الوقف المسجّلة: قاع حقيقي −0.25×ATR، محصور بين 1× و2×ATR، ومرفوض لو أكبر من ٨٪",
+   "t1": 1.9096,
+   "t1_pct": 19.35,
+   "t2": 1.97,
+   "t2_pct": 23.12,
+   "rr_t1": 4.23,
+   "horizon_ar": "6 جلسات",
+   "horizon_sessions": 6,
+   "atr_pct": 4.58,
+   "liq_med20_egp": 84620000,
+   "rules": [
+    {
+     "id": "VS-TEST-OF-BOTTOM-REVERSAL-01",
+     "name_ar": "اختبار انعكاس قاع",
+     "test_edge_pct": 3.62,
+     "test_n": 908,
+     "test_t": 2.09,
+     "measured": true
+    },
+    {
+     "id": "VS-NO-DEMAND-LOWVOL-01",
+     "name_ar": "شمعة صاعدة بحجم أقل من الشمعتين السابقتين",
+     "test_edge_pct": 1.73,
+     "test_n": 2012,
+     "test_t": 2.23,
+     "measured": true
+    }
+   ],
+   "rules_ar": [
+    "اختبار انعكاس قاع",
+    "شمعة صاعدة بحجم أقل من الشمعتين السابقتين"
+   ],
+   "rules_n": 2,
+   "patterns": [
+    {
+     "name_ar": "قمة مزدوجة",
+     "measured": false,
+     "measured_note_ar": "مش مقاسة",
+     "edge_pct": null,
+     "t_stat": null,
+     "rule_sample_n": null
+    },
+    {
+     "name_ar": "رأس وكتفين",
+     "measured": false,
+     "measured_note_ar": "مش مقاسة",
+     "edge_pct": null,
+     "t_stat": null,
+     "rule_sample_n": null
+    }
+   ],
+   "patterns_n": 2,
+   "edge_adj": 3.29,
+   "best_rule_edge_pct": 3.62,
+   "best_rule_n": 2012,
+   "featured": true,
+   "featured_reason_ar": "مؤكد وهدفه الأول ≥ ٣٪",
+   "state_ar": "مؤكد",
+   "last_bar": "2026-12-23",
+   "frames": [
+    "D"
+   ],
+   "frames_n": 1,
+   "basis_ar": "مرتبة بقوة القاعدة المقاسة — مكتبة v16 (١١٢ نشطة) · أفق ٦ جلسات بقرار صاحبي",
+   "tab": "burst"
+  },
+  {
+   "rank": 3,
    "sym": "BINV",
    "name_ar": "بى بى اى القابضة",
    "price": 49.14,
@@ -148,11 +225,148 @@
     "D"
    ],
    "frames_n": 1,
-   "basis_ar": "مرتبة بقوة القاعدة المقاسة — مكتبة v16 (١١٢ نشطة)",
+   "basis_ar": "مرتبة بقوة القاعدة المقاسة — مكتبة v16 (١١٢ نشطة) · أفق ٦ جلسات بقرار صاحبي",
    "tab": "burst"
   },
   {
-   "rank": 3,
+   "rank": 4,
+   "sym": "POUL",
+   "name_ar": "القاهرة للدواجن",
+   "price": 6.26,
+   "change_pct": 2.62,
+   "entry": 6.26,
+   "entry_kind": "session_close",
+   "entry_date": "2026-12-23",
+   "stop": 5.851,
+   "stop_dist_pct": 6.53,
+   "stop_source_ar": "قاعدة الوقف المسجّلة: قاع حقيقي −0.25×ATR، محصور بين 1× و2×ATR، ومرفوض لو أكبر من ٨٪",
+   "t1": 7.22,
+   "t1_pct": 15.34,
+   "t2": 8.1228,
+   "t2_pct": 29.76,
+   "rr_t1": 2.35,
+   "horizon_ar": "6 جلسات",
+   "horizon_sessions": 6,
+   "atr_pct": 3.77,
+   "liq_med20_egp": 40230000,
+   "rules": [
+    {
+     "id": "SY-PSAR-FLIP-LONG",
+     "name_ar": "انعكاس بارابوليك سار إلى صاعد",
+     "test_edge_pct": 2.31,
+     "test_n": 1473,
+     "test_t": 2.57,
+     "measured": true
+    },
+    {
+     "id": "OW-VOLUME_DRYUP_070",
+     "name_ar": "جفاف الحجم أثناء التماسك (0.70)",
+     "test_edge_pct": 1.88,
+     "test_n": 2489,
+     "test_t": 2.88,
+     "measured": true
+    }
+   ],
+   "rules_ar": [
+    "انعكاس بارابوليك سار إلى صاعد",
+    "جفاف الحجم أثناء التماسك (0.70)"
+   ],
+   "rules_n": 2,
+   "patterns": [
+    {
+     "name_ar": "قمة مزدوجة",
+     "measured": false,
+     "measured_note_ar": "مش مقاسة",
+     "edge_pct": null,
+     "t_stat": null,
+     "rule_sample_n": null
+    },
+    {
+     "name_ar": "رأس وكتفين",
+     "measured": false,
+     "measured_note_ar": "مش مقاسة",
+     "edge_pct": null,
+     "t_stat": null,
+     "rule_sample_n": null
+    }
+   ],
+   "patterns_n": 2,
+   "edge_adj": 2.31,
+   "best_rule_edge_pct": 2.31,
+   "best_rule_n": 2489,
+   "featured": true,
+   "featured_reason_ar": "مؤكد وهدفه الأول ≥ ٣٪",
+   "state_ar": "مؤكد",
+   "last_bar": "2026-12-23",
+   "frames": [
+    "D"
+   ],
+   "frames_n": 1,
+   "basis_ar": "مرتبة بقوة القاعدة المقاسة — مكتبة v16 (١١٢ نشطة) · أفق ٦ جلسات بقرار صاحبي",
+   "tab": "burst"
+  },
+  {
+   "rank": 5,
+   "sym": "GGCC",
+   "name_ar": "الجيزة العامة للمقاولات",
+   "price": 0.488,
+   "change_pct": -2.98,
+   "entry": 0.488,
+   "entry_kind": "session_close",
+   "entry_date": "2026-12-23",
+   "stop": 0.4557,
+   "stop_dist_pct": 6.62,
+   "stop_source_ar": "قاعدة الوقف المسجّلة: قاع حقيقي −0.25×ATR، محصور بين 1× و2×ATR، ومرفوض لو أكبر من ٨٪",
+   "t1": 0.5401,
+   "t1_pct": 10.67,
+   "t2": 0.552,
+   "t2_pct": 13.11,
+   "rr_t1": 1.61,
+   "horizon_ar": "5 جلسات",
+   "horizon_sessions": 5,
+   "atr_pct": 4.36,
+   "liq_med20_egp": 7220000,
+   "rules": [
+    {
+     "id": "AS-FIB-382-HOLD",
+     "name_ar": "تماسك فيبوناتشي 38.2%",
+     "test_edge_pct": 1.96,
+     "test_n": 1403,
+     "test_t": 2.09,
+     "measured": true
+    }
+   ],
+   "rules_ar": [
+    "تماسك فيبوناتشي 38.2%"
+   ],
+   "rules_n": 1,
+   "patterns": [
+    {
+     "name_ar": "قمة مزدوجة",
+     "measured": false,
+     "measured_note_ar": "مش مقاسة",
+     "edge_pct": null,
+     "t_stat": null,
+     "rule_sample_n": null
+    }
+   ],
+   "patterns_n": 1,
+   "edge_adj": 1.96,
+   "best_rule_edge_pct": 1.96,
+   "best_rule_n": 1403,
+   "featured": true,
+   "featured_reason_ar": "مؤكد وهدفه الأول ≥ ٣٪",
+   "state_ar": "مؤكد",
+   "last_bar": "2026-12-23",
+   "frames": [
+    "D"
+   ],
+   "frames_n": 1,
+   "basis_ar": "مرتبة بقوة القاعدة المقاسة — مكتبة v16 (١١٢ نشطة) · أفق ٦ جلسات بقرار صاحبي",
+   "tab": "burst"
+  },
+  {
+   "rank": 6,
    "sym": "AJWA",
    "name_ar": "اجواء",
    "price": 305.0,
@@ -234,11 +448,232 @@
     "D"
    ],
    "frames_n": 1,
-   "basis_ar": "مرتبة بقوة القاعدة المقاسة — مكتبة v16 (١١٢ نشطة)",
+   "basis_ar": "مرتبة بقوة القاعدة المقاسة — مكتبة v16 (١١٢ نشطة) · أفق ٦ جلسات بقرار صاحبي",
    "tab": "burst"
   },
   {
-   "rank": 4,
+   "rank": 7,
+   "sym": "AMOC",
+   "name_ar": "أموك",
+   "price": 11.1,
+   "change_pct": 0.54,
+   "entry": 11.1,
+   "entry_kind": "session_close",
+   "entry_date": "2026-12-23",
+   "stop": 10.3862,
+   "stop_dist_pct": 6.43,
+   "stop_source_ar": "قاعدة الوقف المسجّلة: قاع حقيقي −0.25×ATR، محصور بين 1× و2×ATR، ومرفوض لو أكبر من ٨٪",
+   "t1": 12.08,
+   "t1_pct": 8.83,
+   "t2": 12.4692,
+   "t2_pct": 12.34,
+   "rr_t1": 1.37,
+   "horizon_ar": "5 جلسات",
+   "horizon_sessions": 5,
+   "atr_pct": 3.38,
+   "liq_med20_egp": 48840000,
+   "rules": [
+    {
+     "id": "OW-VOLUME_DRYUP_070",
+     "name_ar": "جفاف الحجم أثناء التماسك (0.70)",
+     "test_edge_pct": 1.88,
+     "test_n": 2489,
+     "test_t": 2.88,
+     "measured": true
+    },
+    {
+     "id": "VS-VOL-DRYUP-3BARS",
+     "name_ar": "جفاف الحجم ثلاث جلسات",
+     "test_edge_pct": 1.55,
+     "test_n": 1439,
+     "test_t": 2.06,
+     "measured": true
+    }
+   ],
+   "rules_ar": [
+    "جفاف الحجم أثناء التماسك (0.70)",
+    "جفاف الحجم ثلاث جلسات"
+   ],
+   "rules_n": 2,
+   "patterns": [
+    {
+     "name_ar": "قاع مزدوج",
+     "measured": false,
+     "measured_note_ar": "مش مقاسة",
+     "edge_pct": null,
+     "t_stat": null,
+     "rule_sample_n": null
+    },
+    {
+     "name_ar": "قمة مزدوجة",
+     "measured": false,
+     "measured_note_ar": "مش مقاسة",
+     "edge_pct": null,
+     "t_stat": null,
+     "rule_sample_n": null
+    },
+    {
+     "name_ar": "رأس وكتفين",
+     "measured": false,
+     "measured_note_ar": "مش مقاسة",
+     "edge_pct": null,
+     "t_stat": null,
+     "rule_sample_n": null
+    }
+   ],
+   "patterns_n": 3,
+   "edge_adj": 1.88,
+   "best_rule_edge_pct": 1.88,
+   "best_rule_n": 2489,
+   "featured": true,
+   "featured_reason_ar": "مؤكد وهدفه الأول ≥ ٣٪",
+   "state_ar": "مؤكد",
+   "last_bar": "2026-12-23",
+   "frames": [
+    "D"
+   ],
+   "frames_n": 1,
+   "basis_ar": "مرتبة بقوة القاعدة المقاسة — مكتبة v16 (١١٢ نشطة) · أفق ٦ جلسات بقرار صاحبي",
+   "tab": "burst"
+  },
+  {
+   "rank": 8,
+   "sym": "NINH",
+   "name_ar": "مستشفى النزهه الدولي",
+   "price": 13.18,
+   "change_pct": -0.45,
+   "entry": 13.18,
+   "entry_kind": "session_close",
+   "entry_date": "2026-12-23",
+   "stop": 12.5829,
+   "stop_dist_pct": 4.53,
+   "stop_source_ar": "قاعدة الوقف المسجّلة: قاع حقيقي −0.25×ATR، محصور بين 1× و2×ATR، ومرفوض لو أكبر من ٨٪",
+   "t1": 14.8478,
+   "t1_pct": 12.65,
+   "t2": 15.11,
+   "t2_pct": 14.64,
+   "rr_t1": 2.79,
+   "horizon_ar": "5 جلسات",
+   "horizon_sessions": 5,
+   "atr_pct": 4.53,
+   "liq_med20_egp": 3900000,
+   "rules": [
+    {
+     "id": "OW-VOLUME_DRYUP_070",
+     "name_ar": "جفاف الحجم أثناء التماسك (0.70)",
+     "test_edge_pct": 1.88,
+     "test_n": 2489,
+     "test_t": 2.88,
+     "measured": true
+    }
+   ],
+   "rules_ar": [
+    "جفاف الحجم أثناء التماسك (0.70)"
+   ],
+   "rules_n": 1,
+   "patterns": [
+    {
+     "name_ar": "قمة مزدوجة",
+     "measured": false,
+     "measured_note_ar": "مش مقاسة",
+     "edge_pct": null,
+     "t_stat": null,
+     "rule_sample_n": null
+    },
+    {
+     "name_ar": "رأس وكتفين",
+     "measured": false,
+     "measured_note_ar": "مش مقاسة",
+     "edge_pct": null,
+     "t_stat": null,
+     "rule_sample_n": null
+    }
+   ],
+   "patterns_n": 2,
+   "edge_adj": 1.88,
+   "best_rule_edge_pct": 1.88,
+   "best_rule_n": 2489,
+   "featured": true,
+   "featured_reason_ar": "مؤكد وهدفه الأول ≥ ٣٪",
+   "state_ar": "مؤكد",
+   "last_bar": "2026-12-23",
+   "frames": [
+    "D"
+   ],
+   "frames_n": 1,
+   "basis_ar": "مرتبة بقوة القاعدة المقاسة — مكتبة v16 (١١٢ نشطة) · أفق ٦ جلسات بقرار صاحبي",
+   "tab": "burst"
+  },
+  {
+   "rank": 9,
+   "sym": "ACTF",
+   "name_ar": "أكت فاينانشال للاستشارات ش م م",
+   "price": 1.95,
+   "change_pct": 0.52,
+   "entry": 1.95,
+   "entry_kind": "session_close",
+   "entry_date": "2026-12-23",
+   "stop": 1.8752,
+   "stop_dist_pct": 3.83,
+   "stop_source_ar": "قاعدة الوقف المسجّلة: قاع حقيقي −0.25×ATR، محصور بين 1× و2×ATR، ومرفوض لو أكبر من ٨٪",
+   "t1": 2.1356,
+   "t1_pct": 9.52,
+   "t2": 2.2,
+   "t2_pct": 12.82,
+   "rr_t1": 2.48,
+   "horizon_ar": "5 جلسات",
+   "horizon_sessions": 5,
+   "atr_pct": 3.03,
+   "liq_med20_egp": 8020000,
+   "rules": [
+    {
+     "id": "OW-VOLUME_DRYUP_070",
+     "name_ar": "جفاف الحجم أثناء التماسك (0.70)",
+     "test_edge_pct": 1.88,
+     "test_n": 2489,
+     "test_t": 2.88,
+     "measured": true
+    }
+   ],
+   "rules_ar": [
+    "جفاف الحجم أثناء التماسك (0.70)"
+   ],
+   "rules_n": 1,
+   "patterns": [
+    {
+     "name_ar": "قمة مزدوجة",
+     "measured": false,
+     "measured_note_ar": "مش مقاسة",
+     "edge_pct": null,
+     "t_stat": null,
+     "rule_sample_n": null
+    },
+    {
+     "name_ar": "رأس وكتفين",
+     "measured": false,
+     "measured_note_ar": "مش مقاسة",
+     "edge_pct": null,
+     "t_stat": null,
+     "rule_sample_n": null
+    }
+   ],
+   "patterns_n": 2,
+   "edge_adj": 1.88,
+   "best_rule_edge_pct": 1.88,
+   "best_rule_n": 2489,
+   "featured": true,
+   "featured_reason_ar": "مؤكد وهدفه الأول ≥ ٣٪",
+   "state_ar": "مؤكد",
+   "last_bar": "2026-12-23",
+   "frames": [
+    "D"
+   ],
+   "frames_n": 1,
+   "basis_ar": "مرتبة بقوة القاعدة المقاسة — مكتبة v16 (١١٢ نشطة) · أفق ٦ جلسات بقرار صاحبي",
+   "tab": "burst"
+  },
+  {
+   "rank": 10,
    "sym": "MAAL",
    "name_ar": "مرسيليا",
    "price": 5.76,
@@ -302,11 +737,11 @@
     "D"
    ],
    "frames_n": 1,
-   "basis_ar": "مرتبة بقوة القاعدة المقاسة — مكتبة v16 (١١٢ نشطة)",
+   "basis_ar": "مرتبة بقوة القاعدة المقاسة — مكتبة v16 (١١٢ نشطة) · أفق ٦ جلسات بقرار صاحبي",
    "tab": "burst"
   },
   {
-   "rank": 5,
+   "rank": 11,
    "sym": "OLFI",
    "name_ar": "عبور لاند للصناعات الغذائية",
    "price": 18.93,
@@ -362,11 +797,87 @@
     "D"
    ],
    "frames_n": 1,
-   "basis_ar": "مرتبة بقوة القاعدة المقاسة — مكتبة v16 (١١٢ نشطة)",
+   "basis_ar": "مرتبة بقوة القاعدة المقاسة — مكتبة v16 (١١٢ نشطة) · أفق ٦ جلسات بقرار صاحبي",
    "tab": "burst"
   },
   {
-   "rank": 6,
+   "rank": 12,
+   "sym": "KZPC",
+   "name_ar": "كفر الزيات للمبيدات والكيماويات",
+   "price": 9.38,
+   "change_pct": -0.85,
+   "entry": 9.38,
+   "entry_kind": "session_close",
+   "entry_date": "2026-12-23",
+   "stop": 8.7258,
+   "stop_dist_pct": 6.97,
+   "stop_source_ar": "قاعدة الوقف المسجّلة: قاع حقيقي −0.25×ATR، محصور بين 1× و2×ATR، ومرفوض لو أكبر من ٨٪",
+   "t1": 10.3535,
+   "t1_pct": 10.38,
+   "t2": 11.562,
+   "t2_pct": 23.26,
+   "rr_t1": 1.49,
+   "horizon_ar": "5 جلسات",
+   "horizon_sessions": 5,
+   "atr_pct": 5.29,
+   "liq_med20_egp": 7520000,
+   "rules": [
+    {
+     "id": "OW-VOLUME_DRYUP_070",
+     "name_ar": "جفاف الحجم أثناء التماسك (0.70)",
+     "test_edge_pct": 1.88,
+     "test_n": 2489,
+     "test_t": 2.88,
+     "measured": true
+    }
+   ],
+   "rules_ar": [
+    "جفاف الحجم أثناء التماسك (0.70)"
+   ],
+   "rules_n": 1,
+   "patterns": [
+    {
+     "name_ar": "قاع مزدوج",
+     "measured": false,
+     "measured_note_ar": "مش مقاسة",
+     "edge_pct": null,
+     "t_stat": null,
+     "rule_sample_n": null
+    },
+    {
+     "name_ar": "قمة مزدوجة",
+     "measured": false,
+     "measured_note_ar": "مش مقاسة",
+     "edge_pct": null,
+     "t_stat": null,
+     "rule_sample_n": null
+    },
+    {
+     "name_ar": "رأس وكتفين",
+     "measured": false,
+     "measured_note_ar": "مش مقاسة",
+     "edge_pct": null,
+     "t_stat": null,
+     "rule_sample_n": null
+    }
+   ],
+   "patterns_n": 3,
+   "edge_adj": 1.88,
+   "best_rule_edge_pct": 1.88,
+   "best_rule_n": 2489,
+   "featured": true,
+   "featured_reason_ar": "مؤكد وهدفه الأول ≥ ٣٪",
+   "state_ar": "مؤكد",
+   "last_bar": "2026-12-23",
+   "frames": [
+    "D"
+   ],
+   "frames_n": 1,
+   "basis_ar": "مرتبة بقوة القاعدة المقاسة — مكتبة v16 (١١٢ نشطة) · أفق ٦ جلسات بقرار صاحبي",
+   "tab": "burst"
+  },
+  {
+   "rank": 13,
    "sym": "IRON",
    "name_ar": "الحديد والصلب المصرية",
    "price": 23.35,
@@ -422,19 +933,19 @@
     "D"
    ],
    "frames_n": 1,
-   "basis_ar": "مرتبة بقوة القاعدة المقاسة — مكتبة v16 (١١٢ نشطة)",
+   "basis_ar": "مرتبة بقوة القاعدة المقاسة — مكتبة v16 (١١٢ نشطة) · أفق ٦ جلسات بقرار صاحبي",
    "tab": "burst"
   }
  ],
- "rows_n": 6,
- "featured_n": 6,
+ "rows_n": 13,
+ "featured_n": 13,
  "by_frame": {
   "60": 0,
   "240": null,
-  "D": 6,
+  "D": 13,
   "W": 0
  },
- "by_frame_text_ar": "ساعة ٠ · ٤ ساعات — (مش محسوب) · يومي ٦ · أسبوعي ٠",
+ "by_frame_text_ar": "ساعة ٠ · ٤ ساعات — (مش محسوب) · يومي ١٣ · أسبوعي ٠",
  "by_frame_note_ar": "عدّاد ٤ ساعات مش محسوب في البناء ده (محتاج تشغيل قواعد المكتبة على شمعة ٤ ساعات). مكتوب null مش صفر.",
  "excluded": [
   {
@@ -450,12 +961,6 @@
    "reason_ar": "أقرب مقاومة حقيقية +1.72٪ بس — أقل من ٣٪"
   },
   {
-   "sym": "ACAMD",
-   "name_ar": "العربية لإدارة وتطوير الأصول",
-   "reason_code": "horizon_gt_4",
-   "reason_ar": "الأفق 6.0 جلسة — أبعد من ٤"
-  },
-  {
    "sym": "ACAP",
    "name_ar": "ايه كابيتال القابضة",
    "reason_code": "low_rr",
@@ -466,12 +971,6 @@
    "name_ar": "العربية لحليج الأقطان",
    "reason_code": "suspect_data",
    "reason_ar": "سلسلة سعرية مشكوك فيها — الأرقام مش مقاسة"
-  },
-  {
-   "sym": "ACTF",
-   "name_ar": "أكت فاينانشال للاستشارات ش م م",
-   "reason_code": "horizon_gt_4",
-   "reason_ar": "الأفق 5.0 جلسة — أبعد من ٤"
   },
   {
    "sym": "ADCI",
@@ -568,12 +1067,6 @@
    "name_ar": "العربية للمحابس",
    "reason_code": "suspect_data",
    "reason_ar": "سلسلة سعرية مشكوك فيها — الأرقام مش مقاسة"
-  },
-  {
-   "sym": "AMOC",
-   "name_ar": "أموك",
-   "reason_code": "horizon_gt_4",
-   "reason_ar": "الأفق 5.0 جلسة — أبعد من ٤"
   },
   {
    "sym": "AMPI",
@@ -1104,12 +1597,6 @@
    "reason_ar": "أقرب مقاومة حقيقية +2.03٪ بس — أقل من ٣٪"
   },
   {
-   "sym": "GGCC",
-   "name_ar": "الجيزة العامة للمقاولات",
-   "reason_code": "horizon_gt_4",
-   "reason_ar": "الأفق 5.0 جلسة — أبعد من ٤"
-  },
-  {
    "sym": "GGRN",
    "name_ar": "جو جرين للاستثمار الزراعي والتنمية",
    "reason_code": "no_signal",
@@ -1306,12 +1793,6 @@
    "name_ar": "القاهرة الوطنية للاستثمار والاوراق المالية",
    "reason_code": "no_signal",
    "reason_ar": "مفيش قاعدة نشطة رصدته على شمعة الإغلاق"
-  },
-  {
-   "sym": "KZPC",
-   "name_ar": "كفر الزيات للمبيدات والكيماويات",
-   "reason_code": "horizon_gt_4",
-   "reason_ar": "الأفق 5.0 جلسة — أبعد من ٤"
   },
   {
    "sym": "LCSW",
@@ -1536,12 +2017,6 @@
    "reason_ar": "مفيش قاعدة نشطة رصدته على شمعة الإغلاق"
   },
   {
-   "sym": "NINH",
-   "name_ar": "مستشفى النزهه الدولي",
-   "reason_code": "horizon_gt_4",
-   "reason_ar": "الأفق 5.0 جلسة — أبعد من ٤"
-  },
-  {
    "sym": "NIPH",
    "name_ar": "النيل للادوية",
    "reason_code": "no_signal",
@@ -1630,12 +2105,6 @@
    "name_ar": "بيراميزا",
    "reason_code": "illiquid",
    "reason_ar": "وسيط تداول ٢٠ جلسة 0.46 مليون — أقل من مليون"
-  },
-  {
-   "sym": "POUL",
-   "name_ar": "القاهرة للدواجن",
-   "reason_code": "horizon_gt_4",
-   "reason_ar": "الأفق 6.0 جلسة — أبعد من ٤"
   },
   {
    "sym": "PRCL",
@@ -1986,7 +2455,7 @@
    "reason_ar": "R/R 1.14 أقل من ١٫٢"
   }
  ],
- "excluded_n": 258,
+ "excluded_n": 251,
  "excluded_groups_ar": {
   "low_rr": {
    "label_ar": "low_rr",
@@ -1995,10 +2464,6 @@
   "target_lt_3pct": {
    "label_ar": "target_lt_3pct",
    "n": 48
-  },
-  "horizon_gt_4": {
-   "label_ar": "horizon_gt_4",
-   "n": 7
   },
   "suspect_data": {
    "label_ar": "suspect_data",
@@ -2029,6 +2494,6 @@
    "n": 3
   }
  },
- "counters_ar": "6 صف منشور · 258 سهم مستبعد بسببه · 112 قاعدة نشطة في المكتبة",
+ "counters_ar": "13 صف منشور · 251 سهم مستبعد بسببه · 112 قاعدة نشطة في المكتبة",
  "no_probability_promise_ar": "مفيش وعد احتمالي في التاب ده — الأرقام المقاسة هي edge وn وt لكل قاعدة."
 }

@@ -1,0 +1,2560 @@
+{
+ "v": 1,
+ "kind": "rule-status",
+ "generated_at": "2026-12-23T12:25:00+02:00",
+ "session": "2026-12-23",
+ "for_session": "2026-12-24",
+ "measure_standard_id": "MS-V12-CR0-CLEAN",
+ "counters": {
+  "rows_n": 252,
+  "measured_n": 209,
+  "unmeasured_n": 43,
+  "distinct_n": 125,
+  "active_n": 14,
+  "candidates_n": 2,
+  "disputed_n": 2
+ },
+ "active_ids": [
+  "WYCKOFF-SOS-01",
+  "WEIS-BACKUP-01",
+  "MIN-CHEAT-01",
+  "WEIN-BREAKOUT-01",
+  "BROOKS-SECONDENTRY-01",
+  "breakout_20",
+  "ichimoku_chikou",
+  "dtriup",
+  "cuph_oniel",
+  "tbot",
+  "AS-JP-SHB-S34",
+  "darvas_box",
+  "elliott_impulse",
+  "WILD_RTS_HBOP"
+ ],
+ "disputed_ids": [
+  "MURPHY-VOL-01",
+  "ONEIL-S-01"
+ ],
+ "rules": [
+  {
+   "id": "WYCKOFF-SOS-01",
+   "name_ar": "إشارة القوة (SOS)",
+   "active": true,
+   "status_ar": "نشط",
+   "measured": true,
+   "reason_ar": "تعريف تنفيذي من عندنا — مش من مصدر منشور.",
+   "test_edge_pct": 2.172,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WEIS-BACKUP-01",
+   "name_ar": "النسخة الاحتياطية إلى الجدول",
+   "active": true,
+   "status_ar": "نشط",
+   "measured": true,
+   "reason_ar": "تعريف تنفيذي من عندنا — مش من مصدر منشور.",
+   "test_edge_pct": 1.611,
+   "duplicate_of": ""
+  },
+  {
+   "id": "MURPHY-VOL-01",
+   "name_ar": "الحجم يؤكد الاختراق",
+   "active": false,
+   "status_ar": "متنازع — قياسين متعارضين",
+   "measured": true,
+   "reason_ar": "قياسي: test edge 1.591. قياس وكيل المسح: 0.17 · t 1.76 · vs_blind -1.2 · n 31094. الاتنين مش متفقين على بوابة 0.5 → مش نشط لحد المصالحة.",
+   "test_edge_pct": 1.591,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ONEIL-S-01",
+   "name_ar": "الحجم عند الاختراق",
+   "active": false,
+   "status_ar": "متنازع — قياسين متعارضين",
+   "measured": true,
+   "reason_ar": "قياسي: test edge 1.505. قياس وكيل المسح: 0.29 · t 2.02 · vs_blind -1.08 · n 18863. الاتنين مش متفقين على بوابة 0.5 → مش نشط لحد المصالحة.",
+   "test_edge_pct": 1.505,
+   "duplicate_of": ""
+  },
+  {
+   "id": "MIN-CHEAT-01",
+   "name_ar": "الدخول المبكر من داخل العروة",
+   "active": true,
+   "status_ar": "نشط",
+   "measured": true,
+   "reason_ar": "تعريف تنفيذي من عندنا — مش من مصدر منشور.",
+   "test_edge_pct": 1.267,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WEIN-BREAKOUT-01",
+   "name_ar": "شراء اختراق المرحلة الثانية",
+   "active": true,
+   "status_ar": "نشط",
+   "measured": true,
+   "reason_ar": "هامش ضيق: +0.44 فوق الخط الأعمى (test edge 1.81 · t 5.26).",
+   "test_edge_pct": 1.607,
+   "duplicate_of": ""
+  },
+  {
+   "id": "MIN-POCKET-01",
+   "name_ar": "الاختراق الجيبي (Pocket Pivot)",
+   "active": false,
+   "status_ar": "متقلب · تحت المراقبة",
+   "measured": true,
+   "reason_ar": "متقلب: حافة موجبة في التطوير وسالبة في الاختبار · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.808,
+   "duplicate_of": ""
+  },
+  {
+   "id": "BROOKS-SECONDENTRY-01",
+   "name_ar": "الإدخال الثاني",
+   "active": true,
+   "status_ar": "نشط",
+   "measured": true,
+   "reason_ar": "تعريف تنفيذي من عندنا — مش من مصدر منشور.",
+   "test_edge_pct": 1.785,
+   "duplicate_of": ""
+  },
+  {
+   "id": "BULK-THROW-01",
+   "name_ar": "الارتداد إلى سعر الكسر (Throwback)",
+   "active": false,
+   "status_ar": "needs_spec",
+   "measured": false,
+   "reason_ar": "قرار المالك: R27 (retest) نفس الشرط — مرادف، مش صف تاني. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "breakout_20",
+   "name_ar": "اختراق قمة 20 جلسة",
+   "active": true,
+   "status_ar": "نشط",
+   "measured": true,
+   "reason_ar": "نشط",
+   "test_edge_pct": 1.173,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ma_cross_20_50",
+   "name_ar": "تقاطع متوسط 20 فوق 50",
+   "active": false,
+   "status_ar": "مشطوب",
+   "measured": true,
+   "reason_ar": "مشطوب: اتحل محله شرط بنفس البُعد · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.376,
+   "duplicate_of": ""
+  },
+  {
+   "id": "pullback_resume",
+   "name_ar": "عودة بعد تصحيح لمتوسط 20",
+   "active": false,
+   "status_ar": "مشطوب",
+   "measured": true,
+   "reason_ar": "مشطوب: اتحل محله شرط بنفس البُعد · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.075,
+   "duplicate_of": ""
+  },
+  {
+   "id": "vol_spike",
+   "name_ar": "انفجار حجم مع إغلاق قوي",
+   "active": false,
+   "status_ar": "متقلب · تحت المراقبة",
+   "measured": true,
+   "reason_ar": "متقلب: حافة موجبة في التطوير وسالبة في الاختبار · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.57,
+   "duplicate_of": ""
+  },
+  {
+   "id": "near_52w_high",
+   "name_ar": "قريب من قمة 52 أسبوع",
+   "active": false,
+   "status_ar": "متقلب · تحت المراقبة",
+   "measured": true,
+   "reason_ar": "متقلب: حافة موجبة في التطوير وسالبة في الاختبار · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.854,
+   "duplicate_of": ""
+  },
+  {
+   "id": "inside_break",
+   "name_ar": "اختراق شمعة داخلية",
+   "active": false,
+   "status_ar": "مشطوب",
+   "measured": true,
+   "reason_ar": "مشطوب: اتحل محله شرط بنفس البُعد · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.388,
+   "duplicate_of": ""
+  },
+  {
+   "id": "gap_hold",
+   "name_ar": "فتحة سعرية متماسكة",
+   "active": false,
+   "status_ar": "مشطوب",
+   "measured": true,
+   "reason_ar": "مشطوب: اتحل محله شرط بنفس البُعد · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.161,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ma_stack",
+   "name_ar": "ترتيب متوسطات صاعد",
+   "active": false,
+   "status_ar": "مشطوب",
+   "measured": true,
+   "reason_ar": "مشطوب: اتحل محله شرط بنفس البُعد · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.404,
+   "duplicate_of": ""
+  },
+  {
+   "id": "hammer",
+   "name_ar": "مطرقة عند أدنى 10 جلسات",
+   "active": false,
+   "status_ar": "مشطوب",
+   "measured": true,
+   "reason_ar": "مشطوب: اتحل محله شرط بنفس البُعد · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": -0.367,
+   "duplicate_of": ""
+  },
+  {
+   "id": "kasr_55",
+   "name_ar": "كسر أعلى 55 جلسة",
+   "active": false,
+   "status_ar": "متقلب · تحت المراقبة",
+   "measured": true,
+   "reason_ar": "متقلب: حافة موجبة في التطوير وسالبة في الاختبار · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.066,
+   "duplicate_of": ""
+  },
+  {
+   "id": "donchian_20",
+   "name_ar": "دونشيان 20",
+   "active": false,
+   "status_ar": "مقاس · مكرر لقاعدة نشطة",
+   "measured": true,
+   "reason_ar": "قرار المالك: نفس شرط breakout_20 (اختراق أعلى قمة ٢٠). الحافة الأعلى لـ breakout_20 (1.173 / t 3.23). R11 duplicate_of breakout_20 كمان. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.993,
+   "duplicate_of": "breakout_20"
+  },
+  {
+   "id": "three_soldiers",
+   "name_ar": "ثلاثة جنود بيض",
+   "active": false,
+   "status_ar": "مشطوب",
+   "measured": true,
+   "reason_ar": "مشطوب: اتحل محله شرط بنفس البُعد · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.259,
+   "duplicate_of": ""
+  },
+  {
+   "id": "oversold_rsi30",
+   "name_ar": "ذروة بيع (RSI ≤ 30) مع شمعة صاعدة",
+   "active": false,
+   "status_ar": "مشطوب",
+   "measured": true,
+   "reason_ar": "مشطوب: اتحل محله شرط بنفس البُعد · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.697,
+   "duplicate_of": ""
+  },
+  {
+   "id": "pivot_floor",
+   "name_ar": "بيفوت Floor · كسر R1",
+   "active": false,
+   "status_ar": "مشطوب",
+   "measured": true,
+   "reason_ar": "مشطوب: اتحل محله شرط بنفس البُعد · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.26,
+   "duplicate_of": ""
+  },
+  {
+   "id": "pivot_camarilla",
+   "name_ar": "بيفوت Camarilla · كسر H3",
+   "active": false,
+   "status_ar": "مشطوب",
+   "measured": true,
+   "reason_ar": "مشطوب: اتحل محله شرط بنفس البُعد · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.181,
+   "duplicate_of": ""
+  },
+  {
+   "id": "pivot_cpr_narrow",
+   "name_ar": "CPR ضيق · كسر TC",
+   "active": false,
+   "status_ar": "مشطوب",
+   "measured": true,
+   "reason_ar": "مشطوب: اتحل محله شرط بنفس البُعد · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.119,
+   "duplicate_of": ""
+  },
+  {
+   "id": "pivot_woodie",
+   "name_ar": "بيفوت Woodie · كسر R1",
+   "active": false,
+   "status_ar": "مشطوب",
+   "measured": true,
+   "reason_ar": "مشطوب: اتحل محله شرط بنفس البُعد · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.271,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ichimoku_kijun",
+   "name_ar": "Kijun Bounce",
+   "active": false,
+   "status_ar": "مشطوب",
+   "measured": true,
+   "reason_ar": "مشطوب: اتحل محله شرط بنفس البُعد · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.133,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ichimoku_cloud",
+   "name_ar": "انقلاب السحابة",
+   "active": false,
+   "status_ar": "متقلب · تحت المراقبة",
+   "measured": true,
+   "reason_ar": "متقلب: حافة موجبة في التطوير وسالبة في الاختبار · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.57,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ichimoku_chikou",
+   "name_ar": "تشيكو يؤكد",
+   "active": true,
+   "status_ar": "نشط",
+   "measured": true,
+   "reason_ar": "هامش ضيق: +0.44 فوق الخط الأعمى (test edge 1.81 · t 4.23).",
+   "test_edge_pct": 1.308,
+   "duplicate_of": ""
+  },
+  {
+   "id": "livermore_pivotal",
+   "name_ar": "نقطة Livermore المحورية",
+   "active": false,
+   "status_ar": "متقلب · تحت المراقبة",
+   "measured": true,
+   "reason_ar": "متقلب: حافة موجبة في التطوير وسالبة في الاختبار · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.782,
+   "duplicate_of": ""
+  },
+  {
+   "id": "vcp_dryup_pivot",
+   "name_ar": "انضغاط مينرفيني مع جفاف حجم ثم اختراق المحور",
+   "active": false,
+   "status_ar": "مشطوب",
+   "measured": true,
+   "reason_ar": "مشطوب: اتحل محله شرط بنفس البُعد · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.46,
+   "duplicate_of": ""
+  },
+  {
+   "id": "livermore_pivot_50h",
+   "name_ar": "نقطة ليفرمور المحورية · قمة 50 جلسة قرب قمة السنة",
+   "active": false,
+   "status_ar": "متقلب · تحت المراقبة",
+   "measured": true,
+   "reason_ar": "متقلب: حافة موجبة في التطوير وسالبة في الاختبار · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.528,
+   "duplicate_of": ""
+  },
+  {
+   "id": "wyckoff_spring_20",
+   "name_ar": "نابض وايكوف · كسر قاع 20 جلسة والعودة فوقه بحجم",
+   "active": false,
+   "status_ar": "مشطوب",
+   "measured": true,
+   "reason_ar": "مشطوب: اتحل محله شرط بنفس البُعد · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": -0.807,
+   "duplicate_of": ""
+  },
+  {
+   "id": "rsi2_capit_breadth",
+   "name_ar": "ارتداد التشبع البيعي مع حجم بيع قوي في سوق متماسك",
+   "active": false,
+   "status_ar": "مشطوب",
+   "measured": true,
+   "reason_ar": "مشطوب: اتحل محله شرط بنفس البُعد · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": -2.061,
+   "duplicate_of": ""
+  },
+  {
+   "id": "breakout_atr_high",
+   "name_ar": "اختراق 20 جلسة في سهم متقلب (شريحة)",
+   "active": false,
+   "status_ar": "شريحة",
+   "measured": true,
+   "reason_ar": "شريحة على قاعدة موجودة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 2.544,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ONEIL-AVGLOSS-01",
+   "name_ar": "متوسط كل الخسائر أقل من 5%",
+   "active": false,
+   "status_ar": "تتبع فقط",
+   "measured": false,
+   "reason_ar": "تتبع فقط — مش إشارة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ihs",
+   "name_ar": "رأس وكتفين مقلوب",
+   "active": false,
+   "status_ar": "مرفوض",
+   "measured": true,
+   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.755,
+   "duplicate_of": ""
+  },
+  {
+   "id": "dtriup",
+   "name_ar": "مثلث هابط انكسر لفوق",
+   "active": true,
+   "status_ar": "نشط",
+   "measured": true,
+   "reason_ar": "عدّى الشروط الخمسة في models-tab-v12؛ اتوحد في v13 كقاعدة نشطة.",
+   "test_edge_pct": 2.094,
+   "duplicate_of": ""
+  },
+  {
+   "id": "cuph_oniel",
+   "name_ar": "كوب بمقبض ، مقبض 8-12% وميل ≤ +2%",
+   "active": true,
+   "status_ar": "نشط",
+   "measured": true,
+   "reason_ar": "عدّى الشروط الخمسة في models-tab-v12؛ اتوحد في v13 كقاعدة نشطة.",
+   "test_edge_pct": 2.255,
+   "duplicate_of": ""
+  },
+  {
+   "id": "dbot",
+   "name_ar": "قاع مزدوج",
+   "active": false,
+   "status_ar": "مرفوض",
+   "measured": true,
+   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.885,
+   "duplicate_of": ""
+  },
+  {
+   "id": "maru",
+   "name_ar": "ماروبوزو صاعد",
+   "active": false,
+   "status_ar": "مرفوض",
+   "measured": true,
+   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.691,
+   "duplicate_of": ""
+  },
+  {
+   "id": "box",
+   "name_ar": "اختراق صندوق (مستطيل)",
+   "active": false,
+   "status_ar": "superseded by DARVAS-BOX",
+   "measured": true,
+   "reason_ar": "عيلة واحدة تتعد مرة: Darvas Box هو ممثل العيلة (تعريفه فيه شرط 0.5% وحد 3 جلسات). · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.244,
+   "duplicate_of": ""
+  },
+  {
+   "id": "symtri",
+   "name_ar": "المثلث المتماثل",
+   "active": false,
+   "status_ar": "مرفوض",
+   "measured": true,
+   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.895,
+   "duplicate_of": ""
+  },
+  {
+   "id": "beng",
+   "name_ar": "ابتلاع صاعد",
+   "active": false,
+   "status_ar": "مرفوض",
+   "measured": true,
+   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.642,
+   "duplicate_of": ""
+  },
+  {
+   "id": "cuph_wide",
+   "name_ar": "كوب بمقبض ، مقبض 3-12% وميل ≤ +2%",
+   "active": false,
+   "status_ar": "مرفوض",
+   "measured": true,
+   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.979,
+   "duplicate_of": ""
+  },
+  {
+   "id": "tbot",
+   "name_ar": "قاع ثلاثي",
+   "active": true,
+   "status_ar": "نشط",
+   "measured": true,
+   "reason_ar": "عدّى الشروط الخمسة في models-tab-v12؛ اتوحد في v13 كقاعدة نشطة.",
+   "test_edge_pct": 1.233,
+   "duplicate_of": ""
+  },
+  {
+   "id": "dtl",
+   "name_ar": "كسر خط اتجاه هابط بحجم",
+   "active": false,
+   "status_ar": "مرفوض",
+   "measured": true,
+   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.638,
+   "duplicate_of": ""
+  },
+  {
+   "id": "cuph",
+   "name_ar": "كوب وعروة",
+   "active": false,
+   "status_ar": "مرفوض",
+   "measured": true,
+   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.192,
+   "duplicate_of": ""
+  },
+  {
+   "id": "bob",
+   "name_ar": "قاعدة فوق قاعدة",
+   "active": false,
+   "status_ar": "مرفوض",
+   "measured": true,
+   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.14,
+   "duplicate_of": ""
+  },
+  {
+   "id": "r3m",
+   "name_ar": "ثلاث طرق صاعدة",
+   "active": false,
+   "status_ar": "مرفوض",
+   "measured": true,
+   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.18,
+   "duplicate_of": ""
+  },
+  {
+   "id": "tws",
+   "name_ar": "ثلاثة جنود بيض",
+   "active": false,
+   "status_ar": "مرفوض",
+   "measured": true,
+   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.09,
+   "duplicate_of": ""
+  },
+  {
+   "id": "pennant",
+   "name_ar": "راية مثلثة صاعدة",
+   "active": false,
+   "status_ar": "مرفوض",
+   "measured": true,
+   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.684,
+   "duplicate_of": ""
+  },
+  {
+   "id": "cuph_filtered",
+   "name_ar": "كوب بمقبض بعد فلتر المقبض",
+   "active": false,
+   "status_ar": "غير مقاس",
+   "measured": false,
+   "reason_ar": "غير مقاس · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.979,
+   "duplicate_of": ""
+  },
+  {
+   "id": "flag",
+   "name_ar": "العلم",
+   "active": false,
+   "status_ar": "مرفوض",
+   "measured": true,
+   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.147,
+   "duplicate_of": ""
+  },
+  {
+   "id": "tallnarrow",
+   "name_ar": "TALLNARROW",
+   "active": false,
+   "status_ar": "مرفوض",
+   "measured": true,
+   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.432,
+   "duplicate_of": ""
+  },
+  {
+   "id": "fchan",
+   "name_ar": "قناة هابطة (كسر لفوق)",
+   "active": false,
+   "status_ar": "مرفوض",
+   "measured": true,
+   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": -0.259,
+   "duplicate_of": ""
+  },
+  {
+   "id": "barr",
+   "name_ar": "BARR ، فقاعة وانعكاس",
+   "active": false,
+   "status_ar": "مرفوض",
+   "measured": true,
+   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": -0.835,
+   "duplicate_of": ""
+  },
+  {
+   "id": "rbot",
+   "name_ar": "قاع دائري",
+   "active": false,
+   "status_ar": "مرفوض",
+   "measured": true,
+   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": -0.509,
+   "duplicate_of": ""
+  },
+  {
+   "id": "dtridown",
+   "name_ar": "المثلث المتماثل الهابط",
+   "active": false,
+   "status_ar": "مرفوض",
+   "measured": true,
+   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": -0.645,
+   "duplicate_of": ""
+  },
+  {
+   "id": "wedge_down",
+   "name_ar": "الوتد الهابط",
+   "active": false,
+   "status_ar": "مرفوض",
+   "measured": true,
+   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": -1.886,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-SHB-S01",
+   "name_ar": "قانون شيباتا الصاعد رقم 1 (نمط いき)",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S02",
+   "name_ar": "قانون شيباتا الصاعد رقم 2",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S03",
+   "name_ar": "قانون شيباتا الصاعد رقم 3",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S04",
+   "name_ar": "قانون شيباتا الصاعد رقم 4",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S05",
+   "name_ar": "قانون شيباتا الصاعد رقم 5",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S06",
+   "name_ar": "قانون شيباتا الصاعد رقم 6",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S07",
+   "name_ar": "قانون شيباتا الصاعد رقم 7 (نمط いる)",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S09",
+   "name_ar": "قانون شيباتا الصاعد رقم 9 (نمط いい)",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S10",
+   "name_ar": "قانون شيباتا الصاعد رقم 10",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S11",
+   "name_ar": "قانون شيباتا الصاعد رقم 11",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S12",
+   "name_ar": "قانون شيباتا الصاعد رقم 12",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S13",
+   "name_ar": "قانون شيباتا الصاعد رقم 13",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S14",
+   "name_ar": "قانون شيباتا الصاعد رقم 14",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S15",
+   "name_ar": "قانون شيباتا الصاعد رقم 15",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S16",
+   "name_ar": "قانون شيباتا الصاعد رقم 16",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S17",
+   "name_ar": "قانون شيباتا الصاعد رقم 17",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S18",
+   "name_ar": "قانون شيباتا الصاعد رقم 18 (نمط いら)",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S19",
+   "name_ar": "قانون شيباتا الصاعد رقم 19 (نمط いえ)",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S20",
+   "name_ar": "قانون شيباتا الصاعد رقم 20",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S21",
+   "name_ar": "قانون شيباتا الصاعد رقم 21",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S22",
+   "name_ar": "قانون شيباتا الصاعد رقم 22",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S23",
+   "name_ar": "قانون شيباتا الصاعد رقم 23",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S24",
+   "name_ar": "قانون شيباتا الصاعد رقم 24",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S25",
+   "name_ar": "قانون شيباتا الصاعد رقم 25",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S26",
+   "name_ar": "قانون شيباتا الصاعد رقم 26",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S27",
+   "name_ar": "قانون شيباتا الصاعد رقم 27",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S28",
+   "name_ar": "قانون شيباتا الصاعد رقم 28",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S29",
+   "name_ar": "قانون شيباتا الصاعد رقم 29",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S30",
+   "name_ar": "قانون شيباتا الصاعد رقم 30",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S31",
+   "name_ar": "قانون شيباتا الصاعد رقم 31",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S32",
+   "name_ar": "قانون شيباتا الصاعد رقم 32",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S33",
+   "name_ar": "قانون شيباتا الصاعد رقم 33 (نمط いそ)",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-02 بالحرف · test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": "AS-JP-SAK-02"
+  },
+  {
+   "id": "AS-JP-SHB-S34",
+   "name_ar": "قانون شيباتا الصاعد رقم 34 (نمط いも)",
+   "active": true,
+   "status_ar": "نشط",
+   "measured": true,
+   "reason_ar": "هامش ضيق: +0.1 فوق الخط الأعمى (test edge 1.47 · t 4.5).",
+   "test_edge_pct": 1.899,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-SHB-S35",
+   "name_ar": "قانون شيباتا الصاعد رقم 35",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-S34 بالحرف · test 1.899 / t 2.72 / n 1084 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.899,
+   "duplicate_of": "AS-JP-SHB-S34"
+  },
+  {
+   "id": "AS-JP-SHB-S36",
+   "name_ar": "قانون شيباتا الصاعد رقم 36",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-S34 بالحرف · test 1.899 / t 2.72 / n 1084 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.899,
+   "duplicate_of": "AS-JP-SHB-S34"
+  },
+  {
+   "id": "AS-JP-SHB-S37",
+   "name_ar": "قانون شيباتا الصاعد رقم 37",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-S34 بالحرف · test 1.899 / t 2.72 / n 1084 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.899,
+   "duplicate_of": "AS-JP-SHB-S34"
+  },
+  {
+   "id": "AS-JP-SHB-S38",
+   "name_ar": "قانون شيباتا الصاعد رقم 38",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-S34 بالحرف · test 1.899 / t 2.72 / n 1084 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.899,
+   "duplicate_of": "AS-JP-SHB-S34"
+  },
+  {
+   "id": "AS-JP-SHB-S39",
+   "name_ar": "قانون شيباتا الصاعد رقم 39",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-S34 بالحرف · test 1.899 / t 2.72 / n 1084 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.899,
+   "duplicate_of": "AS-JP-SHB-S34"
+  },
+  {
+   "id": "AS-JP-SHB-S40",
+   "name_ar": "قانون شيباتا الصاعد رقم 40",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-S34 بالحرف · test 1.899 / t 2.72 / n 1084 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.899,
+   "duplicate_of": "AS-JP-SHB-S34"
+  },
+  {
+   "id": "AS-JP-SHB-S41",
+   "name_ar": "قانون شيباتا الصاعد رقم 41",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-S34 بالحرف · test 1.899 / t 2.72 / n 1084 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.899,
+   "duplicate_of": "AS-JP-SHB-S34"
+  },
+  {
+   "id": "AS-JP-SHB-S42",
+   "name_ar": "قانون شيباتا الصاعد رقم 42",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-S34 بالحرف · test 1.899 / t 2.72 / n 1084 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.899,
+   "duplicate_of": "AS-JP-SHB-S34"
+  },
+  {
+   "id": "AS-JP-SHB-S43",
+   "name_ar": "قانون شيباتا الصاعد رقم 43",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-S34 بالحرف · test 1.899 / t 2.72 / n 1084 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.899,
+   "duplicate_of": "AS-JP-SHB-S34"
+  },
+  {
+   "id": "AS-JP-SHB-S44",
+   "name_ar": "قانون شيباتا الصاعد رقم 44",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-S34 بالحرف · test 1.899 / t 2.72 / n 1084 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.899,
+   "duplicate_of": "AS-JP-SHB-S34"
+  },
+  {
+   "id": "AS-JP-SHB-S45",
+   "name_ar": "قانون شيباتا الصاعد رقم 45",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-S34 بالحرف · test 1.899 / t 2.72 / n 1084 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.899,
+   "duplicate_of": "AS-JP-SHB-S34"
+  },
+  {
+   "id": "AS-JP-SHB-S46",
+   "name_ar": "قانون شيباتا الصاعد رقم 46",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-S34 بالحرف · test 1.899 / t 2.72 / n 1084 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.899,
+   "duplicate_of": "AS-JP-SHB-S34"
+  },
+  {
+   "id": "AS-JP-SHB-S47",
+   "name_ar": "قانون شيباتا الصاعد رقم 47 (نمط いり)",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-S34 بالحرف · test 1.899 / t 2.72 / n 1084 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.899,
+   "duplicate_of": "AS-JP-SHB-S34"
+  },
+  {
+   "id": "AS-JP-SHB-S48",
+   "name_ar": "قانون شيباتا الصاعد رقم 48 (نمط いく)",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test 0.408 / t 1.99 / n 17686 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.408,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-SHB-G49",
+   "name_ar": "قانون شيباتا العكسي رقم 49 (نمط ち)",
+   "active": false,
+   "status_ar": "مقاس · مصدر وكيل المسح (سقط)",
+   "measured": true,
+   "reason_ar": "قياس وكيل المسح: dev t 5.22 · test edge 0.15 · test t 0.3 · vs_blind -1.22 · n 1896 → سقط. محتاج إعادة تشغيل عندي قبل أي نشر. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.15,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-SHB-G54",
+   "name_ar": "قانون شيباتا العكسي رقم 54 (نمط ほ)",
+   "active": false,
+   "status_ar": "مقاس · مصدر وكيل المسح (سقط)",
+   "measured": true,
+   "reason_ar": "قياس وكيل المسح: dev t 1.16 · test edge 0.81 · test t 2.2 · vs_blind -0.56 · n 1046 → سقط. محتاج إعادة تشغيل عندي قبل أي نشر. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.81,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-SHB-G55",
+   "name_ar": "قانون شيباتا العكسي رقم 55",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-SHB-G56",
+   "name_ar": "قانون شيباتا العكسي رقم 56 (نمط か)",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-SHB-G59",
+   "name_ar": "قانون شيباتا العكسي رقم 59 (نمط ん)",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test 0.517 / t 1.88 / n 2305 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.517,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-SHB-G60",
+   "name_ar": "قانون شيباتا العكسي رقم 60",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-G59 بالحرف · test 0.517 / t 1.88 / n 2305 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.517,
+   "duplicate_of": "AS-JP-SHB-G59"
+  },
+  {
+   "id": "AS-JP-SHB-G61",
+   "name_ar": "قانون شيباتا العكسي رقم 61",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-G59 بالحرف · test 0.517 / t 1.88 / n 2305 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.517,
+   "duplicate_of": "AS-JP-SHB-G59"
+  },
+  {
+   "id": "AS-JP-SHB-G62",
+   "name_ar": "قانون شيباتا العكسي رقم 62",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-G59 بالحرف · test 0.517 / t 1.88 / n 2305 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.517,
+   "duplicate_of": "AS-JP-SHB-G59"
+  },
+  {
+   "id": "AS-JP-SHB-G63",
+   "name_ar": "قانون شيباتا العكسي رقم 63",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-G59 بالحرف · test 0.517 / t 1.88 / n 2305 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.517,
+   "duplicate_of": "AS-JP-SHB-G59"
+  },
+  {
+   "id": "AS-JP-SHB-G64",
+   "name_ar": "قانون شيباتا العكسي رقم 64 (نمط ね)",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-G59 بالحرف · test 0.517 / t 1.88 / n 2305 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.517,
+   "duplicate_of": "AS-JP-SHB-G59"
+  },
+  {
+   "id": "AS-JP-SHB-G65",
+   "name_ar": "قانون شيباتا العكسي رقم 65 (نمط め)",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test -0.609 / t -5.43 / n 9741 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": -0.609,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-SHB-G66",
+   "name_ar": "قانون شيباتا العكسي رقم 66",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-G65 بالحرف · test -0.609 / t -5.43 / n 9741 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": -0.609,
+   "duplicate_of": "AS-JP-SHB-G65"
+  },
+  {
+   "id": "AS-JP-SHB-G67",
+   "name_ar": "قانون شيباتا العكسي رقم 67",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-G65 بالحرف · test -0.609 / t -5.43 / n 9741 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": -0.609,
+   "duplicate_of": "AS-JP-SHB-G65"
+  },
+  {
+   "id": "AS-JP-SHB-G68",
+   "name_ar": "قانون شيباتا العكسي رقم 68 (نمط ゐ)",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-G65 بالحرف · test -0.609 / t -5.43 / n 9741 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": -0.609,
+   "duplicate_of": "AS-JP-SHB-G65"
+  },
+  {
+   "id": "AS-JP-SHB-G69",
+   "name_ar": "قانون شيباتا العكسي رقم 69 (نمط ら)",
+   "active": false,
+   "status_ar": "مقاس · مصدر وكيل المسح (سقط)",
+   "measured": true,
+   "reason_ar": "قياس وكيل المسح: dev t 3.57 · test edge 0.77 · test t 2.08 · vs_blind -0.6 · n 3499 → سقط. محتاج إعادة تشغيل عندي قبل أي نشر. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.77,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-SHB-G70",
+   "name_ar": "قانون شيباتا العكسي رقم 70",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-SHB-G71",
+   "name_ar": "قانون شيباتا العكسي رقم 71",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-SHB-G72",
+   "name_ar": "قانون شيباتا العكسي رقم 72 (نمط を)",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-SHB-G73",
+   "name_ar": "قانون شيباتا العكسي رقم 73 (نمط い)",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-04 بالحرف · test 0.407 / t 1.94 / n 8916 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.407,
+   "duplicate_of": "AS-JP-SAK-04"
+  },
+  {
+   "id": "AS-JP-SHB-G74",
+   "name_ar": "قانون شيباتا العكسي رقم 74",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-04 بالحرف · test 0.407 / t 1.94 / n 8916 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.407,
+   "duplicate_of": "AS-JP-SAK-04"
+  },
+  {
+   "id": "AS-JP-SHB-G75",
+   "name_ar": "قانون شيباتا العكسي رقم 75",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-04 بالحرف · test 0.407 / t 1.94 / n 8916 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.407,
+   "duplicate_of": "AS-JP-SAK-04"
+  },
+  {
+   "id": "AS-JP-SHB-G76",
+   "name_ar": "قانون شيباتا العكسي رقم 76",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-04 بالحرف · test 0.407 / t 1.94 / n 8916 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.407,
+   "duplicate_of": "AS-JP-SAK-04"
+  },
+  {
+   "id": "AS-JP-SHB-G77",
+   "name_ar": "قانون شيباتا العكسي رقم 77",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-04 بالحرف · test 0.407 / t 1.94 / n 8916 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.407,
+   "duplicate_of": "AS-JP-SAK-04"
+  },
+  {
+   "id": "AS-JP-SHB-G78",
+   "name_ar": "قانون شيباتا العكسي رقم 78",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-04 بالحرف · test 0.407 / t 1.94 / n 8916 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.407,
+   "duplicate_of": "AS-JP-SAK-04"
+  },
+  {
+   "id": "AS-JP-SHB-G79",
+   "name_ar": "قانون شيباتا العكسي رقم 79",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-04 بالحرف · test 0.407 / t 1.94 / n 8916 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.407,
+   "duplicate_of": "AS-JP-SAK-04"
+  },
+  {
+   "id": "AS-JP-SHB-G80",
+   "name_ar": "قانون شيباتا العكسي رقم 80 (نمط み)",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SAK-04 بالحرف · test 0.407 / t 1.94 / n 8916 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.407,
+   "duplicate_of": "AS-JP-SAK-04"
+  },
+  {
+   "id": "AS-JP-SHB-G81",
+   "name_ar": "قانون شيباتا العكسي رقم 81 (نمط な)",
+   "active": false,
+   "status_ar": "مقاس · رسب (حكم وكيل المسح)",
+   "measured": true,
+   "reason_ar": "حكم وكيل المسح المعتمد: سقط — dev t 4.28 · test edge 0.36 · test t 1.59 · vs_blind -1.01 · n 4676. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.554,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-SHB-G82",
+   "name_ar": "قانون شيباتا العكسي رقم 82",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-G81 بالحرف · test 0.554 / t 2.99 / n 4539 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.554,
+   "duplicate_of": "AS-JP-SHB-G81"
+  },
+  {
+   "id": "AS-JP-SHB-G83",
+   "name_ar": "قانون شيباتا العكسي رقم 83",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-G81 بالحرف · test 0.554 / t 2.99 / n 4539 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.554,
+   "duplicate_of": "AS-JP-SHB-G81"
+  },
+  {
+   "id": "AS-JP-SHB-G84",
+   "name_ar": "قانون شيباتا العكسي رقم 84",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-G81 بالحرف · test 0.554 / t 2.99 / n 4539 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.554,
+   "duplicate_of": "AS-JP-SHB-G81"
+  },
+  {
+   "id": "AS-JP-SHB-G85",
+   "name_ar": "قانون شيباتا العكسي رقم 85",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-G81 بالحرف · test 0.554 / t 2.99 / n 4539 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.554,
+   "duplicate_of": "AS-JP-SHB-G81"
+  },
+  {
+   "id": "AS-JP-SHB-G86",
+   "name_ar": "قانون شيباتا العكسي رقم 86 (نمط す)",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-G81 بالحرف · test 0.554 / t 2.99 / n 4539 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.554,
+   "duplicate_of": "AS-JP-SHB-G81"
+  },
+  {
+   "id": "AS-JP-SHB-G87",
+   "name_ar": "قانون شيباتا العكسي رقم 87 (نمط む)",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test 0.104 / t 0.22 / n 917 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.104,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-SHB-G88",
+   "name_ar": "قانون شيباتا العكسي رقم 88",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-G87 بالحرف · test 0.104 / t 0.22 / n 917 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.104,
+   "duplicate_of": "AS-JP-SHB-G87"
+  },
+  {
+   "id": "AS-JP-SHB-G89",
+   "name_ar": "قانون شيباتا العكسي رقم 89 (نمط も)",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-G87 بالحرف · test 0.104 / t 0.22 / n 917 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.104,
+   "duplicate_of": "AS-JP-SHB-G87"
+  },
+  {
+   "id": "AS-JP-SHB-G90",
+   "name_ar": "قانون شيباتا العكسي رقم 90 (نمط お)",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-G87 بالحرف · test 0.104 / t 0.22 / n 917 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.104,
+   "duplicate_of": "AS-JP-SHB-G87"
+  },
+  {
+   "id": "AS-JP-SHB-G91",
+   "name_ar": "قانون شيباتا العكسي رقم 91",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-G87 بالحرف · test 0.104 / t 0.22 / n 917 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.104,
+   "duplicate_of": "AS-JP-SHB-G87"
+  },
+  {
+   "id": "AS-JP-SHB-G92",
+   "name_ar": "قانون شيباتا العكسي رقم 92",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-G87 بالحرف · test 0.104 / t 0.22 / n 917 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.104,
+   "duplicate_of": "AS-JP-SHB-G87"
+  },
+  {
+   "id": "AS-JP-SHB-G93",
+   "name_ar": "قانون شيباتا العكسي رقم 93 (نمط そ)",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-JP-SHB-G87 بالحرف · test 0.104 / t 0.22 / n 917 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.104,
+   "duplicate_of": "AS-JP-SHB-G87"
+  },
+  {
+   "id": "AS-CN-FML-12",
+   "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط",
+   "active": false,
+   "status_ar": "مقاس · شريحة",
+   "measured": true,
+   "reason_ar": "نفس شرط breakout_20 + فلتر حجم 1.5× — الشرط الأضيق. قياس على الفيد: FML-12 ١٦٬٠٠٨ إشارة كلها جوه breakout_20 (٢٩٬٤٣١) · التقاطع ١٦٬٠٠٨. رقم وكيل المسح (7,854 مقابل 7,490) محسوب على قناع مختلف. 18.89 اتشال. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 2.843,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-CN-FML-13",
+   "name_ar": "نسبة حجم ≥٢ + ارتفاع ≥٢٪ + اختراق MA20",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test -0.002 / t -0.01 / n 1747 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": -0.002,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-ICH-01",
+   "name_ar": "خط التحويل تينكان",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test 0.261 / t 1.86 / n 40879 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.261,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-ICH-02",
+   "name_ar": "خط الأساس كيجون",
+   "active": false,
+   "status_ar": "مقاس · مكرر لقاعدة نشطة",
+   "measured": true,
+   "reason_ar": "نفس شرط ichimoku_kijun النشطة · test 0.33 / t 2.45 / n 45692 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.33,
+   "duplicate_of": "ichimoku_kijun"
+  },
+  {
+   "id": "AS-JP-ICH-03",
+   "name_ar": "السبان الأول",
+   "active": false,
+   "status_ar": "مقاس · رسب (حكم وكيل المسح)",
+   "measured": true,
+   "reason_ar": "حكم وكيل المسح المعتمد: أقل من الدخول الأعمى — dev t 8.55 · test edge 0.59 · test t 6.1 · vs_blind -0.78 · n 33791. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.552,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-ICH-04",
+   "name_ar": "السبان الثاني",
+   "active": false,
+   "status_ar": "مرشح",
+   "measured": true,
+   "reason_ar": "عدّى المعيار · test 0.309 / t 2.31 / n 49042 — مش مكرر (نسبة التداخل مقاسة في overlap-audit.json) · اتصحح من «مكرر» لـ«مرشح» بأرقام التداخل (42.18% و19.23%). حافته تحت edge_min_pct المنشور 0.5 فالأرقام رفضته.",
+   "test_edge_pct": 0.309,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-ICH-05",
+   "name_ar": "الخط المتأخر تشيكو",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test 0.168 / t 1.36 / n 51435 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.168,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-ICH-06",
+   "name_ar": "تأكيد الأدوار الثلاثة",
+   "active": false,
+   "status_ar": "مقاس · رسب (حكم وكيل المسح)",
+   "measured": true,
+   "reason_ar": "حكم وكيل المسح المعتمد: أقل من الدخول الأعمى — dev t 7.05 · test edge 0.58 · test t 5.71 · vs_blind -0.79 · n 23474. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.85,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-ICH-07",
+   "name_ar": "انعكاس الأدوار الثلاثة",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test -0.711 / t -4.79 / n 21066 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": -0.711,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-SHN-01",
+   "name_ar": "شينّه سانبون أشي",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test 0.323 / t 0.81 / n 2523 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.323,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-SHN-02",
+   "name_ar": "خمسة/عشرة أعمدة",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test 0.672 / t 1.44 / n 1979 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.672,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-SHN-03",
+   "name_ar": "انعكاس بدون أعمدة معاكسة",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test 1.154 / t 1.98 / n 1446 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.154,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-SAK-01",
+   "name_ar": "الجبل الثلاثي",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test -0.389 / t -3.04 / n 15524 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": -0.389,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-SAK-02",
+   "name_ar": "الأنهار الثلاثة",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test 0.413 / t 1.98 / n 17038 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.413,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-SAK-04",
+   "name_ar": "الجنود الثلاثة",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test 0.407 / t 1.94 / n 8916 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.407,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-CN-LIM-01",
+   "name_ar": "أول حد أعلى (شو بان)",
+   "active": false,
+   "status_ar": "مقاس · رسب (حكم وكيل المسح)",
+   "measured": true,
+   "reason_ar": "حكم وكيل المسح المعتمد: سقط — dev t 0.82 · test edge 2.64 · test t 4.28 · vs_blind 1.27 · n 1566. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.715,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-CN-LIM-05",
+   "name_ar": "انعكاس N",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test 0.241 / t 1.4 / n 5770 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.241,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-CN-QLT-04",
+   "name_ar": "شروط تتابع الحد الثاني",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test 0.102 / t 0.09 / n 122 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.102,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-CN-1TO2-02",
+   "name_ar": "عامل عدم الفتح: موضع الافتتاح",
+   "active": false,
+   "status_ar": "غير مقاس",
+   "measured": false,
+   "reason_ar": "غير مقاس · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 3.03,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-CN-LIM-08",
+   "name_ar": "惯性 اليوم التالي وتلاشي القوة مع العلو",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس أرقام AS-CN-LIM-01 بالحرف · test 1.715 / t 2.62 / n 1424 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 1.715,
+   "duplicate_of": "AS-CN-LIM-01"
+  },
+  {
+   "id": "AS-CN-AUC-01",
+   "name_ar": "فلتر فجوة الافتتاح",
+   "active": false,
+   "status_ar": "غير مقاس",
+   "measured": false,
+   "reason_ar": "غير مقاس · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 8.08,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-KR-OVR-01",
+   "name_ar": "رد الفعل المفرط بعد الحد الأعلى",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test 0.884 / t 0.63 / n 77 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.884,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-TW-LIB-01",
+   "name_ar": "ترتيب الشراء المؤسسي المتتالي",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test 0.259 / t 1.96 / n 48178 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.259,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-CN-MA-01",
+   "name_ar": "ترتيب المتوسطات الصاعد + حد الدوران",
+   "active": false,
+   "status_ar": "مرشح",
+   "measured": true,
+   "reason_ar": "عدّى المعيار · test 0.42 / t 2.53 / n 33638 — مش مكرر (نسبة التداخل مقاسة في overlap-audit.json) · اتصحح من «مكرر» لـ«مرشح» بأرقام التداخل (42.18% و19.23%). حافته تحت edge_min_pct المنشور 0.5 فالأرقام رفضته.",
+   "test_edge_pct": 0.42,
+   "duplicate_of": "AS-CN-FML-01"
+  },
+  {
+   "id": "AS-CN-FML-01",
+   "name_ar": "ترتيب المتوسطات + دوران > ٢٪ (كود تونغداشين)",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "عدّى المعيار بس أرقامه مكررة · test 0.42 / t 2.53 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.42,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-CN-FML-02",
+   "name_ar": "تلاصق المتوسطات ثم اختراق",
+   "active": false,
+   "status_ar": "مقاس · رسب (حكم وكيل المسح)",
+   "measured": true,
+   "reason_ar": "حكم وكيل المسح المعتمد: أقل من الدخول الأعمى — dev t 5.13 · test edge 0.33 · test t 3.47 · vs_blind -1.04 · n 34027. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.542,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS-JP-DAY-01",
+   "name_ar": "قالب المضاربة اليومية على ٥ دقايق",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test 0.287 / t 1.9 / n 18109 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": 0.287,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD-PSAR-AF-01",
+   "name_ar": "عامل التسارع AF يبدأ 0.02 ويزيد 0.02 كل يوم يصنع فيه المركز قمة/قاعًا جديدًا ، بحد أقصى 0.20",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD-PSAR-SIP-01",
+   "name_ar": "وقف اليوم الأول في المركز = النقطة القصوى للمركز السابق (SIP)",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD-PSAR-EQ-01",
+   "name_ar": "معادلة SAR: SAR_غدًا = SAR_اليوم + AF × (EP − SAR_اليوم) للشراء، وبالطرح للبيع",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD-PSAR-ENTRY-01",
+   "name_ar": "الدخول عند اختراق السعر لخط SAR (والانعكاس في نفس النقطة)",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD-PSAR-RANGE-01",
+   "name_ar": "لا يُنقل SAR داخل نطاق اليوم أو اليوم السابق",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD-VOL-SAR-01",
+   "name_ar": "وقف وانعكاس التقلب: SAR = أقصى إغلاق مؤيد (SIC) ∓ ARC ، والخروج والانعكاس عند إغلاق خارج SAR",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD-VOL-ENTRY-01",
+   "name_ar": "الدخول في نظام التقلب: على الإغلاق عندما يغلق السعر عكس اتجاه SAR",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD-DM-01",
+   "name_ar": "تعريف الحركة الاتجاهية اليومية: +DM = قمة اليوم − قمة أمس، −DM = قاع أمس − قاع اليوم (والأكبر فقط في اليوم الخارجي)",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD-DM-ENTRY-01",
+   "name_ar": "الدخول: شراء عند تقاطع +DI14 فوق −DI14، وانعكاس عند تقاطع −DI14 فوق +DI14",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس قاعدة WILD_DM_ENTRY_01 بمعرّف مختلف (شرطة بدل underscore) — الرقم مسجل على المعرّف القانوني. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": "WILD_DM_ENTRY_01"
+  },
+  {
+   "id": "WILD-DM-ADXR-FILTER-01",
+   "name_ar": "فلتر ADXR: تداول تتبع الاتجاه فقط عندما ADXR > 25؛ ولا تستخدم نظام تتبع اتجاه عندما ADXR < 20",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس قاعدة WILD_DM_ADXR_FILTER_01 بمعرّف مختلف (شرطة بدل underscore) — الرقم مسجل على المعرّف القانوني. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": "WILD_DM_ADXR_FILTER_01"
+  },
+  {
+   "id": "WILD-TBP-ENTRY-01",
+   "name_ar": "دخول شراء عندما يكون MF اليوم أعلى من الـMFين السابقين، وبيع عندما يكون أدنى من كليهما",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس قاعدة WILD_TBP_ENTRY_01 بمعرّف مختلف (شرطة بدل underscore) — الرقم مسجل على المعرّف القانوني. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": "WILD_TBP_ENTRY_01"
+  },
+  {
+   "id": "WILD-TBP-EXIT-01",
+   "name_ar": "الخروج عند الهدف أو الوقف بدون انعكاس، وإعادة الدخول على الإغلاق حسب TBP",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD-RSI-CALC-01",
+   "name_ar": "RSI = 100 − 100/(1+RS) حيث RS = متوسط الإغلاقات الصاعدة ÷ متوسط الإغلاقات الهابطة على 14 يومًا، والتحديث بمعامل 13/14",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD-RSI-LEVELS-01",
+   "name_ar": "تشبع شرائي عند RSI فوق 70 وتشبع بيعي تحت 30",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD-RSI-FAIL-01",
+   "name_ar": "Failure Swing: فشل RSI في تجاوز قمة سابقة فوق 70 (أو قاع سابق تحت 30) ثم كسر النقطة المرجعية = إشارة انعكاس قوية",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس قاعدة WILD_RSI_FAIL_01 بمعرّف مختلف (شرطة بدل underscore) — الرقم مسجل على المعرّف القانوني. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": "WILD_RSI_FAIL_01"
+  },
+  {
+   "id": "WILD-RSI-DIV-01",
+   "name_ar": "الدايفرجنس بين RSI والسعر = أقوى خاصية تنبؤية بالانعكاس عند ويلدر",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD-RTS-PHASE-01",
+   "name_ar": "تقسيم الأيام B / O / S: ابدأ من قاع مهم (B) أو قمة مهمة (S) قبل أسبوعين-ثلاثة، ثم B,O,S,B,O,S…",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD-RTS-ENTRY-01",
+   "name_ar": "الدخول: شراء عند B1 في يوم B فقط، وبيع عند S1 في يوم S فقط ، ولا مراكز في يوم O",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD-RTS-TREND-01",
+   "name_ar": "وضع الاتجاه: اختراق HBOP أو LBOP = دخول وانعكاس في أي يوم، والوقف المتحرك = أدنى قاعين سابقين (شراء) أو أعلى قمتين (بيع)",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD-SISYS-ENTRY-01",
+   "name_ar": "دخول شراء عندما يعبر ASI فوق قيمة HSP سابقة مهمة، وبيع عندما يهبط تحت قيمة LSP سابقة مهمة",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس قاعدة WILD_SISYS_ENTRY_01 بمعرّف مختلف (شرطة بدل underscore) — الرقم مسجل على المعرّف القانوني. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": "WILD_SISYS_ENTRY_01"
+  },
+  {
+   "id": "ONEIL-LOSS-01",
+   "name_ar": "قطع الخسارة عند 7-8% (أونيل)",
+   "active": false,
+   "status_ar": "مقاس · قاعدة خروج",
+   "measured": true,
+   "reason_ar": "وقف 7%: حافة 1.728 / t 4.85 / ضرب وقف 39.3% — المعيار 1.959 / 5.0 / 23.8% · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ONEIL-PROFIT-01",
+   "name_ar": "جني الربح عند 20-25% (أونيل)",
+   "active": false,
+   "status_ar": "مقاس · قاعدة خروج",
+   "measured": true,
+   "reason_ar": "هدف +20%: 1.569 / 5.51 — المعيار بلا هدف: 1.959 / 5.0 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ONEIL-NOLOSS-01",
+   "name_ar": "منع الرجوع لسعر الشراء بعد +20% (أونيل)",
+   "active": false,
+   "status_ar": "مقاس · قاعدة خروج",
+   "measured": true,
+   "reason_ar": "نقل الوقف للدخول بعد +20%: 1.887 / 4.94 / ضرب وقف 25.8% — المعيار 1.959 / 5.0 / 23.8% · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ONEIL-PIVOT-01",
+   "name_ar": "اشتري عند نقطة الارتكاز (pivot) ولا تشتري أكثر من 5% فوقها",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس قاعدة ONEIL_PIVOT_5 بمعرّف مختلف (شرطة بدل underscore) — الرقم مسجل على المعرّف القانوني. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": "ONEIL_PIVOT_5"
+  },
+  {
+   "id": "ONEIL-VOL-01",
+   "name_ar": "حجم يوم الاختراق لا يقل عن 40%-50% فوق المتوسط اليومي",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس قاعدة ONEIL_VOL_14 بمعرّف مختلف (شرطة بدل underscore) — الرقم مسجل على المعرّف القانوني. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": "ONEIL_VOL_14"
+  },
+  {
+   "id": "ONEIL-CUP-01",
+   "name_ar": "كوب بمقبض: القاعدة 7 أسابيع على الأقل، والمقبض تصحيح 8%-12% في النصف العلوي وفوق المتوسط 10 أسابيع",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ONEIL-BASEDEPTH-01",
+   "name_ar": "عمق القاعدة الطبيعي 12%-15% إلى 33%؛ وأي هبوط فوق 50% يحتاج 100% للتعافي",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ONEIL-FLAT-01",
+   "name_ar": "القاعدة الأفقية: تصحيح جانبي لا يزيد عن 10%-15%",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ONEIL-C-01",
+   "name_ar": "C: ربحية الربع الحالي أعلى 18%-20% على الأقل (والمفضل 40%-100%+)، والمبيعات +25% أو أكثر",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ONEIL-A-01",
+   "name_ar": "A: نمو سنوي 25% أو أكثر في كل سنة من الثلاث الأخيرة، وعائد على الحقوق 17% أو أكثر",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ONEIL-RS-01",
+   "name_ar": "L: قوة السعر النسبية 80 أو أعلى؛ وتجنب أي سهم تحت 70",
+   "active": false,
+   "status_ar": "مقاس · مكرر",
+   "measured": true,
+   "reason_ar": "نفس قاعدة ONEIL_RS_80 بمعرّف مختلف (شرطة بدل underscore) — الرقم مسجل على المعرّف القانوني. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": "ONEIL_RS_80"
+  },
+  {
+   "id": "ONEIL-FTD-01",
+   "name_ar": "يوم المتابعة (follow-through day): من اليوم الرابع لمحاولة الصعود، صعود 1.5%-2%+ بحجم أعلى من اليوم السابق",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ONEIL-DIST-01",
+   "name_ar": "يوم توزيع = هبوط المؤشر أكثر من 0.2% على حجم أعلى من اليوم السابق",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ONEIL-PRICE-01",
+   "name_ar": "تجنب الأسهم تحت 10 دولارات («الكومة الخردة»)",
+   "active": false,
+   "status_ar": "مش مقاسة",
+   "measured": false,
+   "reason_ar": "مش مقاسة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "megaphone_bullish",
+   "name_ar": "المكبر الصاعد",
+   "active": false,
+   "status_ar": "غير مقاس",
+   "measured": false,
+   "reason_ar": "غير مقاس · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "adam_eve_bottom",
+   "name_ar": "قاع آدم وحواء",
+   "active": false,
+   "status_ar": "غير مقاس",
+   "measured": false,
+   "reason_ar": "غير مقاس · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "quasimodo_bullish",
+   "name_ar": "كوازيمودو صاعد",
+   "active": false,
+   "status_ar": "غير مقاس",
+   "measured": false,
+   "reason_ar": "غير مقاس · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "harmonic_abcd_bullish",
+   "name_ar": "هارمونيك ABCD صاعد",
+   "active": false,
+   "status_ar": "غير مقاس",
+   "measured": false,
+   "reason_ar": "غير مقاس · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD_PSAR_ENTRY_01",
+   "name_ar": "دخول عند اختراق خط SAR (وايلدر)",
+   "active": false,
+   "status_ar": "غير مقاس",
+   "measured": false,
+   "reason_ar": "غير مقاس · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD_VOL_SAR_01",
+   "name_ar": "وقف وانعكاس التقلب (وايلدر)",
+   "active": false,
+   "status_ar": "غير مقاس",
+   "measured": false,
+   "reason_ar": "غير مقاس · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD_RSI_LEVELS_01",
+   "name_ar": "مستويات RSI 70 و30",
+   "active": false,
+   "status_ar": "غير مقاس",
+   "measured": false,
+   "reason_ar": "غير مقاس · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "harmonic_gartley",
+   "name_ar": "نموذج جارتلي 222",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "تصحيح إعادة تنفيذ: test 0.426 / t 0.33 · n 59 — الرقم القديم كان من تنفيذ بيقبل نسب خارج السماحية. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "harmonic_bat",
+   "name_ar": "نموذج الخُفّاش",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "تحت العتبة: حافة الاختبار أقل من 0.5 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "harmonic_alt_bat",
+   "name_ar": "الخُفّاش البديل",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "تحت العتبة: حافة الاختبار أقل من 0.5 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "harmonic_butterfly",
+   "name_ar": "نموذج الفراشة",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "تحت العتبة: حافة الاختبار أقل من 0.5 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "harmonic_crab",
+   "name_ar": "نموذج السلطعون",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "تحت العتبة: حافة الاختبار أقل من 0.5 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "harmonic_deep_crab",
+   "name_ar": "السلطعون العميق",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "تصحيح إعادة تنفيذ: test -0.081 / t -0.06 · n 42 — الرقم القديم كان من تنفيذ بيقبل نسب خارج السماحية. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "harmonic_shark",
+   "name_ar": "نموذج القرش",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "تصحيح إعادة تنفيذ: test -0.583 / t -0.39 · n 36 — الرقم القديم كان من تنفيذ بيقبل نسب خارج السماحية. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "harmonic_cypher",
+   "name_ar": "نموذج سايفر",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "تصحيح إعادة تنفيذ: test None / t None · n 28 — الرقم القديم كان من تنفيذ بيقبل نسب خارج السماحية. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "harmonic_five0",
+   "name_ar": "نموذج فايف-أو",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "تحت العتبة: حافة الاختبار أقل من 0.5 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "darvas_box",
+   "name_ar": "صندوق دارفاس",
+   "active": true,
+   "status_ar": "نشط",
+   "measured": true,
+   "reason_ar": "نشط",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "nr7_breakout",
+   "name_ar": "اختراق أضيق مدى (NR7)",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "تحت العتبة: حافة الاختبار أقل من 0.5 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "outside_day",
+   "name_ar": "اليوم الخارجي العاكس",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "تحت العتبة: حافة الاختبار أقل من 0.5 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "key_reversal",
+   "name_ar": "يوم الانعكاس المفتاحي",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "تحت العتبة: حافة الاختبار أقل من 0.5 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "turtle_soup",
+   "name_ar": "حساء السلاحف",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "تحت العتبة: حافة الاختبار أقل من 0.5 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "two_b_reversal",
+   "name_ar": "انعكاس 2B",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "تحت العتبة: حافة الاختبار أقل من 0.5 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "island_reversal",
+   "name_ar": "الجزيرة العاكسة",
+   "active": false,
+   "status_ar": "عينة صغيرة",
+   "measured": false,
+   "reason_ar": "عينة صغيرة · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "fib_382_hold",
+   "name_ar": "تمسك فيبوناتشي 38.2%",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "تحت العتبة: حافة الاختبار أقل من 0.5 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "fib_618_hold",
+   "name_ar": "تمسك فيبوناتشي 61.8%",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "تحت العتبة: حافة الاختبار أقل من 0.5 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "triple_bottom",
+   "name_ar": "القاع الثلاثي",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "تحت العتبة: حافة الاختبار أقل من 0.5 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "rounding_top",
+   "name_ar": "القمة المستديرة",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "اتقاس بعد تصحيح تعريف الدخول: إغلاق تحت أدنى قاع في الثلث الأخير. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "diamond_top",
+   "name_ar": "القمة الماسية",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "تحت العتبة: حافة الاختبار أقل من 0.5 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "broadening_top",
+   "name_ar": "القمة المتسعة",
+   "active": false,
+   "status_ar": "عينة صغيرة · same family megaphone_bullish",
+   "measured": false,
+   "reason_ar": "عينة صغيرة · same family megaphone_bullish · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ascending_triangle",
+   "name_ar": "المثلث الصاعد",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "تحت العتبة: حافة الاختبار أقل من 0.5 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "elliott_impulse",
+   "name_ar": "Elliott Impulse (5 موجات)",
+   "active": true,
+   "status_ar": "نشط",
+   "measured": true,
+   "reason_ar": "اصطلاح تنفيذي غير مختبر: دخول عند أول إغلاق فوق H1 بعد الموجة 2، إبطال تحت L2.",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "elliott_diagonal",
+   "name_ar": "إليوت: المثلث النهائي",
+   "active": false,
+   "status_ar": "غير مقاس · direction: short",
+   "measured": false,
+   "reason_ar": "اتشال من مجموعة الشراء بقرار المالك. · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "elliott_zigzag_abc",
+   "name_ar": "إليوت: التصحيح A-B-C",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "الدخول عند أول إغلاق فوق قمة B بعد قاع C — رسب (test -1.074/t -0.96 · n 177). · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD_DM_ENTRY_01",
+   "name_ar": "تقاطع +DI14 فوق −DI14 (وايلدر)",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test -0.822 / t -4.43 · n 3215 · سنين موجبة 3 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD_DM_ADXR_FILTER_01",
+   "name_ar": "تقاطع DI مع فلتر ADXR > 25",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test -1.122 / t -3.15 · n 1124 · سنين موجبة 2 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD_TBP_ENTRY_01",
+   "name_ar": "دخول TBP: زخم صاعد يومين (وايلدر)",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test -0.145 / t -1.49 · n 34051 · سنين موجبة 3 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD_RSI_FAIL_01",
+   "name_ar": "RSI Failure Swing صاعد",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test -0.442 / t -1.26 · n 1389 · سنين موجبة 3 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "AS_JP_ICH_03",
+   "name_ar": "السبان الأول (Ichimoku) كدعم",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test 0.307 / t 2.08 · n 5998 · سنين موجبة 4 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ONEIL_VOL_14",
+   "name_ar": "حجم الاختراق 40% فوق المتوسط (أونيل)",
+   "active": false,
+   "status_ar": "مقاس · شريحة عائلة breakout_20",
+   "measured": true,
+   "reason_ar": "شريحة عائلة breakout_20 · test 1.491 / t 3.92 · n 3857 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ONEIL_VOL_15",
+   "name_ar": "حجم الاختراق 50% فوق المتوسط (أونيل)",
+   "active": false,
+   "status_ar": "مقاس · شريحة عائلة breakout_20",
+   "measured": true,
+   "reason_ar": "شريحة عائلة breakout_20 · test 1.488 / t 3.93 · n 3722 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ONEIL_PIVOT_5",
+   "name_ar": "سقف المطاردة 5% فوق الارتكاز (أونيل)",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "شريحة عائلة breakout_20 · test 0.954 / t 2.84 · n 3913 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD_SISYS_ENTRY_01",
+   "name_ar": "نظام ASI: عبور المؤشر التراكمي فوق قمته المهمة (وايلدر)",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test -0.132 / t -1.22 · n 18653 · سنين موجبة 3 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ONEIL_RS_80",
+   "name_ar": "اختراق 20 + قوة سعر نسبية 80 أو أعلى (أونيل)",
+   "active": false,
+   "status_ar": "مقاس · شريحة عائلة breakout_20",
+   "measured": true,
+   "reason_ar": "test 2.369 / t 2.78 · n 952 · سنين موجبة 5 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "ONEIL_RS_80_ALONE",
+   "name_ar": "قوة سعر نسبية ≥80 لوحدها (أونيل)",
+   "active": false,
+   "status_ar": "مقاس-رسب",
+   "measured": true,
+   "reason_ar": "test 0.545 / t 0.94 · n 876 · سنين موجبة 4 · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  },
+  {
+   "id": "WILD_RTS_HBOP",
+   "name_ar": "اختراق HBOP (وايلدر RTS)",
+   "active": true,
+   "status_ar": "نشط",
+   "measured": true,
+   "reason_ar": "نشط بقرار المالك: الرقم المنشور هو رقم الاختبار 0.801 / t 3.48 / n 4285. رقم التطوير 2.182 في ملف القياس بس. موسوم: الحافة في الاختبار ≈ ثلث التطوير.",
+   "test_edge_pct": null,
+   "duplicate_of": ""
+  }
+ ],
+ "note_ar": "حالة كل قاعدة للبرنامج: النشط ١٤، والصفين المتنازع عليهم خارج النشط. نفس أرقام counters_v9.json."
+}

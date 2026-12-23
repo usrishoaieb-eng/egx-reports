@@ -3,13 +3,23 @@
  "kind": "canonical",
  "session": "2026-12-23",
  "for_session": "2026-12-23",
- "generated_at": "2026-12-23T19:41:14+02:00",
+ "generated_at": "2026-12-23T19:48:06+02:00",
  "bar_asof": "2026-12-23",
  "rows_n": 338,
  "tabs_note_ar": "كل تاب = فلتر على الملف ده عن طريق tabs[] · الكارت والتاب والإشعار بيقروا نفس الصف",
  "authority_rule_ar": "الحكم لوكيل القياس لأنه أقرب للشموع وبيحسب من bar_asof. الاستثناء: صف اتنشر ونزل المتابعة -> authority=published_history وقيمته المنشورة تفضل زي ما هي",
- "touches_rule_ar": "resistance_1_touches وsupport_1_touches = عدد الشموع اليومية في آخر ١٤٠ شمعة (حتى bar_asof) اللي مداها (أدنى–أعلى) لمس المستوى بتسامح ±١٫٢٪. محسوبة هنا من chart-bars.json مرة واحدة — مش منقولة من تاب ومش محسوبة في الشاشة.",
- "touches_window_ar": "نافذة ١٤٠ شمعة يومية · تسامح ١٫٢٪ · محسوبة في build_canonical",
+ "touches_rule_ar": "عدد اختبارات المستوى المتمايزة، مش عدد الشموع. للمقاومة: أعلى الشمعة جوه ±١٫٢٪ من المستوى وإغلاقها تحت المستوى (الشمعة اللي تقفل فوقه اختراق مش اختبار). للدعم بالعكس: أدنى الشمعة جوه ±١٫٢٪ وإغلاقها فوق المستوى. الشموع المتتالية اللي بتلمس = اختبار واحد، وفاصل ٥ جلسات على الأقل بين اختبار واختبار. محسوبة هنا من chart-bars.json مرة واحدة.",
+ "strength_rule_ar": "قوة المقاومة: ١–٢ اختبار = ضعيفة · ٣–٤ = متوسطة · ٥+ = قوية · وأقل من ١٫٥٪ مسافة بين المستوى والسعر = بلا تصنيف (المستوى بيتذبذب حواليه، مش مستوى اختبار) — والمستوى نفسه بيفضل منشور عشان الهدف مايتشالش.",
+ "touches_distribution_ar": {
+  "rows_n": 210,
+  "one_two_n": 59,
+  "three_four_n": 103,
+  "five_plus_n": 47,
+  "zero_n": 1,
+  "max_touches": 12,
+  "note_ar": "توزيع عدد اختبارات المقاومة على الصفوف اللي عندها مقاومة منشورة — فاصل ١٠ جلسات، نافذة ١٤٠ شمعة."
+ },
+ "touches_window_ar": "نافذة ١٤٠ شمعة يومية حتى bar_asof · تسامح ±١٫٢٪ · اختبارات متمايزة بفاصل ٥ جلسات على الأقل · محسوبة في build_canonical.py — مش منقولة من تاب ومش محسوبة في الشاشة.",
  "touches_rows_n": 210,
  "calc_rule_ar": "entry_age_bars وdist_to_entry_pct وstop_dist_pct محسوبين هنا مرة واحدة — ممنوع أي تاب يحسبهم تاني",
  "by_tab": {
@@ -3760,8 +3770,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 26,
-   "support_1_touches": 5,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 3.33,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -3848,8 +3861,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 31,
-   "support_1_touches": 4,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 1.72,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -3897,6 +3913,9 @@
    "resistance_1_was": 1.9096,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -3943,8 +3962,11 @@
    "t": 1.9,
    "n": 18109,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-DAY-01): test_edge_pct · t · n",
-   "resistance_1_touches": 16,
-   "support_1_touches": 10,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 3.08,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -3991,7 +4013,10 @@
    "resistance_1_was": 6.88,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 7,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -4037,8 +4062,11 @@
    "t": 0.81,
    "n": 2523,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHN-01): test_edge_pct · t · n",
-   "resistance_1_touches": 53,
-   "support_1_touches": 21,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 0.82,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -4088,8 +4116,11 @@
    "t": 1.9,
    "n": 18109,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-DAY-01): test_edge_pct · t · n",
-   "resistance_1_touches": 53,
-   "support_1_touches": 30,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 0.82,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -4136,8 +4167,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 47,
-   "support_1_touches": 22,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 0.44,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -4216,6 +4250,9 @@
    "resistance_1_was": 2.1356,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -4263,6 +4300,9 @@
    "resistance_1_was": 228.0,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -4351,8 +4391,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 65,
-   "support_1_touches": 14,
+   "resistance_1_touches": 7,
+   "resistance_1_distance_pct": 1.77,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 6,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -4398,8 +4441,11 @@
    "t": 1.94,
    "n": 2989,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (vol_spike): test_edge_pct · t · n",
-   "resistance_1_touches": 22,
-   "support_1_touches": 8,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 0.35,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -4446,8 +4492,11 @@
    "t": 1.9,
    "n": 18109,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-DAY-01): test_edge_pct · t · n",
-   "resistance_1_touches": 22,
-   "support_1_touches": 14,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 0.35,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -4545,8 +4594,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 26,
-   "support_1_touches": 3,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 2.6,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -4593,8 +4645,11 @@
    "t": 1.9,
    "n": 18109,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-DAY-01): test_edge_pct · t · n",
-   "resistance_1_touches": 36,
-   "support_1_touches": 36,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 0.26,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -4682,8 +4737,11 @@
    "t": 1.4,
    "n": 5770,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-CN-LIM-05): test_edge_pct · t · n",
-   "resistance_1_touches": 36,
-   "support_1_touches": 34,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 1.54,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -4728,8 +4786,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 36,
-   "support_1_touches": 33,
+   "resistance_1_touches": 6,
+   "resistance_1_distance_pct": 0.57,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -4776,7 +4837,10 @@
    "resistance_1_was": 129.0,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 8,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -4822,8 +4886,11 @@
    "t": 0.81,
    "n": 2523,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHN-01): test_edge_pct · t · n",
-   "resistance_1_touches": 22,
-   "support_1_touches": 31,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 0.96,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -4869,8 +4936,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 27,
-   "support_1_touches": 12,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 0.39,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -4918,8 +4988,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (near_52w_high): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 10,
-   "support_1_touches": 16,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 0.36,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -4995,8 +5068,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 9,
-   "support_1_touches": 22,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 1.82,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -5040,6 +5116,9 @@
    "n": 18133,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (near_52w_high): test_edge_pct · t · n",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": null,
    "support_1_level_ar": null
   },
@@ -5086,8 +5165,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 43,
-   "support_1_touches": 23,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 0.13,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -5136,7 +5218,10 @@
    "resistance_1_was": 319.0,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 6,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -5184,7 +5269,10 @@
    "resistance_1_was": 319.0,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 3,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -5231,7 +5319,10 @@
    "resistance_1_was": 30.7383,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 11,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -5278,7 +5369,10 @@
    "resistance_1_was": 19.4,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 27,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -5325,8 +5419,11 @@
    "t": 1.9,
    "n": 18109,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-DAY-01): test_edge_pct · t · n",
-   "resistance_1_touches": 20,
-   "support_1_touches": 22,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 1.31,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -5426,8 +5523,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 20,
-   "support_1_touches": 10,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 0.21,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -5471,8 +5571,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 16,
-   "support_1_touches": 3,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 3.4,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -5519,7 +5622,10 @@
    "resistance_1_was": 34.48,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 3,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -5568,7 +5674,10 @@
    "resistance_1_was": 15.9,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 1,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -5615,7 +5724,10 @@
    "resistance_1_was": 15.9,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 2,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -5662,8 +5774,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 24,
-   "support_1_touches": 11,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 0.75,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -5712,7 +5827,10 @@
    "resistance_1_was": 12.08,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 8,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -5803,7 +5921,10 @@
    "resistance_1_was": 12.08,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 6,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -5850,8 +5971,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (near_52w_high): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 36,
-   "support_1_touches": 29,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 0.72,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -5896,8 +6020,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 36,
-   "support_1_touches": 37,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 1.08,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -5947,7 +6074,10 @@
    "resistance_1_was": 1.38,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 2,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -5991,8 +6121,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 39,
-   "support_1_touches": 10,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 0.68,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -6060,8 +6193,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 4,
-   "support_1_touches": 29,
+   "resistance_1_touches": 1,
+   "resistance_1_distance_pct": 1.03,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -6108,6 +6244,9 @@
    "resistance_1_was": 60.24,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -6158,8 +6297,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (breakout_20): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 19,
-   "support_1_touches": 23,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 1.75,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -6205,8 +6347,11 @@
    "t": 1.98,
    "n": 17038,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHB-S01): test_edge_pct · t · n",
-   "resistance_1_touches": 19,
-   "support_1_touches": 19,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 1.75,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -6283,8 +6428,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 18,
-   "support_1_touches": 23,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 2.63,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -6331,8 +6479,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 17,
-   "support_1_touches": 15,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 0.34,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -6420,8 +6571,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 45,
-   "support_1_touches": 7,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 1.41,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -6465,8 +6619,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 36,
-   "support_1_touches": 10,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 1.01,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -6515,8 +6672,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (WYCKOFF-SOS-01): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 41,
-   "support_1_touches": 17,
+   "resistance_1_touches": 6,
+   "resistance_1_distance_pct": 1.79,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -6616,8 +6776,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 41,
-   "support_1_touches": 6,
+   "resistance_1_touches": 6,
+   "resistance_1_distance_pct": 2.42,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -6662,8 +6825,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 30,
-   "support_1_touches": 16,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 0.41,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -6710,8 +6876,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 27,
-   "support_1_touches": 13,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 4.0,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -6759,7 +6928,10 @@
    "resistance_1_was": 52.6428,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 30,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -6806,7 +6978,10 @@
    "resistance_1_was": 336.5672,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 21,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -6855,7 +7030,10 @@
    "resistance_1_was": 4.0926,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 10,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -6904,7 +7082,10 @@
    "resistance_1_was": 4.0926,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 9,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -7003,8 +7184,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 38,
-   "support_1_touches": 10,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 3.08,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -7048,6 +7232,9 @@
    "t": null,
    "n": null,
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": null,
    "support_1_level_ar": null
   },
@@ -7093,7 +7280,10 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 12,
+   "resistance_1_touches": 1,
+   "resistance_1_distance_pct": 2.43,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -7139,8 +7329,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 30,
-   "support_1_touches": 29,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 1.68,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -7238,8 +7431,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 32,
-   "support_1_touches": 28,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 0.84,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -7287,7 +7483,10 @@
    "resistance_1_was": 2.41,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 12,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -7331,8 +7530,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 26,
-   "support_1_touches": 20,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 2.8,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -7379,7 +7581,10 @@
    "t": 0.81,
    "n": 2523,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHN-01): test_edge_pct · t · n",
-   "resistance_1_touches": 9,
+   "resistance_1_touches": 1,
+   "resistance_1_distance_pct": 0.43,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
    "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -7427,8 +7632,11 @@
    "t": 0.81,
    "n": 2523,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHN-01): test_edge_pct · t · n",
-   "resistance_1_touches": 9,
-   "support_1_touches": 6,
+   "resistance_1_touches": 1,
+   "resistance_1_distance_pct": 0.43,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -7472,7 +7680,10 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 9,
+   "resistance_1_touches": 1,
+   "resistance_1_distance_pct": 0.98,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
    "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -7519,8 +7730,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 67,
-   "support_1_touches": 42,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 1.35,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -7566,8 +7780,11 @@
    "t": 0.81,
    "n": 2523,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHN-01): test_edge_pct · t · n",
-   "resistance_1_touches": 31,
-   "support_1_touches": 1,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 1.0,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -7619,8 +7836,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-CN-FML-12): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 31,
-   "support_1_touches": 13,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 1.0,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -7720,8 +7940,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 29,
-   "support_1_touches": 1,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 2.08,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -7769,8 +7992,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (near_52w_high): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 40,
-   "support_1_touches": 26,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 0.09,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -7818,8 +8044,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 50,
-   "support_1_touches": 25,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 0.96,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -7865,8 +8094,11 @@
    "t": 1.9,
    "n": 18109,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-DAY-01): test_edge_pct · t · n",
-   "resistance_1_touches": 48,
-   "support_1_touches": 24,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 1.54,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -7912,8 +8144,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 48,
-   "support_1_touches": 25,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 2.3,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -7962,7 +8197,10 @@
    "resistance_1_was": 13.6248,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 7,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -8043,7 +8281,10 @@
    "resistance_1_was": 13.6336,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 3,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -8141,8 +8382,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 33,
-   "support_1_touches": 9,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 0.52,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -8191,8 +8435,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (kasr_55): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 27,
-   "support_1_touches": 48,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 1.33,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 7,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -8244,8 +8491,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (near_52w_high): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 27,
-   "support_1_touches": 49,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 1.33,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 6,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -8346,8 +8596,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 39,
-   "support_1_touches": 37,
+   "resistance_1_touches": 7,
+   "resistance_1_distance_pct": 0.23,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 6,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -8393,8 +8646,11 @@
    "t": 0.81,
    "n": 2523,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHN-01): test_edge_pct · t · n",
-   "resistance_1_touches": 27,
-   "support_1_touches": 33,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 2.0,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -8443,8 +8699,11 @@
    "t": 1.9,
    "n": 18109,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-DAY-01): test_edge_pct · t · n",
-   "resistance_1_touches": 27,
-   "support_1_touches": 25,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 2.0,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -8543,8 +8802,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 29,
-   "support_1_touches": 33,
+   "resistance_1_touches": 6,
+   "resistance_1_distance_pct": 0.45,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -8594,8 +8856,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (breakout_20): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 27,
-   "support_1_touches": 9,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 1.84,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -8643,8 +8908,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (near_52w_high): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 27,
-   "support_1_touches": 11,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 1.84,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -8748,8 +9016,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (breakout_20): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 28,
-   "support_1_touches": 6,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 0.74,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -8799,7 +9070,10 @@
    "resistance_1_was": 510.0,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 7,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -8847,7 +9121,10 @@
    "resistance_1_was": 510.0,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 6,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -8899,7 +9176,10 @@
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
    "resistance_1_touches": null,
-   "support_1_touches": 53,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 8,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -8948,7 +9228,10 @@
    "resistance_1_was": 39.0,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 63,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -8995,8 +9278,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 46,
-   "support_1_touches": 31,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 1.1,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -9043,6 +9329,9 @@
    "resistance_1_was": 1.065,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -9090,8 +9379,11 @@
    "n": null,
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 34,
-   "support_1_touches": 28,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 2.27,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -9138,7 +9430,10 @@
    "resistance_1_was": 83.2746,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 3,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -9185,8 +9480,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 10,
-   "support_1_touches": 27,
+   "resistance_1_touches": 1,
+   "resistance_1_distance_pct": 1.82,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -9233,7 +9531,10 @@
    "resistance_1_was": 23.3,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 3,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -9302,7 +9603,10 @@
    "resistance_1_was": 1.42,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 3,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -9390,8 +9694,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 24,
-   "support_1_touches": 10,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 1.4,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -9435,8 +9742,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 29,
-   "support_1_touches": 7,
+   "resistance_1_touches": 1,
+   "resistance_1_distance_pct": 3.29,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -9483,8 +9793,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 21,
-   "support_1_touches": 10,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 0.51,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -9528,6 +9841,9 @@
    "n": 1424,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-CN-LIM-01): test_edge_pct · t · n",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": null,
    "support_1_level_ar": null
   },
@@ -9574,8 +9890,11 @@
    "t": 1.9,
    "n": 18109,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-DAY-01): test_edge_pct · t · n",
-   "resistance_1_touches": 30,
-   "support_1_touches": 18,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 2.26,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -9620,8 +9939,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 24,
-   "support_1_touches": 18,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 3.3,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -9668,8 +9990,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 25,
-   "support_1_touches": 18,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 2.58,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -9718,7 +10043,10 @@
    "resistance_1_was": 27.5616,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 9,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -9821,6 +10149,9 @@
    "resistance_1_was": 27.5446,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -9867,8 +10198,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 38,
-   "support_1_touches": 22,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 0.42,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -9918,7 +10252,10 @@
    "resistance_1_was": 2.0,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 12,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -9962,8 +10299,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 12,
-   "support_1_touches": 7,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 2.33,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -10013,8 +10353,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (near_52w_high): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 28,
-   "support_1_touches": 48,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 0.28,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -10090,8 +10433,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 12,
-   "support_1_touches": 43,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 1.57,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -10135,7 +10481,10 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 16,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 2.5,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -10180,8 +10529,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 20,
-   "support_1_touches": 5,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 3.92,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -10227,8 +10579,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 55,
-   "support_1_touches": 25,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 0.2,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -10272,6 +10627,9 @@
    "n": 2570,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (maru): test_edge_pct · t · n",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": null,
    "support_1_level_ar": null
   },
@@ -10375,7 +10733,10 @@
    "resistance_1_was": 10.3034,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 2,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -10421,8 +10782,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 33,
-   "support_1_touches": 18,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 2.15,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -10466,6 +10830,9 @@
    "n": 1424,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-CN-LIM-01): test_edge_pct · t · n",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": null,
    "support_1_level_ar": null
   },
@@ -10516,7 +10883,10 @@
    "resistance_1_was": 15.18,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 35,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -10562,8 +10932,11 @@
    "t": 1.9,
    "n": 18109,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-DAY-01): test_edge_pct · t · n",
-   "resistance_1_touches": 10,
-   "support_1_touches": 19,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 2.51,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -10610,8 +10983,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 10,
-   "support_1_touches": 24,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 2.49,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -10658,7 +11034,10 @@
    "resistance_1_was": 0.1344,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 46,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -10705,7 +11084,10 @@
    "resistance_1_was": 0.85,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 2,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -10753,8 +11135,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 23,
-   "support_1_touches": 6,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 1.59,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -10840,8 +11225,11 @@
    "t": 1.94,
    "n": 8916,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHB-G73): test_edge_pct · t · n",
-   "resistance_1_touches": 18,
-   "support_1_touches": 3,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 1.55,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -10888,7 +11276,10 @@
    "resistance_1_was": 8.5584,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 3,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -10968,7 +11359,10 @@
    "resistance_1_was": 1.5872,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 7,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -11015,7 +11409,10 @@
    "resistance_1_was": 1.4276,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 16,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -11060,8 +11457,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 24,
-   "support_1_touches": 4,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 0.78,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -11106,7 +11506,10 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 5,
+   "resistance_1_touches": 1,
+   "resistance_1_distance_pct": 3.06,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -11152,8 +11555,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 51,
-   "support_1_touches": 46,
+   "resistance_1_touches": 8,
+   "resistance_1_distance_pct": 2.92,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 6,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -11200,8 +11606,11 @@
    "n": null,
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 27,
-   "support_1_touches": 5,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 3.23,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -11245,8 +11654,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 93,
-   "support_1_touches": 36,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 3.56,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -11293,8 +11705,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 38,
-   "support_1_touches": 9,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 1.14,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -11343,8 +11758,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (near_52w_high): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 14,
-   "support_1_touches": 19,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 0.31,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -11444,8 +11862,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 9,
-   "support_1_touches": 30,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 1.22,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -11493,8 +11914,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (near_52w_high): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 22,
-   "support_1_touches": 75,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 0.78,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 7,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -11542,8 +11966,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (near_52w_high): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 22,
-   "support_1_touches": 57,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 0.78,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -11623,8 +12050,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (near_52w_high): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 22,
-   "support_1_touches": 78,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 0.87,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 9,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -11704,7 +12134,10 @@
    "resistance_1_was": 13.9284,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 4,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -11791,8 +12224,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 31,
-   "support_1_touches": 30,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 1.64,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -11838,8 +12274,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 19,
-   "support_1_touches": 61,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 0.98,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -11886,6 +12325,9 @@
    "resistance_1_was": 62.79,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -11934,6 +12376,9 @@
    "resistance_1_was": 4.025,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -11983,7 +12428,10 @@
    "resistance_1_was": 9.72,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 3,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -12031,6 +12479,9 @@
    "resistance_1_was": 0.926,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -12076,8 +12527,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 54,
-   "support_1_touches": 18,
+   "resistance_1_touches": 7,
+   "resistance_1_distance_pct": 3.29,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -12167,7 +12621,10 @@
    "t": 1.4,
    "n": 5770,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-CN-LIM-05): test_edge_pct · t · n",
-   "resistance_1_touches": 4,
+   "resistance_1_touches": 1,
+   "resistance_1_distance_pct": 1.7,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -12212,8 +12669,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 17,
-   "support_1_touches": 2,
+   "resistance_1_touches": 1,
+   "resistance_1_distance_pct": 2.03,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -12314,7 +12774,10 @@
    "resistance_1_was": 0.5401,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 5,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -12363,7 +12826,10 @@
    "resistance_1_was": 1.0049,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 5,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -12464,6 +12930,9 @@
    "resistance_1_was": 1.0052,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -12509,8 +12978,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 28,
-   "support_1_touches": 21,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 3.8,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -12559,7 +13031,10 @@
    "resistance_1_was": 1.68,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 7,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -12606,7 +13081,10 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 21,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 3.04,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -12706,8 +13184,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 37,
-   "support_1_touches": 24,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 0.61,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -12752,8 +13233,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 21,
-   "support_1_touches": 7,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 1.13,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -12845,7 +13329,10 @@
    "resistance_1_was": 239.85,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 2,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -12895,7 +13382,10 @@
    "resistance_1_was": 3.65,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 8,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -12942,7 +13432,10 @@
    "resistance_1_was": 43.2991,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 17,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -12989,8 +13482,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 30,
-   "support_1_touches": 18,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 3.22,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -13040,8 +13536,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (WYCKOFF-SOS-01): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 26,
-   "support_1_touches": 23,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 1.56,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -13093,8 +13592,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (ichimoku_chikou): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 26,
-   "support_1_touches": 23,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 1.56,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -13183,8 +13685,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 26,
-   "support_1_touches": 17,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 1.51,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -13238,7 +13743,10 @@
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
    "resistance_1_touches": null,
-   "support_1_touches": 12,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -13317,7 +13825,10 @@
    "resistance_1_was": 6.5108,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 2,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -13363,8 +13874,11 @@
    "t": 1.98,
    "n": 17038,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHB-S01): test_edge_pct · t · n",
-   "resistance_1_touches": 40,
-   "support_1_touches": 26,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 0.36,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -13409,8 +13923,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 40,
-   "support_1_touches": 26,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 0.71,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -13455,8 +13972,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 35,
-   "support_1_touches": 6,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 1.2,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -13521,8 +14041,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 13,
-   "support_1_touches": 7,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 2.38,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -13570,8 +14093,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (near_52w_high): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 8,
-   "support_1_touches": 50,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 2.99,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -13659,8 +14185,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 8,
-   "support_1_touches": 49,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 2.83,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 6,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -13704,6 +14233,9 @@
    "n": 18133,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (near_52w_high): test_edge_pct · t · n",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": null,
    "support_1_level_ar": null
   },
@@ -13748,8 +14280,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 26,
-   "support_1_touches": 5,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 2.31,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -13793,8 +14328,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 22,
-   "support_1_touches": 7,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 1.07,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -13844,7 +14382,10 @@
    "resistance_1_was": 16.536,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 3,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -13891,7 +14432,10 @@
    "resistance_1_was": 0.3214,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 13,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -13989,8 +14533,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 27,
-   "support_1_touches": 25,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 2.16,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -14034,6 +14581,9 @@
    "n": 2305,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHB-G59): test_edge_pct · t · n",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": null,
    "support_1_level_ar": null
   },
@@ -14134,6 +14684,9 @@
    "resistance_1_was": 24.6208,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -14180,8 +14733,11 @@
    "t": 1.98,
    "n": 17038,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHB-S01): test_edge_pct · t · n",
-   "resistance_1_touches": 24,
-   "support_1_touches": 11,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 0.2,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -14227,8 +14783,11 @@
    "t": 1.9,
    "n": 18109,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-DAY-01): test_edge_pct · t · n",
-   "resistance_1_touches": 24,
-   "support_1_touches": 22,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 0.2,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -14327,8 +14886,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 24,
-   "support_1_touches": 3,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 0.71,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -14377,7 +14939,10 @@
    "resistance_1_was": 6.8938,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 6,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -14478,7 +15043,10 @@
    "resistance_1_was": 6.8948,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 3,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -14527,7 +15095,10 @@
    "resistance_1_was": 10.0278,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 5,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -14618,7 +15189,10 @@
    "resistance_1_was": 22.1,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 2,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -14673,7 +15247,10 @@
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
    "resistance_1_touches": null,
-   "support_1_touches": 30,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -14728,7 +15305,10 @@
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
    "resistance_1_touches": null,
-   "support_1_touches": 24,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -14834,7 +15414,10 @@
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
    "resistance_1_touches": null,
-   "support_1_touches": 31,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -14878,8 +15461,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 20,
-   "support_1_touches": 1,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 3.59,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -14926,7 +15512,10 @@
    "resistance_1_was": 0.341,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 3,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -14970,8 +15559,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 29,
-   "support_1_touches": 3,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 1.28,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -15021,7 +15613,10 @@
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
    "resistance_1_touches": null,
-   "support_1_touches": 31,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -15065,8 +15660,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 29,
-   "support_1_touches": 10,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 1.65,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -15113,6 +15711,9 @@
    "resistance_1_was": 2.4,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -15157,8 +15758,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 14,
-   "support_1_touches": 3,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 2.75,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -15205,7 +15809,10 @@
    "resistance_1_was": 6.28,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 4,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -15251,8 +15858,11 @@
    "t": 1.9,
    "n": 18109,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-DAY-01): test_edge_pct · t · n",
-   "resistance_1_touches": 15,
-   "support_1_touches": 7,
+   "resistance_1_touches": 1,
+   "resistance_1_distance_pct": 1.99,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -15296,8 +15906,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 15,
-   "support_1_touches": 4,
+   "resistance_1_touches": 1,
+   "resistance_1_distance_pct": 1.99,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -15343,8 +15956,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 20,
-   "support_1_touches": 19,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 2.45,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -15442,8 +16058,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 23,
-   "support_1_touches": 13,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 2.32,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -15490,7 +16109,10 @@
    "resistance_1_was": 171.4514,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 8,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -15537,7 +16159,10 @@
    "resistance_1_was": 1.24,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 3,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -15583,8 +16208,11 @@
    "t": 1.9,
    "n": 18109,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-DAY-01): test_edge_pct · t · n",
-   "resistance_1_touches": 30,
-   "support_1_touches": 26,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 3.33,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -15682,8 +16310,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 19,
-   "support_1_touches": 18,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 0.13,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -15729,8 +16360,11 @@
    "t": 1.98,
    "n": 17038,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHB-S01): test_edge_pct · t · n",
-   "resistance_1_touches": 21,
-   "support_1_touches": 14,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 2.33,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -15796,8 +16430,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 21,
-   "support_1_touches": 12,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 1.54,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -15841,8 +16478,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 31,
-   "support_1_touches": 2,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 3.15,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -15889,7 +16529,10 @@
    "resistance_1_was": 34.6338,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 1,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -15933,8 +16576,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 41,
-   "support_1_touches": 20,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 0.61,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -15978,8 +16624,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 32,
-   "support_1_touches": 26,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 0.89,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -16026,7 +16675,10 @@
    "resistance_1_was": 132.0,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 5,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -16073,8 +16725,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 67,
-   "support_1_touches": 16,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 2.35,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -16120,8 +16775,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 10,
-   "support_1_touches": 31,
+   "resistance_1_touches": 0,
+   "resistance_1_distance_pct": 2.48,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -16165,6 +16823,9 @@
    "t": null,
    "n": null,
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": null,
    "support_1_level_ar": null
   },
@@ -16224,7 +16885,10 @@
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
    "resistance_1_touches": null,
-   "support_1_touches": 4,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -16279,7 +16943,10 @@
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
    "resistance_1_touches": null,
-   "support_1_touches": 3,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -16346,7 +17013,10 @@
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
    "resistance_1_touches": null,
-   "support_1_touches": 7,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -16395,7 +17065,10 @@
    "resistance_1_was": 0.485,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 8,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -16442,7 +17115,10 @@
    "resistance_1_was": 0.485,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 4,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -16489,8 +17165,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 68,
-   "support_1_touches": 67,
+   "resistance_1_touches": 9,
+   "resistance_1_distance_pct": 0.29,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 7,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -16537,7 +17216,10 @@
    "resistance_1_was": 28.1287,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 27,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -16585,7 +17267,10 @@
    "resistance_1_was": 284.0,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 21,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -16686,7 +17371,10 @@
    "resistance_1_was": 315.9942,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 8,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -16734,7 +17422,10 @@
    "resistance_1_was": 2.28,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 24,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -16779,8 +17470,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 18,
-   "support_1_touches": 21,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 2.18,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -16827,7 +17521,10 @@
    "resistance_1_was": 6.82,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 5,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -16873,8 +17570,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 32,
-   "support_1_touches": 6,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 1.63,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -16921,7 +17621,10 @@
    "resistance_1_was": 43.2,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 4,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -17020,8 +17723,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 30,
-   "support_1_touches": 5,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 2.2,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -17068,8 +17774,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 28,
-   "support_1_touches": 17,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 3.5,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -17114,8 +17823,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 43,
-   "support_1_touches": 23,
+   "resistance_1_touches": 6,
+   "resistance_1_distance_pct": 1.66,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -17162,8 +17874,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 116,
-   "support_1_touches": 2,
+   "resistance_1_touches": 12,
+   "resistance_1_distance_pct": 1.05,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -17207,7 +17922,10 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 39,
+   "resistance_1_touches": 1,
+   "resistance_1_distance_pct": 3.25,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -17252,6 +17970,9 @@
    "n": 1979,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHN-02): test_edge_pct · t · n",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": null,
    "support_1_level_ar": null
   },
@@ -17300,7 +18021,10 @@
    "resistance_1_was": 57.9,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 3,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -17347,7 +18071,10 @@
    "resistance_1_was": 14.8478,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 2,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -17393,8 +18120,11 @@
    "t": 1.9,
    "n": 18109,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-DAY-01): test_edge_pct · t · n",
-   "resistance_1_touches": 15,
-   "support_1_touches": 4,
+   "resistance_1_touches": 1,
+   "resistance_1_distance_pct": 3.1,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -17438,8 +18168,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 15,
-   "support_1_touches": 3,
+   "resistance_1_touches": 1,
+   "resistance_1_distance_pct": 3.55,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -17528,8 +18261,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 22,
-   "support_1_touches": 3,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 3.06,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -17576,7 +18312,10 @@
    "resistance_1_was": 24.4058,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 8,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -17623,7 +18362,10 @@
    "resistance_1_was": 187.5548,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 6,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -17710,8 +18452,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 32,
-   "support_1_touches": 3,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 2.53,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -17760,7 +18505,10 @@
    "resistance_1_was": 0.7178,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 19,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -17809,7 +18557,10 @@
    "resistance_1_was": 0.7178,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 14,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -17858,7 +18609,10 @@
    "resistance_1_was": 0.7176,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 15,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -17923,8 +18677,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 17,
-   "support_1_touches": 28,
+   "resistance_1_touches": 1,
+   "resistance_1_distance_pct": 2.65,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -17971,7 +18728,10 @@
    "resistance_1_was": 19.7922,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 5,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -18015,8 +18775,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 38,
-   "support_1_touches": 12,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 0.69,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -18061,8 +18824,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 29,
-   "support_1_touches": 10,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 1.89,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -18108,8 +18874,11 @@
    "t": 1.9,
    "n": 18109,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-DAY-01): test_edge_pct · t · n",
-   "resistance_1_touches": 47,
-   "support_1_touches": 25,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 0.96,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -18208,8 +18977,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 24,
-   "support_1_touches": 6,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 3.88,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -18259,7 +19031,10 @@
    "resistance_1_was": 81.11,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 2,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -18303,8 +19078,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 19,
-   "support_1_touches": 10,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 1.49,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -18403,8 +19181,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 31,
-   "support_1_touches": 4,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 1.62,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -18450,8 +19231,11 @@
    "t": 0.81,
    "n": 2523,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHN-01): test_edge_pct · t · n",
-   "resistance_1_touches": 24,
-   "support_1_touches": 40,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 1.25,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -18497,8 +19281,11 @@
    "t": 0.81,
    "n": 2523,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHN-01): test_edge_pct · t · n",
-   "resistance_1_touches": 24,
-   "support_1_touches": 40,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 1.25,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -18542,8 +19329,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 40,
-   "support_1_touches": 7,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 2.34,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -18588,8 +19378,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 61,
-   "support_1_touches": 40,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 0.89,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 6,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -18638,7 +19431,10 @@
    "resistance_1_was": 7.22,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 4,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -18691,7 +19487,10 @@
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
    "resistance_1_touches": null,
-   "support_1_touches": 8,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -18783,6 +19582,9 @@
    "resistance_1_was": 7.22,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -18831,6 +19633,9 @@
    "resistance_1_was": 18.0,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -18877,8 +19682,11 @@
    "t": 1.98,
    "n": 17038,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHB-S01): test_edge_pct · t · n",
-   "resistance_1_touches": 24,
-   "support_1_touches": 25,
+   "resistance_1_touches": 6,
+   "resistance_1_distance_pct": 1.4,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -18945,8 +19753,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 24,
-   "support_1_touches": 13,
+   "resistance_1_touches": 6,
+   "resistance_1_distance_pct": 1.87,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -19022,8 +19833,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 28,
-   "support_1_touches": 10,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 0.53,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -19071,8 +19885,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (near_52w_high): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 49,
-   "support_1_touches": 47,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 0.57,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -19160,8 +19977,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 49,
-   "support_1_touches": 47,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 1.07,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 7,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -19259,8 +20079,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 17,
-   "support_1_touches": 12,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 3.07,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -19310,6 +20133,9 @@
    "resistance_1_was": 22.1428,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -19354,8 +20180,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 30,
-   "support_1_touches": 9,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 1.65,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -19404,6 +20233,9 @@
    "resistance_1_was": 4.0752,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -19450,8 +20282,11 @@
    "t": 1.9,
    "n": 18109,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-DAY-01): test_edge_pct · t · n",
-   "resistance_1_touches": 58,
-   "support_1_touches": 15,
+   "resistance_1_touches": 8,
+   "resistance_1_distance_pct": 3.94,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -19529,8 +20364,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 58,
-   "support_1_touches": 3,
+   "resistance_1_touches": 8,
+   "resistance_1_distance_pct": 3.52,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -19574,6 +20412,9 @@
    "n": 2570,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (maru): test_edge_pct · t · n",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": null,
    "support_1_level_ar": null
   },
@@ -19618,8 +20459,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 23,
-   "support_1_touches": 4,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 2.69,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -19666,7 +20510,10 @@
    "resistance_1_was": 2.71,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 1,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -19744,6 +20591,9 @@
    "resistance_1_was": 3.15,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -19791,7 +20641,10 @@
    "resistance_1_was": 7.7549,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 12,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -19836,8 +20689,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 40,
-   "support_1_touches": 50,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 2.6,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 6,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -19884,7 +20740,10 @@
    "resistance_1_was": 89.9,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 16,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -19931,7 +20790,10 @@
    "resistance_1_was": 198.8,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 2,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -20029,8 +20891,11 @@
    "t": 1.94,
    "n": 8916,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHB-G73): test_edge_pct · t · n",
-   "resistance_1_touches": 28,
-   "support_1_touches": 15,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 1.44,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -20076,8 +20941,11 @@
    "t": 1.9,
    "n": 18109,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-DAY-01): test_edge_pct · t · n",
-   "resistance_1_touches": 40,
-   "support_1_touches": 32,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 0.27,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 6,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -20124,8 +20992,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 40,
-   "support_1_touches": 25,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 0.27,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -20169,8 +21040,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 15,
-   "support_1_touches": 24,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 0.71,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -20267,8 +21141,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 18,
-   "support_1_touches": 7,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 0.68,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -20313,8 +21190,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 38,
-   "support_1_touches": 9,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 1.24,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -20358,8 +21238,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 32,
-   "support_1_touches": 20,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 0.38,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -20409,7 +21292,10 @@
    "resistance_1_was": 106.0,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 23,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -20457,8 +21343,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (near_52w_high): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 15,
-   "support_1_touches": 31,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 2.04,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -20506,8 +21395,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (near_52w_high): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 15,
-   "support_1_touches": 28,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 2.04,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -20594,8 +21486,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 15,
-   "support_1_touches": 31,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 1.54,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -20666,8 +21561,11 @@
    "t": 3.38,
    "n": 18133,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (near_52w_high): test_edge_pct · t · n",
-   "resistance_1_touches": 15,
-   "support_1_touches": 41,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 0.81,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -20714,8 +21612,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 15,
-   "support_1_touches": 18,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 3.41,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -20765,8 +21666,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (WYCKOFF-SOS-01): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 31,
-   "support_1_touches": 44,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 2.53,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -20812,8 +21716,11 @@
    "t": 1.98,
    "n": 17038,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHB-S01): test_edge_pct · t · n",
-   "resistance_1_touches": 31,
-   "support_1_touches": 39,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 2.53,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -20902,8 +21809,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 31,
-   "support_1_touches": 47,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 1.87,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -20949,7 +21859,10 @@
    "t": 0.81,
    "n": 2523,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHN-01): test_edge_pct · t · n",
-   "resistance_1_touches": 18,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 2.9,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -20997,8 +21910,11 @@
    "t": 0.81,
    "n": 2523,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHN-01): test_edge_pct · t · n",
-   "resistance_1_touches": 18,
-   "support_1_touches": 6,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 2.9,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -21043,8 +21959,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 18,
-   "support_1_touches": 2,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 3.24,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -21094,7 +22013,10 @@
    "resistance_1_was": 125.0,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 6,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -21140,8 +22062,11 @@
    "t": 1.98,
    "n": 17038,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHB-S01): test_edge_pct · t · n",
-   "resistance_1_touches": 22,
-   "support_1_touches": 35,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 2.48,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -21190,8 +22115,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (near_52w_high): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 22,
-   "support_1_touches": 32,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 2.48,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -21259,8 +22187,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 22,
-   "support_1_touches": 35,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 2.48,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -21361,7 +22292,10 @@
    "resistance_1_was": 8.762,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 7,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -21407,8 +22341,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 34,
-   "support_1_touches": 17,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 2.95,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -21454,8 +22391,11 @@
    "t": 1.98,
    "n": 17038,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHB-S01): test_edge_pct · t · n",
-   "resistance_1_touches": 53,
-   "support_1_touches": 37,
+   "resistance_1_touches": 6,
+   "resistance_1_distance_pct": 1.61,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -21554,8 +22494,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 53,
-   "support_1_touches": 35,
+   "resistance_1_touches": 6,
+   "resistance_1_distance_pct": 1.59,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -21653,8 +22596,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 36,
-   "support_1_touches": 34,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 1.01,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -21700,8 +22646,11 @@
    "t": 1.9,
    "n": 18109,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-DAY-01): test_edge_pct · t · n",
-   "resistance_1_touches": 23,
-   "support_1_touches": 3,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 3.78,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -21748,6 +22697,9 @@
    "resistance_1_was": 13.47,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -21835,8 +22787,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 28,
-   "support_1_touches": 22,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 2.2,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -21884,7 +22839,10 @@
    "resistance_1_was": 61.3721,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 7,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -21931,8 +22889,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 39,
-   "support_1_touches": 23,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 1.69,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -21983,7 +22944,10 @@
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
    "resistance_1_touches": null,
-   "support_1_touches": 24,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -22075,7 +23039,10 @@
    "resistance_1_was": 10.14,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 32,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -22120,8 +23087,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 27,
-   "support_1_touches": 6,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 2.46,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -22166,8 +23136,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 47,
-   "support_1_touches": 29,
+   "resistance_1_touches": 6,
+   "resistance_1_distance_pct": 3.29,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -22214,6 +23187,9 @@
    "resistance_1_was": 468.09,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -22313,8 +23289,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 38,
-   "support_1_touches": 4,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 2.23,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -22415,7 +23394,10 @@
    "resistance_1_was": 0.322,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 13,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -22513,8 +23495,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 40,
-   "support_1_touches": 11,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 0.42,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -22562,6 +23547,9 @@
    "resistance_1_was": 9.38,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -22609,8 +23597,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 48,
-   "support_1_touches": 9,
+   "resistance_1_touches": 6,
+   "resistance_1_distance_pct": 2.46,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -22697,8 +23688,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 12,
-   "support_1_touches": 1,
+   "resistance_1_touches": 1,
+   "resistance_1_distance_pct": 1.64,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -22746,7 +23740,10 @@
    "resistance_1_was": 3.91,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 7,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -22790,8 +23787,11 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "resistance_1_touches": 42,
-   "support_1_touches": 10,
+   "resistance_1_touches": 2,
+   "resistance_1_distance_pct": 2.83,
+   "resistance_1_strength": "ضعيفة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -22889,8 +23889,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 20,
-   "support_1_touches": 7,
+   "resistance_1_touches": 3,
+   "resistance_1_distance_pct": 2.69,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 3,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -22940,6 +23943,9 @@
    "resistance_1_was": 250.0,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 0,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
@@ -23038,8 +24044,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 46,
-   "support_1_touches": 13,
+   "resistance_1_touches": 4,
+   "resistance_1_distance_pct": 2.05,
+   "resistance_1_strength": "متوسطة",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 2,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -23086,7 +24095,10 @@
    "resistance_1_was": 165.4,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
-   "support_1_touches": 3,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -23132,8 +24144,11 @@
    "t": 1.98,
    "n": 17038,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-SHB-S01): test_edge_pct · t · n",
-   "resistance_1_touches": 29,
-   "support_1_touches": 29,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 1.64,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -23181,8 +24196,11 @@
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (near_52w_high): test_edge_pct · t · n",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
-   "resistance_1_touches": 29,
-   "support_1_touches": 42,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 1.64,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 4,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -23269,8 +24287,11 @@
    "t": 1.86,
    "n": 40879,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (AS-JP-ICH-01): test_edge_pct · t · n",
-   "resistance_1_touches": 29,
-   "support_1_touches": 30,
+   "resistance_1_touches": 5,
+   "resistance_1_distance_pct": 1.87,
+   "resistance_1_strength": "قوية",
+   "resistance_1_strength_reason_ar": null,
+   "support_1_touches": 5,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   },
   {
@@ -23317,6 +24338,9 @@
    "resistance_1_was": 6.42,
    "resistance_note_ar": "المقاومة المنشورة مش بين الدخول والهدف — مسيبة null بدل رقم مضلّل",
    "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
    "support_1_touches": 1,
    "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
   }

@@ -3,12 +3,13 @@
  "kind": "canonical",
  "session": "2026-12-23",
  "for_session": "2026-12-23",
- "generated_at": "2026-12-23T19:48:06+02:00",
+ "generated_at": "2026-12-23T19:49:35+02:00",
  "bar_asof": "2026-12-23",
  "rows_n": 338,
  "tabs_note_ar": "كل تاب = فلتر على الملف ده عن طريق tabs[] · الكارت والتاب والإشعار بيقروا نفس الصف",
  "authority_rule_ar": "الحكم لوكيل القياس لأنه أقرب للشموع وبيحسب من bar_asof. الاستثناء: صف اتنشر ونزل المتابعة -> authority=published_history وقيمته المنشورة تفضل زي ما هي",
  "touches_rule_ar": "عدد اختبارات المستوى المتمايزة، مش عدد الشموع. للمقاومة: أعلى الشمعة جوه ±١٫٢٪ من المستوى وإغلاقها تحت المستوى (الشمعة اللي تقفل فوقه اختراق مش اختبار). للدعم بالعكس: أدنى الشمعة جوه ±١٫٢٪ وإغلاقها فوق المستوى. الشموع المتتالية اللي بتلمس = اختبار واحد، وفاصل ٥ جلسات على الأقل بين اختبار واختبار. محسوبة هنا من chart-bars.json مرة واحدة.",
+ "support_rule_ar": "support_1 = أقرب قاع سوي تحت السعر في آخر ١٤٠ شمعة عنده اختبارين متمايزين على الأقل (أدنى الشمعة جوه ±١٫٢٪ والإغلاق فوق المستوى · فاصل ١٠ جلسات بين اختبار واختبار). support_1_touches = عدد اختباراته · stop_touches = اختبارات مستوى الوقف المنشور (منفصل، مش دعم).",
  "strength_rule_ar": "قوة المقاومة: ١–٢ اختبار = ضعيفة · ٣–٤ = متوسطة · ٥+ = قوية · وأقل من ١٫٥٪ مسافة بين المستوى والسعر = بلا تصنيف (المستوى بيتذبذب حواليه، مش مستوى اختبار) — والمستوى نفسه بيفضل منشور عشان الهدف مايتشالش.",
  "touches_distribution_ar": {
   "rows_n": 210,
@@ -3774,8 +3775,12 @@
    "resistance_1_distance_pct": 3.33,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 205,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -1.01,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ABUK",
@@ -3865,8 +3870,12 @@
    "resistance_1_distance_pct": 1.72,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 69.01,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.22,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ACAMD",
@@ -3916,8 +3925,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "ACAP",
@@ -3966,8 +3979,12 @@
    "resistance_1_distance_pct": 3.08,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 2,
+   "support_1": 6.2,
    "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -4.62,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ACAP",
@@ -4016,8 +4033,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 2,
+   "support_1": 6.2,
    "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -4.47,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ACGC",
@@ -4066,8 +4087,12 @@
    "resistance_1_distance_pct": 0.82,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 13.21,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -1.34,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ACGC",
@@ -4120,8 +4145,12 @@
    "resistance_1_distance_pct": 0.82,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 13.21,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -1.34,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ACGC",
@@ -4171,8 +4200,12 @@
    "resistance_1_distance_pct": 0.44,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 13.21,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -0.83,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ACTF",
@@ -4253,8 +4286,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "ADCI",
@@ -4303,8 +4340,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "ADIB",
@@ -4395,8 +4436,12 @@
    "resistance_1_distance_pct": 1.77,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 6,
+   "support_1": 45.3,
    "support_1_touches": 6,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -0.85,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ADPC",
@@ -4445,8 +4490,12 @@
    "resistance_1_distance_pct": 0.35,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 2.82,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -1.05,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ADPC",
@@ -4496,8 +4545,12 @@
    "resistance_1_distance_pct": 0.35,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 2.82,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -1.05,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ADPC",
@@ -4598,8 +4651,12 @@
    "resistance_1_distance_pct": 2.6,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 2.85,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.35,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ADRI",
@@ -4649,8 +4706,12 @@
    "resistance_1_distance_pct": 0.26,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 10.11,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -2.32,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ADRI",
@@ -4741,8 +4802,12 @@
    "resistance_1_distance_pct": 1.54,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 4,
+   "support_1": 10.11,
    "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -1.08,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AFDI",
@@ -4790,8 +4855,12 @@
    "resistance_1_distance_pct": 0.57,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 4,
+   "support_1": 46.57,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.4,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AFMC",
@@ -4840,8 +4909,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 116,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -2.93,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AIDC",
@@ -4890,8 +4963,12 @@
    "resistance_1_distance_pct": 0.96,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 0.486,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -6.54,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AIDC",
@@ -4940,8 +5017,12 @@
    "resistance_1_distance_pct": 0.39,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "stop_touches": 2,
+   "support_1": 0.486,
    "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -5.26,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AIFI",
@@ -4992,8 +5073,12 @@
    "resistance_1_distance_pct": 0.36,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 2.43,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -11.64,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AIFI",
@@ -5072,8 +5157,12 @@
    "resistance_1_distance_pct": 1.82,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 2,
+   "support_1": 2.43,
    "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -11.31,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AIFI",
@@ -5119,8 +5208,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": null,
-   "support_1_level_ar": null
+   "stop_touches": null,
+   "support_1": 2.43,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -12.9,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AIH",
@@ -5169,8 +5262,12 @@
    "resistance_1_distance_pct": 0.13,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 0.794,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -0.5,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AJWA",
@@ -5221,8 +5318,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 300.15,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -1.59,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AJWA",
@@ -5272,8 +5373,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 300.15,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -1.59,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ALCN",
@@ -5322,8 +5427,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 28.8,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -1.37,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ALEX",
@@ -5372,8 +5481,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 18.1,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -1.09,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ALUM",
@@ -5423,8 +5536,12 @@
    "resistance_1_distance_pct": 1.31,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "stop_touches": 3,
+   "support_1": 18.75,
    "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -1.57,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ALUM",
@@ -5527,8 +5644,12 @@
    "resistance_1_distance_pct": 0.21,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 4,
+   "support_1": 18.75,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.79,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AMER",
@@ -5575,8 +5696,12 @@
    "resistance_1_distance_pct": 3.4,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 3.51,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.57,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AMES",
@@ -5625,8 +5750,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 31.25,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -2.95,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AMIA",
@@ -5677,8 +5806,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 14,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -1.69,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AMIA",
@@ -5727,8 +5860,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 14,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -1.75,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AMII",
@@ -5778,8 +5915,12 @@
    "resistance_1_distance_pct": 0.75,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 8.08,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -2.77,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AMOC",
@@ -5830,8 +5971,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 2,
+   "support_1": 10.65,
    "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -3.88,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AMOC",
@@ -5924,8 +6069,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 2,
+   "support_1": 10.65,
    "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -4.05,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AMPI",
@@ -5975,8 +6124,12 @@
    "resistance_1_distance_pct": 0.72,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 2.78,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -0.36,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AMPI",
@@ -6024,8 +6177,12 @@
    "resistance_1_distance_pct": 1.08,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "stop_touches": 4,
+   "support_1": 2.77,
    "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -0.36,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "APPC",
@@ -6077,8 +6234,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 1.17,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.85,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "APSW",
@@ -6125,8 +6286,12 @@
    "resistance_1_distance_pct": 0.68,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 7.32,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -1.08,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ARAB",
@@ -6197,8 +6362,12 @@
    "resistance_1_distance_pct": 1.03,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 0.258,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -11.03,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ARCC",
@@ -6247,8 +6416,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 55.4,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -0.09,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AREH",
@@ -6301,8 +6474,12 @@
    "resistance_1_distance_pct": 1.75,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 3,
+   "support_1": 1.11,
    "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -2.63,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AREH",
@@ -6351,8 +6528,12 @@
    "resistance_1_distance_pct": 1.75,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 1.11,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -2.63,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AREH",
@@ -6432,8 +6613,12 @@
    "resistance_1_distance_pct": 2.63,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 1.11,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -2.63,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ASCM",
@@ -6483,8 +6668,12 @@
    "resistance_1_distance_pct": 0.34,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 44.7,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -5.66,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ASPI",
@@ -6575,8 +6764,12 @@
    "resistance_1_distance_pct": 1.41,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 0.309,
+   "support_1_touches": 7,
+   "support_1_distance_pct": -0.64,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ATLC",
@@ -6623,8 +6816,12 @@
    "resistance_1_distance_pct": 1.01,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 4.92,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -0.61,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ATQA",
@@ -6676,8 +6873,12 @@
    "resistance_1_distance_pct": 1.79,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 9.58,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -0.21,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ATQA",
@@ -6780,8 +6981,12 @@
    "resistance_1_distance_pct": 2.42,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 9.5,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -0.42,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "AXPH",
@@ -6829,8 +7034,12 @@
    "resistance_1_distance_pct": 0.41,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 1200.12,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -1.47,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "BIGP",
@@ -6880,8 +7089,12 @@
    "resistance_1_distance_pct": 4.0,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 0.199,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -0.5,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "BINV",
@@ -6931,8 +7144,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 4,
+   "support_1": 49,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -0.28,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "BIOC",
@@ -6981,8 +7198,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 310.03,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.95,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "BONY",
@@ -7033,8 +7254,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 3.87,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.53,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "BONY",
@@ -7085,8 +7310,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 3.87,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.53,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "BONY",
@@ -7188,8 +7417,12 @@
    "resistance_1_distance_pct": 3.08,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 3.87,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -2.52,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "BQDC",
@@ -7235,8 +7468,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": null,
-   "support_1_level_ar": null
+   "stop_touches": null,
+   "support_1": 5.25,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.57,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "BTFH",
@@ -7284,8 +7521,12 @@
    "resistance_1_distance_pct": 2.43,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 2.05,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -0.49,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "CANA",
@@ -7333,8 +7574,12 @@
    "resistance_1_distance_pct": 1.68,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 29.6666,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -1.64,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "CCAP",
@@ -7435,8 +7680,12 @@
    "resistance_1_distance_pct": 0.84,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 5.7111,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -0.5,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "CCRS",
@@ -7486,8 +7735,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 2,
+   "support_1": 1.94,
    "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -11.01,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "CEFM",
@@ -7534,8 +7787,12 @@
    "resistance_1_distance_pct": 2.8,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 2,
+   "support_1": 110.27,
    "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -2.42,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "CERA",
@@ -7585,8 +7842,12 @@
    "resistance_1_distance_pct": 0.43,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "CERA",
@@ -7636,8 +7897,12 @@
    "resistance_1_distance_pct": 0.43,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "CERA",
@@ -7684,8 +7949,12 @@
    "resistance_1_distance_pct": 0.98,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "CFGH",
@@ -7734,8 +8003,12 @@
    "resistance_1_distance_pct": 1.35,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 0.103,
+   "support_1_touches": 7,
+   "support_1_distance_pct": -0.96,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "CICH",
@@ -7784,8 +8057,12 @@
    "resistance_1_distance_pct": 1.0,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 9.91,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.9,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "CICH",
@@ -7840,8 +8117,12 @@
    "resistance_1_distance_pct": 1.0,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 9.91,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.9,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "CICH",
@@ -7944,8 +8225,12 @@
    "resistance_1_distance_pct": 2.08,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 10,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.89,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "CIEB",
@@ -7996,8 +8281,12 @@
    "resistance_1_distance_pct": 0.09,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "stop_touches": 4,
+   "support_1": 22.58,
    "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -1.7,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "CIEB",
@@ -8048,8 +8337,12 @@
    "resistance_1_distance_pct": 0.96,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "stop_touches": 4,
+   "support_1": 22.58,
    "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -1.74,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "CIRA",
@@ -8098,8 +8391,12 @@
    "resistance_1_distance_pct": 1.54,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 4,
+   "support_1": 36.02,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -1.53,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "CIRA",
@@ -8148,8 +8445,12 @@
    "resistance_1_distance_pct": 2.3,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 5,
+   "support_1": 36.02,
    "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -0.77,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "CLHO",
@@ -8200,8 +8501,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 12.51,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -2.27,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "CLHO",
@@ -8284,8 +8589,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 12.88,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.08,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "CNFN",
@@ -8386,8 +8695,12 @@
    "resistance_1_distance_pct": 0.52,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 3.84,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -0.52,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "COMI",
@@ -8439,8 +8752,12 @@
    "resistance_1_distance_pct": 1.33,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 7,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 7,
+   "support_1": 126.81,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -2.08,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "COMI",
@@ -8495,8 +8812,12 @@
    "resistance_1_distance_pct": 1.33,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "stop_touches": 6,
+   "support_1": 126.81,
    "support_1_touches": 6,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -2.08,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "COMI",
@@ -8600,8 +8921,12 @@
    "resistance_1_distance_pct": 0.23,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "stop_touches": 6,
+   "support_1": 126.81,
    "support_1_touches": 6,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -1.32,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "COPR",
@@ -8650,8 +8975,12 @@
    "resistance_1_distance_pct": 2.0,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 0.446,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.89,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "COPR",
@@ -8703,8 +9032,12 @@
    "resistance_1_distance_pct": 2.0,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 0.446,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.89,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "COPR",
@@ -8806,8 +9139,12 @@
    "resistance_1_distance_pct": 0.45,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 0.446,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.22,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "COSG",
@@ -8860,8 +9197,12 @@
    "resistance_1_distance_pct": 1.84,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 1.6,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.84,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "COSG",
@@ -8912,8 +9253,12 @@
    "resistance_1_distance_pct": 1.84,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 1.6,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.84,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "COSG",
@@ -9020,8 +9365,12 @@
    "resistance_1_distance_pct": 0.74,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 1.34,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.74,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "CPCI",
@@ -9073,8 +9422,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 431.2,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -7.86,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "CPCI",
@@ -9124,8 +9477,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 2,
+   "support_1": 431.2,
    "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -7.86,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "CPME",
@@ -9179,8 +9536,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 8,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 8,
+   "support_1": 36,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -2.7,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "CPME",
@@ -9231,8 +9592,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 36,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -2.7,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "CPME",
@@ -9282,8 +9647,12 @@
    "resistance_1_distance_pct": 1.1,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 4,
+   "support_1": 36,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -1.37,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "CRST",
@@ -9332,8 +9701,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "CSAG",
@@ -9383,8 +9756,12 @@
    "resistance_1_distance_pct": 2.27,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 34.11,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -0.9,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "DAPH",
@@ -9433,8 +9810,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 76.6,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.51,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "DCRC",
@@ -9484,8 +9865,12 @@
    "resistance_1_distance_pct": 1.82,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 4,
+   "support_1": 50,
    "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -9.09,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "DOMT",
@@ -9534,8 +9919,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "DSCW",
@@ -9606,8 +9995,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 2,
+   "support_1": 1.32,
    "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -2.22,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "DTPP",
@@ -9698,8 +10091,12 @@
    "resistance_1_distance_pct": 1.4,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 51.5,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -1.21,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EALR",
@@ -9746,8 +10143,12 @@
    "resistance_1_distance_pct": 3.29,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 274,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -1.5,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EASB",
@@ -9797,8 +10198,12 @@
    "resistance_1_distance_pct": 0.51,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 4.528,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -4.27,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EASB",
@@ -9844,8 +10249,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": null,
-   "support_1_level_ar": null
+   "stop_touches": null,
+   "support_1": 4.528,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -5.07,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EAST",
@@ -9894,8 +10303,12 @@
    "resistance_1_distance_pct": 2.26,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 33.01,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -0.72,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EAST",
@@ -9943,8 +10356,12 @@
    "resistance_1_distance_pct": 3.3,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 33.01,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -0.87,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EBSC",
@@ -9994,8 +10411,12 @@
    "resistance_1_distance_pct": 2.58,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 1.51,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -2.58,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ECAP",
@@ -10046,8 +10467,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 3,
+   "support_1": 25.7,
    "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -2.84,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ECAP",
@@ -10152,8 +10577,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 25.7,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -2.69,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EDFM",
@@ -10202,8 +10631,12 @@
    "resistance_1_distance_pct": 0.42,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 354,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -1.26,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EEII",
@@ -10255,8 +10688,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 1.9062,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.72,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EFIC",
@@ -10303,8 +10740,12 @@
    "resistance_1_distance_pct": 2.33,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 140.01,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.19,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EFID",
@@ -10357,8 +10798,12 @@
    "resistance_1_distance_pct": 0.28,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 4,
+   "support_1": 20.8,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -3.84,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EFID",
@@ -10437,8 +10882,12 @@
    "resistance_1_distance_pct": 1.57,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 5,
+   "support_1": 20.8,
    "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -4.1,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EGAL",
@@ -10485,8 +10934,12 @@
    "resistance_1_distance_pct": 2.5,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 275,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.04,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EGAS",
@@ -10533,8 +10986,12 @@
    "resistance_1_distance_pct": 3.92,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "EGBE",
@@ -10583,8 +11040,12 @@
    "resistance_1_distance_pct": 0.2,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 4,
+   "support_1": 0.498,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -0.2,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EGBE",
@@ -10630,8 +11091,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": null,
-   "support_1_level_ar": null
+   "stop_touches": null,
+   "support_1": 0.493,
+   "support_1_touches": 7,
+   "support_1_distance_pct": -0.4,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EGCH",
@@ -10736,8 +11201,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 9.61,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.1,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EGREF",
@@ -10786,8 +11255,12 @@
    "resistance_1_distance_pct": 2.15,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 22,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.61,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EGREF",
@@ -10833,8 +11306,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": null,
-   "support_1_level_ar": null
+   "stop_touches": null,
+   "support_1": 22,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -2.65,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EGS30AJ1C016-EGP",
@@ -10886,8 +11363,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 4,
+   "support_1": 13.4,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -7.27,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EGS3I0S1C019",
@@ -10936,8 +11417,12 @@
    "resistance_1_distance_pct": 2.51,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 3,
+   "support_1": 8.01,
    "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -4.07,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EGS3I0S1C019",
@@ -10987,8 +11472,12 @@
    "resistance_1_distance_pct": 2.49,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 3,
+   "support_1": 8.01,
    "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -4.07,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EGS48271C018-EGP",
@@ -11037,8 +11526,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 0.11,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -8.33,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EGS659O1C015",
@@ -11087,8 +11580,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 0.78,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -2.5,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EGTS",
@@ -11139,8 +11636,12 @@
    "resistance_1_distance_pct": 1.59,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 12.06,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -4.29,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EHDR",
@@ -11229,8 +11730,12 @@
    "resistance_1_distance_pct": 1.55,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 1.9,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -2.06,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EITP",
@@ -11279,8 +11784,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "ELEC",
@@ -11362,8 +11871,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 1.51,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.66,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ELKA",
@@ -11412,8 +11925,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 1.28,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -5.19,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ELSH",
@@ -11461,8 +11978,12 @@
    "resistance_1_distance_pct": 0.78,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 10.31,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -1.15,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ELWA",
@@ -11510,8 +12031,12 @@
    "resistance_1_distance_pct": 3.06,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "EMFD",
@@ -11559,8 +12084,12 @@
    "resistance_1_distance_pct": 2.92,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 6,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 6,
+   "support_1": 11.76,
+   "support_1_touches": 11,
+   "support_1_distance_pct": -1.18,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ENGC",
@@ -11610,8 +12139,12 @@
    "resistance_1_distance_pct": 3.23,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 33.91,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -1.85,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EOSB",
@@ -11658,8 +12191,12 @@
    "resistance_1_distance_pct": 3.56,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 1.57,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -0.63,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EPCO",
@@ -11709,8 +12246,12 @@
    "resistance_1_distance_pct": 1.14,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 8.3,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -0.12,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ETEL",
@@ -11762,8 +12303,12 @@
    "resistance_1_distance_pct": 0.31,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 142,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -3.1,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ETEL",
@@ -11866,8 +12411,12 @@
    "resistance_1_distance_pct": 1.22,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "stop_touches": 3,
+   "support_1": 142,
    "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -3.4,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ETRS",
@@ -11918,8 +12467,12 @@
    "resistance_1_distance_pct": 0.78,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 7,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 7,
+   "support_1": 11.15,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -2.96,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ETRS",
@@ -11970,8 +12523,12 @@
    "resistance_1_distance_pct": 0.78,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "stop_touches": 3,
+   "support_1": 11.15,
    "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -2.96,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ETRS",
@@ -12054,8 +12611,12 @@
    "resistance_1_distance_pct": 0.87,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 9,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 9,
+   "support_1": 11.15,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -2.87,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "EXPA",
@@ -12137,8 +12698,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 2,
+   "support_1": 13.13,
    "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -0.83,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "FAIT",
@@ -12228,8 +12793,12 @@
    "resistance_1_distance_pct": 1.64,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 46.55,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.58,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "FAITA",
@@ -12278,8 +12847,12 @@
    "resistance_1_distance_pct": 0.98,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 1.01,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -0.98,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "FERC",
@@ -12328,8 +12901,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 53.57,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -3.3,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "FIRE",
@@ -12379,8 +12956,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 3.76,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -2.84,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "FNAR",
@@ -12431,8 +13012,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 9.1,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -1.83,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "FTNS",
@@ -12482,8 +13067,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "FWRY",
@@ -12531,8 +13120,12 @@
    "resistance_1_distance_pct": 3.29,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 17.81,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -0.56,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "GBCO",
@@ -12625,8 +13218,12 @@
    "resistance_1_distance_pct": 1.7,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "GDWA",
@@ -12673,8 +13270,12 @@
    "resistance_1_distance_pct": 2.03,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 0.492,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -0.2,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "GGCC",
@@ -12777,8 +13378,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 2,
+   "support_1": 0.461,
    "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -5.53,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "GGRN",
@@ -12829,8 +13434,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "GGRN",
@@ -12933,8 +13542,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "GIHD",
@@ -12982,8 +13595,12 @@
    "resistance_1_distance_pct": 3.8,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 48.6,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -3.91,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "GMCI",
@@ -13034,8 +13651,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 1.54,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.28,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "GOUR",
@@ -13085,8 +13706,12 @@
    "resistance_1_distance_pct": 3.04,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 12.8,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.31,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "GPIM",
@@ -13188,8 +13813,12 @@
    "resistance_1_distance_pct": 0.61,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 1.55,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -4.91,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "GRCA",
@@ -13237,8 +13866,12 @@
    "resistance_1_distance_pct": 1.13,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 28.56,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -6.36,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "GSSC",
@@ -13332,8 +13965,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 228,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.87,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "GTHE",
@@ -13385,8 +14022,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 3.42,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.16,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "GTWL",
@@ -13435,8 +14076,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 40.0985,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.05,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "HBCO",
@@ -13486,8 +14131,12 @@
    "resistance_1_distance_pct": 3.22,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 3,
+   "support_1": 8.5353,
    "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -0.29,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "HDBK",
@@ -13540,8 +14189,12 @@
    "resistance_1_distance_pct": 1.56,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 98.12,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.11,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "HDBK",
@@ -13596,8 +14249,12 @@
    "resistance_1_distance_pct": 1.56,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 98.12,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.11,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "HDBK",
@@ -13689,8 +14346,12 @@
    "resistance_1_distance_pct": 1.51,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 98.12,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.16,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "HELI",
@@ -13746,8 +14407,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 3,
+   "support_1": 6.03,
    "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -1.95,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "HELI",
@@ -13828,8 +14493,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 6.16,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -0.16,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "HRHO",
@@ -13878,8 +14547,12 @@
    "resistance_1_distance_pct": 0.36,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 4,
+   "support_1": 25.04,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -1.03,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "HRHO",
@@ -13927,8 +14600,12 @@
    "resistance_1_distance_pct": 0.71,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 25.04,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -0.67,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "IBCT",
@@ -13976,8 +14653,12 @@
    "resistance_1_distance_pct": 1.2,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 9.8,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -3.16,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ICFC",
@@ -14045,8 +14726,12 @@
    "resistance_1_distance_pct": 2.38,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 25.9,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -7.83,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ICID",
@@ -14097,8 +14782,12 @@
    "resistance_1_distance_pct": 2.99,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 4,
+   "support_1": 17.8,
    "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -4.86,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ICID",
@@ -14189,8 +14878,12 @@
    "resistance_1_distance_pct": 2.83,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 6,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 6,
+   "support_1": 17.8,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -5.02,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ICID",
@@ -14236,8 +14929,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": null,
-   "support_1_level_ar": null
+   "stop_touches": null,
+   "support_1": 17.8,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -6.22,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "IDRE",
@@ -14284,8 +14981,12 @@
    "resistance_1_distance_pct": 2.31,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 38.01,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.24,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "IEEC",
@@ -14332,8 +15033,12 @@
    "resistance_1_distance_pct": 1.07,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 0.613,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -0.81,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "IFAP",
@@ -14385,8 +15090,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 15.8,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.57,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "INEG",
@@ -14435,8 +15144,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 0.307,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.65,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "INFI",
@@ -14537,8 +15250,12 @@
    "resistance_1_distance_pct": 2.16,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 2,
+   "support_1": 140.66,
    "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -1.5,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "INFI",
@@ -14584,8 +15301,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": null,
-   "support_1_level_ar": null
+   "stop_touches": null,
+   "support_1": 140.66,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -1.64,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "IRON",
@@ -14687,8 +15408,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 23.2,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -0.64,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ISMA",
@@ -14737,8 +15462,12 @@
    "resistance_1_distance_pct": 0.2,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 19.22,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -2.93,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ISMA",
@@ -14787,8 +15516,12 @@
    "resistance_1_distance_pct": 0.2,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 4,
+   "support_1": 19.22,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -2.93,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ISMA",
@@ -14890,8 +15623,12 @@
    "resistance_1_distance_pct": 0.71,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 19.22,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -2.44,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ISMQ",
@@ -14942,8 +15679,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 2,
+   "support_1": 6.36,
    "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -3.05,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ISMQ",
@@ -15046,8 +15787,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 6.36,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -3.2,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ISPH",
@@ -15098,8 +15843,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 2,
+   "support_1": 9.14,
    "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -3.69,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "JUFO",
@@ -15192,8 +15941,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "KABO",
@@ -15250,8 +16003,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 7.97,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -3.63,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "KABO",
@@ -15308,8 +16065,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 7.97,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -3.63,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "KABO",
@@ -15417,8 +16178,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 4,
+   "support_1": 7.97,
    "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -3.98,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "KORA",
@@ -15465,8 +16230,12 @@
    "resistance_1_distance_pct": 3.59,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 1.66,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -0.6,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "KRDI",
@@ -15515,8 +16284,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 0.32,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.31,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "KWIN",
@@ -15563,8 +16336,12 @@
    "resistance_1_distance_pct": 1.28,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 64.21,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -0.33,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "KZPC",
@@ -15616,8 +16393,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 3,
+   "support_1": 8.85,
    "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -5.65,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "LCSW",
@@ -15664,8 +16445,12 @@
    "resistance_1_distance_pct": 1.65,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 30.41,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.59,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "LKGP",
@@ -15714,8 +16499,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "LUTS",
@@ -15762,8 +16551,12 @@
    "resistance_1_distance_pct": 2.75,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 0.505,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -0.2,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MAAL",
@@ -15812,8 +16605,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 5.7,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.04,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MASR",
@@ -15862,8 +16659,12 @@
    "resistance_1_distance_pct": 1.99,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 6,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.5,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MASR",
@@ -15910,8 +16711,12 @@
    "resistance_1_distance_pct": 1.99,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 6,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.5,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MBEG",
@@ -15960,8 +16765,12 @@
    "resistance_1_distance_pct": 2.45,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 5.65,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -1.05,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MBSC",
@@ -16062,8 +16871,12 @@
    "resistance_1_distance_pct": 2.32,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 317.21,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -0.71,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MCQE",
@@ -16112,8 +16925,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 3,
+   "support_1": 160.03,
    "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -2.72,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MCRO",
@@ -16162,8 +16979,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 1.17,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -1.68,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MENA",
@@ -16212,8 +17033,12 @@
    "resistance_1_distance_pct": 3.33,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 3,
+   "support_1": 6.28,
    "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -0.32,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MENA",
@@ -16314,8 +17139,12 @@
    "resistance_1_distance_pct": 0.13,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 4,
+   "support_1": 5.9,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -5.6,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MEPA",
@@ -16364,8 +17193,12 @@
    "resistance_1_distance_pct": 2.33,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 1.27,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.55,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MEPA",
@@ -16434,8 +17267,12 @@
    "resistance_1_distance_pct": 1.54,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 1.27,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -2.31,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MFPC",
@@ -16482,8 +17319,12 @@
    "resistance_1_distance_pct": 3.15,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 35.01,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.57,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MFSC",
@@ -16532,8 +17373,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 31.9,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.31,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MHOT",
@@ -16580,8 +17425,12 @@
    "resistance_1_distance_pct": 0.61,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "stop_touches": 4,
+   "support_1": 15.08,
    "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -1.44,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MICH",
@@ -16628,8 +17477,12 @@
    "resistance_1_distance_pct": 0.89,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 40.5,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.25,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MILS",
@@ -16678,8 +17531,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 124,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.72,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MIPH",
@@ -16729,8 +17586,12 @@
    "resistance_1_distance_pct": 2.35,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 748,
+   "support_1_touches": 8,
+   "support_1_distance_pct": -0.27,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MISR",
@@ -16779,8 +17640,12 @@
    "resistance_1_distance_pct": 2.48,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 5.51,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -2.3,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MLIC",
@@ -16826,8 +17691,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": null,
+   "support_1": null,
    "support_1_touches": null,
-   "support_1_level_ar": null
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "MMAT",
@@ -16888,8 +17757,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 5,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -18.3,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MMAT",
@@ -16946,8 +17819,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 5,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -18.3,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MMAT",
@@ -17016,8 +17893,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 5,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -18.3,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MOED",
@@ -17068,8 +17949,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 0.445,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.11,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MOED",
@@ -17118,8 +18003,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 0.445,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.45,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MOIL",
@@ -17169,8 +18058,12 @@
    "resistance_1_distance_pct": 0.29,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "stop_touches": 7,
+   "support_1": 0.67,
    "support_1_touches": 7,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -1.33,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MOIN",
@@ -17219,8 +18112,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 3,
+   "support_1": 24.89,
    "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -0.64,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MOSC",
@@ -17270,8 +18167,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 270,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -0.55,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MPCI",
@@ -17374,8 +18275,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 294.2,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.62,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MPCO",
@@ -17425,8 +18330,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 2.11,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -3.21,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MPRC",
@@ -17474,8 +18383,12 @@
    "resistance_1_distance_pct": 2.18,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 29.1019,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -1.85,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "MTIE",
@@ -17524,8 +18437,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 3,
+   "support_1": 6.41,
    "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -0.62,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "NAHO",
@@ -17574,8 +18491,12 @@
    "resistance_1_distance_pct": 1.63,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 0.122,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.81,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "NAPR",
@@ -17624,8 +18545,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 39.3,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -3.37,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "NARE",
@@ -17727,8 +18652,12 @@
    "resistance_1_distance_pct": 2.2,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 13,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -0.38,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "NBKE",
@@ -17778,8 +18707,12 @@
    "resistance_1_distance_pct": 3.5,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 32.1,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -5.59,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "NCCW",
@@ -17827,8 +18760,12 @@
    "resistance_1_distance_pct": 1.66,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 5.3,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -2.03,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "NCGC",
@@ -17878,8 +18815,12 @@
    "resistance_1_distance_pct": 1.05,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "NEDA",
@@ -17926,8 +18867,12 @@
    "resistance_1_distance_pct": 3.25,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "NEDA",
@@ -17973,8 +18918,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": null,
-   "support_1_level_ar": null
+   "stop_touches": null,
+   "support_1": 2.37,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.25,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "NHPS",
@@ -18024,8 +18973,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 55.36,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -0.56,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "NINH",
@@ -18074,8 +19027,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 12.91,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -2.05,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "NIPH",
@@ -18124,8 +19081,12 @@
    "resistance_1_distance_pct": 3.1,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 2,
+   "support_1": 210,
    "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -4.08,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "NIPH",
@@ -18172,8 +19133,12 @@
    "resistance_1_distance_pct": 3.55,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 210,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -3.66,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "OBRI",
@@ -18265,8 +19230,12 @@
    "resistance_1_distance_pct": 3.06,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 21.18,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -3.42,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "OCDI",
@@ -18315,8 +19284,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 4,
+   "support_1": 22.98,
    "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -0.52,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "OCPH",
@@ -18365,8 +19338,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 170.7,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -2.62,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ODIN",
@@ -18456,8 +19433,12 @@
    "resistance_1_distance_pct": 2.53,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 1.94,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -2.02,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "OFH",
@@ -18508,8 +19489,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 4,
+   "support_1": 0.671,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.32,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "OFH",
@@ -18560,8 +19545,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 0.671,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.32,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "OFH",
@@ -18612,8 +19601,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 3,
+   "support_1": 0.671,
    "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -0.74,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "OIH",
@@ -18681,8 +19674,12 @@
    "resistance_1_distance_pct": 2.65,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 4,
+   "support_1": 1.5,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.66,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "OLFI",
@@ -18731,8 +19728,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 2,
+   "support_1": 18.8,
    "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -0.69,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ORAS",
@@ -18779,8 +19780,12 @@
    "resistance_1_distance_pct": 0.69,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 710.01,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -0.14,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ORHD",
@@ -18828,8 +19833,12 @@
    "resistance_1_distance_pct": 1.89,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 4,
+   "support_1": 10.01,
    "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -0.5,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ORWE",
@@ -18878,8 +19887,12 @@
    "resistance_1_distance_pct": 0.96,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 22.92,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -0.35,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ORWE",
@@ -18981,8 +19994,12 @@
    "resistance_1_distance_pct": 3.88,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 23.01,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -1.29,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "PACH",
@@ -19034,8 +20051,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 72,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -4.0,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "PHAR",
@@ -19082,8 +20103,12 @@
    "resistance_1_distance_pct": 1.49,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 92.5,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.7,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "PHDC",
@@ -19185,8 +20210,12 @@
    "resistance_1_distance_pct": 1.62,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 11.03,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.72,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "PHGC",
@@ -19235,8 +20264,12 @@
    "resistance_1_distance_pct": 1.25,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 0.078,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -2.5,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "PHGC",
@@ -19285,8 +20318,12 @@
    "resistance_1_distance_pct": 1.25,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 0.078,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -2.5,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "PHGC",
@@ -19333,8 +20370,12 @@
    "resistance_1_distance_pct": 2.34,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 0.076,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.3,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "PHTV",
@@ -19382,8 +20423,12 @@
    "resistance_1_distance_pct": 0.89,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 6,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 6,
+   "support_1": 332,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -0.9,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "POUL",
@@ -19434,8 +20479,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "POUL",
@@ -19490,8 +20539,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "POUL",
@@ -19585,8 +20638,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "PRCL",
@@ -19636,8 +20693,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 16.78,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -2.67,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "PRDC",
@@ -19686,8 +20747,12 @@
    "resistance_1_distance_pct": 1.4,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 6.33,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -1.56,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "PRDC",
@@ -19757,8 +20822,12 @@
    "resistance_1_distance_pct": 1.87,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 4,
+   "support_1": 6.33,
    "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -1.09,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "PRMH",
@@ -19837,8 +20906,12 @@
    "resistance_1_distance_pct": 0.53,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 1.99,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -1.49,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "QNBE",
@@ -19889,8 +20962,12 @@
    "resistance_1_distance_pct": 0.57,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 55.6,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -1.42,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "QNBE",
@@ -19981,8 +21058,12 @@
    "resistance_1_distance_pct": 1.07,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 7,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 7,
+   "support_1": 55.6,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -0.93,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "RACC",
@@ -20083,8 +21164,12 @@
    "resistance_1_distance_pct": 3.07,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 8,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -1.72,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "RAKT",
@@ -20136,8 +21221,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 21.24,
+   "support_1_touches": 8,
+   "support_1_distance_pct": -0.05,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "RAYA",
@@ -20184,8 +21273,12 @@
    "resistance_1_distance_pct": 1.65,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 5.72,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -1.38,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "RKAZ",
@@ -20236,8 +21329,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 3.42,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -3.12,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "RMDA",
@@ -20286,8 +21383,12 @@
    "resistance_1_distance_pct": 3.94,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 4.92,
+   "support_1_touches": 7,
+   "support_1_distance_pct": -0.2,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "RMDA",
@@ -20368,8 +21469,12 @@
    "resistance_1_distance_pct": 3.52,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 4.94,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -0.2,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "RMDA",
@@ -20415,8 +21520,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": null,
-   "support_1_level_ar": null
+   "stop_touches": null,
+   "support_1": 4.86,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -0.82,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ROTO",
@@ -20463,8 +21572,12 @@
    "resistance_1_distance_pct": 2.69,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 29.8,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.0,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "RREI",
@@ -20513,8 +21626,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 2.41,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -3.6,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "RTVC",
@@ -20594,8 +21711,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "RUBX",
@@ -20644,8 +21765,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 2,
+   "support_1": 6.6846,
    "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -6.77,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SAUD",
@@ -20693,8 +21818,12 @@
    "resistance_1_distance_pct": 2.6,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 6,
+   "support_1": 22.85,
    "support_1_touches": 6,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -1.08,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SCEM",
@@ -20743,8 +21872,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 80.5,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -2.31,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SCFM",
@@ -20793,8 +21926,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "SCTS",
@@ -20895,8 +22032,12 @@
    "resistance_1_distance_pct": 1.44,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 475,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.04,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SDTI",
@@ -20945,8 +22086,12 @@
    "resistance_1_distance_pct": 0.27,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 6,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 6,
+   "support_1": 84.01,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -1.52,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SDTI",
@@ -20996,8 +22141,12 @@
    "resistance_1_distance_pct": 0.27,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
+   "stop_touches": 4,
+   "support_1": 84.01,
    "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -1.51,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SEIG",
@@ -21044,8 +22193,12 @@
    "resistance_1_distance_pct": 0.71,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 200,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -3.15,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SIPC",
@@ -21145,8 +22298,12 @@
    "resistance_1_distance_pct": 0.68,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 4.22,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.47,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SKPC",
@@ -21194,8 +22351,12 @@
    "resistance_1_distance_pct": 1.24,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 14.4,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.69,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SMFR",
@@ -21242,8 +22403,12 @@
    "resistance_1_distance_pct": 0.38,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 206,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.96,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SMPP",
@@ -21295,8 +22460,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 79,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -21.0,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SNFC",
@@ -21347,8 +22516,12 @@
    "resistance_1_distance_pct": 2.04,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 4,
+   "support_1": 11.9,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -2.86,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SNFC",
@@ -21399,8 +22572,12 @@
    "resistance_1_distance_pct": 2.04,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 3,
+   "support_1": 11.9,
    "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -2.86,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SNFC",
@@ -21490,8 +22667,12 @@
    "resistance_1_distance_pct": 1.54,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 4,
+   "support_1": 11.9,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -3.33,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SNFC",
@@ -21565,8 +22746,12 @@
    "resistance_1_distance_pct": 0.81,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 11.9,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -4.03,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SNFI",
@@ -21616,8 +22801,12 @@
    "resistance_1_distance_pct": 3.41,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 2,
+   "support_1": 8.51,
    "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -3.3,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SPIN",
@@ -21670,8 +22859,12 @@
    "resistance_1_distance_pct": 2.53,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 15.32,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -0.52,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SPIN",
@@ -21720,8 +22913,12 @@
    "resistance_1_distance_pct": 2.53,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 4,
+   "support_1": 15.32,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -0.52,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SPIN",
@@ -21813,8 +23010,12 @@
    "resistance_1_distance_pct": 1.87,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 4,
+   "support_1": 15.32,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -1.16,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SPMD",
@@ -21863,8 +23064,12 @@
    "resistance_1_distance_pct": 2.9,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 0.308,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.65,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SPMD",
@@ -21914,8 +23119,12 @@
    "resistance_1_distance_pct": 2.9,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 0.308,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.65,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SPMD",
@@ -21963,8 +23172,12 @@
    "resistance_1_distance_pct": 3.24,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 0.308,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.32,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SUCE",
@@ -22016,8 +23229,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 2,
+   "support_1": 110,
    "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -8.18,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SUGR",
@@ -22066,8 +23283,12 @@
    "resistance_1_distance_pct": 2.48,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 56.05,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.8,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SUGR",
@@ -22119,8 +23340,12 @@
    "resistance_1_distance_pct": 2.48,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 56.05,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.8,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SUGR",
@@ -22191,8 +23416,12 @@
    "resistance_1_distance_pct": 2.48,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 56.05,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.8,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SVCE",
@@ -22295,8 +23524,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 8.11,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -3.45,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "SWDY",
@@ -22345,8 +23578,12 @@
    "resistance_1_distance_pct": 2.95,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 4,
+   "support_1": 106.51,
    "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -3.7,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "TALM",
@@ -22395,8 +23632,12 @@
    "resistance_1_distance_pct": 1.61,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 19.19,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -1.59,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "TALM",
@@ -22498,8 +23739,12 @@
    "resistance_1_distance_pct": 1.59,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 19.19,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -1.59,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "TANM",
@@ -22600,8 +23845,12 @@
    "resistance_1_distance_pct": 1.01,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 4,
+   "support_1": 5.91,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -0.51,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "TAQA",
@@ -22650,8 +23899,12 @@
    "resistance_1_distance_pct": 3.78,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 12.8,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -1.39,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "TAQA",
@@ -22700,8 +23953,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 12.8,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -1.08,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "TMGH",
@@ -22791,8 +24048,12 @@
    "resistance_1_distance_pct": 2.2,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 4,
+   "support_1": 84.4,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -0.12,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "TORA",
@@ -22842,8 +24103,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 55,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.35,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "TRTO",
@@ -22893,8 +24158,12 @@
    "resistance_1_distance_pct": 1.69,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 3,
+   "support_1": 0.058,
    "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -1.69,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "TWSA",
@@ -22947,8 +24216,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 7.05,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -13.71,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "TWSA",
@@ -23042,8 +24315,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 7.05,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -14.55,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "TYCN",
@@ -23091,8 +24368,12 @@
    "resistance_1_distance_pct": 2.46,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 12.03,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.39,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "UBEE",
@@ -23140,8 +24421,12 @@
    "resistance_1_distance_pct": 3.29,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 14.53,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -0.07,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "UEFM",
@@ -23190,8 +24475,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة"
   },
   {
    "sym": "UEGC",
@@ -23293,8 +24582,12 @@
    "resistance_1_distance_pct": 2.23,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 1.4,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -0.71,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "UNIP",
@@ -23397,8 +24690,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 4,
+   "support_1": 0.296,
    "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -3.27,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "UNIT",
@@ -23499,8 +24796,12 @@
    "resistance_1_distance_pct": 0.42,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": "المستوى أقرب من ١٫٥٪ من السعر — بيتذبذب حواليه، مش مستوى اختبار",
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 16.66,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -1.07,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "UPMS",
@@ -23550,8 +24851,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 8.82,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -2.0,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "UTOP",
@@ -23601,8 +24906,12 @@
    "resistance_1_distance_pct": 2.46,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 80.01,
+   "support_1_touches": 7,
+   "support_1_distance_pct": -1.68,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "VALU",
@@ -23692,8 +25001,12 @@
    "resistance_1_distance_pct": 1.64,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 8.53,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -0.23,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "VERT",
@@ -23743,8 +25056,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 3.7,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -0.8,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "VLMR",
@@ -23791,8 +25108,12 @@
    "resistance_1_distance_pct": 2.83,
    "resistance_1_strength": "ضعيفة",
    "resistance_1_strength_reason_ar": null,
+   "stop_touches": 2,
+   "support_1": 0.621,
    "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "support_1_distance_pct": -0.16,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "VLMRA",
@@ -23893,8 +25214,12 @@
    "resistance_1_distance_pct": 2.69,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 3,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 3,
+   "support_1": 23.94,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -1.32,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "WATP",
@@ -23946,8 +25271,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 0,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 0,
+   "support_1": 31.02,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -13.83,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "WCDF",
@@ -24048,8 +25377,12 @@
    "resistance_1_distance_pct": 2.05,
    "resistance_1_strength": "متوسطة",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 2,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 2,
+   "support_1": 491.01,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -0.18,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "WKOL",
@@ -24098,8 +25431,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 154.26,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -2.71,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ZEOT",
@@ -24148,8 +25485,12 @@
    "resistance_1_distance_pct": 1.64,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 4,
+   "support_1": 13.31,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.82,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ZEOT",
@@ -24200,8 +25541,12 @@
    "resistance_1_distance_pct": 1.64,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 4,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 4,
+   "support_1": 13.31,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.82,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ZEOT",
@@ -24291,8 +25636,12 @@
    "resistance_1_distance_pct": 1.87,
    "resistance_1_strength": "قوية",
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 5,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 5,
+   "support_1": 13.31,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.6,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   },
   {
    "sym": "ZMID",
@@ -24341,8 +25690,12 @@
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
    "resistance_1_strength_reason_ar": null,
-   "support_1_touches": 1,
-   "support_1_level_ar": "مستوى الدعم = الوقف المنشور في الصف (مفيش support_1 منفصل في canonical)"
+   "stop_touches": 1,
+   "support_1": 6.05,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.98,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات"
   }
  ]
 }

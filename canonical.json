@@ -3,7 +3,7 @@
  "kind": "canonical",
  "session": "2026-12-23",
  "for_session": "2026-12-23",
- "generated_at": "2026-12-23T16:20:22+02:00",
+ "generated_at": "2026-12-23T16:37:59+02:00",
  "bar_asof": "2026-12-23",
  "rows_n": 338,
  "tabs_note_ar": "كل تاب = فلتر على الملف ده عن طريق tabs[] · الكارت والتاب والإشعار بيقروا نفس الصف",
@@ -19,6 +19,20 @@
  },
  "conflicts_n": 81,
  "conflicts_resolved_n": 254,
+ "status_row_rule_ar": "status_row مشتق من rule_tier حرفيًا: مقاسة ومعدّية -> مؤكد · مقاسة تحت العتبة -> مرشح · مقاسة سالبة أو مش مقاسة -> مرفوض. مفيش استثناء ومفيش صف ياخد حالته من مصدر تاني.",
+ "status_row_derived_n": 330,
+ "status_row_conflicts_n": 42,
+ "status_row_no_tier_n": 8,
+ "status_row_no_tier_syms": [
+  "NEDA",
+  "EGBE",
+  "RMDA",
+  "EASB",
+  "EGREF",
+  "INFI",
+  "AIFI",
+  "ICID"
+ ],
  "conflicts_kept_newer_n": 0,
  "conflict_policy_ar": "لما مصدرين يختلفوا على صف واحد: الشمعة الأحدث (bar_asof) هي الصحيحة — أرقامها بتكسب. الشمعة الأقدم مالهاش حق تكتب فوق أحدث؛ اختلافها بيتسجل في merge_conflict_ar بـ resolved=kept_newer_bar. ولو الشمعتين متساويين، أسبقية المصدر القديمة تفضل زي ما هي. conflicts_resolved_n = عدد اختلافات الحقول اللي القاعدة حكمت فيها، وconflicts_kept_newer_n = منها اللي اترفض فيها رقم أقدم.",
  "conflicts": [
@@ -3717,7 +3731,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "ABUK",
@@ -3792,7 +3807,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ACAMD",
@@ -3828,7 +3844,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ACAP",
@@ -3862,7 +3879,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ACAP",
@@ -3896,7 +3914,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "ACGC",
@@ -3930,7 +3949,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ACGC",
@@ -3968,7 +3988,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ACGC",
@@ -3996,7 +4017,7 @@
    "edge_pct": null,
    "name_ar": "العربية لحليج الأقطان",
    "stop_dist_pct": 4.63,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "السبان الثاني",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -4004,7 +4025,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ACTF",
@@ -4068,7 +4091,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ADCI",
@@ -4102,7 +4126,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "ADIB",
@@ -4177,7 +4202,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ADPC",
@@ -4211,7 +4237,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ADPC",
@@ -4246,7 +4273,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ADPC",
@@ -4332,7 +4360,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ADRI",
@@ -4367,7 +4396,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ADRI",
@@ -4443,7 +4473,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "AFDI",
@@ -4479,7 +4510,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "AFMC",
@@ -4513,7 +4545,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "AIDC",
@@ -4547,7 +4580,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "AIDC",
@@ -4575,7 +4609,7 @@
    "edge_pct": null,
    "name_ar": "ارابيا للاستثمار والتنمية",
    "stop_dist_pct": 6.47,
-   "status_row": "مؤكد",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "خط الأساس كيجون",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -4583,7 +4617,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مؤكد",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "AIFI",
@@ -4617,7 +4653,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "AIFI",
@@ -4681,7 +4718,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "AIFI",
@@ -4711,7 +4749,9 @@
    "edge_pct": null,
    "name_ar": "اطلس لاستصلاح الاراضى",
    "stop_dist_pct": null,
-   "corporate_status": "normal"
+   "corporate_status": "normal",
+   "status_row": null,
+   "status_row_note_ar": "مفيش rule_tier للمصدر ده — الحالة مشتقة منه ومش موجودة، فمسيبة null مش مخترعة"
   },
   {
    "sym": "AIH",
@@ -4748,7 +4788,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "AJWA",
@@ -4782,7 +4823,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "AJWA",
@@ -4818,7 +4860,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ALCN",
@@ -4852,7 +4895,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "ALEX",
@@ -4886,7 +4930,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "ALUM",
@@ -4921,7 +4966,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ALUM",
@@ -5008,7 +5054,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "AMER",
@@ -5042,7 +5089,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "AMES",
@@ -5076,7 +5124,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "AMIA",
@@ -5110,7 +5159,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "AMIA",
@@ -5144,7 +5194,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "AMII",
@@ -5172,7 +5223,7 @@
    "edge_pct": null,
    "name_ar": "العربية للمحابس",
    "stop_dist_pct": 6.7,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "السبان الثاني",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -5180,7 +5231,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "AMOC",
@@ -5214,7 +5267,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "AMOC",
@@ -5290,7 +5344,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "AMPI",
@@ -5323,7 +5378,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "AMPI",
@@ -5359,7 +5415,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "APPC",
@@ -5387,7 +5444,7 @@
    "edge_pct": null,
    "name_ar": "العبوات الدوائية المتطورة",
    "stop_dist_pct": 11.66,
-   "status_row": "مرفوض",
+   "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "ماروبوزو صاعد",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -5395,7 +5452,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "APSW",
@@ -5429,7 +5488,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "ARAB",
@@ -5485,7 +5545,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ARCC",
@@ -5519,7 +5580,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "AREH",
@@ -5555,7 +5617,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "AREH",
@@ -5589,7 +5652,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "AREH",
@@ -5654,7 +5718,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ASCM",
@@ -5682,7 +5747,7 @@
    "edge_pct": null,
    "name_ar": "اسيك للتعدين",
    "stop_dist_pct": 7.14,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "انقلاب السحابة",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -5690,7 +5755,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ASPI",
@@ -5765,7 +5832,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ATLC",
@@ -5799,7 +5867,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "ATQA",
@@ -5834,7 +5903,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "ATQA",
@@ -5921,7 +5991,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "AXPH",
@@ -5957,7 +6028,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "BIGP",
@@ -5985,7 +6057,7 @@
    "edge_pct": null,
    "name_ar": "بى اى جى للتجارة والاستثمار",
    "stop_dist_pct": 3.7,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "بيفوت Camarilla · كسر H3",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -5993,7 +6065,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "BINV",
@@ -6029,7 +6103,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "BIOC",
@@ -6063,7 +6138,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "BONY",
@@ -6097,7 +6173,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "BONY",
@@ -6131,7 +6208,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "BONY",
@@ -6218,7 +6296,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "BQDC",
@@ -6251,7 +6330,8 @@
    "setup_rule_ar": null,
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
-   "corporate_status": "normal"
+   "corporate_status": "normal",
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "BTFH",
@@ -6287,7 +6367,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "CANA",
@@ -6323,7 +6404,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "CCAP",
@@ -6409,7 +6491,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "CCRS",
@@ -6445,7 +6528,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "CEFM",
@@ -6479,7 +6563,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "CERA",
@@ -6514,7 +6599,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "CERA",
@@ -6549,7 +6635,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "CERA",
@@ -6583,7 +6670,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "CFGH",
@@ -6619,7 +6707,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "CICH",
@@ -6653,7 +6742,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "CICH",
@@ -6691,7 +6781,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "CICH",
@@ -6779,7 +6870,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "CIEB",
@@ -6813,7 +6905,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "CIEB",
@@ -6842,7 +6935,7 @@
    "edge_pct": null,
    "name_ar": "كريدي أجريكول",
    "stop_dist_pct": 2.37,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "السبان الثاني",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -6850,7 +6943,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "CIRA",
@@ -6884,7 +6979,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "CIRA",
@@ -6921,7 +7017,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "CLHO",
@@ -6955,7 +7052,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "CLHO",
@@ -7021,7 +7119,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "CNFN",
@@ -7107,7 +7206,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "COMI",
@@ -7142,7 +7242,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "COMI",
@@ -7180,7 +7281,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "COMI",
@@ -7269,7 +7371,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "COPR",
@@ -7303,7 +7406,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "COPR",
@@ -7340,7 +7444,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "COPR",
@@ -7427,7 +7532,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "COSG",
@@ -7463,7 +7569,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "COSG",
@@ -7497,7 +7604,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "COSG",
@@ -7586,7 +7694,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "CPCI",
@@ -7621,7 +7730,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "CPCI",
@@ -7657,7 +7767,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "CPME",
@@ -7692,7 +7803,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "CPME",
@@ -7726,7 +7838,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "CPME",
@@ -7754,7 +7867,7 @@
    "edge_pct": null,
    "name_ar": "كاتليست بارتنرز ميديل ايست",
    "stop_dist_pct": 7.91,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "خط الأساس كيجون",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -7762,7 +7875,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "CRST",
@@ -7796,7 +7911,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "CSAG",
@@ -7832,7 +7948,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "DAPH",
@@ -7866,7 +7983,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "DCRC",
@@ -7894,7 +8012,7 @@
    "edge_pct": null,
    "name_ar": "دلتا للإنشاء والتعمير ش م م",
    "stop_dist_pct": 23.99,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "خط التحويل تينكان",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -7902,7 +8020,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "DOMT",
@@ -7936,7 +8056,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "DSCW",
@@ -7989,7 +8110,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "DTPP",
@@ -8064,7 +8186,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "EALR",
@@ -8098,7 +8221,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "EASB",
@@ -8126,7 +8250,7 @@
    "edge_pct": null,
    "name_ar": "ثمار",
    "stop_dist_pct": 13.21,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "خط الأساس كيجون",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -8134,7 +8258,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "EASB",
@@ -8164,7 +8290,9 @@
    "edge_pct": null,
    "name_ar": "ثمار",
    "stop_dist_pct": null,
-   "corporate_status": "normal"
+   "corporate_status": "normal",
+   "status_row": null,
+   "status_row_note_ar": "مفيش rule_tier للمصدر ده — الحالة مشتقة منه ومش موجودة، فمسيبة null مش مخترعة"
   },
   {
    "sym": "EAST",
@@ -8198,7 +8326,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "EAST",
@@ -8234,7 +8363,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "EBSC",
@@ -8262,7 +8392,7 @@
    "edge_pct": null,
    "name_ar": "اصول إى إس بى للوساطة في الاوراق المالية",
    "stop_dist_pct": 5.74,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "السبان الثاني",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -8270,7 +8400,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ECAP",
@@ -8304,7 +8436,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ECAP",
@@ -8392,7 +8525,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "EDFM",
@@ -8420,7 +8554,7 @@
    "edge_pct": null,
    "name_ar": "مطاحن شرق الدلتا",
    "stop_dist_pct": 4.79,
-   "status_row": "مؤكد",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "خط الأساس كيجون",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -8428,7 +8562,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مؤكد",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "EEII",
@@ -8456,7 +8592,7 @@
    "edge_pct": null,
    "name_ar": "العربية للصناعات الهندسية",
    "stop_dist_pct": 4.62,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "السبان الثاني",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -8464,7 +8600,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "EFIC",
@@ -8498,7 +8636,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "EFID",
@@ -8534,7 +8673,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "EFID",
@@ -8598,7 +8738,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "EGAL",
@@ -8632,7 +8773,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "EGAS",
@@ -8666,7 +8808,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "EGBE",
@@ -8694,7 +8837,7 @@
    "edge_pct": null,
    "name_ar": "البنك المصري الخليجي",
    "stop_dist_pct": 3.53,
-   "status_row": "مؤكد",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "خط الأساس كيجون",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -8702,7 +8845,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مؤكد",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "EGBE",
@@ -8732,7 +8877,9 @@
    "edge_pct": null,
    "name_ar": "البنك المصري الخليجي",
    "stop_dist_pct": null,
-   "corporate_status": "normal"
+   "corporate_status": "normal",
+   "status_row": null,
+   "status_row_note_ar": "مفيش rule_tier للمصدر ده — الحالة مشتقة منه ومش موجودة، فمسيبة null مش مخترعة"
   },
   {
    "sym": "EGCH",
@@ -8820,7 +8967,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "EGREF",
@@ -8856,7 +9004,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "EGREF",
@@ -8886,7 +9035,9 @@
    "edge_pct": null,
    "name_ar": "وثائق شركة صندوق استثمار المصريين للاستثمار العقارى",
    "stop_dist_pct": null,
-   "corporate_status": "normal"
+   "corporate_status": "normal",
+   "status_row": null,
+   "status_row_note_ar": "مفيش rule_tier للمصدر ده — الحالة مشتقة منه ومش موجودة، فمسيبة null مش مخترعة"
   },
   {
    "sym": "EGS30AJ1C016-EGP",
@@ -8914,7 +9065,7 @@
    "edge_pct": null,
    "name_ar": "الدولية للثلج الجاف",
    "stop_dist_pct": 31.3,
-   "status_row": "مرفوض",
+   "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "أول حد أعلى (شو بان)",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -8922,7 +9073,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "EGS3I0S1C019",
@@ -8956,7 +9109,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "EGS3I0S1C019",
@@ -8984,7 +9138,7 @@
    "edge_pct": null,
    "name_ar": "ايكمي",
    "stop_dist_pct": 5.06,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "السبان الثاني",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -8992,7 +9146,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "EGS48271C018-EGP",
@@ -9026,7 +9182,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "EGS659O1C015",
@@ -9060,7 +9217,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "EGTS",
@@ -9089,7 +9247,7 @@
    "edge_pct": null,
    "name_ar": "المصرية للمنتجعات السياحية",
    "stop_dist_pct": 11.74,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "خط الأساس كيجون",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -9097,7 +9255,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "EHDR",
@@ -9170,7 +9330,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "EITP",
@@ -9204,7 +9365,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "ELEC",
@@ -9268,7 +9430,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ELKA",
@@ -9302,7 +9465,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "ELSH",
@@ -9338,7 +9502,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ELWA",
@@ -9374,7 +9539,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "EMFD",
@@ -9410,7 +9576,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ENGC",
@@ -9446,7 +9613,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "EOSB",
@@ -9480,7 +9648,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "EPCO",
@@ -9508,7 +9677,7 @@
    "edge_pct": null,
    "name_ar": "إجيبكو",
    "stop_dist_pct": 4.85,
-   "status_row": "مرفوض",
+   "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "ثلاث طرق صاعدة",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -9516,7 +9685,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "ETEL",
@@ -9551,7 +9722,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "ETEL",
@@ -9638,7 +9810,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ETRS",
@@ -9672,7 +9845,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "ETRS",
@@ -9706,7 +9880,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "ETRS",
@@ -9772,7 +9947,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "EXPA",
@@ -9837,7 +10013,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "FAIT",
@@ -9912,7 +10089,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "FAITA",
@@ -9948,7 +10126,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "FERC",
@@ -9982,7 +10161,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "FIRE",
@@ -10018,7 +10198,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "FNAR",
@@ -10046,7 +10227,7 @@
    "edge_pct": null,
    "name_ar": "الفنار للمقاولات",
    "stop_dist_pct": 9.74,
-   "status_row": "مؤكد",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "خط التحويل تينكان",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -10054,7 +10235,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مؤكد",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "FTNS",
@@ -10090,7 +10273,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "FWRY",
@@ -10126,7 +10310,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "GBCO",
@@ -10203,7 +10388,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "GDWA",
@@ -10237,7 +10423,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "GGCC",
@@ -10323,7 +10510,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "GGRN",
@@ -10357,7 +10545,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "GGRN",
@@ -10442,7 +10631,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "GIHD",
@@ -10478,7 +10668,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "GMCI",
@@ -10506,7 +10697,7 @@
    "edge_pct": null,
    "name_ar": "جى إم سى",
    "stop_dist_pct": 10.42,
-   "status_row": "مؤكد",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "خط التحويل تينكان",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -10514,7 +10705,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مؤكد",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "GOUR",
@@ -10542,7 +10735,7 @@
    "edge_pct": null,
    "name_ar": "جورميه ايجيبت دوت كوم للاغذية",
    "stop_dist_pct": 7.11,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "بيفوت Woodie · كسر R1",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -10550,7 +10743,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "GPIM",
@@ -10636,7 +10831,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "GRCA",
@@ -10672,7 +10868,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "GSSC",
@@ -10749,7 +10946,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "GTHE",
@@ -10777,7 +10975,7 @@
    "edge_pct": null,
    "name_ar": "جلوبال تيلكوم",
    "stop_dist_pct": 17.15,
-   "status_row": "مرفوض",
+   "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "ماروبوزو صاعد",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -10785,7 +10983,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "GTWL",
@@ -10819,7 +11019,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "HBCO",
@@ -10847,7 +11048,7 @@
    "edge_pct": null,
    "name_ar": "هيبكو للاستثمارات التجارية والتنمية العقارية",
    "stop_dist_pct": 7.13,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "السبان الثاني",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -10855,7 +11056,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "HDBK",
@@ -10891,7 +11094,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "HDBK",
@@ -10929,7 +11133,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "HDBK",
@@ -11006,7 +11211,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "HELI",
@@ -11043,7 +11249,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "HELI",
@@ -11107,7 +11314,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "HRHO",
@@ -11141,7 +11349,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "HRHO",
@@ -11177,7 +11386,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "IBCT",
@@ -11213,7 +11423,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ICFC",
@@ -11266,7 +11477,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ICID",
@@ -11300,7 +11512,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "ICID",
@@ -11375,7 +11588,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ICID",
@@ -11405,7 +11619,9 @@
    "edge_pct": null,
    "name_ar": "العالمية للاستثمار والتنمية",
    "stop_dist_pct": null,
-   "corporate_status": "normal"
+   "corporate_status": "normal",
+   "status_row": null,
+   "status_row_note_ar": "مفيش rule_tier للمصدر ده — الحالة مشتقة منه ومش موجودة، فمسيبة null مش مخترعة"
   },
   {
    "sym": "IDRE",
@@ -11439,7 +11655,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "IEEC",
@@ -11473,7 +11690,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "IFAP",
@@ -11501,7 +11719,7 @@
    "edge_pct": null,
    "name_ar": "الدولية للمحاصيل الزراعية",
    "stop_dist_pct": 4.52,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "ثلاثة جنود بيض",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -11509,7 +11727,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "INEG",
@@ -11543,7 +11763,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "INFI",
@@ -11629,7 +11850,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "INFI",
@@ -11659,7 +11881,9 @@
    "edge_pct": null,
    "name_ar": "فوديكو",
    "stop_dist_pct": null,
-   "corporate_status": "normal"
+   "corporate_status": "normal",
+   "status_row": null,
+   "status_row_note_ar": "مفيش rule_tier للمصدر ده — الحالة مشتقة منه ومش موجودة، فمسيبة null مش مخترعة"
   },
   {
    "sym": "IRON",
@@ -11743,7 +11967,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ISMA",
@@ -11777,7 +12002,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ISMA",
@@ -11811,7 +12037,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ISMA",
@@ -11897,7 +12124,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ISMQ",
@@ -11931,7 +12159,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ISMQ",
@@ -12017,7 +12246,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ISPH",
@@ -12045,7 +12275,7 @@
    "edge_pct": null,
    "name_ar": "ابن سينا فارما",
    "stop_dist_pct": 5.52,
-   "status_row": "مؤكد",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "خط التحويل تينكان",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -12053,7 +12283,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مؤكد",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "JUFO",
@@ -12128,7 +12360,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "KABO",
@@ -12166,7 +12399,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "KABO",
@@ -12204,7 +12438,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "KABO",
@@ -12293,7 +12528,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "KORA",
@@ -12327,7 +12563,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "KRDI",
@@ -12361,7 +12598,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "KWIN",
@@ -12395,7 +12633,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "KZPC",
@@ -12431,7 +12670,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "LCSW",
@@ -12465,7 +12705,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "LKGP",
@@ -12499,7 +12740,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "LUTS",
@@ -12533,7 +12775,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "MAAL",
@@ -12567,7 +12810,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "MASR",
@@ -12601,7 +12845,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "MASR",
@@ -12635,7 +12880,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "MBEG",
@@ -12663,7 +12909,7 @@
    "edge_pct": null,
    "name_ar": "إم بي للهندسة والمقاولات",
    "stop_dist_pct": 7.14,
-   "status_row": "مؤكد",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "انقلاب السحابة",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -12671,7 +12917,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مؤكد",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "MBSC",
@@ -12757,7 +13005,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "MCQE",
@@ -12791,7 +13040,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "MCRO",
@@ -12825,7 +13075,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "MENA",
@@ -12859,7 +13110,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "MENA",
@@ -12945,7 +13197,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "MEPA",
@@ -12979,7 +13232,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "MEPA",
@@ -13032,7 +13286,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "MFPC",
@@ -13066,7 +13321,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "MFSC",
@@ -13100,7 +13356,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "MHOT",
@@ -13134,7 +13391,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "MICH",
@@ -13168,7 +13426,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "MILS",
@@ -13202,7 +13461,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "MIPH",
@@ -13230,7 +13490,7 @@
    "edge_pct": null,
    "name_ar": "مينا فارم للأدوية",
    "stop_dist_pct": 3.5,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "السبان الثاني",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -13238,7 +13498,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "MISR",
@@ -13274,7 +13536,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "MLIC",
@@ -13307,7 +13570,8 @@
    "setup_rule_ar": null,
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
-   "corporate_status": "normal"
+   "corporate_status": "normal",
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "MMAT",
@@ -13349,7 +13613,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "MMAT",
@@ -13387,7 +13652,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "MMAT",
@@ -13436,7 +13702,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "MOED",
@@ -13470,7 +13737,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "MOED",
@@ -13504,7 +13772,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "MOIL",
@@ -13532,7 +13801,7 @@
    "edge_pct": null,
    "name_ar": "ماريدايف",
    "stop_dist_pct": 1.75,
-   "status_row": "مرفوض",
+   "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "ماروبوزو صاعد",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -13540,7 +13809,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "MOIN",
@@ -13574,7 +13845,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "MOSC",
@@ -13610,7 +13882,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "MPCI",
@@ -13696,7 +13969,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "MPCO",
@@ -13732,7 +14006,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "MPRC",
@@ -13768,7 +14043,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "MTIE",
@@ -13802,7 +14078,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "NAHO",
@@ -13830,7 +14107,7 @@
    "edge_pct": null,
    "name_ar": "النعيم القابضة",
    "stop_dist_pct": 2.93,
-   "status_row": "مؤكد",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "ترتيب الشراء المؤسسي المتتالي",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -13838,7 +14115,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مؤكد",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "NAPR",
@@ -13872,7 +14151,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "NARE",
@@ -13958,7 +14238,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "NBKE",
@@ -13986,7 +14267,7 @@
    "edge_pct": null,
    "name_ar": "بنك الكويت الوطني - مصر",
    "stop_dist_pct": 25.6,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "خط الأساس كيجون",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -13994,7 +14275,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "NCCW",
@@ -14030,7 +14313,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "NCGC",
@@ -14058,7 +14342,7 @@
    "edge_pct": null,
    "name_ar": "النيل لحليج الاقطان",
    "stop_dist_pct": 6.25,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "خط الأساس كيجون",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -14066,7 +14350,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "NEDA",
@@ -14100,7 +14386,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "NEDA",
@@ -14130,7 +14417,9 @@
    "edge_pct": null,
    "name_ar": "نيوداب",
    "stop_dist_pct": null,
-   "corporate_status": "normal"
+   "corporate_status": "normal",
+   "status_row": null,
+   "status_row_note_ar": "مفيش rule_tier للمصدر ده — الحالة مشتقة منه ومش موجودة، فمسيبة null مش مخترعة"
   },
   {
    "sym": "NHPS",
@@ -14165,7 +14454,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "NINH",
@@ -14199,7 +14489,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "NIPH",
@@ -14233,7 +14524,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "NIPH",
@@ -14267,7 +14559,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "OBRI",
@@ -14343,7 +14636,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "OCDI",
@@ -14377,7 +14671,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "OCPH",
@@ -14411,7 +14706,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "ODIN",
@@ -14486,7 +14782,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "OFH",
@@ -14520,7 +14817,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "OFH",
@@ -14554,7 +14852,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "OFH",
@@ -14582,7 +14881,7 @@
    "edge_pct": null,
    "name_ar": "أو بي المالية القابضة ش.م.م",
    "stop_dist_pct": 8.77,
-   "status_row": "مؤكد",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "بيفوت Woodie · كسر R1",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -14590,7 +14889,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مؤكد",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "OIH",
@@ -14643,7 +14944,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "OLFI",
@@ -14677,7 +14979,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "ORAS",
@@ -14711,7 +15014,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "ORHD",
@@ -14747,7 +15051,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ORWE",
@@ -14781,7 +15086,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ORWE",
@@ -14868,7 +15174,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "PACH",
@@ -14896,7 +15203,7 @@
    "edge_pct": null,
    "name_ar": "البويات والصناعات الكيماوية",
    "stop_dist_pct": 19.16,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "خط التحويل تينكان",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -14904,7 +15211,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "PHAR",
@@ -14938,7 +15247,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "PHDC",
@@ -15024,7 +15334,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "PHGC",
@@ -15058,7 +15369,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": true
+   "below_stop": true,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "PHGC",
@@ -15092,7 +15404,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": true
+   "below_stop": true,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "PHGC",
@@ -15126,7 +15439,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "PHTV",
@@ -15162,7 +15476,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "POUL",
@@ -15196,7 +15511,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "POUL",
@@ -15232,7 +15548,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "POUL",
@@ -15309,7 +15626,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "PRCL",
@@ -15345,7 +15663,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "PRDC",
@@ -15379,7 +15698,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "PRDC",
@@ -15434,7 +15754,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "PRMH",
@@ -15498,7 +15819,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "QNBE",
@@ -15532,7 +15854,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "QNBE",
@@ -15607,7 +15930,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "RACC",
@@ -15693,7 +16017,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "RAKT",
@@ -15721,7 +16046,7 @@
    "edge_pct": null,
    "name_ar": "راكتا",
    "stop_dist_pct": 5.77,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "رد الفعل المفرط بعد الحد الأعلى",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -15729,7 +16054,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "RAYA",
@@ -15763,7 +16090,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "RKAZ",
@@ -15791,7 +16119,7 @@
    "edge_pct": null,
    "name_ar": "بورسعيد للتنمية الزراعية و المقاولات",
    "stop_dist_pct": 16.07,
-   "status_row": "مؤكد",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "خط التحويل تينكان",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -15799,7 +16127,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مؤكد",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "RMDA",
@@ -15833,7 +16163,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "RMDA",
@@ -15899,7 +16230,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "RMDA",
@@ -15929,7 +16261,9 @@
    "edge_pct": null,
    "name_ar": "العاشر من رمضان للصناعات الدوائية والمستحضرات التشخيصية",
    "stop_dist_pct": null,
-   "corporate_status": "normal"
+   "corporate_status": "normal",
+   "status_row": null,
+   "status_row_note_ar": "مفيش rule_tier للمصدر ده — الحالة مشتقة منه ومش موجودة، فمسيبة null مش مخترعة"
   },
   {
    "sym": "ROTO",
@@ -15963,7 +16297,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "RREI",
@@ -15997,7 +16332,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "RTVC",
@@ -16059,7 +16395,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "RUBX",
@@ -16093,7 +16430,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "SAUD",
@@ -16129,7 +16467,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "SCEM",
@@ -16163,7 +16502,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "SCFM",
@@ -16197,7 +16537,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "SCTS",
@@ -16283,7 +16624,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "SDTI",
@@ -16317,7 +16659,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "SDTI",
@@ -16345,7 +16688,7 @@
    "edge_pct": null,
    "name_ar": "شارم دريمز",
    "stop_dist_pct": 3.89,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "الخط المتأخر تشيكو",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -16353,7 +16696,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "SEIG",
@@ -16387,7 +16732,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "SIPC",
@@ -16471,7 +16817,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "SKPC",
@@ -16507,7 +16854,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "SMFR",
@@ -16541,7 +16889,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "SMPP",
@@ -16569,7 +16918,7 @@
    "edge_pct": null,
    "name_ar": "الشروق الحديثة للطباعة والتغليف",
    "stop_dist_pct": 13.27,
-   "status_row": "مرفوض",
+   "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "أول حد أعلى (شو بان)",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -16577,7 +16926,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "SNFC",
@@ -16611,7 +16962,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "SNFC",
@@ -16645,7 +16997,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "SNFC",
@@ -16720,7 +17073,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "SNFC",
@@ -16779,7 +17133,8 @@
     }
    ],
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "SNFI",
@@ -16807,7 +17162,7 @@
    "edge_pct": null,
    "name_ar": "سوهاج الوطنية للصناعات الغذائية",
    "stop_dist_pct": 6.76,
-   "status_row": "مرفوض",
+   "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "ماروبوزو صاعد",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -16815,7 +17170,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "SPIN",
@@ -16851,7 +17208,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "SPIN",
@@ -16885,7 +17243,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "SPIN",
@@ -16962,7 +17321,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "SPMD",
@@ -16996,7 +17356,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "SPMD",
@@ -17031,7 +17392,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "SPMD",
@@ -17067,7 +17429,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "SUCE",
@@ -17095,7 +17458,7 @@
    "edge_pct": null,
    "name_ar": "هايدلبرج ماتريالز -السويس للأسمنت",
    "stop_dist_pct": 7.96,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "السبان الثاني",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -17103,7 +17466,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "SUGR",
@@ -17137,7 +17502,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "SUGR",
@@ -17172,7 +17538,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "SUGR",
@@ -17228,7 +17595,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "SVCE",
@@ -17314,7 +17682,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "SWDY",
@@ -17351,7 +17720,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "TALM",
@@ -17385,7 +17755,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "TALM",
@@ -17472,7 +17843,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "TANM",
@@ -17558,7 +17930,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "TAQA",
@@ -17592,7 +17965,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "TAQA",
@@ -17626,7 +18000,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "TMGH",
@@ -17701,7 +18076,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "TORA",
@@ -17737,7 +18113,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "TRTO",
@@ -17765,7 +18142,7 @@
    "edge_pct": null,
    "name_ar": "عبر المحيطات للسياحة",
    "stop_dist_pct": 7.63,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "خط التحويل تينكان",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -17773,7 +18150,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "TWSA",
@@ -17807,7 +18186,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "TWSA",
@@ -17884,7 +18264,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "TYCN",
@@ -17920,7 +18301,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "UBEE",
@@ -17956,7 +18338,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "UEFM",
@@ -17990,7 +18373,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "UEGC",
@@ -18076,7 +18460,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "UNIP",
@@ -18162,7 +18547,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "UNIT",
@@ -18248,7 +18634,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "UPMS",
@@ -18284,7 +18671,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "UTOP",
@@ -18312,7 +18700,7 @@
    "edge_pct": null,
    "name_ar": "يوتوبيا",
    "stop_dist_pct": 8.95,
-   "status_row": "مرفوض",
+   "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "setup_rule_ar": "خط الأساس كيجون",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -18320,7 +18708,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "VALU",
@@ -18395,7 +18785,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "VERT",
@@ -18431,7 +18822,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "VLMR",
@@ -18465,7 +18857,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "VLMRA",
@@ -18551,7 +18944,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "WATP",
@@ -18579,7 +18973,7 @@
    "edge_pct": null,
    "name_ar": "الحديثة للمواد العازلة",
    "stop_dist_pct": 84.63,
-   "status_row": "مرفوض",
+   "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "ماروبوزو صاعد",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
@@ -18587,7 +18981,9 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_was": "مرفوض",
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "WCDF",
@@ -18673,7 +19069,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "WKOL",
@@ -18707,7 +19104,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   },
   {
    "sym": "ZEOT",
@@ -18741,7 +19139,8 @@
    "status_row": "مرشح",
    "rule_tier": "مقاسة تحت العتبة",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ZEOT",
@@ -18775,7 +19174,8 @@
    "status_row": "مؤكد",
    "rule_tier": "مقاسة ومعدّية",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "ZEOT",
@@ -18850,7 +19250,8 @@
    "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
   },
   {
    "sym": "ZMID",
@@ -18884,7 +19285,8 @@
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
-   "below_stop": false
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض"
   }
  ]
 }

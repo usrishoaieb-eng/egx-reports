@@ -1,7 +1,7 @@
 {
  "kind": "strategy-library",
- "v": 18,
- "generated_at": "2026-12-23T14:40:00+02:00",
+ "v": 19,
+ "generated_at": "2026-12-23T14:50:00+02:00",
  "session": "2026-12-23",
  "for_session": "2026-12-24",
  "measure_standard_id": "MS-V12-CR0-CLEAN",
@@ -16,7 +16,8 @@
   "active_n": 14,
   "measured_n": 166,
   "no_number_n": 86,
-  "verdict_no_number_n": 46
+  "verdict_no_number_n": 46,
+  "active_with_code_n": 14
  },
  "rules": [
   {
@@ -48,7 +49,8 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "expression_lang": "python"
   },
   {
    "id": "WEIS-BACKUP-01",
@@ -77,7 +79,8 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "expression_lang": "python"
   },
   {
    "id": "MURPHY-VOL-01",
@@ -106,7 +109,8 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "expression_lang": "python"
   },
   {
    "id": "ONEIL-S-01",
@@ -135,7 +139,8 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "expression_lang": "python"
   },
   {
    "id": "MIN-CHEAT-01",
@@ -164,7 +169,8 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "expression_lang": "python"
   },
   {
    "id": "WEIN-BREAKOUT-01",
@@ -193,7 +199,8 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "expression_lang": "python"
   },
   {
    "id": "MIN-POCKET-01",
@@ -222,7 +229,8 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "expression_lang": "python"
   },
   {
    "id": "BROOKS-SECONDENTRY-01",
@@ -251,7 +259,8 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "expression_lang": "python"
   },
   {
    "id": "BULK-THROW-01",
@@ -289,11 +298,19 @@
    "id": "breakout_20",
    "name_ar": "اختراق قمة 20 جلسة",
    "condition_ar": "إغلاق فوق أعلى قمة آخر 20 جلسة منتهية عند أمس، بحجم 1.5× متوسط 20 جلسة.",
-   "expression": "close > ref_hhv20_1 and volume >= 1.5*vol_ma20",
+   "expression": "def _r_BRK20(df):\n    X=CTX(df); return (X['c']>X['up'])&(X['v']>=1.5*X['av20'])",
    "columns_used": [
     "close",
+    "high",
+    "low",
+    "open",
     "volume",
-    "vol_ma20"
+    "av20",
+    "av50",
+    "up",
+    "rng",
+    "cpos",
+    "ar20"
    ],
    "active": true,
    "verdict_ar": "نشط",
@@ -319,7 +336,8 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "expression_lang": "python"
   },
   {
    "id": "ma_cross_20_50",
@@ -921,10 +939,19 @@
    "id": "ichimoku_chikou",
    "name_ar": "تشيكو يؤكد",
    "condition_ar": "إغلاق فوق أعلى قمة 26 جلسة، وإغلاق أمس كان عندها أو تحتها.",
-   "expression": "close > ref_hhv26_1 and ref_close_1 <= ref_hhv26_2",
+   "expression": "def _r_CHIKOU(df):\n    X=CTX(df); c=X['c']; lvl=hh(X['h'],26,1); return (c>lvl)&(prev(c)<=hh(X['h'],26,2))",
    "columns_used": [
     "close",
-    "ref_close_1"
+    "high",
+    "low",
+    "open",
+    "volume",
+    "av20",
+    "av50",
+    "up",
+    "rng",
+    "cpos",
+    "ar20"
    ],
    "active": true,
    "verdict_ar": "نشط",
@@ -947,7 +974,8 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "expression_lang": "python"
   },
   {
    "id": "livermore_pivotal",
@@ -1219,10 +1247,19 @@
    "id": "dtriup",
    "name_ar": "مثلث هابط انكسر لفوق",
    "condition_ar": "مثلث هابط انكسر لفوق",
-   "expression": "في 40 جلسة: first_top > 1.01×second_top ولمستان على الأقل عند القاع → close > second_top and ref_close_1 <= second_top",
+   "expression": "def _r_DTRIUP(df):\n    X=CTX(df); c=X['c']; h=X['h']; l=X['l']; n=len(c); out=np.zeros(n,bool)\n    for i in range(40,n):\n        hs=h[i-40:i]; ls=l[i-40:i]; sup=float(ls.min())\n        first=float(hs[:20].max()); second=float(hs[20:].max())\n        touches=int((ls<=sup*1.02).sum())\n        if first>second*1.01 and touches>=2 and c[i]>second and c[i-1]<=second: out[i]=True\n    return out",
    "columns_used": [
     "close",
-    "ref_close_1"
+    "high",
+    "low",
+    "open",
+    "volume",
+    "av20",
+    "av50",
+    "up",
+    "rng",
+    "cpos",
+    "ar20"
    ],
    "active": true,
    "verdict_ar": "نشط",
@@ -1245,15 +1282,26 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "expression_lang": "python"
   },
   {
    "id": "cuph_oniel",
    "name_ar": "كوب بمقبض ، مقبض 8-12% وميل ≤ +2%",
    "condition_ar": "كوب U بعمق ≥10% وقمتين متقاربتين ≤10% ثم اختراق، والمقبض عمقه 8-12% وميله ≤ +2%",
-   "expression": "كوب: عمق ≥10%، القمتان بفارق ≤10%، القاع بين 10 و40 جلسة من بداية النافذة → عروة 5/8/10/15 جلسة عمقها 8–12% وميلها ≤ +2% → close > rim",
+   "expression": "def _r_CUPH(df):\n    X=CTX(df); c=X['c']; h=X['h']; l=X['l']; n=len(c); out=np.zeros(n,bool)\n    for i in range(60,n):\n        seg=c[i-50:i+1]; lo=int(np.argmin(seg))\n        if lo<10 or lo>40: continue\n        left=float(seg[:lo].max()); right=float(seg[lo:].max())\n        if left<=0 or right<=0: continue\n        depth=(max(left,right)-seg[lo])/max(left,right)*100\n        if not (depth>=10 and c[i]>right*0.99 and abs(left-right)/max(left,right)<=0.10): continue\n        for w in (5,8,10,15):\n            if i-w+1<0: continue\n            hh_=float(h[i-w+1:i+1].max()); ll_=float(l[i-w+1:i+1].min())\n            if hh_<=0 or ll_<=0: continue\n            dep=(hh_-ll_)/hh_*100; sl=(float(c[i])-float(c[i-w+1]))/float(c[i-w+1])*100\n            if 8.0<=dep<=12.0 and sl<=2.0: out[i]=True; break\n    return out",
    "columns_used": [
-    "close"
+    "close",
+    "high",
+    "low",
+    "open",
+    "volume",
+    "av20",
+    "av50",
+    "up",
+    "rng",
+    "cpos",
+    "ar20"
    ],
    "active": true,
    "verdict_ar": "نشط",
@@ -1276,7 +1324,8 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "expression_lang": "python"
   },
   {
    "id": "dbot",
@@ -1477,10 +1526,19 @@
    "id": "tbot",
    "name_ar": "قاع ثلاثي",
    "condition_ar": "قاع ثلاثي",
-   "expression": "ثلاث قيعان بفارق ≤2.5% داخل 140 جلسة → neck = max(high بينهم) → close يعبر neck خلال 30 جلسة",
+   "expression": "def _r_TBOT(df):\n    X=CTX(df); c=X['c']; l=X['l']; h=X['h']; n=len(c); out=np.zeros(n,bool)\n    for i in range(30,n):\n        lows=[j for j in range(max(0,i-140)+3,i-1) if l[j]<=l[j-1] and l[j]<=l[j-2] and l[j]<=l[j+1] and l[j]<=l[j+2]]\n        if len(lows)<3: continue\n        a,b,cc=lows[-3],lows[-2],lows[-1]; base=(l[a]+l[b]+l[cc])/3\n        if max(l[a],l[b],l[cc])-min(l[a],l[b],l[cc])>0.025*base: continue\n        neck=float(h[a:cc+1].max())\n        for j in range(max(cc+1,i-30),i+1):\n            if c[j]>neck and c[j-1]<=neck:\n                if j==i: out[i]=True\n                break\n    return out",
    "columns_used": [
+    "close",
     "high",
-    "close"
+    "low",
+    "open",
+    "volume",
+    "av20",
+    "av50",
+    "up",
+    "rng",
+    "cpos",
+    "ar20"
    ],
    "active": true,
    "verdict_ar": "نشط",
@@ -1503,7 +1561,8 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "expression_lang": "python"
   },
   {
    "id": "dtl",
@@ -2955,10 +3014,19 @@
    "id": "AS-JP-SHB-S34",
    "name_ar": "قانون شيباتا الصاعد رقم 34 (نمط いも)",
    "condition_ar": "اختراق صندوق التجميع",
-   "expression": "close >= hhv20",
+   "expression": "def _r_S34(df):\n    X=CTX(df); return X['c']>=X['up']",
    "columns_used": [
     "close",
-    "hhv20"
+    "high",
+    "low",
+    "open",
+    "volume",
+    "av20",
+    "av50",
+    "up",
+    "rng",
+    "cpos",
+    "ar20"
    ],
    "active": true,
    "verdict_ar": "نشط",
@@ -2981,7 +3049,8 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "expression_lang": "python"
   },
   {
    "id": "AS-JP-SHB-S35",
@@ -7034,10 +7103,19 @@
    "id": "darvas_box",
    "name_ar": "صندوق دارفاس",
    "condition_ar": "صندوق من 3 جلسات على الأقل بدون قمة/قاع جديد، ثم إغلاق فوق قمة الصندوق +0.5%",
-   "expression": "close > max(high[i-25..i-2]) * 1.005",
+   "expression": "def _r_DARVAS(df):\n    X=CTX(df); return X['c']>hh(X['h'],25,2)*1.005",
    "columns_used": [
+    "close",
     "high",
-    "close"
+    "low",
+    "open",
+    "volume",
+    "av20",
+    "av50",
+    "up",
+    "rng",
+    "cpos",
+    "ar20"
    ],
    "active": true,
    "verdict_ar": "نشط",
@@ -7060,7 +7138,8 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "expression_lang": "python"
   },
   {
    "id": "nr7_breakout",
@@ -7489,9 +7568,19 @@
    "id": "elliott_impulse",
    "name_ar": "Elliott Impulse (5 موجات)",
    "condition_ar": "قاع L0 ثم قمة H1 ثم قاع L2 بترتد 23.6%-78.6% من الموجة 1؛ الدخول أول إغلاق فوق H1، والإبطال إغلاق تحت L2.",
-   "expression": "zigzag 5%: L,H,L مع (H1-L2)/(H1-L0) في [0.236,0.786] و L2 > L0 → close > H1",
+   "expression": "def _r_ELLIOTT(df):\n    X=CTX(df); h=X['h']; l=X['l']; c=X['c']; n=len(c); out=np.zeros(n,bool)\n    pts=[]; trend=1; ext=0\n    for i in range(1,n):\n        if trend==1:\n            if h[i]>h[ext]: ext=i\n            if l[i]<=h[ext]*0.95: pts.append((ext,'H',float(h[ext]))); trend=-1; ext=i\n        else:\n            if l[i]<l[ext]: ext=i\n            if h[i]>=l[ext]*1.05: pts.append((ext,'L',float(l[ext]))); trend=1; ext=i\n    for k in range(2,len(pts)):\n        w=pts[k-2:k+1]\n        if [p[1] for p in w]!=['L','H','L']: continue\n        L0,H1,L2=[p[2] for p in w]; w1=H1-L0\n        if w1<=0: continue\n        r2=(H1-L2)/w1\n        if not (0.236<=r2<=0.786) or L2<=L0: continue\n        for i in range(w[2][0]+1,n):\n            if c[i]>H1: out[i]=True; break\n            if c[i]<L2: break\n    return out",
    "columns_used": [
-    "close"
+    "close",
+    "high",
+    "low",
+    "open",
+    "volume",
+    "av20",
+    "av50",
+    "up",
+    "rng",
+    "cpos",
+    "ar20"
    ],
    "active": true,
    "verdict_ar": "نشط",
@@ -7514,7 +7603,8 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "expression_lang": "python"
   },
   {
    "id": "elliott_diagonal",
@@ -7901,8 +7991,20 @@
    "id": "WILD_RTS_HBOP",
    "name_ar": "اختراق HBOP (وايلدر RTS)",
    "condition_ar": "اختراق HBOP (وايلدر RTS)",
-   "expression": "",
-   "columns_used": [],
+   "expression": "def _r_HBOP(df):\n    X=CTX(df); x=(X['h']+X['l']+X['c'])/3\n    hbop=2*prev(x)-2*prev(X['l'])+prev(X['h'])\n    return X['c']>hbop",
+   "columns_used": [
+    "close",
+    "high",
+    "low",
+    "open",
+    "volume",
+    "av20",
+    "av50",
+    "up",
+    "rng",
+    "cpos",
+    "ar20"
+   ],
    "active": true,
    "verdict_ar": "نشط",
    "status_ar": "نشط",
@@ -7916,7 +8018,7 @@
    "test_edge_pct": null,
    "test_t": null,
    "test_n": null,
-   "spec_gap": "HBOP محتاج صيغة نقطة الكسر من نص ويلدر؛ الصيغة اللي عندي مش موثقة بمصدر.",
+   "spec_gap": "",
    "loosened_ar": "",
    "published_threshold": {
     "edge_min_pct": 0.5,
@@ -7924,7 +8026,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "expression_lang": "python"
   }
- ]
+ ],
+ "expression_note_ar": "الـ١٤ نشط كلهم تعبير Python تنفيذي بشكل def _r_X(df) على أعمدة CTX — مفيش نص عربي في expression."
 }

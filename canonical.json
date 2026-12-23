@@ -3,14 +3,14 @@
  "kind": "canonical",
  "session": "2026-12-23",
  "for_session": "2026-12-23",
- "generated_at": "2026-12-23T16:03:46+02:00",
+ "generated_at": "2026-12-23T16:05:21+02:00",
  "bar_asof": "2026-12-23",
- "rows_n": 438,
+ "rows_n": 434,
  "tabs_note_ar": "كل تاب = فلتر على الملف ده عن طريق tabs[] · الكارت والتاب والإشعار بيقروا نفس الصف",
  "authority_rule_ar": "الحكم لوكيل القياس لأنه أقرب للشموع وبيحسب من bar_asof. الاستثناء: صف اتنشر ونزل المتابعة -> authority=published_history وقيمته المنشورة تفضل زي ما هي",
  "calc_rule_ar": "entry_age_bars وdist_to_entry_pct وstop_dist_pct محسوبين هنا مرة واحدة — ممنوع أي تاب يحسبهم تاني",
  "by_tab": {
-  "frame-picks": 183,
+  "frame-picks": 177,
   "library": 169,
   "burst": 10,
   "tracking": 24,
@@ -19,8 +19,8 @@
   "usd": 1,
   "burst-full": 177
  },
- "conflicts_n": 106,
- "conflicts_resolved_n": 782,
+ "conflicts_n": 105,
+ "conflicts_resolved_n": 779,
  "conflicts_kept_newer_n": 770,
  "conflict_policy_ar": "لما مصدرين يختلفوا على صف واحد: الشمعة الأحدث (bar_asof) هي الصحيحة — أرقامها بتكسب. الشمعة الأقدم مالهاش حق تكتب فوق أحدث؛ اختلافها بيتسجل في merge_conflict_ar بـ resolved=kept_newer_bar. ولو الشمعتين متساويين، أسبقية المصدر القديمة تفضل زي ما هي. conflicts_resolved_n = عدد اختلافات الحقول اللي القاعدة حكمت فيها، وconflicts_kept_newer_n = منها اللي اترفض فيها رقم أقدم.",
  "conflicts": [
@@ -6559,45 +6559,6 @@
    ]
   },
   {
-   "sym": "ICID",
-   "frame": "240",
-   "changes": [
-    {
-     "field": "entry",
-     "was": 19.0,
-     "now": 18.8,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-22",
-      "kept": "2026-12-22"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "stop",
-     "was": 17.6363,
-     "now": 17.35,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-22",
-      "kept": "2026-12-22"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "resistance_1",
-     "was": 19.27,
-     "now": 21.7,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-22",
-      "kept": "2026-12-22"
-     },
-     "resolved": "newer_bar_wins"
-    }
-   ]
-  },
-  {
    "sym": "ISMA",
    "frame": "240",
    "changes": [
@@ -9605,51 +9566,12 @@
  "excluded_corporate_n": 10,
  "excluded_corporate": [
   {
-   "sym": "BIDI",
-   "frame": "D",
-   "corporate_status": "suspended",
-   "delisting_unconfirmed": false,
-   "name_ar": null,
-   "reason_ar": "مفيش أي تداول في آخر 20 جلسة — آخر شمعة متداولة 2026-07-20.",
-   "source": "symbol-flags",
-   "tabs": [
-    "frame-picks",
-    "tracking"
-   ]
-  },
-  {
    "sym": "EFIH",
    "frame": "D",
    "corporate_status": "suspended",
    "delisting_unconfirmed": false,
    "name_ar": null,
    "reason_ar": "إفصاح إيقاف تعامل (2026-12-20) ومفيش إفصاح إعادة تعامل بعده.",
-   "source": "symbol-flags",
-   "tabs": [
-    "frame-picks",
-    "tracking"
-   ]
-  },
-  {
-   "sym": "BIDI",
-   "frame": "240",
-   "corporate_status": "suspended",
-   "delisting_unconfirmed": false,
-   "name_ar": null,
-   "reason_ar": "مفيش أي تداول في آخر 20 جلسة — آخر شمعة متداولة 2026-07-20.",
-   "source": "symbol-flags",
-   "tabs": [
-    "frame-picks",
-    "tracking"
-   ]
-  },
-  {
-   "sym": "BIDI",
-   "frame": "60",
-   "corporate_status": "suspended",
-   "delisting_unconfirmed": false,
-   "name_ar": null,
-   "reason_ar": "مفيش أي تداول في آخر 20 جلسة — آخر شمعة متداولة 2026-07-20.",
    "source": "symbol-flags",
    "tabs": [
     "frame-picks",
@@ -9706,12 +9628,48 @@
    ]
   },
   {
+   "sym": "BIDI",
+   "frame": "D",
+   "corporate_status": "suspended",
+   "delisting_unconfirmed": false,
+   "name_ar": null,
+   "reason_ar": "مفيش أي تداول في آخر 20 جلسة — آخر شمعة متداولة 2026-07-20.",
+   "source": "symbol-flags",
+   "tabs": [
+    "tracking"
+   ]
+  },
+  {
+   "sym": "BIDI",
+   "frame": "240",
+   "corporate_status": "suspended",
+   "delisting_unconfirmed": false,
+   "name_ar": null,
+   "reason_ar": "مفيش أي تداول في آخر 20 جلسة — آخر شمعة متداولة 2026-07-20.",
+   "source": "symbol-flags",
+   "tabs": [
+    "tracking"
+   ]
+  },
+  {
    "sym": "EPPK",
    "frame": "60",
    "corporate_status": "suspended",
    "delisting_unconfirmed": false,
    "name_ar": null,
    "reason_ar": "مفيش أي تداول في آخر 20 جلسة — آخر شمعة متداولة 2026-09-09.",
+   "source": "symbol-flags",
+   "tabs": [
+    "tracking"
+   ]
+  },
+  {
+   "sym": "BIDI",
+   "frame": "60",
+   "corporate_status": "suspended",
+   "delisting_unconfirmed": false,
+   "name_ar": null,
+   "reason_ar": "مفيش أي تداول في آخر 20 جلسة — آخر شمعة متداولة 2026-07-20.",
    "source": "symbol-flags",
    "tabs": [
     "tracking"
@@ -11254,32 +11212,30 @@
    "sym": "AIH",
    "frame": "D",
    "tabs": [
-    "frame-picks",
     "tracking"
    ],
-   "rules": [
-    "AS-JP-ICH-01"
-   ],
-   "authority": "measurement",
-   "price": null,
-   "bar_asof": "2026-12-22",
-   "entry": 0.787,
-   "entry_kind": null,
-   "entry_date": null,
-   "entry_age_bars": null,
-   "dist_to_entry_pct": null,
-   "stop": 0.7185,
-   "t1": null,
-   "t2": null,
-   "resistance_1": 0.7985,
-   "resistance_source": "ma50",
-   "resistance_far": false,
+   "rules": [],
+   "authority": "published_history",
+   "price": 0.796,
+   "bar_asof": "2026-12-23",
+   "entry": 0.772,
+   "entry_kind": "breakout_level",
+   "entry_date": "2026-12-21",
+   "entry_age_bars": 2,
+   "dist_to_entry_pct": 3.11,
+   "stop": 0.7175,
+   "t1": 0.7996,
+   "t2": 0.8725,
+   "resistance_1": 0.7996,
+   "resistance_source": "تعديل ٢٢ ديسمبر (ملاحظة المالك): قمة محورية ٦٠ جلسة · رقبة نموذج · MA50 · MA200 — الأقرب فوق الدخول",
+   "resistance_far": null,
    "setup": null,
-   "status": "نشط",
+   "status": "متفعّل",
    "edge_pct": null,
-   "name_ar": null,
-   "stop_dist_pct": 8.7,
-   "corporate_status": "normal"
+   "name_ar": "العربية للاستثمارات",
+   "stop_dist_pct": 7.06,
+   "corporate_status": "normal",
+   "below_stop": false
   },
   {
    "sym": "AIH",
@@ -17803,36 +17759,6 @@
   },
   {
    "sym": "ELWA",
-   "frame": "240",
-   "tabs": [
-    "frame-picks"
-   ],
-   "rules": [
-    "AS-JP-SHN-01"
-   ],
-   "authority": "measurement",
-   "price": null,
-   "bar_asof": "2026-12-22",
-   "entry": 1.0,
-   "entry_kind": null,
-   "entry_date": null,
-   "entry_age_bars": null,
-   "dist_to_entry_pct": null,
-   "stop": 0.9324,
-   "t1": null,
-   "t2": null,
-   "resistance_1": 1.01,
-   "resistance_source": "pivot",
-   "resistance_far": false,
-   "setup": null,
-   "status": "نشط",
-   "edge_pct": null,
-   "name_ar": null,
-   "stop_dist_pct": 6.76,
-   "corporate_status": "normal"
-  },
-  {
-   "sym": "ELWA",
    "frame": "D",
    "tabs": [
     "bottom"
@@ -19124,36 +19050,6 @@
    "stop_dist_pct": 6.71,
    "corporate_status": "normal",
    "below_stop": true
-  },
-  {
-   "sym": "FNAR",
-   "frame": "D",
-   "tabs": [
-    "frame-picks"
-   ],
-   "rules": [
-    "AS-JP-ICH-01"
-   ],
-   "authority": "measurement",
-   "price": null,
-   "bar_asof": "2026-12-22",
-   "entry": 9.39,
-   "entry_kind": null,
-   "entry_date": null,
-   "entry_age_bars": null,
-   "dist_to_entry_pct": null,
-   "stop": 8.1053,
-   "t1": null,
-   "t2": null,
-   "resistance_1": 9.9464,
-   "resistance_source": "ma50",
-   "resistance_far": false,
-   "setup": null,
-   "status": "نشط",
-   "edge_pct": null,
-   "name_ar": null,
-   "stop_dist_pct": 13.68,
-   "corporate_status": "normal"
   },
   {
    "sym": "FTNS",
@@ -20463,68 +20359,32 @@
    "sym": "ICID",
    "frame": "240",
    "tabs": [
-    "frame-picks",
     "bottom"
    ],
    "rules": [
-    "near_52w_high",
     "kasr_55"
    ],
    "authority": "measurement",
-   "price": null,
+   "price": 19.0,
    "bar_asof": "2026-12-22",
    "entry": 18.8,
    "entry_kind": null,
    "entry_date": null,
-   "entry_age_bars": null,
-   "dist_to_entry_pct": null,
+   "entry_age_bars": 2,
+   "dist_to_entry_pct": 1.06,
    "stop": 17.35,
-   "t1": null,
+   "t1": 21.7,
    "t2": null,
    "resistance_1": 21.7,
-   "resistance_source": "pivot",
-   "resistance_far": false,
+   "resistance_source": null,
+   "resistance_far": null,
    "setup": null,
-   "status": "نشط",
+   "status": null,
    "edge_pct": null,
-   "name_ar": null,
+   "name_ar": "العالمية للاستثمار والتنمية",
    "stop_dist_pct": 7.71,
-   "merge_conflict_ar": [
-    {
-     "field": "entry",
-     "was": 19.0,
-     "now": 18.8,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-22",
-      "kept": "2026-12-22"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "stop",
-     "was": 17.6363,
-     "now": 17.35,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-22",
-      "kept": "2026-12-22"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "resistance_1",
-     "was": 19.27,
-     "now": 21.7,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-22",
-      "kept": "2026-12-22"
-     },
-     "resolved": "newer_bar_wins"
-    }
-   ],
-   "corporate_status": "normal"
+   "corporate_status": "normal",
+   "below_stop": false
   },
   {
    "sym": "ICID",
@@ -24729,36 +24589,6 @@
   },
   {
    "sym": "NARE",
-   "frame": "240",
-   "tabs": [
-    "frame-picks"
-   ],
-   "rules": [
-    "AS-JP-SHB-S01"
-   ],
-   "authority": "measurement",
-   "price": null,
-   "bar_asof": "2026-12-22",
-   "entry": 13.13,
-   "entry_kind": null,
-   "entry_date": null,
-   "entry_age_bars": null,
-   "dist_to_entry_pct": null,
-   "stop": 12.019,
-   "t1": null,
-   "t2": null,
-   "resistance_1": 13.336,
-   "resistance_source": "ma200",
-   "resistance_far": false,
-   "setup": null,
-   "status": "نشط",
-   "edge_pct": null,
-   "name_ar": null,
-   "stop_dist_pct": 8.46,
-   "corporate_status": "normal"
-  },
-  {
-   "sym": "NARE",
    "frame": "D",
    "tabs": [
     "frame-picks",
@@ -27723,37 +27553,6 @@
    "edge_pct": null,
    "name_ar": "اليكو",
    "stop_dist_pct": null,
-   "corporate_status": "normal"
-  },
-  {
-   "sym": "RTVC",
-   "frame": "240",
-   "tabs": [
-    "frame-picks"
-   ],
-   "rules": [
-    "AS-JP-SHN-01",
-    "gap_hold"
-   ],
-   "authority": "measurement",
-   "price": null,
-   "bar_asof": "2026-12-22",
-   "entry": 2.96,
-   "entry_kind": null,
-   "entry_date": null,
-   "entry_age_bars": null,
-   "dist_to_entry_pct": null,
-   "stop": 2.7688,
-   "t1": null,
-   "t2": null,
-   "resistance_1": 3.11,
-   "resistance_source": "pivot",
-   "resistance_far": false,
-   "setup": null,
-   "status": "نشط",
-   "edge_pct": null,
-   "name_ar": null,
-   "stop_dist_pct": 6.46,
    "corporate_status": "normal"
   },
   {

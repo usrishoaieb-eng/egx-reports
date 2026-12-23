@@ -1,5 +1,5 @@
 {
- "v": 3,
+ "v": 4,
  "kind": "knife-edge-screen",
  "id": "knife-edge",
  "session": "2026-12-23",
@@ -110,7 +110,10 @@
    "rr_4pct": 0.28,
    "rr_5pct": 0.36,
    "rr_10pct": 0.71,
-   "rank": 1
+   "rank": 1,
+   "ev_4pct_owner_stop_pct": -0.789,
+   "ev_4pct_half_atr_pct": -1.216,
+   "win_rate_owner_stop_pct": 51.23
   },
   {
    "sym": "TWSA",
@@ -140,7 +143,10 @@
    "rr_4pct": 0.37,
    "rr_5pct": 0.46,
    "rr_10pct": 0.93,
-   "rank": 2
+   "rank": 2,
+   "ev_4pct_owner_stop_pct": -0.789,
+   "ev_4pct_half_atr_pct": -1.216,
+   "win_rate_owner_stop_pct": 51.23
   },
   {
    "sym": "TYCN",
@@ -170,8 +176,854 @@
    "rr_4pct": 0.29,
    "rr_5pct": 0.36,
    "rr_10pct": 0.72,
-   "rank": 3
+   "rank": 3,
+   "ev_4pct_owner_stop_pct": -0.789,
+   "ev_4pct_half_atr_pct": -1.216,
+   "win_rate_owner_stop_pct": 51.23
   }
  ],
- "rows_n": 3
+ "rows_n": 3,
+ "decision_metric_ar": "الرقم اللي يقرر هو النتيجة المتوقعة بعد التكلفة (EV) مش احتمال اللمس.",
+ "bracket_sim": {
+  "target_pct": 4.0,
+  "horizon_sessions": 2,
+  "entry": "افتتاح الجلسة التالية",
+  "cost_pct": 1.0,
+  "n": 4847,
+  "variants": {
+   "stop_0.5atr": {
+    "n": 4847,
+    "win_rate": 39.32,
+    "target_hit_pct": 35.82,
+    "avg_win": 2.82,
+    "avg_loss": -3.83,
+    "ev_pct": -1.216,
+    "median_pct": -2.88,
+    "max_dd_pct": -100.0,
+    "stop_dist_avg": 3.43,
+    "exit_mix": {
+     "target": 1736,
+     "stop": 2322,
+     "time": 789
+    }
+   },
+   "stop_0.75atr": {
+    "n": 4847,
+    "win_rate": 44.75,
+    "target_hit_pct": 40.46,
+    "avg_win": 2.81,
+    "avg_loss": -4.61,
+    "ev_pct": -1.291,
+    "median_pct": -1.0,
+    "max_dd_pct": -100.0,
+    "stop_dist_avg": 5.14,
+    "exit_mix": {
+     "target": 1961,
+     "stop": 1600,
+     "time": 1286
+    }
+   },
+   "stop_1.0atr": {
+    "n": 4847,
+    "win_rate": 48.34,
+    "target_hit_pct": 43.64,
+    "avg_win": 2.81,
+    "avg_loss": -5.0,
+    "ev_pct": -1.224,
+    "median_pct": -0.55,
+    "max_dd_pct": -100.0,
+    "stop_dist_avg": 6.85,
+    "exit_mix": {
+     "target": 2115,
+     "stop": 1024,
+     "time": 1708
+    }
+   },
+   "stop_owner": {
+    "n": 4847,
+    "win_rate": 51.23,
+    "target_hit_pct": 46.21,
+    "avg_win": 2.81,
+    "avg_loss": -4.57,
+    "ev_pct": -0.789,
+    "median_pct": 0.4,
+    "max_dd_pct": -100.0,
+    "stop_dist_avg": 11.73,
+    "exit_mix": {
+     "target": 2240,
+     "stop": 289,
+     "time": 2318
+    }
+   }
+  },
+  "alt_targets": {
+   "t4_cost05": {
+    "target": 4,
+    "cost_pct": 0.5,
+    "stop": "owner",
+    "n": 4847,
+    "win_rate": 52.8,
+    "hit": 46.21,
+    "avg_win": 3.22,
+    "avg_loss": -4.21,
+    "ev_pct": -0.289,
+    "max_dd_additive_pct": -406.6
+   },
+   "t6_owner": {
+    "target": 6,
+    "cost_pct": 1.0,
+    "stop": "owner",
+    "n": 4847,
+    "win_rate": 43.35,
+    "hit": 31.83,
+    "avg_win": 4.08,
+    "avg_loss": -4.33,
+    "ev_pct": -0.684,
+    "max_dd_additive_pct": -1020.4
+   },
+   "t8_owner": {
+    "target": 8,
+    "cost_pct": 1.0,
+    "stop": "owner",
+    "n": 4847,
+    "win_rate": 40.07,
+    "hit": 23.33,
+    "avg_win": 4.92,
+    "avg_loss": -4.26,
+    "ev_pct": -0.582,
+    "max_dd_additive_pct": -692.3
+   },
+   "t10_owner": {
+    "target": 10,
+    "cost_pct": 1.0,
+    "stop": "owner",
+    "n": 4847,
+    "win_rate": 37.8,
+    "hit": 15.95,
+    "avg_win": 5.31,
+    "avg_loss": -4.21,
+    "ev_pct": -0.616,
+    "max_dd_additive_pct": -983.7
+   },
+   "t6_cost05": {
+    "target": 6,
+    "cost_pct": 0.5,
+    "stop": "owner",
+    "n": 4847,
+    "win_rate": 45.74,
+    "hit": 31.83,
+    "avg_win": 4.35,
+    "avg_loss": -4.01,
+    "ev_pct": -0.184,
+    "max_dd_additive_pct": -261.2
+   },
+   "t4_05atr_cost05": {
+    "target": 4,
+    "cost_pct": 0.5,
+    "stop": "half",
+    "n": 4847,
+    "win_rate": 40.54,
+    "hit": 35.82,
+    "avg_win": 3.23,
+    "avg_loss": -3.41,
+    "ev_pct": -0.716,
+    "max_dd_additive_pct": -2542.0
+   }
+  },
+  "verdict_ar": "كل نسخ الوقف طلعت EV سالب على هدف ٤٪ بعد تكلفة ١٪: stop_0.5atr: -1.216٪ · stop_0.75atr: -1.291٪ · stop_1.0atr: -1.224٪ · stop_owner: -0.789٪. أحسنهم قاعدة المالك (−٠٫٧٩٪ للصفقة). وبأهداف أكبر (٦/٨/١٠٪) برضه سالب (−٠٫٦٨ · −٠٫٥٨ · −٠٫٦٢)، وبأقل تكلفة ممكنة (٠٫٥٪) على هدف ٦٪ = −٠٫١٨٪. يعني مفيش تركيبة موجبة على القاعدة دي."
+ },
+ "ranking_today": {
+  "note_ar": "الـ١٢٠ سهم اللي ضربوا قاعدة من الـ٤١، مرتبين بمجموع (z × حافة) للقواعد اللي ضربتهم. أعلى ١٥.",
+  "base_pA": 1.4,
+  "rows": [
+   {
+    "sym": "MMAT",
+    "score": 2614.7,
+    "rules_n": 33,
+    "rules": [
+     {
+      "id": "livermore_pivot_50h",
+      "name_ar": "نقطة ليفرمور المحورية · قمة 50 جلسة قرب قمة السنة",
+      "pA": 8.09,
+      "z": 28.73,
+      "n": 2559,
+      "edge_pts": 6.69
+     },
+     {
+      "id": "WEIN-BREAKOUT-01",
+      "name_ar": "شراء اختراق المرحلة الثانية",
+      "pA": 6.88,
+      "z": 30.14,
+      "n": 4203,
+      "edge_pts": 5.48
+     },
+     {
+      "id": "ONEIL-S-01",
+      "name_ar": "الحجم عند الاختراق",
+      "pA": 6.01,
+      "z": 29.3,
+      "n": 5607,
+      "edge_pts": 4.61
+     },
+     {
+      "id": "MURPHY-VOL-01",
+      "name_ar": "الحجم يؤكد الاختراق",
+      "pA": 5.87,
+      "z": 28.98,
+      "n": 5848,
+      "edge_pts": 4.47
+     },
+     {
+      "id": "kasr_55",
+      "name_ar": "كسر أعلى 55 جلسة",
+      "pA": 5.51,
+      "z": 29.23,
+      "n": 7026,
+      "edge_pts": 4.11
+     },
+     {
+      "id": "WEIS-BACKUP-01",
+      "name_ar": "النسخة الاحتياطية إلى الجدول",
+      "pA": 5.17,
+      "z": 29.01,
+      "n": 8221,
+      "edge_pts": 3.77
+     },
+     {
+      "id": "breakout_20",
+      "name_ar": "اختراق قمة 20 جلسة",
+      "pA": 4.99,
+      "z": 26.71,
+      "n": 7699,
+      "edge_pts": 3.59
+     },
+     {
+      "id": "AS-JP-SHB-S35",
+      "name_ar": "قانون شيباتا الصاعد رقم 35",
+      "pA": 5.3,
+      "z": 21.53,
+      "n": 4223,
+      "edge_pts": 3.9
+     },
+     {
+      "id": "AS-JP-SHB-S36",
+      "name_ar": "قانون شيباتا الصاعد رقم 36",
+      "pA": 5.3,
+      "z": 21.53,
+      "n": 4223,
+      "edge_pts": 3.9
+     },
+     {
+      "id": "AS-JP-SHB-S37",
+      "name_ar": "قانون شيباتا الصاعد رقم 37",
+      "pA": 5.3,
+      "z": 21.53,
+      "n": 4223,
+      "edge_pts": 3.9
+     },
+     {
+      "id": "AS-JP-SHB-S38",
+      "name_ar": "قانون شيباتا الصاعد رقم 38",
+      "pA": 5.3,
+      "z": 21.53,
+      "n": 4223,
+      "edge_pts": 3.9
+     },
+     {
+      "id": "AS-JP-SHB-S39",
+      "name_ar": "قانون شيباتا الصاعد رقم 39",
+      "pA": 5.3,
+      "z": 21.53,
+      "n": 4223,
+      "edge_pts": 3.9
+     },
+     {
+      "id": "AS-JP-SHB-S40",
+      "name_ar": "قانون شيباتا الصاعد رقم 40",
+      "pA": 5.3,
+      "z": 21.53,
+      "n": 4223,
+      "edge_pts": 3.9
+     },
+     {
+      "id": "AS-JP-SHB-S41",
+      "name_ar": "قانون شيباتا الصاعد رقم 41",
+      "pA": 5.3,
+      "z": 21.53,
+      "n": 4223,
+      "edge_pts": 3.9
+     },
+     {
+      "id": "AS-JP-SHB-S42",
+      "name_ar": "قانون شيباتا الصاعد رقم 42",
+      "pA": 5.3,
+      "z": 21.53,
+      "n": 4223,
+      "edge_pts": 3.9
+     },
+     {
+      "id": "AS-JP-SHB-S43",
+      "name_ar": "قانون شيباتا الصاعد رقم 43",
+      "pA": 5.3,
+      "z": 21.53,
+      "n": 4223,
+      "edge_pts": 3.9
+     },
+     {
+      "id": "AS-JP-SHB-S44",
+      "name_ar": "قانون شيباتا الصاعد رقم 44",
+      "pA": 5.3,
+      "z": 21.53,
+      "n": 4223,
+      "edge_pts": 3.9
+     },
+     {
+      "id": "AS-JP-SHB-S45",
+      "name_ar": "قانون شيباتا الصاعد رقم 45",
+      "pA": 5.3,
+      "z": 21.53,
+      "n": 4223,
+      "edge_pts": 3.9
+     },
+     {
+      "id": "AS-JP-SHB-S46",
+      "name_ar": "قانون شيباتا الصاعد رقم 46",
+      "pA": 5.3,
+      "z": 21.53,
+      "n": 4223,
+      "edge_pts": 3.9
+     },
+     {
+      "id": "AS-JP-SHB-S47",
+      "name_ar": "قانون شيباتا الصاعد رقم 47 (نمط いり)",
+      "pA": 5.3,
+      "z": 21.53,
+      "n": 4223,
+      "edge_pts": 3.9
+     },
+     {
+      "id": "donchian_20",
+      "name_ar": "دونشيان 20",
+      "pA": 4.38,
+      "z": 26.01,
+      "n": 10596,
+      "edge_pts": 2.98
+     },
+     {
+      "id": "BROOKS-SECONDENTRY-01",
+      "name_ar": "الإدخال الثاني",
+      "pA": 5.29,
+      "z": 18.72,
+      "n": 3213,
+      "edge_pts": 3.89
+     },
+     {
+      "id": "darvas_box",
+      "name_ar": "صندوق دارفاس",
+      "pA": 4.02,
+      "z": 25.03,
+      "n": 12684,
+      "edge_pts": 2.62
+     },
+     {
+      "id": "MIN-CHEAT-01",
+      "name_ar": "الدخول المبكر من داخل العروة",
+      "pA": 4.04,
+      "z": 23.91,
+      "n": 11416,
+      "edge_pts": 2.64
+     },
+     {
+      "id": "AS-JP-SHB-S34",
+      "name_ar": "قانون شيباتا الصاعد رقم 34 (نمط いも)",
+      "pA": 3.83,
+      "z": 23.17,
+      "n": 12673,
+      "edge_pts": 2.43
+     },
+     {
+      "id": "vol_spike",
+      "name_ar": "انفجار حجم مع إغلاق قوي",
+      "pA": 4.17,
+      "z": 19.77,
+      "n": 7070,
+      "edge_pts": 2.77
+     },
+     {
+      "id": "AS-JP-SHN-03",
+      "name_ar": "انعكاس بدون أعمدة معاكسة",
+      "pA": 4.03,
+      "z": 17.34,
+      "n": 6061,
+      "edge_pts": 2.63
+     },
+     {
+      "id": "MIN-POCKET-01",
+      "name_ar": "الاختراق الجيبي (Pocket Pivot)",
+      "pA": 3.38,
+      "z": 19.61,
+      "n": 13715,
+      "edge_pts": 1.98
+     },
+     {
+      "id": "ma_stack",
+      "name_ar": "ترتيب متوسطات صاعد",
+      "pA": 3.07,
+      "z": 19.75,
+      "n": 19567,
+      "edge_pts": 1.67
+     },
+     {
+      "id": "AS-JP-SHN-02",
+      "name_ar": "خمسة/عشرة أعمدة",
+      "pA": 3.04,
+      "z": 12.99,
+      "n": 8753,
+      "edge_pts": 1.64
+     },
+     {
+      "id": "maru",
+      "name_ar": "ماروبوزو صاعد",
+      "pA": 3.01,
+      "z": 13.15,
+      "n": 9348,
+      "edge_pts": 1.61
+     },
+     {
+      "id": "near_52w_high",
+      "name_ar": "قريب من قمة 52 أسبوع",
+      "pA": 2.72,
+      "z": 13.86,
+      "n": 15313,
+      "edge_pts": 1.32
+     },
+     {
+      "id": "r3m",
+      "name_ar": "ثلاث طرق صاعدة",
+      "pA": 2.01,
+      "z": 12.2,
+      "n": 56088,
+      "edge_pts": 0.61
+     }
+    ],
+    "rank": 1
+   },
+   {
+    "sym": "KABO",
+    "score": 425.3,
+    "rules_n": 7,
+    "rules": [
+     {
+      "id": "ONEIL-S-01",
+      "name_ar": "الحجم عند الاختراق",
+      "pA": 6.01,
+      "z": 29.3,
+      "n": 5607,
+      "edge_pts": 4.61
+     },
+     {
+      "id": "donchian_20",
+      "name_ar": "دونشيان 20",
+      "pA": 4.38,
+      "z": 26.01,
+      "n": 10596,
+      "edge_pts": 2.98
+     },
+     {
+      "id": "darvas_box",
+      "name_ar": "صندوق دارفاس",
+      "pA": 4.02,
+      "z": 25.03,
+      "n": 12684,
+      "edge_pts": 2.62
+     },
+     {
+      "id": "AS-JP-SHB-S34",
+      "name_ar": "قانون شيباتا الصاعد رقم 34 (نمط いも)",
+      "pA": 3.83,
+      "z": 23.17,
+      "n": 12673,
+      "edge_pts": 2.43
+     },
+     {
+      "id": "ichimoku_chikou",
+      "name_ar": "تشيكو يؤكد",
+      "pA": 3.99,
+      "z": 17.22,
+      "n": 6138,
+      "edge_pts": 2.59
+     },
+     {
+      "id": "MIN-POCKET-01",
+      "name_ar": "الاختراق الجيبي (Pocket Pivot)",
+      "pA": 3.38,
+      "z": 19.61,
+      "n": 13715,
+      "edge_pts": 1.98
+     },
+     {
+      "id": "r3m",
+      "name_ar": "ثلاث طرق صاعدة",
+      "pA": 2.01,
+      "z": 12.2,
+      "n": 56088,
+      "edge_pts": 0.61
+     }
+    ],
+    "rank": 2
+   },
+   {
+    "sym": "AREH",
+    "score": 115.1,
+    "rules_n": 3,
+    "rules": [
+     {
+      "id": "vol_spike",
+      "name_ar": "انفجار حجم مع إغلاق قوي",
+      "pA": 4.17,
+      "z": 19.77,
+      "n": 7070,
+      "edge_pts": 2.77
+     },
+     {
+      "id": "elliott_impulse",
+      "name_ar": "Elliott Impulse (5 موجات)",
+      "pA": 3.96,
+      "z": 20.67,
+      "n": 9031,
+      "edge_pts": 2.56
+     },
+     {
+      "id": "r3m",
+      "name_ar": "ثلاث طرق صاعدة",
+      "pA": 2.01,
+      "z": 12.2,
+      "n": 56088,
+      "edge_pts": 0.61
+     }
+    ],
+    "rank": 3
+   },
+   {
+    "sym": "SPIN",
+    "score": 115.1,
+    "rules_n": 3,
+    "rules": [
+     {
+      "id": "vol_spike",
+      "name_ar": "انفجار حجم مع إغلاق قوي",
+      "pA": 4.17,
+      "z": 19.77,
+      "n": 7070,
+      "edge_pts": 2.77
+     },
+     {
+      "id": "elliott_impulse",
+      "name_ar": "Elliott Impulse (5 موجات)",
+      "pA": 3.96,
+      "z": 20.67,
+      "n": 9031,
+      "edge_pts": 2.56
+     },
+     {
+      "id": "r3m",
+      "name_ar": "ثلاث طرق صاعدة",
+      "pA": 2.01,
+      "z": 12.2,
+      "n": 56088,
+      "edge_pts": 0.61
+     }
+    ],
+    "rank": 4
+   },
+   {
+    "sym": "EGSA",
+    "score": 106.4,
+    "rules_n": 4,
+    "rules": [
+     {
+      "id": "AS-JP-SHN-03",
+      "name_ar": "انعكاس بدون أعمدة معاكسة",
+      "pA": 4.03,
+      "z": 17.34,
+      "n": 6061,
+      "edge_pts": 2.63
+     },
+     {
+      "id": "AS-JP-SHN-02",
+      "name_ar": "خمسة/عشرة أعمدة",
+      "pA": 3.04,
+      "z": 12.99,
+      "n": 8753,
+      "edge_pts": 1.64
+     },
+     {
+      "id": "maru",
+      "name_ar": "ماروبوزو صاعد",
+      "pA": 3.01,
+      "z": 13.15,
+      "n": 9348,
+      "edge_pts": 1.61
+     },
+     {
+      "id": "near_52w_high",
+      "name_ar": "قريب من قمة 52 أسبوع",
+      "pA": 2.72,
+      "z": 13.86,
+      "n": 15313,
+      "edge_pts": 1.32
+     }
+    ],
+    "rank": 5
+   },
+   {
+    "sym": "ZEOT",
+    "score": 103.5,
+    "rules_n": 3,
+    "rules": [
+     {
+      "id": "MIN-CHEAT-01",
+      "name_ar": "الدخول المبكر من داخل العروة",
+      "pA": 4.04,
+      "z": 23.91,
+      "n": 11416,
+      "edge_pts": 2.64
+     },
+     {
+      "id": "ma_stack",
+      "name_ar": "ترتيب متوسطات صاعد",
+      "pA": 3.07,
+      "z": 19.75,
+      "n": 19567,
+      "edge_pts": 1.67
+     },
+     {
+      "id": "r3m",
+      "name_ar": "ثلاث طرق صاعدة",
+      "pA": 2.01,
+      "z": 12.2,
+      "n": 56088,
+      "edge_pts": 0.61
+     }
+    ],
+    "rank": 6
+   },
+   {
+    "sym": "HDBK",
+    "score": 101.0,
+    "rules_n": 3,
+    "rules": [
+     {
+      "id": "vol_spike",
+      "name_ar": "انفجار حجم مع إغلاق قوي",
+      "pA": 4.17,
+      "z": 19.77,
+      "n": 7070,
+      "edge_pts": 2.77
+     },
+     {
+      "id": "MIN-POCKET-01",
+      "name_ar": "الاختراق الجيبي (Pocket Pivot)",
+      "pA": 3.38,
+      "z": 19.61,
+      "n": 13715,
+      "edge_pts": 1.98
+     },
+     {
+      "id": "r3m",
+      "name_ar": "ثلاث طرق صاعدة",
+      "pA": 2.01,
+      "z": 12.2,
+      "n": 56088,
+      "edge_pts": 0.61
+     }
+    ],
+    "rank": 7
+   },
+   {
+    "sym": "SUGR",
+    "score": 73.0,
+    "rules_n": 2,
+    "rules": [
+     {
+      "id": "darvas_box",
+      "name_ar": "صندوق دارفاس",
+      "pA": 4.02,
+      "z": 25.03,
+      "n": 12684,
+      "edge_pts": 2.62
+     },
+     {
+      "id": "r3m",
+      "name_ar": "ثلاث طرق صاعدة",
+      "pA": 2.01,
+      "z": 12.2,
+      "n": 56088,
+      "edge_pts": 0.61
+     }
+    ],
+    "rank": 8
+   },
+   {
+    "sym": "BONY",
+    "score": 62.2,
+    "rules_n": 2,
+    "rules": [
+     {
+      "id": "vol_spike",
+      "name_ar": "انفجار حجم مع إغلاق قوي",
+      "pA": 4.17,
+      "z": 19.77,
+      "n": 7070,
+      "edge_pts": 2.77
+     },
+     {
+      "id": "r3m",
+      "name_ar": "ثلاث طرق صاعدة",
+      "pA": 2.01,
+      "z": 12.2,
+      "n": 56088,
+      "edge_pts": 0.61
+     }
+    ],
+    "rank": 9
+   },
+   {
+    "sym": "ADPC",
+    "score": 49.9,
+    "rules_n": 3,
+    "rules": [
+     {
+      "id": "AS-JP-SHN-02",
+      "name_ar": "خمسة/عشرة أعمدة",
+      "pA": 3.04,
+      "z": 12.99,
+      "n": 8753,
+      "edge_pts": 1.64
+     },
+     {
+      "id": "maru",
+      "name_ar": "ماروبوزو صاعد",
+      "pA": 3.01,
+      "z": 13.15,
+      "n": 9348,
+      "edge_pts": 1.61
+     },
+     {
+      "id": "r3m",
+      "name_ar": "ثلاث طرق صاعدة",
+      "pA": 2.01,
+      "z": 12.2,
+      "n": 56088,
+      "edge_pts": 0.61
+     }
+    ],
+    "rank": 10
+   },
+   {
+    "sym": "CFGH",
+    "score": 49.9,
+    "rules_n": 3,
+    "rules": [
+     {
+      "id": "AS-JP-SHN-02",
+      "name_ar": "خمسة/عشرة أعمدة",
+      "pA": 3.04,
+      "z": 12.99,
+      "n": 8753,
+      "edge_pts": 1.64
+     },
+     {
+      "id": "maru",
+      "name_ar": "ماروبوزو صاعد",
+      "pA": 3.01,
+      "z": 13.15,
+      "n": 9348,
+      "edge_pts": 1.61
+     },
+     {
+      "id": "r3m",
+      "name_ar": "ثلاث طرق صاعدة",
+      "pA": 2.01,
+      "z": 12.2,
+      "n": 56088,
+      "edge_pts": 0.61
+     }
+    ],
+    "rank": 11
+   },
+   {
+    "sym": "MISR",
+    "score": 39.5,
+    "rules_n": 2,
+    "rules": [
+     {
+      "id": "maru",
+      "name_ar": "ماروبوزو صاعد",
+      "pA": 3.01,
+      "z": 13.15,
+      "n": 9348,
+      "edge_pts": 1.61
+     },
+     {
+      "id": "near_52w_high",
+      "name_ar": "قريب من قمة 52 أسبوع",
+      "pA": 2.72,
+      "z": 13.86,
+      "n": 15313,
+      "edge_pts": 1.32
+     }
+    ],
+    "rank": 12
+   },
+   {
+    "sym": "EGREF",
+    "score": 33.0,
+    "rules_n": 1,
+    "rules": [
+     {
+      "id": "ma_stack",
+      "name_ar": "ترتيب متوسطات صاعد",
+      "pA": 3.07,
+      "z": 19.75,
+      "n": 19567,
+      "edge_pts": 1.67
+     }
+    ],
+    "rank": 13
+   },
+   {
+    "sym": "MBEG",
+    "score": 33.0,
+    "rules_n": 1,
+    "rules": [
+     {
+      "id": "ma_stack",
+      "name_ar": "ترتيب متوسطات صاعد",
+      "pA": 3.07,
+      "z": 19.75,
+      "n": 19567,
+      "edge_pts": 1.67
+     }
+    ],
+    "rank": 14
+   },
+   {
+    "sym": "TWSA",
+    "score": 33.0,
+    "rules_n": 1,
+    "rules": [
+     {
+      "id": "ma_stack",
+      "name_ar": "ترتيب متوسطات صاعد",
+      "pA": 3.07,
+      "z": 19.75,
+      "n": 19567,
+      "edge_pts": 1.67
+     }
+    ],
+    "rank": 15
+   }
+  ]
+ }
 }

@@ -3,7 +3,7 @@
  "kind": "canonical",
  "session": "2026-12-23",
  "for_session": "2026-12-23",
- "generated_at": "2026-12-23T16:37:59+02:00",
+ "generated_at": "2026-12-23T16:40:38+02:00",
  "bar_asof": "2026-12-23",
  "rows_n": 338,
  "tabs_note_ar": "كل تاب = فلتر على الملف ده عن طريق tabs[] · الكارت والتاب والإشعار بيقروا نفس الصف",
@@ -20,8 +20,8 @@
  "conflicts_n": 81,
  "conflicts_resolved_n": 254,
  "status_row_rule_ar": "status_row مشتق من rule_tier حرفيًا: مقاسة ومعدّية -> مؤكد · مقاسة تحت العتبة -> مرشح · مقاسة سالبة أو مش مقاسة -> مرفوض. مفيش استثناء ومفيش صف ياخد حالته من مصدر تاني.",
- "status_row_derived_n": 330,
- "status_row_conflicts_n": 42,
+ "status_row_derived_n": 338,
+ "status_row_conflicts_n": 32,
  "status_row_no_tier_n": 8,
  "status_row_no_tier_syms": [
   "NEDA",
@@ -4609,8 +4609,8 @@
    "edge_pct": null,
    "name_ar": "ارابيا للاستثمار والتنمية",
    "stop_dist_pct": 6.47,
-   "status_row": "مرشح",
-   "rule_tier": "مقاسة تحت العتبة",
+   "status_row": "مؤكد",
+   "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "خط الأساس كيجون",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "edge_library_pct": 0.33,
@@ -4618,8 +4618,7 @@
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
    "below_stop": false,
-   "status_row_was": "مؤكد",
-   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "AIFI",
@@ -4750,8 +4749,10 @@
    "name_ar": "اطلس لاستصلاح الاراضى",
    "stop_dist_pct": null,
    "corporate_status": "normal",
-   "status_row": null,
-   "status_row_note_ar": "مفيش rule_tier للمصدر ده — الحالة مشتقة منه ومش موجودة، فمسيبة null مش مخترعة"
+   "rule_tier": "مش مقاسة",
+   "rule_tier_source_ar": "مفيش قياس على الفريم ده (كل القياسات على اليومي) — الصف مصنّف مش مقاسة صريح",
+   "status_row": "مرفوض",
+   "status_row_note_ar": "الصفوف الأسبوعية مش مقاسة على فريمها، فبقت مش مقاسة -> مرفوض: إشارة على فريم مش مقاس عليه مايصحش تتعرض كتوصية، وتظهر في المكتبة بس"
   },
   {
    "sym": "AIH",
@@ -5747,8 +5748,8 @@
    "edge_pct": null,
    "name_ar": "اسيك للتعدين",
    "stop_dist_pct": 7.14,
-   "status_row": "مرشح",
-   "rule_tier": "مقاسة تحت العتبة",
+   "status_row": "مؤكد",
+   "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "انقلاب السحابة",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "edge_library_pct": 0.57,
@@ -5757,7 +5758,7 @@
    "corporate_status": "normal",
    "below_stop": false,
    "status_row_was": "مرفوض",
-   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "ASPI",
@@ -7867,8 +7868,8 @@
    "edge_pct": null,
    "name_ar": "كاتليست بارتنرز ميديل ايست",
    "stop_dist_pct": 7.91,
-   "status_row": "مرشح",
-   "rule_tier": "مقاسة تحت العتبة",
+   "status_row": "مؤكد",
+   "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "خط الأساس كيجون",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "edge_library_pct": 0.33,
@@ -7877,7 +7878,7 @@
    "corporate_status": "normal",
    "below_stop": false,
    "status_row_was": "مرفوض",
-   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "CRST",
@@ -8012,8 +8013,8 @@
    "edge_pct": null,
    "name_ar": "دلتا للإنشاء والتعمير ش م م",
    "stop_dist_pct": 23.99,
-   "status_row": "مرشح",
-   "rule_tier": "مقاسة تحت العتبة",
+   "status_row": "مؤكد",
+   "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "خط التحويل تينكان",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "edge_library_pct": 0.261,
@@ -8022,7 +8023,7 @@
    "corporate_status": "normal",
    "below_stop": false,
    "status_row_was": "مرفوض",
-   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "DOMT",
@@ -8250,8 +8251,8 @@
    "edge_pct": null,
    "name_ar": "ثمار",
    "stop_dist_pct": 13.21,
-   "status_row": "مرشح",
-   "rule_tier": "مقاسة تحت العتبة",
+   "status_row": "مؤكد",
+   "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "خط الأساس كيجون",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "edge_library_pct": 0.33,
@@ -8260,7 +8261,7 @@
    "corporate_status": "normal",
    "below_stop": false,
    "status_row_was": "مرفوض",
-   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "EASB",
@@ -8291,8 +8292,10 @@
    "name_ar": "ثمار",
    "stop_dist_pct": null,
    "corporate_status": "normal",
-   "status_row": null,
-   "status_row_note_ar": "مفيش rule_tier للمصدر ده — الحالة مشتقة منه ومش موجودة، فمسيبة null مش مخترعة"
+   "rule_tier": "مش مقاسة",
+   "rule_tier_source_ar": "مفيش قياس على الفريم ده (كل القياسات على اليومي) — الصف مصنّف مش مقاسة صريح",
+   "status_row": "مرفوض",
+   "status_row_note_ar": "الصفوف الأسبوعية مش مقاسة على فريمها، فبقت مش مقاسة -> مرفوض: إشارة على فريم مش مقاس عليه مايصحش تتعرض كتوصية، وتظهر في المكتبة بس"
   },
   {
    "sym": "EAST",
@@ -8554,8 +8557,8 @@
    "edge_pct": null,
    "name_ar": "مطاحن شرق الدلتا",
    "stop_dist_pct": 4.79,
-   "status_row": "مرشح",
-   "rule_tier": "مقاسة تحت العتبة",
+   "status_row": "مؤكد",
+   "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "خط الأساس كيجون",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "edge_library_pct": 0.33,
@@ -8563,8 +8566,7 @@
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
    "below_stop": false,
-   "status_row_was": "مؤكد",
-   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "EEII",
@@ -8837,8 +8839,8 @@
    "edge_pct": null,
    "name_ar": "البنك المصري الخليجي",
    "stop_dist_pct": 3.53,
-   "status_row": "مرشح",
-   "rule_tier": "مقاسة تحت العتبة",
+   "status_row": "مؤكد",
+   "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "خط الأساس كيجون",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "edge_library_pct": 0.33,
@@ -8846,8 +8848,7 @@
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
    "below_stop": false,
-   "status_row_was": "مؤكد",
-   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "EGBE",
@@ -8878,8 +8879,10 @@
    "name_ar": "البنك المصري الخليجي",
    "stop_dist_pct": null,
    "corporate_status": "normal",
-   "status_row": null,
-   "status_row_note_ar": "مفيش rule_tier للمصدر ده — الحالة مشتقة منه ومش موجودة، فمسيبة null مش مخترعة"
+   "rule_tier": "مش مقاسة",
+   "rule_tier_source_ar": "مفيش قياس على الفريم ده (كل القياسات على اليومي) — الصف مصنّف مش مقاسة صريح",
+   "status_row": "مرفوض",
+   "status_row_note_ar": "الصفوف الأسبوعية مش مقاسة على فريمها، فبقت مش مقاسة -> مرفوض: إشارة على فريم مش مقاس عليه مايصحش تتعرض كتوصية، وتظهر في المكتبة بس"
   },
   {
    "sym": "EGCH",
@@ -9036,8 +9039,10 @@
    "name_ar": "وثائق شركة صندوق استثمار المصريين للاستثمار العقارى",
    "stop_dist_pct": null,
    "corporate_status": "normal",
-   "status_row": null,
-   "status_row_note_ar": "مفيش rule_tier للمصدر ده — الحالة مشتقة منه ومش موجودة، فمسيبة null مش مخترعة"
+   "rule_tier": "مش مقاسة",
+   "rule_tier_source_ar": "مفيش قياس على الفريم ده (كل القياسات على اليومي) — الصف مصنّف مش مقاسة صريح",
+   "status_row": "مرفوض",
+   "status_row_note_ar": "الصفوف الأسبوعية مش مقاسة على فريمها، فبقت مش مقاسة -> مرفوض: إشارة على فريم مش مقاس عليه مايصحش تتعرض كتوصية، وتظهر في المكتبة بس"
   },
   {
    "sym": "EGS30AJ1C016-EGP",
@@ -9247,8 +9252,8 @@
    "edge_pct": null,
    "name_ar": "المصرية للمنتجعات السياحية",
    "stop_dist_pct": 11.74,
-   "status_row": "مرشح",
-   "rule_tier": "مقاسة تحت العتبة",
+   "status_row": "مؤكد",
+   "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "خط الأساس كيجون",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "edge_library_pct": 0.33,
@@ -9257,7 +9262,7 @@
    "corporate_status": "normal",
    "below_stop": false,
    "status_row_was": "مرفوض",
-   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "EHDR",
@@ -10227,8 +10232,8 @@
    "edge_pct": null,
    "name_ar": "الفنار للمقاولات",
    "stop_dist_pct": 9.74,
-   "status_row": "مرشح",
-   "rule_tier": "مقاسة تحت العتبة",
+   "status_row": "مؤكد",
+   "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "خط التحويل تينكان",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "edge_library_pct": 0.261,
@@ -10236,8 +10241,7 @@
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
    "below_stop": false,
-   "status_row_was": "مؤكد",
-   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "FTNS",
@@ -10697,8 +10701,8 @@
    "edge_pct": null,
    "name_ar": "جى إم سى",
    "stop_dist_pct": 10.42,
-   "status_row": "مرشح",
-   "rule_tier": "مقاسة تحت العتبة",
+   "status_row": "مؤكد",
+   "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "خط التحويل تينكان",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "edge_library_pct": 0.261,
@@ -10706,8 +10710,7 @@
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
    "below_stop": false,
-   "status_row_was": "مؤكد",
-   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "GOUR",
@@ -11620,8 +11623,10 @@
    "name_ar": "العالمية للاستثمار والتنمية",
    "stop_dist_pct": null,
    "corporate_status": "normal",
-   "status_row": null,
-   "status_row_note_ar": "مفيش rule_tier للمصدر ده — الحالة مشتقة منه ومش موجودة، فمسيبة null مش مخترعة"
+   "rule_tier": "مش مقاسة",
+   "rule_tier_source_ar": "مفيش قياس على الفريم ده (كل القياسات على اليومي) — الصف مصنّف مش مقاسة صريح",
+   "status_row": "مرفوض",
+   "status_row_note_ar": "الصفوف الأسبوعية مش مقاسة على فريمها، فبقت مش مقاسة -> مرفوض: إشارة على فريم مش مقاس عليه مايصحش تتعرض كتوصية، وتظهر في المكتبة بس"
   },
   {
    "sym": "IDRE",
@@ -11719,8 +11724,8 @@
    "edge_pct": null,
    "name_ar": "الدولية للمحاصيل الزراعية",
    "stop_dist_pct": 4.52,
-   "status_row": "مرشح",
-   "rule_tier": "مقاسة تحت العتبة",
+   "status_row": "مؤكد",
+   "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "ثلاثة جنود بيض",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "edge_library_pct": 0.259,
@@ -11729,7 +11734,7 @@
    "corporate_status": "normal",
    "below_stop": false,
    "status_row_was": "مرفوض",
-   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "INEG",
@@ -11882,8 +11887,10 @@
    "name_ar": "فوديكو",
    "stop_dist_pct": null,
    "corporate_status": "normal",
-   "status_row": null,
-   "status_row_note_ar": "مفيش rule_tier للمصدر ده — الحالة مشتقة منه ومش موجودة، فمسيبة null مش مخترعة"
+   "rule_tier": "مش مقاسة",
+   "rule_tier_source_ar": "مفيش قياس على الفريم ده (كل القياسات على اليومي) — الصف مصنّف مش مقاسة صريح",
+   "status_row": "مرفوض",
+   "status_row_note_ar": "الصفوف الأسبوعية مش مقاسة على فريمها، فبقت مش مقاسة -> مرفوض: إشارة على فريم مش مقاس عليه مايصحش تتعرض كتوصية، وتظهر في المكتبة بس"
   },
   {
    "sym": "IRON",
@@ -12275,8 +12282,8 @@
    "edge_pct": null,
    "name_ar": "ابن سينا فارما",
    "stop_dist_pct": 5.52,
-   "status_row": "مرشح",
-   "rule_tier": "مقاسة تحت العتبة",
+   "status_row": "مؤكد",
+   "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "خط التحويل تينكان",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "edge_library_pct": 0.261,
@@ -12284,8 +12291,7 @@
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
    "below_stop": false,
-   "status_row_was": "مؤكد",
-   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "JUFO",
@@ -12909,8 +12915,8 @@
    "edge_pct": null,
    "name_ar": "إم بي للهندسة والمقاولات",
    "stop_dist_pct": 7.14,
-   "status_row": "مرشح",
-   "rule_tier": "مقاسة تحت العتبة",
+   "status_row": "مؤكد",
+   "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "انقلاب السحابة",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "edge_library_pct": 0.57,
@@ -12918,8 +12924,7 @@
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
    "below_stop": false,
-   "status_row_was": "مؤكد",
-   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "MBSC",
@@ -14107,8 +14112,8 @@
    "edge_pct": null,
    "name_ar": "النعيم القابضة",
    "stop_dist_pct": 2.93,
-   "status_row": "مرشح",
-   "rule_tier": "مقاسة تحت العتبة",
+   "status_row": "مؤكد",
+   "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "ترتيب الشراء المؤسسي المتتالي",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "edge_library_pct": 0.259,
@@ -14116,8 +14121,7 @@
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
    "below_stop": false,
-   "status_row_was": "مؤكد",
-   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "NAPR",
@@ -14267,8 +14271,8 @@
    "edge_pct": null,
    "name_ar": "بنك الكويت الوطني - مصر",
    "stop_dist_pct": 25.6,
-   "status_row": "مرشح",
-   "rule_tier": "مقاسة تحت العتبة",
+   "status_row": "مؤكد",
+   "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "خط الأساس كيجون",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "edge_library_pct": 0.33,
@@ -14277,7 +14281,7 @@
    "corporate_status": "normal",
    "below_stop": false,
    "status_row_was": "مرفوض",
-   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "NCCW",
@@ -14418,8 +14422,10 @@
    "name_ar": "نيوداب",
    "stop_dist_pct": null,
    "corporate_status": "normal",
-   "status_row": null,
-   "status_row_note_ar": "مفيش rule_tier للمصدر ده — الحالة مشتقة منه ومش موجودة، فمسيبة null مش مخترعة"
+   "rule_tier": "مش مقاسة",
+   "rule_tier_source_ar": "مفيش قياس على الفريم ده (كل القياسات على اليومي) — الصف مصنّف مش مقاسة صريح",
+   "status_row": "مرفوض",
+   "status_row_note_ar": "الصفوف الأسبوعية مش مقاسة على فريمها، فبقت مش مقاسة -> مرفوض: إشارة على فريم مش مقاس عليه مايصحش تتعرض كتوصية، وتظهر في المكتبة بس"
   },
   {
    "sym": "NHPS",
@@ -14881,8 +14887,8 @@
    "edge_pct": null,
    "name_ar": "أو بي المالية القابضة ش.م.م",
    "stop_dist_pct": 8.77,
-   "status_row": "مرشح",
-   "rule_tier": "مقاسة تحت العتبة",
+   "status_row": "مؤكد",
+   "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "بيفوت Woodie · كسر R1",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "edge_library_pct": 0.271,
@@ -14890,8 +14896,7 @@
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
    "below_stop": false,
-   "status_row_was": "مؤكد",
-   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "OIH",
@@ -16119,8 +16124,8 @@
    "edge_pct": null,
    "name_ar": "بورسعيد للتنمية الزراعية و المقاولات",
    "stop_dist_pct": 16.07,
-   "status_row": "مرشح",
-   "rule_tier": "مقاسة تحت العتبة",
+   "status_row": "مؤكد",
+   "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "خط التحويل تينكان",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "edge_library_pct": 0.261,
@@ -16128,8 +16133,7 @@
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
    "below_stop": false,
-   "status_row_was": "مؤكد",
-   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "RMDA",
@@ -16262,8 +16266,10 @@
    "name_ar": "العاشر من رمضان للصناعات الدوائية والمستحضرات التشخيصية",
    "stop_dist_pct": null,
    "corporate_status": "normal",
-   "status_row": null,
-   "status_row_note_ar": "مفيش rule_tier للمصدر ده — الحالة مشتقة منه ومش موجودة، فمسيبة null مش مخترعة"
+   "rule_tier": "مش مقاسة",
+   "rule_tier_source_ar": "مفيش قياس على الفريم ده (كل القياسات على اليومي) — الصف مصنّف مش مقاسة صريح",
+   "status_row": "مرفوض",
+   "status_row_note_ar": "الصفوف الأسبوعية مش مقاسة على فريمها، فبقت مش مقاسة -> مرفوض: إشارة على فريم مش مقاس عليه مايصحش تتعرض كتوصية، وتظهر في المكتبة بس"
   },
   {
    "sym": "ROTO",
@@ -18700,8 +18706,8 @@
    "edge_pct": null,
    "name_ar": "يوتوبيا",
    "stop_dist_pct": 8.95,
-   "status_row": "مرشح",
-   "rule_tier": "مقاسة تحت العتبة",
+   "status_row": "مؤكد",
+   "rule_tier": "مقاسة ومعدّية",
    "setup_rule_ar": "خط الأساس كيجون",
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "edge_library_pct": 0.33,
@@ -18710,7 +18716,7 @@
    "corporate_status": "normal",
    "below_stop": false,
    "status_row_was": "مرفوض",
-   "status_row_source_ar": "مشتق من rule_tier: مقاسة تحت العتبة -> مرشح"
+   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد"
   },
   {
    "sym": "VALU",

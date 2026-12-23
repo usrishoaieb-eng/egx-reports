@@ -1,7 +1,7 @@
 {
   "session": "2026-12-24",
   "bar_asof": "2026-12-23T14:00",
-  "updated_at": "2026-12-23T17:33:18+02:00",
+  "updated_at": "2026-12-23T17:49:27+02:00",
   "feed_lag_min": 23.1,
   "rule_summary": {
     "id": "INTRADAY-BREAK-01",
@@ -11,14 +11,16 @@
     "n": 125,
     "sessions": 52,
     "win_pct": 42.4,
-    "stop_pct": 11.6,
+    "stop_pct": 11.2,
     "min_trade_egp": 10000,
     "entry_ar": "حد أمر عند هاي أمس — مش شراء بالسوق",
     "fee_ar": "عمولة ٠٫١٪ + ٢ ج لكل أمر + دمغة ٠٫٠٢٥٪ → ≈٠٫٣١٪ + ٤ جنيه",
     "note_ar": "الحافة موجبة بس t 1.95 أقل من ٢ — إشارات مرشحة لحد ما تتقاس تاني بعد ١٠ جلسات",
     "measured_on": "٢٠ جلسة متوسط حجم (نص المالك)",
     "alt_definition_ar": "بمتوسط ١٠ جلسات: ١٥٥ حالة · ٠٫٩٠٥٪ · t 2.25 — للعرض بس، مش التعريف الرسمي",
-    "execution_note_ar": "الإشارة تعني أن نطاق شمعة الاختراق لمس مستوى الدخول، ولا تعني أن أمرًا تنفذ فعليًا."
+    "execution_note_ar": "الإشارة تعني أن نطاق شمعة الاختراق لمس مستوى الدخول، ولا تعني أن أمرًا تنفذ فعليًا.",
+    "mean_pct": 1.212,
+    "mode_ar": "حد أمر عند هاي أمس (limit)"
   },
   "implementation_spec": {
     "volume_avg_sessions": 20,
@@ -29,7 +31,7 @@
     "entry_kind": "limit_at_previous_session_high",
     "first_30m_volume_bars": 2,
     "first_60m_breakout_bars": 4,
-    "yesterday_liquidity_method": "(c / scales[sym]) * v"
+    "yesterday_liquidity_method": "sum((15m_close / price_scale) * 15m_volume) over prior session"
   },
   "rows": [],
   "candidates": [],

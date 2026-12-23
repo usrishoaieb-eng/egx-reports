@@ -1,7 +1,7 @@
 {
  "kind": "strategy-library",
- "v": 21,
- "generated_at": "2026-12-23T15:10:00+02:00",
+ "v": 23,
+ "generated_at": "2026-12-23T15:32:00+02:00",
  "session": "2026-12-23",
  "for_session": "2026-12-24",
  "measure_standard_id": "MS-V12-CR0-CLEAN",
@@ -14,20 +14,24 @@
  "counts": {
   "rows_n": 252,
   "active_n": 252,
-  "measured_n": 181,
-  "no_number_n": 71,
+  "measured_n": 186,
+  "no_number_n": 66,
   "verdict_no_number_n": 46,
   "active_with_code_n": 14,
-  "tier_measured_positive_n": 159,
+  "tier_measured_positive_n": 164,
   "tier_measured_negative_n": 22,
-  "tier_unmeasured_n": 71
+  "tier_unmeasured_n": 66,
+  "with_code_n": 192,
+  "verified_expression_n": 143,
+  "expression_fail_n": 51,
+  "tier_unmeasurable_n": 66
  },
  "rules": [
   {
    "id": "WYCKOFF-SOS-01",
    "name_ar": "إشارة القوة (SOS)",
    "condition_ar": "شمعة مداها 1.5× متوسط المدى 20 جلسة، وحجمها 1.5× متوسط الحجم، وإغلاقها في أعلى 25% من مداها وفوق أعلى قمة 10 جلسات.",
-   "expression": "def _r_SOS01(df):     X=CTX(df); c=X['c']; o=X['o']; v=X['v']     return (X['rng']>=1.5*X['ar20'])&(v>=1.5*X['av20'])&(X['cpos']>=0.75)&(c>X['up10'])&(c>o)",
+   "expression": "def _r_SOS01(df):\n    X=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    return (X['rng']>=1.5*X['ar20'])&(v>=1.5*X['av20'])&(X['cpos']>=0.75)&(c>X['up10'])&(c>o)",
    "columns_used": [
     "ar20"
    ],
@@ -61,7 +65,7 @@
    "id": "WEIS-BACKUP-01",
    "name_ar": "النسخة الاحتياطية إلى الجدول",
    "condition_ar": "اختراق قمة 20 جلسة بحجم 1.5× خلال آخر 15 جلسة، ثم رجوع للسعر عند خط الاختراق مع إغلاق فوقه (النسخة الاحتياطية).",
-   "expression": "def _r_BACKUP01(df):     X=CTX(df); c=X['c']; l=X['l']; v=X['v']     line=hh(X['h'],20,1)     brk=(c>line*1.01)&(v>=1.5*X['av20'])     recent=pd.Series(brk).rolling(15).max().fillna(0).values>0     return recent&(l<=line*1.02)&(c>line)",
+   "expression": "def _r_BACKUP01(df):\n    X=CTX(df)\n    c=X['c']\n    l=X['l']\n    v=X['v']\n    line=hh(X['h'],20,1)\n    brk=(c>line*1.01)&(v>=1.5*X['av20'])\n    recent=pd.Series(brk).rolling(15).max().fillna(0).values>0\n    return recent&(l<=line*1.02)&(c>line)",
    "columns_used": [],
    "active": true,
    "verdict_ar": "نشط",
@@ -93,7 +97,7 @@
    "id": "MURPHY-VOL-01",
    "name_ar": "الحجم يؤكد الاختراق",
    "condition_ar": "إغلاق فوق أعلى قمة 20 جلسة بحجم 1.5× المتوسط، ومتوسط الحجم 5 جلسات أعلى 20% من متوسط 50 جلسة.",
-   "expression": "def _r_VOL01(df):     X=CTX(df); c=X['c']; v=X['v']; h=X['h']     brk=(c>X['up'])&(v>=1.5*X['av20'])     return brk&(X['av5']>=1.2*X['av50'])",
+   "expression": "def _r_VOL01(df):\n    X=CTX(df)\n    c=X['c']\n    v=X['v']\n    h=X['h']\n    brk=(c>X['up'])&(v>=1.5*X['av20'])\n    return brk&(X['av5']>=1.2*X['av50'])",
    "columns_used": [],
    "active": true,
    "verdict_ar": "متنازع — قياسين متعارضين",
@@ -125,7 +129,7 @@
    "id": "ONEIL-S-01",
    "name_ar": "الحجم عند الاختراق",
    "condition_ar": "إغلاق فوق أعلى قمة 50 جلسة بحجم 1.4× متوسط 50 جلسة.",
-   "expression": "def _r_S01(df):     X=CTX(df); c=X['c']; v=X['v']     lvl=hh(X['h'],50,1)     return (c>lvl)&(v>=1.4*X['av50'])",
+   "expression": "def _r_S01(df):\n    X=CTX(df)\n    c=X['c']\n    v=X['v']\n    lvl=hh(X['h'],50,1)\n    return (c>lvl)&(v>=1.4*X['av50'])",
    "columns_used": [],
    "active": true,
    "verdict_ar": "متنازع — قياسين متعارضين",
@@ -157,7 +161,7 @@
    "id": "MIN-CHEAT-01",
    "name_ar": "الدخول المبكر من داخل العروة",
    "condition_ar": "إغلاق داخل 5% تحت قمة 60 جلسة وفوق متوسط 10 جلسات، بشمعة صاعدة وحجم 1.3× المتوسط.",
-   "expression": "def _r_CHEAT(df):     X=CTX(df); c=X['c']; o=X['o']; v=X['v']     piv_=hh(X['h'],60,1)     return (c>=piv_*0.95)&(c>X['sma10'])&(c>o)&(v>=1.3*X['av20'])",
+   "expression": "def _r_CHEAT(df):\n    X=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    piv_=hh(X['h'],60,1)\n    return (c>=piv_*0.95)&(c>X['sma10'])&(c>o)&(v>=1.3*X['av20'])",
    "columns_used": [],
    "active": true,
    "verdict_ar": "نشط",
@@ -189,7 +193,7 @@
    "id": "WEIN-BREAKOUT-01",
    "name_ar": "شراء اختراق المرحلة الثانية",
    "condition_ar": "إغلاق فوق قمة 60 جلسة وفوق متوسط 150 جلسة الذي يرتفع خلال 5 جلسات، بحجم 1.3× المتوسط.",
-   "expression": "def _r_WBREAK(df):     X=CTX(df); c=X['c']; h=X['h']; v=X['v']; s150=X['sma150']     lvl=hh(h,60,1)     return (c>lvl*1.001)&(c>s150)&(s150>prev(s150,5))&(v>=1.3*X['av20'])",
+   "expression": "def _r_WBREAK(df):\n    X=CTX(df)\n    c=X['c']\n    h=X['h']\n    v=X['v']\n    s150=X['sma150']\n    lvl=hh(h,60,1)\n    return (c>lvl*1.001)&(c>s150)&(s150>prev(s150,5))&(v>=1.3*X['av20'])",
    "columns_used": [],
    "active": true,
    "verdict_ar": "نشط",
@@ -221,7 +225,7 @@
    "id": "MIN-POCKET-01",
    "name_ar": "الاختراق الجيبي (Pocket Pivot)",
    "condition_ar": "حجم اليوم أكبر من أكبر حجم في يوم هابط خلال آخر 10 جلسات، والإغلاق فوقه (Pocket Pivot).",
-   "expression": "def _r_POCKET(df):     X=CTX(df); c=X['c']; o=X['o']; v=X['v']     downv=np.where(c<o,v,0.0)     maxdown=pd.Series(downv).rolling(10).max().values     return (c>o)&(c>prev(c))&(v>=maxdown)&((c>X['sma10'])|(c>X['sma50']))&(X['cpos']>=0.60)&(c>X['sma200'])",
+   "expression": "def _r_POCKET(df):\nX=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    downv=np.where(c<o,v,0.0)\n    maxdown=pd.Series(downv).rolling(10).max().values\n    return (c>o)&(c>prev(c))&(v>=maxdown)&((c>X['sma10'])|(c>X['sma50']))&(X['cpos']>=0.60)&(c>X['sma200'])",
    "columns_used": [],
    "active": true,
    "verdict_ar": "متقلب · تحت المراقبة",
@@ -253,7 +257,7 @@
    "id": "BROOKS-SECONDENTRY-01",
    "name_ar": "الإدخال الثاني",
    "condition_ar": "فشل اختراق خلال 5 جلسات (إغلاق فوق القمة ثم إغلاق تحتها) ثم إغلاق فوق نفس القمة تاني (الدخول الثاني).",
-   "expression": "def _r_SECOND(df):     X=CTX(df); c=X['c']; h=X['h']     up=hh(h,20,1)     fail=(prev(c)>prev(up))&(c<up)     fails=pd.Series(fail.astype(float)).shift(1).rolling(5).max().fillna(0).values>0     return fails&(c>up)",
+   "expression": "def _r_SECOND(df):\n    X=CTX(df)\n    c=X['c']\n    h=X['h']\n    up=hh(h,20,1)\n    fail=(prev(c)>prev(up))&(c<up)\n    fails=pd.Series(fail.astype(float)).shift(1).rolling(5).max().fillna(0).values>0\n    return fails&(c>up)",
    "columns_used": [],
    "active": true,
    "verdict_ar": "نشط",
@@ -1289,7 +1293,7 @@
    "id": "ihs",
    "name_ar": "رأس وكتفين مقلوب",
    "condition_ar": "رأس وكتفين مقلوب",
-   "expression": "neck = max(max(high[a..b]), max(high[b..d])) لثلاث قيعان في 70 جلسة، الوسطى < 0.97×الكتفين والكتفان بفارق ≤3% → close > neck and ref_close_1 <= neck",
+   "expression": "def p_ihs(s, i):\n    \"\"\"رأس وكتفين مقلوب: ثلاث قيعان، الوسطى أدنى بـ ≥3%، الكتفان متقاربان ≤3%، وكسر خط الرقبة بإغلاق\"\"\"\n    D = S[s]; c = D['c']; h = D['h']; l = D['l']\n    if i < 70:\n        return False\n    troughs = []\n    for j in range(i - 70, i):\n        if l[j] == min(l[j - 3:j + 4]) and l[j] < l[j - 1] and l[j] < l[j + 1]:\n            troughs.append(j)\n    if len(troughs) < 3:\n        return False\n    a, b, d = troughs[-3], troughs[-2], troughs[-1]\n    if not (l[b] < l[a] * 0.97 and l[b] < l[d] * 0.97):\n        return False\n    if abs(l[a] - l[d]) / l[a] > 0.03:\n        return False\n    neck = float(max(h[a:b + 1].max(), h[b:d + 1].max()))\n    return c[i] > neck and c[i - 1] <= neck\n\ndef _r_ihs(df):\n    globals()['S']={'x':df}\n    out=np.zeros(len(df['c']),bool)\n    for i in range(140,len(df['c'])):\n        out[i]=bool(p_ihs('x',i))\n    return out",
    "columns_used": [
     "high",
     "close",
@@ -1300,7 +1304,7 @@
    "status_ar": "مرفوض",
    "measured": true,
    "has_verdict": true,
-   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "reason_ar": "قياس MS-V12-CR0-CLEAN: توقع 0.755 · t 0.7 · n 158.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -1318,7 +1322,11 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "measured_positive",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python",
+   "dev_edge_pct": 2.763,
+   "dev_t": 1.59,
+   "dev_n": 54
   },
   {
    "id": "dtriup",
@@ -1412,7 +1420,7 @@
    "id": "dbot",
    "name_ar": "قاع مزدوج",
    "condition_ar": "قاع مزدوج",
-   "expression": "قاعان بفارق ≤3% وبينهما ≥10 جلسات داخل 120 جلسة → neck = max(high بينهما) → close > neck and ref_close_1 <= neck",
+   "expression": "def p_dbot(s, i):\n    \"\"\"قاع مزدوج: قاعان بفارق ≤ 3% بينهما ≥ 10 جلسات داخل 120 جلسة، وكسر خط الرقبة (أعلى قمة بينهما) بإغلاق\"\"\"\n    D = S[s]; c = D['c']; h = D['h']; l = D['l']\n    if i < 122:\n        return False\n    lows = []\n    for j in range(i - 120, i):\n        if l[j] == min(l[j - 3:j + 4]) and l[j] < l[j - 1] and l[j] < l[j + 1]:\n            lows.append(j)\n    if len(lows) < 2:\n        return False\n    b, a = lows[-1], lows[-2]\n    if a >= b or (b - a) < 10:\n        return False\n    if abs(l[a] - l[b]) / l[a] > 0.03:\n        return False\n    neck = float(np.max(h[a:b + 1]))\n    return c[i] > neck and c[i - 1] <= neck\n\ndef _r_dbot(df):\n    globals()['S']={'x':df}\n    out=np.zeros(len(df['c']),bool)\n    for i in range(140,len(df['c'])):\n        out[i]=bool(p_dbot('x',i))\n    return out",
    "columns_used": [
     "high",
     "close",
@@ -1423,7 +1431,7 @@
    "status_ar": "مرفوض",
    "measured": true,
    "has_verdict": true,
-   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "reason_ar": "قياس MS-V12-CR0-CLEAN: توقع 1.885 · t 2.71 · n 409.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -1441,7 +1449,11 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "measured_positive",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python",
+   "dev_edge_pct": 1.988,
+   "dev_t": 1.93,
+   "dev_n": 135
   },
   {
    "id": "maru",
@@ -1483,7 +1495,7 @@
    "id": "box",
    "name_ar": "اختراق صندوق (مستطيل)",
    "condition_ar": "اختراق صندوق (مستطيل)",
-   "expression": "صندوق 60 جلسة ارتفاعه ≤45%، لمستان على الأقل عند القمة وآخرتان عند القاع بفاصل ≥8 جلسات → close > box_top and ref_close_1 <= box_top",
+   "expression": "def p_box(s,i):\n    D=S[s]; c,h,l=D['c'],D['h'],D['l']\n    if i<62: return False\n    hs=h[i-60:i]; ls=l[i-60:i]\n    top=float(hs.max()); bot=float(ls.min())\n    if bot<=0 or (top-bot)/bot>0.45: return False\n    hi_idx=[i-60+k for k in range(60) if hs[k]>=top*0.98]\n    lo_idx=[i-60+k for k in range(60) if ls[k]<=bot*1.02]\n    if len(hi_idx)<2 or len(lo_idx)<2: return False\n    if (hi_idx[-1]-hi_idx[0])<8 or (lo_idx[-1]-lo_idx[0])<8: return False\n    return c[i]>top and c[i-1]<=top\n\ndef _r_box(df):\n    globals()['S']={'x':df}\n    out=np.zeros(len(df['c']),bool)\n    for i in range(62,len(df['c'])):\n        out[i]=bool(p_box('x',i))\n    return out",
    "columns_used": [
     "close",
     "ref_close_1"
@@ -1493,7 +1505,7 @@
    "status_ar": "superseded by DARVAS-BOX",
    "measured": true,
    "has_verdict": true,
-   "reason_ar": "عيلة واحدة تتعد مرة: Darvas Box هو ممثل العيلة (تعريفه فيه شرط 0.5% وحد 3 جلسات). · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "reason_ar": "قياس MS-V12-CR0-CLEAN: توقع 1.244 · t 1.55 · n 244.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -1511,13 +1523,17 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "measured_positive",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python",
+   "dev_edge_pct": 4.65,
+   "dev_t": 3.22,
+   "dev_n": 95
   },
   {
    "id": "symtri",
    "name_ar": "المثلث المتماثل",
    "condition_ar": "قمم هابطة وقيعان صاعدة داخل 30 جلسة، والمدى الأخير ≤75% من الأول، والكسر بإغلاق فوق آخر قمة",
-   "expression": "30 جلسة: قمة النصف الثاني < قمة الأول وقاع الثاني > قاع الأول، ومدى الثاني < 75% من الأول → close > high_half2",
+   "expression": "def symtri(s,i):\n    d=S[s]; h=d['h']; l=d['l']; c=d['c']\n    if i<40: return False\n    W=30; h1=float(h[i-W:i-W//2].max()); h2=float(h[i-W//2:i].max())\n    l1=float(l[i-W:i-W//2].min()); l2=float(l[i-W//2:i].min())\n    if not (h2<h1 and l2>l1): return False\n    if (h2-l2)>=0.75*(h1-l1): return False\n    return bool(c[i]>h2)\n\ndef _r_symtri(df):\n    globals()['S']={'x':df}\n    out=np.zeros(len(df['c']),bool)\n    for i in range(40,len(df['c'])):\n        out[i]=bool(symtri('x',i))\n    return out",
    "columns_used": [
     "close"
    ],
@@ -1526,7 +1542,7 @@
    "status_ar": "مرفوض",
    "measured": true,
    "has_verdict": true,
-   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "reason_ar": "قياس MS-V12-CR0-CLEAN: توقع 1.895 · t 3.32 · n 686.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -1544,7 +1560,11 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "measured_positive",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python",
+   "dev_edge_pct": 0.969,
+   "dev_t": 1.17,
+   "dev_n": 328
   },
   {
    "id": "beng",
@@ -1586,7 +1606,7 @@
    "id": "cuph_wide",
    "name_ar": "كوب بمقبض ، مقبض 3-12% وميل ≤ +2%",
    "condition_ar": "نفس الكوب بس المقبض 3-12%",
-   "expression": "نفس الكوب (عمق ≥10%، قمتان ≤10%) → عروة عمقها 3–12% وميلها ≤ +2% → close > rim",
+   "expression": "def cuph_raw(s,i):\n    # copy of the existing cuph detector behaviour is not available here; use handle-based cup: U-shape then breakout\n    d=S[s]; c=d['c']; h=d['h']; l=d['l']\n    if i<60: return False\n    seg=c[i-50:i+1]\n    lo=int(np.argmin(seg))\n    if lo<10 or lo>40: return False\n    left=seg[:lo].max(); right=seg[lo:].max()\n    if left<=0 or right<=0: return False\n    depth=(max(left,right)-seg[lo])/max(left,right)*100\n    return depth>=10 and c[i]>right*0.99 and abs(left-right)/max(left,right)<=0.10\n\ndef _handle(s,i,depth_lo,depth_hi,max_slope):\n    d=S[s]; h=d['h']; l=d['l']; c=d['c']\n    for w in (5,8,10,15):\n        if i-w+1<0: continue\n        hh=float(h[i-w+1:i+1].max()); ll=float(l[i-w+1:i+1].min())\n        if hh<=0 or ll<=0: continue\n        dep=(hh-ll)/hh*100\n        sl=(float(c[i])-float(c[i-w+1]))/float(c[i-w+1])*100\n        if depth_lo<=dep<=depth_hi and sl<=max_slope: return True\n    return False\n\ndef cuph_wide(s,i):  return cuph_raw(s,i) and _handle(s,i,3.0,12.0,2.0)\n\ndef _r_cuph_wide(df):\n    globals()['S']={'x':df}\n    out=np.zeros(len(df['c']),bool)\n    for i in range(60,len(df['c'])):\n        out[i]=bool(cuph_wide('x',i))\n    return out",
    "columns_used": [
     "close"
    ],
@@ -1595,7 +1615,7 @@
    "status_ar": "مرفوض",
    "measured": true,
    "has_verdict": true,
-   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "reason_ar": "قياس MS-V12-CR0-CLEAN: توقع 0.979 · t 3.1 · n 1550.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -1613,7 +1633,11 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "measured_positive",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python",
+   "dev_edge_pct": 3.374,
+   "dev_t": 4.79,
+   "dev_n": 550
   },
   {
    "id": "tbot",
@@ -1663,7 +1687,7 @@
    "id": "dtl",
    "name_ar": "كسر خط اتجاه هابط بحجم",
    "condition_ar": "كسر خط اتجاه هابط بحجم",
-   "expression": "خط بين آخر قمتين هابطتين → close > line and ref_close_1 <= line_prev and volume >= 1.5*vol_ma20",
+   "expression": "def p_dtl(s, i):\n    \"\"\"كسر خط اتجاه هابط بحجم: خط بين آخر قمتين هابطتين، كسر بإغلاق فوقه مع حجم ≥ 1.5× متوسط 20\"\"\"\n    D = S[s]; c = D['c']; h = D['h']; v = D['v']; v20 = D['v20']\n    if i < 65 or not np.isfinite(v20[i]) or v20[i] <= 0:\n        return False\n    peaks = [j for j in range(i - 60, i) if h[j] == max(h[j - 3:j + 4])]\n    if len(peaks) < 2:\n        return False\n    p1, p2 = peaks[-1], peaks[-2]\n    if p2 >= p1 or h[p1] >= h[p2]:\n        return False\n    lvl = h[p2] + (h[p1] - h[p2]) * (i - p2) / (p1 - p2)\n    lvl_prev = h[p2] + (h[p1] - h[p2]) * (i - 1 - p2) / (p1 - p2)\n    return c[i] > lvl and c[i - 1] <= lvl_prev and v[i] >= 1.5 * v20[i]\n\ndef _r_dtl(df):\n    globals()['S']={'x':df}\n    out=np.zeros(len(df['c']),bool)\n    for i in range(65,len(df['c'])):\n        out[i]=bool(p_dtl('x',i))\n    return out",
    "columns_used": [
     "close",
     "volume",
@@ -1675,7 +1699,7 @@
    "status_ar": "مرفوض",
    "measured": true,
    "has_verdict": true,
-   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "reason_ar": "قياس MS-V12-CR0-CLEAN: توقع 0.638 · t 1.93 · n 1181.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -1693,13 +1717,17 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "measured_positive",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python",
+   "dev_edge_pct": 1.969,
+   "dev_t": 3.14,
+   "dev_n": 423
   },
   {
    "id": "cuph",
    "name_ar": "كوب وعروة",
    "condition_ar": "كوب وعروة",
-   "expression": "هبوط ≥15% ثم تعافٍ لقمة ≥95% من القمة الأولى، عروة ≤50% من عمق الكوب → close > rim and ref_close_1 <= rim",
+   "expression": "def p_cuph(s, i):\n    \"\"\"كوب وعروة: هبوط ≥15% ثم تعافٍ لقمة قريبة من القمة الأولى (≥95%) ثم عروة هابطة ≤50% من الكوب، وكسر بإغلاق فوق قمة العروة\"\"\"\n    D = S[s]; c = D['c']; h = D['h']; l = D['l']\n    if i < 80:\n        return False\n    win = range(i - 80, i - 10)\n    left = max(win, key=lambda j: h[j])\n    bottom = min(range(left, i - 10), key=lambda j: l[j], default=None)\n    if bottom is None or bottom <= left:\n        return False\n    right_candidates = [j for j in range(bottom + 5, i - 3) if h[j] >= h[left] * 0.95]\n    if not right_candidates:\n        return False\n    right = right_candidates[0]\n    depth = (h[left] - l[bottom]) / h[left]\n    if depth < 0.15:\n        return False\n    handle_low = float(np.min(l[right:i]))\n    if (h[right] - handle_low) / max(h[right] - l[bottom], 1e-9) > 0.5:\n        return False\n    rim = float(h[right])\n    return c[i] > rim and c[i - 1] <= rim\n\ndef _r_cuph(df):\n    globals()['S']={'x':df}\n    out=np.zeros(len(df['c']),bool)\n    for i in range(80,len(df['c'])):\n        out[i]=bool(p_cuph('x',i))\n    return out",
    "columns_used": [
     "close",
     "ref_close_1"
@@ -1709,7 +1737,7 @@
    "status_ar": "مرفوض",
    "measured": true,
    "has_verdict": true,
-   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "reason_ar": "قياس MS-V12-CR0-CLEAN: توقع 1.192 · t 1.7 · n 359.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -1727,13 +1755,17 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "measured_positive",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python",
+   "dev_edge_pct": 0.799,
+   "dev_t": 1.0,
+   "dev_n": 207
   },
   {
    "id": "bob",
    "name_ar": "قاعدة فوق قاعدة",
    "condition_ar": "قاعدة فوق قاعدة",
-   "expression": "قاعدة 30 جلسة مداها ≤25% ثم قاعدة أعلى 15 جلسة مداها ≤15% وفوق الأولى → close > base2_high and ref_close_1 <= base2_high",
+   "expression": "def p_bob(s,i):\n    D=S[s]; c,h,l=D['c'],D['h'],D['l']\n    if i<40: return False\n    b1h=float(h[i-30:i-15].max()); b1l=float(l[i-30:i-15].min())\n    b2h=float(h[i-15:i].max()); b2l=float(l[i-15:i].min())\n    if b1l<=0 or b2l<=0: return False\n    if (b1h-b1l)/b1l>0.25: return False\n    if (b2h-b2l)/b2l>0.15: return False\n    if b2l<b1h*0.98: return False\n    return c[i]>b2h and c[i-1]<=b2h\n\ndef _r_bob(df):\n    globals()['S']={'x':df}\n    out=np.zeros(len(df['c']),bool)\n    for i in range(40,len(df['c'])):\n        out[i]=bool(p_bob('x',i))\n    return out",
    "columns_used": [
     "close",
     "ref_close_1"
@@ -1743,7 +1775,7 @@
    "status_ar": "مرفوض",
    "measured": true,
    "has_verdict": true,
-   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "reason_ar": "قياس MS-V12-CR0-CLEAN: توقع 1.14 · t 0.78 · n 45.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -1761,7 +1793,11 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "measured_positive",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python",
+   "dev_edge_pct": null,
+   "dev_t": null,
+   "dev_n": 15
   },
   {
    "id": "r3m",
@@ -1838,7 +1874,7 @@
    "id": "pennant",
    "name_ar": "راية مثلثة صاعدة",
    "condition_ar": "راية مثلثة صاعدة",
-   "expression": "سارية ≥8% في ≤15 جلسة ثم تصحيح مداه ≤6% → close > cons_high and ref_close_1 <= cons_high",
+   "expression": "def p_pennant(s,i):\n    D=S[s]; c,h,l=D['c'],D['h'],D['l']\n    if i<25: return False\n    for p_end in range(i-10,i-2):\n        p_start=max(0,p_end-15)\n        if l[p_start]<=0: continue\n        if (h[p_end]-l[p_start])/l[p_start]>=0.08:\n            seg_h=float(h[p_end+1:i].max()); seg_l=float(l[p_end+1:i].min())\n            if seg_l<=0: continue\n            if (seg_h-seg_l)/seg_h<=0.06 and seg_h<=h[p_end]*1.02:\n                return c[i]>seg_h and c[i-1]<=seg_h\n    return False\n\ndef _r_pennant(df):\n    globals()['S']={'x':df}\n    out=np.zeros(len(df['c']),bool)\n    for i in range(25,len(df['c'])):\n        out[i]=bool(p_pennant('x',i))\n    return out",
    "columns_used": [
     "close",
     "ref_close_1"
@@ -1848,7 +1884,7 @@
    "status_ar": "مرفوض",
    "measured": true,
    "has_verdict": true,
-   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "reason_ar": "قياس MS-V12-CR0-CLEAN: توقع 0.684 · t 2.35 · n 2427.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -1866,13 +1902,17 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "measured_positive",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python",
+   "dev_edge_pct": 1.684,
+   "dev_t": 4.14,
+   "dev_n": 1322
   },
   {
    "id": "cuph_filtered",
    "name_ar": "كوب بمقبض بعد فلتر المقبض",
    "condition_ar": "كوب بمقبض بعد فلتر المقبض",
-   "expression": "كوب (عمق ≥10%، قمتان ≤10%) + فلتر العروة (عمق 8–12%، ميل ≤ +2%) → close > rim",
+   "expression": "def cuph_raw(s,i):\n    # copy of the existing cuph detector behaviour is not available here; use handle-based cup: U-shape then breakout\n    d=S[s]; c=d['c']; h=d['h']; l=d['l']\n    if i<60: return False\n    seg=c[i-50:i+1]\n    lo=int(np.argmin(seg))\n    if lo<10 or lo>40: return False\n    left=seg[:lo].max(); right=seg[lo:].max()\n    if left<=0 or right<=0: return False\n    depth=(max(left,right)-seg[lo])/max(left,right)*100\n    return depth>=10 and c[i]>right*0.99 and abs(left-right)/max(left,right)<=0.10\n\ndef _handle(s,i,depth_lo,depth_hi,max_slope):\n    d=S[s]; h=d['h']; l=d['l']; c=d['c']\n    for w in (5,8,10,15):\n        if i-w+1<0: continue\n        hh=float(h[i-w+1:i+1].max()); ll=float(l[i-w+1:i+1].min())\n        if hh<=0 or ll<=0: continue\n        dep=(hh-ll)/hh*100\n        sl=(float(c[i])-float(c[i-w+1]))/float(c[i-w+1])*100\n        if depth_lo<=dep<=depth_hi and sl<=max_slope: return True\n    return False\n\ndef cuph_oniel(s,i): return cuph_raw(s,i) and _handle(s,i,8.0,12.0,2.0)\n\ndef _r_cuph_filtered(df):\n    globals()['S']={'x':df}\n    out=np.zeros(len(df['c']),bool)\n    for i in range(60,len(df['c'])):\n        out[i]=bool(cuph_oniel('x',i))\n    return out",
    "columns_used": [
     "close"
    ],
@@ -1881,14 +1921,14 @@
    "status_ar": "غير مقاس",
    "measured": true,
    "has_verdict": false,
-   "reason_ar": "غير مقاس · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "reason_ar": "قياس MS-V12-CR0-CLEAN: توقع 2.255 · t 3.43 · n 373.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
    "source_ar": "مكتبة الأنماط",
-   "test_edge_pct": 0.979,
-   "test_t": 3.1,
-   "test_n": 1550,
+   "test_edge_pct": 2.255,
+   "test_t": 3.43,
+   "test_n": 373,
    "spec_gap": "",
    "loosened_ar": "",
    "published_threshold": {
@@ -1899,13 +1939,17 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "measured_positive",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python",
+   "dev_edge_pct": 3.598,
+   "dev_t": 3.5,
+   "dev_n": 187
   },
   {
    "id": "flag",
    "name_ar": "العلم",
    "condition_ar": "سارية ≥15% في 10 جلسات، ثم تجميع 10 جلسات مداه ≤60% من السارية وميله ≤0، وكسر بإغلاق فوق قمة التجميع",
-   "expression": "سارية ≥15% (close[i-15]/close[i-25]-1) ثم 10 جلسات مداها ≤60% من السارية وميلها ≤0 → close > flag_high",
+   "expression": "def flag(s,i):\n    d=S[s]; h=d['h']; l=d['l']; c=d['c']\n    if i<35: return False\n    pole=(float(c[i-15])-float(c[i-25]))/float(c[i-25])*100\n    if pole<15: return False\n    fl_h=float(h[i-10:i].max()); fl_l=float(l[i-10:i].min())\n    if fl_h<=0: return False\n    if (fl_h-fl_l)/fl_h*100 > 0.6*pole: return False\n    if float(c[i-1])>float(c[i-10]): return False\n    return bool(c[i]>fl_h)\n\ndef _r_flag(df):\n    globals()['S']={'x':df}\n    out=np.zeros(len(df['c']),bool)\n    for i in range(35,len(df['c'])):\n        out[i]=bool(flag('x',i))\n    return out",
    "columns_used": [
     "close"
    ],
@@ -1914,7 +1958,7 @@
    "status_ar": "مرفوض",
    "measured": true,
    "has_verdict": true,
-   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "reason_ar": "قياس MS-V12-CR0-CLEAN: توقع 1.147 · t 0.44 · n 42.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -1932,7 +1976,11 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "measured_positive",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python",
+   "dev_edge_pct": null,
+   "dev_t": null,
+   "dev_n": 19
   },
   {
    "id": "tallnarrow",
@@ -1977,7 +2025,7 @@
    "id": "fchan",
    "name_ar": "قناة هابطة (كسر لفوق)",
    "condition_ar": "قناة هابطة (كسر لفوق)",
-   "expression": "قمتان هابطتان وقاعان هابطان → كسر الحد الأعلى: close > line and ref_close_1 <= line_prev",
+   "expression": "def p_fchan(s, i):\n    \"\"\"قناة هابطة: آخر قمتين هابطتين وآخر قاعين هابطين، والكسر بإغلاق فوق الحد الأعلى\"\"\"\n    D = S[s]; c = D['c']; h = D['h']; l = D['l']\n    if i < 65:\n        return False\n    peaks = [j for j in range(i - 60, i) if h[j] == max(h[j - 3:j + 4])]\n    troughs = [j for j in range(i - 60, i) if l[j] == min(l[j - 3:j + 4])]\n    if len(peaks) < 2 or len(troughs) < 2:\n        return False\n    p2, p1 = peaks[-2], peaks[-1]\n    t2, t1 = troughs[-2], troughs[-1]\n    if not (h[p1] < h[p2] and l[t1] < l[t2]):\n        return False\n    if p1 == p2:\n        return False\n    lvl = h[p2] + (h[p1] - h[p2]) * (i - p2) / (p1 - p2)\n    lvl_prev = h[p2] + (h[p1] - h[p2]) * (i - 1 - p2) / (p1 - p2)\n    return c[i] > lvl and c[i - 1] <= lvl_prev\n\ndef _r_fchan(df):\n    globals()['S']={'x':df}\n    out=np.zeros(len(df['c']),bool)\n    for i in range(65,len(df['c'])):\n        out[i]=bool(p_fchan('x',i))\n    return out",
    "columns_used": [
     "close",
     "ref_close_1"
@@ -1987,7 +2035,7 @@
    "status_ar": "مرفوض",
    "measured": true,
    "has_verdict": true,
-   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "reason_ar": "قياس MS-V12-CR0-CLEAN: توقع -0.259 · t -0.96 · n 1489.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -2005,13 +2053,17 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "measured_negative",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python",
+   "dev_edge_pct": 2.004,
+   "dev_t": 3.81,
+   "dev_n": 521
   },
   {
    "id": "barr",
    "name_ar": "BARR ، فقاعة وانعكاس",
    "condition_ar": "صعود ≥25% في 15 جلسة، ثم قمة بفقاعة، وكسر بإغلاق تحت أدنى قاع 10 جلسات",
-   "expression": "صعود ≥25% في 15 جلسة ثم قمة بفقاعة → كسر: close < min(low[10])",
+   "expression": "def barr(s,i):\n    d=S[s]; h=d['h']; l=d['l']; c=d['c']\n    if i<40: return False\n    run=(float(c[i-20])-float(c[i-35]))/float(c[i-35])*100\n    if run<25: return False\n    bump=(float(c[i-20])-float(c[i-10]))/float(c[i-10])*100\n    if bump<-3: return False\n    lead=float(l[i-10:i].min())\n    return bool(c[i]<lead and c[i]<float(c[i-1]))\n\ndef _r_barr(df):\n    globals()['S']={'x':df}\n    out=np.zeros(len(df['c']),bool)\n    for i in range(30,len(df['c'])):\n        out[i]=bool(barr('x',i))\n    return out",
    "columns_used": [
     "low",
     "close"
@@ -2021,7 +2073,7 @@
    "status_ar": "مرفوض",
    "measured": true,
    "has_verdict": true,
-   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "reason_ar": "قياس MS-V12-CR0-CLEAN: توقع -0.835 · t -1.35 · n 332.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -2039,13 +2091,17 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "measured_negative",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python",
+   "dev_edge_pct": 2.011,
+   "dev_t": 1.13,
+   "dev_n": 116
   },
   {
    "id": "rbot",
    "name_ar": "قاع دائري",
    "condition_ar": "قاع دائري",
-   "expression": "90 جلسة: قاع الوسط < 92% من قاع الطرفين وميل الوسط < 8% → close > mean(mid)",
+   "expression": "def p_rbot(s, i):\n    \"\"\"قاع دائري: هبوط تدريجي ثم استقرار ثم صعود، بمدى ضيق في الوسط — تقريب رقمي: القاع في وسط النافذة وأدنى من الطرفين بـ ≥8%\"\"\"\n    D = S[s]; c = D['c']\n    if i < 90:\n        return False\n    win = c[i - 90:i - 10]\n    n = len(win)\n    left = float(win[:n // 3].min()); mid = float(win[n // 3:2 * n // 3].min()); right = float(win[2 * n // 3:].min())\n    if not (mid < left * 0.92 and mid < right * 0.92):\n        return False\n    slope_mid = float(win[n // 3:2 * n // 3][-1] - win[n // 3:2 * n // 3][0]) / max(mid, 1e-9)\n    return abs(slope_mid) < 0.08 and c[i] > float(np.mean(win[n // 3:2 * n // 3]))\n\ndef _r_rbot(df):\n    globals()['S']={'x':df}\n    out=np.zeros(len(df['c']),bool)\n    for i in range(90,len(df['c'])):\n        out[i]=bool(p_rbot('x',i))\n    return out",
    "columns_used": [
     "close"
    ],
@@ -2054,7 +2110,7 @@
    "status_ar": "مرفوض",
    "measured": true,
    "has_verdict": true,
-   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "reason_ar": "قياس MS-V12-CR0-CLEAN: توقع -0.509 · t -0.55 · n 884.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -2072,13 +2128,17 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "measured_negative",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python",
+   "dev_edge_pct": -1.237,
+   "dev_t": -1.95,
+   "dev_n": 818
   },
   {
    "id": "dtridown",
    "name_ar": "المثلث المتماثل الهابط",
    "condition_ar": "قمم هابطة وقيعان شبه أفقية (فرق ≤3%)، والكسر بإغلاق تحت آخر قاع",
-   "expression": "قمم هابطة وقيعان شبه أفقية (فارق ≤3%) → close < last_low and ref_close_1 >= last_low",
+   "expression": "def dtridown(s,i):\n    d=S[s]; h=d['h']; l=d['l']; c=d['c']\n    if i<40: return False\n    W=30; h1=float(h[i-W:i-W//2].max()); h2=float(h[i-W//2:i].max())\n    l1=float(l[i-W:i-W//2].min()); l2=float(l[i-W//2:i].min())\n    if not (h2<h1 and abs(l2-l1)/max(l1,1e-9)<=0.03): return False\n    return bool(c[i]<l2 and c[i]<float(c[i-1]))\n\ndef _r_dtridown(df):\n    globals()['S']={'x':df}\n    out=np.zeros(len(df['c']),bool)\n    for i in range(40,len(df['c'])):\n        out[i]=bool(dtridown('x',i))\n    return out",
    "columns_used": [
     "close",
     "ref_close_1"
@@ -2088,7 +2148,7 @@
    "status_ar": "مرفوض",
    "measured": true,
    "has_verdict": true,
-   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "reason_ar": "قياس MS-V12-CR0-CLEAN: توقع -0.645 · t -2.19 · n 1105.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -2106,13 +2166,17 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "measured_negative",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python",
+   "dev_edge_pct": -0.814,
+   "dev_t": -1.36,
+   "dev_n": 380
   },
   {
    "id": "wedge_down",
    "name_ar": "الوتد الهابط",
    "condition_ar": "قمم هابطة وقيعان هابطة ومدى متضيق على 3 نوافذ (40/25/10)، والكسر بإغلاق فوق آخر قمة",
-   "expression": "ثلاث نوافذ (40/25/10): قمم هابطة وقيعان هابطة ومدى متضيق → close > last_high",
+   "expression": "def wedge_down(s,i):\n    d=S[s]; h=d['h']; l=d['l']; c=d['c']\n    if i<45: return False\n    h1=float(h[i-40:i-25].max()); h2=float(h[i-25:i-10].max()); h3=float(h[i-10:i].max())\n    l1=float(l[i-40:i-25].min()); l2=float(l[i-25:i-10].min()); l3=float(l[i-10:i].min())\n    if not (h3<h2<h1 and l3<l2<l1): return False\n    if (h3-l3)>=(h2-l2): return False\n    return bool(c[i]>h3)\n\ndef _r_wedge_down(df):\n    globals()['S']={'x':df}\n    out=np.zeros(len(df['c']),bool)\n    for i in range(45,len(df['c'])):\n        out[i]=bool(wedge_down('x',i))\n    return out",
    "columns_used": [
     "close"
    ],
@@ -2121,7 +2185,7 @@
    "status_ar": "مرفوض",
    "measured": true,
    "has_verdict": true,
-   "reason_ar": "مرفوض: حافة سالبة أو تحت الخط الأعمى · المطلوب: حافة ≥ 0.5 و t ≥ 2",
+   "reason_ar": "قياس MS-V12-CR0-CLEAN: توقع -1.886 · t -3.16 · n 358.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -2139,7 +2203,11 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "measured_negative",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python",
+   "dev_edge_pct": 2.692,
+   "dev_t": 2.03,
+   "dev_n": 92
   },
   {
    "id": "AS-JP-SHB-S01",
@@ -6096,16 +6164,16 @@
    "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
-   "measured": false,
+   "measured": true,
    "has_verdict": false,
-   "reason_ar": "تعريف معاملات (AF · SIP · صيغ) مش شرط دخول — مفيش إشارة تتقاس.",
+   "reason_ar": "رقم وكيل المسح: توقع 2.11٪ · n 1465. التعريف المنشور هو الحاكم، ومش هأنشر تحويل من عندي لنفس المعرّف. محتاج نص التعبير المنشور قبل أي تشغيل.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
    "source_ar": "وايلدر 1978",
-   "test_edge_pct": null,
+   "test_edge_pct": 2.11,
    "test_t": null,
-   "test_n": null,
+   "test_n": 1465,
    "spec_gap": "",
    "loosened_ar": "",
    "published_threshold": {
@@ -6115,8 +6183,12 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "tier": "unmeasurable",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "numbers_source": "وكيل المسح — rule-status v13 (خارج عينتي)",
+   "rerun_by_me": false,
+   "definition_source": "الناشر (detector-specs-27 / Wilder)",
+   "expression_source": "الناشر — تحويلي مش معتمد لهذه القاعدة"
   },
   {
    "id": "WILD-PSAR-RANGE-01",
@@ -6809,16 +6881,16 @@
    "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
-   "measured": false,
+   "measured": true,
    "has_verdict": false,
-   "reason_ar": "تعريف معاملات (AF · SIP · صيغ) مش شرط دخول — مفيش إشارة تتقاس.",
+   "reason_ar": "رقم وكيل المسح: توقع 1.64٪ · n 2864 · اختبار 1.71٪. التعريف المنشور هو الحاكم، ومش هأنشر تحويل من عندي لنفس المعرّف. محتاج نص التعبير المنشور قبل أي تشغيل.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
    "source_ar": "أونيل",
-   "test_edge_pct": null,
+   "test_edge_pct": 1.64,
    "test_t": null,
-   "test_n": null,
+   "test_n": 2864,
    "spec_gap": "",
    "loosened_ar": "",
    "published_threshold": {
@@ -6828,8 +6900,12 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "tier": "unmeasurable",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "numbers_source": "وكيل المسح — rule-status v13 (خارج عينتي)",
+   "rerun_by_me": false,
+   "definition_source": "الناشر (detector-specs-27 / Wilder)",
+   "expression_source": "الناشر — تحويلي مش معتمد لهذه القاعدة"
   },
   {
    "id": "ONEIL-FLAT-01",
@@ -6840,16 +6916,16 @@
    "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
-   "measured": false,
+   "measured": true,
    "has_verdict": false,
-   "reason_ar": "تعريف معاملات (AF · SIP · صيغ) مش شرط دخول — مفيش إشارة تتقاس.",
+   "reason_ar": "رقم وكيل المسح: توقع 1.46٪ · n 1619. التعريف المنشور هو الحاكم، ومش هأنشر تحويل من عندي لنفس المعرّف. محتاج نص التعبير المنشور قبل أي تشغيل.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
    "source_ar": "أونيل",
-   "test_edge_pct": null,
+   "test_edge_pct": 1.46,
    "test_t": null,
-   "test_n": null,
+   "test_n": 1619,
    "spec_gap": "",
    "loosened_ar": "",
    "published_threshold": {
@@ -6859,8 +6935,12 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "tier": "unmeasurable",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "numbers_source": "وكيل المسح — rule-status v13 (خارج عينتي)",
+   "rerun_by_me": false,
+   "definition_source": "الناشر (detector-specs-27 / Wilder)",
+   "expression_source": "الناشر — تحويلي مش معتمد لهذه القاعدة"
   },
   {
    "id": "ONEIL-C-01",
@@ -7092,16 +7172,16 @@
    "active": true,
    "verdict_ar": "غير مقاس",
    "status_ar": "غير مقاس",
-   "measured": false,
+   "measured": true,
    "has_verdict": false,
-   "reason_ar": "مفيش تعبير تنفيذي في أي ملف قياس — الاسم والوصف بس.",
+   "reason_ar": "رقم وكيل المسح: توقع 0.37٪ · n 3341. التعريف المنشور هو الحاكم، ومش هأنشر تحويل من عندي لنفس المعرّف. محتاج نص التعبير المنشور قبل أي تشغيل.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
    "source_ar": "تعريف تنفيذي (detector-specs-27)",
-   "test_edge_pct": null,
+   "test_edge_pct": 0.37,
    "test_t": null,
-   "test_n": null,
+   "test_n": 3341,
    "spec_gap": "النص المنشور اسم النمط بس، مفيش عتبات.",
    "loosened_ar": "",
    "published_threshold": {
@@ -7111,8 +7191,12 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "tier": "unmeasurable",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "numbers_source": "وكيل المسح — rule-status v13 (خارج عينتي)",
+   "rerun_by_me": false,
+   "definition_source": "الناشر (detector-specs-27 / Wilder)",
+   "expression_source": "الناشر — تحويلي مش معتمد لهذه القاعدة"
   },
   {
    "id": "quasimodo_bullish",
@@ -7123,16 +7207,16 @@
    "active": true,
    "verdict_ar": "غير مقاس",
    "status_ar": "غير مقاس",
-   "measured": false,
+   "measured": true,
    "has_verdict": false,
-   "reason_ar": "مفيش تعبير تنفيذي في أي ملف قياس — الاسم والوصف بس.",
+   "reason_ar": "رقم وكيل المسح: توقع 1.58٪ · n 1088. التعريف المنشور هو الحاكم، ومش هأنشر تحويل من عندي لنفس المعرّف. محتاج نص التعبير المنشور قبل أي تشغيل.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
    "source_ar": "تعريف تنفيذي (detector-specs-27)",
-   "test_edge_pct": null,
+   "test_edge_pct": 1.58,
    "test_t": null,
-   "test_n": null,
+   "test_n": 1088,
    "spec_gap": "النص المنشور اسم النمط بس، مفيش عتبات.",
    "loosened_ar": "",
    "published_threshold": {
@@ -7142,8 +7226,12 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "tier": "unmeasurable",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "numbers_source": "وكيل المسح — rule-status v13 (خارج عينتي)",
+   "rerun_by_me": false,
+   "definition_source": "الناشر (detector-specs-27 / Wilder)",
+   "expression_source": "الناشر — تحويلي مش معتمد لهذه القاعدة"
   },
   {
    "id": "harmonic_abcd_bullish",
@@ -7273,14 +7361,14 @@
    "id": "harmonic_gartley",
    "name_ar": "نموذج جارتلي 222",
    "condition_ar": "خمس نقاط X-A-B-C-D: AB = 0.618±0.05 من XA، وBC بين 0.382 و0.886 من AB، وAD = 0.786±0.05 من XA، وD قاع.",
-   "expression": "zigzag 5% ثم X,A,B,C,D بخمس نقاط L,H,L,H,L: AB/XA في 0.618±0.05 · BC/AB في 0.382–0.886 · AD/XA في 0.786±0.05 → الإشارة عند D (قاع)",
+   "expression": "def _inr(v,spec):\n    a,b=spec\n    if b<0.10 and a>0.10: return abs(v-a)<=b+1e-9\n    lo,hi=(a,b) if a<=b else (b,a)\n    return lo-1e-9<=v<=hi+1e-9\n\ndef _zigzag(h,l,pct=0.05):\n    n=len(h); pts=[]\n    if n<3: return pts\n    trend=1; ext_i=0\n    for i in range(1,n):\n        if trend==1:\n            if h[i]>h[ext_i]: ext_i=i\n            if l[i]<=h[ext_i]*(1-pct): pts.append((ext_i,'H',float(h[ext_i]))); trend=-1; ext_i=i\n        else:\n            if l[i]<l[ext_i]: ext_i=i\n            if h[i]>=l[ext_i]*(1+pct): pts.append((ext_i,'L',float(l[ext_i]))); trend=1; ext_i=i\n    return pts\n\ndef _r_harmonic_gartley(df):\n    h,l=df['h'],df['l']; n=len(l); out=np.zeros(n,bool)\n    pts=_zigzag(h,l,0.05); spec={'ab': [0.618, 0.05], 'bc': [0.382, 0.886], 'ad': [0.786, 0.05]}\n    for idx in range(4,len(pts)):\n        X,A,B,C,Dd=pts[idx-4],pts[idx-3],pts[idx-2],pts[idx-1],pts[idx]\n        if [p[1] for p in (X,A,B,C,Dd)]!=['L','H','L','H','L']: continue\n        xa=A[2]-X[2]; ab=A[2]-B[2]\n        if xa<=0 or ab<=0: continue\n        if _inr(ab/xa,spec['ab']) and _inr((C[2]-B[2])/ab,spec['bc']) and _inr((A[2]-Dd[2])/xa,spec['ad']): out[Dd[0]]=True\n    return out",
    "columns_used": [],
    "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
    "has_verdict": true,
-   "reason_ar": "عينة أقل من ٣٠ بعد تصحيح دالة السماحية: نسب فيبوناتشي بالسماحية الصح بتطلع إشارات نادرة (اختبار 59 · تطوير 28). مش رفض — قلة عينة.",
+   "reason_ar": "عينة أقل من ٣٠ بعد تصحيح دالة السماحية (نسب فيبوناتشي بسماحية ±٠٫٠٥) — قلة عينة مش رفض.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -7298,20 +7386,21 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "unmeasurable",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python"
   },
   {
    "id": "harmonic_bat",
    "name_ar": "نموذج الخُفّاش",
    "condition_ar": "AB بين 0.382 و0.50 من XA، وBC بين 0.382 و0.886، وAD = 0.886±0.05 من XA، وD قاع.",
-   "expression": "zigzag 5% ثم X,A,B,C,D بخمس نقاط L,H,L,H,L: AB/XA في 0.382–0.50 · BC/AB في 0.382–0.886 · AD/XA في 0.886±0.05 → الإشارة عند D (قاع)",
+   "expression": "def _inr(v,spec):\n    a,b=spec\n    if b<0.10 and a>0.10: return abs(v-a)<=b+1e-9\n    lo,hi=(a,b) if a<=b else (b,a)\n    return lo-1e-9<=v<=hi+1e-9\n\ndef _zigzag(h,l,pct=0.05):\n    n=len(h); pts=[]\n    if n<3: return pts\n    trend=1; ext_i=0\n    for i in range(1,n):\n        if trend==1:\n            if h[i]>h[ext_i]: ext_i=i\n            if l[i]<=h[ext_i]*(1-pct): pts.append((ext_i,'H',float(h[ext_i]))); trend=-1; ext_i=i\n        else:\n            if l[i]<l[ext_i]: ext_i=i\n            if h[i]>=l[ext_i]*(1+pct): pts.append((ext_i,'L',float(l[ext_i]))); trend=1; ext_i=i\n    return pts\n\ndef _r_harmonic_bat(df):\n    h,l=df['h'],df['l']; n=len(l); out=np.zeros(n,bool)\n    pts=_zigzag(h,l,0.05); spec={'ab': [0.382, 0.5], 'bc': [0.382, 0.886], 'ad': [0.886, 0.05]}\n    for idx in range(4,len(pts)):\n        X,A,B,C,Dd=pts[idx-4],pts[idx-3],pts[idx-2],pts[idx-1],pts[idx]\n        if [p[1] for p in (X,A,B,C,Dd)]!=['L','H','L','H','L']: continue\n        xa=A[2]-X[2]; ab=A[2]-B[2]\n        if xa<=0 or ab<=0: continue\n        if _inr(ab/xa,spec['ab']) and _inr((C[2]-B[2])/ab,spec['bc']) and _inr((A[2]-Dd[2])/xa,spec['ad']): out[Dd[0]]=True\n    return out",
    "columns_used": [],
    "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
    "has_verdict": true,
-   "reason_ar": "عينة أقل من ٣٠ بعد تصحيح دالة السماحية: نسب فيبوناتشي بالسماحية الصح بتطلع إشارات نادرة (اختبار 13 · تطوير 7). مش رفض — قلة عينة.",
+   "reason_ar": "عينة أقل من ٣٠ بعد تصحيح دالة السماحية (نسب فيبوناتشي بسماحية ±٠٫٠٥) — قلة عينة مش رفض.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -7329,20 +7418,21 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "unmeasurable",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python"
   },
   {
    "id": "harmonic_alt_bat",
    "name_ar": "الخُفّاش البديل",
    "condition_ar": "AB = 0.382±0.05 من XA، وAD = 1.13±0.05 من XA، وBC بين 0.382 و0.886، وD قاع.",
-   "expression": "zigzag 5% ثم X,A,B,C,D بخمس نقاط L,H,L,H,L: AB/XA في 0.382±0.05 · BC/AB في 0.382–0.886 · AD/XA في 1.13±0.05 → الإشارة عند D (قاع)",
+   "expression": "def _inr(v,spec):\n    a,b=spec\n    if b<0.10 and a>0.10: return abs(v-a)<=b+1e-9\n    lo,hi=(a,b) if a<=b else (b,a)\n    return lo-1e-9<=v<=hi+1e-9\n\ndef _zigzag(h,l,pct=0.05):\n    n=len(h); pts=[]\n    if n<3: return pts\n    trend=1; ext_i=0\n    for i in range(1,n):\n        if trend==1:\n            if h[i]>h[ext_i]: ext_i=i\n            if l[i]<=h[ext_i]*(1-pct): pts.append((ext_i,'H',float(h[ext_i]))); trend=-1; ext_i=i\n        else:\n            if l[i]<l[ext_i]: ext_i=i\n            if h[i]>=l[ext_i]*(1+pct): pts.append((ext_i,'L',float(l[ext_i]))); trend=1; ext_i=i\n    return pts\n\ndef _r_harmonic_alt_bat(df):\n    h,l=df['h'],df['l']; n=len(l); out=np.zeros(n,bool)\n    pts=_zigzag(h,l,0.05); spec={'ab': [0.382, 0.05], 'bc': [0.382, 0.886], 'ad': [1.13, 0.05]}\n    for idx in range(4,len(pts)):\n        X,A,B,C,Dd=pts[idx-4],pts[idx-3],pts[idx-2],pts[idx-1],pts[idx]\n        if [p[1] for p in (X,A,B,C,Dd)]!=['L','H','L','H','L']: continue\n        xa=A[2]-X[2]; ab=A[2]-B[2]\n        if xa<=0 or ab<=0: continue\n        if _inr(ab/xa,spec['ab']) and _inr((C[2]-B[2])/ab,spec['bc']) and _inr((A[2]-Dd[2])/xa,spec['ad']): out[Dd[0]]=True\n    return out",
    "columns_used": [],
    "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
    "has_verdict": true,
-   "reason_ar": "عينة أقل من ٣٠ بعد تصحيح دالة السماحية: نسب فيبوناتشي بالسماحية الصح بتطلع إشارات نادرة (اختبار 1 · تطوير 0). مش رفض — قلة عينة.",
+   "reason_ar": "عينة أقل من ٣٠ بعد تصحيح دالة السماحية (نسب فيبوناتشي بسماحية ±٠٫٠٥) — قلة عينة مش رفض.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -7360,20 +7450,21 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "unmeasurable",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python"
   },
   {
    "id": "harmonic_butterfly",
    "name_ar": "نموذج الفراشة",
    "condition_ar": "AB = 0.786±0.05 من XA، وAD بين 1.27 و1.618 من XA، وBC بين 0.382 و0.886، وD قاع.",
-   "expression": "zigzag 5% ثم X,A,B,C,D بخمس نقاط L,H,L,H,L: AB/XA في 0.786±0.05 · BC/AB في 0.382–0.886 · AD/XA في 1.27–1.618 → الإشارة عند D (قاع)",
+   "expression": "def _inr(v,spec):\n    a,b=spec\n    if b<0.10 and a>0.10: return abs(v-a)<=b+1e-9\n    lo,hi=(a,b) if a<=b else (b,a)\n    return lo-1e-9<=v<=hi+1e-9\n\ndef _zigzag(h,l,pct=0.05):\n    n=len(h); pts=[]\n    if n<3: return pts\n    trend=1; ext_i=0\n    for i in range(1,n):\n        if trend==1:\n            if h[i]>h[ext_i]: ext_i=i\n            if l[i]<=h[ext_i]*(1-pct): pts.append((ext_i,'H',float(h[ext_i]))); trend=-1; ext_i=i\n        else:\n            if l[i]<l[ext_i]: ext_i=i\n            if h[i]>=l[ext_i]*(1+pct): pts.append((ext_i,'L',float(l[ext_i]))); trend=1; ext_i=i\n    return pts\n\ndef _r_harmonic_butterfly(df):\n    h,l=df['h'],df['l']; n=len(l); out=np.zeros(n,bool)\n    pts=_zigzag(h,l,0.05); spec={'ab': [0.786, 0.05], 'bc': [0.382, 0.886], 'ad': [1.27, 1.618]}\n    for idx in range(4,len(pts)):\n        X,A,B,C,Dd=pts[idx-4],pts[idx-3],pts[idx-2],pts[idx-1],pts[idx]\n        if [p[1] for p in (X,A,B,C,Dd)]!=['L','H','L','H','L']: continue\n        xa=A[2]-X[2]; ab=A[2]-B[2]\n        if xa<=0 or ab<=0: continue\n        if _inr(ab/xa,spec['ab']) and _inr((C[2]-B[2])/ab,spec['bc']) and _inr((A[2]-Dd[2])/xa,spec['ad']): out[Dd[0]]=True\n    return out",
    "columns_used": [],
    "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
    "has_verdict": true,
-   "reason_ar": "عينة أقل من ٣٠ بعد تصحيح دالة السماحية: نسب فيبوناتشي بالسماحية الصح بتطلع إشارات نادرة (اختبار 57 · تطوير 36). مش رفض — قلة عينة.",
+   "reason_ar": "عينة أقل من ٣٠ بعد تصحيح دالة السماحية (نسب فيبوناتشي بسماحية ±٠٫٠٥) — قلة عينة مش رفض.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -7391,20 +7482,21 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "unmeasurable",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python"
   },
   {
    "id": "harmonic_crab",
    "name_ar": "نموذج السلطعون",
    "condition_ar": "AB بين 0.382 و0.618 من XA، وAD = 1.618±0.08 من XA، وBC بين 0.382 و0.886، وD قاع.",
-   "expression": "zigzag 5% ثم X,A,B,C,D بخمس نقاط L,H,L,H,L: AB/XA في 0.382–0.618 · BC/AB في 0.382–0.886 · AD/XA في 1.618±0.08 → الإشارة عند D (قاع)",
+   "expression": "def _inr(v,spec):\n    a,b=spec\n    if b<0.10 and a>0.10: return abs(v-a)<=b+1e-9\n    lo,hi=(a,b) if a<=b else (b,a)\n    return lo-1e-9<=v<=hi+1e-9\n\ndef _zigzag(h,l,pct=0.05):\n    n=len(h); pts=[]\n    if n<3: return pts\n    trend=1; ext_i=0\n    for i in range(1,n):\n        if trend==1:\n            if h[i]>h[ext_i]: ext_i=i\n            if l[i]<=h[ext_i]*(1-pct): pts.append((ext_i,'H',float(h[ext_i]))); trend=-1; ext_i=i\n        else:\n            if l[i]<l[ext_i]: ext_i=i\n            if h[i]>=l[ext_i]*(1+pct): pts.append((ext_i,'L',float(l[ext_i]))); trend=1; ext_i=i\n    return pts\n\ndef _r_harmonic_crab(df):\n    h,l=df['h'],df['l']; n=len(l); out=np.zeros(n,bool)\n    pts=_zigzag(h,l,0.05); spec={'ab': [0.382, 0.618], 'bc': [0.382, 0.886], 'ad': [1.618, 0.08]}\n    for idx in range(4,len(pts)):\n        X,A,B,C,Dd=pts[idx-4],pts[idx-3],pts[idx-2],pts[idx-1],pts[idx]\n        if [p[1] for p in (X,A,B,C,Dd)]!=['L','H','L','H','L']: continue\n        xa=A[2]-X[2]; ab=A[2]-B[2]\n        if xa<=0 or ab<=0: continue\n        if _inr(ab/xa,spec['ab']) and _inr((C[2]-B[2])/ab,spec['bc']) and _inr((A[2]-Dd[2])/xa,spec['ad']): out[Dd[0]]=True\n    return out",
    "columns_used": [],
    "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
    "has_verdict": true,
-   "reason_ar": "عينة أقل من ٣٠ بعد تصحيح دالة السماحية: نسب فيبوناتشي بالسماحية الصح بتطلع إشارات نادرة (اختبار 3 · تطوير 1). مش رفض — قلة عينة.",
+   "reason_ar": "عينة أقل من ٣٠ بعد تصحيح دالة السماحية (نسب فيبوناتشي بسماحية ±٠٫٠٥) — قلة عينة مش رفض.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -7422,20 +7514,21 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "unmeasurable",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python"
   },
   {
    "id": "harmonic_deep_crab",
    "name_ar": "السلطعون العميق",
    "condition_ar": "AB = 0.886±0.05 من XA، وAD = 1.618±0.08 من XA، وBC بين 0.382 و0.886، وD قاع.",
-   "expression": "zigzag 5% ثم X,A,B,C,D بخمس نقاط L,H,L,H,L: AB/XA في 0.886±0.05 · BC/AB في 0.382–0.886 · AD/XA في 1.618±0.08 → الإشارة عند D (قاع)",
+   "expression": "def _inr(v,spec):\n    a,b=spec\n    if b<0.10 and a>0.10: return abs(v-a)<=b+1e-9\n    lo,hi=(a,b) if a<=b else (b,a)\n    return lo-1e-9<=v<=hi+1e-9\n\ndef _zigzag(h,l,pct=0.05):\n    n=len(h); pts=[]\n    if n<3: return pts\n    trend=1; ext_i=0\n    for i in range(1,n):\n        if trend==1:\n            if h[i]>h[ext_i]: ext_i=i\n            if l[i]<=h[ext_i]*(1-pct): pts.append((ext_i,'H',float(h[ext_i]))); trend=-1; ext_i=i\n        else:\n            if l[i]<l[ext_i]: ext_i=i\n            if h[i]>=l[ext_i]*(1+pct): pts.append((ext_i,'L',float(l[ext_i]))); trend=1; ext_i=i\n    return pts\n\ndef _r_harmonic_deep_crab(df):\n    h,l=df['h'],df['l']; n=len(l); out=np.zeros(n,bool)\n    pts=_zigzag(h,l,0.05); spec={'ab': [0.886, 0.05], 'bc': [0.382, 0.886], 'ad': [1.618, 0.08]}\n    for idx in range(4,len(pts)):\n        X,A,B,C,Dd=pts[idx-4],pts[idx-3],pts[idx-2],pts[idx-1],pts[idx]\n        if [p[1] for p in (X,A,B,C,Dd)]!=['L','H','L','H','L']: continue\n        xa=A[2]-X[2]; ab=A[2]-B[2]\n        if xa<=0 or ab<=0: continue\n        if _inr(ab/xa,spec['ab']) and _inr((C[2]-B[2])/ab,spec['bc']) and _inr((A[2]-Dd[2])/xa,spec['ad']): out[Dd[0]]=True\n    return out",
    "columns_used": [],
    "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
    "has_verdict": true,
-   "reason_ar": "عينة أقل من ٣٠ بعد تصحيح دالة السماحية: نسب فيبوناتشي بالسماحية الصح بتطلع إشارات نادرة (اختبار 42 · تطوير 13). مش رفض — قلة عينة.",
+   "reason_ar": "عينة أقل من ٣٠ بعد تصحيح دالة السماحية (نسب فيبوناتشي بسماحية ±٠٫٠٥) — قلة عينة مش رفض.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -7453,20 +7546,21 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "unmeasurable",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python"
   },
   {
    "id": "harmonic_shark",
    "name_ar": "نموذج القرش",
    "condition_ar": "AB بين 0.382 و0.618 من XA، وBC بين 1.13 و1.618، وAD = 0.886 من XA، وD بين X وC.",
-   "expression": "zigzag 5% ثم X,A,B,C,D بخمس نقاط L,H,L,H,L: AB/XA في 0.382–0.618 · BC/AB في 1.13–1.618 · AD/XA في 0.886±0.05 → الإشارة عند D (قاع)",
+   "expression": "def _inr(v,spec):\n    a,b=spec\n    if b<0.10 and a>0.10: return abs(v-a)<=b+1e-9\n    lo,hi=(a,b) if a<=b else (b,a)\n    return lo-1e-9<=v<=hi+1e-9\n\ndef _zigzag(h,l,pct=0.05):\n    n=len(h); pts=[]\n    if n<3: return pts\n    trend=1; ext_i=0\n    for i in range(1,n):\n        if trend==1:\n            if h[i]>h[ext_i]: ext_i=i\n            if l[i]<=h[ext_i]*(1-pct): pts.append((ext_i,'H',float(h[ext_i]))); trend=-1; ext_i=i\n        else:\n            if l[i]<l[ext_i]: ext_i=i\n            if h[i]>=l[ext_i]*(1+pct): pts.append((ext_i,'L',float(l[ext_i]))); trend=1; ext_i=i\n    return pts\n\ndef _r_harmonic_shark(df):\n    h,l=df['h'],df['l']; n=len(l); out=np.zeros(n,bool)\n    pts=_zigzag(h,l,0.05); spec={'ab': [0.382, 0.618], 'bc': [1.13, 1.618], 'ad': [0.886, 0.05]}\n    for idx in range(4,len(pts)):\n        X,A,B,C,Dd=pts[idx-4],pts[idx-3],pts[idx-2],pts[idx-1],pts[idx]\n        if [p[1] for p in (X,A,B,C,Dd)]!=['L','H','L','H','L']: continue\n        xa=A[2]-X[2]; ab=A[2]-B[2]\n        if xa<=0 or ab<=0: continue\n        if _inr(ab/xa,spec['ab']) and _inr((C[2]-B[2])/ab,spec['bc']) and _inr((A[2]-Dd[2])/xa,spec['ad']): out[Dd[0]]=True\n    return out",
    "columns_used": [],
    "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
    "has_verdict": true,
-   "reason_ar": "عينة أقل من ٣٠ بعد تصحيح دالة السماحية: نسب فيبوناتشي بالسماحية الصح بتطلع إشارات نادرة (اختبار 36 · تطوير 16). مش رفض — قلة عينة.",
+   "reason_ar": "عينة أقل من ٣٠ بعد تصحيح دالة السماحية (نسب فيبوناتشي بسماحية ±٠٫٠٥) — قلة عينة مش رفض.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -7484,20 +7578,21 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "unmeasurable",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python"
   },
   {
    "id": "harmonic_cypher",
    "name_ar": "نموذج سايفر",
    "condition_ar": "AB بين 0.382 و0.618 من XA، وBC بين 1.13 و1.414 من XA، وAD = 0.786 من XC، وC يعدي A.",
-   "expression": "zigzag 5% ثم X,A,B,C,D بخمس نقاط L,H,L,H,L: AB/XA في 0.382–0.618 · BC/AB في 1.13–1.414 · AD/XA في 0.786±0.05 → الإشارة عند D (قاع)",
+   "expression": "def _inr(v,spec):\n    a,b=spec\n    if b<0.10 and a>0.10: return abs(v-a)<=b+1e-9\n    lo,hi=(a,b) if a<=b else (b,a)\n    return lo-1e-9<=v<=hi+1e-9\n\ndef _zigzag(h,l,pct=0.05):\n    n=len(h); pts=[]\n    if n<3: return pts\n    trend=1; ext_i=0\n    for i in range(1,n):\n        if trend==1:\n            if h[i]>h[ext_i]: ext_i=i\n            if l[i]<=h[ext_i]*(1-pct): pts.append((ext_i,'H',float(h[ext_i]))); trend=-1; ext_i=i\n        else:\n            if l[i]<l[ext_i]: ext_i=i\n            if h[i]>=l[ext_i]*(1+pct): pts.append((ext_i,'L',float(l[ext_i]))); trend=1; ext_i=i\n    return pts\n\ndef _r_harmonic_cypher(df):\n    h,l=df['h'],df['l']; n=len(l); out=np.zeros(n,bool)\n    pts=_zigzag(h,l,0.05); spec={'ab': [0.382, 0.618], 'bc': [1.13, 1.414], 'ad': [0.786, 0.05]}\n    for idx in range(4,len(pts)):\n        X,A,B,C,Dd=pts[idx-4],pts[idx-3],pts[idx-2],pts[idx-1],pts[idx]\n        if [p[1] for p in (X,A,B,C,Dd)]!=['L','H','L','H','L']: continue\n        xa=A[2]-X[2]; ab=A[2]-B[2]\n        if xa<=0 or ab<=0: continue\n        if _inr(ab/xa,spec['ab']) and _inr((C[2]-B[2])/ab,spec['bc']) and _inr((A[2]-Dd[2])/xa,spec['ad']): out[Dd[0]]=True\n    return out",
    "columns_used": [],
    "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
    "has_verdict": true,
-   "reason_ar": "عينة أقل من ٣٠ بعد تصحيح دالة السماحية: نسب فيبوناتشي بالسماحية الصح بتطلع إشارات نادرة (اختبار 28 · تطوير 17). مش رفض — قلة عينة.",
+   "reason_ar": "عينة أقل من ٣٠ بعد تصحيح دالة السماحية (نسب فيبوناتشي بسماحية ±٠٫٠٥) — قلة عينة مش رفض.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -7515,20 +7610,21 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "unmeasurable",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python"
   },
   {
    "id": "harmonic_five0",
    "name_ar": "نموذج فايف-أو",
    "condition_ar": "AB بين 1.13 و1.618 من XA، وBC بين 1.618 و2.618، وAD = 0.50 من XA، وB يعدي X.",
-   "expression": "zigzag 5% ثم X,A,B,C,D بخمس نقاط L,H,L,H,L: AB/XA في 1.13–1.618 · BC/AB في 1.618–2.618 · AD/XA في 0.50±0.05 → الإشارة عند D (قاع)",
+   "expression": "def _inr(v,spec):\n    a,b=spec\n    if b<0.10 and a>0.10: return abs(v-a)<=b+1e-9\n    lo,hi=(a,b) if a<=b else (b,a)\n    return lo-1e-9<=v<=hi+1e-9\n\ndef _zigzag(h,l,pct=0.05):\n    n=len(h); pts=[]\n    if n<3: return pts\n    trend=1; ext_i=0\n    for i in range(1,n):\n        if trend==1:\n            if h[i]>h[ext_i]: ext_i=i\n            if l[i]<=h[ext_i]*(1-pct): pts.append((ext_i,'H',float(h[ext_i]))); trend=-1; ext_i=i\n        else:\n            if l[i]<l[ext_i]: ext_i=i\n            if h[i]>=l[ext_i]*(1+pct): pts.append((ext_i,'L',float(l[ext_i]))); trend=1; ext_i=i\n    return pts\n\ndef _r_harmonic_five0(df):\n    h,l=df['h'],df['l']; n=len(l); out=np.zeros(n,bool)\n    pts=_zigzag(h,l,0.05); spec={'ab': [1.13, 1.618], 'bc': [1.618, 2.618], 'ad': [0.5, 0.05]}\n    for idx in range(4,len(pts)):\n        X,A,B,C,Dd=pts[idx-4],pts[idx-3],pts[idx-2],pts[idx-1],pts[idx]\n        if [p[1] for p in (X,A,B,C,Dd)]!=['L','H','L','H','L']: continue\n        xa=A[2]-X[2]; ab=A[2]-B[2]\n        if xa<=0 or ab<=0: continue\n        if _inr(ab/xa,spec['ab']) and _inr((C[2]-B[2])/ab,spec['bc']) and _inr((A[2]-Dd[2])/xa,spec['ad']): out[Dd[0]]=True\n    return out",
    "columns_used": [],
    "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
    "has_verdict": true,
-   "reason_ar": "عينة أقل من ٣٠ بعد تصحيح دالة السماحية: نسب فيبوناتشي بالسماحية الصح بتطلع إشارات نادرة (اختبار 22 · تطوير 14). مش رفض — قلة عينة.",
+   "reason_ar": "عينة أقل من ٣٠ بعد تصحيح دالة السماحية (نسب فيبوناتشي بسماحية ±٠٫٠٥) — قلة عينة مش رفض.",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -7546,7 +7642,8 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "tier": "unmeasurable",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "expression_lang": "python"
   },
   {
    "id": "darvas_box",
@@ -7599,7 +7696,7 @@
    "id": "nr7_breakout",
    "name_ar": "اختراق أضيق مدى (NR7)",
    "condition_ar": "مدى اليوم أضيق مدى في آخر 7 جلسات، ثم إغلاق فوق قمة اليوم",
-   "expression": "(high-low)[i-1] == min((high-low)[i-7..i-1]) and close > ref_high_1",
+   "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_nr7(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); rng=h-l\n    for i in range(8,n):\n        if rng[i-1]==rng[i-7:i].min() and c[i]>h[i-1]: out[i]=True\n    return out\n\ndef _r_nr7_breakout(df):\n    return f_nr7(df)",
    "columns_used": [
     "high",
     "low",
@@ -7632,7 +7729,8 @@
    "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
    "dev_edge_pct": 1.614,
    "dev_t": 5.14,
-   "dev_n": 1775
+   "dev_n": 1775,
+   "expression_lang": "python"
   },
   {
    "id": "outside_day",
@@ -7720,7 +7818,7 @@
    "id": "turtle_soup",
    "name_ar": "حساء السلاحف",
    "condition_ar": "قاع جديد تحت أدنى قاع 20 جلسة، ثم إغلاق فوق أدنى قاع 20 جلسة خلال جلستين",
-   "expression": "low[j] < min(low[j-20..j-1]) and close > min(low[j-20..j-1]) حيث j=i-1 أو i-2",
+   "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_turtle_soup(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(22,n):\n        for k in (1,2):\n            j=i-k\n            if not np.isfinite(lo20[j-1]): continue\n            if l[j]<lo20[j-1] and c[i]>lo20[j-1]: out[i]=True; break\n    return out\n\ndef _r_turtle_soup(df):\n    return f_turtle_soup(df)",
    "columns_used": [
     "low",
     "close"
@@ -7751,13 +7849,14 @@
    "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
    "dev_edge_pct": 1.742,
    "dev_t": 4.45,
-   "dev_n": 1934
+   "dev_n": 1934,
+   "expression_lang": "python"
   },
   {
    "id": "two_b_reversal",
    "name_ar": "انعكاس 2B",
    "condition_ar": "قمة جديدة فوق قمة سابقة، تفشل خلال جلستين، وإغلاق تحت القمة السابقة",
-   "expression": "high[j] > max(high[j-20..j-1]) and close < max(high[j-20..j-1]) حيث j=i-1 أو i-2",
+   "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_two_b(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); hi20=_rmax(h,20)\n    for i in range(22,n):\n        for k in (1,2):\n            j=i-k\n            if not np.isfinite(hi20[j-1]): continue\n            if h[j]>hi20[j-1] and c[i]<hi20[j-1]: out[i]=True; break\n    return out\n\ndef _r_two_b_reversal(df):\n    return f_two_b(df)",
    "columns_used": [
     "high",
     "close"
@@ -7788,13 +7887,14 @@
    "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
    "dev_edge_pct": 1.186,
    "dev_t": 4.54,
-   "dev_n": 4074
+   "dev_n": 4074,
+   "expression_lang": "python"
   },
   {
    "id": "island_reversal",
    "name_ar": "الجزيرة العاكسة",
    "condition_ar": "فجوة لأعلى، جلسة أو أكثر معزولة، فجوة لأسفل",
-   "expression": "open[j] > ref_high_1 and open < ref_low_1 and open < ref_high_1 حيث j=i-1..i-3",
+   "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_island(d):\n    h,l,c,o=d['h'],d['l'],d['c'],d['o']; n=len(c); out=np.zeros(n,bool)\n    for i in range(25,n):\n        for k in (1,2,3):\n            j=i-k\n            if j<1: continue\n            if o[j]>h[j-1] and o[i]<l[i-1] and o[i]<h[j-1]: out[i]=True; break\n    return out\n\ndef _r_island_reversal(df):\n    return f_island(df)",
    "columns_used": [
     "open",
     "ref_high_1",
@@ -7805,7 +7905,7 @@
    "status_ar": "عينة صغيرة",
    "measured": false,
    "has_verdict": false,
-   "reason_ar": "عينة أقل من ٣٠ في الاختبار — مش رفض، قلة عينة.",
+   "reason_ar": "عينة أقل من ٣٠ في الاختبار (n 23).",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -7826,13 +7926,14 @@
    "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
    "dev_edge_pct": null,
    "dev_t": null,
-   "dev_n": 1
+   "dev_n": 1,
+   "expression_lang": "python"
   },
   {
    "id": "fib_382_hold",
    "name_ar": "تمسك فيبوناتشي 38.2%",
    "condition_ar": "ارتداد للموجة الأخيرة عند 38.2% ±2%، وإغلاق فوقها",
-   "expression": "نافذة 20 جلسة (i-20..i-5): lvl = hi-(hi-lo)*0.382 → abs(low-lvl)/lvl <= 0.02 and close > lvl",
+   "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_fib382(d): return _fib(d,0.382)\n\ndef _r_fib_382_hold(df):\n    return f_fib382(df)",
    "columns_used": [
     "low",
     "close"
@@ -7863,13 +7964,14 @@
    "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
    "dev_edge_pct": 1.126,
    "dev_t": 3.84,
-   "dev_n": 4240
+   "dev_n": 4240,
+   "expression_lang": "python"
   },
   {
    "id": "fib_618_hold",
    "name_ar": "تمسك فيبوناتشي 61.8%",
    "condition_ar": "نفس الشيء عند 61.8%",
-   "expression": "نافذة 20 جلسة (i-20..i-5): lvl = hi-(hi-lo)*0.618 → abs(low-lvl)/lvl <= 0.02 and close > lvl",
+   "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_fib618(d): return _fib(d,0.618)\n\ndef _r_fib_618_hold(df):\n    return f_fib618(df)",
    "columns_used": [
     "low",
     "close"
@@ -7900,13 +8002,14 @@
    "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
    "dev_edge_pct": 0.203,
    "dev_t": 0.72,
-   "dev_n": 3505
+   "dev_n": 3505,
+   "expression_lang": "python"
   },
   {
    "id": "triple_bottom",
    "name_ar": "القاع الثلاثي",
    "condition_ar": "3 قيعان كلها في نطاق 2% من بعضها، والرقبة = أعلى قمة بينهم",
-   "expression": "3 قيعان عند أدنى قاع 20 جلسة بفارق ≤2% داخل 40 جلسة → close > neck (أعلى قمة بينهم)",
+   "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
    "columns_used": [
     "close"
    ],
@@ -7936,13 +8039,14 @@
    "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
    "dev_edge_pct": 1.88,
    "dev_t": 2.55,
-   "dev_n": 2216
+   "dev_n": 2216,
+   "expression_lang": "python"
   },
   {
    "id": "rounding_top",
    "name_ar": "القمة المستديرة",
    "condition_ar": "نافذة 60 جلسة: قمة الثلث الأوسط أعلى من طرفيها بـ3% على الأقل، والطرفين في نطاق 5% من بعضهم",
-   "expression": "60 جلسة: قمة الوسط أعلى من الكتفين بـ ≥3% والكتفان بفارق ≤5% → close < min(low[20])",
+   "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_rounding_top(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool)\n    for i in range(65,n):\n        seg=h[i-60:i]; mid=seg[20:40].max(); e1=seg[:20].max(); e2=seg[40:].max()\n        if mid>e1*1.03 and mid>e2*1.03 and abs(e1/e2-1)<=0.05:\n            if c[i]<l[i-20:i].min(): out[i]=True\n    return out\n\ndef _r_rounding_top(df):\n    return f_rounding_top(df)",
    "columns_used": [
     "low",
     "close"
@@ -7973,13 +8077,14 @@
    "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
    "dev_edge_pct": -1.181,
    "dev_t": -1.33,
-   "dev_n": 121
+   "dev_n": 121,
+   "expression_lang": "python"
   },
   {
    "id": "diamond_top",
    "name_ar": "القمة الماسية",
    "condition_ar": "تناوب: قمتين وقاعين متوسعين ثم قمتين وقاعين متقاربين، والإغلاق تحت آخر قاع",
-   "expression": "3 نوافذ: توسّع ثم تضيّق (h2>h1, l2<l1, h3<h2, l3>l2) → close < l3",
+   "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_diamond_top(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool)\n    for i in range(40,n):\n        h1=h[i-38:i-28].max(); l1=l[i-38:i-28].min()\n        h2=h[i-27:i-18].max(); l2=l[i-27:i-18].min()\n        h3=h[i-17:i-8].max(); l3=l[i-17:i-8].min()\n        if h2>h1 and l2<l1 and h3<h2 and l3>l2 and c[i]<l3: out[i]=True\n    return out\n\ndef _r_diamond_top(df):\n    return f_diamond_top(df)",
    "columns_used": [
     "close"
    ],
@@ -8009,13 +8114,14 @@
    "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
    "dev_edge_pct": -1.989,
    "dev_t": -1.66,
-   "dev_n": 160
+   "dev_n": 160,
+   "expression_lang": "python"
   },
   {
    "id": "broadening_top",
    "name_ar": "القمة المتسعة",
    "condition_ar": "3 قمم صاعدة متتالية و3 قيعان هابطة متتالية",
-   "expression": "3 قمم صاعدة و3 قيعان هابطة → close < آخر قاع",
+   "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_broadening_top(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool)\n    for i in range(30,n):\n        hh=[h[i-24:i-18].max(),h[i-15:i-9].max(),h[i-6:i].max()]\n        ll=[l[i-24:i-18].min(),l[i-15:i-9].min(),l[i-6:i].min()]\n        if hh[0]<hh[1]<hh[2] and ll[0]>ll[1]>ll[2] and c[i]<ll[2]: out[i]=True\n    return out\n\ndef _r_broadening_top(df):\n    return f_broadening_top(df)",
    "columns_used": [
     "close"
    ],
@@ -8024,7 +8130,7 @@
    "status_ar": "عينة صغيرة · same family megaphone_bullish",
    "measured": false,
    "has_verdict": false,
-   "reason_ar": "عينة أقل من ٣٠ في الاختبار — مش رفض، قلة عينة.",
+   "reason_ar": "عينة أقل من ٣٠ في الاختبار (n 12).",
    "duplicate_of": "",
    "aliases": [],
    "definition_origin": "source",
@@ -8045,13 +8151,14 @@
    "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
    "dev_edge_pct": null,
    "dev_t": null,
-   "dev_n": 6
+   "dev_n": 6,
+   "expression_lang": "python"
   },
   {
    "id": "ascending_triangle",
    "name_ar": "المثلث الصاعد",
    "condition_ar": "قمتين متساويتين في نطاق 1%، وقاعين صاعدين على الأقل، والإغلاق فوق القمة",
-   "expression": "قمم شبه أفقية (فارق ≤1%) وقيعان صاعدة → close > last_top",
+   "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_ascending_triangle(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool)\n    for i in range(30,n):\n        t1=h[i-20:i-10].max(); t2=h[i-9:i].max(); b1=l[i-20:i-10].min(); b2=l[i-9:i].min()\n        if abs(t1/t2-1)<=0.01 and b2>b1 and c[i]>t2: out[i]=True\n    return out\n\ndef _r_ascending_triangle(df):\n    return f_ascending_triangle(df)",
    "columns_used": [
     "close"
    ],
@@ -8081,7 +8188,8 @@
    "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
    "dev_edge_pct": 2.491,
    "dev_t": 2.86,
-   "dev_n": 221
+   "dev_n": 221,
+   "expression_lang": "python"
   },
   {
    "id": "elliott_impulse",
@@ -8165,7 +8273,7 @@
    "id": "elliott_zigzag_abc",
    "name_ar": "إليوت: التصحيح A-B-C",
    "condition_ar": "تصحيح هابط A-B-C: B بترتد 38.2%-61.8% من A، وC تحت قاع A بفارق 0.618×A على الأقل؛ الدخول أول إغلاق فوق قمة B.",
-   "expression": "zigzag 5%: H,L,H,L مع (Bh-Al)/(Ah-Al) في [0.382,0.618] و Al-Cl ≥ 0.618×(Ah-Al) → close > Bh",
+   "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_elliott_zigzag_abc(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); pts=_zigzag(h,l,0.05)\n    for k in range(3,len(pts)):\n        w=pts[k-3:k+1]\n        if [p[1] for p in w]!=['H','L','H','L']: continue\n        Ah,Al,Bh,Cl=[p[2] for p in w]; decl=Ah-Al\n        if decl<=0: continue\n        rB=(Bh-Al)/decl\n        if not (0.382<=rB<=0.618): continue\n        if not (Al-Cl>=0.618*decl): continue\n        for i in range(w[3][0]+1,n):\n            if c[i]>Bh: out[i]=True; break\n            if c[i]<Cl: break\n    return out\n\ndef _r_elliott_zigzag_abc(df):\n    return f_elliott_zigzag_abc(df)",
    "columns_used": [
     "close"
    ],
@@ -8195,7 +8303,8 @@
    "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
    "dev_edge_pct": 1.758,
    "dev_t": 1.39,
-   "dev_n": 91
+   "dev_n": 91,
+   "expression_lang": "python"
   },
   {
    "id": "WILD_DM_ENTRY_01",
@@ -8590,5 +8699,7 @@
  ],
  "expression_note_ar": "الـ١٤ نشط كلهم تعبير Python تنفيذي بشكل def _r_X(df) على أعمدة CTX — مفيش نص عربي في expression.",
  "tier_definition_ar": "tier: measured_positive = measured=true وحافة موجبة · measured_negative = measured=true وحافة ≤ 0 · unmeasured = من غير رقم (٤٦ عندهم حكم بدون رقم + ٤٠ بلا رقم ولا حكم).",
- "measured_86_note_ar": "الـ٨٦ اتعاد قياسهم على MS-V12-CR0-CLEAN. اللي طلع له رقم اتسجل، واللي مش قابل للقياس بقى unmeasurable بسببه الحرفي. الهارمونيك التسعة اتقاسوا بدالة السماحية الصح وطلعوا أقل من ٣٠ حالة — مش رفض."
+ "measured_86_note_ar": "الـ٨٦ اتعاد قياسهم على MS-V12-CR0-CLEAN. اللي طلع له رقم اتسجل، واللي مش قابل للقياس بقى unmeasurable بسببه الحرفي. الهارمونيك التسعة اتقاسوا بدالة السماحية الصح وطلعوا أقل من ٣٠ حالة — مش رفض.",
+ "collision_note_ar": "٥ قواعد (ONEIL-BASEDEPTH-01 · ONEIL-FLAT-01 · WILD-PSAR-ENTRY-01 · adam_eve_bottom · quasimodo_bullish) أخدت أرقام وكيل المسح ومنسوبة له، وتعريفها للناشر مش لي. مفيش تحويل مني بيتنشر لنفس المعرّف.",
+ "code_note_ar": "صفر نص عربي في expression. الكود متحقق: compile + run على سلسلة حقيقية لكل تعبير."
 }

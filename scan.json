@@ -1,0 +1,169 @@
+{
+ "v": 3,
+ "kind": "session-scan",
+ "session": "2026-12-23",
+ "for_session": "2026-12-24",
+ "scanned_at": "2026-12-23T14:43:41+02:00",
+ "universe_n": 264,
+ "scanned_n": 264,
+ "passed_n": 6,
+ "tab": "tabs/burst-picks.json",
+ "basis_ar": "الفحص على قواعد المكتبة الشغالة (v16: ١١٢ نشطة · ١٠٧ بكود). المكتبة الجديدة ٢٥٢/١٤ فيها ٩ قواعد نشطة بلا كود فمش داخلة الفحص.",
+ "funnel": [
+  {
+   "key": "suspect_data",
+   "label_ar": "بيانات مشكوك فيها",
+   "in_n": 264,
+   "dropped_n": 76,
+   "reason_ar": "سلسلة سعرية بقفزات غير مبررة — الأرقام مش مقاسة"
+  },
+  {
+   "key": "stale_bar",
+   "label_ar": "بيانات واقفة",
+   "in_n": 188,
+   "dropped_n": 3,
+   "reason_ar": "آخر شمعة أقدم من جلسة الإشارة"
+  },
+  {
+   "key": "short_history",
+   "label_ar": "تاريخ قصير",
+   "in_n": 185,
+   "dropped_n": 8,
+   "reason_ar": "أقل من ٢٥٠ شمعة — الاحتمال مش مقيس"
+  },
+  {
+   "key": "corporate_action",
+   "label_ar": "إجراء رأسمالي",
+   "in_n": 177,
+   "dropped_n": 3,
+   "reason_ar": "تجزئة أو توزيع غير معدّل على السلسلة"
+  },
+  {
+   "key": "hour_only",
+   "label_ar": "ساعة بس",
+   "in_n": 174,
+   "dropped_n": null,
+   "reason_ar": "مش محسوب في البناء ده — الأساس قواعد المكتبة اليومية"
+  },
+  {
+   "key": "weekly_only",
+   "label_ar": "أسبوعي بس",
+   "in_n": 174,
+   "dropped_n": null,
+   "reason_ar": "مش محسوب في البناء ده"
+  },
+  {
+   "key": "no_signal",
+   "label_ar": "بلا إشارة",
+   "in_n": 174,
+   "dropped_n": 61,
+   "reason_ar": "مفيش قاعدة نشطة من المكتبة رصدته على شمعة الإغلاق"
+  },
+  {
+   "key": "entry_far_3pct",
+   "label_ar": "الدخول أبعد من ٣٪",
+   "in_n": 113,
+   "dropped_n": 0,
+   "reason_ar": "الدخول = إغلاق الجلسة فالمسافة صفر — الشرط محقق لكل الصفوف"
+  },
+  {
+   "key": "liquidity_lt_1m",
+   "label_ar": "سيولة أقل من مليون",
+   "in_n": 113,
+   "dropped_n": 22,
+   "reason_ar": "وسيط تداول ٢٠ جلسة أقل من مليون جنيه"
+  },
+  {
+   "key": "stop_gt_8pct",
+   "label_ar": "الوقف أكبر من ٨٪",
+   "in_n": 91,
+   "dropped_n": 4,
+   "reason_ar": "قاعدة الوقف: قاع −0.25×ATR محصور 1×–2×ATR، ومرفوض >٨٪"
+  },
+  {
+   "key": "target_lt_3pct",
+   "label_ar": "الهدف أقل من ٣٪",
+   "in_n": 87,
+   "dropped_n": 48,
+   "reason_ar": "أقرب مقاومة حقيقية أقل من ٣٪ (بلا تخطي)"
+  },
+  {
+   "key": "horizon_gt_4",
+   "label_ar": "الأفق أطول من ٤ جلسات",
+   "in_n": 39,
+   "dropped_n": 7,
+   "reason_ar": "وسيط الجلسات للوصول للهدف من سعر النهاردة >٤"
+  },
+  {
+   "key": "low_rr",
+   "label_ar": "R/R أقل من ١٫٢",
+   "in_n": 32,
+   "dropped_n": 26,
+   "reason_ar": "المكسب إلى المخاطرة أقل من ١٫٢"
+  }
+ ],
+ "funnel_ar": "264 اتفحصوا → بيانات مشكوك فيها −76 → بيانات واقفة −3 → تاريخ قصير −8 → إجراء رأسمالي −3 → بلا إشارة −61 → الدخول أبعد من ٣٪ −0 → سيولة أقل من مليون −22 → الوقف أكبر من ٨٪ −4 → الهدف أقل من ٣٪ −48 → الأفق أطول من ٤ جلسات −7 → R/R أقل من ١٫٢ −26 → 6 منشور",
+ "check_ar": "264 = 6 منشور + 258 مستبعد",
+ "by_tab": [
+  {
+   "tab": "bottom-picks.json",
+   "universe_n": null,
+   "passed_n": 7,
+   "scanned_at": "2026-12-23T06:13:55+02:00"
+  },
+  {
+   "tab": "burst-picks.json",
+   "universe_n": 264,
+   "passed_n": 6,
+   "scanned_at": "2026-12-23T14:43:41+02:00"
+  },
+  {
+   "tab": "explosion-picks.json",
+   "universe_n": 264,
+   "passed_n": 0,
+   "scanned_at": "2026-12-23T14:11:23+02:00"
+  },
+  {
+   "tab": "library-picks.json",
+   "universe_n": null,
+   "passed_n": 7,
+   "scanned_at": "2026-12-23T06:13:55+02:00"
+  },
+  {
+   "tab": "models-picks.json",
+   "universe_n": null,
+   "passed_n": 7,
+   "scanned_at": "2026-12-23T06:13:55+02:00"
+  },
+  {
+   "tab": "news-picks.json",
+   "universe_n": null,
+   "passed_n": 7,
+   "scanned_at": "2026-12-23T06:13:55+02:00"
+  },
+  {
+   "tab": "short-picks.json",
+   "universe_n": null,
+   "passed_n": 0,
+   "scanned_at": "2026-12-21T14:55:00+02:00"
+  },
+  {
+   "tab": "strongest-picks.json",
+   "universe_n": null,
+   "passed_n": 0,
+   "scanned_at": "2026-12-21T16:12:46+02:00"
+  },
+  {
+   "tab": "usd-picks.json",
+   "universe_n": null,
+   "passed_n": 4,
+   "scanned_at": "2026-12-23T06:13:55+02:00"
+  },
+  {
+   "tab": "weekly-picks.json",
+   "universe_n": null,
+   "passed_n": 10,
+   "scanned_at": "2026-12-23T06:13:55+02:00"
+  }
+ ]
+}

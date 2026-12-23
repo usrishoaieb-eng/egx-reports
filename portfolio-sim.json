@@ -1,7 +1,7 @@
 {
  "kind": "portfolio-sim",
- "start_capital": 1000,
- "per_trade": 1000,
+ "start_capital": 1000.0,
+ "per_trade": 1000.0,
  "sessions": [
   {
    "session": "2026-12-22",
@@ -13,9 +13,16 @@
    "session": "2026-12-23",
    "value": 1000.0,
    "closed_this_session": 0,
-   "open_trades": 704
+   "open_trades": 343
   }
  ],
  "trades_n": 0,
- "note_ar": "١٠٠٠ جنيه لكل صفقة · خروج عند T1 أو الوقف أو ١٠ جلسات · الأرقام نسبية مش توصية"
+ "closed_n": 0,
+ "open_n": 343,
+ "archived_no_open_n": 704,
+ "new_this_session": 0,
+ "opened_this_session": 1,
+ "equity": 1000.0,
+ "fix_ar": "الإصدار السابق كان يفتح صفقات ولا يقفلها: opened_session ظل None لكل الصفوف فمنطق الخروج لم يعمل أبدًا ورأس المال لم يتحرك. الآن: تُفتح عند افتتاح الجلسة التالية (entry_open) وتُقفل بـT1/الوقف/١٠ جلسات. الصفوف الـ٧٠٤ القديمة أُلغيت (لم تُفتح) ومحصورة في archived_no_open_n.",
+ "note_ar": "١٠٠٠ جنيه لكل صفقة · الأرقام نسبية مش توصية"
 }

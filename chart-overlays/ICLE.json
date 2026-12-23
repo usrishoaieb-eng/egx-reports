@@ -1,0 +1,213 @@
+{
+ "v": 1,
+ "kind": "chart-overlay",
+ "sym": "ICLE",
+ "session": "2026-12-22",
+ "plan": {
+  "frame": "D",
+  "entry": 15.76,
+  "stop": 13.396,
+  "t1": 18.53,
+  "t2": 18.91,
+  "t1_kind_ar": "أقرب مقاومة حقيقية فوق الدخول — مرجع، مش هدف ١:١",
+  "rr_t1": 1.17,
+  "rule_id": null,
+  "edge_pct": 1.38,
+  "t": 5.65,
+  "source_row": "canonical.json#ICLE@D",
+  "basis": "edge",
+  "levels_source_ar": "خطة واحدة للسهم — أقرب فريم سليم بالحافة؛ كل التابات بتقرا منها",
+  "plan_was": {
+   "frame": "W",
+   "entry": 18.91,
+   "stop": 16.0735,
+   "t1": null,
+   "t2": null,
+   "t1_kind_ar": null,
+   "rr_t1": null,
+   "rule_id": null,
+   "edge_pct": 2.43,
+   "t": 2.77,
+   "source_row": "canonical.json#ICLE@W",
+   "basis": "edge",
+   "levels_source_ar": "خطة واحدة للسهم — أقوى فريم بالحافة؛ كل التابات بتقرا منها"
+  },
+  "plan_rebuilt_ar": "الخطة اتعادت من فريم D (سعره = إغلاق الجلسة 15.76). الخطة القديمة كانت من فريم W بسعره الغلط 18.91 — دخول ووقف أعلى من السوق بحوالي ٢٠٪",
+  "plan_repaired_at": "2026-12-23T04:07+02:00"
+ },
+ "name_ar": "انكوليس",
+ "elements": [
+  {
+   "id": "trend:up:2025-02-17:2026-01-19",
+   "kind": "trend",
+   "frame": "D",
+   "name_ar": "ترند صاعد (قيعان)",
+   "state": "confirmed",
+   "completeness": {
+    "have": 2,
+    "of": 2
+   },
+   "color": "#3b82f6",
+   "points": [
+    {
+     "ts": "2025-02-17",
+     "price": 15.378,
+     "role": "touch1"
+    },
+    {
+     "ts": "2026-01-19",
+     "price": 15.378,
+     "role": "touch2"
+    }
+   ],
+   "levels": {},
+   "in_price_band": null,
+   "extend_to_last": null,
+   "plan_source_row": "canonical.json#ICLE@D"
+  },
+  {
+   "id": "trend:down:2024-02-15:2024-03-05",
+   "kind": "trend",
+   "frame": "D",
+   "name_ar": "ترند هابط (قمم)",
+   "state": "confirmed",
+   "completeness": {
+    "have": 2,
+    "of": 2
+   },
+   "color": "#3b82f6",
+   "points": [
+    {
+     "ts": "2024-02-15",
+     "price": 18.953,
+     "role": "touch1"
+    },
+    {
+     "ts": "2024-03-05",
+     "price": 18.953,
+     "role": "touch2"
+    }
+   ],
+   "levels": {},
+   "in_price_band": null,
+   "extend_to_last": null,
+   "plan_source_row": "canonical.json#ICLE@D"
+  },
+  {
+   "id": "level:entry",
+   "kind": "level",
+   "frame": "D",
+   "name_ar": "الدخول",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-17",
+     "price": 15.76,
+     "role": "entry"
+    }
+   ],
+   "levels": {
+    "entry": 15.76
+   },
+   "source_row": "canonical.json#ICLE@D",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 0.0,
+   "plan_source_row": "canonical.json#ICLE@D"
+  },
+  {
+   "id": "level:stop",
+   "kind": "level",
+   "frame": "D",
+   "name_ar": "الوقف",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-17",
+     "price": 13.396,
+     "role": "stop"
+    }
+   ],
+   "levels": {
+    "stop": 13.396
+   },
+   "source_row": "canonical.json#ICLE@D",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": -15.0,
+   "plan_source_row": "canonical.json#ICLE@D"
+  },
+  {
+   "id": "level:t1",
+   "kind": "level",
+   "frame": "D",
+   "name_ar": "الهدف الأول",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-17",
+     "price": 18.53,
+     "role": "t1"
+    }
+   ],
+   "levels": {
+    "t1": 18.53
+   },
+   "source_row": "canonical.json#ICLE@D",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 17.58,
+   "plan_source_row": "canonical.json#ICLE@D"
+  },
+  {
+   "id": "level:t2",
+   "kind": "level",
+   "frame": "D",
+   "name_ar": "الهدف التاني",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-17",
+     "price": 18.91,
+     "role": "t2"
+    }
+   ],
+   "levels": {
+    "t2": 18.91
+   },
+   "source_row": "canonical.json#ICLE@D",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 19.99,
+   "plan_source_row": "canonical.json#ICLE@D"
+  }
+ ],
+ "elements_n": 6,
+ "confirmed_n": 6,
+ "forming_n": 0,
+ "source_ar": "شموعنا اليومية (bars_join) — القمم والقيعان حقيقية بمحيط ٣ شموع"
+}

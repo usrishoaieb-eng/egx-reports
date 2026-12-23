@@ -1,0 +1,181 @@
+{
+ "v": 1,
+ "kind": "chart-overlay",
+ "sym": "MOSC",
+ "session": "2026-12-22",
+ "plan": null,
+ "name_ar": "مصر للزيوت والصابون",
+ "elements": [
+  {
+   "id": "double_top:2026-12-02:2026-12-10",
+   "kind": "pattern",
+   "frame": "D",
+   "name_ar": "قمة مزدوجة",
+   "state": "forming",
+   "completeness": {
+    "have": 2,
+    "of": 3
+   },
+   "color": "#f59e0b",
+   "points": [
+    {
+     "ts": "2026-12-02",
+     "price": 293.0,
+     "role": "top1"
+    },
+    {
+     "ts": "2026-12-10",
+     "price": 292.97,
+     "role": "top2"
+    },
+    {
+     "ts": "2026-12-09",
+     "price": 261.12,
+     "role": "neckline"
+    }
+   ],
+   "levels": {
+    "neckline": 261.12
+   },
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": -4.32,
+   "plan_source_row": null
+  },
+  {
+   "id": "flag:2026-10-28",
+   "kind": "pattern",
+   "frame": "D",
+   "name_ar": "علم (عمود + راية)",
+   "state": "forming",
+   "completeness": {
+    "have": 3,
+    "of": 4
+   },
+   "color": "#f59e0b",
+   "points": [
+    {
+     "ts": "2026-10-28",
+     "price": 234.93,
+     "role": "pole_start"
+    },
+    {
+     "ts": "2026-12-09",
+     "price": 288.89,
+     "role": "pole_end"
+    },
+    {
+     "ts": "2026-12-22",
+     "price": 280.01,
+     "role": "flag_high"
+    },
+    {
+     "ts": "2026-12-22",
+     "price": 272.91,
+     "role": "flag_low"
+    }
+   ],
+   "levels": {
+    "breakout": 280.01
+   },
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 2.6,
+   "plan_source_row": null
+  },
+  {
+   "id": "trend:up:2026-12-09:2026-12-15",
+   "kind": "trend",
+   "frame": "D",
+   "name_ar": "ترند صاعد (قيعان)",
+   "state": "confirmed",
+   "completeness": {
+    "have": 2,
+    "of": 2
+   },
+   "color": "#3b82f6",
+   "points": [
+    {
+     "ts": "2026-12-09",
+     "price": 261.12,
+     "role": "touch1"
+    },
+    {
+     "ts": "2026-12-15",
+     "price": 270.0,
+     "role": "touch2"
+    }
+   ],
+   "levels": {},
+   "in_price_band": null,
+   "extend_to_last": null,
+   "plan_source_row": null
+  },
+  {
+   "id": "trend:down:2026-12-02:2026-12-10",
+   "kind": "trend",
+   "frame": "D",
+   "name_ar": "ترند هابط (قمم)",
+   "state": "confirmed",
+   "completeness": {
+    "have": 2,
+    "of": 2
+   },
+   "color": "#3b82f6",
+   "points": [
+    {
+     "ts": "2026-12-02",
+     "price": 293.0,
+     "role": "touch1"
+    },
+    {
+     "ts": "2026-12-10",
+     "price": 292.97,
+     "role": "touch2"
+    }
+   ],
+   "levels": {},
+   "in_price_band": null,
+   "extend_to_last": null,
+   "plan_source_row": null
+  },
+  {
+   "id": "channel:up:2026-12-09:2026-12-15",
+   "kind": "channel",
+   "frame": "D",
+   "name_ar": "قناة صاعدة",
+   "state": "confirmed",
+   "completeness": {
+    "have": 3,
+    "of": 3
+   },
+   "color": "#8b5cf6",
+   "points": [
+    {
+     "ts": "2026-12-09",
+     "price": 261.12,
+     "role": "lower1"
+    },
+    {
+     "ts": "2026-12-15",
+     "price": 270.0,
+     "role": "lower2"
+    },
+    {
+     "ts": "2026-12-22",
+     "price": 310.73,
+     "role": "upper"
+    }
+   ],
+   "levels": {},
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 13.86,
+   "plan_source_row": null
+  }
+ ],
+ "elements_n": 5,
+ "confirmed_n": 3,
+ "forming_n": 2,
+ "source_ar": "شموعنا اليومية (bars_join) — القمم والقيعان حقيقية بمحيط ٣ شموع"
+}

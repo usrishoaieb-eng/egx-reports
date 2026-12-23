@@ -1,0 +1,307 @@
+{
+ "v": 1,
+ "kind": "chart-overlay",
+ "sym": "EGS3I0S1C019",
+ "session": "2026-12-22",
+ "plan": {
+  "frame": "W",
+  "entry": 8.29,
+  "stop": 7.0465,
+  "t1": 9.58,
+  "t2": 9.95,
+  "t1_kind_ar": "أقرب مقاومة حقيقية فوق الدخول — مرجع، مش هدف ١:١",
+  "rr_t1": 1.04,
+  "rule_id": null,
+  "edge_pct": 1.88,
+  "t": 2.88,
+  "source_row": "canonical.json#EGS3I0S1C019@W",
+  "basis": "edge",
+  "levels_source_ar": "خطة واحدة للسهم — أقوى فريم بالحافة؛ كل التابات بتقرا منها"
+ },
+ "name_ar": "ايكمي",
+ "elements": [
+  {
+   "id": "double_bottom:2026-10-07:2026-10-19",
+   "kind": "pattern",
+   "frame": "D",
+   "name_ar": "قاع مزدوج",
+   "state": "confirmed",
+   "completeness": {
+    "have": 3,
+    "of": 3
+   },
+   "color": "#f59e0b",
+   "points": [
+    {
+     "ts": "2026-10-07",
+     "price": 7.55,
+     "role": "bottom1"
+    },
+    {
+     "ts": "2026-10-19",
+     "price": 7.65,
+     "role": "bottom2"
+    },
+    {
+     "ts": "2026-10-15",
+     "price": 8.2,
+     "role": "neckline"
+    }
+   ],
+   "levels": {
+    "neckline": 8.2
+   },
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": -1.09,
+   "plan_source_row": "canonical.json#EGS3I0S1C019@W"
+  },
+  {
+   "id": "flag:2026-10-28",
+   "kind": "pattern",
+   "frame": "D",
+   "name_ar": "علم (عمود + راية)",
+   "state": "forming",
+   "completeness": {
+    "have": 3,
+    "of": 4
+   },
+   "color": "#f59e0b",
+   "points": [
+    {
+     "ts": "2026-10-28",
+     "price": 6.81,
+     "role": "pole_start"
+    },
+    {
+     "ts": "2026-12-09",
+     "price": 9.34,
+     "role": "pole_end"
+    },
+    {
+     "ts": "2026-12-22",
+     "price": 9.05,
+     "role": "flag_high"
+    },
+    {
+     "ts": "2026-12-22",
+     "price": 8.24,
+     "role": "flag_low"
+    }
+   ],
+   "levels": {
+    "breakout": 9.05
+   },
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 9.17,
+   "plan_source_row": "canonical.json#EGS3I0S1C019@W"
+  },
+  {
+   "id": "trend:up:2026-11-22:2026-12-15",
+   "kind": "trend",
+   "frame": "D",
+   "name_ar": "ترند صاعد (قيعان)",
+   "state": "confirmed",
+   "completeness": {
+    "have": 2,
+    "of": 2
+   },
+   "color": "#3b82f6",
+   "points": [
+    {
+     "ts": "2026-11-22",
+     "price": 8.53,
+     "role": "touch1"
+    },
+    {
+     "ts": "2026-12-15",
+     "price": 8.01,
+     "role": "touch2"
+    }
+   ],
+   "levels": {},
+   "in_price_band": null,
+   "extend_to_last": null,
+   "plan_source_row": "canonical.json#EGS3I0S1C019@W"
+  },
+  {
+   "id": "trend:down:2026-10-15:2026-12-02",
+   "kind": "trend",
+   "frame": "D",
+   "name_ar": "ترند هابط (قمم)",
+   "state": "confirmed",
+   "completeness": {
+    "have": 2,
+    "of": 2
+   },
+   "color": "#3b82f6",
+   "points": [
+    {
+     "ts": "2026-10-15",
+     "price": 8.2,
+     "role": "touch1"
+    },
+    {
+     "ts": "2026-12-02",
+     "price": 9.95,
+     "role": "touch2"
+    }
+   ],
+   "levels": {},
+   "in_price_band": null,
+   "extend_to_last": null,
+   "plan_source_row": "canonical.json#EGS3I0S1C019@W"
+  },
+  {
+   "id": "channel:up:2026-11-22:2026-12-15",
+   "kind": "channel",
+   "frame": "D",
+   "name_ar": "قناة صاعدة",
+   "state": "confirmed",
+   "completeness": {
+    "have": 3,
+    "of": 3
+   },
+   "color": "#8b5cf6",
+   "points": [
+    {
+     "ts": "2026-11-22",
+     "price": 8.53,
+     "role": "lower1"
+    },
+    {
+     "ts": "2026-12-15",
+     "price": 8.01,
+     "role": "lower2"
+    },
+    {
+     "ts": "2026-12-22",
+     "price": 9.5218,
+     "role": "upper"
+    }
+   ],
+   "levels": {},
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 14.86,
+   "plan_source_row": "canonical.json#EGS3I0S1C019@W"
+  },
+  {
+   "id": "level:entry",
+   "kind": "level",
+   "frame": "W",
+   "name_ar": "الدخول",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-22",
+     "price": 8.29,
+     "role": "entry"
+    }
+   ],
+   "levels": {
+    "entry": 8.29
+   },
+   "source_row": "canonical.json#EGS3I0S1C019@W",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 0.0,
+   "plan_source_row": "canonical.json#EGS3I0S1C019@W"
+  },
+  {
+   "id": "level:stop",
+   "kind": "level",
+   "frame": "W",
+   "name_ar": "الوقف",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-22",
+     "price": 7.0465,
+     "role": "stop"
+    }
+   ],
+   "levels": {
+    "stop": 7.0465
+   },
+   "source_row": "canonical.json#EGS3I0S1C019@W",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": -15.0,
+   "plan_source_row": "canonical.json#EGS3I0S1C019@W"
+  },
+  {
+   "id": "level:t1",
+   "kind": "level",
+   "frame": "W",
+   "name_ar": "الهدف الأول",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-22",
+     "price": 9.58,
+     "role": "t1"
+    }
+   ],
+   "levels": {
+    "t1": 9.58
+   },
+   "source_row": "canonical.json#EGS3I0S1C019@W",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 15.56,
+   "plan_source_row": "canonical.json#EGS3I0S1C019@W"
+  },
+  {
+   "id": "level:t2",
+   "kind": "level",
+   "frame": "W",
+   "name_ar": "الهدف التاني",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-22",
+     "price": 9.95,
+     "role": "t2"
+    }
+   ],
+   "levels": {
+    "t2": 9.95
+   },
+   "source_row": "canonical.json#EGS3I0S1C019@W",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": false,
+   "extend_to_last": true,
+   "distance_pct": 20.02,
+   "plan_source_row": "canonical.json#EGS3I0S1C019@W"
+  }
+ ],
+ "elements_n": 9,
+ "confirmed_n": 8,
+ "forming_n": 1,
+ "source_ar": "شموعنا اليومية (bars_join) — القمم والقيعان حقيقية بمحيط ٣ شموع"
+}

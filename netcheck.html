@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>فحص الشبكة — سابق السوق</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Tahoma,sans-serif;background:#0f1115;color:#e8eaed;margin:0;padding:14px}
+h1{font-size:17px;margin:0 0 10px}
+.b{background:#171a21;border:1px solid #262b36;border-radius:10px;padding:10px;margin-bottom:10px}
+button{background:#8b1e3f;color:#fff;border:0;border-radius:8px;padding:11px 16px;font-size:15px;font-weight:700;width:100%}
+button:disabled{opacity:.5}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:10px}
+th,td{border:1px solid #2b3140;padding:5px 4px;text-align:center}
+th{background:#1d222c;font-weight:600}
+.ok{color:#4ade80;font-weight:700}.bad{color:#f87171;font-weight:700}.warn{color:#fbbf24;font-weight:700}
+.mono{font-family:ui-monospace,Menlo,monospace;font-size:11px;direction:ltr;word-break:break-all}
+#sum{font-size:13px;line-height:1.7;margin-top:8px}
+#out{white-space:pre-wrap;direction:ltr;text-align:left;font-family:ui-monospace,Menlo,monospace;font-size:10px;background:#0b0d11;border:1px solid #262b36;border-radius:8px;padding:8px;max-height:240px;overflow:auto;margin-top:10px}
+</style></head><body>
+<h1>فحص الشبكة — سابق السوق</h1>
+<div class="b">
+هذا فحص مرة واحدة: بيجرّب نفس الملفات اللي البرنامج بيطلبها من تليفونك ويقول نتيجة كل واحد.
+<br>دوس الزر، استنى ٣٠ ثانية، وبعدين ابعت السكرين شوت.
+<div style="margin-top:10px"><button id="go">ابدأ الفحص</button></div>
+</div>
+<div class="b"><div id="sum">لسه ما بدأش.</div>
+<table id="t"><thead><tr><th>#</th><th>الملف</th><th>المصدر</th><th>النتيجة</th><th>كود</th><th>مللي</th><th>كيلو</th><th>الطابع</th></tr></thead><tbody></tbody></table>
+<div id="out"></div></div>
+<script>
+var PAGES='https://usrishoaieb-eng.github.io/egx-reports/';
+var RAW='https://raw.githubusercontent.com/usrishoaieb-eng/egx-reports/main/';
+var FILES=['feed-light.json','feed-bundle.json','quotes.json','tabs/burst-picks.json','tabs/explosion-picks.json','tabs/library-picks.json','version.json'];
+var rows=[],log=[];
+function now(){return performance.now()}
+function cb(){return '?cb='+Date.now()+Math.random().toString(36).slice(2,7)}
+function el(id){return document.getElementById(id)}
+function add(r){
+  rows.push(r);
+  var tb=el('t').tBodies[0], tr=tb.insertRow();
+  var cls=r.ok?'ok':'bad';
+  tr.innerHTML='<td>'+(rows.length)+'</td><td class="mono">'+r.file+'</td><td>'+r.host+'</td>'+
+    '<td class="'+cls+'">'+(r.ok?'رجع':'فشل')+'</td><td>'+r.code+'</td><td>'+r.ms+'</td>'+
+    '<td>'+(r.kb===null?'—':r.kb)+'</td><td class="mono">'+(r.stamp||'—')+'</td>';
+}
+function summary(){
+  var ok=rows.filter(function(r){return r.ok}).length;
+  var pages=rows.filter(function(r){return r.host==='pages'}), raw=rows.filter(function(r){return r.host==='raw'});
+  var pg=pages.filter(function(r){return r.ok}).length, rw=raw.filter(function(r){return r.ok}).length;
+  var slow=rows.filter(function(r){return r.ms>3000}).length;
+  var fail=rows.filter(function(r){return !r.ok});
+  var codes={};fail.forEach(function(r){codes[r.code]=(codes[r.code]||0)+1});
+  var c=Object.keys(codes).map(function(k){return k+'×'+codes[k]}).join(' · ')||'—';
+  el('sum').innerHTML='<b>'+ok+' من '+rows.length+'</b> رجعوا<br>'+
+    'GitHub Pages: '+pg+'/'+pages.length+' · raw: '+rw+'/'+raw.length+'<br>'+
+    'أبطأ من ٣ ثواني: '+slow+'<br>'+
+    'أكواد الفشل: '+c;
+}
+function stampOf(text){
+  try{var j=JSON.parse(text);
+    return (j.generated_at||j.updated_at||j.session||'')+'';}catch(e){return ''}
+}
+function test(url,host,file){
+  return new Promise(function(res){
+    var t0=now(),done=false;
+    function fin(r){if(done)return;done=true;r.file=file;r.host=host;r.ms=Math.round(now()-t0);add(r);res()}
+    var to=setTimeout(function(){fin({ok:false,code:'timeout',kb:null,stamp:''})},20000);
+    fetch(url,{cache:'no-store'}).then(function(r){
+      return r.text().then(function(txt){
+        clearTimeout(to);
+        fin({ok:r.ok,code:r.status,kb:Math.round(new Blob([txt]).size/1024),stamp:stampOf(txt)});
+      });
+    }).catch(function(e){clearTimeout(to);fin({ok:false,code:'net',kb:null,stamp:''})});
+  });
+}
+el('go').onclick=function(){
+  el('go').disabled=true;el('t').tBodies[0].innerHTML='';rows=[];log=[];
+  el('sum').textContent='بيجرّب... استنى.';
+  var jobs=[];
+  FILES.forEach(function(f){
+    jobs.push(function(){return test(RAW+f+cb(),'raw',f)});
+    jobs.push(function(){return test(PAGES+f+cb(),'pages',f)});
+  });
+  var i=0;
+  function next(){
+    if(i>=jobs.length){
+      summary();
+      var lines=rows.map(function(r){return r.host+' '+r.file+' code='+r.code+' ms='+r.ms+' kb='+r.kb+' stamp='+r.stamp});
+      lines.push('UA='+navigator.userAgent);
+      lines.push('conn='+((navigator.connection&&(navigator.connection.effectiveType+' '+navigator.connection.downlink+'Mb'))||'?'));
+      lines.push('time='+new Date().toISOString());
+      el('out').textContent=lines.join('\n');
+      el('go').disabled=false;el('go').textContent='أعد الفحص';
+      return;
+    }
+    var j=jobs[i++];j().then(function(){setTimeout(next,120)});
+  }
+  next();
+};
+</script></body></html>

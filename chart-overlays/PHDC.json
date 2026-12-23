@@ -1,0 +1,344 @@
+{
+ "v": 1,
+ "kind": "chart-overlay",
+ "sym": "PHDC",
+ "session": "2026-12-22",
+ "plan": {
+  "frame": "D",
+  "entry": 11.05,
+  "stop": 10.1252,
+  "t1": 11.2,
+  "t2": 12.0817,
+  "t1_kind_ar": "أقرب مقاومة حقيقية فوق الدخول — مرجع، مش هدف ١:١",
+  "rr_t1": 0.16,
+  "rule_id": null,
+  "edge_pct": null,
+  "t": null,
+  "basis": "unproven_frame",
+  "plan_basis_ar": "مفيش فريم عدّى عتبة حافته — المستويات من صف D نفسه، والحافة غير مقيسة على الفريم ده",
+  "source_row": "canonical.json#PHDC@D",
+  "levels_source_ar": "خطة واحدة للسهم — كل التابات بتقرا منها"
+ },
+ "name_ar": "بالم هيلز",
+ "elements": [
+  {
+   "id": "double_bottom:2026-12-06:2026-12-15",
+   "kind": "pattern",
+   "frame": "D",
+   "name_ar": "قاع مزدوج",
+   "state": "forming",
+   "completeness": {
+    "have": 2,
+    "of": 3
+   },
+   "color": "#f59e0b",
+   "points": [
+    {
+     "ts": "2026-12-06",
+     "price": 11.03,
+     "role": "bottom1"
+    },
+    {
+     "ts": "2026-12-15",
+     "price": 10.68,
+     "role": "bottom2"
+    },
+    {
+     "ts": "2026-12-08",
+     "price": 11.68,
+     "role": "neckline"
+    }
+   ],
+   "levels": {
+    "neckline": 11.68
+   },
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 5.7,
+   "plan_source_row": "canonical.json#PHDC@D"
+  },
+  {
+   "id": "double_top:2026-11-25:2026-12-02",
+   "kind": "pattern",
+   "frame": "D",
+   "name_ar": "قمة مزدوجة",
+   "state": "forming",
+   "completeness": {
+    "have": 2,
+    "of": 3
+   },
+   "color": "#f59e0b",
+   "points": [
+    {
+     "ts": "2026-11-25",
+     "price": 11.83,
+     "role": "top1"
+    },
+    {
+     "ts": "2026-12-02",
+     "price": 11.7,
+     "role": "top2"
+    },
+    {
+     "ts": "2026-11-29",
+     "price": 10.93,
+     "role": "neckline"
+    }
+   ],
+   "levels": {
+    "neckline": 10.93
+   },
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": -1.09,
+   "plan_source_row": "canonical.json#PHDC@D"
+  },
+  {
+   "id": "hs:2026-10-15:2026-10-21:2026-11-11",
+   "kind": "pattern",
+   "frame": "D",
+   "name_ar": "رأس وكتفين",
+   "state": "confirmed",
+   "completeness": {
+    "have": 6,
+    "of": 6
+   },
+   "color": "#f59e0b",
+   "points": [
+    {
+     "ts": "2026-10-15",
+     "price": 12.97,
+     "role": "shoulder_left"
+    },
+    {
+     "ts": "2026-10-21",
+     "price": 13.3,
+     "role": "head"
+    },
+    {
+     "ts": "2026-11-11",
+     "price": 12.8,
+     "role": "shoulder_right"
+    },
+    {
+     "ts": "2026-10-18",
+     "price": 11.6,
+     "role": "neckline"
+    }
+   ],
+   "levels": {
+    "neckline": 11.6
+   },
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 4.98,
+   "plan_source_row": "canonical.json#PHDC@D"
+  },
+  {
+   "id": "trend:up:2026-12-06:2026-12-15",
+   "kind": "trend",
+   "frame": "D",
+   "name_ar": "ترند صاعد (قيعان)",
+   "state": "confirmed",
+   "completeness": {
+    "have": 2,
+    "of": 2
+   },
+   "color": "#3b82f6",
+   "points": [
+    {
+     "ts": "2026-12-06",
+     "price": 11.03,
+     "role": "touch1"
+    },
+    {
+     "ts": "2026-12-15",
+     "price": 10.68,
+     "role": "touch2"
+    }
+   ],
+   "levels": {},
+   "in_price_band": null,
+   "extend_to_last": null,
+   "plan_source_row": "canonical.json#PHDC@D"
+  },
+  {
+   "id": "trend:down:2026-12-02:2026-12-08",
+   "kind": "trend",
+   "frame": "D",
+   "name_ar": "ترند هابط (قمم)",
+   "state": "confirmed",
+   "completeness": {
+    "have": 2,
+    "of": 2
+   },
+   "color": "#3b82f6",
+   "points": [
+    {
+     "ts": "2026-12-02",
+     "price": 11.7,
+     "role": "touch1"
+    },
+    {
+     "ts": "2026-12-08",
+     "price": 11.68,
+     "role": "touch2"
+    }
+   ],
+   "levels": {},
+   "in_price_band": null,
+   "extend_to_last": null,
+   "plan_source_row": "canonical.json#PHDC@D"
+  },
+  {
+   "id": "channel:up:2026-12-06:2026-12-15",
+   "kind": "channel",
+   "frame": "D",
+   "name_ar": "قناة صاعدة",
+   "state": "confirmed",
+   "completeness": {
+    "have": 3,
+    "of": 3
+   },
+   "color": "#8b5cf6",
+   "points": [
+    {
+     "ts": "2026-12-06",
+     "price": 11.03,
+     "role": "lower1"
+    },
+    {
+     "ts": "2026-12-15",
+     "price": 10.68,
+     "role": "lower2"
+    },
+    {
+     "ts": "2026-12-22",
+     "price": 11.18,
+     "role": "upper"
+    }
+   ],
+   "levels": {},
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 1.18,
+   "plan_source_row": "canonical.json#PHDC@D"
+  },
+  {
+   "id": "level:entry",
+   "kind": "level",
+   "frame": "D",
+   "name_ar": "الدخول",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-22",
+     "price": 11.05,
+     "role": "entry"
+    }
+   ],
+   "levels": {
+    "entry": 11.05
+   },
+   "source_row": "canonical.json#PHDC@D",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 0.0,
+   "plan_source_row": "canonical.json#PHDC@D"
+  },
+  {
+   "id": "level:stop",
+   "kind": "level",
+   "frame": "D",
+   "name_ar": "الوقف",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-22",
+     "price": 10.1252,
+     "role": "stop"
+    }
+   ],
+   "levels": {
+    "stop": 10.1252
+   },
+   "source_row": "canonical.json#PHDC@D",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": -8.37,
+   "plan_source_row": "canonical.json#PHDC@D"
+  },
+  {
+   "id": "level:t1",
+   "kind": "level",
+   "frame": "D",
+   "name_ar": "الهدف الأول",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-22",
+     "price": 11.2,
+     "role": "t1"
+    }
+   ],
+   "levels": {
+    "t1": 11.2
+   },
+   "source_row": "canonical.json#PHDC@D",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 1.36,
+   "plan_source_row": "canonical.json#PHDC@D"
+  },
+  {
+   "id": "level:t2",
+   "kind": "level",
+   "frame": "D",
+   "name_ar": "الهدف التاني",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-22",
+     "price": 12.0817,
+     "role": "t2"
+    }
+   ],
+   "levels": {
+    "t2": 12.0817
+   },
+   "source_row": "canonical.json#PHDC@D",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 9.34,
+   "plan_source_row": "canonical.json#PHDC@D"
+  }
+ ],
+ "elements_n": 10,
+ "confirmed_n": 8,
+ "forming_n": 2,
+ "source_ar": "شموعنا اليومية (bars_join) — القمم والقيعان حقيقية بمحيط ٣ شموع"
+}

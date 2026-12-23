@@ -1,0 +1,266 @@
+{
+ "v": 1,
+ "kind": "chart-overlay",
+ "sym": "CIRA",
+ "session": "2026-12-22",
+ "plan": {
+  "frame": "W",
+  "entry": 37.23,
+  "stop": 31.6455,
+  "t1": 38.6,
+  "t2": 39.0,
+  "t1_kind_ar": "أقرب مقاومة حقيقية فوق الدخول — مرجع، مش هدف ١:١",
+  "rr_t1": 0.25,
+  "rule_id": null,
+  "edge_pct": 1.96,
+  "t": 2.09,
+  "source_row": "canonical.json#CIRA@W",
+  "basis": "edge",
+  "levels_source_ar": "خطة واحدة للسهم — أقوى فريم بالحافة؛ كل التابات بتقرا منها"
+ },
+ "name_ar": "القاهره للإستثمار و التنمية العقاريه سيرا للتعليم",
+ "elements": [
+  {
+   "id": "double_top:2026-11-24:2026-12-02",
+   "kind": "pattern",
+   "frame": "D",
+   "name_ar": "قمة مزدوجة",
+   "state": "confirmed",
+   "completeness": {
+    "have": 3,
+    "of": 3
+   },
+   "color": "#f59e0b",
+   "points": [
+    {
+     "ts": "2026-11-24",
+     "price": 39.0,
+     "role": "top1"
+    },
+    {
+     "ts": "2026-12-02",
+     "price": 39.19,
+     "role": "top2"
+    },
+    {
+     "ts": "2026-11-26",
+     "price": 36.71,
+     "role": "neckline"
+    }
+   ],
+   "levels": {
+    "neckline": 36.71
+   },
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 1.63,
+   "plan_source_row": "canonical.json#CIRA@W"
+  },
+  {
+   "id": "trend:up:2026-11-26:2026-12-17",
+   "kind": "trend",
+   "frame": "D",
+   "name_ar": "ترند صاعد (قيعان)",
+   "state": "confirmed",
+   "completeness": {
+    "have": 2,
+    "of": 2
+   },
+   "color": "#3b82f6",
+   "points": [
+    {
+     "ts": "2026-11-26",
+     "price": 36.71,
+     "role": "touch1"
+    },
+    {
+     "ts": "2026-12-17",
+     "price": 35.11,
+     "role": "touch2"
+    }
+   ],
+   "levels": {},
+   "in_price_band": null,
+   "extend_to_last": null,
+   "plan_source_row": "canonical.json#CIRA@W"
+  },
+  {
+   "id": "trend:down:2026-11-24:2026-12-02",
+   "kind": "trend",
+   "frame": "D",
+   "name_ar": "ترند هابط (قمم)",
+   "state": "confirmed",
+   "completeness": {
+    "have": 2,
+    "of": 2
+   },
+   "color": "#3b82f6",
+   "points": [
+    {
+     "ts": "2026-11-24",
+     "price": 39.0,
+     "role": "touch1"
+    },
+    {
+     "ts": "2026-12-02",
+     "price": 39.19,
+     "role": "touch2"
+    }
+   ],
+   "levels": {},
+   "in_price_band": null,
+   "extend_to_last": null,
+   "plan_source_row": "canonical.json#CIRA@W"
+  },
+  {
+   "id": "channel:up:2026-11-26:2026-12-17",
+   "kind": "channel",
+   "frame": "D",
+   "name_ar": "قناة صاعدة",
+   "state": "confirmed",
+   "completeness": {
+    "have": 3,
+    "of": 3
+   },
+   "color": "#8b5cf6",
+   "points": [
+    {
+     "ts": "2026-11-26",
+     "price": 36.71,
+     "role": "lower1"
+    },
+    {
+     "ts": "2026-12-17",
+     "price": 35.11,
+     "role": "lower2"
+    },
+    {
+     "ts": "2026-12-22",
+     "price": 37.6967,
+     "role": "upper"
+    }
+   ],
+   "levels": {},
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 4.37,
+   "plan_source_row": "canonical.json#CIRA@W"
+  },
+  {
+   "id": "level:entry",
+   "kind": "level",
+   "frame": "W",
+   "name_ar": "الدخول",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-22",
+     "price": 37.23,
+     "role": "entry"
+    }
+   ],
+   "levels": {
+    "entry": 37.23
+   },
+   "source_row": "canonical.json#CIRA@W",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 3.07,
+   "plan_source_row": "canonical.json#CIRA@W"
+  },
+  {
+   "id": "level:stop",
+   "kind": "level",
+   "frame": "W",
+   "name_ar": "الوقف",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-22",
+     "price": 31.6455,
+     "role": "stop"
+    }
+   ],
+   "levels": {
+    "stop": 31.6455
+   },
+   "source_row": "canonical.json#CIRA@W",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": -12.39,
+   "plan_source_row": "canonical.json#CIRA@W"
+  },
+  {
+   "id": "level:t1",
+   "kind": "level",
+   "frame": "W",
+   "name_ar": "الهدف الأول",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-22",
+     "price": 38.6,
+     "role": "t1"
+    }
+   ],
+   "levels": {
+    "t1": 38.6
+   },
+   "source_row": "canonical.json#CIRA@W",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 6.87,
+   "plan_source_row": "canonical.json#CIRA@W"
+  },
+  {
+   "id": "level:t2",
+   "kind": "level",
+   "frame": "W",
+   "name_ar": "الهدف التاني",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-22",
+     "price": 39.0,
+     "role": "t2"
+    }
+   ],
+   "levels": {
+    "t2": 39.0
+   },
+   "source_row": "canonical.json#CIRA@W",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 7.97,
+   "plan_source_row": "canonical.json#CIRA@W"
+  }
+ ],
+ "elements_n": 8,
+ "confirmed_n": 8,
+ "forming_n": 0,
+ "source_ar": "شموعنا اليومية (bars_join) — القمم والقيعان حقيقية بمحيط ٣ شموع"
+}

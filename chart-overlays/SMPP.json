@@ -1,0 +1,230 @@
+{
+ "v": 1,
+ "kind": "chart-overlay",
+ "sym": "SMPP",
+ "session": "2026-12-22",
+ "plan": {
+  "frame": "W",
+  "entry": 90.0,
+  "stop": 76.5,
+  "t1": 100.0,
+  "t2": 106.0,
+  "t1_kind_ar": "أقرب مقاومة حقيقية فوق الدخول — مرجع، مش هدف ١:١",
+  "rr_t1": 0.74,
+  "rule_id": null,
+  "edge_pct": 1.88,
+  "t": 2.88,
+  "source_row": "canonical.json#SMPP@W",
+  "basis": "edge",
+  "levels_source_ar": "خطة واحدة للسهم — أقوى فريم بالحافة؛ كل التابات بتقرا منها"
+ },
+ "name_ar": "الشروق الحديثة للطباعة والتغليف",
+ "elements": [
+  {
+   "id": "trend:up:2026-07-27:2026-10-28",
+   "kind": "trend",
+   "frame": "D",
+   "name_ar": "ترند صاعد (قيعان)",
+   "state": "confirmed",
+   "completeness": {
+    "have": 2,
+    "of": 2
+   },
+   "color": "#3b82f6",
+   "points": [
+    {
+     "ts": "2026-07-27",
+     "price": 100.1,
+     "role": "touch1"
+    },
+    {
+     "ts": "2026-10-28",
+     "price": 85.11,
+     "role": "touch2"
+    }
+   ],
+   "levels": {},
+   "in_price_band": null,
+   "extend_to_last": null,
+   "plan_source_row": "canonical.json#SMPP@W"
+  },
+  {
+   "id": "trend:down:2026-08-10:2026-09-02",
+   "kind": "trend",
+   "frame": "D",
+   "name_ar": "ترند هابط (قمم)",
+   "state": "confirmed",
+   "completeness": {
+    "have": 2,
+    "of": 2
+   },
+   "color": "#3b82f6",
+   "points": [
+    {
+     "ts": "2026-08-10",
+     "price": 132.0,
+     "role": "touch1"
+    },
+    {
+     "ts": "2026-09-02",
+     "price": 131.0,
+     "role": "touch2"
+    }
+   ],
+   "levels": {},
+   "in_price_band": null,
+   "extend_to_last": null,
+   "plan_source_row": "canonical.json#SMPP@W"
+  },
+  {
+   "id": "channel:up:2026-07-27:2026-10-28",
+   "kind": "channel",
+   "frame": "D",
+   "name_ar": "قناة صاعدة",
+   "state": "confirmed",
+   "completeness": {
+    "have": 3,
+    "of": 3
+   },
+   "color": "#8b5cf6",
+   "points": [
+    {
+     "ts": "2026-07-27",
+     "price": 100.1,
+     "role": "lower1"
+    },
+    {
+     "ts": "2026-10-28",
+     "price": 85.11,
+     "role": "lower2"
+    },
+    {
+     "ts": "2026-12-21",
+     "price": 119.2325,
+     "role": "upper"
+    }
+   ],
+   "levels": {},
+   "in_price_band": false,
+   "extend_to_last": true,
+   "distance_pct": 32.32,
+   "plan_source_row": "canonical.json#SMPP@W"
+  },
+  {
+   "id": "level:entry",
+   "kind": "level",
+   "frame": "W",
+   "name_ar": "الدخول",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-21",
+     "price": 90.0,
+     "role": "entry"
+    }
+   ],
+   "levels": {
+    "entry": 90.0
+   },
+   "source_row": "canonical.json#SMPP@W",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": -0.12,
+   "plan_source_row": "canonical.json#SMPP@W"
+  },
+  {
+   "id": "level:stop",
+   "kind": "level",
+   "frame": "W",
+   "name_ar": "الوقف",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-21",
+     "price": 76.5,
+     "role": "stop"
+    }
+   ],
+   "levels": {
+    "stop": 76.5
+   },
+   "source_row": "canonical.json#SMPP@W",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": -15.1,
+   "plan_source_row": "canonical.json#SMPP@W"
+  },
+  {
+   "id": "level:t1",
+   "kind": "level",
+   "frame": "W",
+   "name_ar": "الهدف الأول",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-21",
+     "price": 100.0,
+     "role": "t1"
+    }
+   ],
+   "levels": {
+    "t1": 100.0
+   },
+   "source_row": "canonical.json#SMPP@W",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 10.98,
+   "plan_source_row": "canonical.json#SMPP@W"
+  },
+  {
+   "id": "level:t2",
+   "kind": "level",
+   "frame": "W",
+   "name_ar": "الهدف التاني",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-21",
+     "price": 106.0,
+     "role": "t2"
+    }
+   ],
+   "levels": {
+    "t2": 106.0
+   },
+   "source_row": "canonical.json#SMPP@W",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 17.63,
+   "plan_source_row": "canonical.json#SMPP@W"
+  }
+ ],
+ "elements_n": 7,
+ "confirmed_n": 7,
+ "forming_n": 0,
+ "source_ar": "شموعنا اليومية (bars_join) — القمم والقيعان حقيقية بمحيط ٣ شموع"
+}

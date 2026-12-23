@@ -1,0 +1,230 @@
+{
+ "v": 1,
+ "kind": "chart-overlay",
+ "sym": "UTOP",
+ "session": "2026-12-22",
+ "plan": {
+  "frame": "240",
+  "entry": 81.98,
+  "stop": 75.0604,
+  "t1": 84.0,
+  "t2": 85.8,
+  "t1_kind_ar": "أقرب مقاومة حقيقية فوق الدخول — مرجع، مش هدف ١:١",
+  "rr_t1": 0.29,
+  "rule_id": null,
+  "edge_pct": 0.691,
+  "t": 2.05,
+  "source_row": "canonical.json#UTOP@240",
+  "basis": "edge",
+  "levels_source_ar": "خطة واحدة للسهم — أقوى فريم بالحافة؛ كل التابات بتقرا منها"
+ },
+ "name_ar": "يوتوبيا",
+ "elements": [
+  {
+   "id": "trend:up:2026-12-06:2026-12-14",
+   "kind": "trend",
+   "frame": "D",
+   "name_ar": "ترند صاعد (قيعان)",
+   "state": "confirmed",
+   "completeness": {
+    "have": 2,
+    "of": 2
+   },
+   "color": "#3b82f6",
+   "points": [
+    {
+     "ts": "2026-12-06",
+     "price": 78.02,
+     "role": "touch1"
+    },
+    {
+     "ts": "2026-12-14",
+     "price": 76.01,
+     "role": "touch2"
+    }
+   ],
+   "levels": {},
+   "in_price_band": null,
+   "extend_to_last": null,
+   "plan_source_row": "canonical.json#UTOP@240"
+  },
+  {
+   "id": "trend:down:2026-11-24:2026-12-06",
+   "kind": "trend",
+   "frame": "D",
+   "name_ar": "ترند هابط (قمم)",
+   "state": "confirmed",
+   "completeness": {
+    "have": 2,
+    "of": 2
+   },
+   "color": "#3b82f6",
+   "points": [
+    {
+     "ts": "2026-11-24",
+     "price": 85.8,
+     "role": "touch1"
+    },
+    {
+     "ts": "2026-12-06",
+     "price": 84.0,
+     "role": "touch2"
+    }
+   ],
+   "levels": {},
+   "in_price_band": null,
+   "extend_to_last": null,
+   "plan_source_row": "canonical.json#UTOP@240"
+  },
+  {
+   "id": "channel:up:2026-12-06:2026-12-14",
+   "kind": "channel",
+   "frame": "D",
+   "name_ar": "قناة صاعدة",
+   "state": "confirmed",
+   "completeness": {
+    "have": 3,
+    "of": 3
+   },
+   "color": "#8b5cf6",
+   "points": [
+    {
+     "ts": "2026-12-06",
+     "price": 78.02,
+     "role": "lower1"
+    },
+    {
+     "ts": "2026-12-14",
+     "price": 76.01,
+     "role": "lower2"
+    },
+    {
+     "ts": "2026-12-22",
+     "price": 79.98,
+     "role": "upper"
+    }
+   ],
+   "levels": {},
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 1.86,
+   "plan_source_row": "canonical.json#UTOP@240"
+  },
+  {
+   "id": "level:entry",
+   "kind": "level",
+   "frame": "240",
+   "name_ar": "الدخول",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-22",
+     "price": 81.98,
+     "role": "entry"
+    }
+   ],
+   "levels": {
+    "entry": 81.98
+   },
+   "source_row": "canonical.json#UTOP@240",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 4.41,
+   "plan_source_row": "canonical.json#UTOP@240"
+  },
+  {
+   "id": "level:stop",
+   "kind": "level",
+   "frame": "240",
+   "name_ar": "الوقف",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-22",
+     "price": 75.0604,
+     "role": "stop"
+    }
+   ],
+   "levels": {
+    "stop": 75.0604
+   },
+   "source_row": "canonical.json#UTOP@240",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": -4.41,
+   "plan_source_row": "canonical.json#UTOP@240"
+  },
+  {
+   "id": "level:t1",
+   "kind": "level",
+   "frame": "240",
+   "name_ar": "الهدف الأول",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-22",
+     "price": 84.0,
+     "role": "t1"
+    }
+   ],
+   "levels": {
+    "t1": 84.0
+   },
+   "source_row": "canonical.json#UTOP@240",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 6.98,
+   "plan_source_row": "canonical.json#UTOP@240"
+  },
+  {
+   "id": "level:t2",
+   "kind": "level",
+   "frame": "240",
+   "name_ar": "الهدف التاني",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-12-22",
+     "price": 85.8,
+     "role": "t2"
+    }
+   ],
+   "levels": {
+    "t2": 85.8
+   },
+   "source_row": "canonical.json#UTOP@240",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 9.27,
+   "plan_source_row": "canonical.json#UTOP@240"
+  }
+ ],
+ "elements_n": 7,
+ "confirmed_n": 7,
+ "forming_n": 0,
+ "source_ar": "شموعنا اليومية (bars_join) — القمم والقيعان حقيقية بمحيط ٣ شموع"
+}

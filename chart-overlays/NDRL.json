@@ -1,0 +1,185 @@
+{
+ "v": 1,
+ "kind": "chart-overlay",
+ "sym": "NDRL",
+ "session": "2026-12-22",
+ "plan": {
+  "frame": "D",
+  "entry": 4.69,
+  "stop": 3.9865,
+  "t1": null,
+  "t2": 5.15,
+  "t1_kind_ar": null,
+  "rr_t1": null,
+  "rule_id": null,
+  "edge_pct": 1.38,
+  "t": 5.65,
+  "source_row": "canonical.json#NDRL@D",
+  "basis": "edge",
+  "levels_source_ar": "خطة واحدة للسهم — أقرب فريم سليم بالحافة؛ كل التابات بتقرا منها",
+  "plan_was": {
+   "frame": "W",
+   "entry": 5.62,
+   "stop": 4.777,
+   "t1": null,
+   "t2": null,
+   "t1_kind_ar": null,
+   "rr_t1": null,
+   "rule_id": null,
+   "edge_pct": 1.88,
+   "t": 2.88,
+   "source_row": "canonical.json#NDRL@W",
+   "basis": "edge",
+   "levels_source_ar": "خطة واحدة للسهم — أقوى فريم بالحافة؛ كل التابات بتقرا منها"
+  },
+  "plan_rebuilt_ar": "الخطة اتعادت من فريم D (سعره = إغلاق الجلسة 4.69). الخطة القديمة كانت من فريم W بسعره الغلط 5.62 — دخول ووقف أعلى من السوق بحوالي ٢٠٪",
+  "plan_repaired_at": "2026-12-23T04:07+02:00"
+ },
+ "name_ar": "الحفر الوطنية",
+ "elements": [
+  {
+   "id": "trend:up:2022-04-11:2024-12-30",
+   "kind": "trend",
+   "frame": "D",
+   "name_ar": "ترند صاعد (قيعان)",
+   "state": "confirmed",
+   "completeness": {
+    "have": 2,
+    "of": 2
+   },
+   "color": "#3b82f6",
+   "points": [
+    {
+     "ts": "2022-04-11",
+     "price": 3.81,
+     "role": "touch1"
+    },
+    {
+     "ts": "2024-12-30",
+     "price": 3.8,
+     "role": "touch2"
+    }
+   ],
+   "levels": {},
+   "in_price_band": null,
+   "extend_to_last": null,
+   "plan_source_row": "canonical.json#NDRL@D"
+  },
+  {
+   "id": "trend:down:2018-04-19:2021-04-13",
+   "kind": "trend",
+   "frame": "D",
+   "name_ar": "ترند هابط (قمم)",
+   "state": "confirmed",
+   "completeness": {
+    "have": 2,
+    "of": 2
+   },
+   "color": "#3b82f6",
+   "points": [
+    {
+     "ts": "2018-04-19",
+     "price": 4.19,
+     "role": "touch1"
+    },
+    {
+     "ts": "2021-04-13",
+     "price": 5.15,
+     "role": "touch2"
+    }
+   ],
+   "levels": {},
+   "in_price_band": null,
+   "extend_to_last": null,
+   "plan_source_row": "canonical.json#NDRL@D"
+  },
+  {
+   "id": "level:entry",
+   "kind": "level",
+   "frame": "D",
+   "name_ar": "الدخول",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-10-07",
+     "price": 4.69,
+     "role": "entry"
+    }
+   ],
+   "levels": {
+    "entry": 4.69
+   },
+   "source_row": "canonical.json#NDRL@D",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 0.0,
+   "plan_source_row": "canonical.json#NDRL@D"
+  },
+  {
+   "id": "level:stop",
+   "kind": "level",
+   "frame": "D",
+   "name_ar": "الوقف",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-10-07",
+     "price": 3.9865,
+     "role": "stop"
+    }
+   ],
+   "levels": {
+    "stop": 3.9865
+   },
+   "source_row": "canonical.json#NDRL@D",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": -15.0,
+   "plan_source_row": "canonical.json#NDRL@D"
+  },
+  {
+   "id": "level:t2",
+   "kind": "level",
+   "frame": "D",
+   "name_ar": "الهدف التاني",
+   "state": "confirmed",
+   "completeness": {
+    "have": 1,
+    "of": 1
+   },
+   "color": "#10b981",
+   "points": [
+    {
+     "ts": "2026-10-07",
+     "price": 5.15,
+     "role": "t2"
+    }
+   ],
+   "levels": {
+    "t2": 5.15
+   },
+   "source_row": "canonical.json#NDRL@D",
+   "source_ar": "canonical.json plans — محرّك المالك",
+   "in_price_band": true,
+   "extend_to_last": true,
+   "distance_pct": 9.81,
+   "plan_source_row": "canonical.json#NDRL@D"
+  }
+ ],
+ "elements_n": 5,
+ "confirmed_n": 5,
+ "forming_n": 0,
+ "source_ar": "شموعنا اليومية (bars_join) — القمم والقيعان حقيقية بمحيط ٣ شموع"
+}

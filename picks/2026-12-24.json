@@ -1,0 +1,165 @@
+{
+ "v": 1,
+ "kind": "picks",
+ "session": "2026-12-23",
+ "for_session": "2026-12-24",
+ "session_date": "2026-12-23",
+ "generated_at": "2026-12-23T15:56:29+02:00",
+ "published_at": null,
+ "stale": false,
+ "list_hash": "39dfbfa54bb3c32c",
+ "cap": 10,
+ "rows_label_ar": "١ سهم في القايمة",
+ "rows": [
+  {
+   "sym": "MMAT",
+   "name_ar": "مرسى مرسى علم للتنمية السياحية ش م م",
+   "rules_n": 1,
+   "rule_ids": [
+    "breakout_20"
+   ],
+   "hit_pct_avg": 42.2,
+   "fire_breadth": {
+    "breakout_20": 0.0055
+   },
+   "low_selectivity": [],
+   "turnover_egp": 1327332.0,
+   "session": "2026-12-23",
+   "for_session": "2026-12-24",
+   "price": 6.12,
+   "signal_close": 6.12,
+   "atr14": 0.2291,
+   "entry": 6.12,
+   "entry_kind": "next_open",
+   "chase_cap_pct": 2.0,
+   "stop": 5.7763,
+   "t1": 6.4637,
+   "t2": 6.8074,
+   "t3": 7.151,
+   "rr": 1.0,
+   "risk_pct": 5.62,
+   "stop_dist_egp": 0.3437,
+   "stop_dist_pct": 5.62,
+   "levels_basis": "signal_close",
+   "levels_status": "reference_at_signal_close",
+   "rank": 1,
+   "list_hash": "19749e8274a9464a"
+  }
+ ],
+ "rows_n": 1,
+ "counts": {
+  "rows_n": 1,
+  "cap": 10,
+  "scoring_rules": 10,
+  "rules_verified": [
+   "breakout_20",
+   "livermore_pivotal",
+   "vcp_dryup_pivot",
+   "breakout_atr_high"
+  ],
+  "rules_rejected": [
+   "donchian_20",
+   "ichimoku_chikou",
+   "kasr_55",
+   "livermore_pivot_50h",
+   "oversold_rsi30",
+   "vol_spike"
+  ],
+  "candidates_n": 181,
+  "symbols_fired": 1,
+  "fired_by_rule": {
+   "breakout_20": 1
+  },
+  "fire_breadth": {
+   "breakout_20": 0.0055,
+   "vol_spike": 0.0,
+   "kasr_55": 0.0,
+   "donchian_20": 0.0,
+   "oversold_rsi30": 0.0,
+   "ichimoku_chikou": 0.0,
+   "livermore_pivotal": 0.0,
+   "vcp_dryup_pivot": 0.0,
+   "livermore_pivot_50h": 0.0,
+   "breakout_atr_high": 0.0
+  },
+  "low_selectivity": [],
+  "no_bar_today": 15,
+  "excluded": 34,
+  "no_atr": 0,
+  "illiquid": 34
+ },
+ "rule_check": {
+  "breakout_20": {
+   "got_n": 1,
+   "lib_n": 1,
+   "match": true
+  },
+  "vol_spike": {
+   "got_n": 7,
+   "lib_n": 8,
+   "match": false
+  },
+  "kasr_55": {
+   "got_n": 1,
+   "lib_n": 0,
+   "match": false
+  },
+  "donchian_20": {
+   "got_n": 3,
+   "lib_n": 0,
+   "match": false
+  },
+  "oversold_rsi30": {
+   "got_n": 2,
+   "lib_n": 0,
+   "match": false
+  },
+  "ichimoku_chikou": {
+   "got_n": 1,
+   "lib_n": 0,
+   "match": false
+  },
+  "livermore_pivotal": {
+   "got_n": 0,
+   "lib_n": 0,
+   "match": true
+  },
+  "vcp_dryup_pivot": {
+   "got_n": 0,
+   "lib_n": 0,
+   "match": true
+  },
+  "livermore_pivot_50h": {
+   "got_n": 1,
+   "lib_n": 0,
+   "match": false
+  },
+  "breakout_atr_high": {
+   "got_n": 0,
+   "lib_n": 0,
+   "match": true
+  }
+ },
+ "policy_ar": {
+  "select": "كل سهم عدّى قاعدة usage=score_alert متحققة من قايمة المكتبة، السقف ١٥ بدون تحشية.",
+  "rank": "الدرجة · عدد القواعد · قيمة التداول · بُعد الوقف كنسبة من السعر · الرمز.",
+  "entry": "افتتاح جلسة 2026-12-24، وحد مطاردة 2.0٪ مقاس على إغلاق الإشارة — فوقه الصف يتقفل «ما اتنفذش».",
+  "stop": "الدخول − ١٫٥×ATR14 (والعكس للشورت).",
+  "targets": "١R · ٢R · ٣R حيث R = مسافة الوقف.",
+  "levels_basis_ar": "المستويات المنشورة محسوبة على إغلاق جلسة الإشارة كمرجع للعرض؛ rec-journal بيعيد حسابها على الفتحة الفعلية ويطبق حد المطاردة، وده اللي بيتقاس.",
+  "score_basis_ar": "الدرجة = مجموع فايدة كل قاعدة ضربت مقابل خط الأساس، مقصوصة عند ١٠٠؛ وقاعدة ضربت على أكتر من ٣٠٪ من المرشحين بتتحسب بنص وزنها.",
+  "diversify_ar": "سقف صارم: مفيش قاعدة واحدة بتاخد أكتر من تلت السقف (3 صفوف)، والقايمة تفضل أقصر بدل ما قاعدة واحدة تملأها.",
+  "excluded_ar": "مستبعد: شطب · خارج المقصورة · دولاري · موقوف · مش متداول · شموع فيها عيب بيانات · وقيمة تداول أقل من مليون جنيه.",
+  "universe_ar": "الأسهم اللي بندور فيها = اللي اتداولت النهاردة وقيمتها ≥ ١٠٠٠٬٠٠٠ جنيه ومش عليها فلاج ومفيهاش شمعة عيب. الحد ده اتأكد إنه بيعيد إنتاج قوايم symbols_today اللي كانت في مكتبة v2 (١٠ قواعد)؛ مكتبة v3 مش بتنشر قايمة لكل قاعدة، فمفيش قايمة مرجعية جديدة نقارن بيها.",
+  "verify_ar": "كل قاعدة بتتقارن بقايمة symbols_today بتاعة strategy-library لنفس جلسة البيلد قبل ما تدخل؛ اللي مجموعتها مختلفة بتتسجل هنا كـ«مش منفذة بالحرف» ومبتستخدمش. لو strategy-library مش على نفس الجلسة أو مفيهاش قوايم، البيلد بيرفض ينشر بدل ما ينشر قايمة مش متحقق منها."
+ },
+ "rejected_rules_ar": {
+  "vol_spike": "مش منفذة بالحرف: حسبت 7 والمكتبة 8 (ناقص FIRE · زايد لا شيء)",
+  "kasr_55": "مش منفذة بالحرف: حسبت 1 والمكتبة 0 (ناقص لا شيء · زايد MMAT)",
+  "donchian_20": "مش منفذة بالحرف: حسبت 3 والمكتبة 0 (ناقص لا شيء · زايد ETEL، KABO، MMAT)",
+  "oversold_rsi30": "مش منفذة بالحرف: حسبت 2 والمكتبة 0 (ناقص لا شيء · زايد ACAMD، MLIC)",
+  "ichimoku_chikou": "مش منفذة بالحرف: حسبت 1 والمكتبة 0 (ناقص لا شيء · زايد KABO)",
+  "livermore_pivot_50h": "مش منفذة بالحرف: حسبت 1 والمكتبة 0 (ناقص لا شيء · زايد MMAT)"
+ },
+ "notes_ar": []
+}

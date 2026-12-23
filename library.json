@@ -1,7 +1,7 @@
 {
  "kind": "strategy-library",
- "v": 19,
- "generated_at": "2026-12-23T14:50:00+02:00",
+ "v": 20,
+ "generated_at": "2026-12-23T15:00:00+02:00",
  "session": "2026-12-23",
  "for_session": "2026-12-24",
  "measure_standard_id": "MS-V12-CR0-CLEAN",
@@ -10,14 +10,17 @@
  "numbers_source_ar": "master-inventory.json + strategy-library-v12v + asia-batch0/1/2 + models-tab-v12 + classic/elliott/harmonic/batch3/batch4 (كلهم MS-V12-CR0-CLEAN)",
  "edge_definition_ar": "test_edge_pct = توقع زيادة: متوسط عائد الصفقة بعد تكلفة ١٪ ناقص متوسط السوق (MB 0.347)، بوحدة نقطة مئوية لكل صفقة. مش نسبة نجاح.",
  "n_definition_ar": "test_n = عدد الصفقات اللي الرقم اتحسب عليها في نافذة الاختبار بعد فلاتر الدخول، مش عدد الإشارات.",
- "note_ar": "الملف اللي البرنامج بيقراه بدل library.json. ٢٥٢ صف · ١٤ نشط · ١٦٦ برقم مقاس · ٤٣ بحكم بلا رقم (measured=false) · ٤٣ مش مقاسة أصلًا.",
+ "note_ar": "٢٥٢ قاعدة كلهم active=true بقرار المالك. الجودة في tier مش في active: ١٥١ موجبة مقاسة · ١٥ سالبة مقاسة · ٨٦ بلا رقم. test_edge_pct/test_n/test_t زي ما هم، وmeasured زي ما هو.",
  "counts": {
   "rows_n": 252,
-  "active_n": 14,
+  "active_n": 252,
   "measured_n": 166,
   "no_number_n": 86,
   "verdict_no_number_n": 46,
-  "active_with_code_n": 14
+  "active_with_code_n": 14,
+  "tier_measured_positive_n": 151,
+  "tier_measured_negative_n": 15,
+  "tier_unmeasured_n": 86
  },
  "rules": [
   {
@@ -50,7 +53,9 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "expression_lang": "python"
+   "expression_lang": "python",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WEIS-BACKUP-01",
@@ -80,7 +85,9 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "expression_lang": "python"
+   "expression_lang": "python",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "MURPHY-VOL-01",
@@ -88,7 +95,7 @@
    "condition_ar": "إغلاق فوق أعلى قمة 20 جلسة بحجم 1.5× المتوسط، ومتوسط الحجم 5 جلسات أعلى 20% من متوسط 50 جلسة.",
    "expression": "def _r_VOL01(df):     X=CTX(df); c=X['c']; v=X['v']; h=X['h']     brk=(c>X['up'])&(v>=1.5*X['av20'])     return brk&(X['av5']>=1.2*X['av50'])",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "متنازع — قياسين متعارضين",
    "status_ar": "متنازع — قياسين متعارضين",
    "measured": true,
@@ -110,7 +117,9 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "expression_lang": "python"
+   "expression_lang": "python",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ONEIL-S-01",
@@ -118,7 +127,7 @@
    "condition_ar": "إغلاق فوق أعلى قمة 50 جلسة بحجم 1.4× متوسط 50 جلسة.",
    "expression": "def _r_S01(df):     X=CTX(df); c=X['c']; v=X['v']     lvl=hh(X['h'],50,1)     return (c>lvl)&(v>=1.4*X['av50'])",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "متنازع — قياسين متعارضين",
    "status_ar": "متنازع — قياسين متعارضين",
    "measured": true,
@@ -140,7 +149,9 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "expression_lang": "python"
+   "expression_lang": "python",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "MIN-CHEAT-01",
@@ -170,7 +181,9 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "expression_lang": "python"
+   "expression_lang": "python",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WEIN-BREAKOUT-01",
@@ -200,7 +213,9 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "expression_lang": "python"
+   "expression_lang": "python",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "MIN-POCKET-01",
@@ -208,7 +223,7 @@
    "condition_ar": "حجم اليوم أكبر من أكبر حجم في يوم هابط خلال آخر 10 جلسات، والإغلاق فوقه (Pocket Pivot).",
    "expression": "def _r_POCKET(df):     X=CTX(df); c=X['c']; o=X['o']; v=X['v']     downv=np.where(c<o,v,0.0)     maxdown=pd.Series(downv).rolling(10).max().values     return (c>o)&(c>prev(c))&(v>=maxdown)&((c>X['sma10'])|(c>X['sma50']))&(X['cpos']>=0.60)&(c>X['sma200'])",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "متقلب · تحت المراقبة",
    "status_ar": "متقلب · تحت المراقبة",
    "measured": true,
@@ -230,7 +245,9 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "expression_lang": "python"
+   "expression_lang": "python",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "BROOKS-SECONDENTRY-01",
@@ -260,7 +277,9 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "expression_lang": "python"
+   "expression_lang": "python",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "BULK-THROW-01",
@@ -268,7 +287,7 @@
    "condition_ar": "شمعة بيع كثيف: مدى واسع وإغلاق قريب من القاع بحجم استثنائي، ثم إغلاق إيجابي بعدها.",
    "expression": "",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "needs_spec",
    "status_ar": "needs_spec",
    "measured": false,
@@ -292,7 +311,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "breakout_20",
@@ -337,7 +358,9 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "expression_lang": "python"
+   "expression_lang": "python",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ma_cross_20_50",
@@ -348,7 +371,7 @@
     "ma20",
     "ma50"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مشطوب",
    "status_ar": "مشطوب",
    "measured": true,
@@ -369,7 +392,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "pullback_resume",
@@ -383,7 +408,7 @@
     "ma200",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مشطوب",
    "status_ar": "مشطوب",
    "measured": true,
@@ -404,7 +429,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "vol_spike",
@@ -418,7 +445,7 @@
     "volume",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "متقلب · تحت المراقبة",
    "status_ar": "متقلب · تحت المراقبة",
    "measured": true,
@@ -439,7 +466,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "near_52w_high",
@@ -449,7 +478,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "متقلب · تحت المراقبة",
    "status_ar": "متقلب · تحت المراقبة",
    "measured": true,
@@ -470,7 +499,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "inside_break",
@@ -482,7 +513,7 @@
     "ref_high_1",
     "ref_low_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مشطوب",
    "status_ar": "مشطوب",
    "measured": true,
@@ -503,7 +534,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "gap_hold",
@@ -515,7 +548,7 @@
     "close",
     "ref_high_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مشطوب",
    "status_ar": "مشطوب",
    "measured": true,
@@ -536,7 +569,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ma_stack",
@@ -550,7 +585,7 @@
     "ma200",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مشطوب",
    "status_ar": "مشطوب",
    "measured": true,
@@ -571,7 +606,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "hammer",
@@ -583,7 +620,7 @@
     "low",
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مشطوب",
    "status_ar": "مشطوب",
    "measured": true,
@@ -604,7 +641,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_negative",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "kasr_55",
@@ -614,7 +653,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "متقلب · تحت المراقبة",
    "status_ar": "متقلب · تحت المراقبة",
    "measured": true,
@@ -635,7 +674,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "donchian_20",
@@ -645,7 +686,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر لقاعدة نشطة",
    "status_ar": "مقاس · مكرر لقاعدة نشطة",
    "measured": true,
@@ -668,7 +709,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "three_soldiers",
@@ -681,7 +724,7 @@
     "ref_close_1",
     "ref_open_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مشطوب",
    "status_ar": "مشطوب",
    "measured": true,
@@ -702,7 +745,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "oversold_rsi30",
@@ -714,7 +759,7 @@
     "rsi14",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مشطوب",
    "status_ar": "مشطوب",
    "measured": true,
@@ -735,7 +780,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "pivot_floor",
@@ -748,7 +795,7 @@
     "ref_high_1",
     "ref_low_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مشطوب",
    "status_ar": "مشطوب",
    "measured": true,
@@ -769,7 +816,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "pivot_camarilla",
@@ -782,7 +831,7 @@
     "ref_high_1",
     "ref_low_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مشطوب",
    "status_ar": "مشطوب",
    "measured": true,
@@ -803,7 +852,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "pivot_cpr_narrow",
@@ -813,7 +864,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مشطوب",
    "status_ar": "مشطوب",
    "measured": true,
@@ -834,7 +885,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "pivot_woodie",
@@ -847,7 +900,7 @@
     "ref_high_1",
     "ref_low_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مشطوب",
    "status_ar": "مشطوب",
    "measured": true,
@@ -868,7 +921,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ichimoku_kijun",
@@ -880,7 +935,7 @@
     "close",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مشطوب",
    "status_ar": "مشطوب",
    "measured": true,
@@ -901,7 +956,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ichimoku_cloud",
@@ -912,7 +969,7 @@
     "close",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "متقلب · تحت المراقبة",
    "status_ar": "متقلب · تحت المراقبة",
    "measured": true,
@@ -933,7 +990,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ichimoku_chikou",
@@ -975,7 +1034,9 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "expression_lang": "python"
+   "expression_lang": "python",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "livermore_pivotal",
@@ -988,7 +1049,7 @@
     "vol_ma20",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "متقلب · تحت المراقبة",
    "status_ar": "متقلب · تحت المراقبة",
    "measured": true,
@@ -1009,7 +1070,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "vcp_dryup_pivot",
@@ -1022,7 +1085,7 @@
     "vol_ma20",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مشطوب",
    "status_ar": "مشطوب",
    "measured": true,
@@ -1043,7 +1106,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "livermore_pivot_50h",
@@ -1055,7 +1120,7 @@
     "volume",
     "vol_ma20"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "متقلب · تحت المراقبة",
    "status_ar": "متقلب · تحت المراقبة",
    "measured": true,
@@ -1076,7 +1141,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "wyckoff_spring_20",
@@ -1090,7 +1157,7 @@
     "volume",
     "vol_ma20"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مشطوب",
    "status_ar": "مشطوب",
    "measured": true,
@@ -1111,7 +1178,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_negative",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "rsi2_capit_breadth",
@@ -1124,7 +1193,7 @@
     "vol_ma20",
     "rsi2"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مشطوب",
    "status_ar": "مشطوب",
    "measured": true,
@@ -1145,7 +1214,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_negative",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "breakout_atr_high",
@@ -1158,7 +1229,7 @@
     "atr14",
     "vol_ma20"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "شريحة",
    "status_ar": "شريحة",
    "measured": true,
@@ -1179,7 +1250,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ONEIL-AVGLOSS-01",
@@ -1187,7 +1260,7 @@
    "condition_ar": "avg_loss_pct < 5",
    "expression": "avg_loss_pct < 5",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "تتبع فقط",
    "status_ar": "تتبع فقط",
    "measured": false,
@@ -1208,7 +1281,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ihs",
@@ -1220,7 +1295,7 @@
     "close",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مرفوض",
    "status_ar": "مرفوض",
    "measured": true,
@@ -1241,7 +1316,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "dtriup",
@@ -1283,7 +1360,9 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "expression_lang": "python"
+   "expression_lang": "python",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "cuph_oniel",
@@ -1325,7 +1404,9 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "expression_lang": "python"
+   "expression_lang": "python",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "dbot",
@@ -1337,7 +1418,7 @@
     "close",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مرفوض",
    "status_ar": "مرفوض",
    "measured": true,
@@ -1358,7 +1439,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "maru",
@@ -1371,7 +1454,7 @@
     "low",
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مرفوض",
    "status_ar": "مرفوض",
    "measured": true,
@@ -1392,7 +1475,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "box",
@@ -1403,7 +1488,7 @@
     "close",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "superseded by DARVAS-BOX",
    "status_ar": "superseded by DARVAS-BOX",
    "measured": true,
@@ -1424,7 +1509,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "symtri",
@@ -1434,7 +1521,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مرفوض",
    "status_ar": "مرفوض",
    "measured": true,
@@ -1455,7 +1542,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "beng",
@@ -1468,7 +1557,7 @@
     "ref_close_1",
     "ref_open_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مرفوض",
    "status_ar": "مرفوض",
    "measured": true,
@@ -1489,7 +1578,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "cuph_wide",
@@ -1499,7 +1590,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مرفوض",
    "status_ar": "مرفوض",
    "measured": true,
@@ -1520,7 +1611,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "tbot",
@@ -1562,7 +1655,9 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "expression_lang": "python"
+   "expression_lang": "python",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "dtl",
@@ -1575,7 +1670,7 @@
     "vol_ma20",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مرفوض",
    "status_ar": "مرفوض",
    "measured": true,
@@ -1596,7 +1691,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "cuph",
@@ -1607,7 +1704,7 @@
     "close",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مرفوض",
    "status_ar": "مرفوض",
    "measured": true,
@@ -1628,7 +1725,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "bob",
@@ -1639,7 +1738,7 @@
     "close",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مرفوض",
    "status_ar": "مرفوض",
    "measured": true,
@@ -1660,7 +1759,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "r3m",
@@ -1670,7 +1771,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مرفوض",
    "status_ar": "مرفوض",
    "measured": true,
@@ -1691,7 +1792,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "tws",
@@ -1706,7 +1809,7 @@
     "ref_close_1",
     "ref_open_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مرفوض",
    "status_ar": "مرفوض",
    "measured": true,
@@ -1727,7 +1830,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "pennant",
@@ -1738,7 +1843,7 @@
     "close",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مرفوض",
    "status_ar": "مرفوض",
    "measured": true,
@@ -1759,7 +1864,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "cuph_filtered",
@@ -1769,7 +1876,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "غير مقاس",
    "status_ar": "غير مقاس",
    "measured": true,
@@ -1790,7 +1897,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "flag",
@@ -1800,7 +1909,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مرفوض",
    "status_ar": "مرفوض",
    "measured": true,
@@ -1821,7 +1930,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "tallnarrow",
@@ -1837,7 +1948,7 @@
     "vol_ma20",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مرفوض",
    "status_ar": "مرفوض",
    "measured": true,
@@ -1858,7 +1969,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "fchan",
@@ -1869,7 +1982,7 @@
     "close",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مرفوض",
    "status_ar": "مرفوض",
    "measured": true,
@@ -1890,7 +2003,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_negative",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "barr",
@@ -1901,7 +2016,7 @@
     "low",
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مرفوض",
    "status_ar": "مرفوض",
    "measured": true,
@@ -1922,7 +2037,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_negative",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "rbot",
@@ -1932,7 +2049,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مرفوض",
    "status_ar": "مرفوض",
    "measured": true,
@@ -1953,7 +2070,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_negative",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "dtridown",
@@ -1964,7 +2083,7 @@
     "close",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مرفوض",
    "status_ar": "مرفوض",
    "measured": true,
@@ -1985,7 +2104,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_negative",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "wedge_down",
@@ -1995,7 +2116,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مرفوض",
    "status_ar": "مرفوض",
    "measured": true,
@@ -2016,7 +2137,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_negative",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S01",
@@ -2026,7 +2149,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2047,7 +2170,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S02",
@@ -2057,7 +2182,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2078,7 +2203,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S03",
@@ -2088,7 +2215,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2109,7 +2236,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S04",
@@ -2119,7 +2248,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2140,7 +2269,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S05",
@@ -2150,7 +2281,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2171,7 +2302,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S06",
@@ -2181,7 +2314,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2202,7 +2335,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S07",
@@ -2212,7 +2347,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2233,7 +2368,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S09",
@@ -2243,7 +2380,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2264,7 +2401,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S10",
@@ -2274,7 +2413,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2295,7 +2434,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S11",
@@ -2305,7 +2446,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2326,7 +2467,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S12",
@@ -2336,7 +2479,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2357,7 +2500,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S13",
@@ -2367,7 +2512,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2388,7 +2533,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S14",
@@ -2398,7 +2545,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2419,7 +2566,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S15",
@@ -2429,7 +2578,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2450,7 +2599,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S16",
@@ -2460,7 +2611,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2481,7 +2632,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S17",
@@ -2491,7 +2644,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2512,7 +2665,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S18",
@@ -2522,7 +2677,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2543,7 +2698,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S19",
@@ -2553,7 +2710,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2574,7 +2731,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S20",
@@ -2584,7 +2743,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2605,7 +2764,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S21",
@@ -2615,7 +2776,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2636,7 +2797,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S22",
@@ -2646,7 +2809,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2667,7 +2830,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S23",
@@ -2677,7 +2842,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2698,7 +2863,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S24",
@@ -2708,7 +2875,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2729,7 +2896,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S25",
@@ -2739,7 +2908,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2760,7 +2929,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S26",
@@ -2770,7 +2941,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2791,7 +2962,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S27",
@@ -2801,7 +2974,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2822,7 +2995,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S28",
@@ -2832,7 +3007,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2853,7 +3028,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S29",
@@ -2863,7 +3040,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2884,7 +3061,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S30",
@@ -2894,7 +3073,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2915,7 +3094,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S31",
@@ -2925,7 +3106,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2946,7 +3127,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S32",
@@ -2956,7 +3139,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -2977,7 +3160,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S33",
@@ -2987,7 +3172,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -3008,7 +3193,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S34",
@@ -3050,7 +3237,9 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "expression_lang": "python"
+   "expression_lang": "python",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S35",
@@ -3061,7 +3250,7 @@
     "close",
     "hhv20"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -3082,7 +3271,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S36",
@@ -3093,7 +3284,7 @@
     "close",
     "hhv20"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -3114,7 +3305,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S37",
@@ -3125,7 +3318,7 @@
     "close",
     "hhv20"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -3146,7 +3339,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S38",
@@ -3157,7 +3352,7 @@
     "close",
     "hhv20"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -3178,7 +3373,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S39",
@@ -3189,7 +3386,7 @@
     "close",
     "hhv20"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -3210,7 +3407,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S40",
@@ -3221,7 +3420,7 @@
     "close",
     "hhv20"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -3242,7 +3441,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S41",
@@ -3253,7 +3454,7 @@
     "close",
     "hhv20"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -3274,7 +3475,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S42",
@@ -3285,7 +3488,7 @@
     "close",
     "hhv20"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -3306,7 +3509,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S43",
@@ -3317,7 +3522,7 @@
     "close",
     "hhv20"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -3338,7 +3543,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S44",
@@ -3349,7 +3556,7 @@
     "close",
     "hhv20"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -3370,7 +3577,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S45",
@@ -3381,7 +3590,7 @@
     "close",
     "hhv20"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -3402,7 +3611,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S46",
@@ -3413,7 +3624,7 @@
     "close",
     "hhv20"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -3434,7 +3645,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S47",
@@ -3445,7 +3658,7 @@
     "close",
     "hhv20"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -3466,7 +3679,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-S48",
@@ -3476,7 +3691,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": true,
@@ -3497,7 +3712,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G49",
@@ -3511,7 +3728,7 @@
     "ref_low_1",
     "ref_open_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مصدر وكيل المسح (سقط)",
    "status_ar": "مقاس · مصدر وكيل المسح (سقط)",
    "measured": true,
@@ -3532,7 +3749,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G54",
@@ -3545,7 +3764,7 @@
     "ref_high_1",
     "ref_low_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مصدر وكيل المسح (سقط)",
    "status_ar": "مقاس · مصدر وكيل المسح (سقط)",
    "measured": true,
@@ -3566,7 +3785,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G55",
@@ -3574,7 +3795,7 @@
    "condition_ar": "أمس إغلاق منتصف، النهارده اختراق",
    "expression": "",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -3595,7 +3816,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G56",
@@ -3603,7 +3826,7 @@
    "condition_ar": "أمس إغلاق منتصف، النهارده اختراق",
    "expression": "",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -3624,7 +3847,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G59",
@@ -3637,7 +3862,7 @@
     "ref_high_1",
     "ref_open_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": true,
@@ -3658,7 +3883,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G60",
@@ -3671,7 +3898,7 @@
     "ref_high_1",
     "ref_open_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -3692,7 +3919,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G61",
@@ -3705,7 +3934,7 @@
     "ref_high_1",
     "ref_open_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -3726,7 +3955,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G62",
@@ -3739,7 +3970,7 @@
     "ref_high_1",
     "ref_open_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -3760,7 +3991,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G63",
@@ -3773,7 +4006,7 @@
     "ref_high_1",
     "ref_open_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -3794,7 +4027,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G64",
@@ -3807,7 +4042,7 @@
     "ref_high_1",
     "ref_open_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -3828,7 +4063,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G65",
@@ -3839,7 +4076,7 @@
     "close",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": true,
@@ -3860,7 +4097,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_negative",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G66",
@@ -3871,7 +4110,7 @@
     "close",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -3892,7 +4131,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_negative",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G67",
@@ -3903,7 +4144,7 @@
     "close",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -3924,7 +4165,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_negative",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G68",
@@ -3935,7 +4178,7 @@
     "close",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -3956,7 +4199,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_negative",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G69",
@@ -3969,7 +4214,7 @@
     "ref_high_1",
     "ref_low_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مصدر وكيل المسح (سقط)",
    "status_ar": "مقاس · مصدر وكيل المسح (سقط)",
    "measured": true,
@@ -3990,7 +4235,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G70",
@@ -3998,7 +4245,7 @@
    "condition_ar": "أمس شمعة طويلة، النهارده اختراق",
    "expression": "",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -4019,7 +4266,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G71",
@@ -4027,7 +4276,7 @@
    "condition_ar": "أمس شمعة طويلة، النهارده اختراق",
    "expression": "",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -4048,7 +4297,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G72",
@@ -4056,7 +4307,7 @@
    "condition_ar": "أمس شمعة طويلة، النهارده اختراق",
    "expression": "",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -4077,7 +4328,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G73",
@@ -4090,7 +4343,7 @@
     "ref_close_1",
     "ref_open_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -4111,7 +4364,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G74",
@@ -4124,7 +4379,7 @@
     "ref_close_1",
     "ref_open_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -4145,7 +4400,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G75",
@@ -4158,7 +4415,7 @@
     "ref_close_1",
     "ref_open_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -4179,7 +4436,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G76",
@@ -4192,7 +4451,7 @@
     "ref_close_1",
     "ref_open_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -4213,7 +4472,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G77",
@@ -4226,7 +4487,7 @@
     "ref_close_1",
     "ref_open_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -4247,7 +4508,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G78",
@@ -4260,7 +4523,7 @@
     "ref_close_1",
     "ref_open_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -4281,7 +4544,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G79",
@@ -4294,7 +4559,7 @@
     "ref_close_1",
     "ref_open_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -4315,7 +4580,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G80",
@@ -4328,7 +4595,7 @@
     "ref_close_1",
     "ref_open_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -4349,7 +4616,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G81",
@@ -4361,7 +4630,7 @@
     "ref_high_1",
     "ref_low_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · رسب (حكم وكيل المسح)",
    "status_ar": "مقاس · رسب (حكم وكيل المسح)",
    "measured": true,
@@ -4382,7 +4651,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G82",
@@ -4394,7 +4665,7 @@
     "ref_high_1",
     "ref_low_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -4415,7 +4686,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G83",
@@ -4427,7 +4700,7 @@
     "ref_high_1",
     "ref_low_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -4448,7 +4721,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G84",
@@ -4460,7 +4735,7 @@
     "ref_high_1",
     "ref_low_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -4481,7 +4756,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G85",
@@ -4493,7 +4770,7 @@
     "ref_high_1",
     "ref_low_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -4514,7 +4791,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G86",
@@ -4526,7 +4805,7 @@
     "ref_high_1",
     "ref_low_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -4547,7 +4826,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G87",
@@ -4559,7 +4840,7 @@
     "ref_high_1",
     "ref_low_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": true,
@@ -4580,7 +4861,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G88",
@@ -4592,7 +4875,7 @@
     "ref_high_1",
     "ref_low_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -4613,7 +4896,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G89",
@@ -4625,7 +4910,7 @@
     "ref_high_1",
     "ref_low_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -4646,7 +4931,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G90",
@@ -4658,7 +4945,7 @@
     "ref_high_1",
     "ref_low_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -4679,7 +4966,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G91",
@@ -4691,7 +4980,7 @@
     "ref_high_1",
     "ref_low_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -4712,7 +5001,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G92",
@@ -4724,7 +5015,7 @@
     "ref_high_1",
     "ref_low_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -4745,7 +5036,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHB-G93",
@@ -4757,7 +5050,7 @@
     "ref_high_1",
     "ref_low_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -4778,7 +5071,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-CN-FML-12",
@@ -4791,7 +5086,7 @@
     "vol_ma20",
     "hhv20"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · شريحة",
    "status_ar": "مقاس · شريحة",
    "measured": true,
@@ -4812,7 +5107,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-CN-FML-13",
@@ -4826,7 +5123,7 @@
     "ma20",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": true,
@@ -4847,7 +5144,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_negative",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-ICH-01",
@@ -4857,7 +5156,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": true,
@@ -4878,7 +5177,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-ICH-02",
@@ -4888,7 +5189,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر لقاعدة نشطة",
    "status_ar": "مقاس · مكرر لقاعدة نشطة",
    "measured": true,
@@ -4909,7 +5210,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-ICH-03",
@@ -4919,7 +5222,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · رسب (حكم وكيل المسح)",
    "status_ar": "مقاس · رسب (حكم وكيل المسح)",
    "measured": true,
@@ -4940,7 +5243,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-ICH-04",
@@ -4950,7 +5255,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مرشح",
    "status_ar": "مرشح",
    "measured": true,
@@ -4971,7 +5276,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-ICH-05",
@@ -4981,7 +5288,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": true,
@@ -5002,7 +5309,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-ICH-06",
@@ -5012,7 +5321,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · رسب (حكم وكيل المسح)",
    "status_ar": "مقاس · رسب (حكم وكيل المسح)",
    "measured": true,
@@ -5033,7 +5342,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-ICH-07",
@@ -5043,7 +5354,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": true,
@@ -5064,7 +5375,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_negative",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHN-01",
@@ -5074,7 +5387,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": true,
@@ -5095,7 +5408,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHN-02",
@@ -5106,7 +5421,7 @@
     "close",
     "hhv5"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": true,
@@ -5127,7 +5442,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SHN-03",
@@ -5137,7 +5454,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": true,
@@ -5158,7 +5475,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SAK-01",
@@ -5168,7 +5487,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": true,
@@ -5189,7 +5508,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_negative",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SAK-02",
@@ -5199,7 +5520,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": true,
@@ -5220,7 +5541,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-SAK-04",
@@ -5233,7 +5556,7 @@
     "ref_close_1",
     "ref_open_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": true,
@@ -5254,7 +5577,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-CN-LIM-01",
@@ -5265,7 +5590,7 @@
     "close",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · رسب (حكم وكيل المسح)",
    "status_ar": "مقاس · رسب (حكم وكيل المسح)",
    "measured": true,
@@ -5286,7 +5611,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-CN-LIM-05",
@@ -5299,7 +5626,7 @@
     "ref_high_1",
     "ref_open_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": true,
@@ -5320,7 +5647,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-CN-QLT-04",
@@ -5331,7 +5660,7 @@
     "open",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": true,
@@ -5352,7 +5681,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-CN-1TO2-02",
@@ -5363,7 +5694,7 @@
     "open",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "غير مقاس",
    "status_ar": "غير مقاس",
    "measured": true,
@@ -5384,7 +5715,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-CN-LIM-08",
@@ -5395,7 +5728,7 @@
     "close",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -5416,7 +5749,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-CN-AUC-01",
@@ -5428,7 +5763,7 @@
     "volume",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "غير مقاس",
    "status_ar": "غير مقاس",
    "measured": true,
@@ -5449,7 +5784,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-KR-OVR-01",
@@ -5460,7 +5797,7 @@
     "open",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": true,
@@ -5481,7 +5818,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-TW-LIB-01",
@@ -5492,7 +5831,7 @@
     "close",
     "ma20"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": true,
@@ -5513,7 +5852,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-CN-MA-01",
@@ -5524,7 +5865,7 @@
     "ma20",
     "ma50"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مرشح",
    "status_ar": "مرشح",
    "measured": true,
@@ -5545,7 +5886,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-CN-FML-01",
@@ -5556,7 +5899,7 @@
     "ma20",
     "ma50"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": true,
@@ -5577,7 +5920,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-CN-FML-02",
@@ -5589,7 +5934,7 @@
     "ma20",
     "ma50"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · رسب (حكم وكيل المسح)",
    "status_ar": "مقاس · رسب (حكم وكيل المسح)",
    "measured": true,
@@ -5610,7 +5955,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS-JP-DAY-01",
@@ -5622,7 +5969,7 @@
     "volume",
     "ref_close_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": true,
@@ -5643,7 +5990,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "measured_positive",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD-PSAR-AF-01",
@@ -5651,7 +6000,7 @@
    "condition_ar": "شرط: af_initial = 0.02، af_step = 0.02، af_increment_condition = يوم يصنع قمة جديدة للمركز الطويل أو قاعًا جديدًا للقصير",
    "expression": "[{'field': 'af_initial', 'op': '=', 'value': 0.02}, {'field': 'af_step', 'op': '=', 'value': 0.02}, {'field': 'af_increment_condition', 'op': '=', 'value': 'يوم يصنع قمة جديدة للمركز الطويل أو قاعًا جديدًا للقصير'}, {'field': 'af_max', 'op': '<=', 'value': 0.2, 'note': 'لا يُرفع أبدًا فوق 0.20'}, {'field': 'af_if_no_new_extreme', 'op': '=', 'value': 'يبقى كما هو دون زيادة'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -5672,7 +6021,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD-PSAR-SIP-01",
@@ -5680,7 +6031,7 @@
    "condition_ar": "شرط: sar_day1_long = LO SIP = أدنى سعر في المركز القصير السابق، sar_day1_short = HI SIP = أعلى سعر في المركز الطويل السابق",
    "expression": "[{'field': 'sar_day1_long', 'op': '=', 'value': 'LO SIP = أدنى سعر في المركز القصير السابق'}, {'field': 'sar_day1_short', 'op': '=', 'value': 'HI SIP = أعلى سعر في المركز الطويل السابق'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -5701,7 +6052,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD-PSAR-EQ-01",
@@ -5709,7 +6062,7 @@
    "condition_ar": "شرط: sar_long_formula = SAR_t+1 = SAR_t + AF x (EP_trade - SAR_t)، sar_short_formula = SAR_t+1 = SAR_t - AF x (SAR_t - EP_trade)، EP_long = أعلى سعر للمركز حتى الآن",
    "expression": "[{'field': 'sar_long_formula', 'op': '=', 'value': 'SAR_t+1 = SAR_t + AF x (EP_trade - SAR_t)'}, {'field': 'sar_short_formula', 'op': '=', 'value': 'SAR_t+1 = SAR_t - AF x (SAR_t - EP_trade)'}, {'field': 'EP_long', 'op': '=', 'value': 'أعلى سعر للمركز حتى الآن'}, {'field': 'EP_short', 'op': '=', 'value': 'أدنى سعر للمركز حتى الآن'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -5730,7 +6083,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD-PSAR-ENTRY-01",
@@ -5738,7 +6093,7 @@
    "condition_ar": "شرط: entry_condition = اختراق السعر لخط SAR، reversal = كل وقف هو انعكاس (نظام انعكاس كامل)",
    "expression": "[{'field': 'entry_condition', 'op': '=', 'value': 'اختراق السعر لخط SAR'}, {'field': 'reversal', 'op': '=', 'value': 'كل وقف هو انعكاس (نظام انعكاس كامل)'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -5759,7 +6114,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD-PSAR-RANGE-01",
@@ -5767,7 +6124,7 @@
    "condition_ar": "شرط: sar_long_cap <= أدنى قاع بين اليوم وأمس، sar_short_floor >= أعلى قمة بين اليوم وأمس، if_calculated_beyond = استخدم أدنى/أعلى نقطة بين اليومين وابنِ حساب الغد عليها",
    "expression": "[{'field': 'sar_long_cap', 'op': '<=', 'value': 'أدنى قاع بين اليوم وأمس'}, {'field': 'sar_short_floor', 'op': '>=', 'value': 'أعلى قمة بين اليوم وأمس'}, {'field': 'if_calculated_beyond', 'op': '=', 'value': 'استخدم أدنى/أعلى نقطة بين اليومين وابنِ حساب الغد عليها'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -5788,7 +6145,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD-VOL-SAR-01",
@@ -5796,7 +6155,7 @@
    "condition_ar": "شرط: sic_long = أعلى إغلاق في المركز، sic_short = أدنى إغلاق في المركز، sar_long = SIC - ARC",
    "expression": "[{'field': 'sic_long', 'op': '=', 'value': 'أعلى إغلاق في المركز'}, {'field': 'sic_short', 'op': '=', 'value': 'أدنى إغلاق في المركز'}, {'field': 'sar_long', 'op': '=', 'value': 'SIC - ARC'}, {'field': 'sar_short', 'op': '=', 'value': 'SIC + ARC'}, {'field': 'trigger', 'op': '=', 'value': 'إغلاق (Close) وليس لمسًا لحظيًا'}, {'field': 'reversal', 'op': '=', 'value': 'نظام انعكاس كامل: كل وقف انعكاس'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -5817,7 +6176,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD-VOL-ENTRY-01",
@@ -5825,7 +6186,7 @@
    "condition_ar": "شرط: entry_trigger = إغلاق السعر في الاتجاه المعاكس لـ SAR، timing = على الإغلاق",
    "expression": "[{'field': 'entry_trigger', 'op': '=', 'value': 'إغلاق السعر في الاتجاه المعاكس لـ SAR'}, {'field': 'timing', 'op': '=', 'value': 'على الإغلاق'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -5846,7 +6207,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD-DM-01",
@@ -5854,7 +6217,7 @@
    "condition_ar": "شرط: plus_dm = max(0, H_t - H_t-1)، minus_dm = max(0, L_t-1 - L_t)، outside_day = يُؤخذ الأكبر فقط (DM واحد في اليوم)",
    "expression": "[{'field': 'plus_dm', 'op': '=', 'value': 'max(0, H_t - H_t-1)'}, {'field': 'minus_dm', 'op': '=', 'value': 'max(0, L_t-1 - L_t)'}, {'field': 'outside_day', 'op': '=', 'value': 'يُؤخذ الأكبر فقط (DM واحد في اليوم)'}, {'field': 'inside_day', 'op': '=', 'value': 'DM = 0'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -5875,7 +6238,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD-DM-ENTRY-01",
@@ -5883,7 +6248,7 @@
    "condition_ar": "شرط: long = +DI14 يعبر فوق -DI14، short = -DI14 يعبر فوق +DI14، reversal = نظام انعكاس كامل ، كل إشارة تعكس المركز",
    "expression": "[{'field': 'long', 'op': '=', 'value': '+DI14 يعبر فوق -DI14'}, {'field': 'short', 'op': '=', 'value': '-DI14 يعبر فوق +DI14'}, {'field': 'reversal', 'op': '=', 'value': 'نظام انعكاس كامل — كل إشارة تعكس المركز'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": false,
@@ -5904,7 +6269,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD-DM-ADXR-FILTER-01",
@@ -5912,7 +6279,7 @@
    "condition_ar": "شرط: trade_trend_following_if_adxr > 25، do_not_use_trend_following_if_adxr < 20، alternative_systems_if_low = Trend Balance Point وReaction Trend",
    "expression": "[{'field': 'trade_trend_following_if_adxr', 'op': '>', 'value': 25}, {'field': 'do_not_use_trend_following_if_adxr', 'op': '<', 'value': 20}, {'field': 'alternative_systems_if_low', 'op': '=', 'value': 'Trend Balance Point وReaction Trend'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": false,
@@ -5933,7 +6300,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD-TBP-ENTRY-01",
@@ -5941,7 +6310,7 @@
    "condition_ar": "شرط: long = MF_t > MF_t-1 AND MF_t > MF_t-2، short = MF_t < MF_t-1 AND MF_t < MF_t-2، if_only_one = لا إشارة ، يجب أن يتجاوز الاثنين",
    "expression": "[{'field': 'long', 'op': '=', 'value': 'MF_t > MF_t-1 AND MF_t > MF_t-2'}, {'field': 'short', 'op': '=', 'value': 'MF_t < MF_t-1 AND MF_t < MF_t-2'}, {'field': 'if_only_one', 'op': '=', 'value': 'لا إشارة — يجب أن يتجاوز الاثنين'}, {'field': 'timing', 'op': '=', 'value': 'على الإغلاق'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": false,
@@ -5962,7 +6331,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD-TBP-EXIT-01",
@@ -5970,7 +6341,7 @@
    "condition_ar": "شرط: exit_at_target = بدون انعكاس، exit_at_stop = بدون انعكاس، reentry = على الإغلاق حسب موقع الإغلاق من TBP",
    "expression": "[{'field': 'exit_at_target', 'op': '=', 'value': 'بدون انعكاس'}, {'field': 'exit_at_stop', 'op': '=', 'value': 'بدون انعكاس'}, {'field': 'reentry', 'op': '=', 'value': 'على الإغلاق حسب موقع الإغلاق من TBP'}, {'field': 'if_close_below_tbp', 'op': '=', 'value': 'بيع'}, {'field': 'if_close_above_tbp', 'op': '=', 'value': 'شراء'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -5991,7 +6362,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD-RSI-CALC-01",
@@ -5999,7 +6372,7 @@
    "condition_ar": "شرط: period = 14، rs = avg_UP_close / avg_DOWN_close، rsi = 100 - 100 / (1 + RS)",
    "expression": "[{'field': 'period', 'op': '=', 'value': 14}, {'field': 'rs', 'op': '=', 'value': 'avg_UP_close / avg_DOWN_close'}, {'field': 'rsi', 'op': '=', 'value': '100 - 100 / (1 + RS)'}, {'field': 'update', 'op': '=', 'value': 'avg_UP_t = (13 x avg_UP_t-1 + UP_t) / 14 (ونفسها للهابطة)'}, {'field': 'range', 'op': '=', 'value': '0 إلى 100'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -6020,7 +6393,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD-RSI-LEVELS-01",
@@ -6028,7 +6403,7 @@
    "condition_ar": "شرط: overbought_rsi > 70، oversold_rsi < 30، meaning = القمة/القاع عادةً تتشكل قبل القمة/القاع السعري",
    "expression": "[{'field': 'overbought_rsi', 'op': '>', 'value': 70}, {'field': 'oversold_rsi', 'op': '<', 'value': 30}, {'field': 'meaning', 'op': '=', 'value': 'القمة/القاع عادةً تتشكل قبل القمة/القاع السعري'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -6049,7 +6424,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD-RSI-FAIL-01",
@@ -6057,7 +6434,7 @@
    "condition_ar": "شرط: zone = RSI > 70 أو RSI < 30، pattern = قمة/قاع ثانٍ لا يتجاوز الأول، trigger = كسر القاع/القمة المرجعية بينهما",
    "expression": "[{'field': 'zone', 'op': '=', 'value': 'RSI > 70 أو RSI < 30'}, {'field': 'pattern', 'op': '=', 'value': 'قمة/قاع ثانٍ لا يتجاوز الأول'}, {'field': 'trigger', 'op': '=', 'value': 'كسر القاع/القمة المرجعية بينهما'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": false,
@@ -6078,7 +6455,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD-RSI-DIV-01",
@@ -6086,7 +6465,7 @@
    "condition_ar": "شرط: bearish_div = RSI يهبط والسعر مسطح أو صاعد، bullish_div = RSI يصعد والسعر مسطح أو هابط",
    "expression": "[{'field': 'bearish_div', 'op': '=', 'value': 'RSI يهبط والسعر مسطح أو صاعد'}, {'field': 'bullish_div', 'op': '=', 'value': 'RSI يصعد والسعر مسطح أو هابط'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -6107,7 +6486,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD-RTS-PHASE-01",
@@ -6115,7 +6496,7 @@
    "condition_ar": "شرط: sequence = B, O, S, B, O, S ...، start_from_low = يوم القاع المهم = B ثم O ثم S، start_from_high = يوم القمة المهمة = S ثم B ثم O",
    "expression": "[{'field': 'sequence', 'op': '=', 'value': 'B, O, S, B, O, S ...'}, {'field': 'start_from_low', 'op': '=', 'value': 'يوم القاع المهم = B ثم O ثم S'}, {'field': 'start_from_high', 'op': '=', 'value': 'يوم القمة المهمة = S ثم B ثم O'}, {'field': 'after_trend_long', 'op': '=', 'value': 'أعلى يوم في وضع الاتجاه الطويل = S ويعاد التقسيم'}, {'field': 'after_trend_short', 'op': '=', 'value': 'أدنى يوم في وضع الاتجاه القصير = B ويعاد التقسيم'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -6136,7 +6517,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD-RTS-ENTRY-01",
@@ -6144,7 +6527,7 @@
    "condition_ar": "شرط: long = يوم B ولمس B1، short = يوم S ولمس S1، no_entry = يوم O إلا عند اختراق HBOP/LBOP",
    "expression": "[{'field': 'long', 'op': '=', 'value': 'يوم B ولمس B1'}, {'field': 'short', 'op': '=', 'value': 'يوم S ولمس S1'}, {'field': 'no_entry', 'op': '=', 'value': 'يوم O إلا عند اختراق HBOP/LBOP'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -6165,7 +6548,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD-RTS-TREND-01",
@@ -6173,7 +6558,7 @@
    "condition_ar": "شرط: long_entry = اختراق HBOP في أي يوم، short_entry = كسر LBOP في أي يوم، trailing_stop_long = أدنى قاع في اليومين السابقين",
    "expression": "[{'field': 'long_entry', 'op': '=', 'value': 'اختراق HBOP في أي يوم'}, {'field': 'short_entry', 'op': '=', 'value': 'كسر LBOP في أي يوم'}, {'field': 'trailing_stop_long', 'op': '=', 'value': 'أدنى قاع في اليومين السابقين'}, {'field': 'trailing_stop_short', 'op': '=', 'value': 'أعلى قمة في اليومين السابقين'}, {'field': 'trailing_stop_is_reverse', 'op': '=', 'value': 'لا — وقف فقط بدون انعكاس'}, {'field': 'reverse_in_trend_mode', 'op': '=', 'value': 'لا يوجد'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -6194,7 +6579,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD-SISYS-ENTRY-01",
@@ -6202,7 +6589,7 @@
    "condition_ar": "شرط: long = ASI_t > ASI عند آخر HSP مهم، short = ASI_t < ASI عند آخر LSP مهم",
    "expression": "[{'field': 'long', 'op': '=', 'value': 'ASI_t > ASI عند آخر HSP مهم'}, {'field': 'short', 'op': '=', 'value': 'ASI_t < ASI عند آخر LSP مهم'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": false,
@@ -6223,7 +6610,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ONEIL-LOSS-01",
@@ -6231,7 +6620,7 @@
    "condition_ar": "شرط: max_loss_pct >= 7، max_loss_pct <= 8، discipline = بلا استثناء",
    "expression": "[{'field': 'max_loss_pct', 'op': '>=', 'value': 7, 'note': 'الحد المطلق'}, {'field': 'max_loss_pct', 'op': '<=', 'value': 8}, {'field': 'discipline', 'op': '=', 'value': 'بلا استثناء'}, {'field': 'better_if', 'op': '>=', 'value': 5, 'note': '5-6% أفضل لو سريع'}, {'field': 'measured_from', 'op': '=', 'value': 'سعر الشراء لا من القمة'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · قاعدة خروج",
    "status_ar": "مقاس · قاعدة خروج",
    "measured": false,
@@ -6252,7 +6641,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ONEIL-PROFIT-01",
@@ -6260,7 +6651,7 @@
    "condition_ar": "شرط: profit_target_pct_min >= 20، profit_target_pct_max <= 25، rationale = الأسهم الرابحة بعد الاختراق تتحرك عادة 20-25% ثم تصحح",
    "expression": "[{'field': 'profit_target_pct_min', 'op': '>=', 'value': 20}, {'field': 'profit_target_pct_max', 'op': '<=', 'value': 25}, {'field': 'rationale', 'op': '=', 'value': 'الأسهم الرابحة بعد الاختراق تتحرك عادة 20-25% ثم تصحح'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · قاعدة خروج",
    "status_ar": "مقاس · قاعدة خروج",
    "measured": false,
@@ -6281,7 +6672,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ONEIL-NOLOSS-01",
@@ -6289,7 +6682,7 @@
    "condition_ar": "شرط: trigger_gain_pct >= 20، rule = لا يُسمح بالرجوع إلى سعر الشراء أو تحته",
    "expression": "[{'field': 'trigger_gain_pct', 'op': '>=', 'value': 20}, {'field': 'rule', 'op': '=', 'value': 'لا يُسمح بالرجوع إلى سعر الشراء أو تحته'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · قاعدة خروج",
    "status_ar": "مقاس · قاعدة خروج",
    "measured": false,
@@ -6310,7 +6703,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ONEIL-PIVOT-01",
@@ -6318,7 +6713,7 @@
    "condition_ar": "شرط: max_above_pivot_pct <= 5، bad_chase_pct >= 10، measured_from = نقطة الاختراق الصحيحة لا من سعر عشوائي",
    "expression": "[{'field': 'max_above_pivot_pct', 'op': '<=', 'value': 5}, {'field': 'bad_chase_pct', 'op': '>=', 'value': 10, 'note': '10-15% فوق الارتكاز = مطاردة'}, {'field': 'measured_from', 'op': '=', 'value': 'نقطة الاختراق الصحيحة لا من سعر عشوائي'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": false,
@@ -6339,7 +6734,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ONEIL-VOL-01",
@@ -6347,7 +6744,7 @@
    "condition_ar": "شرط: breakout_volume_above_avg_pct_min >= 40، typical >= 50، strong_setups = 200% إلى 1000% فوق المتوسط",
    "expression": "[{'field': 'breakout_volume_above_avg_pct_min', 'op': '>=', 'value': 40}, {'field': 'typical', 'op': '>=', 'value': 50}, {'field': 'strong_setups', 'op': '=', 'value': '200% إلى 1000% فوق المتوسط'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": false,
@@ -6368,7 +6765,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ONEIL-CUP-01",
@@ -6376,7 +6775,7 @@
    "condition_ar": "شرط: cup_min_weeks >= 7، handle_pullback_pct_min >= 8، handle_pullback_pct_max <= 12",
    "expression": "[{'field': 'cup_min_weeks', 'op': '>=', 'value': 7}, {'field': 'handle_pullback_pct_min', 'op': '>=', 'value': 8}, {'field': 'handle_pullback_pct_max', 'op': '<=', 'value': 12}, {'field': 'handle_position', 'op': '=', 'value': 'النصف العلوي من القاعدة وفوق متوسط 10 أسابيع'}, {'field': 'handle_direction', 'op': '=', 'value': 'لا يميل لأعلى (wedging up)'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -6397,7 +6796,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ONEIL-BASEDEPTH-01",
@@ -6405,7 +6806,7 @@
    "condition_ar": "شرط: normal_depth_pct_min >= 12، normal_depth_pct_max <= 33، deep_base_threshold_pct > 50",
    "expression": "[{'field': 'normal_depth_pct_min', 'op': '>=', 'value': 12}, {'field': 'normal_depth_pct_max', 'op': '<=', 'value': 33}, {'field': 'deep_base_threshold_pct', 'op': '>', 'value': 50}, {'field': 'recovery_needed_pct', 'op': '>=', 'value': 100}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -6426,7 +6827,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ONEIL-FLAT-01",
@@ -6434,7 +6837,7 @@
    "condition_ar": "شرط: flat_base_depth_pct_max <= 15، typical >= 10",
    "expression": "[{'field': 'flat_base_depth_pct_max', 'op': '<=', 'value': 15}, {'field': 'typical', 'op': '>=', 'value': 10, 'note': '10-25% في بعض الحالات'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -6455,7 +6858,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ONEIL-C-01",
@@ -6463,7 +6868,7 @@
    "condition_ar": "شرط: eps_growth_q_yoy_pct_min >= 18، preferred >= 40، sales_growth_pct_min >= 25",
    "expression": "[{'field': 'eps_growth_q_yoy_pct_min', 'op': '>=', 'value': 18}, {'field': 'preferred', 'op': '>=', 'value': 40}, {'field': 'sales_growth_pct_min', 'op': '>=', 'value': 25}, {'field': 'also', 'op': '=', 'value': 'تسارع النمو في أرباع حديثة'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -6484,7 +6889,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ONEIL-A-01",
@@ -6492,7 +6899,7 @@
    "condition_ar": "شرط: annual_eps_growth_pct_min >= 25، years = 3، roe_pct_min >= 17",
    "expression": "[{'field': 'annual_eps_growth_pct_min', 'op': '>=', 'value': 25}, {'field': 'years', 'op': '=', 'value': 3}, {'field': 'roe_pct_min', 'op': '>=', 'value': 17}, {'field': 'roe_preferred', 'op': '>=', 'value': 25, 'note': '25%-50% أفضل'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -6513,7 +6920,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ONEIL-RS-01",
@@ -6521,7 +6930,7 @@
    "condition_ar": "شرط: rs_rating_min >= 80، avoid_below < 70، composite_rating >= 90",
    "expression": "[{'field': 'rs_rating_min', 'op': '>=', 'value': 80}, {'field': 'avoid_below', 'op': '<', 'value': 70}, {'field': 'composite_rating', 'op': '>=', 'value': 90, 'note': 'في السوق الصاعد'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · مكرر",
    "status_ar": "مقاس · مكرر",
    "measured": false,
@@ -6542,7 +6951,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ONEIL-FTD-01",
@@ -6552,7 +6963,7 @@
    "columns_used": [
     "volume"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -6573,7 +6984,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ONEIL-DIST-01",
@@ -6583,7 +6996,7 @@
    "columns_used": [
     "volume"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -6604,7 +7017,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ONEIL-PRICE-01",
@@ -6612,7 +7027,7 @@
    "condition_ar": "شرط: min_price < 10",
    "expression": "[{'field': 'min_price', 'op': '<', 'value': 10, 'note': 'تحت 10 = تجنب'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مش مقاسة",
    "status_ar": "مش مقاسة",
    "measured": false,
@@ -6633,7 +7048,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "megaphone_bullish",
@@ -6641,7 +7058,7 @@
    "condition_ar": "قمم صاعدة وقيعان هابطة على التوالي ثم كسر لأعلى (نفس عيلة القمة المتسعة).",
    "expression": "",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "غير مقاس",
    "status_ar": "غير مقاس",
    "measured": false,
@@ -6662,7 +7079,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "adam_eve_bottom",
@@ -6670,7 +7089,7 @@
    "condition_ar": "قاعان: الأول حاد ضيق (آدم) والثاني مستدير عريض (حواء)، ثم إغلاق فوق خط الرقبة.",
    "expression": "",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "غير مقاس",
    "status_ar": "غير مقاس",
    "measured": false,
@@ -6691,7 +7110,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "quasimodo_bullish",
@@ -6699,7 +7120,7 @@
    "condition_ar": "قاع ثم قمة ثم قاع أدنى ثم ارتداد؛ الدخول عند إعادة اختبار القمة المكسورة.",
    "expression": "",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "غير مقاس",
    "status_ar": "غير مقاس",
    "measured": false,
@@ -6720,7 +7141,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "harmonic_abcd_bullish",
@@ -6728,7 +7151,7 @@
    "condition_ar": "أربع نقاط A-B-C-D بتصحيح BC بين 0.382 و0.886 من AB وCD امتداد لـBC، وD قاع.",
    "expression": "",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "غير مقاس",
    "status_ar": "غير مقاس",
    "measured": false,
@@ -6749,7 +7172,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD_PSAR_ENTRY_01",
@@ -6757,7 +7182,7 @@
    "condition_ar": "الدخول عند اختراق السعر لخط SAR، وكل وقف انعكاس كامل.",
    "expression": "[{'field': 'entry_condition', 'op': '=', 'value': 'اختراق السعر لخط SAR'}, {'field': 'reversal', 'op': '=', 'value': 'كل وقف هو انعكاس (نظام انعكاس كامل)'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "غير مقاس",
    "status_ar": "غير مقاس",
    "measured": false,
@@ -6778,7 +7203,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD_VOL_SAR_01",
@@ -6786,7 +7213,7 @@
    "condition_ar": "وقف متحرك عند أعلى إغلاق في المركز للشراء وأدنى إغلاق للبيع.",
    "expression": "[{'field': 'sic_long', 'op': '=', 'value': 'أعلى إغلاق في المركز'}, {'field': 'sic_short', 'op': '=', 'value': 'أدنى إغلاق في المركز'}, {'field': 'sar_long', 'op': '=', 'value': 'SIC - ARC'}, {'field': 'sar_short', 'op': '=', 'value': 'SIC + ARC'}, {'field': 'trigger', 'op': '=', 'value': 'إغلاق (Close) وليس لمسًا لحظيًا'}, {'field': 'reversal', 'op': '=', 'value': 'نظام انعكاس كامل: كل وقف انعكاس'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "غير مقاس",
    "status_ar": "غير مقاس",
    "measured": false,
@@ -6807,7 +7234,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD_RSI_LEVELS_01",
@@ -6815,7 +7244,7 @@
    "condition_ar": "RSI فوق 70 تشبع شرائي وتحت 30 تشبع بيعي؛ الدخول عند الخروج من منطقة التشبع.",
    "expression": "[{'field': 'overbought_rsi', 'op': '>', 'value': 70}, {'field': 'oversold_rsi', 'op': '<', 'value': 30}, {'field': 'meaning', 'op': '=', 'value': 'القمة/القاع عادةً تتشكل قبل القمة/القاع السعري'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "غير مقاس",
    "status_ar": "غير مقاس",
    "measured": false,
@@ -6836,7 +7265,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "harmonic_gartley",
@@ -6844,7 +7275,7 @@
    "condition_ar": "خمس نقاط X-A-B-C-D: AB = 0.618±0.05 من XA، وBC بين 0.382 و0.886 من AB، وAD = 0.786±0.05 من XA، وD قاع.",
    "expression": "zigzag 5% ثم X,A,B,C,D بخمس نقاط L,H,L,H,L: AB/XA في 0.618±0.05 · BC/AB في 0.382–0.886 · AD/XA في 0.786±0.05 → الإشارة عند D (قاع)",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -6865,7 +7296,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "harmonic_bat",
@@ -6873,7 +7306,7 @@
    "condition_ar": "AB بين 0.382 و0.50 من XA، وBC بين 0.382 و0.886، وAD = 0.886±0.05 من XA، وD قاع.",
    "expression": "zigzag 5% ثم X,A,B,C,D بخمس نقاط L,H,L,H,L: AB/XA في 0.382–0.50 · BC/AB في 0.382–0.886 · AD/XA في 0.886±0.05 → الإشارة عند D (قاع)",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -6894,7 +7327,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "harmonic_alt_bat",
@@ -6902,7 +7337,7 @@
    "condition_ar": "AB = 0.382±0.05 من XA، وAD = 1.13±0.05 من XA، وBC بين 0.382 و0.886، وD قاع.",
    "expression": "zigzag 5% ثم X,A,B,C,D بخمس نقاط L,H,L,H,L: AB/XA في 0.382±0.05 · BC/AB في 0.382–0.886 · AD/XA في 1.13±0.05 → الإشارة عند D (قاع)",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -6923,7 +7358,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "harmonic_butterfly",
@@ -6931,7 +7368,7 @@
    "condition_ar": "AB = 0.786±0.05 من XA، وAD بين 1.27 و1.618 من XA، وBC بين 0.382 و0.886، وD قاع.",
    "expression": "zigzag 5% ثم X,A,B,C,D بخمس نقاط L,H,L,H,L: AB/XA في 0.786±0.05 · BC/AB في 0.382–0.886 · AD/XA في 1.27–1.618 → الإشارة عند D (قاع)",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -6952,7 +7389,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "harmonic_crab",
@@ -6960,7 +7399,7 @@
    "condition_ar": "AB بين 0.382 و0.618 من XA، وAD = 1.618±0.08 من XA، وBC بين 0.382 و0.886، وD قاع.",
    "expression": "zigzag 5% ثم X,A,B,C,D بخمس نقاط L,H,L,H,L: AB/XA في 0.382–0.618 · BC/AB في 0.382–0.886 · AD/XA في 1.618±0.08 → الإشارة عند D (قاع)",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -6981,7 +7420,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "harmonic_deep_crab",
@@ -6989,7 +7430,7 @@
    "condition_ar": "AB = 0.886±0.05 من XA، وAD = 1.618±0.08 من XA، وBC بين 0.382 و0.886، وD قاع.",
    "expression": "zigzag 5% ثم X,A,B,C,D بخمس نقاط L,H,L,H,L: AB/XA في 0.886±0.05 · BC/AB في 0.382–0.886 · AD/XA في 1.618±0.08 → الإشارة عند D (قاع)",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7010,7 +7451,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "harmonic_shark",
@@ -7018,7 +7461,7 @@
    "condition_ar": "AB بين 0.382 و0.618 من XA، وBC بين 1.13 و1.618، وAD = 0.886 من XA، وD بين X وC.",
    "expression": "zigzag 5% ثم X,A,B,C,D بخمس نقاط L,H,L,H,L: AB/XA في 0.382–0.618 · BC/AB في 1.13–1.618 · AD/XA في 0.886±0.05 → الإشارة عند D (قاع)",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7039,7 +7482,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "harmonic_cypher",
@@ -7047,7 +7492,7 @@
    "condition_ar": "AB بين 0.382 و0.618 من XA، وBC بين 1.13 و1.414 من XA، وAD = 0.786 من XC، وC يعدي A.",
    "expression": "zigzag 5% ثم X,A,B,C,D بخمس نقاط L,H,L,H,L: AB/XA في 0.382–0.618 · BC/AB في 1.13–1.414 · AD/XA في 0.786±0.05 → الإشارة عند D (قاع)",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7068,7 +7513,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "harmonic_five0",
@@ -7076,7 +7523,7 @@
    "condition_ar": "AB بين 1.13 و1.618 من XA، وBC بين 1.618 و2.618، وAD = 0.50 من XA، وB يعدي X.",
    "expression": "zigzag 5% ثم X,A,B,C,D بخمس نقاط L,H,L,H,L: AB/XA في 1.13–1.618 · BC/AB في 1.618–2.618 · AD/XA في 0.50±0.05 → الإشارة عند D (قاع)",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7097,7 +7544,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "darvas_box",
@@ -7139,7 +7588,9 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "expression_lang": "python"
+   "expression_lang": "python",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "nr7_breakout",
@@ -7152,7 +7603,7 @@
     "close",
     "ref_high_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7173,7 +7624,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "outside_day",
@@ -7189,7 +7642,7 @@
     "ref_low_1",
     "ref_close_5"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7210,7 +7663,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "key_reversal",
@@ -7224,7 +7679,7 @@
     "ref_low_1",
     "ref_close_5"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7245,7 +7700,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "turtle_soup",
@@ -7256,7 +7713,7 @@
     "low",
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7277,7 +7734,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "two_b_reversal",
@@ -7288,7 +7747,7 @@
     "high",
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7309,7 +7768,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "island_reversal",
@@ -7321,7 +7782,7 @@
     "ref_high_1",
     "ref_low_1"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "عينة صغيرة",
    "status_ar": "عينة صغيرة",
    "measured": false,
@@ -7342,7 +7803,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "fib_382_hold",
@@ -7353,7 +7816,7 @@
     "low",
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7374,7 +7837,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "fib_618_hold",
@@ -7385,7 +7850,7 @@
     "low",
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7406,7 +7871,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "triple_bottom",
@@ -7416,7 +7883,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7437,7 +7904,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "rounding_top",
@@ -7448,7 +7917,7 @@
     "low",
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7469,7 +7938,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "diamond_top",
@@ -7479,7 +7950,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7500,7 +7971,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "broadening_top",
@@ -7510,7 +7983,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "عينة صغيرة · same family megaphone_bullish",
    "status_ar": "عينة صغيرة · same family megaphone_bullish",
    "measured": false,
@@ -7531,7 +8004,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ascending_triangle",
@@ -7541,7 +8016,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7562,7 +8037,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "elliott_impulse",
@@ -7604,7 +8081,9 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "expression_lang": "python"
+   "expression_lang": "python",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "elliott_diagonal",
@@ -7612,7 +8091,7 @@
    "condition_ar": "خمس لمسات في وتد متقارب: H1>H3>H5 والقيعان صاعدة والموجة 4 تتداخل مع الموجة 1؛ اتجاهه شورت فمتشالش من الشراء.",
    "expression": "",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "غير مقاس · direction: short",
    "status_ar": "غير مقاس · direction: short",
    "measured": false,
@@ -7633,7 +8112,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "elliott_zigzag_abc",
@@ -7643,7 +8124,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7664,7 +8145,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD_DM_ENTRY_01",
@@ -7672,7 +8155,7 @@
    "condition_ar": "+DI14 يعبر فوق −DI14 (متوسط وايلدر للحركة الاتجاهية).",
    "expression": "[{'field': 'long', 'op': '=', 'value': '+DI14 يعبر فوق -DI14'}, {'field': 'short', 'op': '=', 'value': '-DI14 يعبر فوق +DI14'}, {'field': 'reversal', 'op': '=', 'value': 'نظام انعكاس كامل — كل إشارة تعكس المركز'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7693,7 +8176,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD_DM_ADXR_FILTER_01",
@@ -7701,7 +8186,7 @@
    "condition_ar": "نفس تقاطع DI لكن بشرط أن ADXR أعلى من 25.",
    "expression": "[{'field': 'trade_trend_following_if_adxr', 'op': '>', 'value': 25}, {'field': 'do_not_use_trend_following_if_adxr', 'op': '<', 'value': 20}, {'field': 'alternative_systems_if_low', 'op': '=', 'value': 'Trend Balance Point وReaction Trend'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7722,7 +8207,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD_TBP_ENTRY_01",
@@ -7730,7 +8217,7 @@
    "condition_ar": "زخم اليوم أعلى من زخم الجلستين السابقتين (MF = إغلاق اليوم ناقص إغلاق أول أمس).",
    "expression": "[{'field': 'long', 'op': '=', 'value': 'MF_t > MF_t-1 AND MF_t > MF_t-2'}, {'field': 'short', 'op': '=', 'value': 'MF_t < MF_t-1 AND MF_t < MF_t-2'}, {'field': 'if_only_one', 'op': '=', 'value': 'لا إشارة — يجب أن يتجاوز الاثنين'}, {'field': 'timing', 'op': '=', 'value': 'على الإغلاق'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7751,7 +8238,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD_RSI_FAIL_01",
@@ -7759,7 +8248,7 @@
    "condition_ar": "RSI ينزل تحت 30 ثم يرتد ثم يصحح فوق 30 ويكسر قمة الارتداد.",
    "expression": "[{'field': 'zone', 'op': '=', 'value': 'RSI > 70 أو RSI < 30'}, {'field': 'pattern', 'op': '=', 'value': 'قمة/قاع ثانٍ لا يتجاوز الأول'}, {'field': 'trigger', 'op': '=', 'value': 'كسر القاع/القمة المرجعية بينهما'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7780,7 +8269,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "AS_JP_ICH_03",
@@ -7790,7 +8281,7 @@
    "columns_used": [
     "close"
    ],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7811,7 +8302,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ONEIL_VOL_14",
@@ -7819,7 +8312,7 @@
    "condition_ar": "حجم الاختراق 40% فوق المتوسط (أونيل)",
    "expression": "",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · شريحة عائلة breakout_20",
    "status_ar": "مقاس · شريحة عائلة breakout_20",
    "measured": false,
@@ -7840,7 +8333,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ONEIL_VOL_15",
@@ -7848,7 +8343,7 @@
    "condition_ar": "حجم الاختراق 50% فوق المتوسط (أونيل)",
    "expression": "",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · شريحة عائلة breakout_20",
    "status_ar": "مقاس · شريحة عائلة breakout_20",
    "measured": false,
@@ -7869,7 +8364,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ONEIL_PIVOT_5",
@@ -7877,7 +8374,7 @@
    "condition_ar": "سقف المطاردة 5% فوق الارتكاز (أونيل)",
    "expression": "",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7898,7 +8395,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD_SISYS_ENTRY_01",
@@ -7906,7 +8405,7 @@
    "condition_ar": "نظام ASI: عبور المؤشر التراكمي فوق قمته المهمة (وايلدر)",
    "expression": "[{'field': 'long', 'op': '=', 'value': 'ASI_t > ASI عند آخر HSP مهم'}, {'field': 'short', 'op': '=', 'value': 'ASI_t < ASI عند آخر LSP مهم'}]",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7927,7 +8426,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ONEIL_RS_80",
@@ -7935,7 +8436,7 @@
    "condition_ar": "اختراق 20 + قوة سعر نسبية 80 أو أعلى (أونيل)",
    "expression": "",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس · شريحة عائلة breakout_20",
    "status_ar": "مقاس · شريحة عائلة breakout_20",
    "measured": false,
@@ -7956,7 +8457,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "ONEIL_RS_80_ALONE",
@@ -7964,7 +8467,7 @@
    "condition_ar": "قوة سعر نسبية ≥80 لوحدها (أونيل)",
    "expression": "",
    "columns_used": [],
-   "active": false,
+   "active": true,
    "verdict_ar": "مقاس-رسب",
    "status_ar": "مقاس-رسب",
    "measured": false,
@@ -7985,7 +8488,9 @@
     "years_positive_min": 2,
     "n_min": 30
    },
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   },
   {
    "id": "WILD_RTS_HBOP",
@@ -8027,8 +8532,11 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "expression_lang": "python"
+   "expression_lang": "python",
+   "tier": "unmeasured",
+   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct."
   }
  ],
- "expression_note_ar": "الـ١٤ نشط كلهم تعبير Python تنفيذي بشكل def _r_X(df) على أعمدة CTX — مفيش نص عربي في expression."
+ "expression_note_ar": "الـ١٤ نشط كلهم تعبير Python تنفيذي بشكل def _r_X(df) على أعمدة CTX — مفيش نص عربي في expression.",
+ "tier_definition_ar": "tier: measured_positive = measured=true وحافة موجبة · measured_negative = measured=true وحافة ≤ 0 · unmeasured = من غير رقم (٤٦ عندهم حكم بدون رقم + ٤٠ بلا رقم ولا حكم)."
 }

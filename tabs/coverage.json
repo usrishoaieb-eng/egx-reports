@@ -3,9 +3,11 @@
  "session": "2026-12-23",
  "for_session": "2026-12-23",
  "definition_ar": "(السعر − إغلاق الجلسة السابقة) ÷ إغلاق الجلسة السابقة · المتداولين النهاردة بس (شمعة بتاريخ الجلسة + traded_today) · الموقوف وكل من ما تداولش النهاردة مستبعد · القياس بعد الإغلاق",
+ "pct_basis_ar": "pct محسوب إغلاق-لإغلاق من إغلاق الجلسة السابقة في البانل — نفس تعريف الملف. حقل الفيد `change_pct` مذكور جنبه لكل سهم بس **مش** هو الأساس: الفيد بيقيس من **افتتاح الجلسة** مش من إغلاق أمس (223 من 227 صف: change = السعر − الافتتاح بالظبط).",
  "quotes_at": "2026-12-23T15:16:15+02:00",
  "tradable_n": 227,
- "halted_n": 0,
+ "halted_n": null,
+ "halted_n_note_ar": "مش معروف — الفيد مابيشيلش حالة إيقاف لجلسة 23/12 (قيم s: today/carried بس). null مش صفر.",
  "not_traded_today_n": 72,
  "not_traded_today": [
   {
@@ -441,10 +443,11 @@
    "change_pct": null
   }
  ],
- "movers_n": 7,
- "in_lists_n": 7,
+ "movers_n": 10,
+ "in_lists_n": 10,
  "coverage_pct": 100.0,
- "coverage_definition_ar": "`coverage_pct` = نصيب اللي طلع ≥٥٪ وكان موجود في **اتحاد قوايم المرشحين** (frame_picks · burst · models) مش في اللي انعرض فعلًا — رقم واسع بطبيعته",
+ "coverage_kind_ar": "تغطية رجعية — مش إمساك مسبق: اتحاد القوايم 238 من 299 سهم، فأي سهم متداول تقريبًا جواه",
+ "coverage_definition_ar": "`coverage_pct` = نصيب اللي طلع ≥٥٪ وكان موجود في **اتحاد قوايم المرشحين** (frame_picks · burst · models) مش في اللي انعرض فعلًا — رقم واسع بطبيعته ومش إنجاز",
  "lists": {
   "frame_picks": 104,
   "burst": 227,
@@ -460,10 +463,13 @@
  "hit": [
   {
    "sym": "COSG",
-   "pct": 5.16,
+   "pct": 18.98,
    "price": 1.63,
    "prev_close": 1.37,
-   "basis": "official_prevClose",
+   "prev_close_date": "2026-12-22",
+   "basis": "panel_close_to_close",
+   "feed_change_pct": 5.16,
+   "feed_vs_close2close_pp": -13.82,
    "in": [
     "frame_picks",
     "burst"
@@ -471,42 +477,55 @@
   },
   {
    "sym": "BONY",
-   "pct": 7.86,
+   "pct": 7.57,
    "price": 3.98,
    "prev_close": 3.7,
-   "basis": "official_prevClose",
+   "prev_close_date": "2026-12-22",
+   "basis": "panel_close_to_close",
+   "feed_change_pct": 7.86,
+   "feed_vs_close2close_pp": 0.29,
    "in": [
     "frame_picks"
    ]
   },
   {
    "sym": "AREH",
-   "pct": 8.57,
+   "pct": 11.76,
    "price": 1.14,
    "prev_close": 1.02,
-   "basis": "official_prevClose",
+   "prev_close_date": "2026-12-22",
+   "basis": "panel_close_to_close",
+   "feed_change_pct": 8.57,
+   "feed_vs_close2close_pp": -3.19,
    "in": [
     "frame_picks",
     "burst"
+   ]
+  },
+  {
+   "sym": "KABO",
+   "pct": 5.44,
+   "price": 8.33,
+   "prev_close": 7.9,
+   "prev_close_date": "2026-12-22",
+   "basis": "panel_close_to_close",
+   "feed_change_pct": 4.39,
+   "feed_vs_close2close_pp": -1.05,
+   "in": [
+    "frame_picks",
+    "burst",
+    "models"
    ]
   },
   {
    "sym": "ATQA",
-   "pct": 5.49,
+   "pct": 5.38,
    "price": 9.6,
    "prev_close": 9.11,
-   "basis": "official_prevClose",
-   "in": [
-    "frame_picks",
-    "burst"
-   ]
-  },
-  {
-   "sym": "OFH",
-   "pct": 5.63,
-   "price": 0.676,
-   "prev_close": 0.648,
-   "basis": "official_prevClose",
+   "prev_close_date": "2026-12-22",
+   "basis": "panel_close_to_close",
+   "feed_change_pct": 5.49,
+   "feed_vs_close2close_pp": 0.11,
    "in": [
     "frame_picks",
     "burst"
@@ -517,7 +536,39 @@
    "pct": 5.69,
    "price": 1.3,
    "prev_close": 1.23,
-   "basis": "official_prevClose",
+   "prev_close_date": "2026-12-22",
+   "basis": "panel_close_to_close",
+   "feed_change_pct": 5.69,
+   "feed_vs_close2close_pp": -0.0,
+   "in": [
+    "frame_picks",
+    "burst"
+   ]
+  },
+  {
+   "sym": "SUGR",
+   "pct": 7.01,
+   "price": 56.5,
+   "prev_close": 52.8,
+   "prev_close_date": "2026-12-22",
+   "basis": "panel_close_to_close",
+   "feed_change_pct": -0.23,
+   "feed_vs_close2close_pp": -7.24,
+   "in": [
+    "frame_picks",
+    "burst",
+    "models"
+   ]
+  },
+  {
+   "sym": "CLHO",
+   "pct": 5.14,
+   "price": 12.89,
+   "prev_close": 12.26,
+   "prev_close_date": "2026-12-22",
+   "basis": "panel_close_to_close",
+   "feed_change_pct": 1.5,
+   "feed_vs_close2close_pp": -3.64,
    "in": [
     "frame_picks",
     "burst"
@@ -525,10 +576,28 @@
   },
   {
    "sym": "SPIN",
-   "pct": 5.1,
+   "pct": 5.17,
    "price": 15.46,
    "prev_close": 14.7,
-   "basis": "official_prevClose",
+   "prev_close_date": "2026-12-22",
+   "basis": "panel_close_to_close",
+   "feed_change_pct": 5.1,
+   "feed_vs_close2close_pp": -0.07,
+   "in": [
+    "frame_picks",
+    "burst",
+    "models"
+   ]
+  },
+  {
+   "sym": "MMAT",
+   "pct": 6.99,
+   "price": 6.12,
+   "prev_close": 5.72,
+   "prev_close_date": "2026-12-22",
+   "basis": "panel_close_to_close",
+   "feed_change_pct": 4.97,
+   "feed_vs_close2close_pp": -2.02,
    "in": [
     "frame_picks",
     "burst",
@@ -540,37 +609,69 @@
  "movers": [
   {
    "sym": "COSG",
-   "pct": 5.16
+   "pct": 18.98,
+   "feed_change_pct": 5.16,
+   "prev_close_date": "2026-12-22"
   },
   {
    "sym": "BONY",
-   "pct": 7.86
+   "pct": 7.57,
+   "feed_change_pct": 7.86,
+   "prev_close_date": "2026-12-22"
   },
   {
    "sym": "AREH",
-   "pct": 8.57
+   "pct": 11.76,
+   "feed_change_pct": 8.57,
+   "prev_close_date": "2026-12-22"
+  },
+  {
+   "sym": "KABO",
+   "pct": 5.44,
+   "feed_change_pct": 4.39,
+   "prev_close_date": "2026-12-22"
   },
   {
    "sym": "ATQA",
-   "pct": 5.49
-  },
-  {
-   "sym": "OFH",
-   "pct": 5.63
+   "pct": 5.38,
+   "feed_change_pct": 5.49,
+   "prev_close_date": "2026-12-22"
   },
   {
    "sym": "MEPA",
-   "pct": 5.69
+   "pct": 5.69,
+   "feed_change_pct": 5.69,
+   "prev_close_date": "2026-12-22"
+  },
+  {
+   "sym": "SUGR",
+   "pct": 7.01,
+   "feed_change_pct": -0.23,
+   "prev_close_date": "2026-12-22"
+  },
+  {
+   "sym": "CLHO",
+   "pct": 5.14,
+   "feed_change_pct": 1.5,
+   "prev_close_date": "2026-12-22"
   },
   {
    "sym": "SPIN",
-   "pct": 5.1
+   "pct": 5.17,
+   "feed_change_pct": 5.1,
+   "prev_close_date": "2026-12-22"
+  },
+  {
+   "sym": "MMAT",
+   "pct": 6.99,
+   "feed_change_pct": 4.97,
+   "prev_close_date": "2026-12-22"
   }
  ],
  "explain": {
   "COSG": {
    "sym": "COSG",
-   "pct": 5.16,
+   "pct": 18.98,
    "price": 1.63,
    "prev_close": 1.37,
    "in": [
@@ -683,12 +784,12 @@
      "resistance_1": 1.66
     }
    ],
-   "rel_strength_pct": 4.77,
+   "rel_strength_pct": 18.59,
    "news": null
   },
   "BONY": {
    "sym": "BONY",
-   "pct": 7.86,
+   "pct": 7.57,
    "price": 3.98,
    "prev_close": 3.7,
    "in": [
@@ -748,12 +849,12 @@
      "resistance_1": 4.0926
     }
    ],
-   "rel_strength_pct": 7.47,
+   "rel_strength_pct": 7.18,
    "news": null
   },
   "AREH": {
    "sym": "AREH",
-   "pct": 8.57,
+   "pct": 11.76,
    "price": 1.14,
    "prev_close": 1.02,
    "in": [
@@ -840,12 +941,209 @@
      "resistance_1": 1.16
     }
    ],
-   "rel_strength_pct": 8.18,
+   "rel_strength_pct": 11.37,
+   "news": null
+  },
+  "KABO": {
+   "sym": "KABO",
+   "pct": 5.44,
+   "price": 8.33,
+   "prev_close": 7.9,
+   "in": [
+    "frame_picks",
+    "burst",
+    "models"
+   ],
+   "rules_fired": [
+    {
+     "rule_id": "breakout_20",
+     "rule_name_ar": "اختراق قمة 20 جلسة",
+     "frame": "D",
+     "status_row": "مؤكد",
+     "entry": 8.33,
+     "stop": 7.3811,
+     "t1": null,
+     "edge": 1.55,
+     "t": 5.16,
+     "n_signals": 3933,
+     "resistance_1": 10.17
+    },
+    {
+     "rule_id": "AS-JP-SHB-S01",
+     "rule_name_ar": "قانون شيباتا الصاعد رقم 1 (نمط いき)",
+     "frame": "D",
+     "status_row": "مرشح",
+     "entry": 8.33,
+     "stop": 7.3811,
+     "t1": null,
+     "edge": 0.95,
+     "t": 4.75,
+     "n_signals": 7059,
+     "resistance_1": 10.17
+    },
+    {
+     "rule_id": "AS-JP-SHB-G73",
+     "rule_name_ar": "قانون شيباتا العكسي رقم 73 (نمط い)",
+     "frame": "D",
+     "status_row": "مرشح",
+     "entry": 8.33,
+     "stop": 7.3811,
+     "t1": null,
+     "edge": 0.36,
+     "t": 2.31,
+     "n_signals": 7846,
+     "resistance_1": 10.17
+    },
+    {
+     "rule_id": "AS-JP-ICH-01",
+     "rule_name_ar": "خط التحويل تينكان",
+     "frame": "D",
+     "status_row": "مرشح",
+     "entry": 8.33,
+     "stop": 7.3811,
+     "t1": null,
+     "edge": 0.31,
+     "t": 2.47,
+     "n_signals": 13494,
+     "resistance_1": 10.17
+    },
+    {
+     "rule_id": "kasr_55",
+     "rule_name_ar": "كسر أعلى 55 جلسة",
+     "frame": "240",
+     "status_row": "مؤكد",
+     "entry": 8.27,
+     "stop": 7.647,
+     "t1": null,
+     "edge": 1.18,
+     "t": 5.03,
+     "n_signals": 4326,
+     "resistance_1": 10.17
+    },
+    {
+     "rule_id": "WYCKOFF-SOS-01",
+     "rule_name_ar": "إشارة القوة (SOS)",
+     "frame": "240",
+     "status_row": "مؤكد",
+     "entry": 8.27,
+     "stop": 7.647,
+     "t1": null,
+     "edge": 1.03,
+     "t": 4.35,
+     "n_signals": 4431,
+     "resistance_1": 10.17
+    },
+    {
+     "rule_id": "breakout_20",
+     "rule_name_ar": "اختراق قمة 20 جلسة",
+     "frame": "240",
+     "status_row": "مؤكد",
+     "entry": 8.27,
+     "stop": 7.647,
+     "t1": null,
+     "edge": 0.74,
+     "t": 4.06,
+     "n_signals": 6152,
+     "resistance_1": 10.17
+    },
+    {
+     "rule_id": "AS-JP-SHB-S01",
+     "rule_name_ar": "قانون شيباتا الصاعد رقم 1 (نمط いき)",
+     "frame": "240",
+     "status_row": "مرشح",
+     "entry": 8.27,
+     "stop": 7.647,
+     "t1": null,
+     "edge": 0.42,
+     "t": 3.28,
+     "n_signals": 9969,
+     "resistance_1": 10.17
+    },
+    {
+     "rule_id": "vol_spike",
+     "rule_name_ar": "انفجار حجم مع إغلاق قوي",
+     "frame": "240",
+     "status_row": "مرشح",
+     "entry": 8.27,
+     "stop": 7.647,
+     "t1": null,
+     "edge": 0.36,
+     "t": 3.21,
+     "n_signals": 7557,
+     "resistance_1": 10.17
+    },
+    {
+     "rule_id": "livermore_pivot_50h",
+     "rule_name_ar": "نقطة ليفرمور المحورية · قمة 50 جلسة قرب قمة السنة",
+     "frame": "60",
+     "status_row": "مؤكد",
+     "entry": 8.27,
+     "stop": 7.8552,
+     "t1": null,
+     "edge": 0.85,
+     "t": 7.4,
+     "n_signals": 4293,
+     "resistance_1": 10.17
+    },
+    {
+     "rule_id": "kasr_55",
+     "rule_name_ar": "كسر أعلى 55 جلسة",
+     "frame": "60",
+     "status_row": "مؤكد",
+     "entry": 8.27,
+     "stop": 7.8552,
+     "t1": null,
+     "edge": 0.57,
+     "t": 4.48,
+     "n_signals": 6826,
+     "resistance_1": 10.17
+    },
+    {
+     "rule_id": "near_52w_high",
+     "rule_name_ar": "قريب من قمة 52 أسبوع",
+     "frame": "60",
+     "status_row": "مؤكد",
+     "entry": 8.27,
+     "stop": 7.8552,
+     "t1": null,
+     "edge": 0.37,
+     "t": 7.53,
+     "n_signals": 13571,
+     "resistance_1": 10.17
+    },
+    {
+     "rule_id": "AS-JP-SHB-S01",
+     "rule_name_ar": "قانون شيباتا الصاعد رقم 1 (نمط いき)",
+     "frame": "60",
+     "status_row": "مرشح",
+     "entry": 8.27,
+     "stop": 7.8552,
+     "t1": null,
+     "edge": 0.26,
+     "t": 4.12,
+     "n_signals": 18263,
+     "resistance_1": 10.17
+    },
+    {
+     "rule_id": "AS-JP-DAY-01",
+     "rule_name_ar": "قالب المضاربة اليومية على ٥ دقايق",
+     "frame": "60",
+     "status_row": "مرشح",
+     "entry": 8.27,
+     "stop": 7.8552,
+     "t1": null,
+     "edge": 0.08,
+     "t": 2.38,
+     "n_signals": 33804,
+     "resistance_1": 10.17
+    }
+   ],
+   "rel_strength_pct": 5.05,
    "news": null
   },
   "ATQA": {
    "sym": "ATQA",
-   "pct": 5.49,
+   "pct": 5.38,
    "price": 9.6,
    "prev_close": 9.11,
    "in": [
@@ -906,47 +1204,7 @@
      "resistance_1": 9.7718
     }
    ],
-   "rel_strength_pct": 5.1,
-   "news": null
-  },
-  "OFH": {
-   "sym": "OFH",
-   "pct": 5.63,
-   "price": 0.676,
-   "prev_close": 0.648,
-   "in": [
-    "frame_picks",
-    "burst"
-   ],
-   "rules_fired": [
-    {
-     "rule_id": "AS-JP-SHB-S01",
-     "rule_name_ar": "قانون شيباتا الصاعد رقم 1 (نمط いき)",
-     "frame": "240",
-     "status_row": "مرشح",
-     "entry": 0.68,
-     "stop": 0.6339,
-     "t1": null,
-     "edge": 0.42,
-     "t": 3.28,
-     "n_signals": 9969,
-     "resistance_1": 0.7178
-    },
-    {
-     "rule_id": "AS-JP-SHN-01",
-     "rule_name_ar": "شينّه سانبون أشي",
-     "frame": "60",
-     "status_row": "مرشح",
-     "entry": 0.68,
-     "stop": 0.654,
-     "t1": null,
-     "edge": 0.15,
-     "t": 4.13,
-     "n_signals": 20520,
-     "resistance_1": 0.7178
-    }
-   ],
-   "rel_strength_pct": 5.24,
+   "rel_strength_pct": 4.99,
    "news": null
   },
   "MEPA": {
@@ -989,9 +1247,181 @@
    "rel_strength_pct": 5.3,
    "news": null
   },
+  "SUGR": {
+   "sym": "SUGR",
+   "pct": 7.01,
+   "price": 56.5,
+   "prev_close": 52.8,
+   "in": [
+    "frame_picks",
+    "burst",
+    "models"
+   ],
+   "rules_fired": [
+    {
+     "rule_id": "AS-JP-SHB-S01",
+     "rule_name_ar": "قانون شيباتا الصاعد رقم 1 (نمط いき)",
+     "frame": "D",
+     "status_row": "مرشح",
+     "entry": 56.5,
+     "stop": 50.4846,
+     "t1": null,
+     "edge": 0.95,
+     "t": 4.75,
+     "n_signals": 7059,
+     "resistance_1": 57.9
+    },
+    {
+     "rule_id": "AS-JP-SHB-G59",
+     "rule_name_ar": "قانون شيباتا العكسي رقم 59 (نمط ん)",
+     "frame": "D",
+     "status_row": "مرشح",
+     "entry": 56.5,
+     "stop": 50.4846,
+     "t1": null,
+     "edge": 0.84,
+     "t": 3.64,
+     "n_signals": 3518,
+     "resistance_1": 57.9
+    },
+    {
+     "rule_id": "AS-CN-LIM-05",
+     "rule_name_ar": "انعكاس N",
+     "frame": "D",
+     "status_row": "مرشح",
+     "entry": 56.5,
+     "stop": 50.4846,
+     "t1": null,
+     "edge": 0.44,
+     "t": 2.48,
+     "n_signals": 7376,
+     "resistance_1": 57.9
+    },
+    {
+     "rule_id": "AS-JP-ICH-01",
+     "rule_name_ar": "خط التحويل تينكان",
+     "frame": "D",
+     "status_row": "مرشح",
+     "entry": 56.5,
+     "stop": 50.4846,
+     "t1": null,
+     "edge": 0.31,
+     "t": 2.47,
+     "n_signals": 13494,
+     "resistance_1": 57.9
+    },
+    {
+     "rule_id": "AS-JP-SHB-S01",
+     "rule_name_ar": "قانون شيباتا الصاعد رقم 1 (نمط いき)",
+     "frame": "240",
+     "status_row": "مرشح",
+     "entry": 56.5,
+     "stop": 52.3257,
+     "t1": null,
+     "edge": 0.42,
+     "t": 3.28,
+     "n_signals": 9969,
+     "resistance_1": 57.9
+    },
+    {
+     "rule_id": "near_52w_high",
+     "rule_name_ar": "قريب من قمة 52 أسبوع",
+     "frame": "60",
+     "status_row": "مؤكد",
+     "entry": 56.5,
+     "stop": 53.6297,
+     "t1": null,
+     "edge": 0.37,
+     "t": 7.53,
+     "n_signals": 13571,
+     "resistance_1": 57.9
+    },
+    {
+     "rule_id": "AS-JP-SHB-G59",
+     "rule_name_ar": "قانون شيباتا العكسي رقم 59 (نمط ん)",
+     "frame": "60",
+     "status_row": "مرشح",
+     "entry": 56.5,
+     "stop": 53.6297,
+     "t1": null,
+     "edge": 0.15,
+     "t": 2.98,
+     "n_signals": 10163,
+     "resistance_1": 57.9
+    }
+   ],
+   "rel_strength_pct": 6.62,
+   "news": null
+  },
+  "CLHO": {
+   "sym": "CLHO",
+   "pct": 5.14,
+   "price": 12.89,
+   "prev_close": 12.26,
+   "in": [
+    "frame_picks",
+    "burst"
+   ],
+   "rules_fired": [
+    {
+     "rule_id": "AS-JP-SHB-G59",
+     "rule_name_ar": "قانون شيباتا العكسي رقم 59 (نمط ん)",
+     "frame": "D",
+     "status_row": "مرشح",
+     "entry": 12.89,
+     "stop": 11.7258,
+     "t1": null,
+     "edge": 0.84,
+     "t": 3.64,
+     "n_signals": 3518,
+     "resistance_1": 13.6248
+    },
+    {
+     "rule_id": "AS-CN-LIM-05",
+     "rule_name_ar": "انعكاس N",
+     "frame": "D",
+     "status_row": "مرشح",
+     "entry": 12.89,
+     "stop": 11.7258,
+     "t1": null,
+     "edge": 0.44,
+     "t": 2.48,
+     "n_signals": 7376,
+     "resistance_1": 13.6248
+    },
+    {
+     "rule_id": "AS-JP-ICH-01",
+     "rule_name_ar": "خط التحويل تينكان",
+     "frame": "D",
+     "status_row": "مرشح",
+     "entry": 12.89,
+     "stop": 11.7258,
+     "t1": null,
+     "edge": 0.31,
+     "t": 2.47,
+     "n_signals": 13494,
+     "resistance_1": 13.6248
+    },
+    {
+     "rule_id": "AS-JP-SHB-S01",
+     "rule_name_ar": "قانون شيباتا الصاعد رقم 1 (نمط いき)",
+     "frame": "240",
+     "status_row": "مرشح",
+     "entry": 12.8,
+     "stop": 12.0914,
+     "t1": null,
+     "edge": 0.42,
+     "t": 3.28,
+     "n_signals": 9969,
+     "resistance_1": 13.6248
+    }
+   ],
+   "rel_strength_pct": 4.75,
+   "news": null
+  },
   "SPIN": {
    "sym": "SPIN",
-   "pct": 5.1,
+   "pct": 5.17,
    "price": 15.46,
    "prev_close": 14.7,
    "in": [
@@ -1092,7 +1522,334 @@
      "resistance_1": 15.79
     }
    ],
-   "rel_strength_pct": 4.71,
+   "rel_strength_pct": 4.78,
+   "news": null
+  },
+  "MMAT": {
+   "sym": "MMAT",
+   "pct": 6.99,
+   "price": 6.12,
+   "prev_close": 5.72,
+   "in": [
+    "frame_picks",
+    "burst",
+    "models"
+   ],
+   "rules_fired": [
+    {
+     "rule_id": "AS-CN-FML-12",
+     "rule_name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط",
+     "frame": "D",
+     "status_row": "مؤكد",
+     "entry": 6.12,
+     "stop": 5.5276,
+     "t1": null,
+     "edge": 4.81,
+     "t": 5.29,
+     "n_signals": 1095,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "livermore_pivot_50h",
+     "rule_name_ar": "نقطة ليفرمور المحورية · قمة 50 جلسة قرب قمة السنة",
+     "frame": "D",
+     "status_row": "مؤكد",
+     "entry": 6.12,
+     "stop": 5.5276,
+     "t1": null,
+     "edge": 2.52,
+     "t": 6.03,
+     "n_signals": 1675,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "AS-JP-SHN-03",
+     "rule_name_ar": "انعكاس بدون أعمدة معاكسة",
+     "frame": "D",
+     "status_row": "مرشح",
+     "entry": 6.12,
+     "stop": 5.5276,
+     "t1": null,
+     "edge": 2.37,
+     "t": 6.05,
+     "n_signals": 1972,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "kasr_55",
+     "rule_name_ar": "كسر أعلى 55 جلسة",
+     "frame": "D",
+     "status_row": "مؤكد",
+     "entry": 6.12,
+     "stop": 5.5276,
+     "t1": null,
+     "edge": 1.86,
+     "t": 5.08,
+     "n_signals": 3092,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "near_52w_high",
+     "rule_name_ar": "قريب من قمة 52 أسبوع",
+     "frame": "D",
+     "status_row": "مؤكد",
+     "entry": 6.12,
+     "stop": 5.5276,
+     "t1": null,
+     "edge": 1.71,
+     "t": 6.59,
+     "n_signals": 3290,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "breakout_20",
+     "rule_name_ar": "اختراق قمة 20 جلسة",
+     "frame": "D",
+     "status_row": "مؤكد",
+     "entry": 6.12,
+     "stop": 5.5276,
+     "t1": null,
+     "edge": 1.55,
+     "t": 5.16,
+     "n_signals": 3933,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "vol_spike",
+     "rule_name_ar": "انفجار حجم مع إغلاق قوي",
+     "frame": "D",
+     "status_row": "مرشح",
+     "entry": 6.12,
+     "stop": 5.5276,
+     "t1": null,
+     "edge": 0.96,
+     "t": 4.5,
+     "n_signals": 4490,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "AS-JP-SHB-S01",
+     "rule_name_ar": "قانون شيباتا الصاعد رقم 1 (نمط いき)",
+     "frame": "D",
+     "status_row": "مرشح",
+     "entry": 6.12,
+     "stop": 5.5276,
+     "t1": null,
+     "edge": 0.95,
+     "t": 4.75,
+     "n_signals": 7059,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "AS-JP-SHB-G73",
+     "rule_name_ar": "قانون شيباتا العكسي رقم 73 (نمط い)",
+     "frame": "D",
+     "status_row": "مرشح",
+     "entry": 6.12,
+     "stop": 5.5276,
+     "t1": null,
+     "edge": 0.36,
+     "t": 2.31,
+     "n_signals": 7846,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "AS-JP-ICH-01",
+     "rule_name_ar": "خط التحويل تينكان",
+     "frame": "D",
+     "status_row": "مرشح",
+     "entry": 6.12,
+     "stop": 5.5276,
+     "t1": null,
+     "edge": 0.31,
+     "t": 2.47,
+     "n_signals": 13494,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "AS-CN-FML-12",
+     "rule_name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط",
+     "frame": "240",
+     "status_row": "مؤكد",
+     "entry": 6.12,
+     "stop": 5.7374,
+     "t1": null,
+     "edge": 2.16,
+     "t": 4.68,
+     "n_signals": 2138,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "livermore_pivot_50h",
+     "rule_name_ar": "نقطة ليفرمور المحورية · قمة 50 جلسة قرب قمة السنة",
+     "frame": "240",
+     "status_row": "مؤكد",
+     "entry": 6.12,
+     "stop": 5.7374,
+     "t1": null,
+     "edge": 1.78,
+     "t": 7.11,
+     "n_signals": 2534,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "kasr_55",
+     "rule_name_ar": "كسر أعلى 55 جلسة",
+     "frame": "240",
+     "status_row": "مؤكد",
+     "entry": 6.12,
+     "stop": 5.7374,
+     "t1": null,
+     "edge": 1.18,
+     "t": 5.03,
+     "n_signals": 4326,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "AS-JP-SHN-03",
+     "rule_name_ar": "انعكاس بدون أعمدة معاكسة",
+     "frame": "240",
+     "status_row": "مرشح",
+     "entry": 6.12,
+     "stop": 5.7374,
+     "t1": null,
+     "edge": 0.99,
+     "t": 3.94,
+     "n_signals": 4627,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "near_52w_high",
+     "rule_name_ar": "قريب من قمة 52 أسبوع",
+     "frame": "240",
+     "status_row": "مؤكد",
+     "entry": 6.12,
+     "stop": 5.7374,
+     "t1": null,
+     "edge": 0.93,
+     "t": 6.73,
+     "n_signals": 5628,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "breakout_20",
+     "rule_name_ar": "اختراق قمة 20 جلسة",
+     "frame": "240",
+     "status_row": "مؤكد",
+     "entry": 6.12,
+     "stop": 5.7374,
+     "t1": null,
+     "edge": 0.74,
+     "t": 4.06,
+     "n_signals": 6152,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "AS-JP-SHB-S01",
+     "rule_name_ar": "قانون شيباتا الصاعد رقم 1 (نمط いき)",
+     "frame": "240",
+     "status_row": "مرشح",
+     "entry": 6.12,
+     "stop": 5.7374,
+     "t1": null,
+     "edge": 0.42,
+     "t": 3.28,
+     "n_signals": 9969,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "vol_spike",
+     "rule_name_ar": "انفجار حجم مع إغلاق قوي",
+     "frame": "240",
+     "status_row": "مرشح",
+     "entry": 6.12,
+     "stop": 5.7374,
+     "t1": null,
+     "edge": 0.36,
+     "t": 3.21,
+     "n_signals": 7557,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "AS-JP-SHN-01",
+     "rule_name_ar": "شينّه سانبون أشي",
+     "frame": "240",
+     "status_row": "مرشح",
+     "entry": 6.12,
+     "stop": 5.7374,
+     "t1": null,
+     "edge": 0.27,
+     "t": 2.82,
+     "n_signals": 8738,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "AS-CN-FML-12",
+     "rule_name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط",
+     "frame": "60",
+     "status_row": "مؤكد",
+     "entry": 6.12,
+     "stop": 5.8481,
+     "t1": null,
+     "edge": 0.8,
+     "t": 4.15,
+     "n_signals": 4642,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "near_52w_high",
+     "rule_name_ar": "قريب من قمة 52 أسبوع",
+     "frame": "60",
+     "status_row": "مؤكد",
+     "entry": 6.12,
+     "stop": 5.8481,
+     "t1": null,
+     "edge": 0.37,
+     "t": 7.53,
+     "n_signals": 13571,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "AS-JP-SHN-03",
+     "rule_name_ar": "انعكاس بدون أعمدة معاكسة",
+     "frame": "60",
+     "status_row": "مرشح",
+     "entry": 6.12,
+     "stop": 5.8481,
+     "t1": null,
+     "edge": 0.37,
+     "t": 6.43,
+     "n_signals": 10130,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "AS-JP-SHN-01",
+     "rule_name_ar": "شينّه سانبون أشي",
+     "frame": "60",
+     "status_row": "مرشح",
+     "entry": 6.12,
+     "stop": 5.8481,
+     "t1": null,
+     "edge": 0.15,
+     "t": 4.13,
+     "n_signals": 20520,
+     "resistance_1": 6.12
+    },
+    {
+     "rule_id": "AS-JP-DAY-01",
+     "rule_name_ar": "قالب المضاربة اليومية على ٥ دقايق",
+     "frame": "60",
+     "status_row": "مرشح",
+     "entry": 6.12,
+     "stop": 5.8481,
+     "t1": null,
+     "edge": 0.08,
+     "t": 2.38,
+     "n_signals": 33804,
+     "resistance_1": 6.12
+    }
+   ],
+   "rel_strength_pct": 6.6,
    "news": null
   }
  },
@@ -1105,6 +1862,6 @@
   "EGX100": 0.25,
   "EGX33": 0.17
  },
- "generated_at": "2026-12-24T01:44:55+02:00",
+ "generated_at": "2026-12-24T02:48:20+02:00",
  "numbers_source_ar": "quotes.json (الفيد الحي) + panel_today.pkl (إغلاق الجلسة السابقة) + frame-picks8/burst-measure/models_filter"
 }

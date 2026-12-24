@@ -5,7 +5,7 @@
  "file_revision": "v48c",
  "library_md5": "8a784fc018fdf4a671329982a7101d23",
  "basis_ar": "متوسط عائد السوق المتحقق في نفس نافذة الحجز · مقصوص ١٪/٩٩٪ · حد أدنى ٣٠ سهم · متساوي الأوزان · حجز ١٠ شموع · تكلفة ١٪",
- "scope_note_ar": "الفريمات (أسبوعي/٤س/١س) اتقاست النهاردة على الـ١٩ المعدّية يومي بس. الحكم الكامل ٢٦٦ قاعدة × ٣ فريمات بينزل مع جلسة الأحد.",
+ "scope_note_ar": "الحكم الكامل متاح: 266 قاعدة × 3 فريمات (أسبوعي/4س/1س) على v48c، واليومي 174 قاعدة مميزة. كل الأرقام من ملفات الـverdicts على v48c (library_md5 8a784fc018fdf4a671329982a7101d23).",
  "frames": [
   {
    "frame": "daily",
@@ -14,7 +14,25 @@
    "positive_edge_n": 19,
    "passing_n": 19,
    "passing_ids": [
-    "AS-CN-FML-12"
+    "AS-CN-FML-12",
+    "AS-JP-SHB-S34",
+    "AS-JP-SHN-03",
+    "BROOKS-SECONDENTRY-01",
+    "ICT-MIT-01",
+    "ICT-OB-01",
+    "MIN-CHEAT-01",
+    "MURPHY-VOL-01",
+    "ONEIL-S-01",
+    "WEIN-BREAKOUT-01",
+    "WEIS-BACKUP-01",
+    "WYCKOFF-SOS-01",
+    "breakout_20",
+    "breakout_atr_high",
+    "ichimoku_chikou",
+    "kasr_55",
+    "livermore_pivot_50h",
+    "maru",
+    "near_52w_high"
    ],
    "best_rule_id": "AS-CN-FML-12",
    "best_edge": 3.707,
@@ -26,46 +44,55 @@
   {
    "frame": "weekly",
    "label_ar": "أسبوعي",
-   "rules_tested_n": 19,
-   "positive_edge_n": 11,
-   "passing_n": 1,
+   "rules_tested_n": 266,
+   "positive_edge_n": 145,
+   "passing_n": 3,
    "passing_ids": [
-    "AS-CN-FML-12"
+    "AS-CN-FML-12",
+    "elliott_impulse",
+    "vcp_dryup_pivot"
    ],
-   "best_rule_id": "AS-CN-FML-12",
-   "best_edge": 5.25,
-   "best_t": 2.32,
-   "best_n": 292,
-   "verdict_ar": "١ قاعدة معدّية من ١٩ — الأقوى AS-CN-FML-12 بحافة +٥٫٢٥ نقطة (t ٢٫٣٢ · n ٢٩٢).",
-   "reason_ar": "الأسبوعي عدد حالاته صغير (n من ٤٨ لـ١٨٠٠) فمحتاج حافة أكبر عشان t يوصل ٢."
+   "best_rule_id": "vcp_dryup_pivot",
+   "best_edge": 6.79,
+   "best_t": 2.66,
+   "best_n": 151,
+   "verdict_ar": "٣ قاعدة معدّية من ٢٦٦ — الأقوى vcp_dryup_pivot بحافة +٦٫٧٩ نقطة (t ٢٫٦٦ · n ١٥١).",
+   "reason_ar": "الأسبوعي عدد حالاته صغير (n من ٤٨ لـ١٨٠٠) فمحتاج حافة أكبر عشان t يوصل ٢.",
+   "source_pending_ids": [
+    "elliott_impulse"
+   ],
+   "source_note_ar": "elliott_impulse عدّت العتبات بس تعريفها مش مسند لمصدر — مش قرار."
   },
   {
    "frame": "240",
    "label_ar": "٤ ساعات",
-   "rules_tested_n": 19,
-   "positive_edge_n": 13,
+   "rules_tested_n": 266,
+   "positive_edge_n": 42,
    "passing_n": 0,
    "passing_ids": [],
    "best_rule_id": "AS-CN-FML-12",
    "best_edge": 3.101,
    "best_t": 1.53,
    "best_n": 395,
-   "verdict_ar": "مفيش قاعدة معدّية — ١٣ قاعدة حافتها موجبة بس t تحت ٢ (الأقوى AS-CN-FML-12 +٣٫١٠ · t ١٫٥٣ · n ٣٩٥).",
+   "verdict_ar": "مفيش قاعدة معدّية — ٤٢ قاعدة حافتها موجبة بس t تحت ٢ (الأقوى AS-CN-FML-12 +٣٫١٠ · t ١٫٥٣ · n ٣٩٥).",
    "reason_ar": "الحافة موجبة لكن ضوضاء الفريم القصير بتكبّر الانحراف، فـt مش بيوصل ٢."
   },
   {
    "frame": "60",
    "label_ar": "ساعة",
-   "rules_tested_n": 19,
-   "positive_edge_n": 1,
+   "rules_tested_n": 266,
+   "positive_edge_n": 6,
    "passing_n": 0,
    "passing_ids": [],
-   "best_rule_id": "near_52w_high",
-   "best_edge": 0.398,
-   "best_t": 0.74,
-   "best_n": 76,
-   "verdict_ar": "مفيش قاعدة معدّية — ١ قاعدة حافتها موجبة بس t تحت ٢ (الأقوى near_52w_high +٠٫٤٠ · t ٠٫٧٤ · n ٧٦). السبب: حجز ١٠ شموع على الساعة ≈ جلستين، و١٪ ذهاب وعودة بتاكل الحافة.",
+   "best_rule_id": "island_reversal",
+   "best_edge": 0.168,
+   "best_t": 0.2,
+   "best_n": 257,
+   "verdict_ar": "مفيش قاعدة معدّية — ٦ قاعدة حافتها موجبة بس t تحت ٢ (الأقوى island_reversal +٠٫١٧ · t ٠٫٢٠ · n ٢٥٧).",
    "reason_ar": "حجز ١٠ شموع على الساعة ≈ جلستين · تكلفة ١٪ ذهاب وعودة · أقصر فريم = أعلى تكلفة نسبية."
   }
- ]
+ ],
+ "source_ar": "مولّد من ملفات الـverdicts على v48c — مش من نسخة قديمة",
+ "regenerated_by_ar": "وكيل المسح (مولّد المقياس) — الناشر بينشره",
+ "note_ar": "elliott_impulse عدّت العتبات على الأسبوعي بس تعريفها مش مسند (source_pending) — مش هتتنشر كمؤكدة."
 }

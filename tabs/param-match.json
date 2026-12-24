@@ -1,0 +1,97 @@
+{
+ "v": 2,
+ "kind": "param-match",
+ "session": "2026-12-24",
+ "for_session": "2026-12-27",
+ "generated_at": "2026-12-24T21:03:58+02:00",
+ "library_version": 48,
+ "library_md5": "8a784fc018fdf4a671329982a7101d23",
+ "geometry_ar": "الدخول = افتتاح الجلسة الجاية · الوقف ٢٫٥×ATR14 بأرضية ٢٪ وسقف 12٪ (السقف بيقصّ مسافة الوقف مش بيشيل الصفقة) · مفيش هدف · خروج على الوقف أو 5 جلسات · التكلفة ١٪ · الصفقة المدخولة ما تتلمسش.",
+ "measured_cell": {
+  "cell": "open|cap12|h5|none",
+  "passing_n": 16,
+  "positive_n": 19,
+  "mean_edge": 0.953,
+  "trades_n": 102113
+ },
+ "headline_ar": "الهندسة المنشورة مطابقة لخلية القياس open|cap12|h5|none — الحافة 0.953 على 16 قاعدة معدّية من ١٩.",
+ "params": [
+  {
+   "id": "entry",
+   "name_ar": "الدخول",
+   "measure_ar": "افتتاح الجلسة التالية للإشارة",
+   "feed_ar": "entry_mode: next_open · الدخول مش معروف قبل الافتتاح (entry: null + entry_pending_ar)",
+   "match": true,
+   "impact_ar": "مطابق — الاتنين بيدخلوا على الافتتاح، والفرق الوحيد إن الفيد بيعرض الصف قبل الافتتاح بسعر معلّق.",
+   "sources_ar": [
+    "canonical.rows[].entry_mode",
+    "matrix.open|cap12|h5|none"
+   ]
+  },
+  {
+   "id": "stop",
+   "name_ar": "الوقف",
+   "measure_ar": "٢٫٥×ATR14 بأرضية ٢٪ وسقف ١٢٪ — السقف بيقصّ مسافة الوقف",
+   "feed_ar": "٢٫٥×ATR14 بأرضية ٢٪ وسقف ١٢٪ · مسافات الوقف في التوصيات: 2.63,6.27,6.62,7.51,8.6,8.75,10.45,12 · مقصوصة على السقف: 4 صف",
+   "match": true,
+   "impact_ar": "مطابق — نفس المعادلة ونفس السقف، والسقف بيقصّ مش بيشيل (خلاف النسخة اللي كانت بتشيل فوق ٨٪).",
+   "sources_ar": [
+    "canonical.geometry_ar",
+    "canonical.stop_cap_clamped_n",
+    "matrix.stop_ar"
+   ]
+  },
+  {
+   "id": "target",
+   "name_ar": "الهدف/الخروج",
+   "measure_ar": "مفيش هدف — خروج على الوقف أو نهاية النافذة",
+   "feed_ar": "مفيش هدف على الصفوف الجديدة (t1/t2 فاضيين) · خروج على الوقف أو بعد ٥ جلسات",
+   "match": true,
+   "impact_ar": "مطابق — مفيش هدف سعري في الاتنين، فمفيش فرق بين «نهاية النافذة» و«الخروج».",
+   "sources_ar": [
+    "canonical.rows[].exit_rule_ar",
+    "matrix.axis1_title_ar"
+   ]
+  },
+  {
+   "id": "horizon",
+   "name_ar": "الأفق",
+   "measure_ar": "٥ جلسات (نافذة الحجز المختارة)",
+   "feed_ar": "٥ جلسات على الصفوف الجديدة (5)",
+   "match": true,
+   "impact_ar": "مطابق — نفس الأفق، فالفرص اللي بتتحقق بعد الجلسة الخامسة مش محسوبة في الاتنين.",
+   "sources_ar": [
+    "canonical.rows[].horizon_sessions",
+    "matrix.open|cap12|h5|none"
+   ]
+  },
+  {
+   "id": "cost",
+   "name_ar": "التكلفة",
+   "measure_ar": "١٪ ذهاب وعودة متخصومة من كل نتيجة",
+   "feed_ar": "التكلفة 1.0% للصفقة متخصومة من كل نتيجة.",
+   "match": true,
+   "impact_ar": "مطابق — الأرقام في الاتنين صافي بعد التكلفة.",
+   "sources_ar": [
+    "strategy-library.edge_definition_ar",
+    "rec-scoreboard.policy_ar.cost"
+   ]
+  },
+  {
+   "id": "edge",
+   "name_ar": "تعريف الحافة",
+   "measure_ar": "متوسط عائد الصفقة بعد التكلفة ناقص متوسط السوق المتحقق (مقصوص ١٪/٩٩٪ · ≥٣٠ سهم)",
+   "feed_ar": "نفس التعريف — الفيد بينقل رقم المكتبة مش بيحسبه",
+   "match": true,
+   "impact_ar": "مطابق في التعريف — والرقم المرجعي للهندسة دي 16 قاعدة معدّية بحافة 0.953.",
+   "sources_ar": [
+    "strategy-library.edge_definition_ar",
+    "matrix.open|cap12|h5|none"
+   ]
+  }
+ ],
+ "mismatch_n": 0,
+ "match_n": 6,
+ "params_n": 6,
+ "how_to_read_ar": "match: true معناها إن الفيد والقياس على نفس القاعدة · impact_ar بتقول الفرق لو فيه. المرجع: matrix.json خلية open|cap12|h5|none. كل الأرقام مقروءة من الملفات، مفيش رقم مكتوب بإيد."
+}

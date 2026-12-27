@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "rec-scoreboard",
- "generated_at": "2026-12-24T18:49:06+02:00",
+ "generated_at": "2026-12-27T12:41:13+02:00",
  "observed_at": "2026-12-24",
  "for_session": "2026-12-27",
  "as_of_session": "2026-12-24",
@@ -54,7 +54,8 @@
    "ret_pct": -12.048,
    "date": "2026-12-22"
   },
-  "sample_note_ar": "17 صفقة مقفولة — العدد صغير، والرقم بيتحرك مع كل صفقة"
+  "sample_note_ar": "17 صفقة مقفولة — العدد صغير، والرقم بيتحرك مع كل صفقة",
+  "win_rate_basis_ar": "الأساس الداخلي للسجل: ضرب الهدف قبل الوقف — مش أساس القياس المعتمد"
  },
  "rows_counts": {
   "rows_n": 528,
@@ -2341,6 +2342,15 @@
   "recs_n": 294,
   "ties_out": true
  },
+ "horizon_check": {
+  "source_horizon": 5,
+  "hold_sessions": 5,
+  "rows_from_rule_session_n": 15,
+  "rows_wrong_horizon_n": 0,
+  "rows_horizon_missing_n": 0,
+  "legacy_cohort_n": 123,
+  "note_ar": "كل صف من جلسة القاعدة لازم يكون على أفق frames-summary."
+ },
  "engines_incomplete": false,
  "engines_incomplete_reason_ar": null,
  "engines_note_ar": "كل محرك له سجله وحسابه. مقارنة الـ٣٠ جلسة بتتعمل جوه المحرك الواحد، وممنوع جمع محركين في نفس النسبة.",
@@ -2469,11 +2479,14 @@
   "sample_note_ar": "0 صفقة مقفولة — العدد صغير، والرقم بيتحرك مع كل صفقة"
  },
  "five_session_preview": {
-  "active": false,
+  "active": true,
   "hold_sessions": 5,
-  "active_horizon": 10,
+  "active_horizon": 5,
+  "horizon_source": "tabs/frames-summary.json (is_execution_horizon)",
+  "legacy_horizon": 10,
   "open_n": 101,
-  "open_over5_n": 76,
+  "open_over5_n": 0,
+  "open_past5_on_legacy_horizon_n": 76,
   "open_over10_n": 0,
   "open_at4_n": 0,
   "closed_n": 17,
@@ -2506,7 +2519,7 @@
     "under5_pct": 15.275
    }
   ],
-  "note_ar": "قاعدة «مفيش صفقة تعدّي ٥ جلسات» متجهزة على كل صف (status_5s · ret_5s_pct) ومش مفعّلة: العدّادات والمتوسطات لسه على أفق ١٠ جلسات. التفعيل قرار المالك."
+  "note_ar": "أفق التنفيذ متقرا من frames-summary. الدفعة القديمة (cohort 2026-12-17) لسه على أفق ١٠ ومحسوبة لوحدها، والدفعة الجديدة على ٥ جلسات وهدف ٢R."
  },
  "previous_reading": {
   "observed_at": "2026-12-23",
@@ -2515,6 +2528,27 @@
   "avg_closed_pct": -2.27,
   "note_ar": "القراءة السابقة (إغلاق ٢٣/١٢): ١٣ مقفولة · ٢٣٫١٪ · ‎−2.27٪ صافي. الفرق بين القراءتين جاي من ٤ صفقات بس — مش تحسّن، ده رقم صغير بيتنطّ."
  },
+ "standard_basis": {
+  "basis_ar": "دخول افتتاح الجلسة اللي بعد الإشارة · وقف 2.5×ATR14 بأرضية ٢٪ وسقف ١٢٪ · خروج بعد ٥ جلسات · تكلفة ١٪ · استبعاد القفزات الاسمية فوق +١٠٠٪",
+  "measured_n": 85,
+  "win_n": 44,
+  "win_rate_pct": 51.8,
+  "avg_ret_pct": 0.44,
+  "stopped_n": 3,
+  "time_exit_n": 82,
+  "market_basis": {
+   "measured_n": 695,
+   "win_n": 244,
+   "win_rate_pct": 35.1,
+   "note_ar": "كل الأسهم على نفس جلسات الدخول، نفس أفق الـ٥ وتكلفة ١٪ واستبعاد القفزات"
+  },
+  "lift_pt": 16.7,
+  "meets_n30": true
+ },
+ "win_rate_pct": 51.8,
+ "win_n": 44,
+ "win_basis_ar": "دخول افتتاح الجلسة اللي بعد الإشارة · وقف 2.5×ATR14 بأرضية ٢٪ وسقف ١٢٪ · خروج بعد ٥ جلسات · تكلفة ١٪ · استبعاد القفزات الاسمية فوق +١٠٠٪",
+ "win_rate_note_ar": "44 رابحة من 85 مقاسة على الأساس المعتمد · السوق على نفس الجلسات 35.1٪ · الفرق 16.7 نقطة",
  "session_reads": [
   {
    "session": "2026-12-23",

@@ -2,10 +2,10 @@
  "kind": "frames-summary",
  "session": "2026-12-24",
  "library_version": 48,
- "file_revision": "v48k",
- "library_md5": "c8fd0bc1c17b1ca7ea7046f3a055c3d7",
- "active_rules_n": 174,
- "active_rules_note_ar": "عدد القواعد النشطة = 174 من 266 صف في المكتبة (متوقف 92 · غير مكرّر 180). التعطيل بيوقف توليد الإشارات ولا يغيّر أي رقم تاريخي على أي فريم.",
+ "file_revision": "v48o",
+ "library_md5": "dbd114cbbb28022f2c9212c1e7c682de",
+ "active_rules_n": 144,
+ "active_rules_note_ar": "عدد القواعد النشطة في v48o = ١٤٤ محسوب من صفوف المكتبة (assert) — التعطيل بيوقف توليد الإشارات ولا يغيّر أي رقم تاريخي على أي فريم.",
  "verdict_basis_ar": "قرار ٢٥/١٢: **الحكم على كل فريم = الفحص التلاتي** (تطوير فقط + t مجمّع على تاريخ الدخول + أساس عشوائي ٤٠ سحبة) على أفق التنفيذ ٥ جلسات. أرقام العتبة (حافة/t) على أفق ١٠ أو ٥٠ معلَّمة `reference_only: true` — مش أساس أي توصية، ومكانها صفوف مرجعية مش صفوف حكم. `check_basis_ar` في كل صف بيقول أي أساس اتحسب بيه.",
  "canonical_alignment_ar": "passing_n وpassing_ids لكل فريم حكم بيطابقوا canonical.json: يومي = daily_verified_rules (١٤) · أسبوعي = weekly_verified_rules (١).",
  "frame_geometry_rule_ar": "`bars_per_session` ثابت معلن لكل فريم في صفه، و`exit_horizon_sessions` مشتق منه: شموع الأفق ÷ شموع الجلسة. الثوابت مقروءة من داتا الشموات المنشورة (٢٦٣ سهم): يومي ١ · أسبوعي ٠٫٢ (شمعة = ٥ جلسات) · ٤ ساعات ٢ · ساعة ٥. مفيش نسبة مكتوبة ضمنًا في أي صف.",
@@ -18,7 +18,7 @@
   {
    "frame": "daily",
    "label_ar": "يومي · ٥ جلسات",
-   "frame_universe_n": 174,
+   "frame_universe_n": 144,
    "rules_tested_n": 19,
    "positive_edge_n": 19,
    "passing_n": 14,
@@ -58,7 +58,7 @@
   {
    "frame": "daily_h10",
    "label_ar": "يومي · ١٠ جلسات (مرجع قديم — مش أفق الكارت)",
-   "frame_universe_n": 174,
+   "frame_universe_n": 144,
    "rules_tested_n": 174,
    "positive_edge_n": 19,
    "passing_n": 19,
@@ -102,7 +102,7 @@
   {
    "frame": "weekly",
    "label_ar": "أسبوعي · إشارة أسبوعية · تنفيذ ٥ جلسات",
-   "frame_universe_n": 266,
+   "frame_universe_n": 144,
    "rules_tested_n": 10,
    "rules_tested_note_ar": "الفحص التلاتي اتعمل على ١٠ قاعدة — كل اللي عدّت العتبة على أي أفق أسبوعي (٣ على ٥٠ جلسة + ٨ على ٥ جلسات، منهم AS-CN-FML-12 في الاتنين). مكتبة الأسبوعي كلها ٢٦٦ قاعدة.",
    "threshold_pass_n": 3,
@@ -159,7 +159,7 @@
   {
    "frame": "240",
    "label_ar": "٤ ساعات",
-   "frame_universe_n": 266,
+   "frame_universe_n": 144,
    "rules_tested_n": 266,
    "positive_edge_n": 42,
    "passing_n": 0,
@@ -183,7 +183,7 @@
   {
    "frame": "60",
    "label_ar": "ساعة",
-   "frame_universe_n": 266,
+   "frame_universe_n": 144,
    "rules_tested_n": 266,
    "positive_edge_n": 6,
    "passing_n": 0,
@@ -207,7 +207,7 @@
   {
    "frame": "weekly_h50",
    "label_ar": "أسبوعي · ١٠ شموع أسبوعية (مرجع — مش أفق تنفيذ)",
-   "frame_universe_n": 266,
+   "frame_universe_n": 144,
    "rules_tested_n": 266,
    "positive_edge_n": 145,
    "passing_n": 3,
@@ -233,5 +233,6 @@
    "reason_ar": "أرقام أفق ٥٠ جلسة (١٠ شموع أسبوعية) بعتبة الحافة/t فقط — مرجع للمقارنة، مش أساس توصية."
   }
  ],
- "revision_note_ar": "سجل تاريخي (مش حالة حالية): التعطيلات السابقة كانت بتوقف قاعدة واحدة في كل مرة (آخرها AS-JP-ICH-01) — أرقام الفريمات التاريخية ما اتغيرتش بالتعطيل، اللي اتغير عدد النشط بس. سجل النسخ الكامل عند وكيل المكتبة، مش هنا."
+ "revision_note_ar": "v48o = v48k + تعطيل 30 قاعدة مقاسة سالبة على هندسة التطبيق (٥ جلسات) — كلها كانت tier = measured_negative، منها hammer وAS-JP-SHB-S34 وAS-JP-SHN-03. الأرقام لكل قاعدة وفريم محفوظة بقياسها: مفيش إعادة قياس في الريفجن ده.",
+ "delta_note_ar": "مفيش رقم فريم اتغيّر — التعطيل بيوقف توليد الإشارات ومش إعادة قياس. اللي اتغير حالة التفعيل وبصمة المكتبة، والتفاصيل في `revision_note_ar`. `frame_universe_n` = عدد النشط، و`rules_tested_n` = عدد اللي اتقاس فعلًا على الفريم (مش بيتغير بالتعطيل)."
 }

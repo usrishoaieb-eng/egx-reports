@@ -15,434 +15,33 @@
   "مؤكدة": 1
  },
  "rules": {
-  "WYCKOFF-SOS-01": {
-   "id": "WYCKOFF-SOS-01",
-   "name_ar": "إشارة القوة (SOS)",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 1052,
-   "edge": 0.813,
-   "t": 0.89,
-   "verdict_ar": "مرشحة"
-  },
-  "WEIS-BACKUP-01": {
-   "id": "WEIS-BACKUP-01",
-   "name_ar": "النسخة الاحتياطية إلى الجدول",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 1476,
-   "edge": -0.242,
-   "t": -0.31,
-   "verdict_ar": "سالبة"
-  },
-  "MURPHY-VOL-01": {
-   "id": "MURPHY-VOL-01",
-   "name_ar": "الحجم يؤكد الاختراق",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 1003,
-   "edge": -0.647,
-   "t": -0.69,
-   "verdict_ar": "سالبة"
-  },
-  "ONEIL-S-01": {
-   "id": "ONEIL-S-01",
-   "name_ar": "الحجم عند الاختراق",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 1007,
-   "edge": 0.107,
-   "t": 0.12,
-   "verdict_ar": "مرشحة"
-  },
-  "MIN-CHEAT-01": {
-   "id": "MIN-CHEAT-01",
-   "name_ar": "الدخول المبكر من داخل العروة",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 1230,
-   "edge": -0.161,
-   "t": -0.2,
-   "verdict_ar": "سالبة"
-  },
-  "WEIN-BREAKOUT-01": {
-   "id": "WEIN-BREAKOUT-01",
-   "name_ar": "شراء اختراق المرحلة الثانية",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 547,
-   "edge": 1.444,
-   "t": 1.12,
-   "verdict_ar": "مرشحة"
-  },
-  "MIN-POCKET-01": {
-   "id": "MIN-POCKET-01",
-   "name_ar": "الاختراق الجيبي (Pocket Pivot)",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 829,
-   "edge": 1.308,
-   "t": 1.1,
-   "verdict_ar": "مرشحة"
-  },
-  "BROOKS-SECONDENTRY-01": {
-   "id": "BROOKS-SECONDENTRY-01",
-   "name_ar": "الإدخال الثاني",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 637,
-   "edge": -3.223,
-   "t": -3.52,
-   "verdict_ar": "سالبة"
-  },
-  "BULK-THROW-01": {
-   "id": "BULK-THROW-01",
-   "name_ar": "الارتداد إلى سعر الكسر (Throwback)",
+  "ICT-MIT-01": {
+   "id": "ICT-MIT-01",
+   "name_ar": "Mitigation",
    "frame": "weekly",
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "بدون تعبير تنفيذي"
+   "reason_ar": "التعبير لا يترجم: KeyError",
+   "rank_score": 1635.9,
+   "lift_h": 16.23,
+   "n_h": 10159,
+   "t_h": 25.62,
+   "rank_position": 1
   },
-  "breakout_20": {
-   "id": "breakout_20",
-   "name_ar": "اختراق قمة 20 جلسة",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 1440,
-   "edge": -0.3,
-   "t": -0.38,
-   "verdict_ar": "سالبة"
-  },
-  "ma_cross_20_50": {
-   "id": "ma_cross_20_50",
-   "name_ar": "تقاطع متوسط 20 فوق 50",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 547,
-   "edge": -2.256,
-   "t": -1.95,
-   "verdict_ar": "سالبة"
-  },
-  "pullback_resume": {
-   "id": "pullback_resume",
-   "name_ar": "عودة بعد تصحيح لمتوسط 20",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 561,
-   "edge": 0.264,
-   "t": 0.23,
-   "verdict_ar": "مرشحة"
-  },
-  "vol_spike": {
-   "id": "vol_spike",
-   "name_ar": "انفجار حجم مع إغلاق قوي",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 1617,
-   "edge": 0.861,
-   "t": 0.83,
-   "verdict_ar": "مرشحة"
-  },
-  "near_52w_high": {
-   "id": "near_52w_high",
-   "name_ar": "قريب من قمة 52 أسبوع",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 121,
-   "edge": 4.176,
-   "t": 1.48,
-   "verdict_ar": "مرشحة"
-  },
-  "inside_break": {
-   "id": "inside_break",
-   "name_ar": "اختراق شمعة داخلية",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-G81",
-   "active": false,
-   "n": 2167,
-   "edge": 1.189,
-   "t": 1.8,
-   "verdict_ar": "مرشحة"
-  },
-  "gap_hold": {
-   "id": "gap_hold",
-   "name_ar": "فتحة سعرية متماسكة",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 96,
-   "edge": 11.722,
-   "t": 1.26,
-   "verdict_ar": "مرشحة"
-  },
-  "ma_stack": {
-   "id": "ma_stack",
-   "name_ar": "ترتيب متوسطات صاعد",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 1016,
-   "edge": 0.294,
-   "t": 0.32,
-   "verdict_ar": "مرشحة"
-  },
-  "hammer": {
-   "id": "hammer",
-   "name_ar": "مطرقة عند أدنى 10 جلسات",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 1754,
-   "edge": 1.213,
-   "t": 1.05,
-   "verdict_ar": "مرشحة"
-  },
-  "kasr_55": {
-   "id": "kasr_55",
-   "name_ar": "كسر أعلى 55 جلسة",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 1189,
-   "edge": 0.531,
-   "t": 0.55,
-   "verdict_ar": "مرشحة"
-  },
-  "donchian_20": {
-   "id": "donchian_20",
-   "name_ar": "دونشيان 20",
-   "frame": "weekly",
-   "duplicate_of": "breakout_20",
-   "active": false,
-   "n": 1741,
-   "edge": 0.664,
-   "t": 0.85,
-   "verdict_ar": "مرشحة"
-  },
-  "three_soldiers": {
-   "id": "three_soldiers",
-   "name_ar": "ثلاثة جنود بيض",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 2243,
-   "edge": 0.202,
-   "t": 0.3,
-   "verdict_ar": "مرشحة"
-  },
-  "oversold_rsi30": {
-   "id": "oversold_rsi30",
-   "name_ar": "ذروة بيع (RSI ≤ 30) مع شمعة صاعدة",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 168,
-   "edge": 0.061,
-   "t": 0.02,
-   "verdict_ar": "مرشحة"
-  },
-  "pivot_floor": {
-   "id": "pivot_floor",
-   "name_ar": "بيفوت Floor · كسر R1",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 3932,
-   "edge": 0.381,
-   "t": 0.68,
-   "verdict_ar": "مرشحة"
-  },
-  "pivot_camarilla": {
-   "id": "pivot_camarilla",
-   "name_ar": "بيفوت Camarilla · كسر H3",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 4396,
-   "edge": 0.111,
-   "t": 0.2,
-   "verdict_ar": "مرشحة"
-  },
-  "pivot_cpr_narrow": {
-   "id": "pivot_cpr_narrow",
-   "name_ar": "CPR ضيق · كسر TC",
+  "ICT-OB-01": {
+   "id": "ICT-OB-01",
+   "name_ar": "أوردر بلوك صاعد",
    "frame": "weekly",
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: NameError"
-  },
-  "pivot_woodie": {
-   "id": "pivot_woodie",
-   "name_ar": "بيفوت Woodie · كسر R1",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 3992,
-   "edge": 0.254,
-   "t": 0.46,
-   "verdict_ar": "مرشحة"
-  },
-  "ichimoku_kijun": {
-   "id": "ichimoku_kijun",
-   "name_ar": "Kijun Bounce",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: NameError"
-  },
-  "ichimoku_cloud": {
-   "id": "ichimoku_cloud",
-   "name_ar": "انقلاب السحابة",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: NameError"
-  },
-  "ichimoku_chikou": {
-   "id": "ichimoku_chikou",
-   "name_ar": "تشيكو يؤكد",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 1523,
-   "edge": 0.429,
-   "t": 0.51,
-   "verdict_ar": "مرشحة"
-  },
-  "livermore_pivotal": {
-   "id": "livermore_pivotal",
-   "name_ar": "نقطة Livermore المحورية",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: NameError"
-  },
-  "vcp_dryup_pivot": {
-   "id": "vcp_dryup_pivot",
-   "name_ar": "انضغاط مينرفيني مع جفاف حجم ثم اختراق المحور",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 151,
-   "edge": 6.79,
-   "t": 2.66,
-   "verdict_ar": "مرجع — عتبة فقط",
-   "reference_only": true,
-   "check_basis_ar": "عتبة الحافة/t فقط (حافة ≥ ٠٫٥ · t ≥ ٢ · n ≥ ٣٠) على أفق ٥٠ جلسة — مش الفحص التلاتي",
-   "exit_horizon_sessions": 50
-  },
-  "livermore_pivot_50h": {
-   "id": "livermore_pivot_50h",
-   "name_ar": "نقطة ليفرمور المحورية · قمة 50 جلسة قرب قمة السنة",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 48,
-   "edge": 7.049,
-   "t": 1.11,
-   "verdict_ar": "مرشحة"
-  },
-  "wyckoff_spring_20": {
-   "id": "wyckoff_spring_20",
-   "name_ar": "نابض وايكوف · كسر قاع 20 جلسة والعودة فوقه بحجم",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 27,
-   "edge": 7.556,
-   "t": 1.15,
-   "verdict_ar": "مش مقاسة"
-  },
-  "rsi2_capit_breadth": {
-   "id": "rsi2_capit_breadth",
-   "name_ar": "ارتداد التشبع البيعي مع حجم بيع قوي في سوق متماسك",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: NameError"
-  },
-  "breakout_atr_high": {
-   "id": "breakout_atr_high",
-   "name_ar": "اختراق 20 جلسة في سهم متقلب (شريحة)",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 1388,
-   "edge": -0.498,
-   "t": -0.62,
-   "verdict_ar": "سالبة"
-  },
-  "ONEIL-AVGLOSS-01": {
-   "id": "ONEIL-AVGLOSS-01",
-   "name_ar": "متوسط كل الخسائر أقل من 5%",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: NameError"
-  },
-  "ihs": {
-   "id": "ihs",
-   "name_ar": "رأس وكتفين مقلوب",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 38,
-   "edge": 5.716,
-   "t": 0.92,
-   "verdict_ar": "مرشحة"
-  },
-  "dtriup": {
-   "id": "dtriup",
-   "name_ar": "مثلث هابط انكسر لفوق",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 348,
-   "edge": -0.753,
-   "t": -0.44,
-   "verdict_ar": "سالبة"
-  },
-  "cuph_oniel": {
-   "id": "cuph_oniel",
-   "name_ar": "كوب بمقبض ، مقبض 8-12% وميل ≤ +2%",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 22,
-   "edge": -0.82,
-   "t": -0.13,
-   "verdict_ar": "مش مقاسة"
-  },
-  "dbot": {
-   "id": "dbot",
-   "name_ar": "قاع مزدوج",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 51,
-   "edge": -0.719,
-   "t": -0.23,
-   "verdict_ar": "سالبة"
+   "reason_ar": "التعبير لا يترجم: KeyError",
+   "rank_score": 1552.4,
+   "lift_h": 14.43,
+   "n_h": 11574,
+   "t_h": 21.73,
+   "rank_position": 2
   },
   "maru": {
    "id": "maru",
@@ -453,1205 +52,12 @@
    "n": 922,
    "edge": 2.661,
    "t": 1.91,
-   "verdict_ar": "مرشحة"
-  },
-  "box": {
-   "id": "box",
-   "name_ar": "اختراق صندوق (مستطيل)",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: KeyError"
-  },
-  "symtri": {
-   "id": "symtri",
-   "name_ar": "المثلث المتماثل",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 468,
-   "edge": 1.285,
-   "t": 0.66,
-   "verdict_ar": "مرشحة"
-  },
-  "beng": {
-   "id": "beng",
-   "name_ar": "ابتلاع صاعد",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 618,
-   "edge": 1.492,
-   "t": 1.27,
-   "verdict_ar": "مرشحة"
-  },
-  "cuph_wide": {
-   "id": "cuph_wide",
-   "name_ar": "كوب بمقبض ، مقبض 3-12% وميل ≤ +2%",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: KeyError"
-  },
-  "tbot": {
-   "id": "tbot",
-   "name_ar": "قاع ثلاثي",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 269,
-   "edge": 1.69,
-   "t": 0.78,
-   "verdict_ar": "مرشحة"
-  },
-  "dtl": {
-   "id": "dtl",
-   "name_ar": "كسر خط اتجاه هابط بحجم",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: KeyError"
-  },
-  "cuph": {
-   "id": "cuph",
-   "name_ar": "كوب وعروة",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 170,
-   "edge": -0.357,
-   "t": -0.19,
-   "verdict_ar": "سالبة"
-  },
-  "bob": {
-   "id": "bob",
-   "name_ar": "قاعدة فوق قاعدة",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 0,
-   "edge": null,
-   "t": null,
-   "verdict_ar": "مش مقاسة"
-  },
-  "r3m": {
-   "id": "r3m",
-   "name_ar": "ثلاث طرق صاعدة",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: NameError"
-  },
-  "tws": {
-   "id": "tws",
-   "name_ar": "ثلاثة جنود بيض",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: SyntaxError"
-  },
-  "pennant": {
-   "id": "pennant",
-   "name_ar": "راية مثلثة صاعدة",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 525,
-   "edge": 2.184,
-   "t": 1.9,
-   "verdict_ar": "مرشحة"
-  },
-  "cuph_filtered": {
-   "id": "cuph_filtered",
-   "name_ar": "كوب بمقبض بعد فلتر المقبض",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: KeyError"
-  },
-  "flag": {
-   "id": "flag",
-   "name_ar": "العلم",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 80,
-   "edge": -1.356,
-   "t": -0.48,
-   "verdict_ar": "سالبة"
-  },
-  "tallnarrow": {
-   "id": "tallnarrow",
-   "name_ar": "TALLNARROW",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 759,
-   "edge": -0.421,
-   "t": -0.34,
-   "verdict_ar": "سالبة"
-  },
-  "fchan": {
-   "id": "fchan",
-   "name_ar": "قناة هابطة (كسر لفوق)",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 595,
-   "edge": 1.75,
-   "t": 1.41,
-   "verdict_ar": "مرشحة"
-  },
-  "barr": {
-   "id": "barr",
-   "name_ar": "BARR ، فقاعة وانعكاس",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 160,
-   "edge": -1.958,
-   "t": -0.76,
-   "verdict_ar": "سالبة"
-  },
-  "rbot": {
-   "id": "rbot",
-   "name_ar": "قاع دائري",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: KeyError"
-  },
-  "dtridown": {
-   "id": "dtridown",
-   "name_ar": "المثلث المتماثل الهابط",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 92,
-   "edge": 0.055,
-   "t": 0.01,
-   "verdict_ar": "مرشحة"
-  },
-  "wedge_down": {
-   "id": "wedge_down",
-   "name_ar": "الوتد الهابط",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 69,
-   "edge": -0.282,
-   "t": -0.09,
-   "verdict_ar": "سالبة"
-  },
-  "AS-JP-SHB-S01": {
-   "id": "AS-JP-SHB-S01",
-   "name_ar": "قانون شيباتا الصاعد رقم 1 (نمط いき)",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة"
-  },
-  "AS-JP-SHB-S02": {
-   "id": "AS-JP-SHB-S02",
-   "name_ar": "قانون شيباتا الصاعد رقم 2",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
    "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S03": {
-   "id": "AS-JP-SHB-S03",
-   "name_ar": "قانون شيباتا الصاعد رقم 3",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S04": {
-   "id": "AS-JP-SHB-S04",
-   "name_ar": "قانون شيباتا الصاعد رقم 4",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S05": {
-   "id": "AS-JP-SHB-S05",
-   "name_ar": "قانون شيباتا الصاعد رقم 5",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S06": {
-   "id": "AS-JP-SHB-S06",
-   "name_ar": "قانون شيباتا الصاعد رقم 6",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S07": {
-   "id": "AS-JP-SHB-S07",
-   "name_ar": "قانون شيباتا الصاعد رقم 7 (نمط いる)",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S09": {
-   "id": "AS-JP-SHB-S09",
-   "name_ar": "قانون شيباتا الصاعد رقم 9 (نمط いい)",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S10": {
-   "id": "AS-JP-SHB-S10",
-   "name_ar": "قانون شيباتا الصاعد رقم 10",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S11": {
-   "id": "AS-JP-SHB-S11",
-   "name_ar": "قانون شيباتا الصاعد رقم 11",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S12": {
-   "id": "AS-JP-SHB-S12",
-   "name_ar": "قانون شيباتا الصاعد رقم 12",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S13": {
-   "id": "AS-JP-SHB-S13",
-   "name_ar": "قانون شيباتا الصاعد رقم 13",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S14": {
-   "id": "AS-JP-SHB-S14",
-   "name_ar": "قانون شيباتا الصاعد رقم 14",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S15": {
-   "id": "AS-JP-SHB-S15",
-   "name_ar": "قانون شيباتا الصاعد رقم 15",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S16": {
-   "id": "AS-JP-SHB-S16",
-   "name_ar": "قانون شيباتا الصاعد رقم 16",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S17": {
-   "id": "AS-JP-SHB-S17",
-   "name_ar": "قانون شيباتا الصاعد رقم 17",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S18": {
-   "id": "AS-JP-SHB-S18",
-   "name_ar": "قانون شيباتا الصاعد رقم 18 (نمط いら)",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S19": {
-   "id": "AS-JP-SHB-S19",
-   "name_ar": "قانون شيباتا الصاعد رقم 19 (نمط いえ)",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S20": {
-   "id": "AS-JP-SHB-S20",
-   "name_ar": "قانون شيباتا الصاعد رقم 20",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S21": {
-   "id": "AS-JP-SHB-S21",
-   "name_ar": "قانون شيباتا الصاعد رقم 21",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S22": {
-   "id": "AS-JP-SHB-S22",
-   "name_ar": "قانون شيباتا الصاعد رقم 22",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S23": {
-   "id": "AS-JP-SHB-S23",
-   "name_ar": "قانون شيباتا الصاعد رقم 23",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S24": {
-   "id": "AS-JP-SHB-S24",
-   "name_ar": "قانون شيباتا الصاعد رقم 24",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S25": {
-   "id": "AS-JP-SHB-S25",
-   "name_ar": "قانون شيباتا الصاعد رقم 25",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S26": {
-   "id": "AS-JP-SHB-S26",
-   "name_ar": "قانون شيباتا الصاعد رقم 26",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S27": {
-   "id": "AS-JP-SHB-S27",
-   "name_ar": "قانون شيباتا الصاعد رقم 27",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S28": {
-   "id": "AS-JP-SHB-S28",
-   "name_ar": "قانون شيباتا الصاعد رقم 28",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S29": {
-   "id": "AS-JP-SHB-S29",
-   "name_ar": "قانون شيباتا الصاعد رقم 29",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S30": {
-   "id": "AS-JP-SHB-S30",
-   "name_ar": "قانون شيباتا الصاعد رقم 30",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S31": {
-   "id": "AS-JP-SHB-S31",
-   "name_ar": "قانون شيباتا الصاعد رقم 31",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S32": {
-   "id": "AS-JP-SHB-S32",
-   "name_ar": "قانون شيباتا الصاعد رقم 32",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S33": {
-   "id": "AS-JP-SHB-S33",
-   "name_ar": "قانون شيباتا الصاعد رقم 33 (نمط いそ)",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-02",
-   "active": false,
-   "n": 2510,
-   "edge": 0.592,
-   "t": 0.88,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
-  },
-  "AS-JP-SHB-S34": {
-   "id": "AS-JP-SHB-S34",
-   "name_ar": "قانون شيباتا الصاعد رقم 34 (نمط いも)",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 1798,
-   "edge": 1.131,
-   "t": 1.3,
-   "verdict_ar": "مرشحة"
-  },
-  "AS-JP-SHB-S35": {
-   "id": "AS-JP-SHB-S35",
-   "name_ar": "قانون شيباتا الصاعد رقم 35",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-S34",
-   "active": false,
-   "n": 455,
-   "edge": 4.513,
-   "t": 1.94,
-   "verdict_ar": "مرشحة"
-  },
-  "AS-JP-SHB-S36": {
-   "id": "AS-JP-SHB-S36",
-   "name_ar": "قانون شيباتا الصاعد رقم 36",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-S34",
-   "active": false,
-   "n": 455,
-   "edge": 4.513,
-   "t": 1.94,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S35"
-  },
-  "AS-JP-SHB-S37": {
-   "id": "AS-JP-SHB-S37",
-   "name_ar": "قانون شيباتا الصاعد رقم 37",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-S34",
-   "active": false,
-   "n": 455,
-   "edge": 4.513,
-   "t": 1.94,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S35"
-  },
-  "AS-JP-SHB-S38": {
-   "id": "AS-JP-SHB-S38",
-   "name_ar": "قانون شيباتا الصاعد رقم 38",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-S34",
-   "active": false,
-   "n": 455,
-   "edge": 4.513,
-   "t": 1.94,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S35"
-  },
-  "AS-JP-SHB-S39": {
-   "id": "AS-JP-SHB-S39",
-   "name_ar": "قانون شيباتا الصاعد رقم 39",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-S34",
-   "active": false,
-   "n": 455,
-   "edge": 4.513,
-   "t": 1.94,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S35"
-  },
-  "AS-JP-SHB-S40": {
-   "id": "AS-JP-SHB-S40",
-   "name_ar": "قانون شيباتا الصاعد رقم 40",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-S34",
-   "active": false,
-   "n": 455,
-   "edge": 4.513,
-   "t": 1.94,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S35"
-  },
-  "AS-JP-SHB-S41": {
-   "id": "AS-JP-SHB-S41",
-   "name_ar": "قانون شيباتا الصاعد رقم 41",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-S34",
-   "active": false,
-   "n": 455,
-   "edge": 4.513,
-   "t": 1.94,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S35"
-  },
-  "AS-JP-SHB-S42": {
-   "id": "AS-JP-SHB-S42",
-   "name_ar": "قانون شيباتا الصاعد رقم 42",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-S34",
-   "active": false,
-   "n": 455,
-   "edge": 4.513,
-   "t": 1.94,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S35"
-  },
-  "AS-JP-SHB-S43": {
-   "id": "AS-JP-SHB-S43",
-   "name_ar": "قانون شيباتا الصاعد رقم 43",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-S34",
-   "active": false,
-   "n": 455,
-   "edge": 4.513,
-   "t": 1.94,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S35"
-  },
-  "AS-JP-SHB-S44": {
-   "id": "AS-JP-SHB-S44",
-   "name_ar": "قانون شيباتا الصاعد رقم 44",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-S34",
-   "active": false,
-   "n": 455,
-   "edge": 4.513,
-   "t": 1.94,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S35"
-  },
-  "AS-JP-SHB-S45": {
-   "id": "AS-JP-SHB-S45",
-   "name_ar": "قانون شيباتا الصاعد رقم 45",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-S34",
-   "active": false,
-   "n": 455,
-   "edge": 4.513,
-   "t": 1.94,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S35"
-  },
-  "AS-JP-SHB-S46": {
-   "id": "AS-JP-SHB-S46",
-   "name_ar": "قانون شيباتا الصاعد رقم 46",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-S34",
-   "active": false,
-   "n": 455,
-   "edge": 4.513,
-   "t": 1.94,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S35"
-  },
-  "AS-JP-SHB-S47": {
-   "id": "AS-JP-SHB-S47",
-   "name_ar": "قانون شيباتا الصاعد رقم 47 (نمط いり)",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-S34",
-   "active": false,
-   "n": 455,
-   "edge": 4.513,
-   "t": 1.94,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S35"
-  },
-  "AS-JP-SHB-S48": {
-   "id": "AS-JP-SHB-S48",
-   "name_ar": "قانون شيباتا الصاعد رقم 48 (نمط いく)",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 2561,
-   "edge": 0.454,
-   "t": 0.69,
-   "verdict_ar": "مرشحة"
-  },
-  "AS-JP-SHB-G49": {
-   "id": "AS-JP-SHB-G49",
-   "name_ar": "قانون شيباتا العكسي رقم 49 (نمط ち)",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: NameError"
-  },
-  "AS-JP-SHB-G54": {
-   "id": "AS-JP-SHB-G54",
-   "name_ar": "قانون شيباتا العكسي رقم 54 (نمط ほ)",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 2968,
-   "edge": 0.896,
-   "t": 1.55,
-   "verdict_ar": "مرشحة"
-  },
-  "AS-JP-SHB-G55": {
-   "id": "AS-JP-SHB-G55",
-   "name_ar": "قانون شيباتا العكسي رقم 55",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "بدون تعبير تنفيذي"
-  },
-  "AS-JP-SHB-G56": {
-   "id": "AS-JP-SHB-G56",
-   "name_ar": "قانون شيباتا العكسي رقم 56 (نمط か)",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "بدون تعبير تنفيذي"
-  },
-  "AS-JP-SHB-G59": {
-   "id": "AS-JP-SHB-G59",
-   "name_ar": "قانون شيباتا العكسي رقم 59 (نمط ん)",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 1291,
-   "edge": 0.138,
-   "t": 0.15,
-   "verdict_ar": "مرشحة"
-  },
-  "AS-JP-SHB-G60": {
-   "id": "AS-JP-SHB-G60",
-   "name_ar": "قانون شيباتا العكسي رقم 60",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-G59",
-   "active": false,
-   "n": 1291,
-   "edge": 0.138,
-   "t": 0.15,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G59"
-  },
-  "AS-JP-SHB-G61": {
-   "id": "AS-JP-SHB-G61",
-   "name_ar": "قانون شيباتا العكسي رقم 61",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-G59",
-   "active": false,
-   "n": 1291,
-   "edge": 0.138,
-   "t": 0.15,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G59"
-  },
-  "AS-JP-SHB-G62": {
-   "id": "AS-JP-SHB-G62",
-   "name_ar": "قانون شيباتا العكسي رقم 62",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-G59",
-   "active": false,
-   "n": 1291,
-   "edge": 0.138,
-   "t": 0.15,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G59"
-  },
-  "AS-JP-SHB-G63": {
-   "id": "AS-JP-SHB-G63",
-   "name_ar": "قانون شيباتا العكسي رقم 63",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-G59",
-   "active": false,
-   "n": 1291,
-   "edge": 0.138,
-   "t": 0.15,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G59"
-  },
-  "AS-JP-SHB-G64": {
-   "id": "AS-JP-SHB-G64",
-   "name_ar": "قانون شيباتا العكسي رقم 64 (نمط ね)",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-G59",
-   "active": false,
-   "n": 1291,
-   "edge": 0.138,
-   "t": 0.15,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G59"
-  },
-  "AS-JP-SHB-G65": {
-   "id": "AS-JP-SHB-G65",
-   "name_ar": "قانون شيباتا العكسي رقم 65 (نمط め)",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 3249,
-   "edge": -0.524,
-   "t": -0.87,
-   "verdict_ar": "سالبة"
-  },
-  "AS-JP-SHB-G66": {
-   "id": "AS-JP-SHB-G66",
-   "name_ar": "قانون شيباتا العكسي رقم 66",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-G65",
-   "active": false,
-   "n": 3249,
-   "edge": -0.524,
-   "t": -0.87,
-   "verdict_ar": "سالبة",
-   "same_as": "AS-JP-SHB-G65"
-  },
-  "AS-JP-SHB-G67": {
-   "id": "AS-JP-SHB-G67",
-   "name_ar": "قانون شيباتا العكسي رقم 67",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-G65",
-   "active": false,
-   "n": 3249,
-   "edge": -0.524,
-   "t": -0.87,
-   "verdict_ar": "سالبة",
-   "same_as": "AS-JP-SHB-G65"
-  },
-  "AS-JP-SHB-G68": {
-   "id": "AS-JP-SHB-G68",
-   "name_ar": "قانون شيباتا العكسي رقم 68 (نمط ゐ)",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-G65",
-   "active": false,
-   "n": 3249,
-   "edge": -0.524,
-   "t": -0.87,
-   "verdict_ar": "سالبة",
-   "same_as": "AS-JP-SHB-G65"
-  },
-  "AS-JP-SHB-G69": {
-   "id": "AS-JP-SHB-G69",
-   "name_ar": "قانون شيباتا العكسي رقم 69 (نمط ら)",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 1080,
-   "edge": 0.354,
-   "t": 0.31,
-   "verdict_ar": "مرشحة"
-  },
-  "AS-JP-SHB-G70": {
-   "id": "AS-JP-SHB-G70",
-   "name_ar": "قانون شيباتا العكسي رقم 70",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "بدون تعبير تنفيذي"
-  },
-  "AS-JP-SHB-G71": {
-   "id": "AS-JP-SHB-G71",
-   "name_ar": "قانون شيباتا العكسي رقم 71",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "بدون تعبير تنفيذي"
-  },
-  "AS-JP-SHB-G72": {
-   "id": "AS-JP-SHB-G72",
-   "name_ar": "قانون شيباتا العكسي رقم 72 (نمط を)",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "بدون تعبير تنفيذي"
-  },
-  "AS-JP-SHB-G73": {
-   "id": "AS-JP-SHB-G73",
-   "name_ar": "قانون شيباتا العكسي رقم 73 (نمط い)",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-04",
-   "active": false,
-   "n": 2504,
-   "edge": 0.643,
-   "t": 0.96,
-   "verdict_ar": "مرشحة"
-  },
-  "AS-JP-SHB-G74": {
-   "id": "AS-JP-SHB-G74",
-   "name_ar": "قانون شيباتا العكسي رقم 74",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-04",
-   "active": false,
-   "n": 2504,
-   "edge": 0.643,
-   "t": 0.96,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G73"
-  },
-  "AS-JP-SHB-G75": {
-   "id": "AS-JP-SHB-G75",
-   "name_ar": "قانون شيباتا العكسي رقم 75",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-04",
-   "active": false,
-   "n": 2504,
-   "edge": 0.643,
-   "t": 0.96,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G73"
-  },
-  "AS-JP-SHB-G76": {
-   "id": "AS-JP-SHB-G76",
-   "name_ar": "قانون شيباتا العكسي رقم 76",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-04",
-   "active": false,
-   "n": 2504,
-   "edge": 0.643,
-   "t": 0.96,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G73"
-  },
-  "AS-JP-SHB-G77": {
-   "id": "AS-JP-SHB-G77",
-   "name_ar": "قانون شيباتا العكسي رقم 77",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-04",
-   "active": false,
-   "n": 2504,
-   "edge": 0.643,
-   "t": 0.96,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G73"
-  },
-  "AS-JP-SHB-G78": {
-   "id": "AS-JP-SHB-G78",
-   "name_ar": "قانون شيباتا العكسي رقم 78",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-04",
-   "active": false,
-   "n": 2504,
-   "edge": 0.643,
-   "t": 0.96,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G73"
-  },
-  "AS-JP-SHB-G79": {
-   "id": "AS-JP-SHB-G79",
-   "name_ar": "قانون شيباتا العكسي رقم 79",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-04",
-   "active": false,
-   "n": 2504,
-   "edge": 0.643,
-   "t": 0.96,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G73"
-  },
-  "AS-JP-SHB-G80": {
-   "id": "AS-JP-SHB-G80",
-   "name_ar": "قانون شيباتا العكسي رقم 80 (نمط み)",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SAK-04",
-   "active": false,
-   "n": 2504,
-   "edge": 0.643,
-   "t": 0.96,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G73"
-  },
-  "AS-JP-SHB-G81": {
-   "id": "AS-JP-SHB-G81",
-   "name_ar": "قانون شيباتا العكسي رقم 81 (نمط な)",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 2167,
-   "edge": 1.189,
-   "t": 1.8,
-   "verdict_ar": "مرشحة"
-  },
-  "AS-JP-SHB-G82": {
-   "id": "AS-JP-SHB-G82",
-   "name_ar": "قانون شيباتا العكسي رقم 82",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-G81",
-   "active": false,
-   "n": 2167,
-   "edge": 1.189,
-   "t": 1.8,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G81"
-  },
-  "AS-JP-SHB-G83": {
-   "id": "AS-JP-SHB-G83",
-   "name_ar": "قانون شيباتا العكسي رقم 83",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-G81",
-   "active": false,
-   "n": 2167,
-   "edge": 1.189,
-   "t": 1.8,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G81"
-  },
-  "AS-JP-SHB-G84": {
-   "id": "AS-JP-SHB-G84",
-   "name_ar": "قانون شيباتا العكسي رقم 84",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-G81",
-   "active": false,
-   "n": 2167,
-   "edge": 1.189,
-   "t": 1.8,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G81"
-  },
-  "AS-JP-SHB-G85": {
-   "id": "AS-JP-SHB-G85",
-   "name_ar": "قانون شيباتا العكسي رقم 85",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-G81",
-   "active": false,
-   "n": 2167,
-   "edge": 1.189,
-   "t": 1.8,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G81"
-  },
-  "AS-JP-SHB-G86": {
-   "id": "AS-JP-SHB-G86",
-   "name_ar": "قانون شيباتا العكسي رقم 86 (نمط す)",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-G81",
-   "active": false,
-   "n": 2167,
-   "edge": 1.189,
-   "t": 1.8,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G81"
-  },
-  "AS-JP-SHB-G87": {
-   "id": "AS-JP-SHB-G87",
-   "name_ar": "قانون شيباتا العكسي رقم 87 (نمط む)",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": false,
-   "n": 730,
-   "edge": 0.088,
-   "t": 0.07,
-   "verdict_ar": "مرشحة"
-  },
-  "AS-JP-SHB-G88": {
-   "id": "AS-JP-SHB-G88",
-   "name_ar": "قانون شيباتا العكسي رقم 88",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-G87",
-   "active": false,
-   "n": 730,
-   "edge": 0.088,
-   "t": 0.07,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G87"
-  },
-  "AS-JP-SHB-G89": {
-   "id": "AS-JP-SHB-G89",
-   "name_ar": "قانون شيباتا العكسي رقم 89 (نمط も)",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-G87",
-   "active": false,
-   "n": 730,
-   "edge": 0.088,
-   "t": 0.07,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G87"
-  },
-  "AS-JP-SHB-G90": {
-   "id": "AS-JP-SHB-G90",
-   "name_ar": "قانون شيباتا العكسي رقم 90 (نمط お)",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-G87",
-   "active": false,
-   "n": 730,
-   "edge": 0.088,
-   "t": 0.07,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G87"
-  },
-  "AS-JP-SHB-G91": {
-   "id": "AS-JP-SHB-G91",
-   "name_ar": "قانون شيباتا العكسي رقم 91",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-G87",
-   "active": false,
-   "n": 730,
-   "edge": 0.088,
-   "t": 0.07,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G87"
-  },
-  "AS-JP-SHB-G92": {
-   "id": "AS-JP-SHB-G92",
-   "name_ar": "قانون شيباتا العكسي رقم 92",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-G87",
-   "active": false,
-   "n": 730,
-   "edge": 0.088,
-   "t": 0.07,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G87"
-  },
-  "AS-JP-SHB-G93": {
-   "id": "AS-JP-SHB-G93",
-   "name_ar": "قانون شيباتا العكسي رقم 93 (نمط そ)",
-   "frame": "weekly",
-   "duplicate_of": "AS-JP-SHB-G87",
-   "active": false,
-   "n": 730,
-   "edge": 0.088,
-   "t": 0.07,
-   "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G87"
+   "rank_score": 1370.9,
+   "lift_h": 15.46,
+   "n_h": 7863,
+   "t_h": 14.37,
+   "rank_position": 3
   },
   "AS-CN-FML-12": {
    "id": "AS-CN-FML-12",
@@ -1691,7 +97,2038 @@
     "n": 292,
     "exit_horizon_sessions": 50,
     "check_basis_ar": "عتبة الحافة/t فقط (حافة ≥ ٠٫٥ · t ≥ ٢ · n ≥ ٣٠) على أفق ٥٠ جلسة — مش الفحص التلاتي"
-   }
+   },
+   "rank_score": 1101.7,
+   "lift_h": 24.61,
+   "n_h": 2004,
+   "t_h": 14.2,
+   "rank_position": 4
+  },
+  "kasr_55": {
+   "id": "kasr_55",
+   "name_ar": "كسر أعلى 55 جلسة",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 1189,
+   "edge": 0.531,
+   "t": 0.55,
+   "verdict_ar": "مرشحة",
+   "rank_score": 1083.9,
+   "lift_h": 14.11,
+   "n_h": 5901,
+   "t_h": 15.23,
+   "rank_position": 5
+  },
+  "CMB-02": {
+   "id": "CMB-02",
+   "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط + ماروبوزو صاعد",
+   "frame": "weekly",
+   "duplicate_of": null,
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "بدون تعبير تنفيذي",
+   "rank_score": 1056.3,
+   "lift_h": 28.2,
+   "n_h": 1403,
+   "t_h": 13.47,
+   "rank_position": 6
+  },
+  "WEIS-BACKUP-01": {
+   "id": "WEIS-BACKUP-01",
+   "name_ar": "النسخة الاحتياطية إلى الجدول",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 1476,
+   "edge": -0.242,
+   "t": -0.31,
+   "verdict_ar": "سالبة",
+   "rank_score": 1043.6,
+   "lift_h": 12.68,
+   "n_h": 6774,
+   "t_h": 15.3,
+   "rank_position": 7
+  },
+  "WYCKOFF-SOS-01": {
+   "id": "WYCKOFF-SOS-01",
+   "name_ar": "إشارة القوة (SOS)",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 1052,
+   "edge": 0.813,
+   "t": 0.89,
+   "verdict_ar": "مرشحة",
+   "rank_score": 1041.1,
+   "lift_h": 15.99,
+   "n_h": 4239,
+   "t_h": 15.84,
+   "rank_position": 8
+  },
+  "ONEIL-S-01": {
+   "id": "ONEIL-S-01",
+   "name_ar": "الحجم عند الاختراق",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 1007,
+   "edge": 0.107,
+   "t": 0.12,
+   "verdict_ar": "مرشحة",
+   "rank_score": 933.4,
+   "lift_h": 13.24,
+   "n_h": 4970,
+   "t_h": 15.65,
+   "rank_position": 9
+  },
+  "near_52w_high": {
+   "id": "near_52w_high",
+   "name_ar": "قريب من قمة 52 أسبوع",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 121,
+   "edge": 4.176,
+   "t": 1.48,
+   "verdict_ar": "مرشحة",
+   "rank_score": 930.9,
+   "lift_h": 8.7,
+   "n_h": 11449,
+   "t_h": 13.3,
+   "rank_position": 10
+  },
+  "CMB-04": {
+   "id": "CMB-04",
+   "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط + نقطة ليفرمور المحورية · قمة 50 جلسة قرب قمة السنة",
+   "frame": "weekly",
+   "duplicate_of": null,
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "بدون تعبير تنفيذي",
+   "rank_score": 899.7,
+   "lift_h": 31.73,
+   "n_h": 804,
+   "t_h": 13.31,
+   "rank_position": 11
+  },
+  "WEIN-BREAKOUT-01": {
+   "id": "WEIN-BREAKOUT-01",
+   "name_ar": "شراء اختراق المرحلة الثانية",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 547,
+   "edge": 1.444,
+   "t": 1.12,
+   "verdict_ar": "مرشحة",
+   "rank_score": 871.6,
+   "lift_h": 13.75,
+   "n_h": 4018,
+   "t_h": 14.9,
+   "rank_position": 12
+  },
+  "livermore_pivot_50h": {
+   "id": "livermore_pivot_50h",
+   "name_ar": "نقطة ليفرمور المحورية · قمة 50 جلسة قرب قمة السنة",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 48,
+   "edge": 7.049,
+   "t": 1.11,
+   "verdict_ar": "مرشحة",
+   "rank_score": 868.0,
+   "lift_h": 16.82,
+   "n_h": 2663,
+   "t_h": 14.59,
+   "rank_position": 13
+  },
+  "ONEIL-BASEDEPTH-01": {
+   "id": "ONEIL-BASEDEPTH-01",
+   "name_ar": "عمق القاعدة الطبيعي 12%-15% إلى 33%؛ وأي هبوط فوق 50% يحتاج 100% للتعافي",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 377,
+   "edge": 0.591,
+   "t": 0.44,
+   "verdict_ar": "مرشحة",
+   "rank_score": 864.4,
+   "lift_h": 12.32,
+   "n_h": 4923,
+   "t_h": 13.75,
+   "rank_position": 14
+  },
+  "CMB-01": {
+   "id": "CMB-01",
+   "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط + اختراق 20 جلسة في سهم متقلب (شريحة)",
+   "frame": "weekly",
+   "duplicate_of": null,
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "بدون تعبير تنفيذي",
+   "rank_score": 755.1,
+   "lift_h": 31.71,
+   "n_h": 567,
+   "t_h": 9.59,
+   "rank_position": 15
+  },
+  "CMB-03": {
+   "id": "CMB-03",
+   "name_ar": "اختراق 20 جلسة في سهم متقلب (شريحة) + ماروبوزو صاعد",
+   "frame": "weekly",
+   "duplicate_of": null,
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "بدون تعبير تنفيذي",
+   "rank_score": 675.4,
+   "lift_h": 30.45,
+   "n_h": 492,
+   "t_h": 9.24,
+   "rank_position": 16
+  },
+  "ONEIL-FLAT-01": {
+   "id": "ONEIL-FLAT-01",
+   "name_ar": "القاعدة الأفقية: تصحيح جانبي لا يزيد عن 10%-15%",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 40,
+   "edge": 3.249,
+   "t": 0.81,
+   "verdict_ar": "مرشحة",
+   "rank_score": 556.2,
+   "lift_h": 11.07,
+   "n_h": 2524,
+   "t_h": 11.13,
+   "rank_position": 17
+  },
+  "MURPHY-VOL-01": {
+   "id": "MURPHY-VOL-01",
+   "name_ar": "الحجم يؤكد الاختراق",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 1003,
+   "edge": -0.647,
+   "t": -0.69,
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "MIN-CHEAT-01": {
+   "id": "MIN-CHEAT-01",
+   "name_ar": "الدخول المبكر من داخل العروة",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 1230,
+   "edge": -0.161,
+   "t": -0.2,
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "MIN-POCKET-01": {
+   "id": "MIN-POCKET-01",
+   "name_ar": "الاختراق الجيبي (Pocket Pivot)",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 829,
+   "edge": 1.308,
+   "t": 1.1,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "BROOKS-SECONDENTRY-01": {
+   "id": "BROOKS-SECONDENTRY-01",
+   "name_ar": "الإدخال الثاني",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 637,
+   "edge": -3.223,
+   "t": -3.52,
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "BULK-THROW-01": {
+   "id": "BULK-THROW-01",
+   "name_ar": "الارتداد إلى سعر الكسر (Throwback)",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "بدون تعبير تنفيذي",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "breakout_20": {
+   "id": "breakout_20",
+   "name_ar": "اختراق قمة 20 جلسة",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 1440,
+   "edge": -0.3,
+   "t": -0.38,
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "ma_cross_20_50": {
+   "id": "ma_cross_20_50",
+   "name_ar": "تقاطع متوسط 20 فوق 50",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 547,
+   "edge": -2.256,
+   "t": -1.95,
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "pullback_resume": {
+   "id": "pullback_resume",
+   "name_ar": "عودة بعد تصحيح لمتوسط 20",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 561,
+   "edge": 0.264,
+   "t": 0.23,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "vol_spike": {
+   "id": "vol_spike",
+   "name_ar": "انفجار حجم مع إغلاق قوي",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 1617,
+   "edge": 0.861,
+   "t": 0.83,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "inside_break": {
+   "id": "inside_break",
+   "name_ar": "اختراق شمعة داخلية",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-G81",
+   "active": false,
+   "n": 2167,
+   "edge": 1.189,
+   "t": 1.8,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "gap_hold": {
+   "id": "gap_hold",
+   "name_ar": "فتحة سعرية متماسكة",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 96,
+   "edge": 11.722,
+   "t": 1.26,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "ma_stack": {
+   "id": "ma_stack",
+   "name_ar": "ترتيب متوسطات صاعد",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 1016,
+   "edge": 0.294,
+   "t": 0.32,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "hammer": {
+   "id": "hammer",
+   "name_ar": "مطرقة عند أدنى 10 جلسات",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 1754,
+   "edge": 1.213,
+   "t": 1.05,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "donchian_20": {
+   "id": "donchian_20",
+   "name_ar": "دونشيان 20",
+   "frame": "weekly",
+   "duplicate_of": "breakout_20",
+   "active": false,
+   "n": 1741,
+   "edge": 0.664,
+   "t": 0.85,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "three_soldiers": {
+   "id": "three_soldiers",
+   "name_ar": "ثلاثة جنود بيض",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 2243,
+   "edge": 0.202,
+   "t": 0.3,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "oversold_rsi30": {
+   "id": "oversold_rsi30",
+   "name_ar": "ذروة بيع (RSI ≤ 30) مع شمعة صاعدة",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 168,
+   "edge": 0.061,
+   "t": 0.02,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "pivot_floor": {
+   "id": "pivot_floor",
+   "name_ar": "بيفوت Floor · كسر R1",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 3932,
+   "edge": 0.381,
+   "t": 0.68,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "pivot_camarilla": {
+   "id": "pivot_camarilla",
+   "name_ar": "بيفوت Camarilla · كسر H3",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 4396,
+   "edge": 0.111,
+   "t": 0.2,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "pivot_cpr_narrow": {
+   "id": "pivot_cpr_narrow",
+   "name_ar": "CPR ضيق · كسر TC",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "خطأ تنفيذ: NameError",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "pivot_woodie": {
+   "id": "pivot_woodie",
+   "name_ar": "بيفوت Woodie · كسر R1",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 3992,
+   "edge": 0.254,
+   "t": 0.46,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "ichimoku_kijun": {
+   "id": "ichimoku_kijun",
+   "name_ar": "Kijun Bounce",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "خطأ تنفيذ: NameError",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "ichimoku_cloud": {
+   "id": "ichimoku_cloud",
+   "name_ar": "انقلاب السحابة",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "خطأ تنفيذ: NameError",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "ichimoku_chikou": {
+   "id": "ichimoku_chikou",
+   "name_ar": "تشيكو يؤكد",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 1523,
+   "edge": 0.429,
+   "t": 0.51,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "livermore_pivotal": {
+   "id": "livermore_pivotal",
+   "name_ar": "نقطة Livermore المحورية",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "خطأ تنفيذ: NameError",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "vcp_dryup_pivot": {
+   "id": "vcp_dryup_pivot",
+   "name_ar": "انضغاط مينرفيني مع جفاف حجم ثم اختراق المحور",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 151,
+   "edge": 6.79,
+   "t": 2.66,
+   "verdict_ar": "مرجع — عتبة فقط",
+   "reference_only": true,
+   "check_basis_ar": "عتبة الحافة/t فقط (حافة ≥ ٠٫٥ · t ≥ ٢ · n ≥ ٣٠) على أفق ٥٠ جلسة — مش الفحص التلاتي",
+   "exit_horizon_sessions": 50,
+   "rank_score": null,
+   "rank_position": null
+  },
+  "wyckoff_spring_20": {
+   "id": "wyckoff_spring_20",
+   "name_ar": "نابض وايكوف · كسر قاع 20 جلسة والعودة فوقه بحجم",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 27,
+   "edge": 7.556,
+   "t": 1.15,
+   "verdict_ar": "مش مقاسة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "rsi2_capit_breadth": {
+   "id": "rsi2_capit_breadth",
+   "name_ar": "ارتداد التشبع البيعي مع حجم بيع قوي في سوق متماسك",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "خطأ تنفيذ: NameError",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "breakout_atr_high": {
+   "id": "breakout_atr_high",
+   "name_ar": "اختراق 20 جلسة في سهم متقلب (شريحة)",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 1388,
+   "edge": -0.498,
+   "t": -0.62,
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "ONEIL-AVGLOSS-01": {
+   "id": "ONEIL-AVGLOSS-01",
+   "name_ar": "متوسط كل الخسائر أقل من 5%",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "خطأ تنفيذ: NameError",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "ihs": {
+   "id": "ihs",
+   "name_ar": "رأس وكتفين مقلوب",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 38,
+   "edge": 5.716,
+   "t": 0.92,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "dtriup": {
+   "id": "dtriup",
+   "name_ar": "مثلث هابط انكسر لفوق",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 348,
+   "edge": -0.753,
+   "t": -0.44,
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "cuph_oniel": {
+   "id": "cuph_oniel",
+   "name_ar": "كوب بمقبض ، مقبض 8-12% وميل ≤ +2%",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 22,
+   "edge": -0.82,
+   "t": -0.13,
+   "verdict_ar": "مش مقاسة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "dbot": {
+   "id": "dbot",
+   "name_ar": "قاع مزدوج",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 51,
+   "edge": -0.719,
+   "t": -0.23,
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "box": {
+   "id": "box",
+   "name_ar": "اختراق صندوق (مستطيل)",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "خطأ تنفيذ: KeyError",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "symtri": {
+   "id": "symtri",
+   "name_ar": "المثلث المتماثل",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 468,
+   "edge": 1.285,
+   "t": 0.66,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "beng": {
+   "id": "beng",
+   "name_ar": "ابتلاع صاعد",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 618,
+   "edge": 1.492,
+   "t": 1.27,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "cuph_wide": {
+   "id": "cuph_wide",
+   "name_ar": "كوب بمقبض ، مقبض 3-12% وميل ≤ +2%",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "خطأ تنفيذ: KeyError",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "tbot": {
+   "id": "tbot",
+   "name_ar": "قاع ثلاثي",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 269,
+   "edge": 1.69,
+   "t": 0.78,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "dtl": {
+   "id": "dtl",
+   "name_ar": "كسر خط اتجاه هابط بحجم",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "خطأ تنفيذ: KeyError",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "cuph": {
+   "id": "cuph",
+   "name_ar": "كوب وعروة",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 170,
+   "edge": -0.357,
+   "t": -0.19,
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "bob": {
+   "id": "bob",
+   "name_ar": "قاعدة فوق قاعدة",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 0,
+   "edge": null,
+   "t": null,
+   "verdict_ar": "مش مقاسة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "r3m": {
+   "id": "r3m",
+   "name_ar": "ثلاث طرق صاعدة",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "خطأ تنفيذ: NameError",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "tws": {
+   "id": "tws",
+   "name_ar": "ثلاثة جنود بيض",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "خطأ تنفيذ: SyntaxError",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "pennant": {
+   "id": "pennant",
+   "name_ar": "راية مثلثة صاعدة",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 525,
+   "edge": 2.184,
+   "t": 1.9,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "cuph_filtered": {
+   "id": "cuph_filtered",
+   "name_ar": "كوب بمقبض بعد فلتر المقبض",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "خطأ تنفيذ: KeyError",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "flag": {
+   "id": "flag",
+   "name_ar": "العلم",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 80,
+   "edge": -1.356,
+   "t": -0.48,
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "tallnarrow": {
+   "id": "tallnarrow",
+   "name_ar": "TALLNARROW",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 759,
+   "edge": -0.421,
+   "t": -0.34,
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "fchan": {
+   "id": "fchan",
+   "name_ar": "قناة هابطة (كسر لفوق)",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 595,
+   "edge": 1.75,
+   "t": 1.41,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "barr": {
+   "id": "barr",
+   "name_ar": "BARR ، فقاعة وانعكاس",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 160,
+   "edge": -1.958,
+   "t": -0.76,
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "rbot": {
+   "id": "rbot",
+   "name_ar": "قاع دائري",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "خطأ تنفيذ: KeyError",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "dtridown": {
+   "id": "dtridown",
+   "name_ar": "المثلث المتماثل الهابط",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 92,
+   "edge": 0.055,
+   "t": 0.01,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "wedge_down": {
+   "id": "wedge_down",
+   "name_ar": "الوتد الهابط",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "n": 69,
+   "edge": -0.282,
+   "t": -0.09,
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S01": {
+   "id": "AS-JP-SHB-S01",
+   "name_ar": "قانون شيباتا الصاعد رقم 1 (نمط いき)",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S02": {
+   "id": "AS-JP-SHB-S02",
+   "name_ar": "قانون شيباتا الصاعد رقم 2",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S03": {
+   "id": "AS-JP-SHB-S03",
+   "name_ar": "قانون شيباتا الصاعد رقم 3",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S04": {
+   "id": "AS-JP-SHB-S04",
+   "name_ar": "قانون شيباتا الصاعد رقم 4",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S05": {
+   "id": "AS-JP-SHB-S05",
+   "name_ar": "قانون شيباتا الصاعد رقم 5",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S06": {
+   "id": "AS-JP-SHB-S06",
+   "name_ar": "قانون شيباتا الصاعد رقم 6",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S07": {
+   "id": "AS-JP-SHB-S07",
+   "name_ar": "قانون شيباتا الصاعد رقم 7 (نمط いる)",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S09": {
+   "id": "AS-JP-SHB-S09",
+   "name_ar": "قانون شيباتا الصاعد رقم 9 (نمط いい)",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S10": {
+   "id": "AS-JP-SHB-S10",
+   "name_ar": "قانون شيباتا الصاعد رقم 10",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S11": {
+   "id": "AS-JP-SHB-S11",
+   "name_ar": "قانون شيباتا الصاعد رقم 11",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S12": {
+   "id": "AS-JP-SHB-S12",
+   "name_ar": "قانون شيباتا الصاعد رقم 12",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S13": {
+   "id": "AS-JP-SHB-S13",
+   "name_ar": "قانون شيباتا الصاعد رقم 13",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S14": {
+   "id": "AS-JP-SHB-S14",
+   "name_ar": "قانون شيباتا الصاعد رقم 14",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S15": {
+   "id": "AS-JP-SHB-S15",
+   "name_ar": "قانون شيباتا الصاعد رقم 15",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S16": {
+   "id": "AS-JP-SHB-S16",
+   "name_ar": "قانون شيباتا الصاعد رقم 16",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S17": {
+   "id": "AS-JP-SHB-S17",
+   "name_ar": "قانون شيباتا الصاعد رقم 17",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S18": {
+   "id": "AS-JP-SHB-S18",
+   "name_ar": "قانون شيباتا الصاعد رقم 18 (نمط いら)",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S19": {
+   "id": "AS-JP-SHB-S19",
+   "name_ar": "قانون شيباتا الصاعد رقم 19 (نمط いえ)",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S20": {
+   "id": "AS-JP-SHB-S20",
+   "name_ar": "قانون شيباتا الصاعد رقم 20",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S21": {
+   "id": "AS-JP-SHB-S21",
+   "name_ar": "قانون شيباتا الصاعد رقم 21",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S22": {
+   "id": "AS-JP-SHB-S22",
+   "name_ar": "قانون شيباتا الصاعد رقم 22",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S23": {
+   "id": "AS-JP-SHB-S23",
+   "name_ar": "قانون شيباتا الصاعد رقم 23",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S24": {
+   "id": "AS-JP-SHB-S24",
+   "name_ar": "قانون شيباتا الصاعد رقم 24",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S25": {
+   "id": "AS-JP-SHB-S25",
+   "name_ar": "قانون شيباتا الصاعد رقم 25",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S26": {
+   "id": "AS-JP-SHB-S26",
+   "name_ar": "قانون شيباتا الصاعد رقم 26",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S27": {
+   "id": "AS-JP-SHB-S27",
+   "name_ar": "قانون شيباتا الصاعد رقم 27",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S28": {
+   "id": "AS-JP-SHB-S28",
+   "name_ar": "قانون شيباتا الصاعد رقم 28",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S29": {
+   "id": "AS-JP-SHB-S29",
+   "name_ar": "قانون شيباتا الصاعد رقم 29",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S30": {
+   "id": "AS-JP-SHB-S30",
+   "name_ar": "قانون شيباتا الصاعد رقم 30",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S31": {
+   "id": "AS-JP-SHB-S31",
+   "name_ar": "قانون شيباتا الصاعد رقم 31",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S32": {
+   "id": "AS-JP-SHB-S32",
+   "name_ar": "قانون شيباتا الصاعد رقم 32",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S33": {
+   "id": "AS-JP-SHB-S33",
+   "name_ar": "قانون شيباتا الصاعد رقم 33 (نمط いそ)",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-02",
+   "active": false,
+   "n": 2510,
+   "edge": 0.592,
+   "t": 0.88,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S34": {
+   "id": "AS-JP-SHB-S34",
+   "name_ar": "قانون شيباتا الصاعد رقم 34 (نمط いも)",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 1798,
+   "edge": 1.131,
+   "t": 1.3,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S35": {
+   "id": "AS-JP-SHB-S35",
+   "name_ar": "قانون شيباتا الصاعد رقم 35",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-S34",
+   "active": false,
+   "n": 455,
+   "edge": 4.513,
+   "t": 1.94,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S36": {
+   "id": "AS-JP-SHB-S36",
+   "name_ar": "قانون شيباتا الصاعد رقم 36",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-S34",
+   "active": false,
+   "n": 455,
+   "edge": 4.513,
+   "t": 1.94,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S35",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S37": {
+   "id": "AS-JP-SHB-S37",
+   "name_ar": "قانون شيباتا الصاعد رقم 37",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-S34",
+   "active": false,
+   "n": 455,
+   "edge": 4.513,
+   "t": 1.94,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S35",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S38": {
+   "id": "AS-JP-SHB-S38",
+   "name_ar": "قانون شيباتا الصاعد رقم 38",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-S34",
+   "active": false,
+   "n": 455,
+   "edge": 4.513,
+   "t": 1.94,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S35",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S39": {
+   "id": "AS-JP-SHB-S39",
+   "name_ar": "قانون شيباتا الصاعد رقم 39",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-S34",
+   "active": false,
+   "n": 455,
+   "edge": 4.513,
+   "t": 1.94,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S35",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S40": {
+   "id": "AS-JP-SHB-S40",
+   "name_ar": "قانون شيباتا الصاعد رقم 40",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-S34",
+   "active": false,
+   "n": 455,
+   "edge": 4.513,
+   "t": 1.94,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S35",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S41": {
+   "id": "AS-JP-SHB-S41",
+   "name_ar": "قانون شيباتا الصاعد رقم 41",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-S34",
+   "active": false,
+   "n": 455,
+   "edge": 4.513,
+   "t": 1.94,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S35",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S42": {
+   "id": "AS-JP-SHB-S42",
+   "name_ar": "قانون شيباتا الصاعد رقم 42",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-S34",
+   "active": false,
+   "n": 455,
+   "edge": 4.513,
+   "t": 1.94,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S35",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S43": {
+   "id": "AS-JP-SHB-S43",
+   "name_ar": "قانون شيباتا الصاعد رقم 43",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-S34",
+   "active": false,
+   "n": 455,
+   "edge": 4.513,
+   "t": 1.94,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S35",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S44": {
+   "id": "AS-JP-SHB-S44",
+   "name_ar": "قانون شيباتا الصاعد رقم 44",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-S34",
+   "active": false,
+   "n": 455,
+   "edge": 4.513,
+   "t": 1.94,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S35",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S45": {
+   "id": "AS-JP-SHB-S45",
+   "name_ar": "قانون شيباتا الصاعد رقم 45",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-S34",
+   "active": false,
+   "n": 455,
+   "edge": 4.513,
+   "t": 1.94,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S35",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S46": {
+   "id": "AS-JP-SHB-S46",
+   "name_ar": "قانون شيباتا الصاعد رقم 46",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-S34",
+   "active": false,
+   "n": 455,
+   "edge": 4.513,
+   "t": 1.94,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S35",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S47": {
+   "id": "AS-JP-SHB-S47",
+   "name_ar": "قانون شيباتا الصاعد رقم 47 (نمط いり)",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-S34",
+   "active": false,
+   "n": 455,
+   "edge": 4.513,
+   "t": 1.94,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-S35",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-S48": {
+   "id": "AS-JP-SHB-S48",
+   "name_ar": "قانون شيباتا الصاعد رقم 48 (نمط いく)",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 2561,
+   "edge": 0.454,
+   "t": 0.69,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G49": {
+   "id": "AS-JP-SHB-G49",
+   "name_ar": "قانون شيباتا العكسي رقم 49 (نمط ち)",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "خطأ تنفيذ: NameError",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G54": {
+   "id": "AS-JP-SHB-G54",
+   "name_ar": "قانون شيباتا العكسي رقم 54 (نمط ほ)",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 2968,
+   "edge": 0.896,
+   "t": 1.55,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G55": {
+   "id": "AS-JP-SHB-G55",
+   "name_ar": "قانون شيباتا العكسي رقم 55",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "بدون تعبير تنفيذي",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G56": {
+   "id": "AS-JP-SHB-G56",
+   "name_ar": "قانون شيباتا العكسي رقم 56 (نمط か)",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "بدون تعبير تنفيذي",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G59": {
+   "id": "AS-JP-SHB-G59",
+   "name_ar": "قانون شيباتا العكسي رقم 59 (نمط ん)",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 1291,
+   "edge": 0.138,
+   "t": 0.15,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G60": {
+   "id": "AS-JP-SHB-G60",
+   "name_ar": "قانون شيباتا العكسي رقم 60",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-G59",
+   "active": false,
+   "n": 1291,
+   "edge": 0.138,
+   "t": 0.15,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G59",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G61": {
+   "id": "AS-JP-SHB-G61",
+   "name_ar": "قانون شيباتا العكسي رقم 61",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-G59",
+   "active": false,
+   "n": 1291,
+   "edge": 0.138,
+   "t": 0.15,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G59",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G62": {
+   "id": "AS-JP-SHB-G62",
+   "name_ar": "قانون شيباتا العكسي رقم 62",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-G59",
+   "active": false,
+   "n": 1291,
+   "edge": 0.138,
+   "t": 0.15,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G59",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G63": {
+   "id": "AS-JP-SHB-G63",
+   "name_ar": "قانون شيباتا العكسي رقم 63",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-G59",
+   "active": false,
+   "n": 1291,
+   "edge": 0.138,
+   "t": 0.15,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G59",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G64": {
+   "id": "AS-JP-SHB-G64",
+   "name_ar": "قانون شيباتا العكسي رقم 64 (نمط ね)",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-G59",
+   "active": false,
+   "n": 1291,
+   "edge": 0.138,
+   "t": 0.15,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G59",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G65": {
+   "id": "AS-JP-SHB-G65",
+   "name_ar": "قانون شيباتا العكسي رقم 65 (نمط め)",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 3249,
+   "edge": -0.524,
+   "t": -0.87,
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G66": {
+   "id": "AS-JP-SHB-G66",
+   "name_ar": "قانون شيباتا العكسي رقم 66",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-G65",
+   "active": false,
+   "n": 3249,
+   "edge": -0.524,
+   "t": -0.87,
+   "verdict_ar": "سالبة",
+   "same_as": "AS-JP-SHB-G65",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G67": {
+   "id": "AS-JP-SHB-G67",
+   "name_ar": "قانون شيباتا العكسي رقم 67",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-G65",
+   "active": false,
+   "n": 3249,
+   "edge": -0.524,
+   "t": -0.87,
+   "verdict_ar": "سالبة",
+   "same_as": "AS-JP-SHB-G65",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G68": {
+   "id": "AS-JP-SHB-G68",
+   "name_ar": "قانون شيباتا العكسي رقم 68 (نمط ゐ)",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-G65",
+   "active": false,
+   "n": 3249,
+   "edge": -0.524,
+   "t": -0.87,
+   "verdict_ar": "سالبة",
+   "same_as": "AS-JP-SHB-G65",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G69": {
+   "id": "AS-JP-SHB-G69",
+   "name_ar": "قانون شيباتا العكسي رقم 69 (نمط ら)",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 1080,
+   "edge": 0.354,
+   "t": 0.31,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G70": {
+   "id": "AS-JP-SHB-G70",
+   "name_ar": "قانون شيباتا العكسي رقم 70",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "بدون تعبير تنفيذي",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G71": {
+   "id": "AS-JP-SHB-G71",
+   "name_ar": "قانون شيباتا العكسي رقم 71",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "بدون تعبير تنفيذي",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G72": {
+   "id": "AS-JP-SHB-G72",
+   "name_ar": "قانون شيباتا العكسي رقم 72 (نمط を)",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": true,
+   "verdict_ar": "مش مقاسة",
+   "reason_ar": "بدون تعبير تنفيذي",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G73": {
+   "id": "AS-JP-SHB-G73",
+   "name_ar": "قانون شيباتا العكسي رقم 73 (نمط い)",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-04",
+   "active": false,
+   "n": 2504,
+   "edge": 0.643,
+   "t": 0.96,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G74": {
+   "id": "AS-JP-SHB-G74",
+   "name_ar": "قانون شيباتا العكسي رقم 74",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-04",
+   "active": false,
+   "n": 2504,
+   "edge": 0.643,
+   "t": 0.96,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G73",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G75": {
+   "id": "AS-JP-SHB-G75",
+   "name_ar": "قانون شيباتا العكسي رقم 75",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-04",
+   "active": false,
+   "n": 2504,
+   "edge": 0.643,
+   "t": 0.96,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G73",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G76": {
+   "id": "AS-JP-SHB-G76",
+   "name_ar": "قانون شيباتا العكسي رقم 76",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-04",
+   "active": false,
+   "n": 2504,
+   "edge": 0.643,
+   "t": 0.96,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G73",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G77": {
+   "id": "AS-JP-SHB-G77",
+   "name_ar": "قانون شيباتا العكسي رقم 77",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-04",
+   "active": false,
+   "n": 2504,
+   "edge": 0.643,
+   "t": 0.96,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G73",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G78": {
+   "id": "AS-JP-SHB-G78",
+   "name_ar": "قانون شيباتا العكسي رقم 78",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-04",
+   "active": false,
+   "n": 2504,
+   "edge": 0.643,
+   "t": 0.96,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G73",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G79": {
+   "id": "AS-JP-SHB-G79",
+   "name_ar": "قانون شيباتا العكسي رقم 79",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-04",
+   "active": false,
+   "n": 2504,
+   "edge": 0.643,
+   "t": 0.96,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G73",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G80": {
+   "id": "AS-JP-SHB-G80",
+   "name_ar": "قانون شيباتا العكسي رقم 80 (نمط み)",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SAK-04",
+   "active": false,
+   "n": 2504,
+   "edge": 0.643,
+   "t": 0.96,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G73",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G81": {
+   "id": "AS-JP-SHB-G81",
+   "name_ar": "قانون شيباتا العكسي رقم 81 (نمط な)",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 2167,
+   "edge": 1.189,
+   "t": 1.8,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G82": {
+   "id": "AS-JP-SHB-G82",
+   "name_ar": "قانون شيباتا العكسي رقم 82",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-G81",
+   "active": false,
+   "n": 2167,
+   "edge": 1.189,
+   "t": 1.8,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G81",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G83": {
+   "id": "AS-JP-SHB-G83",
+   "name_ar": "قانون شيباتا العكسي رقم 83",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-G81",
+   "active": false,
+   "n": 2167,
+   "edge": 1.189,
+   "t": 1.8,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G81",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G84": {
+   "id": "AS-JP-SHB-G84",
+   "name_ar": "قانون شيباتا العكسي رقم 84",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-G81",
+   "active": false,
+   "n": 2167,
+   "edge": 1.189,
+   "t": 1.8,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G81",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G85": {
+   "id": "AS-JP-SHB-G85",
+   "name_ar": "قانون شيباتا العكسي رقم 85",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-G81",
+   "active": false,
+   "n": 2167,
+   "edge": 1.189,
+   "t": 1.8,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G81",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G86": {
+   "id": "AS-JP-SHB-G86",
+   "name_ar": "قانون شيباتا العكسي رقم 86 (نمط す)",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-G81",
+   "active": false,
+   "n": 2167,
+   "edge": 1.189,
+   "t": 1.8,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G81",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G87": {
+   "id": "AS-JP-SHB-G87",
+   "name_ar": "قانون شيباتا العكسي رقم 87 (نمط む)",
+   "frame": "weekly",
+   "duplicate_of": "",
+   "active": false,
+   "n": 730,
+   "edge": 0.088,
+   "t": 0.07,
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G88": {
+   "id": "AS-JP-SHB-G88",
+   "name_ar": "قانون شيباتا العكسي رقم 88",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-G87",
+   "active": false,
+   "n": 730,
+   "edge": 0.088,
+   "t": 0.07,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G87",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G89": {
+   "id": "AS-JP-SHB-G89",
+   "name_ar": "قانون شيباتا العكسي رقم 89 (نمط も)",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-G87",
+   "active": false,
+   "n": 730,
+   "edge": 0.088,
+   "t": 0.07,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G87",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G90": {
+   "id": "AS-JP-SHB-G90",
+   "name_ar": "قانون شيباتا العكسي رقم 90 (نمط お)",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-G87",
+   "active": false,
+   "n": 730,
+   "edge": 0.088,
+   "t": 0.07,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G87",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G91": {
+   "id": "AS-JP-SHB-G91",
+   "name_ar": "قانون شيباتا العكسي رقم 91",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-G87",
+   "active": false,
+   "n": 730,
+   "edge": 0.088,
+   "t": 0.07,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G87",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G92": {
+   "id": "AS-JP-SHB-G92",
+   "name_ar": "قانون شيباتا العكسي رقم 92",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-G87",
+   "active": false,
+   "n": 730,
+   "edge": 0.088,
+   "t": 0.07,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G87",
+   "rank_score": null,
+   "rank_position": null
+  },
+  "AS-JP-SHB-G93": {
+   "id": "AS-JP-SHB-G93",
+   "name_ar": "قانون شيباتا العكسي رقم 93 (نمط そ)",
+   "frame": "weekly",
+   "duplicate_of": "AS-JP-SHB-G87",
+   "active": false,
+   "n": 730,
+   "edge": 0.088,
+   "t": 0.07,
+   "verdict_ar": "مرشحة",
+   "same_as": "AS-JP-SHB-G87",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-CN-FML-13": {
    "id": "AS-CN-FML-13",
@@ -1702,7 +2139,9 @@
    "n": 1086,
    "edge": 1.011,
    "t": 1.12,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-JP-ICH-01": {
    "id": "AS-JP-ICH-01",
@@ -1715,7 +2154,9 @@
    "t": 0.78,
    "verdict_ar": "مرشحة",
    "active_in_library": false,
-   "active_note_ar": "معطّلة في v48d (مقاسة سالبة) — القياس اللي في الصف من v48c ولسه صحيح كرقم"
+   "active_note_ar": "معطّلة في v48d (مقاسة سالبة) — القياس اللي في الصف من v48c ولسه صحيح كرقم",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-JP-ICH-02": {
    "id": "AS-JP-ICH-02",
@@ -1726,7 +2167,9 @@
    "n": 3862,
    "edge": 0.392,
    "t": 0.7,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-JP-ICH-03": {
    "id": "AS-JP-ICH-03",
@@ -1737,7 +2180,9 @@
    "n": 3463,
    "edge": 0.711,
    "t": 1.12,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-JP-ICH-04": {
    "id": "AS-JP-ICH-04",
@@ -1748,7 +2193,9 @@
    "n": 3595,
    "edge": 0.331,
    "t": 0.61,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-JP-ICH-05": {
    "id": "AS-JP-ICH-05",
@@ -1759,7 +2206,9 @@
    "n": 4299,
    "edge": -0.408,
    "t": -0.77,
-   "verdict_ar": "سالبة"
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-JP-ICH-06": {
    "id": "AS-JP-ICH-06",
@@ -1770,7 +2219,9 @@
    "n": 2790,
    "edge": 0.188,
    "t": 0.3,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-JP-ICH-07": {
    "id": "AS-JP-ICH-07",
@@ -1781,7 +2232,9 @@
    "n": 1617,
    "edge": -1.629,
    "t": -1.82,
-   "verdict_ar": "سالبة"
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-JP-SHN-01": {
    "id": "AS-JP-SHN-01",
@@ -1792,7 +2245,9 @@
    "n": 1027,
    "edge": 1.85,
    "t": 1.18,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-JP-SHN-02": {
    "id": "AS-JP-SHN-02",
@@ -1803,7 +2258,9 @@
    "n": 807,
    "edge": 2.429,
    "t": 1.26,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-JP-SHN-03": {
    "id": "AS-JP-SHN-03",
@@ -1814,7 +2271,9 @@
    "n": 615,
    "edge": 3.336,
    "t": 1.53,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-JP-SAK-01": {
    "id": "AS-JP-SAK-01",
@@ -1825,7 +2284,9 @@
    "n": 1588,
    "edge": -2.386,
    "t": -2.9,
-   "verdict_ar": "سالبة"
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-JP-SAK-02": {
    "id": "AS-JP-SAK-02",
@@ -1837,7 +2298,9 @@
    "edge": 0.592,
    "t": 0.88,
    "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-S01"
+   "same_as": "AS-JP-SHB-S01",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-JP-SAK-04": {
    "id": "AS-JP-SAK-04",
@@ -1849,7 +2312,9 @@
    "edge": 0.643,
    "t": 0.96,
    "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-SHB-G73"
+   "same_as": "AS-JP-SHB-G73",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-CN-LIM-01": {
    "id": "AS-CN-LIM-01",
@@ -1860,7 +2325,9 @@
    "n": 2495,
    "edge": 0.061,
    "t": 0.09,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-CN-LIM-05": {
    "id": "AS-CN-LIM-05",
@@ -1871,7 +2338,9 @@
    "n": 2658,
    "edge": -0.311,
    "t": -0.5,
-   "verdict_ar": "سالبة"
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-CN-QLT-04": {
    "id": "AS-CN-QLT-04",
@@ -1882,7 +2351,9 @@
    "n": 820,
    "edge": -1.279,
    "t": -1.07,
-   "verdict_ar": "سالبة"
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-CN-1TO2-02": {
    "id": "AS-CN-1TO2-02",
@@ -1893,7 +2364,9 @@
    "n": 488,
    "edge": -9.828,
    "t": -3.96,
-   "verdict_ar": "سالبة"
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-CN-LIM-08": {
    "id": "AS-CN-LIM-08",
@@ -1905,7 +2378,9 @@
    "edge": 0.061,
    "t": 0.09,
    "verdict_ar": "مرشحة",
-   "same_as": "AS-CN-LIM-01"
+   "same_as": "AS-CN-LIM-01",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-CN-AUC-01": {
    "id": "AS-CN-AUC-01",
@@ -1916,7 +2391,9 @@
    "n": 191,
    "edge": -0.133,
    "t": -0.05,
-   "verdict_ar": "سالبة"
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-KR-OVR-01": {
    "id": "AS-KR-OVR-01",
@@ -1927,7 +2404,9 @@
    "n": 917,
    "edge": -7.899,
    "t": -6.15,
-   "verdict_ar": "سالبة"
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-TW-LIB-01": {
    "id": "AS-TW-LIB-01",
@@ -1938,7 +2417,9 @@
    "n": 4171,
    "edge": 0.409,
    "t": 0.74,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-CN-MA-01": {
    "id": "AS-CN-MA-01",
@@ -1949,7 +2430,9 @@
    "n": 3048,
    "edge": -0.285,
    "t": -0.49,
-   "verdict_ar": "سالبة"
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-CN-FML-01": {
    "id": "AS-CN-FML-01",
@@ -1961,7 +2444,9 @@
    "edge": -0.285,
    "t": -0.49,
    "verdict_ar": "سالبة",
-   "same_as": "AS-CN-MA-01"
+   "same_as": "AS-CN-MA-01",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-CN-FML-02": {
    "id": "AS-CN-FML-02",
@@ -1972,7 +2457,9 @@
    "n": 3131,
    "edge": 0.25,
    "t": 0.42,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS-JP-DAY-01": {
    "id": "AS-JP-DAY-01",
@@ -1983,7 +2470,9 @@
    "n": 3942,
    "edge": 0.348,
    "t": 0.58,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD-PSAR-AF-01": {
    "id": "WILD-PSAR-AF-01",
@@ -1992,7 +2481,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD-PSAR-SIP-01": {
    "id": "WILD-PSAR-SIP-01",
@@ -2001,7 +2492,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD-PSAR-EQ-01": {
    "id": "WILD-PSAR-EQ-01",
@@ -2010,7 +2503,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD-PSAR-ENTRY-01": {
    "id": "WILD-PSAR-ENTRY-01",
@@ -2021,7 +2516,9 @@
    "n": 2079,
    "edge": 1.557,
    "t": 1.97,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD-PSAR-RANGE-01": {
    "id": "WILD-PSAR-RANGE-01",
@@ -2030,7 +2527,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD-VOL-SAR-01": {
    "id": "WILD-VOL-SAR-01",
@@ -2039,7 +2538,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD-VOL-ENTRY-01": {
    "id": "WILD-VOL-ENTRY-01",
@@ -2048,7 +2549,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD-DM-01": {
    "id": "WILD-DM-01",
@@ -2057,7 +2560,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD-DM-ENTRY-01": {
    "id": "WILD-DM-ENTRY-01",
@@ -2066,7 +2571,9 @@
    "duplicate_of": "WILD_DM_ENTRY_01",
    "active": false,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD-DM-ADXR-FILTER-01": {
    "id": "WILD-DM-ADXR-FILTER-01",
@@ -2075,7 +2582,9 @@
    "duplicate_of": "WILD_DM_ADXR_FILTER_01",
    "active": false,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD-TBP-ENTRY-01": {
    "id": "WILD-TBP-ENTRY-01",
@@ -2084,7 +2593,9 @@
    "duplicate_of": "WILD_TBP_ENTRY_01",
    "active": false,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD-TBP-EXIT-01": {
    "id": "WILD-TBP-EXIT-01",
@@ -2093,7 +2604,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD-RSI-CALC-01": {
    "id": "WILD-RSI-CALC-01",
@@ -2102,7 +2615,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD-RSI-LEVELS-01": {
    "id": "WILD-RSI-LEVELS-01",
@@ -2111,7 +2626,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD-RSI-FAIL-01": {
    "id": "WILD-RSI-FAIL-01",
@@ -2120,7 +2637,9 @@
    "duplicate_of": "WILD_RSI_FAIL_01",
    "active": false,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD-RSI-DIV-01": {
    "id": "WILD-RSI-DIV-01",
@@ -2129,7 +2648,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD-RTS-PHASE-01": {
    "id": "WILD-RTS-PHASE-01",
@@ -2138,7 +2659,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD-RTS-ENTRY-01": {
    "id": "WILD-RTS-ENTRY-01",
@@ -2147,7 +2670,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD-RTS-TREND-01": {
    "id": "WILD-RTS-TREND-01",
@@ -2156,7 +2681,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD-SISYS-ENTRY-01": {
    "id": "WILD-SISYS-ENTRY-01",
@@ -2165,7 +2692,9 @@
    "duplicate_of": "WILD_SISYS_ENTRY_01",
    "active": false,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "ONEIL-LOSS-01": {
    "id": "ONEIL-LOSS-01",
@@ -2174,7 +2703,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "ONEIL-PROFIT-01": {
    "id": "ONEIL-PROFIT-01",
@@ -2183,7 +2714,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "ONEIL-NOLOSS-01": {
    "id": "ONEIL-NOLOSS-01",
@@ -2192,7 +2725,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "ONEIL-PIVOT-01": {
    "id": "ONEIL-PIVOT-01",
@@ -2201,7 +2736,9 @@
    "duplicate_of": "ONEIL_PIVOT_5",
    "active": false,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "ONEIL-VOL-01": {
    "id": "ONEIL-VOL-01",
@@ -2210,7 +2747,9 @@
    "duplicate_of": "ONEIL_VOL_14",
    "active": false,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "ONEIL-CUP-01": {
    "id": "ONEIL-CUP-01",
@@ -2219,29 +2758,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
-  },
-  "ONEIL-BASEDEPTH-01": {
-   "id": "ONEIL-BASEDEPTH-01",
-   "name_ar": "عمق القاعدة الطبيعي 12%-15% إلى 33%؛ وأي هبوط فوق 50% يحتاج 100% للتعافي",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 377,
-   "edge": 0.591,
-   "t": 0.44,
-   "verdict_ar": "مرشحة"
-  },
-  "ONEIL-FLAT-01": {
-   "id": "ONEIL-FLAT-01",
-   "name_ar": "القاعدة الأفقية: تصحيح جانبي لا يزيد عن 10%-15%",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "n": 40,
-   "edge": 3.249,
-   "t": 0.81,
-   "verdict_ar": "مرشحة"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "ONEIL-C-01": {
    "id": "ONEIL-C-01",
@@ -2250,7 +2769,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "ONEIL-A-01": {
    "id": "ONEIL-A-01",
@@ -2259,7 +2780,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "ONEIL-RS-01": {
    "id": "ONEIL-RS-01",
@@ -2268,7 +2791,9 @@
    "duplicate_of": "ONEIL_RS_80",
    "active": false,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "ONEIL-FTD-01": {
    "id": "ONEIL-FTD-01",
@@ -2277,7 +2802,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "ONEIL-DIST-01": {
    "id": "ONEIL-DIST-01",
@@ -2286,7 +2813,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "ONEIL-PRICE-01": {
    "id": "ONEIL-PRICE-01",
@@ -2295,7 +2824,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "megaphone_bullish": {
    "id": "megaphone_bullish",
@@ -2304,7 +2835,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "بدون تعبير تنفيذي"
+   "reason_ar": "بدون تعبير تنفيذي",
+   "rank_score": null,
+   "rank_position": null
   },
   "adam_eve_bottom": {
    "id": "adam_eve_bottom",
@@ -2315,7 +2848,9 @@
    "n": 566,
    "edge": -0.278,
    "t": -0.24,
-   "verdict_ar": "سالبة"
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
   },
   "quasimodo_bullish": {
    "id": "quasimodo_bullish",
@@ -2326,7 +2861,9 @@
    "n": 282,
    "edge": 3.375,
    "t": 1.22,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "harmonic_abcd_bullish": {
    "id": "harmonic_abcd_bullish",
@@ -2335,7 +2872,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "بدون تعبير تنفيذي"
+   "reason_ar": "بدون تعبير تنفيذي",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD_PSAR_ENTRY_01": {
    "id": "WILD_PSAR_ENTRY_01",
@@ -2344,7 +2883,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD_VOL_SAR_01": {
    "id": "WILD_VOL_SAR_01",
@@ -2353,7 +2894,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD_RSI_LEVELS_01": {
    "id": "WILD_RSI_LEVELS_01",
@@ -2362,7 +2905,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "harmonic_gartley": {
    "id": "harmonic_gartley",
@@ -2373,7 +2918,9 @@
    "n": 102,
    "edge": 0.182,
    "t": 0.09,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "harmonic_bat": {
    "id": "harmonic_bat",
@@ -2384,7 +2931,9 @@
    "n": 12,
    "edge": 2.623,
    "t": 0.53,
-   "verdict_ar": "مش مقاسة"
+   "verdict_ar": "مش مقاسة",
+   "rank_score": null,
+   "rank_position": null
   },
   "harmonic_alt_bat": {
    "id": "harmonic_alt_bat",
@@ -2395,7 +2944,9 @@
    "n": 2,
    "edge": null,
    "t": null,
-   "verdict_ar": "مش مقاسة"
+   "verdict_ar": "مش مقاسة",
+   "rank_score": null,
+   "rank_position": null
   },
   "harmonic_butterfly": {
    "id": "harmonic_butterfly",
@@ -2406,7 +2957,9 @@
    "n": 74,
    "edge": 6.274,
    "t": 1.8,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "harmonic_crab": {
    "id": "harmonic_crab",
@@ -2417,7 +2970,9 @@
    "n": 9,
    "edge": 17.134,
    "t": 1.02,
-   "verdict_ar": "مش مقاسة"
+   "verdict_ar": "مش مقاسة",
+   "rank_score": null,
+   "rank_position": null
   },
   "harmonic_deep_crab": {
    "id": "harmonic_deep_crab",
@@ -2428,7 +2983,9 @@
    "n": 40,
    "edge": 2.605,
    "t": 1.02,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "harmonic_shark": {
    "id": "harmonic_shark",
@@ -2439,7 +2996,9 @@
    "n": 41,
    "edge": -0.182,
    "t": -0.06,
-   "verdict_ar": "سالبة"
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
   },
   "harmonic_cypher": {
    "id": "harmonic_cypher",
@@ -2450,7 +3009,9 @@
    "n": 30,
    "edge": -8.042,
    "t": -2.01,
-   "verdict_ar": "سالبة"
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
   },
   "harmonic_five0": {
    "id": "harmonic_five0",
@@ -2461,7 +3022,9 @@
    "n": 30,
    "edge": 1.147,
    "t": 0.37,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "darvas_box": {
    "id": "darvas_box",
@@ -2472,7 +3035,9 @@
    "n": 1623,
    "edge": 0.189,
    "t": 0.24,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "nr7_breakout": {
    "id": "nr7_breakout",
@@ -2483,7 +3048,9 @@
    "n": 1852,
    "edge": 0.391,
    "t": 0.55,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "outside_day": {
    "id": "outside_day",
@@ -2492,7 +3059,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: NameError"
+   "reason_ar": "خطأ تنفيذ: NameError",
+   "rank_score": null,
+   "rank_position": null
   },
   "key_reversal": {
    "id": "key_reversal",
@@ -2501,7 +3070,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: NameError"
+   "reason_ar": "خطأ تنفيذ: NameError",
+   "rank_score": null,
+   "rank_position": null
   },
   "turtle_soup": {
    "id": "turtle_soup",
@@ -2512,7 +3083,9 @@
    "n": 1164,
    "edge": -0.614,
    "t": -0.84,
-   "verdict_ar": "سالبة"
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
   },
   "two_b_reversal": {
    "id": "two_b_reversal",
@@ -2523,7 +3096,9 @@
    "n": 2021,
    "edge": -0.538,
    "t": -0.75,
-   "verdict_ar": "سالبة"
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
   },
   "island_reversal": {
    "id": "island_reversal",
@@ -2534,7 +3109,9 @@
    "n": 44,
    "edge": 22.098,
    "t": 1.12,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "fib_382_hold": {
    "id": "fib_382_hold",
@@ -2545,7 +3122,9 @@
    "n": 1478,
    "edge": 0.877,
    "t": 1.03,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "fib_618_hold": {
    "id": "fib_618_hold",
@@ -2556,7 +3135,9 @@
    "n": 1331,
    "edge": -1.158,
    "t": -1.73,
-   "verdict_ar": "سالبة"
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
   },
   "triple_bottom": {
    "id": "triple_bottom",
@@ -2567,7 +3148,9 @@
    "n": 198,
    "edge": 5.896,
    "t": 1.04,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "rounding_top": {
    "id": "rounding_top",
@@ -2578,7 +3161,9 @@
    "n": 25,
    "edge": 3.561,
    "t": 0.6,
-   "verdict_ar": "مش مقاسة"
+   "verdict_ar": "مش مقاسة",
+   "rank_score": null,
+   "rank_position": null
   },
   "diamond_top": {
    "id": "diamond_top",
@@ -2589,7 +3174,9 @@
    "n": 83,
    "edge": -3.164,
    "t": -1.35,
-   "verdict_ar": "سالبة"
+   "verdict_ar": "سالبة",
+   "rank_score": null,
+   "rank_position": null
   },
   "broadening_top": {
    "id": "broadening_top",
@@ -2600,7 +3187,9 @@
    "n": 9,
    "edge": 6.923,
    "t": 0.84,
-   "verdict_ar": "مش مقاسة"
+   "verdict_ar": "مش مقاسة",
+   "rank_score": null,
+   "rank_position": null
   },
   "ascending_triangle": {
    "id": "ascending_triangle",
@@ -2611,7 +3200,9 @@
    "n": 205,
    "edge": 2.308,
    "t": 1.21,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "elliott_impulse": {
    "id": "elliott_impulse",
@@ -2627,7 +3218,9 @@
    "source_note_ar": "تعريف إليوت لسه مش مسند لمصدر — القاعدة عدّت العتبات بس محتاجة توثيق قبل ما تبقى قرار",
    "reference_only": true,
    "check_basis_ar": "عتبة الحافة/t فقط (حافة ≥ ٠٫٥ · t ≥ ٢ · n ≥ ٣٠) على أفق ٥٠ جلسة — مش الفحص التلاتي",
-   "exit_horizon_sessions": 50
+   "exit_horizon_sessions": 50,
+   "rank_score": null,
+   "rank_position": null
   },
   "elliott_diagonal": {
    "id": "elliott_diagonal",
@@ -2636,7 +3229,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "بدون تعبير تنفيذي"
+   "reason_ar": "بدون تعبير تنفيذي",
+   "rank_score": null,
+   "rank_position": null
   },
   "elliott_zigzag_abc": {
    "id": "elliott_zigzag_abc",
@@ -2647,7 +3242,9 @@
    "n": 310,
    "edge": 2.867,
    "t": 1.78,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD_DM_ENTRY_01": {
    "id": "WILD_DM_ENTRY_01",
@@ -2656,7 +3253,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD_DM_ADXR_FILTER_01": {
    "id": "WILD_DM_ADXR_FILTER_01",
@@ -2665,7 +3264,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD_TBP_ENTRY_01": {
    "id": "WILD_TBP_ENTRY_01",
@@ -2674,7 +3275,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD_RSI_FAIL_01": {
    "id": "WILD_RSI_FAIL_01",
@@ -2683,7 +3286,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "AS_JP_ICH_03": {
    "id": "AS_JP_ICH_03",
@@ -2695,7 +3300,9 @@
    "edge": 0.711,
    "t": 1.12,
    "verdict_ar": "مرشحة",
-   "same_as": "AS-JP-ICH-03"
+   "same_as": "AS-JP-ICH-03",
+   "rank_score": null,
+   "rank_position": null
   },
   "ONEIL_VOL_14": {
    "id": "ONEIL_VOL_14",
@@ -2704,7 +3311,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "بدون تعبير تنفيذي"
+   "reason_ar": "بدون تعبير تنفيذي",
+   "rank_score": null,
+   "rank_position": null
   },
   "ONEIL_VOL_15": {
    "id": "ONEIL_VOL_15",
@@ -2713,7 +3322,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "بدون تعبير تنفيذي"
+   "reason_ar": "بدون تعبير تنفيذي",
+   "rank_score": null,
+   "rank_position": null
   },
   "ONEIL_PIVOT_5": {
    "id": "ONEIL_PIVOT_5",
@@ -2722,7 +3333,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "بدون تعبير تنفيذي"
+   "reason_ar": "بدون تعبير تنفيذي",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD_SISYS_ENTRY_01": {
    "id": "WILD_SISYS_ENTRY_01",
@@ -2731,7 +3344,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "خطأ تنفيذ: TypeError"
+   "reason_ar": "خطأ تنفيذ: TypeError",
+   "rank_score": null,
+   "rank_position": null
   },
   "ONEIL_RS_80": {
    "id": "ONEIL_RS_80",
@@ -2740,7 +3355,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "بدون تعبير تنفيذي"
+   "reason_ar": "بدون تعبير تنفيذي",
+   "rank_score": null,
+   "rank_position": null
   },
   "ONEIL_RS_80_ALONE": {
    "id": "ONEIL_RS_80_ALONE",
@@ -2749,7 +3366,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "بدون تعبير تنفيذي"
+   "reason_ar": "بدون تعبير تنفيذي",
+   "rank_score": null,
+   "rank_position": null
   },
   "WILD_RTS_HBOP": {
    "id": "WILD_RTS_HBOP",
@@ -2760,7 +3379,9 @@
    "n": 2093,
    "edge": 0.565,
    "t": 0.77,
-   "verdict_ar": "مرشحة"
+   "verdict_ar": "مرشحة",
+   "rank_score": null,
+   "rank_position": null
   },
   "INTRADAY-BREAK-01": {
    "id": "INTRADAY-BREAK-01",
@@ -2769,7 +3390,9 @@
    "duplicate_of": "",
    "active": true,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "بدون تعبير تنفيذي"
+   "reason_ar": "بدون تعبير تنفيذي",
+   "rank_score": null,
+   "rank_position": null
   },
   "ICT-BOS-01": {
    "id": "ICT-BOS-01",
@@ -2778,7 +3401,9 @@
    "duplicate_of": "",
    "active": false,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "التعبير لا يترجم: KeyError"
+   "reason_ar": "التعبير لا يترجم: KeyError",
+   "rank_score": null,
+   "rank_position": null
   },
   "ICT-CHOCH-01": {
    "id": "ICT-CHOCH-01",
@@ -2787,7 +3412,9 @@
    "duplicate_of": "",
    "active": false,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "التعبير لا يترجم: KeyError"
+   "reason_ar": "التعبير لا يترجم: KeyError",
+   "rank_score": null,
+   "rank_position": null
   },
   "ICT-SWEEP-01": {
    "id": "ICT-SWEEP-01",
@@ -2796,7 +3423,9 @@
    "duplicate_of": "",
    "active": false,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "التعبير لا يترجم: KeyError"
+   "reason_ar": "التعبير لا يترجم: KeyError",
+   "rank_score": null,
+   "rank_position": null
   },
   "ICT-FVG-01": {
    "id": "ICT-FVG-01",
@@ -2805,25 +3434,9 @@
    "duplicate_of": "",
    "active": false,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "التعبير لا يترجم: KeyError"
-  },
-  "ICT-OB-01": {
-   "id": "ICT-OB-01",
-   "name_ar": "أوردر بلوك صاعد",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "التعبير لا يترجم: KeyError"
-  },
-  "ICT-MIT-01": {
-   "id": "ICT-MIT-01",
-   "name_ar": "Mitigation",
-   "frame": "weekly",
-   "duplicate_of": "",
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "التعبير لا يترجم: KeyError"
+   "reason_ar": "التعبير لا يترجم: KeyError",
+   "rank_score": null,
+   "rank_position": null
   },
   "ICT-PD-01": {
    "id": "ICT-PD-01",
@@ -2832,43 +3445,9 @@
    "duplicate_of": "",
    "active": false,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "التعبير لا يترجم: KeyError"
-  },
-  "CMB-01": {
-   "id": "CMB-01",
-   "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط + اختراق 20 جلسة في سهم متقلب (شريحة)",
-   "frame": "weekly",
-   "duplicate_of": null,
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "بدون تعبير تنفيذي"
-  },
-  "CMB-02": {
-   "id": "CMB-02",
-   "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط + ماروبوزو صاعد",
-   "frame": "weekly",
-   "duplicate_of": null,
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "بدون تعبير تنفيذي"
-  },
-  "CMB-03": {
-   "id": "CMB-03",
-   "name_ar": "اختراق 20 جلسة في سهم متقلب (شريحة) + ماروبوزو صاعد",
-   "frame": "weekly",
-   "duplicate_of": null,
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "بدون تعبير تنفيذي"
-  },
-  "CMB-04": {
-   "id": "CMB-04",
-   "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط + نقطة ليفرمور المحورية · قمة 50 جلسة قرب قمة السنة",
-   "frame": "weekly",
-   "duplicate_of": null,
-   "active": true,
-   "verdict_ar": "مش مقاسة",
-   "reason_ar": "بدون تعبير تنفيذي"
+   "reason_ar": "التعبير لا يترجم: KeyError",
+   "rank_score": null,
+   "rank_position": null
   },
   "CMB-05": {
    "id": "CMB-05",
@@ -2877,7 +3456,9 @@
    "duplicate_of": null,
    "active": false,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "بدون تعبير تنفيذي"
+   "reason_ar": "بدون تعبير تنفيذي",
+   "rank_score": null,
+   "rank_position": null
   },
   "CMB-06": {
    "id": "CMB-06",
@@ -2886,7 +3467,9 @@
    "duplicate_of": null,
    "active": false,
    "verdict_ar": "مش مقاسة",
-   "reason_ar": "بدون تعبير تنفيذي"
+   "reason_ar": "بدون تعبير تنفيذي",
+   "rank_score": null,
+   "rank_position": null
   }
  },
  "kind": "library-weekly-verdicts",
@@ -2917,5 +3500,9 @@
  },
  "verdict_basis_ar": "حكم الأسبوعي = الفحص التلاتي على أفق التنفيذ ٥ جلسات. رقم واحد معتمد (verified.passing_n = ١). أرقام أفق ٥٠ جلسة (١٠ شموع أسبوعية) بعتبة الحافة/t محفوظة كمرجع معلَّم reference_only — مش حكم.",
  "reference_note_ar": "كل صف غير الصف المعتمد أرقامه على أفق ٥٠ جلسة (١٠ شموع أسبوعية) بعتبة الحافة/t — مرجع للمقارنة. الصف المعتمد AS-CN-FML-12 أرقامه على أفق ٥ جلسات، وأرقامه القديمة على ٥٠ جلسة محفوظة في reference_50.",
- "session_note_ar": "مفيش رقمين للأسبوعي بيقروا كحكم: المعتمد واحد، والباقي معلَّم مرجع."
+ "session_note_ar": "مفيش رقمين للأسبوعي بيقروا كحكم: المعتمد واحد، والباقي معلَّم مرجع.",
+ "rank_by": "lift_h_x_sqrt_n",
+ "rank_note_ar": "الترتيب بـlift_h × √n_h بدل lift_h لوحده: الترتيب الخام كان بيختار القواعد النادرة اللي مالهاش عدد حالات كافي — أقوى ٥ بـlift_h لوحده = ١٤٢ صفقة في ٤ شهور · t 0.87 · وأقوى ٣ طلع −4.94٪ خارج العيّنة. الترتيب الجديد خارج العيّنة: n 1,985 · 29.97٪ · فرق +11.29 · t 9.87. lift_h = p_close_h − base_h بنقطة مئوية (إغلاق ≥ +3٪ · سقف مطاردة ٢٪ · دخول افتتاح الجلسة التالية) · n_h = عدد الصفقات · الأفق h لكل قاعدة بأفقها. أي قاعدة مش في جدول الترتيب (١٧ قاعدة) مالهاش رقم — بتتساب من غير ترتيب ومش بيتحسب لها سكور.",
+ "ranked_n": 17,
+ "unranked_n": 249
 }

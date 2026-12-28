@@ -1,0 +1,615 @@
+{
+ "v": 1,
+ "kind": "tab",
+ "tab": "strongest",
+ "id": "strongest",
+ "tab_title_ar": "أقوى الأسهم",
+ "session": "2026-12-28",
+ "for_session": "2026-12-29",
+ "generated_at": "2026-12-28T20:48:41+02:00",
+ "updated_at": "2026-12-28T20:48:41+02:00",
+ "stale": false,
+ "generated_at_note_ar": "الطابع بيتكتب في نفس لحظة حفظ الملف",
+ "aggregation_ar": "السهم يظهر مرة واحدة · signals = كل التابات اللي طلع فيها · horizon = الأقصر · horizons_all = كل الآجال",
+ "rank_rule_ar": "مرتب بـsignal_count تنازلي، ثم rule_edge تنازلي، ثم rule_t",
+ "gate_ar": "كل صف عدّى فلتر التابات: حافة موجبة على هندسة الخروج الجزئي · t ≥ ٢ · مفيش عائق أقرب من ٢٪",
+ "sources_ar": [
+  "tabs/burst-picks.json",
+  "tabs/burst-next3.json",
+  "tabs/burst-mild.json",
+  "usd-picks.json",
+  "tabs/weekly-picks.json"
+ ],
+ "exit_mode_ar": "الخروج الجزئي: نص المركز عند T1 والباقي على أفق ٥ جلسات · الوقف 2.5×ATR14 على الكل",
+ "rows_n": 10,
+ "multi_signal_n": 6,
+ "multi_signal": [
+  "EHDR",
+  "OIH",
+  "GBCO",
+  "PHAR",
+  "ARAB",
+  "RAYA"
+ ],
+ "rows": [
+  {
+   "sym": "EHDR",
+   "name_ar": "",
+   "signals": [
+    "انفجارية",
+    "بعد بكره",
+    "لحد ٥٪",
+    "دولاري"
+   ],
+   "signal_count": 4,
+   "horizon": "الجلسة الجاية",
+   "horizons_all": [
+    "الجلسة الجاية",
+    "٢-٣ جلسات",
+    "لحد ٥٪"
+   ],
+   "entry": 1.99,
+   "stop": 1.8221,
+   "t1": 2.06,
+   "profit_pct": 3.52,
+   "risk_pct": null,
+   "rule_id": "ICT-MIT-01",
+   "rule_edge": 1.18,
+   "rule_t": 9.56,
+   "rule_n": 4474,
+   "per_signal": [
+    {
+     "tab": "انفجارية",
+     "horizon": "الجلسة الجاية",
+     "order": 1,
+     "entry": 1.99,
+     "stop": 1.8221,
+     "t1": 2.06,
+     "profit_pct": 3.52,
+     "risk_pct": null,
+     "rule_id": "ICT-MIT-01",
+     "rule_edge": 1.18,
+     "rule_t": 9.56,
+     "rule_n": 4474
+    },
+    {
+     "tab": "دولاري",
+     "horizon": "الجلسة الجاية",
+     "order": 1,
+     "entry": 1.99,
+     "stop": 1.8222,
+     "t1": 0.039468,
+     "profit_pct": 7.4,
+     "risk_pct": 8.43,
+     "rule_id": "ICT-MIT-01",
+     "rule_edge": 1.18,
+     "rule_t": 9.56,
+     "rule_n": 4474
+    },
+    {
+     "tab": "بعد بكره",
+     "horizon": "٢-٣ جلسات",
+     "order": 2,
+     "entry": 1.99,
+     "stop": 1.8221,
+     "t1": 2.06,
+     "profit_pct": 3.52,
+     "risk_pct": 8.44,
+     "rule_id": "ICT-MIT-01",
+     "rule_edge": 1.18,
+     "rule_t": 9.56,
+     "rule_n": 4474
+    },
+    {
+     "tab": "لحد ٥٪",
+     "horizon": "لحد ٥٪",
+     "order": 3,
+     "entry": 1.99,
+     "stop": 1.8221,
+     "t1": 2.06,
+     "profit_pct": 3.52,
+     "risk_pct": 8.44,
+     "rule_id": "ICT-MIT-01",
+     "rule_edge": 1.18,
+     "rule_t": 9.56,
+     "rule_n": 4474
+    }
+   ],
+   "badges_ar": "4 إشارات · انفجارية · بعد بكره · لحد ٥٪ · دولاري",
+   "rank": 1
+  },
+  {
+   "sym": "OIH",
+   "name_ar": "",
+   "signals": [
+    "انفجارية",
+    "بعد بكره",
+    "لحد ٥٪",
+    "دولاري"
+   ],
+   "signal_count": 4,
+   "horizon": "الجلسة الجاية",
+   "horizons_all": [
+    "الجلسة الجاية",
+    "٢-٣ جلسات",
+    "لحد ٥٪"
+   ],
+   "entry": 1.56,
+   "stop": 1.4368,
+   "t1": 1.58,
+   "profit_pct": 1.28,
+   "risk_pct": null,
+   "rule_id": "ICT-OB-01",
+   "rule_edge": 0.867,
+   "rule_t": 8.78,
+   "rule_n": 3393,
+   "per_signal": [
+    {
+     "tab": "انفجارية",
+     "horizon": "الجلسة الجاية",
+     "order": 1,
+     "entry": 1.56,
+     "stop": 1.4368,
+     "t1": 1.58,
+     "profit_pct": 1.28,
+     "risk_pct": null,
+     "rule_id": "ICT-OB-01",
+     "rule_edge": 0.867,
+     "rule_t": 8.78,
+     "rule_n": 3393
+    },
+    {
+     "tab": "دولاري",
+     "horizon": "الجلسة الجاية",
+     "order": 1,
+     "entry": 1.56,
+     "stop": 1.4368,
+     "t1": 0.030247,
+     "profit_pct": 4.99,
+     "risk_pct": 7.89,
+     "rule_id": "ICT-OB-01",
+     "rule_edge": 0.867,
+     "rule_t": 8.78,
+     "rule_n": 3393
+    },
+    {
+     "tab": "بعد بكره",
+     "horizon": "٢-٣ جلسات",
+     "order": 2,
+     "entry": 1.56,
+     "stop": 1.4421,
+     "t1": 1.64,
+     "profit_pct": 5.13,
+     "risk_pct": 7.55,
+     "rule_id": "ICT-OB-01",
+     "rule_edge": 0.867,
+     "rule_t": 8.78,
+     "rule_n": 3393
+    },
+    {
+     "tab": "لحد ٥٪",
+     "horizon": "لحد ٥٪",
+     "order": 3,
+     "entry": 1.56,
+     "stop": 1.4421,
+     "t1": 1.64,
+     "profit_pct": 5.13,
+     "risk_pct": 7.55,
+     "rule_id": "ICT-OB-01",
+     "rule_edge": 0.867,
+     "rule_t": 8.78,
+     "rule_n": 3393
+    }
+   ],
+   "badges_ar": "4 إشارات · انفجارية · بعد بكره · لحد ٥٪ · دولاري",
+   "rank": 2
+  },
+  {
+   "sym": "GBCO",
+   "name_ar": "",
+   "signals": [
+    "انفجارية",
+    "بعد بكره",
+    "دولاري"
+   ],
+   "signal_count": 3,
+   "horizon": "الجلسة الجاية",
+   "horizons_all": [
+    "الجلسة الجاية",
+    "٢-٣ جلسات"
+   ],
+   "entry": 19.15,
+   "stop": 17.3357,
+   "t1": 22.45,
+   "profit_pct": 17.23,
+   "risk_pct": null,
+   "rule_id": "ICT-OB-01",
+   "rule_edge": 0.867,
+   "rule_t": 8.78,
+   "rule_n": 3393,
+   "per_signal": [
+    {
+     "tab": "انفجارية",
+     "horizon": "الجلسة الجاية",
+     "order": 1,
+     "entry": 19.15,
+     "stop": 17.3357,
+     "t1": 22.45,
+     "profit_pct": 17.23,
+     "risk_pct": null,
+     "rule_id": "ICT-OB-01",
+     "rule_edge": 0.867,
+     "rule_t": 8.78,
+     "rule_n": 3393
+    },
+    {
+     "tab": "دولاري",
+     "horizon": "الجلسة الجاية",
+     "order": 1,
+     "entry": 19.15,
+     "stop": 17.3365,
+     "t1": 0.414049,
+     "profit_pct": 17.08,
+     "risk_pct": 9.47,
+     "rule_id": "ICT-OB-01",
+     "rule_edge": 0.867,
+     "rule_t": 8.78,
+     "rule_n": 3393
+    },
+    {
+     "tab": "بعد بكره",
+     "horizon": "٢-٣ جلسات",
+     "order": 2,
+     "entry": 19.15,
+     "stop": 17.3232,
+     "t1": 22.45,
+     "profit_pct": 17.23,
+     "risk_pct": 9.54,
+     "rule_id": "ICT-OB-01",
+     "rule_edge": 0.867,
+     "rule_t": 8.78,
+     "rule_n": 3393
+    }
+   ],
+   "badges_ar": "3 إشارات · انفجارية · بعد بكره · دولاري",
+   "rank": 3
+  },
+  {
+   "sym": "PHAR",
+   "name_ar": "",
+   "signals": [
+    "انفجارية",
+    "بعد بكره",
+    "دولاري"
+   ],
+   "signal_count": 3,
+   "horizon": "الجلسة الجاية",
+   "horizons_all": [
+    "الجلسة الجاية",
+    "٢-٣ جلسات"
+   ],
+   "entry": 96.0,
+   "stop": 90.7768,
+   "t1": 97.9,
+   "profit_pct": 1.98,
+   "risk_pct": null,
+   "rule_id": "ICT-OB-01",
+   "rule_edge": 0.867,
+   "rule_t": 8.78,
+   "rule_n": 3393,
+   "per_signal": [
+    {
+     "tab": "انفجارية",
+     "horizon": "الجلسة الجاية",
+     "order": 1,
+     "entry": 96.0,
+     "stop": 90.7768,
+     "t1": 97.9,
+     "profit_pct": 1.98,
+     "risk_pct": null,
+     "rule_id": "ICT-OB-01",
+     "rule_edge": 0.867,
+     "rule_t": 8.78,
+     "rule_n": 3393
+    },
+    {
+     "tab": "دولاري",
+     "horizon": "الجلسة الجاية",
+     "order": 1,
+     "entry": 96.0,
+     "stop": 90.7785,
+     "t1": 1.873565,
+     "profit_pct": 5.68,
+     "risk_pct": 5.44,
+     "rule_id": "ICT-OB-01",
+     "rule_edge": 0.867,
+     "rule_t": 8.78,
+     "rule_n": 3393
+    },
+    {
+     "tab": "بعد بكره",
+     "horizon": "٢-٣ جلسات",
+     "order": 2,
+     "entry": 96.0,
+     "stop": 89.8893,
+     "t1": 105.0,
+     "profit_pct": 9.38,
+     "risk_pct": 6.37,
+     "rule_id": "ICT-OB-01",
+     "rule_edge": 0.867,
+     "rule_t": 8.78,
+     "rule_n": 3393
+    }
+   ],
+   "badges_ar": "3 إشارات · انفجارية · بعد بكره · دولاري",
+   "rank": 4
+  },
+  {
+   "sym": "ARAB",
+   "name_ar": "",
+   "signals": [
+    "انفجارية",
+    "أسبوعي"
+   ],
+   "signal_count": 2,
+   "horizon": "الجلسة الجاية",
+   "horizons_all": [
+    "الجلسة الجاية",
+    "الأسبوع"
+   ],
+   "entry": 0.284,
+   "stop": 0.2517,
+   "t1": 0.285,
+   "profit_pct": 0.35,
+   "risk_pct": null,
+   "rule_id": "ICT-MIT-01",
+   "rule_edge": 1.18,
+   "rule_t": 9.56,
+   "rule_n": 4474,
+   "per_signal": [
+    {
+     "tab": "انفجارية",
+     "horizon": "الجلسة الجاية",
+     "order": 1,
+     "entry": 0.284,
+     "stop": 0.2517,
+     "t1": 0.285,
+     "profit_pct": 0.35,
+     "risk_pct": null,
+     "rule_id": "ICT-MIT-01",
+     "rule_edge": 1.18,
+     "rule_t": 9.56,
+     "rule_n": 4474
+    },
+    {
+     "tab": "أسبوعي",
+     "horizon": "الأسبوع",
+     "order": 4,
+     "entry": 0.289,
+     "stop": 0.2543,
+     "t1": 0.4734,
+     "profit_pct": 63.82,
+     "risk_pct": 12.0,
+     "rule_id": "MIN-CHEAT-01",
+     "rule_edge": 1.049,
+     "rule_t": 3.18,
+     "rule_n": 944
+    }
+   ],
+   "badges_ar": "2 إشارات · انفجارية · أسبوعي",
+   "rank": 5
+  },
+  {
+   "sym": "RAYA",
+   "name_ar": "",
+   "signals": [
+    "انفجارية",
+    "دولاري"
+   ],
+   "signal_count": 2,
+   "horizon": "الجلسة الجاية",
+   "horizons_all": [
+    "الجلسة الجاية"
+   ],
+   "entry": 6.14,
+   "stop": 5.4936,
+   "t1": 6.19,
+   "profit_pct": 0.81,
+   "risk_pct": null,
+   "rule_id": "ICT-OB-01",
+   "rule_edge": 0.867,
+   "rule_t": 8.78,
+   "rule_n": 3393,
+   "per_signal": [
+    {
+     "tab": "انفجارية",
+     "horizon": "الجلسة الجاية",
+     "order": 1,
+     "entry": 6.14,
+     "stop": 5.4936,
+     "t1": 6.19,
+     "profit_pct": 0.81,
+     "risk_pct": null,
+     "rule_id": "ICT-OB-01",
+     "rule_edge": 0.867,
+     "rule_t": 8.78,
+     "rule_n": 3393
+    },
+    {
+     "tab": "دولاري",
+     "horizon": "الجلسة الجاية",
+     "order": 1,
+     "entry": 6.14,
+     "stop": 5.4873,
+     "t1": 0.118214,
+     "profit_pct": 4.26,
+     "risk_pct": 10.63,
+     "rule_id": "ICT-OB-01",
+     "rule_edge": 0.867,
+     "rule_t": 8.78,
+     "rule_n": 3393
+    }
+   ],
+   "badges_ar": "2 إشارات · انفجارية · دولاري",
+   "rank": 6
+  },
+  {
+   "sym": "ICFC",
+   "name_ar": "الدولية للأسمدة",
+   "signals": [
+    "أسبوعي"
+   ],
+   "signal_count": 1,
+   "horizon": "الأسبوع",
+   "horizons_all": [
+    "الأسبوع"
+   ],
+   "entry": 29.12,
+   "stop": 25.6256,
+   "t1": 46.62,
+   "profit_pct": 60.1,
+   "risk_pct": 12.0,
+   "rule_id": "ICT-MIT-01",
+   "rule_edge": 1.795,
+   "rule_t": 8.66,
+   "rule_n": 1657,
+   "per_signal": [
+    {
+     "tab": "أسبوعي",
+     "horizon": "الأسبوع",
+     "order": 4,
+     "entry": 29.12,
+     "stop": 25.6256,
+     "t1": 46.62,
+     "profit_pct": 60.1,
+     "risk_pct": 12.0,
+     "rule_id": "ICT-MIT-01",
+     "rule_edge": 1.795,
+     "rule_t": 8.66,
+     "rule_n": 1657
+    }
+   ],
+   "badges_ar": "1 إشارات · أسبوعي",
+   "rank": 7
+  },
+  {
+   "sym": "AMOC",
+   "name_ar": "أموك",
+   "signals": [
+    "أسبوعي"
+   ],
+   "signal_count": 1,
+   "horizon": "الأسبوع",
+   "horizons_all": [
+    "الأسبوع"
+   ],
+   "entry": 11.0,
+   "stop": 9.68,
+   "t1": 14.63,
+   "profit_pct": 33.0,
+   "risk_pct": 12.0,
+   "rule_id": "ICT-MIT-01",
+   "rule_edge": 1.795,
+   "rule_t": 8.66,
+   "rule_n": 1657,
+   "per_signal": [
+    {
+     "tab": "أسبوعي",
+     "horizon": "الأسبوع",
+     "order": 4,
+     "entry": 11.0,
+     "stop": 9.68,
+     "t1": 14.63,
+     "profit_pct": 33.0,
+     "risk_pct": 12.0,
+     "rule_id": "ICT-MIT-01",
+     "rule_edge": 1.795,
+     "rule_t": 8.66,
+     "rule_n": 1657
+    }
+   ],
+   "badges_ar": "1 إشارات · أسبوعي",
+   "rank": 8
+  },
+  {
+   "sym": "LCSW",
+   "name_ar": "ليسيكو",
+   "signals": [
+    "أسبوعي"
+   ],
+   "signal_count": 1,
+   "horizon": "الأسبوع",
+   "horizons_all": [
+    "الأسبوع"
+   ],
+   "entry": 30.88,
+   "stop": 27.1744,
+   "t1": 37.79,
+   "profit_pct": 22.38,
+   "risk_pct": 12.0,
+   "rule_id": "ICT-MIT-01",
+   "rule_edge": 1.795,
+   "rule_t": 8.66,
+   "rule_n": 1657,
+   "per_signal": [
+    {
+     "tab": "أسبوعي",
+     "horizon": "الأسبوع",
+     "order": 4,
+     "entry": 30.88,
+     "stop": 27.1744,
+     "t1": 37.79,
+     "profit_pct": 22.38,
+     "risk_pct": 12.0,
+     "rule_id": "ICT-MIT-01",
+     "rule_edge": 1.795,
+     "rule_t": 8.66,
+     "rule_n": 1657
+    }
+   ],
+   "badges_ar": "1 إشارات · أسبوعي",
+   "rank": 9
+  },
+  {
+   "sym": "CERA",
+   "name_ar": "",
+   "signals": [
+    "انفجارية"
+   ],
+   "signal_count": 1,
+   "horizon": "الجلسة الجاية",
+   "horizons_all": [
+    "الجلسة الجاية"
+   ],
+   "entry": 0.933,
+   "stop": 0.871,
+   "t1": 1.05,
+   "profit_pct": 12.54,
+   "risk_pct": 6.64,
+   "rule_id": "ICT-OB-01",
+   "rule_edge": 0.867,
+   "rule_t": 8.78,
+   "rule_n": 3393,
+   "per_signal": [
+    {
+     "tab": "انفجارية",
+     "horizon": "الجلسة الجاية",
+     "order": 1,
+     "entry": 0.933,
+     "stop": 0.871,
+     "t1": 1.05,
+     "profit_pct": 12.54,
+     "risk_pct": 6.64,
+     "rule_id": "ICT-OB-01",
+     "rule_edge": 0.867,
+     "rule_t": 8.78,
+     "rule_n": 3393
+    }
+   ],
+   "badges_ar": "1 إشارات · انفجارية",
+   "rank": 10
+  }
+ ],
+ "definitions_verified": true,
+ "definitions_check_ar": "اتحقق: كل صف مبني من صفوف التابات الخمسة نفسها · counters محسوبة من صفوف الملف · الأرقام مأخوذة من أقصر إشارة"
+}

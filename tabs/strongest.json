@@ -11,15 +11,22 @@
  "t1_role": "info",
  "rr_role": "info",
  "init_stop_ar": "الوقف الابتدائي = آخر قاع مؤكد − 0.25×ATR14 · أرضية 1×ATR · سقف 2×ATR",
- "duration_rule_ar": "duration_days = وسيط عدد الجلسات لحد لمس الهدف على تاريخ القاعدة",
+ "duration_rule_ar": "duration_days = وسيط عدد الجلسات اللي الصفقة بتقعدها فعلاً تحت الوقف المتحرك 1.0×ATR، مقاس على تاريخ القاعدة — توقع إحصائي مش وعد بمدة الصفقة دي",
  "trail_mode_ar": "trail_mode = chandelier_atr · الوقف = أعلى قمة − trail_mult×ATR14",
  "trail_choice_ar": "chandelier 1.0×ATR14 — الأقرب اللي حافظ على الحافة (أعلى حافة وt في الخمسة)",
  "weekly_excluded_ar": "إشارة «أسبوعي» مش بتدخل strongest — مكانها weekly-picks",
  "aggregation_ar": "السهم مرة واحدة · signals = التابات اللي طلع فيها · horizon = الأقصر",
- "removed": [],
- "removed_n": 0,
+ "removed": [
+  {
+   "sym": "EGBE",
+   "source_tab": "burst-picks",
+   "removed_reason_ar": "usd_traded — السهم في usd_excluded (مسعّر بغير الجنيه) وممنوع يدخل أي تاب",
+   "rule_id": null
+  }
+ ],
+ "removed_n": 1,
  "removed_rule_ar": "الصف بيتشال لو: القاعدة مش موجبة على الهندسة المختارة · أو مفيش قاع مؤكد تحت الدخول · أو مفيش شموع كافية · أو السعر عدّى حد المطاردة",
- "rows_n": 7,
+ "rows_n": 8,
  "rows": [
   {
    "sym": "EHDR",
@@ -61,7 +68,9 @@
      "rule_id": "ICT-MIT-01",
      "rule_edge": 1.627,
      "rule_t": 18.49,
-     "rule_n": 5403
+     "rule_n": 5403,
+     "membership_unverified": null,
+     "index_filter_exception": null
     },
     {
      "order": 1,
@@ -75,7 +84,9 @@
      "rule_id": "ICT-MIT-01",
      "rule_edge": 1.627,
      "rule_t": 18.49,
-     "rule_n": 5403
+     "rule_n": 5403,
+     "membership_unverified": null,
+     "index_filter_exception": null
     },
     {
      "order": 2,
@@ -89,7 +100,9 @@
      "rule_id": "ICT-MIT-01",
      "rule_edge": 1.627,
      "rule_t": 18.49,
-     "rule_n": 5403
+     "rule_n": 5403,
+     "membership_unverified": null,
+     "index_filter_exception": null
     },
     {
      "order": 3,
@@ -103,7 +116,9 @@
      "rule_id": "ICT-MIT-01",
      "rule_edge": 1.627,
      "rule_t": 18.49,
-     "rule_n": 5403
+     "rule_n": 5403,
+     "membership_unverified": null,
+     "index_filter_exception": null
     }
    ],
    "exit_mode": "trail",
@@ -115,7 +130,13 @@
    "trail_mode": "chandelier_atr",
    "duration_days": 3,
    "duration_ar": "٣ أيام",
-   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس الهدف على تاريخ القاعدة (n 3785)"
+   "duration_basis_ar": "وسيط مدة الصفقة تحت الوقف المتحرك 1.0×ATR — من الدخول لحد ضرب الوقف أو نهاية الأفق (n 5403)",
+   "duration_median_sessions": 3.0,
+   "duration_q1_sessions": 2.0,
+   "duration_q3_sessions": 5.0,
+   "duration_p10_sessions": 2.0,
+   "duration_p90_sessions": 5.0,
+   "duration_mean_sessions": 3.32
   },
   {
    "sym": "OIH",
@@ -157,7 +178,9 @@
      "rule_id": "ICT-OB-01",
      "rule_edge": 1.481,
      "rule_t": 16.31,
-     "rule_n": 5347
+     "rule_n": 5347,
+     "membership_unverified": null,
+     "index_filter_exception": null
     },
     {
      "order": 1,
@@ -171,7 +194,9 @@
      "rule_id": "ICT-OB-01",
      "rule_edge": 1.481,
      "rule_t": 16.31,
-     "rule_n": 5347
+     "rule_n": 5347,
+     "membership_unverified": null,
+     "index_filter_exception": null
     },
     {
      "order": 2,
@@ -185,7 +210,9 @@
      "rule_id": "ICT-OB-01",
      "rule_edge": 1.481,
      "rule_t": 16.31,
-     "rule_n": 5347
+     "rule_n": 5347,
+     "membership_unverified": null,
+     "index_filter_exception": null
     },
     {
      "order": 3,
@@ -199,7 +226,9 @@
      "rule_id": "ICT-OB-01",
      "rule_edge": 1.481,
      "rule_t": 16.31,
-     "rule_n": 5347
+     "rule_n": 5347,
+     "membership_unverified": null,
+     "index_filter_exception": null
     }
    ],
    "exit_mode": "trail",
@@ -209,9 +238,15 @@
    "badges_ar": "4 إشارات · انفجارية · بعد بكره · لحد ٥٪ · دولاري",
    "rank": 2,
    "trail_mode": "chandelier_atr",
-   "duration_days": 3,
-   "duration_ar": "٣ أيام",
-   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس الهدف على تاريخ القاعدة (n 2693)"
+   "duration_days": 2,
+   "duration_ar": "يومين",
+   "duration_basis_ar": "وسيط مدة الصفقة تحت الوقف المتحرك 1.0×ATR — من الدخول لحد ضرب الوقف أو نهاية الأفق (n 5347)",
+   "duration_median_sessions": 2.0,
+   "duration_q1_sessions": 2.0,
+   "duration_q3_sessions": 4.0,
+   "duration_p10_sessions": 2.0,
+   "duration_p90_sessions": 5.0,
+   "duration_mean_sessions": 2.95
   },
   {
    "sym": "GBCO",
@@ -251,7 +286,9 @@
      "rule_id": "ICT-OB-01",
      "rule_edge": 1.481,
      "rule_t": 16.31,
-     "rule_n": 5347
+     "rule_n": 5347,
+     "membership_unverified": null,
+     "index_filter_exception": null
     },
     {
      "order": 1,
@@ -265,7 +302,9 @@
      "rule_id": "ICT-OB-01",
      "rule_edge": 1.481,
      "rule_t": 16.31,
-     "rule_n": 5347
+     "rule_n": 5347,
+     "membership_unverified": null,
+     "index_filter_exception": null
     },
     {
      "order": 2,
@@ -279,7 +318,9 @@
      "rule_id": "ICT-OB-01",
      "rule_edge": 1.481,
      "rule_t": 16.31,
-     "rule_n": 5347
+     "rule_n": 5347,
+     "membership_unverified": null,
+     "index_filter_exception": null
     }
    ],
    "exit_mode": "trail",
@@ -289,9 +330,15 @@
    "badges_ar": "3 إشارات · انفجارية · بعد بكره · دولاري",
    "rank": 3,
    "trail_mode": "chandelier_atr",
-   "duration_days": 3,
-   "duration_ar": "٣ أيام",
-   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس الهدف على تاريخ القاعدة (n 2693)"
+   "duration_days": 2,
+   "duration_ar": "يومين",
+   "duration_basis_ar": "وسيط مدة الصفقة تحت الوقف المتحرك 1.0×ATR — من الدخول لحد ضرب الوقف أو نهاية الأفق (n 5347)",
+   "duration_median_sessions": 2.0,
+   "duration_q1_sessions": 2.0,
+   "duration_q3_sessions": 4.0,
+   "duration_p10_sessions": 2.0,
+   "duration_p90_sessions": 5.0,
+   "duration_mean_sessions": 2.95
   },
   {
    "sym": "PHAR",
@@ -331,7 +378,9 @@
      "rule_id": "ICT-OB-01",
      "rule_edge": 1.481,
      "rule_t": 16.31,
-     "rule_n": 5347
+     "rule_n": 5347,
+     "membership_unverified": null,
+     "index_filter_exception": null
     },
     {
      "order": 1,
@@ -345,7 +394,9 @@
      "rule_id": "ICT-OB-01",
      "rule_edge": 1.481,
      "rule_t": 16.31,
-     "rule_n": 5347
+     "rule_n": 5347,
+     "membership_unverified": null,
+     "index_filter_exception": null
     },
     {
      "order": 2,
@@ -359,7 +410,9 @@
      "rule_id": "ICT-OB-01",
      "rule_edge": 1.481,
      "rule_t": 16.31,
-     "rule_n": 5347
+     "rule_n": 5347,
+     "membership_unverified": null,
+     "index_filter_exception": null
     }
    ],
    "exit_mode": "trail",
@@ -369,9 +422,15 @@
    "badges_ar": "3 إشارات · انفجارية · بعد بكره · دولاري",
    "rank": 4,
    "trail_mode": "chandelier_atr",
-   "duration_days": 3,
-   "duration_ar": "٣ أيام",
-   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس الهدف على تاريخ القاعدة (n 2693)"
+   "duration_days": 2,
+   "duration_ar": "يومين",
+   "duration_basis_ar": "وسيط مدة الصفقة تحت الوقف المتحرك 1.0×ATR — من الدخول لحد ضرب الوقف أو نهاية الأفق (n 5347)",
+   "duration_median_sessions": 2.0,
+   "duration_q1_sessions": 2.0,
+   "duration_q3_sessions": 4.0,
+   "duration_p10_sessions": 2.0,
+   "duration_p90_sessions": 5.0,
+   "duration_mean_sessions": 2.95
   },
   {
    "sym": "RAYA",
@@ -409,7 +468,9 @@
      "rule_id": "ICT-OB-01",
      "rule_edge": 1.481,
      "rule_t": 16.31,
-     "rule_n": 5347
+     "rule_n": 5347,
+     "membership_unverified": null,
+     "index_filter_exception": null
     },
     {
      "order": 1,
@@ -423,7 +484,9 @@
      "rule_id": "ICT-OB-01",
      "rule_edge": 1.481,
      "rule_t": 16.31,
-     "rule_n": 5347
+     "rule_n": 5347,
+     "membership_unverified": null,
+     "index_filter_exception": null
     }
    ],
    "exit_mode": "trail",
@@ -433,9 +496,15 @@
    "badges_ar": "2 إشارات · انفجارية · دولاري",
    "rank": 5,
    "trail_mode": "chandelier_atr",
-   "duration_days": 3,
-   "duration_ar": "٣ أيام",
-   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس الهدف على تاريخ القاعدة (n 2693)"
+   "duration_days": 2,
+   "duration_ar": "يومين",
+   "duration_basis_ar": "وسيط مدة الصفقة تحت الوقف المتحرك 1.0×ATR — من الدخول لحد ضرب الوقف أو نهاية الأفق (n 5347)",
+   "duration_median_sessions": 2.0,
+   "duration_q1_sessions": 2.0,
+   "duration_q3_sessions": 4.0,
+   "duration_p10_sessions": 2.0,
+   "duration_p90_sessions": 5.0,
+   "duration_mean_sessions": 2.95
   },
   {
    "sym": "ARAB",
@@ -472,7 +541,9 @@
      "rule_id": "ICT-MIT-01",
      "rule_edge": 1.627,
      "rule_t": 18.49,
-     "rule_n": 5403
+     "rule_n": 5403,
+     "membership_unverified": null,
+     "index_filter_exception": null
     }
    ],
    "exit_mode": "trail",
@@ -484,7 +555,13 @@
    "trail_mode": "chandelier_atr",
    "duration_days": 3,
    "duration_ar": "٣ أيام",
-   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس الهدف على تاريخ القاعدة (n 3785)"
+   "duration_basis_ar": "وسيط مدة الصفقة تحت الوقف المتحرك 1.0×ATR — من الدخول لحد ضرب الوقف أو نهاية الأفق (n 5403)",
+   "duration_median_sessions": 3.0,
+   "duration_q1_sessions": 2.0,
+   "duration_q3_sessions": 5.0,
+   "duration_p10_sessions": 2.0,
+   "duration_p90_sessions": 5.0,
+   "duration_mean_sessions": 3.32
   },
   {
    "sym": "CERA",
@@ -521,7 +598,9 @@
      "rule_id": "ICT-OB-01",
      "rule_edge": 1.481,
      "rule_t": 16.31,
-     "rule_n": 5347
+     "rule_n": 5347,
+     "membership_unverified": true,
+     "index_filter_exception": null
     }
    ],
    "exit_mode": "trail",
@@ -531,15 +610,82 @@
    "badges_ar": "1 إشارات · انفجارية",
    "rank": 7,
    "trail_mode": "chandelier_atr",
-   "duration_days": 3,
-   "duration_ar": "٣ أيام",
-   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس الهدف على تاريخ القاعدة (n 2693)"
+   "duration_days": 2,
+   "duration_ar": "يومين",
+   "duration_basis_ar": "وسيط مدة الصفقة تحت الوقف المتحرك 1.0×ATR — من الدخول لحد ضرب الوقف أو نهاية الأفق (n 5347)",
+   "membership_unverified": true,
+   "index_filter_exception": "بره ملف عضوية الفهرس (stale ١٨/١٢) — دخل بقرار المالك بعد ما عدّى البوابة",
+   "duration_median_sessions": 2.0,
+   "duration_q1_sessions": 2.0,
+   "duration_q3_sessions": 4.0,
+   "duration_p10_sessions": 2.0,
+   "duration_p90_sessions": 5.0,
+   "duration_mean_sessions": 2.95
+  },
+  {
+   "sym": "PHGC",
+   "name_ar": "",
+   "signals": [
+    "انفجارية"
+   ],
+   "signal_count": 1,
+   "horizon": "الجلسة الجاية",
+   "horizons_all": [
+    "الجلسة الجاية"
+   ],
+   "entry": 0.08,
+   "stop": 0.0764,
+   "stop_pct": 4.53,
+   "risk_pct": 4.53,
+   "t1": 0.081,
+   "t1_pct": 1.25,
+   "rr": 0.28,
+   "rule_id": "ICT-OB-01",
+   "rule_edge": 1.481,
+   "rule_t": 16.31,
+   "rule_n": 5347,
+   "per_signal": [
+    {
+     "order": 1,
+     "horizon": "الجلسة الجاية",
+     "entry": 0.08,
+     "stop": 0.0764,
+     "stop_pct": 4.53,
+     "t1": 0.081,
+     "t1_pct": 1.25,
+     "rr": 0.28,
+     "rule_id": "ICT-OB-01",
+     "rule_edge": 1.481,
+     "rule_t": 16.31,
+     "rule_n": 5347,
+     "membership_unverified": true,
+     "index_filter_exception": "مش في ملف عضوية الفهرس (stale ١٨/١٢) — دخل بقرار المالك بعد ما عدّى البوابة"
+    }
+   ],
+   "exit_mode": "trail",
+   "trail_mult": 1.0,
+   "t1_role": "info",
+   "rr_role": "info",
+   "badges_ar": "1 إشارات · انفجارية",
+   "rank": 8,
+   "trail_mode": "chandelier_atr",
+   "duration_days": 2,
+   "duration_ar": "يومين",
+   "duration_basis_ar": "وسيط مدة الصفقة تحت الوقف المتحرك 1.0×ATR — من الدخول لحد ضرب الوقف أو نهاية الأفق (n 5347)",
+   "membership_unverified": true,
+   "index_filter_exception": "مش في ملف عضوية الفهرس (stale ١٨/١٢) — دخل بقرار المالك بعد ما عدّى البوابة",
+   "duration_median_sessions": 2.0,
+   "duration_q1_sessions": 2.0,
+   "duration_q3_sessions": 4.0,
+   "duration_p10_sessions": 2.0,
+   "duration_p90_sessions": 5.0,
+   "duration_mean_sessions": 2.95
   }
  ],
  "definitions_verified": true,
- "generated_at": "2026-12-28T22:01:19+02:00",
- "updated_at": "2026-12-28T22:01:19+02:00",
- "content_hash": "7a1f74c986dcef9e4769a6c00724bcf04b3423c38d6b8272d98a81dbfe40465f",
- "build_id": "7a1f74c986dc",
+ "generated_at": "2026-12-28T22:58:34+02:00",
+ "updated_at": "2026-12-28T22:58:34+02:00",
+ "content_hash": "c44699342652565f230d6e8fd07eecb7bf3626add63d70f38d95e38a7b5b01fd",
+ "build_id": "c44699342652",
  "stamp_note_ar": "generated_at = لحظة الحفظ · content_hash/build_id = بصمة الصفوف (بتتغير مع أي تغيير محتوى حتى لو الوقت زي ما هو)"
 }

@@ -10,11 +10,16 @@
  "trail_mult": 1.0,
  "t1_role": "info",
  "rr_role": "info",
- "init_stop_ar": "الوقف الابتدائي = آخر قاع مؤكد − 0.25×ATR14 · مقصوص بين 1× و2×ATR14",
+ "init_stop_ar": "الوقف الابتدائي = آخر قاع مؤكد − 0.25×ATR14 · أرضية 1×ATR · سقف 2×ATR",
+ "duration_rule_ar": "duration_days = وسيط عدد الجلسات لحد لمس الهدف على تاريخ القاعدة",
+ "trail_mode_ar": "trail_mode = chandelier_atr · الوقف = أعلى قمة − trail_mult×ATR14",
  "trail_choice_ar": "chandelier 1.0×ATR14 — الأقرب اللي حافظ على الحافة (أعلى حافة وt في الخمسة)",
  "weekly_excluded_ar": "إشارة «أسبوعي» مش بتدخل strongest — مكانها weekly-picks",
  "aggregation_ar": "السهم مرة واحدة · signals = التابات اللي طلع فيها · horizon = الأقصر",
- "rows_n": 4,
+ "removed": [],
+ "removed_n": 0,
+ "removed_rule_ar": "الصف بيتشال لو: القاعدة مش موجبة على الهندسة المختارة · أو مفيش قاع مؤكد تحت الدخول · أو مفيش شموع كافية · أو السعر عدّى حد المطاردة",
+ "rows_n": 7,
  "rows": [
   {
    "sym": "EHDR",
@@ -40,9 +45,9 @@
    "t1_pct": 3.52,
    "rr": 0.66,
    "rule_id": "ICT-MIT-01",
-   "rule_edge": 1.069,
-   "rule_t": 10.19,
-   "rule_n": 3969,
+   "rule_edge": 1.627,
+   "rule_t": 18.49,
+   "rule_n": 5403,
    "per_signal": [
     {
      "order": 1,
@@ -54,9 +59,9 @@
      "t1_pct": 3.52,
      "rr": 0.66,
      "rule_id": "ICT-MIT-01",
-     "rule_edge": 1.069,
-     "rule_t": 10.19,
-     "rule_n": 3969
+     "rule_edge": 1.627,
+     "rule_t": 18.49,
+     "rule_n": 5403
     },
     {
      "order": 1,
@@ -68,9 +73,9 @@
      "t1_pct": 3.52,
      "rr": 0.66,
      "rule_id": "ICT-MIT-01",
-     "rule_edge": 1.069,
-     "rule_t": 10.19,
-     "rule_n": 3969
+     "rule_edge": 1.627,
+     "rule_t": 18.49,
+     "rule_n": 5403
     },
     {
      "order": 2,
@@ -82,9 +87,9 @@
      "t1_pct": 3.52,
      "rr": 0.66,
      "rule_id": "ICT-MIT-01",
-     "rule_edge": 1.069,
-     "rule_t": 10.19,
-     "rule_n": 3969
+     "rule_edge": 1.627,
+     "rule_t": 18.49,
+     "rule_n": 5403
     },
     {
      "order": 3,
@@ -96,9 +101,9 @@
      "t1_pct": 3.52,
      "rr": 0.66,
      "rule_id": "ICT-MIT-01",
-     "rule_edge": 1.069,
-     "rule_t": 10.19,
-     "rule_n": 3969
+     "rule_edge": 1.627,
+     "rule_t": 18.49,
+     "rule_n": 5403
     }
    ],
    "exit_mode": "trail",
@@ -107,10 +112,106 @@
    "rr_role": "info",
    "badges_ar": "4 إشارات · انفجارية · بعد بكره · لحد ٥٪ · دولاري",
    "rank": 1,
+   "trail_mode": "chandelier_atr",
    "duration_days": 3,
    "duration_ar": "٣ أيام",
-   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس T1 على تاريخ القاعدة (n 3785)",
-   "trail_mode": "chandelier_atr"
+   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس الهدف على تاريخ القاعدة (n 3785)"
+  },
+  {
+   "sym": "OIH",
+   "name_ar": "",
+   "signals": [
+    "انفجارية",
+    "بعد بكره",
+    "لحد ٥٪",
+    "دولاري"
+   ],
+   "signal_count": 4,
+   "horizon": "الجلسة الجاية",
+   "horizons_all": [
+    "الجلسة الجاية",
+    "٢-٣ جلسات",
+    "لحد ٥٪"
+   ],
+   "entry": 1.56,
+   "stop": 1.5107,
+   "stop_pct": 3.16,
+   "risk_pct": 3.16,
+   "t1": 1.58,
+   "t1_pct": 1.28,
+   "rr": 0.41,
+   "rule_id": "ICT-OB-01",
+   "rule_edge": 1.481,
+   "rule_t": 16.31,
+   "rule_n": 5347,
+   "per_signal": [
+    {
+     "order": 1,
+     "horizon": "الجلسة الجاية",
+     "entry": 1.56,
+     "stop": 1.5107,
+     "stop_pct": 3.16,
+     "t1": 1.58,
+     "t1_pct": 1.28,
+     "rr": 0.41,
+     "rule_id": "ICT-OB-01",
+     "rule_edge": 1.481,
+     "rule_t": 16.31,
+     "rule_n": 5347
+    },
+    {
+     "order": 1,
+     "horizon": "الجلسة الجاية",
+     "entry": 1.56,
+     "stop": 0.027898,
+     "stop_pct": 3.16,
+     "t1": 0.029177,
+     "t1_pct": 1.28,
+     "rr": 0.41,
+     "rule_id": "ICT-OB-01",
+     "rule_edge": 1.481,
+     "rule_t": 16.31,
+     "rule_n": 5347
+    },
+    {
+     "order": 2,
+     "horizon": "٢-٣ جلسات",
+     "entry": 1.56,
+     "stop": 1.5107,
+     "stop_pct": 3.16,
+     "t1": 1.58,
+     "t1_pct": 1.28,
+     "rr": 0.41,
+     "rule_id": "ICT-OB-01",
+     "rule_edge": 1.481,
+     "rule_t": 16.31,
+     "rule_n": 5347
+    },
+    {
+     "order": 3,
+     "horizon": "لحد ٥٪",
+     "entry": 1.56,
+     "stop": 1.5107,
+     "stop_pct": 3.16,
+     "t1": 1.58,
+     "t1_pct": 1.28,
+     "rr": 0.41,
+     "rule_id": "ICT-OB-01",
+     "rule_edge": 1.481,
+     "rule_t": 16.31,
+     "rule_n": 5347
+    }
+   ],
+   "exit_mode": "trail",
+   "trail_mult": 1.0,
+   "t1_role": "info",
+   "rr_role": "info",
+   "badges_ar": "4 إشارات · انفجارية · بعد بكره · لحد ٥٪ · دولاري",
+   "rank": 2,
+   "trail_mode": "chandelier_atr",
+   "duration_days": 3,
+   "duration_ar": "٣ أيام",
+   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس الهدف على تاريخ القاعدة (n 2693)"
   },
   {
    "sym": "GBCO",
@@ -134,9 +235,9 @@
    "t1_pct": 17.23,
    "rr": 2.27,
    "rule_id": "ICT-OB-01",
-   "rule_edge": 1.385,
-   "rule_t": 15.1,
-   "rule_n": 5219,
+   "rule_edge": 1.481,
+   "rule_t": 16.31,
+   "rule_n": 5347,
    "per_signal": [
     {
      "order": 1,
@@ -148,9 +249,9 @@
      "t1_pct": 17.23,
      "rr": 2.27,
      "rule_id": "ICT-OB-01",
-     "rule_edge": 1.385,
-     "rule_t": 15.1,
-     "rule_n": 5219
+     "rule_edge": 1.481,
+     "rule_t": 16.31,
+     "rule_n": 5347
     },
     {
      "order": 1,
@@ -162,9 +263,9 @@
      "t1_pct": 17.23,
      "rr": 2.27,
      "rule_id": "ICT-OB-01",
-     "rule_edge": 1.385,
-     "rule_t": 15.1,
-     "rule_n": 5219
+     "rule_edge": 1.481,
+     "rule_t": 16.31,
+     "rule_n": 5347
     },
     {
      "order": 2,
@@ -176,9 +277,9 @@
      "t1_pct": 17.23,
      "rr": 2.27,
      "rule_id": "ICT-OB-01",
-     "rule_edge": 1.385,
-     "rule_t": 15.1,
-     "rule_n": 5219
+     "rule_edge": 1.481,
+     "rule_t": 16.31,
+     "rule_n": 5347
     }
    ],
    "exit_mode": "trail",
@@ -186,11 +287,11 @@
    "t1_role": "info",
    "rr_role": "info",
    "badges_ar": "3 إشارات · انفجارية · بعد بكره · دولاري",
-   "rank": 2,
+   "rank": 3,
+   "trail_mode": "chandelier_atr",
    "duration_days": 3,
    "duration_ar": "٣ أيام",
-   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس T1 على تاريخ القاعدة (n 2693)",
-   "trail_mode": "chandelier_atr"
+   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس الهدف على تاريخ القاعدة (n 2693)"
   },
   {
    "sym": "PHAR",
@@ -214,9 +315,9 @@
    "t1_pct": 9.22,
    "rr": 3.47,
    "rule_id": "ICT-OB-01",
-   "rule_edge": 1.385,
-   "rule_t": 15.1,
-   "rule_n": 5219,
+   "rule_edge": 1.481,
+   "rule_t": 16.31,
+   "rule_n": 5347,
    "per_signal": [
     {
      "order": 1,
@@ -228,9 +329,9 @@
      "t1_pct": 9.22,
      "rr": 3.47,
      "rule_id": "ICT-OB-01",
-     "rule_edge": 1.385,
-     "rule_t": 15.1,
-     "rule_n": 5219
+     "rule_edge": 1.481,
+     "rule_t": 16.31,
+     "rule_n": 5347
     },
     {
      "order": 1,
@@ -242,9 +343,9 @@
      "t1_pct": 9.22,
      "rr": 3.47,
      "rule_id": "ICT-OB-01",
-     "rule_edge": 1.385,
-     "rule_t": 15.1,
-     "rule_n": 5219
+     "rule_edge": 1.481,
+     "rule_t": 16.31,
+     "rule_n": 5347
     },
     {
      "order": 2,
@@ -256,9 +357,9 @@
      "t1_pct": 9.22,
      "rr": 3.47,
      "rule_id": "ICT-OB-01",
-     "rule_edge": 1.385,
-     "rule_t": 15.1,
-     "rule_n": 5219
+     "rule_edge": 1.481,
+     "rule_t": 16.31,
+     "rule_n": 5347
     }
    ],
    "exit_mode": "trail",
@@ -266,11 +367,75 @@
    "t1_role": "info",
    "rr_role": "info",
    "badges_ar": "3 إشارات · انفجارية · بعد بكره · دولاري",
-   "rank": 3,
+   "rank": 4,
+   "trail_mode": "chandelier_atr",
    "duration_days": 3,
    "duration_ar": "٣ أيام",
-   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس T1 على تاريخ القاعدة (n 2693)",
-   "trail_mode": "chandelier_atr"
+   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس الهدف على تاريخ القاعدة (n 2693)"
+  },
+  {
+   "sym": "RAYA",
+   "name_ar": "",
+   "signals": [
+    "انفجارية",
+    "دولاري"
+   ],
+   "signal_count": 2,
+   "horizon": "الجلسة الجاية",
+   "horizons_all": [
+    "الجلسة الجاية"
+   ],
+   "entry": 6.14,
+   "stop": 5.8814,
+   "stop_pct": 4.21,
+   "risk_pct": 4.21,
+   "t1": 6.19,
+   "t1_pct": 0.81,
+   "rr": 0.19,
+   "rule_id": "ICT-OB-01",
+   "rule_edge": 1.481,
+   "rule_t": 16.31,
+   "rule_n": 5347,
+   "per_signal": [
+    {
+     "order": 1,
+     "horizon": "الجلسة الجاية",
+     "entry": 6.14,
+     "stop": 5.8814,
+     "stop_pct": 4.21,
+     "t1": 6.19,
+     "t1_pct": 0.81,
+     "rr": 0.19,
+     "rule_id": "ICT-OB-01",
+     "rule_edge": 1.481,
+     "rule_t": 16.31,
+     "rule_n": 5347
+    },
+    {
+     "order": 1,
+     "horizon": "الجلسة الجاية",
+     "entry": 6.14,
+     "stop": 0.108611,
+     "stop_pct": 4.21,
+     "t1": 0.114309,
+     "t1_pct": 0.81,
+     "rr": 0.19,
+     "rule_id": "ICT-OB-01",
+     "rule_edge": 1.481,
+     "rule_t": 16.31,
+     "rule_n": 5347
+    }
+   ],
+   "exit_mode": "trail",
+   "trail_mult": 1.0,
+   "t1_role": "info",
+   "rr_role": "info",
+   "badges_ar": "2 إشارات · انفجارية · دولاري",
+   "rank": 5,
+   "trail_mode": "chandelier_atr",
+   "duration_days": 3,
+   "duration_ar": "٣ أيام",
+   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس الهدف على تاريخ القاعدة (n 2693)"
   },
   {
    "sym": "ARAB",
@@ -291,9 +456,9 @@
    "t1_pct": 0.35,
    "rr": 0.04,
    "rule_id": "ICT-MIT-01",
-   "rule_edge": 1.069,
-   "rule_t": 10.19,
-   "rule_n": 3969,
+   "rule_edge": 1.627,
+   "rule_t": 18.49,
+   "rule_n": 5403,
    "per_signal": [
     {
      "order": 1,
@@ -305,9 +470,9 @@
      "t1_pct": 0.35,
      "rr": 0.04,
      "rule_id": "ICT-MIT-01",
-     "rule_edge": 1.069,
-     "rule_t": 10.19,
-     "rule_n": 3969
+     "rule_edge": 1.627,
+     "rule_t": 18.49,
+     "rule_n": 5403
     }
    ],
    "exit_mode": "trail",
@@ -315,41 +480,66 @@
    "t1_role": "info",
    "rr_role": "info",
    "badges_ar": "1 إشارات · انفجارية",
-   "rank": 4,
+   "rank": 6,
+   "trail_mode": "chandelier_atr",
    "duration_days": 3,
    "duration_ar": "٣ أيام",
-   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس T1 على تاريخ القاعدة (n 3785)",
-   "trail_mode": "chandelier_atr"
-  }
- ],
- "definitions_verified": true,
- "generated_at": "2026-12-28T21:54:32+02:00",
- "updated_at": "2026-12-28T21:54:32+02:00",
- "content_hash": "8aac94a9f1dec2b468854cfd12eed6357468e41fde563eade19195b4f0fa98f2",
- "build_id": "8aac94a9f1de",
- "stamp_note_ar": "generated_at = لحظة الحفظ · content_hash/build_id = بصمة الصفوف (بتتغير مع أي تغيير محتوى حتى لو الوقت زي ما هو)",
- "duration_rule_ar": "duration_days = وسيط عدد الجلسات من الإشارة لحد لمس الهدف، مقاس على تاريخ القاعدة",
- "trail_mode_ar": "trail_mode = chandelier_atr: الوقف = أعلى قمة من الدخول − trail_mult×ATR14، بيتحرك لفوق بس",
- "removed": [
-  {
-   "sym": "OIH",
-   "source_tab": "burst-picks",
-   "removed_reason_ar": "support_too_close — المسافة للقاع أقل من 1×ATR14 (2.71٪)",
-   "rule_id": null
-  },
-  {
-   "sym": "RAYA",
-   "source_tab": "burst-picks",
-   "removed_reason_ar": "support_too_close — المسافة للقاع أقل من 1×ATR14 (3.82٪)",
-   "rule_id": null
+   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس الهدف على تاريخ القاعدة (n 3785)"
   },
   {
    "sym": "CERA",
-   "source_tab": "burst-picks",
-   "removed_reason_ar": "support_too_close — المسافة للقاع أقل من 1×ATR14 (0.97٪)",
-   "rule_id": null
+   "name_ar": "",
+   "signals": [
+    "انفجارية"
+   ],
+   "signal_count": 1,
+   "horizon": "الجلسة الجاية",
+   "horizons_all": [
+    "الجلسة الجاية"
+   ],
+   "entry": 0.933,
+   "stop": 0.9087,
+   "stop_pct": 2.6,
+   "risk_pct": 2.6,
+   "t1": 1.03,
+   "t1_pct": 10.4,
+   "rr": 4.0,
+   "rule_id": "ICT-OB-01",
+   "rule_edge": 1.481,
+   "rule_t": 16.31,
+   "rule_n": 5347,
+   "per_signal": [
+    {
+     "order": 1,
+     "horizon": "الجلسة الجاية",
+     "entry": 0.933,
+     "stop": 0.9087,
+     "stop_pct": 2.6,
+     "t1": 1.03,
+     "t1_pct": 10.4,
+     "rr": 4.0,
+     "rule_id": "ICT-OB-01",
+     "rule_edge": 1.481,
+     "rule_t": 16.31,
+     "rule_n": 5347
+    }
+   ],
+   "exit_mode": "trail",
+   "trail_mult": 1.0,
+   "t1_role": "info",
+   "rr_role": "info",
+   "badges_ar": "1 إشارات · انفجارية",
+   "rank": 7,
+   "trail_mode": "chandelier_atr",
+   "duration_days": 3,
+   "duration_ar": "٣ أيام",
+   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس الهدف على تاريخ القاعدة (n 2693)"
   }
  ],
- "removed_n": 3,
- "removed_rule_ar": "الصف بيتشال لو: الدعم (آخر قاع مؤكد) أقرب من 1×ATR14 من الدخول · أو القاعدة مش موجبة على الهندسة المختارة · أو مفيش قاع مؤكد تحت الدخول · أو مفيش شموع كافية"
+ "definitions_verified": true,
+ "generated_at": "2026-12-28T22:01:19+02:00",
+ "updated_at": "2026-12-28T22:01:19+02:00",
+ "content_hash": "7a1f74c986dcef9e4769a6c00724bcf04b3423c38d6b8272d98a81dbfe40465f",
+ "build_id": "7a1f74c986dc",
+ "stamp_note_ar": "generated_at = لحظة الحفظ · content_hash/build_id = بصمة الصفوف (بتتغير مع أي تغيير محتوى حتى لو الوقت زي ما هو)"
 }

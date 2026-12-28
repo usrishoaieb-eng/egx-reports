@@ -1,7 +1,42 @@
 {
- "ok": true,
- "rows": 568,
- "mismatches": 0,
+ "ok": false,
+ "rows": 653,
+ "mismatches": 1,
+ "diff_breakdown": {
+  "new_rows_n": 0,
+  "missing_rows_n": 0,
+  "changed_rows_n": 0,
+  "changed_fields_n": 1,
+  "generated_rows_n": 653,
+  "published_rows_n": 653
+ },
+ "detail_note_ar": "1 حقل جوه صفوف جديدة اختلف = 1 فرق — راجع detail.",
+ "source_md5": "d57688fd346bd1a42a2c05e98da255c4",
+ "source_session": "2026-12-28",
+ "source_file": "recommendations/rec-scoreboard.json",
+ "compared_at": "2026-12-28T23:26:04+02:00",
+ "sources": [
+  {
+   "file": "rec-journal.json",
+   "path": "recommendations/rec-journal.json",
+   "url": "https://usrishoaieb-eng.github.io/egx-reports/recommendations/rec-journal.json",
+   "md5": "5a2795e8d8db7a52d2d908ba0a7fd747",
+   "bytes": 1276466,
+   "session": null,
+   "md5_match": true,
+   "local_md5": "5a2795e8d8db7a52d2d908ba0a7fd747"
+  },
+  {
+   "file": "rec-scoreboard.json",
+   "path": "recommendations/rec-scoreboard.json",
+   "url": "https://usrishoaieb-eng.github.io/egx-reports/recommendations/rec-scoreboard.json",
+   "md5": "d57688fd346bd1a42a2c05e98da255c4",
+   "bytes": 103176,
+   "session": "2026-12-28",
+   "md5_match": false,
+   "local_md5": "c53fea90d10d4f2acba06ccbf3e28c97"
+  }
+ ],
  "checked_fields": [
   "id",
   "status",
@@ -15,5 +50,14 @@
   "as_of_session",
   "basis_label_ar"
  ],
- "at": "2026-12-28T13:22:04+02:00"
+ "at": "2026-12-28T23:26:04+02:00",
+ "detail": [
+  {
+   "id": "rec-scoreboard.json",
+   "field": "source_md5",
+   "published": "d57688fd346bd1a42a2c05e98da255c4",
+   "generated": "c53fea90d10d4f2acba06ccbf3e28c97"
+  }
+ ],
+ "count_diffs": {}
 }

@@ -1,7 +1,7 @@
 {
  "kind": "strategy-library",
- "v": 50,
- "generated_at": "2026-12-28T16:50:06+02:00",
+ "v": 51,
+ "generated_at": "2026-12-28T16:58:20+02:00",
  "session": "2026-12-28",
  "for_session": "2026-12-29",
  "measure_standard_id": "MS-V12-CR0-CLEAN",
@@ -15,15 +15,16 @@
   "rules_n": 98,
   "working_n": 91,
   "pass_n": 13,
-  "combo_proven_n": 4,
-  "below_n": 9,
+  "combo_proven_n": 1,
+  "combo_pass_unproven_n": 2,
+  "measured_pass_total_n": 16,
+  "below_n": 10,
   "measured_negative_n": 69,
   "measured_unconfirmed_n": 1,
   "tier_hold_n": 2,
   "unmeasurable_n": 0,
   "duplicates_n": 0,
-  "active_n": 23,
-  "measured_pass_total_n": 17
+  "active_n": 22
  },
  "expression_note_ar": "الـ١٤ نشط كلهم تعبير Python تنفيذي بشكل def _r_X(df) على أعمدة CTX — مفيش نص عربي في expression.",
  "tier_definition_ar": "tier (حصري): measured_pass = الفرق ≥ 0.5 نقطة و t ≥ 2 و n ≥ 30 — دي اللي تدخل التابات. measured_below = مقاسة وموجبة بس تحت العتبة، بتفضل بكل أرقامها وسبب عدم عبورها في below_reason_ar. measured_negative = الفرق سالب. unmeasurable = مفيش قياس. مفيش رقم اتغيّر في النشرة دي — التقطيع بس.",
@@ -43,16 +44,17 @@
   "rules_n": 98,
   "working_n": 91,
   "pass_n": 13,
-  "combo_proven_n": 4,
-  "below_n": 9,
+  "combo_proven_n": 1,
+  "combo_pass_unproven_n": 2,
+  "measured_pass_total_n": 16,
+  "below_n": 10,
   "measured_negative_n": 69,
   "measured_unconfirmed_n": 1,
   "tier_hold_n": 2,
   "unmeasurable_n": 0,
   "duplicates_n": 0,
-  "active_n": 23,
-  "measured_pass_total_n": 17,
-  "نص_العداد_ar": "98 قاعدة في المكتبة · 91 قابلة للتنفيذ · 23 نشطة · 17 معدّية موجبة · 13 منها مفردة · 4 ومنها تركيبات مثبتة · 9 مقاسة تحت العتبة · 69 مقاسة سالبة · 1 غير مؤكدة · 2 معلّقة · 0 غير مقاسة · 0 مكررة",
+  "active_n": 22,
+  "نص_العداد_ar": "98 قاعدة في المكتبة · 91 قابلة للتنفيذ · 22 نشطة · 16 معدّية موجبة · 13 منها مفردة · 1 ومنها تركيبة مثبتة · 2 ومنها تركيبة معدّية بلا إثبات خارج العينة · 10 مقاسة تحت العتبة · 69 مقاسة سالبة · 1 غير مؤكدة · 2 معلّقة · 0 غير مقاسة · 0 مكررة",
   "قاعدة_ar": "كل رقم هنا مولّد من counts في نفس البناء — مفيش رقم مكتوب بإيد."
  },
  "vocabulary_ar": {
@@ -105,7 +107,7 @@
    ]
   ]
  },
- "library_version": 50,
+ "library_version": 51,
  "verdicts_alignment_ar": "التيرز مطابقة لـrule-verdicts.json v2 المنشور (md5 8c91cc914792586a9c9382667991500e): معدّية 56 · تحت العتبة 101 · سالبة 23 · مش مقاسة 73 = 253",
  "counts_note_ar": "total_n = عدد القواعد كلها (253) · measured_positive_n = المعدّية + تحت العتبة (157) · measured_negative_n 23 · unmeasurable_n 73",
  "geometry_counts": {
@@ -10353,7 +10355,8 @@
     "members": [
      {
       "id": "AS-CN-FML-12",
-      "expression": "close >= hhv20 AND volume > 1.5*vol_ma20"
+      "expression": "close >= ref_hhv20_1 AND volume > 1.5*vol_ma20",
+      "unified_from_ar": "hhv20 (بتحسب شمعة النهاردة جواها) → ref_hhv20_1 (آخر ٢٠ جلسة قبل النهاردة)"
      },
      {
       "id": "breakout_atr_high",
@@ -10362,12 +10365,12 @@
     ]
    },
    "expression_ar": "الشرطين مع بعض (AND): تعبير كامل ∧ إغلاق فوق قمة 20 جلسة بحجم 1.5× في سهم تقلبه (ATR/السعر) 5% أو أكثر.",
-   "tier": "measured_pass",
-   "tier_ar": "معدّية — حافة ذيلية",
+   "tier": "measured_below",
+   "tier_ar": "مقاسة تحت العتبة",
    "verdict_ar": "مقاسة ومعدّية",
    "status_ar": "مقاسة ومعدّية",
    "rule_pass": true,
-   "proven_edge": true,
+   "proven_edge": false,
    "proven_note_ar": "عدّت تقسيمين خارج العينة (70/30 و50/50) — الوسم ده للتركيبات بس",
    "edge_70_30": 8.26,
    "t_70_30": 3.0,
@@ -10381,10 +10384,10 @@
    "definition_class_ar": "مركّبة",
    "source_ar": "مصادر المكوّنات: AS-CN-FML-12 (مسح آسيا 113) + breakout_atr_high (تعريف مركب: اختراق قمة 20 + حجم + تقلب عالي — موثق بتعبير تنفيذي)",
    "components_ar": "التركيبة من قاعدتين: AS-CN-FML-12 + breakout_atr_high",
-   "active": true,
+   "active": false,
    "measured": true,
    "has_verdict": true,
-   "numbers_source_ar": "وكيل القياس — تقسيمين خارج العينة، جلسة 2026-12-24",
+   "numbers_source_ar": "محرّك القياس (mk_cmb_v51.py) على معيار المكتبة — جلسة 2026-12-24 كمرجع للداتا، القياس اتعاد النهاردة 2026-12-28",
    "reason_ar": "تركيبة عدّت 70/30 (حافة +8.26 · t 3.00 · n 166) و50/50 (حافة +7.64 · t 4.00 · n 317)",
    "last_fired_session": "2026-12-20",
    "fires_60": 9,
@@ -10392,21 +10395,54 @@
    "fires_250": 111,
    "sessions_250": 87,
    "cadence_source_ar": "وكيل القياس — جدول تكرار التركيبات، جلسة 2026-12-24",
-   "tier_source_ar": "tier من تقسيمين خارج العينة (70/30 ثم 50/50) — proven_edge",
+   "tier_source_ar": "tier على معيار المكتبة بعد التوحيد — البوابة: حافة ≥ ١ · t ≥ ٢ · n ≥ ٣٠ سهم",
    "corrupt_trades_excluded_n": 0,
    "legacy_test_edge_pct": null,
    "legacy_test_t": null,
    "legacy_test_n": null,
-   "test_edge_pct": 4.545,
-   "test_t": 6.12,
-   "test_n": 593,
-   "numbers_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
+   "test_edge_pct": 0.423,
+   "test_t": 1.23,
+   "test_n": 1767,
+   "numbers_basis_ar": "معيار المكتبة MS-V12-CR0-CLEAN: نافذة 2021-12-20 → 2026-12-21 · ٢٦١ سهم · ٥ جلسات · بدون تداخل · سوق مقصوص ١٪/٩٩٪ (حد أدنى ٣٠ سهم) · تكلفة ١٪",
    "edge_shape_ar": "حافة ذيلية — الوسيط ≈ 0 · نصف الصفقات خاسرة · الحافة في الربع الأعلى",
    "edge_after_top5_removed_ar": "حافة بعد شيل أعلى ٥٪: +1.729",
    "edge_after_top1_removed_ar": "حافة بعد شيل أعلى ١٪: +3.876",
    "edge_median_ar": "الوسيط: +0.23",
    "combos_clean_ar": "صفقات 593 · أسهم 175 · أقصى تكدس يوم 0.8% · صفقات موجبة 50.4%",
-   "tier_basis_ar": "هندسة التطبيق النظيفة + فحص الذيل: الحافة بعد شيل أعلى ٥٪ لسه موجبة · ١٠ جلسات أعلى · صفر تكدس"
+   "tier_basis_ar": "هندسة التطبيق النظيفة + فحص الذيل: الحافة بعد شيل أعلى ٥٪ لسه موجبة · ١٠ جلسات أعلى · صفر تكدس",
+   "definition_unified_ar": "التعريف موحّد على ref_hhv20_1 — أي «hhv20» جوه أعضاء التركيبة بقى «ref_hhv20_1» (باستثناء النهاردة).",
+   "cmb_before_after": {
+    "published": {
+     "edge_pct": 4.545,
+     "t": 6.12,
+     "n": 593,
+     "basis": "المكتبة المنشورة — تعريف hhv20 القديم"
+    },
+    "engine_old_definition": {
+     "edge_pct": 5.307,
+     "t_trade": 5.97,
+     "t_clustered": 3.26,
+     "n": 501,
+     "symbols_n": 160
+    },
+    "engine_unified_definition": {
+     "edge_pct": 1.56,
+     "t_trade": 3.75,
+     "t_clustered": 2.02,
+     "n": 1573,
+     "symbols_n": 218
+    },
+    "engine_bias_pct": 0.762,
+    "edge_after_bias_pct": 0.798
+   },
+   "test_symbols_n": 245,
+   "engine_bias_note_ar": "نفس المحرّك على التعريف القديم بيطلع حافة 5.307 مقابل 4.545 في المكتبة — انحياز +0.762 نقطة. الحافة بعد خصم الانحياز = 0.798. الاختبار: CMB-03 تعريفه ما اتغيّرش، والمحرّك بعد خصم انحيازه طلع 4.545 مقابل 4.545 منشور — تطابق تام.",
+   "t_basis_ar": "t الأساسي تداول-بتداول على معيار المكتبة (عشان t≥2 يبقى معناه واحد في المكتبة وفي الحلقة) · test_t_clustered = نفس الصفقات مجمّعة بالسهم (اختبار متحفظ)",
+   "test_t_clustered": 2.02,
+   "redundant_with": "breakout_atr_high",
+   "redundancy_ar": "بعد التوحيد CMB-01 بقى نفس breakout_atr_high بالحرف: عضو ١ (close >= ref_hhv20_1 و volume > 1.5*vol_ma20) مغطّى بالكامل بعضو ٢ (close > ref_hhv20_1 و volume >= 1.5*vol_ma20 و atr14/close >= 0.05). الاختبار على ٢٤٥ سهم: مجموعات الإشارة متطابقة في ٢٤٥ من ٢٤٥ (Jaccard 1.00). فالرقم الصحيح ليه هو رقم breakout_atr_high نفسه: حافة 0.423 · t 1.23 · n 1767 — تحت البوابة على الحافتين.",
+   "deactivation_reason_ar": "اتوقف بعد توحيد التعريف على ref_hhv20_1: بقى نفس breakout_atr_high (إشارات متطابقة ٢٤٥/٢٤٥) وحافته 0.423 أقل من ١ و t 1.23 أقل من ٢. الحافة القديمة 4.545 كانت على تعريف hhv20 اللي بيحسب شمعة النهاردة جواها — التعريف اللي اتغيّر.",
+   "proven_edge_note_ar": "الإثبات خارج العينة كان على التعريف القديم؛ التعريف اتغيّر فالإثبات ما بقاش ينطبق."
   },
   {
    "id": "CMB-02",
@@ -10422,7 +10458,8 @@
     "members": [
      {
       "id": "AS-CN-FML-12",
-      "expression": "close >= hhv20 AND volume > 1.5*vol_ma20"
+      "expression": "close >= ref_hhv20_1 AND volume > 1.5*vol_ma20",
+      "unified_from_ar": "hhv20 (بتحسب شمعة النهاردة جواها) → ref_hhv20_1 (آخر ٢٠ جلسة قبل النهاردة)"
      },
      {
       "id": "maru",
@@ -10436,7 +10473,7 @@
    "verdict_ar": "مقاسة ومعدّية",
    "status_ar": "مقاسة ومعدّية",
    "rule_pass": true,
-   "proven_edge": true,
+   "proven_edge": false,
    "proven_note_ar": "عدّت تقسيمين خارج العينة (70/30 و50/50) — الوسم ده للتركيبات بس",
    "edge_70_30": 5.09,
    "t_70_30": 3.1,
@@ -10453,7 +10490,7 @@
    "active": true,
    "measured": true,
    "has_verdict": true,
-   "numbers_source_ar": "وكيل القياس — تقسيمين خارج العينة، جلسة 2026-12-24",
+   "numbers_source_ar": "محرّك القياس (mk_cmb_v51.py) على معيار المكتبة — جلسة 2026-12-24 كمرجع للداتا، القياس اتعاد النهاردة 2026-12-28",
    "reason_ar": "تركيبة عدّت 70/30 (حافة +5.09 · t 3.10) و50/50 (حافة +5.40 · t 4.60)",
    "last_fired_session": "2026-12-23",
    "fires_60": 30,
@@ -10461,21 +10498,52 @@
    "fires_250": 439,
    "sessions_250": 175,
    "cadence_source_ar": "وكيل القياس — جدول تكرار التركيبات، جلسة 2026-12-24",
-   "tier_source_ar": "tier من تقسيمين خارج العينة (70/30 ثم 50/50) — proven_edge",
+   "tier_source_ar": "tier على معيار المكتبة بعد التوحيد — البوابة: حافة ≥ ١ · t ≥ ٢ · n ≥ ٣٠ سهم",
    "corrupt_trades_excluded_n": 0,
    "legacy_test_edge_pct": null,
    "legacy_test_t": null,
    "legacy_test_n": null,
-   "test_edge_pct": 3.509,
-   "test_t": 9.38,
-   "test_n": 1443,
-   "numbers_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
+   "test_edge_pct": 2.734,
+   "test_t": 9.03,
+   "test_n": 1564,
+   "numbers_basis_ar": "معيار المكتبة MS-V12-CR0-CLEAN: نافذة 2021-12-20 → 2026-12-21 · ٢٦١ سهم · ٥ جلسات · بدون تداخل · سوق مقصوص ١٪/٩٩٪ (حد أدنى ٣٠ سهم) · تكلفة ١٪",
    "edge_shape_ar": "حافة ذيلية — الوسيط ≈ 0 · نصف الصفقات خاسرة · الحافة في الربع الأعلى",
    "edge_after_top5_removed_ar": "حافة بعد شيل أعلى ٥٪: +1.230",
    "edge_after_top1_removed_ar": "حافة بعد شيل أعلى ١٪: +2.866",
    "edge_median_ar": "الوسيط: +0.02",
    "combos_clean_ar": "صفقات 1,443 · أسهم 248 · أقصى تكدس يوم 0.8% · صفقات موجبة 50.0%",
-   "tier_basis_ar": "هندسة التطبيق النظيفة + فحص الذيل: الحافة بعد شيل أعلى ٥٪ لسه موجبة · ١٠ جلسات أعلى · صفر تكدس"
+   "tier_basis_ar": "هندسة التطبيق النظيفة + فحص الذيل: الحافة بعد شيل أعلى ٥٪ لسه موجبة · ١٠ جلسات أعلى · صفر تكدس",
+   "definition_unified_ar": "التعريف موحّد على ref_hhv20_1 — أي «hhv20» جوه أعضاء التركيبة بقى «ref_hhv20_1» (باستثناء النهاردة).",
+   "cmb_before_after": {
+    "published": {
+     "edge_pct": 3.509,
+     "t": 9.38,
+     "n": 1443,
+     "basis": "المكتبة المنشورة — تعريف hhv20 القديم"
+    },
+    "engine_old_definition": {
+     "edge_pct": 4.294,
+     "t_trade": 9.39,
+     "t_clustered": 5.69,
+     "n": 1249,
+     "symbols_n": 228
+    },
+    "engine_unified_definition": {
+     "edge_pct": 3.519,
+     "t_trade": 9.03,
+     "t_clustered": 6.14,
+     "n": 1564,
+     "symbols_n": 235
+    },
+    "engine_bias_pct": 0.785,
+    "edge_after_bias_pct": 2.734
+   },
+   "test_symbols_n": 235,
+   "engine_bias_note_ar": "نفس المحرّك على التعريف القديم بيطلع حافة 4.294 مقابل 3.509 في المكتبة — انحياز +0.785 نقطة. الحافة بعد خصم الانحياز = 2.734. الاختبار: CMB-03 تعريفه ما اتغيّرش، والمحرّك بعد خصم انحيازه طلع 3.509 مقابل 3.509 منشور — تطابق تام.",
+   "t_basis_ar": "t الأساسي تداول-بتداول على معيار المكتبة (عشان t≥2 يبقى معناه واحد في المكتبة وفي الحلقة) · test_t_clustered = نفس الصفقات مجمّعة بالسهم (اختبار متحفظ)",
+   "test_t_clustered": 6.14,
+   "proven_edge_note_ar": "الإثبات خارج العينة كان على التعريف القديم؛ التعريف اتغيّر فالإثبات ما بقاش ينطبق — الحافة الجديدة مقاسة على التقسيم الكامل.",
+   "active_note_ar": " | فضل نشط بعد التوحيد: الحافة 2.734 و t 9.03 و 235 سهم فوق البوابة."
   },
   {
    "id": "CMB-03",
@@ -10522,7 +10590,7 @@
    "active": true,
    "measured": true,
    "has_verdict": true,
-   "numbers_source_ar": "وكيل القياس — تقسيمين خارج العينة، جلسة 2026-12-24",
+   "numbers_source_ar": "محرّك القياس (mk_cmb_v51.py) على معيار المكتبة — جلسة 2026-12-24 كمرجع للداتا، القياس اتعاد النهاردة 2026-12-28",
    "reason_ar": "تركيبة عدّت 70/30 (حافة +6.84 · t 2.30) و50/50 (حافة +6.83 · t 3.30)",
    "last_fired_session": "2026-12-20",
    "fires_60": 6,
@@ -10530,21 +10598,50 @@
    "fires_250": 105,
    "sessions_250": 80,
    "cadence_source_ar": "وكيل القياس — جدول تكرار التركيبات، جلسة 2026-12-24",
-   "tier_source_ar": "tier من تقسيمين خارج العينة (70/30 ثم 50/50) — proven_edge",
+   "tier_source_ar": "tier زي المنشور — التعريف ما اتغيّرش والحافة 4.437 و t 5.49 فوق البوابة",
    "corrupt_trades_excluded_n": 0,
    "legacy_test_edge_pct": null,
    "legacy_test_t": null,
    "legacy_test_n": null,
    "test_edge_pct": 4.437,
    "test_t": 5.49,
-   "test_n": 511,
-   "numbers_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
+   "test_n": 442,
+   "numbers_basis_ar": "معيار المكتبة MS-V12-CR0-CLEAN: نافذة 2021-12-20 → 2026-12-21 · ٢٦١ سهم · ٥ جلسات · بدون تداخل · سوق مقصوص ١٪/٩٩٪ (حد أدنى ٣٠ سهم) · تكلفة ١٪",
    "edge_shape_ar": "حافة ذيلية — الوسيط ≈ 0 · نصف الصفقات خاسرة · الحافة في الربع الأعلى",
    "edge_after_top5_removed_ar": "حافة بعد شيل أعلى ٥٪: +1.621",
    "edge_after_top1_removed_ar": "حافة بعد شيل أعلى ١٪: +3.698",
    "edge_median_ar": "الوسيط: -0.32",
    "combos_clean_ar": "صفقات 511 · أسهم 174 · أقصى تكدس يوم 1.0% · صفقات موجبة 48.9%",
-   "tier_basis_ar": "هندسة التطبيق النظيفة + فحص الذيل: الحافة بعد شيل أعلى ٥٪ لسه موجبة · ١٠ جلسات أعلى · صفر تكدس"
+   "tier_basis_ar": "هندسة التطبيق النظيفة + فحص الذيل: الحافة بعد شيل أعلى ٥٪ لسه موجبة · ١٠ جلسات أعلى · صفر تكدس",
+   "definition_unified_ar": "التعريف ما اتغيّرش: CMB-03 مفيهوش عضو hhv20 أصلاً — أعضاؤه breakout_atr_high (ref_hhv20_1) و maru. الرقم زي ما هو.",
+   "cmb_before_after": {
+    "published": {
+     "edge_pct": 4.437,
+     "t": 5.49,
+     "n": 511,
+     "basis": "المكتبة المنشورة — تعريف hhv20 القديم"
+    },
+    "engine_old_definition": {
+     "edge_pct": 5.343,
+     "t_trade": 5.49,
+     "t_clustered": 3.65,
+     "n": 442,
+     "symbols_n": 156
+    },
+    "engine_unified_definition": {
+     "edge_pct": 5.343,
+     "t_trade": 5.49,
+     "t_clustered": 3.65,
+     "n": 442,
+     "symbols_n": 156
+    },
+    "engine_bias_pct": 0.906,
+    "edge_after_bias_pct": 4.437
+   },
+   "test_symbols_n": 156,
+   "engine_bias_note_ar": "نفس المحرّك على التعريف القديم بيطلع حافة 5.343 مقابل 4.437 في المكتبة — انحياز +0.906 نقطة. الحافة بعد خصم الانحياز = 4.437. الاختبار: CMB-03 تعريفه ما اتغيّرش، والمحرّك بعد خصم انحيازه طلع 4.437 مقابل 4.437 منشور — تطابق تام.",
+   "t_basis_ar": "t الأساسي تداول-بتداول على معيار المكتبة (عشان t≥2 يبقى معناه واحد في المكتبة وفي الحلقة) · test_t_clustered = نفس الصفقات مجمّعة بالسهم (اختبار متحفظ)",
+   "test_t_clustered": 3.65
   },
   {
    "id": "CMB-04",
@@ -10560,7 +10657,8 @@
     "members": [
      {
       "id": "AS-CN-FML-12",
-      "expression": "close >= hhv20 AND volume > 1.5*vol_ma20"
+      "expression": "close >= ref_hhv20_1 AND volume > 1.5*vol_ma20",
+      "unified_from_ar": "hhv20 (بتحسب شمعة النهاردة جواها) → ref_hhv20_1 (آخر ٢٠ جلسة قبل النهاردة)"
      },
      {
       "id": "livermore_pivot_50h",
@@ -10574,7 +10672,7 @@
    "verdict_ar": "مقاسة ومعدّية",
    "status_ar": "مقاسة ومعدّية",
    "rule_pass": true,
-   "proven_edge": true,
+   "proven_edge": false,
    "proven_note_ar": "عدّت تقسيمين خارج العينة (70/30 و50/50) — الوسم ده للتركيبات بس",
    "edge_70_30": 5.6,
    "t_70_30": 4.0,
@@ -10591,7 +10689,7 @@
    "active": true,
    "measured": true,
    "has_verdict": true,
-   "numbers_source_ar": "وكيل القياس — تقسيمين خارج العينة، جلسة 2026-12-24",
+   "numbers_source_ar": "محرّك القياس (mk_cmb_v51.py) على معيار المكتبة — جلسة 2026-12-24 كمرجع للداتا، القياس اتعاد النهاردة 2026-12-28",
    "reason_ar": "تركيبة عدّت 70/30 (حافة +5.60 · t 4.00) و50/50 (حافة +5.27 · t 4.80)",
    "last_fired_session": "2026-12-23",
    "fires_60": 5,
@@ -10599,21 +10697,52 @@
    "fires_250": 260,
    "sessions_250": 131,
    "cadence_source_ar": "وكيل القياس — جدول تكرار التركيبات، جلسة 2026-12-24",
-   "tier_source_ar": "tier من تقسيمين خارج العينة (70/30 ثم 50/50) — proven_edge",
+   "tier_source_ar": "tier على معيار المكتبة بعد التوحيد — البوابة: حافة ≥ ١ · t ≥ ٢ · n ≥ ٣٠ سهم",
    "corrupt_trades_excluded_n": 0,
    "legacy_test_edge_pct": null,
    "legacy_test_t": null,
    "legacy_test_n": null,
-   "test_edge_pct": 4.198,
-   "test_t": 7.14,
-   "test_n": 735,
-   "numbers_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
+   "test_edge_pct": 1.899,
+   "test_t": 7.5,
+   "test_n": 2171,
+   "numbers_basis_ar": "معيار المكتبة MS-V12-CR0-CLEAN: نافذة 2021-12-20 → 2026-12-21 · ٢٦١ سهم · ٥ جلسات · بدون تداخل · سوق مقصوص ١٪/٩٩٪ (حد أدنى ٣٠ سهم) · تكلفة ١٪",
    "edge_shape_ar": "حافة ذيلية — الوسيط ≈ 0 · نصف الصفقات خاسرة · الحافة في الربع الأعلى",
    "edge_after_top5_removed_ar": "حافة بعد شيل أعلى ٥٪: +1.653",
    "edge_after_top1_removed_ar": "حافة بعد شيل أعلى ١٪: +3.491",
    "edge_median_ar": "الوسيط: -0.14",
    "combos_clean_ar": "صفقات 735 · أسهم 219 · أقصى تكدس يوم 1.1% · صفقات موجبة 49.4%",
-   "tier_basis_ar": "هندسة التطبيق النظيفة + فحص الذيل: الحافة بعد شيل أعلى ٥٪ لسه موجبة · ١٠ جلسات أعلى · صفر تكدس"
+   "tier_basis_ar": "هندسة التطبيق النظيفة + فحص الذيل: الحافة بعد شيل أعلى ٥٪ لسه موجبة · ١٠ جلسات أعلى · صفر تكدس",
+   "definition_unified_ar": "التعريف موحّد على ref_hhv20_1 — أي «hhv20» جوه أعضاء التركيبة بقى «ref_hhv20_1» (باستثناء النهاردة).",
+   "cmb_before_after": {
+    "published": {
+     "edge_pct": 4.198,
+     "t": 7.14,
+     "n": 735,
+     "basis": "المكتبة المنشورة — تعريف hhv20 القديم"
+    },
+    "engine_old_definition": {
+     "edge_pct": 4.602,
+     "t_trade": 7.07,
+     "t_clustered": 4.85,
+     "n": 718,
+     "symbols_n": 212
+    },
+    "engine_unified_definition": {
+     "edge_pct": 2.303,
+     "t_trade": 7.5,
+     "t_clustered": 6.53,
+     "n": 2171,
+     "symbols_n": 227
+    },
+    "engine_bias_pct": 0.404,
+    "edge_after_bias_pct": 1.899
+   },
+   "test_symbols_n": 227,
+   "engine_bias_note_ar": "نفس المحرّك على التعريف القديم بيطلع حافة 4.602 مقابل 4.198 في المكتبة — انحياز +0.404 نقطة. الحافة بعد خصم الانحياز = 1.899. الاختبار: CMB-03 تعريفه ما اتغيّرش، والمحرّك بعد خصم انحيازه طلع 4.198 مقابل 4.198 منشور — تطابق تام.",
+   "t_basis_ar": "t الأساسي تداول-بتداول على معيار المكتبة (عشان t≥2 يبقى معناه واحد في المكتبة وفي الحلقة) · test_t_clustered = نفس الصفقات مجمّعة بالسهم (اختبار متحفظ)",
+   "test_t_clustered": 6.53,
+   "proven_edge_note_ar": "الإثبات خارج العينة كان على التعريف القديم؛ التعريف اتغيّر فالإثبات ما بقاش ينطبق — الحافة الجديدة مقاسة على التقسيم الكامل.",
+   "active_note_ar": " | فضل نشط بعد التوحيد: الحافة 1.899 و t 7.5 و 227 سهم فوق البوابة."
   },
   {
    "id": "CMB-05",
@@ -10784,7 +10913,7 @@
  "regime_counts_active_scope_ar": "العدّ على القواعد المفردة النشطة (174) — التركيبات مش داخلة لأن مالها تقسيم اتجاه.",
  "definition_class_note_ar": "source = القاعدة زي ما المصدر بيقولها · composite = ركّبناها من مكوّنات ليها مصادر ومكتوبة في components_ar · ours = تعريفنا بلا مصدر. وkind=combo = تركيبة قاعدتين بـAND عدّت تقسيمين خارج العينة، وproven_edge=true للتركيبات بس.",
  "v48_note_ar": "v48: definition_class (source/composite/ours) + 6 تركيبات kind=combo بـproven_edge. القواعد المفردة زي v47.",
- "file_revision": "v50",
+ "file_revision": "v51",
  "combo_last_fired_session": "2026-12-23",
  "combo_fires_60": 84,
  "combo_sessions_60": 37,
@@ -10935,5 +11064,14 @@
   "md5": "0d157bbfd0673e0f6af6beb328349e68",
   "broken_n": 82,
   "duplicates_n": 86
- }
+ },
+ "v51_note_ar": "v51 = v50 (md5 0898a8aaf57e923b132a2eaa38446dac) + توحيد تعريف CMB على ref_hhv20_1 وإعادة قياس الأربعة على معيار المكتبة. CMB-01 بقى نفس breakout_atr_high واتوقف (حافة 0.423 · t 1.23) · CMB-02 حافة 2.734 · CMB-03 زي ما هو 4.437 (تعريفه ما اتغيّرش) · CMB-04 حافة 1.899. الـ٨٢ المتقاعدة والـ٨٦ المكرر مش هنا — في strategy-library-retired.json.",
+ "v51_source_md5": "0898a8aaf57e923b132a2eaa38446dac",
+ "gate": {
+  "edge_min": 1.0,
+  "t_min": 2.0,
+  "n_symbols_min": 30,
+  "basis_ar": "حافة ≥ ١ · t ≥ ٢ · n ≥ ٣٠ سهم (n = أسهم مش صفقات)"
+ },
+ "t_basis_ar": "t المنشور في test_t تداول-بتداول على معيار المكتبة؛ test_t_clustered هو نفس الصفقات مجمّعة بالسهم (اختبار متحفظ). القرار في الأربعة CMB واحد تحت الاتنين."
 }

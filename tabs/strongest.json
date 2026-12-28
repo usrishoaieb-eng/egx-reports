@@ -106,7 +106,11 @@
    "t1_role": "info",
    "rr_role": "info",
    "badges_ar": "4 إشارات · انفجارية · بعد بكره · لحد ٥٪ · دولاري",
-   "rank": 1
+   "rank": 1,
+   "duration_days": 3,
+   "duration_ar": "٣ أيام",
+   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس T1 على تاريخ القاعدة (n 3785)",
+   "trail_mode": "chandelier_atr"
   },
   {
    "sym": "GBCO",
@@ -182,7 +186,11 @@
    "t1_role": "info",
    "rr_role": "info",
    "badges_ar": "3 إشارات · انفجارية · بعد بكره · دولاري",
-   "rank": 2
+   "rank": 2,
+   "duration_days": 3,
+   "duration_ar": "٣ أيام",
+   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس T1 على تاريخ القاعدة (n 2693)",
+   "trail_mode": "chandelier_atr"
   },
   {
    "sym": "PHAR",
@@ -258,7 +266,11 @@
    "t1_role": "info",
    "rr_role": "info",
    "badges_ar": "3 إشارات · انفجارية · بعد بكره · دولاري",
-   "rank": 3
+   "rank": 3,
+   "duration_days": 3,
+   "duration_ar": "٣ أيام",
+   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس T1 على تاريخ القاعدة (n 2693)",
+   "trail_mode": "chandelier_atr"
   },
   {
    "sym": "ARAB",
@@ -303,13 +315,41 @@
    "t1_role": "info",
    "rr_role": "info",
    "badges_ar": "1 إشارات · انفجارية",
-   "rank": 4
+   "rank": 4,
+   "duration_days": 3,
+   "duration_ar": "٣ أيام",
+   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس T1 على تاريخ القاعدة (n 3785)",
+   "trail_mode": "chandelier_atr"
   }
  ],
  "definitions_verified": true,
- "generated_at": "2026-12-28T21:50:38+02:00",
- "updated_at": "2026-12-28T21:50:38+02:00",
- "content_hash": "5285a0ea803ae8db91ae07a0f6cdeffb4bdc8625d94ba75b8b69a2585ed4b2b6",
- "build_id": "5285a0ea803a",
- "stamp_note_ar": "generated_at = لحظة الحفظ · content_hash/build_id = بصمة الصفوف (بتتغير مع أي تغيير محتوى حتى لو الوقت زي ما هو)"
+ "generated_at": "2026-12-28T21:54:32+02:00",
+ "updated_at": "2026-12-28T21:54:32+02:00",
+ "content_hash": "8aac94a9f1dec2b468854cfd12eed6357468e41fde563eade19195b4f0fa98f2",
+ "build_id": "8aac94a9f1de",
+ "stamp_note_ar": "generated_at = لحظة الحفظ · content_hash/build_id = بصمة الصفوف (بتتغير مع أي تغيير محتوى حتى لو الوقت زي ما هو)",
+ "duration_rule_ar": "duration_days = وسيط عدد الجلسات من الإشارة لحد لمس الهدف، مقاس على تاريخ القاعدة",
+ "trail_mode_ar": "trail_mode = chandelier_atr: الوقف = أعلى قمة من الدخول − trail_mult×ATR14، بيتحرك لفوق بس",
+ "removed": [
+  {
+   "sym": "OIH",
+   "source_tab": "burst-picks",
+   "removed_reason_ar": "support_too_close — المسافة للقاع أقل من 1×ATR14 (2.71٪)",
+   "rule_id": null
+  },
+  {
+   "sym": "RAYA",
+   "source_tab": "burst-picks",
+   "removed_reason_ar": "support_too_close — المسافة للقاع أقل من 1×ATR14 (3.82٪)",
+   "rule_id": null
+  },
+  {
+   "sym": "CERA",
+   "source_tab": "burst-picks",
+   "removed_reason_ar": "support_too_close — المسافة للقاع أقل من 1×ATR14 (0.97٪)",
+   "rule_id": null
+  }
+ ],
+ "removed_n": 3,
+ "removed_rule_ar": "الصف بيتشال لو: الدعم (آخر قاع مؤكد) أقرب من 1×ATR14 من الدخول · أو القاعدة مش موجبة على الهندسة المختارة · أو مفيش قاع مؤكد تحت الدخول · أو مفيش شموع كافية"
 }

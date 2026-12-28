@@ -1,0 +1,132 @@
+{
+ "v": 1,
+ "kind": "pattern-definitions",
+ "session": "2026-12-28",
+ "generated_at": "2026-12-28T23:55:25+02:00",
+ "source_ar": "محرك الأنماط نفسه — kit/kit/engine (build 416) المنسوخ من التطبيق حرفيًا. كل تعريف منقول من كود المحرك، مش من وصف.",
+ "no_lookahead_ar": "كل شرط بيستخدم شموع لحد t بس، والمحاور لازم تكون مؤكدة (pivot.conf <= t). مفيش استخدام لأي شمعة بعد t.",
+ "pivot_model_ar": "المحاور من zigzag: thr = max(0.04, 2.5*ATR14[t]/close[t]). في اتجاه صاعد بنتتبّع أعلى قمة ep؛ لما السعر ينزل تحت ep*(1-thr) بنسجّل محور H عند القمة (i=ei) وconf = الشمعة اللي أكّدته. وفي الهابط بالعكس لمحور L. lastP(P,t,n) = آخر n محور اتأكد عند أو قبل t.",
+ "params_ar": {
+  "atr_period": 14,
+  "zigzag_thr": "max(0.04, 2.5*ATR14/close)",
+  "rsi_period": 14,
+  "harmonic_tolerance": 0.04
+ },
+ "definitions": [
+  {
+   "id": "belt",
+   "name_ar": "Belt Hold صاعد",
+   "family": "شموع",
+   "direction": "up",
+   "engine": "pat3.js:21 · candles()",
+   "gates": [
+    "t >= 8",
+    "rng = h-l > 0",
+    "rng/c >= 0.01"
+   ],
+   "vars": {
+    "body": "|c-o|",
+    "lo": "min(o,c)-l (الذيل السفلي)",
+    "rng": "h-l",
+    "dn": "p.c / B[t-6].c - 1 <= -0.03 (سياق هابط)"
+   },
+   "condition": "dn && c > o && lo <= 0.05*rng && body >= 0.6*rng",
+   "means_ar": "شمعة صاعدة في سياق هابط، ذيلها السفلي ≤ ٥٪ من مداها وجسمها ≥ ٦٠٪."
+  },
+  {
+   "id": "abcd",
+   "name_ar": "هارمونيك ABCD صاعد",
+   "family": "هارمونيك",
+   "direction": "up",
+   "engine": "pat4.js:39",
+   "gates": [
+    "4 محاور متتالية H,L,H,L (A,B,C,D) مؤكدة",
+    "t - D.i <= 8",
+    "c > o",
+    "c > p.c"
+   ],
+   "vars": {
+    "AB": "A.p - B.p",
+    "BC": "C.p - B.p",
+    "CD": "C.p - D.p",
+    "ratio1": "BC/AB",
+    "ratio2": "CD/AB"
+   },
+   "condition": "AB>0 && BC>0 && CD>0 && 0.382<=BC/AB<=0.886 && 0.85<=CD/AB<=1.15 && |(D.i-C.i)-(B.i-A.i)| <= 0.5*(B.i-A.i)+3 && t-D.i<=8 && c>o && c>pc",
+   "means_ar": "قمة-قاع-قمة-قاع بتناسب فيبوناتشي (BC = ٣٨٫٢-٨٨٫٦٪ من AB، CD = ٨٥-١١٥٪ من AB) مع تناظر زمني، والتأكيد شمعة صاعدة خلال ٨ شموع من D."
+  },
+  {
+   "id": "bdiv",
+   "name_ar": "دايفرجنس صاعد (RSI)",
+   "family": "دايفرجنس",
+   "direction": "up",
+   "engine": "pat5.js:30 · at()",
+   "gates": [
+    "t >= 60",
+    "RSI14 على الإغلاقات",
+    "≥ محورين قاع مؤكدين (lastP(P,t,6) مصفّى للقيعان)",
+    "c > p.c"
+   ],
+   "vars": {
+    "l1": "القاع الأول",
+    "l2": "القاع الثاني",
+    "R": "RSI14"
+   },
+   "condition": "l2.p < l1.p*0.995 && 10 <= (l2.i-l1.i) <= 70 && R[l2.i] > R[l1.i] + 3 && R[l2.i] < 55 && t - l2.i <= 8 && c > pc",
+   "means_ar": "قاع أدنى في السعر وقاع أعلى في RSI14 بفارق ≥ ٣ نقاط، المسافة ١٠-٧٠ شمعة، والتأكيد خلال ٨ شموع، وRSI القاع الثاني تحت ٥٥."
+  },
+  {
+   "id": "hleo",
+   "name_ar": "هارمونيك Leonardo صاعد",
+   "family": "هارمونيك",
+   "direction": "up",
+   "engine": "pat6.js:129",
+   "gates": [
+    "t >= 45",
+    "٥ محاور متتالية X(L), A(H), B(L), C(H), D(L) مؤكدة (lastP(P,t,5))",
+    "t - D.i <= 8",
+    "c > o",
+    "c > p.c",
+    "xa,ab,bc,cd > 0"
+   ],
+   "vars": {
+    "xa": "A.p - X.p",
+    "ab": "A.p - B.p",
+    "bc": "C.p - B.p",
+    "cd": "C.p - D.p",
+    "xb": "ab/xa",
+    "ac": "bc/ab",
+    "bd": "cd/bc",
+    "xd": "(A.p - D.p)/xa",
+    "rg": "rg(v,a,c) = a <= v <= c",
+    "pt": "pt(v,a) = |v-a| <= 0.04"
+   },
+   "condition": "pt(xb,0.5) && rg(ac,0.382,0.886) && rg(bd,1.128,2.618) && pt(xd,0.786)",
+   "means_ar": "XB = ٠٫٥ ±٠٫٠٤ · AC = ٣٨٫٢-٨٨٫٦٪ · BD = ١١٢٫٨-٢٦١٫٨٪ · XD = ٠٫٧٨٦ ±٠٫٠٤."
+  },
+  {
+   "id": "hmgart",
+   "name_ar": "هارمونيك Max Gartley صاعد",
+   "family": "هارمونيك",
+   "direction": "up",
+   "engine": "pat6.js:131",
+   "gates": [
+    "t >= 45",
+    "٥ محاور متتالية X(L), A(H), B(L), C(H), D(L) مؤكدة",
+    "t - D.i <= 8",
+    "c > o",
+    "c > p.c",
+    "xa,ab,bc,cd > 0"
+   ],
+   "vars": {
+    "xb": "ab/xa",
+    "ac": "bc/ab",
+    "bd": "cd/bc",
+    "xd": "(A.p - D.p)/xa",
+    "rg": "rg(v,a,c) = a <= v <= c"
+   },
+   "condition": "rg(xb,0.382,0.618) && rg(ac,0.382,0.886) && rg(bd,1.128,2.236) && rg(xd,0.618,0.786)",
+   "means_ar": "XB = ٣٨٫٢-٦١٫٨٪ · AC = ٣٨٫٢-٨٨٫٦٪ · BD = ١١٢٫٨-٢٢٣٫٦٪ · XD = ٦١٫٨-٧٨٫٦٪."
+  }
+ ]
+}

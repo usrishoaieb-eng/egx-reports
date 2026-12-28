@@ -3,9 +3,9 @@
  "kind": "usd-picks",
  "tab": "usd",
  "tab_title_ar": "دولارية",
- "generated_at": "2026-12-28T18:12:59+02:00",
+ "generated_at": "2026-12-28T18:48:32+02:00",
  "at": "2026-12-28T18:12:59+02:00",
- "updated_at": "2026-12-28T18:12:59+02:00",
+ "updated_at": "2026-12-28T18:48:32+02:00",
  "session": "2026-12-28",
  "for_session": "2026-12-29",
  "universe_n": 101,
@@ -54,7 +54,7 @@
  ],
  "rules_note_ar": "t وn والحافة من المكتبة · القواعد اللي مالهاش قياس مش بتظهر كفلتر",
  "measure_source_ar": "عقد التنفيذ MC-V12-2.5ATR-1COST-H10: دخول على افتتاح الجلسة التالية · وقف 2.5×ATR14 بأرضية 2% · فجوة تحت الوقف تخرج بسعر الافتتاح · بلا هدف · أفق 10 جلسات · تكلفة 1%",
- "rank_rule_ar": "مرتب بـstrength = الحافة٪ × المدى٪ تنازليًا · rule_t كفاصل عند التساوي",
+ "rank_rule_ar": "مرتب بـp7_next_pct (احتمال +٧٪ في الجلسة اللي بعد الإشارة) تنازليًا · strength = الحافة٪×المدى٪ كفاصل تاني",
  "rate_ref": 54.1514,
  "chase_cap_pct": 2.0,
  "tab_note_ar": "284 سهم اتفحصوا، 3 كسروا نمط من الأنماط المقبولة بالقياس (قاعين مزدوج · رأس وكتفين مقلوب) على إغلاق 2026-12-28، 0 اتشالوا بسقف المطاردة 2% و1 بفحص السعر. الباقي 2: **2 في التاب** (منهم 2 متفعّل و0 لم يتفعّل)، و**0 في المراقبة** (مستواهم أبعد من 3% من السعر)، و**0 بره التاب** (ترتيبهم تحت أقوى 3).",
@@ -188,84 +188,17 @@
    "room_pct": 42.33,
    "strength": 37.293,
    "rank_reason_ar": "strength = الحافة٪ × المدى٪ = 0.881 × 42.33",
-   "rate_used": 54.1514
+   "rate_used": 54.1514,
+   "p5_next_pct": 17.91,
+   "p7_next_pct": 12.96,
+   "p10_next_pct": 6.71,
+   "base7": 3.63,
+   "lift7": 9.32,
+   "p_n": 5650,
+   "p_t": 20.81
   },
   {
    "rank": 2,
-   "sym": "EFID",
-   "symbol": "EFID",
-   "code": "EFID",
-   "name_ar": "ايديتا",
-   "rule_tier": "مؤكد",
-   "price": {
-    "egp": 22.75,
-    "usd": 0.420118
-   },
-   "price_bar_date": "2026-12-28",
-   "change_pct": {
-    "egp": 2.71,
-    "usd": 2.71
-   },
-   "change_pct_source_ar": "الجنيهي من إغلاق الجلسة السابقة لإغلاق ٢٨ · الدولاري من السلسلة الدولارية (إغلاق ÷ سعر الدولار في نفس الجلسة)",
-   "entry": {
-    "egp": 22.75,
-    "usd": 0.420118
-   },
-   "entry_usd": 0.420118,
-   "status": "متفعّل",
-   "stop": {
-    "egp": 21.4237,
-    "usd": 0.395626
-   },
-   "stop_usd": 0.395626,
-   "stop_pct": 5.83,
-   "stop_basis_ar": "2.5×ATR14 (أرضية ٢٪ · سقف ١٢٪) على السلسلة الدولارية",
-   "t1": 0.55575,
-   "t1_egp": 30.0946,
-   "t1_pct": 32.28,
-   "t1_source": "مساحة مفتوحة — ارتفاع آخر تأرجح 0.420118→0.284487",
-   "target_basis": "measured_move",
-   "open_sky": true,
-   "t1_levels_skipped_n": 0,
-   "atr14_usd": 0.009797,
-   "triggers": [
-    "rule_measured",
-    "rule_below",
-    "pivot_breakout"
-   ],
-   "trendline": null,
-   "pivot_breakout_level": 0.408543,
-   "rules": [
-    {
-     "id": "ONEIL-BASEDEPTH-01",
-     "name_ar": "عمق القاعدة الطبيعي 12%-15% إلى 33%؛ وأي هبوط فوق 50% يحتاج 100% للتعافي",
-     "edge_pct": 0.694,
-     "n": 4282,
-     "t": 4.23,
-     "tier": "مقاسة ومعدّية"
-    },
-    {
-     "id": "ONEIL-FLAT-01",
-     "name_ar": "القاعدة الأفقية: تصحيح جانبي لا يزيد عن 10%-15%",
-     "edge_pct": 0.542,
-     "n": 2475,
-     "t": 3.15,
-     "tier": "مقاسة ومعدّية"
-    }
-   ],
-   "edge_tier": "below_1",
-   "rules_n": 6,
-   "best_rule": "ONEIL-BASEDEPTH-01",
-   "best_rule_edge": 0.694,
-   "rule_t": 4.23,
-   "rule_n": 4282,
-   "room_pct": 32.28,
-   "strength": 22.402,
-   "rank_reason_ar": "strength = الحافة٪ × المدى٪ = 0.694 × 32.28",
-   "rate_used": 54.1514
-  },
-  {
-   "rank": 3,
    "sym": "KABO",
    "symbol": "KABO",
    "code": "KABO",
@@ -327,10 +260,17 @@
    "room_pct": 47.25,
    "strength": 21.688,
    "rank_reason_ar": "strength = الحافة٪ × المدى٪ = 0.459 × 47.25",
-   "rate_used": 54.1514
+   "rate_used": 54.1514,
+   "p5_next_pct": 13.4,
+   "p7_next_pct": 9.12,
+   "p10_next_pct": 4.21,
+   "base7": 3.63,
+   "lift7": 5.49,
+   "p_n": 17483,
+   "p_t": 24.89
   },
   {
-   "rank": 4,
+   "rank": 3,
    "sym": "GBCO",
    "symbol": "GBCO",
    "code": "GBCO",
@@ -391,74 +331,17 @@
    "room_pct": 17.08,
    "strength": 16.721,
    "rank_reason_ar": "strength = الحافة٪ × المدى٪ = 0.979 × 17.08",
-   "rate_used": 54.1514
+   "rate_used": 54.1514,
+   "p5_next_pct": 14.3,
+   "p7_next_pct": 9.07,
+   "p10_next_pct": 4.32,
+   "base7": 3.63,
+   "lift7": 5.44,
+   "p_n": 14710,
+   "p_t": 22.73
   },
   {
-   "rank": 5,
-   "sym": "EHDR",
-   "symbol": "EHDR",
-   "code": "EHDR",
-   "name_ar": "المصريين للاسكان",
-   "rule_tier": "مؤكد",
-   "price": {
-    "egp": 1.99,
-    "usd": 0.036749
-   },
-   "price_bar_date": "2026-12-28",
-   "change_pct": {
-    "egp": 1.53,
-    "usd": 1.53
-   },
-   "change_pct_source_ar": "الجنيهي من إغلاق الجلسة السابقة لإغلاق ٢٨ · الدولاري من السلسلة الدولارية (إغلاق ÷ سعر الدولار في نفس الجلسة)",
-   "entry": {
-    "egp": 1.99,
-    "usd": 0.036749
-   },
-   "entry_usd": 0.036749,
-   "status": "متفعّل",
-   "stop": {
-    "egp": 1.8222,
-    "usd": 0.033651
-   },
-   "stop_usd": 0.033651,
-   "stop_pct": 8.43,
-   "stop_basis_ar": "2.5×ATR14 (أرضية ٢٪ · سقف ١٢٪) على السلسلة الدولارية",
-   "t1": 0.039468,
-   "t1_egp": 2.1372,
-   "t1_pct": 7.4,
-   "t1_source": "أول مقاومة حقيقية ≥٣٪ — قمة محورية",
-   "target_basis": "resistance",
-   "open_sky": false,
-   "t1_levels_skipped_n": 1,
-   "atr14_usd": 0.001239,
-   "triggers": [
-    "rule_measured"
-   ],
-   "trendline": null,
-   "pivot_breakout_level": null,
-   "rules": [
-    {
-     "id": "ICT-MIT-01",
-     "name_ar": "Mitigation",
-     "edge_pct": 1.153,
-     "n": 10644,
-     "t": 13.45,
-     "tier": "مقاسة ومعدّية"
-    }
-   ],
-   "edge_tier": "above_1",
-   "rules_n": 1,
-   "best_rule": "ICT-MIT-01",
-   "best_rule_edge": 1.153,
-   "rule_t": 13.45,
-   "rule_n": 10644,
-   "room_pct": 7.4,
-   "strength": 8.532,
-   "rank_reason_ar": "strength = الحافة٪ × المدى٪ = 1.153 × 7.4",
-   "rate_used": 54.1514
-  },
-  {
-   "rank": 6,
+   "rank": 4,
    "sym": "PHAR",
    "symbol": "PHAR",
    "code": "PHAR",
@@ -519,10 +402,17 @@
    "room_pct": 5.68,
    "strength": 5.561,
    "rank_reason_ar": "strength = الحافة٪ × المدى٪ = 0.979 × 5.68",
-   "rate_used": 54.1514
+   "rate_used": 54.1514,
+   "p5_next_pct": 14.3,
+   "p7_next_pct": 9.07,
+   "p10_next_pct": 4.32,
+   "base7": 3.63,
+   "lift7": 5.44,
+   "p_n": 14710,
+   "p_t": 22.73
   },
   {
-   "rank": 7,
+   "rank": 5,
    "sym": "OIH",
    "symbol": "OIH",
    "code": "OIH",
@@ -600,10 +490,17 @@
    "room_pct": 4.99,
    "strength": 4.885,
    "rank_reason_ar": "strength = الحافة٪ × المدى٪ = 0.979 × 4.99",
-   "rate_used": 54.1514
+   "rate_used": 54.1514,
+   "p5_next_pct": 14.3,
+   "p7_next_pct": 9.07,
+   "p10_next_pct": 4.32,
+   "base7": 3.63,
+   "lift7": 5.44,
+   "p_n": 14710,
+   "p_t": 22.73
   },
   {
-   "rank": 8,
+   "rank": 6,
    "sym": "RAYA",
    "symbol": "RAYA",
    "code": "RAYA",
@@ -664,10 +561,98 @@
    "room_pct": 4.26,
    "strength": 4.171,
    "rank_reason_ar": "strength = الحافة٪ × المدى٪ = 0.979 × 4.26",
-   "rate_used": 54.1514
+   "rate_used": 54.1514,
+   "p5_next_pct": 14.3,
+   "p7_next_pct": 9.07,
+   "p10_next_pct": 4.32,
+   "base7": 3.63,
+   "lift7": 5.44,
+   "p_n": 14710,
+   "p_t": 22.73
   },
   {
-   "rank": 9,
+   "rank": 7,
+   "sym": "EFID",
+   "symbol": "EFID",
+   "code": "EFID",
+   "name_ar": "ايديتا",
+   "rule_tier": "مؤكد",
+   "price": {
+    "egp": 22.75,
+    "usd": 0.420118
+   },
+   "price_bar_date": "2026-12-28",
+   "change_pct": {
+    "egp": 2.71,
+    "usd": 2.71
+   },
+   "change_pct_source_ar": "الجنيهي من إغلاق الجلسة السابقة لإغلاق ٢٨ · الدولاري من السلسلة الدولارية (إغلاق ÷ سعر الدولار في نفس الجلسة)",
+   "entry": {
+    "egp": 22.75,
+    "usd": 0.420118
+   },
+   "entry_usd": 0.420118,
+   "status": "متفعّل",
+   "stop": {
+    "egp": 21.4237,
+    "usd": 0.395626
+   },
+   "stop_usd": 0.395626,
+   "stop_pct": 5.83,
+   "stop_basis_ar": "2.5×ATR14 (أرضية ٢٪ · سقف ١٢٪) على السلسلة الدولارية",
+   "t1": 0.55575,
+   "t1_egp": 30.0946,
+   "t1_pct": 32.28,
+   "t1_source": "مساحة مفتوحة — ارتفاع آخر تأرجح 0.420118→0.284487",
+   "target_basis": "measured_move",
+   "open_sky": true,
+   "t1_levels_skipped_n": 0,
+   "atr14_usd": 0.009797,
+   "triggers": [
+    "rule_measured",
+    "rule_below",
+    "pivot_breakout"
+   ],
+   "trendline": null,
+   "pivot_breakout_level": 0.408543,
+   "rules": [
+    {
+     "id": "ONEIL-BASEDEPTH-01",
+     "name_ar": "عمق القاعدة الطبيعي 12%-15% إلى 33%؛ وأي هبوط فوق 50% يحتاج 100% للتعافي",
+     "edge_pct": 0.694,
+     "n": 4282,
+     "t": 4.23,
+     "tier": "مقاسة ومعدّية"
+    },
+    {
+     "id": "ONEIL-FLAT-01",
+     "name_ar": "القاعدة الأفقية: تصحيح جانبي لا يزيد عن 10%-15%",
+     "edge_pct": 0.542,
+     "n": 2475,
+     "t": 3.15,
+     "tier": "مقاسة ومعدّية"
+    }
+   ],
+   "edge_tier": "below_1",
+   "rules_n": 6,
+   "best_rule": "ONEIL-BASEDEPTH-01",
+   "best_rule_edge": 0.694,
+   "rule_t": 4.23,
+   "rule_n": 4282,
+   "room_pct": 32.28,
+   "strength": 22.402,
+   "rank_reason_ar": "strength = الحافة٪ × المدى٪ = 0.694 × 32.28",
+   "rate_used": 54.1514,
+   "p5_next_pct": 13.6,
+   "p7_next_pct": 9.03,
+   "p10_next_pct": 4.15,
+   "base7": 3.63,
+   "lift7": 5.4,
+   "p_n": 7654,
+   "p_t": 16.39
+  },
+  {
+   "rank": 8,
    "sym": "EFIH",
    "symbol": "EFIH",
    "code": "EFIH",
@@ -745,7 +730,85 @@
    "room_pct": 5.15,
    "strength": 0.124,
    "rank_reason_ar": "strength = الحافة٪ × المدى٪ = 0.024 × 5.15",
-   "rate_used": 54.1514
+   "rate_used": 54.1514,
+   "p5_next_pct": 11.6,
+   "p7_next_pct": 7.71,
+   "p10_next_pct": 3.55,
+   "base7": 3.63,
+   "lift7": 4.08,
+   "p_n": 18382,
+   "p_t": 20.41
+  },
+  {
+   "rank": 9,
+   "sym": "EHDR",
+   "symbol": "EHDR",
+   "code": "EHDR",
+   "name_ar": "المصريين للاسكان",
+   "rule_tier": "مؤكد",
+   "price": {
+    "egp": 1.99,
+    "usd": 0.036749
+   },
+   "price_bar_date": "2026-12-28",
+   "change_pct": {
+    "egp": 1.53,
+    "usd": 1.53
+   },
+   "change_pct_source_ar": "الجنيهي من إغلاق الجلسة السابقة لإغلاق ٢٨ · الدولاري من السلسلة الدولارية (إغلاق ÷ سعر الدولار في نفس الجلسة)",
+   "entry": {
+    "egp": 1.99,
+    "usd": 0.036749
+   },
+   "entry_usd": 0.036749,
+   "status": "متفعّل",
+   "stop": {
+    "egp": 1.8222,
+    "usd": 0.033651
+   },
+   "stop_usd": 0.033651,
+   "stop_pct": 8.43,
+   "stop_basis_ar": "2.5×ATR14 (أرضية ٢٪ · سقف ١٢٪) على السلسلة الدولارية",
+   "t1": 0.039468,
+   "t1_egp": 2.1372,
+   "t1_pct": 7.4,
+   "t1_source": "أول مقاومة حقيقية ≥٣٪ — قمة محورية",
+   "target_basis": "resistance",
+   "open_sky": false,
+   "t1_levels_skipped_n": 1,
+   "atr14_usd": 0.001239,
+   "triggers": [
+    "rule_measured"
+   ],
+   "trendline": null,
+   "pivot_breakout_level": null,
+   "rules": [
+    {
+     "id": "ICT-MIT-01",
+     "name_ar": "Mitigation",
+     "edge_pct": 1.153,
+     "n": 10644,
+     "t": 13.45,
+     "tier": "مقاسة ومعدّية"
+    }
+   ],
+   "edge_tier": "above_1",
+   "rules_n": 1,
+   "best_rule": "ICT-MIT-01",
+   "best_rule_edge": 1.153,
+   "rule_t": 13.45,
+   "rule_n": 10644,
+   "room_pct": 7.4,
+   "strength": 8.532,
+   "rank_reason_ar": "strength = الحافة٪ × المدى٪ = 1.153 × 7.4",
+   "rate_used": 54.1514,
+   "p5_next_pct": 11.94,
+   "p7_next_pct": 6.92,
+   "p10_next_pct": 3.14,
+   "base7": 3.63,
+   "lift7": 3.29,
+   "p_n": 13766,
+   "p_t": 15.02
   }
  ],
  "funnel_ar": {
@@ -1054,7 +1117,7 @@
   }
  ],
  "dropped_n": 9,
- "generated_at_note_ar": "الطابع بيتكتب في نفس لحظة حفظ الملف (مش وقت بداية التشغيل)",
+ "generated_at_note_ar": "الطابع بيتكتب في نفس لحظة حفظ الملف",
  "candidates_n": 0,
  "scanned_n": 100,
  "trigger_rule_ar": "المفاتيح: كل قاعدة في المكتبة لها تعبير شغّال (27 قاعدة بعد شيل المكرر) + كسر ترند هابط + كسر قناة + اختراق قمة محورية بإغلاق — على السلسلة الدولارية",
@@ -1133,5 +1196,13 @@
   }
  ],
  "min_target_pct": 4.26,
- "open_sky_n": 3
+ "open_sky_n": 3,
+ "burst_rule_ar": "p5/p7/p10 = نسبة المرات اللي الجلسة اللي بعد الإشارة قفلت +٥/٧/١٠٪ أو أكتر · base7 = 3.63% على كل الأسهم كل الجلسات · lift7 = p7 − base7 · p_t = اختبار نسبتين",
+ "p_basis_ar": "قفل الجلسة اللي بعد الإشارة مقابل قفل الإشارة (close-to-close) — مش هندسة التطبيق (دخول افتتاح الشمعة التالية). الجولة المصححة بكره.",
+ "burst_base_ar": {
+  "base5_pct": 6.29,
+  "base7_pct": 3.63,
+  "base10_pct": 1.63,
+  "base_n": 291482
+ }
 }

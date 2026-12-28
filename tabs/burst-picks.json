@@ -16,7 +16,7 @@
  "generated_at": "2026-12-28T18:01:04+02:00",
  "stale": false,
  "confirmed_only": true,
- "rows_n": 9,
+ "rows_n": 8,
  "candidates_n": 11,
  "rank_rule_ar": "مرتب بالمدى (room_3s_pct) تنازليًا — المسافة لأقرب مقاومة كبيرة، مش بالهدف الأول.",
  "room_rule_ar": "room_3s_pct = المسافة من الدخول لأقرب مقاومة كبيرة فوقه بـ>٠٫٥٪ (أعلى ٥٢ أسبوع · أعلى قمة أسبوعية · أعلى ٥٠ جلسة). room_source بيقول مصدرها.",
@@ -34,7 +34,7 @@
    "entry": 19.15,
    "stop": 17.3357,
    "t1": 22.45,
-   "t1_source": "مقاومات حقيقية من الشموع المقفولة (قمم محورية مؤكدة + أعلى ٢٠/٥٠ جلسة)",
+   "t1_source": "أول مقاومة حقيقية ≥٣٪ — MA50",
    "t1_pct": 17.23,
    "room_3s_pct": 61.88,
    "room_source": "أعلى ٥٠ جلسة",
@@ -46,7 +46,11 @@
    ],
    "stats_source_ar": "edge وn من المكتبة · t من قياس محرّك MS-V12-CR0-CLEAN (burst-family-measure.json)",
    "rank": 1,
-   "index_filter_exception": false
+   "index_filter_exception": false,
+   "t1_old": 22.45,
+   "t1_pct_old": 17.23,
+   "t1_levels_skipped_n": 0,
+   "t1_pick_ar": "الهدف الأصلي ≥٣٪ — اتساب زي ما هو"
   },
   {
    "sym": "CERA",
@@ -58,7 +62,7 @@
    "entry": 0.933,
    "stop": 0.8723,
    "t1": 1.03,
-   "t1_source": "مقاومات حقيقية من الشموع المقفولة (قمم محورية مؤكدة + أعلى ٢٠/٥٠ جلسة)",
+   "t1_source": "أول مقاومة حقيقية ≥٣٪ — قمة محورية مؤكدة",
    "t1_pct": 10.4,
    "room_3s_pct": 38.26,
    "room_source": "أعلى ٥٠ جلسة",
@@ -71,7 +75,11 @@
    "stats_source_ar": "edge وn من المكتبة · t من قياس محرّك MS-V12-CR0-CLEAN (burst-family-measure.json)",
    "rank": 2,
    "index_filter_exception": true,
-   "index_filter_exception_reason_ar": "قرار المالك ٢٨/١٢ — السهم بره مؤشرات EGX30/70/100"
+   "index_filter_exception_reason_ar": "قرار المالك ٢٨/١٢ — السهم بره مؤشرات EGX30/70/100",
+   "t1_old": 1.03,
+   "t1_pct_old": 10.4,
+   "t1_levels_skipped_n": 0,
+   "t1_pick_ar": "الهدف الأصلي ≥٣٪ — اتساب زي ما هو"
   },
   {
    "sym": "PHAR",
@@ -82,9 +90,9 @@
    "rule_n": 10962,
    "entry": 96.0,
    "stop": 90.7768,
-   "t1": 97.9,
-   "t1_source": "مقاومات حقيقية من الشموع المقفولة (قمم محورية مؤكدة + أعلى ٢٠/٥٠ جلسة)",
-   "t1_pct": 1.98,
+   "t1": 99.6401,
+   "t1_source": "أول مقاومة حقيقية ≥٣٪ — MA200",
+   "t1_pct": 3.79,
    "room_3s_pct": 18.72,
    "room_source": "أعلى ٥٠ جلسة",
    "room_level": 113.97,
@@ -95,7 +103,11 @@
    ],
    "stats_source_ar": "edge وn من المكتبة · t من قياس محرّك MS-V12-CR0-CLEAN (burst-family-measure.json)",
    "rank": 3,
-   "index_filter_exception": false
+   "index_filter_exception": false,
+   "t1_old": 97.9,
+   "t1_pct_old": 1.98,
+   "t1_levels_skipped_n": 0,
+   "t1_pick_ar": "اختير من MA200 بعد تخطي 0 مقاومة أقل من ٣٪"
   },
   {
    "sym": "OIH",
@@ -106,9 +118,9 @@
    "rule_n": 10962,
    "entry": 1.56,
    "stop": 1.4368,
-   "t1": 1.58,
-   "t1_source": "مقاومات حقيقية من الشموع المقفولة (قمم محورية مؤكدة + أعلى ٢٠/٥٠ جلسة)",
-   "t1_pct": 1.28,
+   "t1": 1.622,
+   "t1_source": "أول مقاومة حقيقية ≥٣٪ — MA50",
+   "t1_pct": 3.97,
    "room_3s_pct": 17.95,
    "room_source": "أعلى ٥٠ جلسة",
    "room_level": 1.84,
@@ -119,7 +131,11 @@
    ],
    "stats_source_ar": "edge وn من المكتبة · t من قياس محرّك MS-V12-CR0-CLEAN (burst-family-measure.json)",
    "rank": 4,
-   "index_filter_exception": false
+   "index_filter_exception": false,
+   "t1_old": 1.58,
+   "t1_pct_old": 1.28,
+   "t1_levels_skipped_n": 4,
+   "t1_pick_ar": "اختير من MA50 بعد تخطي 4 مقاومة أقل من ٣٪"
   },
   {
    "sym": "EHDR",
@@ -131,7 +147,7 @@
    "entry": 1.99,
    "stop": 1.8221,
    "t1": 2.06,
-   "t1_source": "مقاومات حقيقية من الشموع المقفولة (قمم محورية مؤكدة + أعلى ٢٠/٥٠ جلسة)",
+   "t1_source": "أول مقاومة حقيقية ≥٣٪ — MA50",
    "t1_pct": 3.52,
    "room_3s_pct": 16.58,
    "room_source": "أعلى ٥٠ جلسة",
@@ -143,7 +159,11 @@
    ],
    "stats_source_ar": "edge وn من المكتبة · t من قياس محرّك MS-V12-CR0-CLEAN (burst-family-measure.json)",
    "rank": 5,
-   "index_filter_exception": false
+   "index_filter_exception": false,
+   "t1_old": 2.06,
+   "t1_pct_old": 3.52,
+   "t1_levels_skipped_n": 0,
+   "t1_pick_ar": "الهدف الأصلي ≥٣٪ — اتساب زي ما هو"
   },
   {
    "sym": "ARAB",
@@ -154,9 +174,9 @@
    "rule_n": 10644,
    "entry": 0.284,
    "stop": 0.2517,
-   "t1": 0.285,
-   "t1_source": "مقاومات حقيقية من الشموع المقفولة (قمم محورية مؤكدة + أعلى ٢٠/٥٠ جلسة)",
-   "t1_pct": 0.35,
+   "t1": 0.293,
+   "t1_source": "أول مقاومة حقيقية ≥٣٪ — قمة محورية مؤكدة",
+   "t1_pct": 3.17,
    "room_3s_pct": 11.97,
    "room_source": "أعلى ٥٢ أسبوع",
    "room_level": 0.318,
@@ -167,7 +187,11 @@
    ],
    "stats_source_ar": "edge وn من المكتبة · t من قياس محرّك MS-V12-CR0-CLEAN (burst-family-measure.json)",
    "rank": 6,
-   "index_filter_exception": false
+   "index_filter_exception": false,
+   "t1_old": 0.285,
+   "t1_pct_old": 0.35,
+   "t1_levels_skipped_n": 47,
+   "t1_pick_ar": "اختير من قمة محورية مؤكدة بعد تخطي 47 مقاومة أقل من ٣٪"
   },
   {
    "sym": "COSG",
@@ -178,9 +202,9 @@
    "rule_n": 3257,
    "entry": 1.8,
    "stop": 1.584,
-   "t1": 1.83,
-   "t1_source": "مقاومات حقيقية من الشموع المقفولة (قمم محورية مؤكدة + أعلى ٢٠/٥٠ جلسة)",
-   "t1_pct": 1.67,
+   "t1": 1.9,
+   "t1_source": "أول مقاومة حقيقية ≥٣٪ — مستوى نموذج",
+   "t1_pct": 5.56,
    "room_3s_pct": 11.11,
    "room_source": "أعلى ٥٢ أسبوع",
    "room_level": 2.0,
@@ -199,7 +223,11 @@
    ],
    "stats_source_ar": "edge وn من المكتبة · t من قياس محرّك MS-V12-CR0-CLEAN (burst-family-measure.json)",
    "rank": 7,
-   "index_filter_exception": false
+   "index_filter_exception": false,
+   "t1_old": 1.83,
+   "t1_pct_old": 1.67,
+   "t1_levels_skipped_n": 0,
+   "t1_pick_ar": "اختير من مستوى نموذج بعد تخطي 0 مقاومة أقل من ٣٪"
   },
   {
    "sym": "RAYA",
@@ -210,9 +238,9 @@
    "rule_n": 10962,
    "entry": 6.14,
    "stop": 5.4936,
-   "t1": 6.19,
-   "t1_source": "مقاومات حقيقية من الشموع المقفولة (قمم محورية مؤكدة + أعلى ٢٠/٥٠ جلسة)",
-   "t1_pct": 0.81,
+   "t1": 6.33,
+   "t1_source": "أول مقاومة حقيقية ≥٣٪ — قمة محورية مؤكدة",
+   "t1_pct": 3.09,
    "room_3s_pct": 9.93,
    "room_source": "أعلى ٥٠ جلسة",
    "room_level": 6.75,
@@ -223,36 +251,11 @@
    ],
    "stats_source_ar": "edge وn من المكتبة · t من قياس محرّك MS-V12-CR0-CLEAN (burst-family-measure.json)",
    "rank": 8,
-   "index_filter_exception": false
-  },
-  {
-   "sym": "EFID",
-   "verdict": "مؤكد",
-   "rule_id": "ONEIL-BASEDEPTH-01",
-   "rule_edge": 0.694,
-   "rule_t": 4.23,
-   "rule_n": 4282,
-   "entry": 22.75,
-   "stop": 21.4321,
-   "t1": 23.293,
-   "t1_source": "مقاومات حقيقية من الشموع المقفولة (قمم محورية مؤكدة + أعلى ٢٠/٥٠ جلسة)",
-   "t1_pct": 2.39,
-   "room_3s_pct": 2.39,
-   "room_source": "أعلى ٥٢ أسبوع",
-   "room_level": 23.293,
-   "frame": "D",
-   "rule_tier": "مقاسة ومعدّية",
-   "rules_all": [
-    "ONEIL-BASEDEPTH-01",
-    "ONEIL-FLAT-01",
-    "BROOKS-SECONDENTRY-01",
-    "ichimoku_chikou",
-    "darvas_box",
-    "MIN-POCKET-01"
-   ],
-   "stats_source_ar": "edge وn من المكتبة · t من قياس محرّك MS-V12-CR0-CLEAN (burst-family-measure.json)",
-   "rank": 9,
-   "index_filter_exception": false
+   "index_filter_exception": false,
+   "t1_old": 6.19,
+   "t1_pct_old": 0.81,
+   "t1_levels_skipped_n": 3,
+   "t1_pick_ar": "اختير من قمة محورية مؤكدة بعد تخطي 3 مقاومة أقل من ٣٪"
   }
  ],
  "candidates": [
@@ -384,5 +387,16 @@
  ],
  "excluded_index_n": 4,
  "index_filter_ar": "الكون = EGX30 + EGX70 + EGX100 · أي سهم بره مش بيتوصّي",
- "index_filter_source_ar": "index-constituents.json (الفيد) · اتحاد التلاتة = 101 سهم"
+ "index_filter_source_ar": "index-constituents.json (الفيد) · اتحاد التلاتة = 101 سهم",
+ "t1_min_pct": 3.0,
+ "t1_min_rule_ar": "t1 = أول مقاومة حقيقية تحقق ≥٣٪ من الدخول · لو مفيش، السهم يتشال (مفيش هدف مخترع)",
+ "dropped_t1_lt3": [
+  {
+   "sym": "EFID",
+   "t1_old": 23.293,
+   "t1_pct_old": 2.39,
+   "why_ar": "مفيش مقاومة حقيقية ≥٣٪ فوق الدخول — مداه المتاح ٢٫٣٩٪ كله أقل من الحد"
+  }
+ ],
+ "dropped_t1_lt3_n": 1
 }

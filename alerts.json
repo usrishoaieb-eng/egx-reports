@@ -1,8 +1,37 @@
 {
  "v": 1,
- "session": "2026-12-27",
- "generated_at": "2026-12-27T15:09:20+02:00",
+ "session": "2026-12-28",
+ "generated_at": "2026-12-28T15:54:21+02:00",
  "items": [
+  {
+   "id": "digest:post-close:2026-12-28",
+   "bar_close_at": "2026-12-28T14:30:00+02:00",
+   "alert_at": "2026-12-28T15:54:21+02:00",
+   "lag_seconds": 5061,
+   "late": true,
+   "t": "digest",
+   "kind": "digest",
+   "sym": "",
+   "title": "ملخص بعد الإغلاق",
+   "body": "المسح خلص: ٢١٨ سهم · ٨ فوق الفلتر · ٢١٠ تحت · جلسة ٢٨ ديسمبر · ١٦ توصية · القاهرة للزيوت: دخول ١.٧٧ · وقف ١.٥٤ · مقاومة ١ ١.٧٨",
+   "ts": "2026-12-28T15:54:21+02:00",
+   "alert_time": "2026-12-28T15:54:21+02:00",
+   "sent_at": "2026-12-28T15:54:21+02:00",
+   "age_min": 0.0,
+   "missed": false,
+   "dedupe_key": "+digest+2026-12-28",
+   "level": 3,
+   "state": "new",
+   "px": null,
+   "chg": null,
+   "ref": null,
+   "session": "2026-12-28",
+   "parts": [
+    "scan",
+    "recs"
+   ],
+   "digest_note_ar": "المسح وتوصيات اليوم في رسالة واحدة — ملخصات مش تنبيهات"
+  },
   {
    "id": "digest:post-close:2026-12-27",
    "bar_close_at": "2026-12-27T14:30:00+02:00",
@@ -30,7 +59,9 @@
     "scan",
     "recs"
    ],
-   "digest_note_ar": "المسح وتوصيات اليوم في رسالة واحدة — ملخصات مش تنبيهات"
+   "digest_note_ar": "المسح وتوصيات اليوم في رسالة واحدة — ملخصات مش تنبيهات",
+   "legacy": true,
+   "legacy_reason_ar": "إشعار منشور بعقد قديم — متنقل حرفيًا، مش معاد بناؤه"
   },
   {
    "id": "rules:48",
@@ -235,18 +266,18 @@
  ],
  "alert_freshness_ar": "الإشعار بيتولد لحظة إغلاق الشمعة. كل إشعار فيه alert_time (وقت الحدث) وsent_at (وقت التوليد). اللي أقدم من ٥ دقايق بيتعلّم missed: true ويفضل في السجل بس — البرنامج مايعرضهوش كإشعار جديد. مفتاح التكرار: sym+kind+session.",
  "counts": {
-  "items_n": 10,
+  "items_n": 11,
   "new_n": 1,
-  "legacy_carried_n": 7,
+  "legacy_carried_n": 10,
   "missed_n": 3,
   "by_type": {
-   "digest": 3,
+   "digest": 4,
    "rules": 3,
    "entry_triggered": 4
   }
  },
  "policy_ar": "كل عنصر متولد من رقم منشور: التحرك من quotes.json، المستويات من picks، المسح من session-scan. مفيش مستوى محسوب هنا.",
  "dropped": [],
- "late_n": 6,
+ "late_n": 7,
  "lag_rule_ar": "كل تنبيه بيقول وقت إغلاق الشمعة (bar_close_at) ووقت نشره (alert_at) والتأخير بالثانية (lag_seconds). تأخير البيانات ١٥ دقيقة مقبول؛ فوق 960 ثانية العنصر late = true وبيتقال على الشاشة"
 }

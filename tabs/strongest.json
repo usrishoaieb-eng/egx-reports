@@ -7,116 +7,56 @@
  "session": "2026-12-28",
  "for_session": null,
  "locked_from": "2026-12-28",
- "generated_at": "2026-12-28T21:13:00+02:00",
- "updated_at": "2026-12-28T21:13:00+02:00",
+ "generated_at": "2026-12-28T21:17:21+02:00",
+ "updated_at": "2026-12-28T21:17:21+02:00",
  "stale": false,
  "lock_rule_ar": "القايمة تتقفل على إغلاق الجلسة وتفضل ثابتة · ممنوع إعادة حساب دخول/وقف/هدف صف قايم · الصف يتشال بس لو كسر وقفه أو الهدف اتحقق أو النموذج اتفشى",
  "weekly_excluded_ar": "إشارة «أسبوعي» مش بتدخل strongest خالص · التاب للجلسة الجاية واللي بعدها وجوّه الأسبوع (انفجارية · دولاري · لحد ٥٪) · الأسبوعي مكانه weekly-picks",
+ "rr_min": 0.75,
+ "rr_filter_ar": "R:R = مسافة الهدف ÷ مسافة الوقف ≥ 0.75 · أي صف أقل يتشال ويظهر في removed بسبب rr_below_min · العتبة اتقاست: ٠٫٧٥ حافة أعلى من ١",
  "weekly_only_excluded": [
+  "ARAB",
   "ICFC",
   "AMOC",
   "LCSW"
  ],
- "rows_n": 7,
- "removed_n": 0,
- "removed": [],
- "rows": [
+ "rows_n": 3,
+ "removed_n": 4,
+ "removed": [
   {
    "sym": "EHDR",
    "name_ar": "",
-   "signals": [
-    "انفجارية",
-    "لحد ٥٪",
-    "دولاري"
-   ],
-   "entry": 1.99,
-   "stop": 1.8221,
-   "t1": 2.06,
-   "profit_pct": 3.52,
-   "risk_pct": 8.44,
-   "rule_id": "ICT-MIT-01",
-   "rule_edge": 1.18,
-   "rule_t": 9.56,
-   "duration_days": 3,
-   "duration_ar": "٣ أيام",
-   "obstacle_pct": 3.52,
-   "obstacle_kind": "قمة محورية مؤكدة",
-   "horizon": "الجلسة الجاية",
-   "horizons_all": [
-    "الجلسة الجاية",
-    "٢-٣ جلسات",
-    "لحد ٥٪"
-   ],
-   "locked_levels": true,
-   "rank": 1,
-   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس T1 على تاريخ القاعدة (n 3785)",
-   "duration_distribution": {
-    "<=2": 1656,
-    "3": 522,
-    "4": 322,
-    "5": 211,
-    ">5": 1074
-   },
-   "signal_count": 3,
-   "badges_ar": "3 إشارات · انفجارية · لحد ٥٪ · دولاري",
-   "weekly_moved_to_ar": null,
    "t1_pct": 3.52,
-   "t1_source": "أول مقاومة مؤهلة ≥٣٪ — قمة محورية مؤكدة",
-   "t1_levels_skipped_n": 0,
-   "t1_pick_ar": "اختير أول مقاومة مؤهلة ≥٣٪ — قمة محورية مؤكدة بعد تخطي 0 مستوى أقرب من ٣٪",
-   "room_3s_pct": 3.52,
-   "room_level": 2.06,
-   "room_source": "أقرب مقاومة — قمة محورية مؤكدة",
-   "rr": 0.42
+   "risk_pct": 8.44,
+   "rr": 0.42,
+   "removed_reason_ar": "rr_below_min — الهدف 3.52٪ مقابل وقف 8.44٪ (R:R 0.42, عتبة 0.75)"
   },
   {
    "sym": "OIH",
    "name_ar": "",
-   "signals": [
-    "انفجارية",
-    "لحد ٥٪",
-    "دولاري"
-   ],
-   "entry": 1.56,
-   "stop": 1.4368,
-   "t1": 1.64,
-   "profit_pct": 5.13,
-   "risk_pct": 7.9,
-   "rule_id": "ICT-OB-01",
-   "rule_edge": 0.867,
-   "rule_t": 8.78,
-   "duration_days": 3,
-   "duration_ar": "٣ أيام",
-   "obstacle_pct": 1.92,
-   "obstacle_kind": "قمة محورية مؤكدة",
-   "horizon": "الجلسة الجاية",
-   "horizons_all": [
-    "الجلسة الجاية",
-    "٢-٣ جلسات",
-    "لحد ٥٪"
-   ],
-   "locked_levels": true,
-   "rank": 2,
-   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس T1 على تاريخ القاعدة (n 2693)",
-   "duration_distribution": {
-    "<=2": 1165,
-    "3": 267,
-    "4": 202,
-    "5": 174,
-    ">5": 885
-   },
-   "signal_count": 3,
-   "badges_ar": "3 إشارات · انفجارية · لحد ٥٪ · دولاري",
-   "weekly_moved_to_ar": null,
    "t1_pct": 5.13,
-   "t1_source": "أول مقاومة مؤهلة ≥٣٪ — قمة محورية مؤكدة",
-   "t1_levels_skipped_n": 1,
-   "t1_pick_ar": "اختير أول مقاومة مؤهلة ≥٣٪ — قمة محورية مؤكدة بعد تخطي 1 مستوى أقرب من ٣٪",
-   "room_3s_pct": 1.92,
-   "room_level": 1.59,
-   "room_source": "أقرب مقاومة — قمة محورية مؤكدة",
-   "rr": 0.65
+   "risk_pct": 7.9,
+   "rr": 0.65,
+   "removed_reason_ar": "rr_below_min — الهدف 5.13٪ مقابل وقف 7.90٪ (R:R 0.65, عتبة 0.75)"
   },
+  {
+   "sym": "RAYA",
+   "name_ar": "",
+   "t1_pct": 3.09,
+   "risk_pct": 10.53,
+   "rr": 0.29,
+   "removed_reason_ar": "rr_below_min — الهدف 3.09٪ مقابل وقف 10.53٪ (R:R 0.29, عتبة 0.75)"
+  },
+  {
+   "sym": "ARAB",
+   "name_ar": "",
+   "t1_pct": 3.17,
+   "risk_pct": 11.37,
+   "rr": 0.28,
+   "removed_reason_ar": "rr_below_min — الهدف 3.17٪ مقابل وقف 11.37٪ (R:R 0.28, عتبة 0.75)"
+  }
+ ],
+ "rows": [
   {
    "sym": "GBCO",
    "name_ar": "",
@@ -142,7 +82,7 @@
     "٢-٣ جلسات"
    ],
    "locked_levels": true,
-   "rank": 3,
+   "rank": 1,
    "duration_basis_ar": "وسيط عدد الجلسات لحد لمس T1 على تاريخ القاعدة (n 2693)",
    "duration_distribution": {
     "<=2": 1165,
@@ -188,7 +128,7 @@
     "٢-٣ جلسات"
    ],
    "locked_levels": true,
-   "rank": 4,
+   "rank": 2,
    "duration_basis_ar": "وسيط عدد الجلسات لحد لمس T1 على تاريخ القاعدة (n 2693)",
    "duration_distribution": {
     "<=2": 1165,
@@ -208,96 +148,6 @@
    "room_level": 105.0,
    "room_source": "أقرب مقاومة — قمة محورية مؤكدة",
    "rr": 1.72
-  },
-  {
-   "sym": "RAYA",
-   "name_ar": "",
-   "signals": [
-    "انفجارية",
-    "دولاري"
-   ],
-   "entry": 6.14,
-   "stop": 5.4936,
-   "t1": 6.33,
-   "profit_pct": 3.09,
-   "risk_pct": 10.53,
-   "rule_id": "ICT-OB-01",
-   "rule_edge": 0.867,
-   "rule_t": 8.78,
-   "duration_days": 3,
-   "duration_ar": "٣ أيام",
-   "obstacle_pct": 0.81,
-   "obstacle_kind": "مستوى نموذج",
-   "horizon": "الجلسة الجاية",
-   "horizons_all": [
-    "الجلسة الجاية"
-   ],
-   "locked_levels": true,
-   "rank": 5,
-   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس T1 على تاريخ القاعدة (n 2693)",
-   "duration_distribution": {
-    "<=2": 1165,
-    "3": 267,
-    "4": 202,
-    "5": 174,
-    ">5": 885
-   },
-   "signal_count": 2,
-   "badges_ar": "2 إشارات · انفجارية · دولاري",
-   "weekly_moved_to_ar": null,
-   "t1_pct": 3.09,
-   "t1_source": "أول مقاومة مؤهلة ≥٣٪ — قمة محورية مؤكدة",
-   "t1_levels_skipped_n": 1,
-   "t1_pick_ar": "اختير أول مقاومة مؤهلة ≥٣٪ — قمة محورية مؤكدة بعد تخطي 1 مستوى أقرب من ٣٪",
-   "room_3s_pct": 0.81,
-   "room_level": 6.19,
-   "room_source": "أقرب مقاومة — مستوى نموذج",
-   "rr": 0.29
-  },
-  {
-   "sym": "ARAB",
-   "name_ar": "",
-   "signals": [
-    "انفجارية"
-   ],
-   "entry": 0.284,
-   "stop": 0.2517,
-   "t1": 0.293,
-   "profit_pct": 3.17,
-   "risk_pct": 11.37,
-   "rule_id": "ICT-MIT-01",
-   "rule_edge": 1.18,
-   "rule_t": 9.56,
-   "duration_days": 3,
-   "duration_ar": "٣ أيام",
-   "obstacle_pct": 0.35,
-   "obstacle_kind": "قمة محورية مؤكدة",
-   "horizon": "الجلسة الجاية",
-   "horizons_all": [
-    "الجلسة الجاية",
-    "الأسبوع"
-   ],
-   "locked_levels": true,
-   "rank": 6,
-   "duration_basis_ar": "وسيط عدد الجلسات لحد لمس T1 على تاريخ القاعدة (n 3785)",
-   "duration_distribution": {
-    "<=2": 1656,
-    "3": 522,
-    "4": 322,
-    "5": 211,
-    ">5": 1074
-   },
-   "signal_count": 1,
-   "badges_ar": "1 إشارات · انفجارية",
-   "weekly_moved_to_ar": null,
-   "t1_pct": 3.17,
-   "t1_source": "أول مقاومة مؤهلة ≥٣٪ — قمة محورية مؤكدة",
-   "t1_levels_skipped_n": 3,
-   "t1_pick_ar": "اختير أول مقاومة مؤهلة ≥٣٪ — قمة محورية مؤكدة بعد تخطي 3 مستوى أقرب من ٣٪",
-   "room_3s_pct": 0.35,
-   "room_level": 0.285,
-   "room_source": "أقرب مقاومة — قمة محورية مؤكدة",
-   "rr": 0.28
   },
   {
    "sym": "CERA",
@@ -322,7 +172,7 @@
     "الجلسة الجاية"
    ],
    "locked_levels": true,
-   "rank": 7,
+   "rank": 3,
    "duration_basis_ar": "وسيط عدد الجلسات لحد لمس T1 على تاريخ القاعدة (n 2693)",
    "duration_distribution": {
     "<=2": 1165,
@@ -347,10 +197,5 @@
  "signals_rule_ar": "بعد بكره آجال مش تصنيف — بتظهر في horizon وhorizons_all مش في signals",
  "duration_rule_ar": "duration_days = وسيط عدد الجلسات من الإشارة لحد لمس الهدف T1، مقاس على تاريخ القاعدة",
  "definitions_verified": true,
- "definitions_check_ar": "كل صف محتفظ بمستوياته المقفولة من 2026-12-28 · مفيش إعادة حساب · المشطوبين بأسبابهم",
- "t1_min_pct": 3.0,
- "t1_rule_ar": "t1 = أول مستوى مؤهل (قمة محورية k=2 أو مستوى نموذج، بمسافة ≥max(1×ATR14، ١٪)) بمسافة ≥٣٪ من الدخول · مفيش → قياس حركة النموذج · مفيش → الصف يتشال بسبب target_under_3pct",
- "t1_fix_assert_ar": "المولّد بيرفض يكتب أي صف t1_pct < 3",
- "t1_fix_applied_at": "2026-12-28T21:13:21+02:00",
- "t1_correction_ar": "اتصلح ٢٨/١٢: أربع صفوف كان هدفها <٣٪ واتاخد أول مستوى مؤهل ≥٣٪ (OIH 1.58→1.64 · PHAR 97.90→105.00 · RAYA 6.19→6.33 · ARAB 0.285→0.293)"
+ "definitions_check_ar": "كل صف محتفظ بمستوياته المقفولة من 2026-12-28 · مفيش إعادة حساب · المشطوبين بأسبابهم"
 }

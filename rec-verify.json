@@ -1,20 +1,20 @@
 {
  "ok": false,
  "rows": 653,
- "mismatches": 1,
+ "mismatches": 581,
  "diff_breakdown": {
   "new_rows_n": 0,
-  "missing_rows_n": 0,
+  "missing_rows_n": 569,
   "changed_rows_n": 0,
-  "changed_fields_n": 1,
-  "generated_rows_n": 653,
+  "changed_fields_n": 2,
+  "generated_rows_n": 84,
   "published_rows_n": 653
  },
- "detail_note_ar": "1 حقل جوه صفوف جديدة اختلف = 1 فرق — راجع detail.",
- "source_md5": "d57688fd346bd1a42a2c05e98da255c4",
+ "detail_note_ar": "569 صف انتقل للأرشيف (rec-archive-2026-12-28.json) — تصفير السجل من 2026-12-28 + 8 عدّاد اختلف (rows_n, open_n, closed_n, target_n, stop_n, not_triggered_n, chase_blocked_n, legacy_stop_n) + 2 نص شاشة اختلف (first_read_ar, targets_note_ar) = 581 فرق — راجع detail.",
+ "source_md5": "c53fea90d10d4f2acba06ccbf3e28c97",
  "source_session": "2026-12-28",
  "source_file": "recommendations/rec-scoreboard.json",
- "compared_at": "2026-12-28T23:26:04+02:00",
+ "compared_at": "2026-12-28T23:29:35+02:00",
  "sources": [
   {
    "file": "rec-journal.json",
@@ -23,18 +23,18 @@
    "md5": "5a2795e8d8db7a52d2d908ba0a7fd747",
    "bytes": 1276466,
    "session": null,
-   "md5_match": true,
-   "local_md5": "5a2795e8d8db7a52d2d908ba0a7fd747"
+   "md5_match": false,
+   "local_md5": "d6dd387f13c235f0f70e491d08254ffa"
   },
   {
    "file": "rec-scoreboard.json",
    "path": "recommendations/rec-scoreboard.json",
    "url": "https://usrishoaieb-eng.github.io/egx-reports/recommendations/rec-scoreboard.json",
-   "md5": "d57688fd346bd1a42a2c05e98da255c4",
-   "bytes": 103176,
+   "md5": "c53fea90d10d4f2acba06ccbf3e28c97",
+   "bytes": 103235,
    "session": "2026-12-28",
    "md5_match": false,
-   "local_md5": "c53fea90d10d4f2acba06ccbf3e28c97"
+   "local_md5": "d7e14f80ead81107993afccc51a894cb"
   }
  ],
  "checked_fields": [
@@ -50,14 +50,171 @@
   "as_of_session",
   "basis_label_ar"
  ],
- "at": "2026-12-28T23:26:04+02:00",
+ "at": "2026-12-28T23:29:35+02:00",
  "detail": [
   {
-   "id": "rec-scoreboard.json",
-   "field": "source_md5",
-   "published": "d57688fd346bd1a42a2c05e98da255c4",
-   "generated": "c53fea90d10d4f2acba06ccbf3e28c97"
+   "id": "ABUK-frame-2026-12-27",
+   "field": "id",
+   "published": true,
+   "generated": false
+  },
+  {
+   "id": "ABUK-frame-2026-12-27-AS-CN-LIM-05",
+   "field": "id",
+   "published": true,
+   "generated": false
+  },
+  {
+   "id": "ABUK-frame-2026-12-27-AS-JP-ICH-01",
+   "field": "id",
+   "published": true,
+   "generated": false
+  },
+  {
+   "id": "ABUK-frame-2026-12-27-AS-JP-SHB-G59",
+   "field": "id",
+   "published": true,
+   "generated": false
+  },
+  {
+   "id": "ABUK-news-2026-12-27",
+   "field": "id",
+   "published": true,
+   "generated": false
+  },
+  {
+   "id": "ACAMD-frame-2026-12-27",
+   "field": "id",
+   "published": true,
+   "generated": false
+  },
+  {
+   "id": "ACAMD-news-2026-12-27",
+   "field": "id",
+   "published": true,
+   "generated": false
+  },
+  {
+   "id": "ACAP-frame-2026-12-27",
+   "field": "id",
+   "published": true,
+   "generated": false
+  },
+  {
+   "id": "ACAP-frame-2026-12-27-AS-JP-ICH-01",
+   "field": "id",
+   "published": true,
+   "generated": false
+  },
+  {
+   "id": "ACGC-frame-2026-12-27",
+   "field": "id",
+   "published": true,
+   "generated": false
+  },
+  {
+   "id": "ACGC-news-2026-12-24",
+   "field": "id",
+   "published": true,
+   "generated": false
+  },
+  {
+   "id": "ACTF-burst-2026-12-24",
+   "field": "id",
+   "published": true,
+   "generated": false
+  },
+  {
+   "id": "ACTF-se_rs-2026-12-16",
+   "field": "id",
+   "published": true,
+   "generated": false
+  },
+  {
+   "id": "ADCI-frame-2026-12-27",
+   "field": "id",
+   "published": true,
+   "generated": false
+  },
+  {
+   "id": "ADCI-frame-2026-12-27-AS-JP-SHB-G73",
+   "field": "id",
+   "published": true,
+   "generated": false
+  },
+  {
+   "id": "ADCI-ib_anomaly-2026-12-16",
+   "field": "id",
+   "published": true,
+   "generated": false
+  },
+  {
+   "id": "ADCI-vo_climax-2026-12-16",
+   "field": "id",
+   "published": true,
+   "generated": false
+  },
+  {
+   "id": "ADIB-frame-2026-12-27",
+   "field": "id",
+   "published": true,
+   "generated": false
+  },
+  {
+   "id": "ADPC-frame-2026-12-27",
+   "field": "id",
+   "published": true,
+   "generated": false
+  },
+  {
+   "id": "AFDI-frame-2026-12-27",
+   "field": "id",
+   "published": true,
+   "generated": false
   }
  ],
- "count_diffs": {}
+ "count_diffs": {
+  "rows_n": [
+   176,
+   39
+  ],
+  "open_n": [
+   123,
+   23
+  ],
+  "closed_n": [
+   32,
+   0
+  ],
+  "target_n": [
+   16,
+   0
+  ],
+  "stop_n": [
+   11,
+   0
+  ],
+  "not_triggered_n": [
+   4,
+   0
+  ],
+  "chase_blocked_n": [
+   1,
+   0
+  ],
+  "legacy_stop_n": [
+   101,
+   0
+  ]
+ },
+ "text_diffs": {
+  "first_read_ar": [
+   "السجل فيه 176 توصية بعد دمج التكرار، منها 32 مقفولة و123 شغالة · المقفول: 16 لمس الهدف · 11 وقف · 2 انتهت المدة، متوسط 0.76% · 4 ما اتنفذتش (السعر ما لمسش الدخول) · المفتوح بمتوسط غير محقق 0.73%.",
+   "السجل فيه 39 توصية بعد دمج التكرار، منها 0 مقفولة و23 شغالة · مفيش صف مقفول لسه · المفتوح بمتوسط غير محقق -1.06%."
+  ],
+  "targets_note_ar": [
+   "2 أهداف لمسوها بصافي سالب — الهدف المنشور كان أقرب من تكلفة ١٪.",
+   "مفيش هدف لُمس بصافي سالب"
+  ]
+ }
 }

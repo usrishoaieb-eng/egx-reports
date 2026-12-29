@@ -162,10 +162,10 @@
    "generator_reason_ar": "الصف مصدره خبر منشور",
    "rule_id_checked": null,
    "rule_verified": false,
-   "rule_unverified_note_ar": "قاعدة مش متحققة — rule-edges.json مش منشور بعد، فمفيش رقم يتعرض",
+   "rule_unverified_note_ar": "قاعدة مش متحققة — None مش في rule-edges.json، فمفيش رقم",
    "edge_pct": null,
    "edge_proven": false,
-   "edge_source_ar": "رسالة مش ملف — مفيش رقم يتعرض لحد ما rule-edges.json ينزل"
+   "edge_source_ar": "rule-edges.json · md5 4ba2883"
   },
   {
    "code": "ADCI",
@@ -284,10 +284,10 @@
    "generator_reason_ar": "الصف مصدره خبر منشور",
    "rule_id_checked": null,
    "rule_verified": false,
-   "rule_unverified_note_ar": "قاعدة مش متحققة — rule-edges.json مش منشور بعد، فمفيش رقم يتعرض",
+   "rule_unverified_note_ar": "قاعدة مش متحققة — None مش في rule-edges.json، فمفيش رقم",
    "edge_pct": null,
    "edge_proven": false,
-   "edge_source_ar": "رسالة مش ملف — مفيش رقم يتعرض لحد ما rule-edges.json ينزل"
+   "edge_source_ar": "rule-edges.json · md5 4ba2883"
   },
   {
    "code": "GBCO",
@@ -329,7 +329,7 @@
    "news_strength": 55,
    "news_type": "إفصاح",
    "setup": "نموذج مقاس",
-   "edge_pct": 9.74,
+   "edge_pct": null,
    "rules_n": 1,
    "rule_name_ar": "قاعدة مقاسة",
    "headline": "جى بى أوتو تدرس تصنيع سيارات كهربائية محلياً وتجهز خط إنتاج في مصنع السادات",
@@ -411,7 +411,7 @@
    "no_fired_rule": false,
    "source_type": "news",
    "source_id": "GBCO",
-   "source_edge_pct": 9.74,
+   "source_edge_pct": null,
    "source_label_ar": "المصدر: خبر البورصة · حافته +9.74%",
    "generator_id": "البورصة",
    "generator_label_ar": "خبر",
@@ -419,8 +419,9 @@
    "rule_id_checked": null,
    "rule_verified": false,
    "edge_was": 9.74,
-   "edge_proven": true,
-   "edge_source_ar": "measurement-library (md5 ac8b2478ad37ed795bece3cf5c610500) · rule_id None · n 74"
+   "edge_proven": false,
+   "edge_source_ar": "rule-edges.json · md5 4ba2883",
+   "rule_unverified_note_ar": "قاعدة مش متحققة — None مش في rule-edges.json، فمفيش رقم"
   },
   {
    "code": "EALR",
@@ -540,10 +541,10 @@
    "generator_reason_ar": "الصف مصدره خبر منشور",
    "rule_id_checked": null,
    "rule_verified": false,
-   "rule_unverified_note_ar": "قاعدة مش متحققة — rule-edges.json مش منشور بعد، فمفيش رقم يتعرض",
+   "rule_unverified_note_ar": "قاعدة مش متحققة — None مش في rule-edges.json، فمفيش رقم",
    "edge_pct": null,
    "edge_proven": false,
-   "edge_source_ar": "رسالة مش ملف — مفيش رقم يتعرض لحد ما rule-edges.json ينزل"
+   "edge_source_ar": "rule-edges.json · md5 4ba2883"
   }
  ],
  "news_feed": [
@@ -569,7 +570,7 @@
  "negative": [],
  "zero_row_streak": 0,
  "zero_row_rule_ar": "الجلسات اللي طلعت بصفر صف ورا بعض: 3 جلسات ورا بعض معناها إن مصدر الإفصاحات نفسه واقف، وده عيب في المصدر مش في السوق.",
- "updated_at": "2026-12-29T09:12:03+02:00",
+ "updated_at": "2026-12-29T09:14:01+02:00",
  "target_rule_ar": "أول ٣ مقاومات من السلم بعيدة ≥ ١× المخاطرة (main 2026-12-29 03:29)",
  "fired_rules_rule_ar": "fired_rules = القواعد النشطة (٢٢) اللي شرطها اتحقق فعلًا · موجب = حافة > 0 · سالب = حافة ≤ 0 · below_threshold = حافة موجبة بس t < 2 · الصفوف بلا قاعدة بتتعلم no_fired_rule",
  "fired_rules_source_ar": "fired-rules.json (md5 12b9691caca5c23deec033cac8fa5010) — الطبقة النشطة مش طبقة canonical",
@@ -579,7 +580,7 @@
  "pattern_id_rule_ar": "المعرّفات موحّدة على pattern-id-registry (md5 950dd03e660c13c353b9e93d615c861a) — الاسم القديم محفوظ في <field>_was",
  "rule_verified_rule_ar": "rule_verified = القاعدة/الشكل من الـ١٣ اللي عدّوا اختبار الثبات (main 2026-12-29 09:03). أي صف على قاعدة تانية معلّم «قاعدة مش متحققة».",
  "rule_verified_counts_ar": "0 صف على قاعدة متحققة · 4 على قاعدة مش متحققة",
- "edge_rule_ar": "edge_pct من ملف منشور بس: shape-rule-map أو measurement-library · rule_edge اتشال من الفيد · أي رقم كان من رسالة اتشال (SNFC · FAIT)",
+ "edge_rule_ar": "edge_pct = edge_trimmed_usd من rule-edges.json وبس · sample_n = n_usd · مفيش رقم من أي مصدر تاني · rule_edge اتشال",
  "edge_source_state_ar": "rule-edges.json: مش منشور بعد — كل الصفوف edge_pct=null بسبب مكتوب",
- "edge_counts_ar": "4 صف · 1 برقم من ملف · 3 بلا رقم بسبب مكتوب"
+ "edge_counts_ar": "4 صف · 0 برقم من rule-edges.json · 4 بلا رقم (قاعدة مش متحققة)"
 }

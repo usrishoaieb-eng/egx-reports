@@ -7,23 +7,23 @@
  "tab_title_ar": "فايرنغ المكتبة لكل جلسة",
  "session": "2026-12-28",
  "for_session": "2026-12-29",
- "generated_at": "2026-12-28T15:50:10+02:00",
- "library_md5": "c2d3832d848489efd8f90788b38b1101",
- "library_revision": "v48s",
- "library_rows_n": 266,
- "basis_ar": "محسوب على القواعد النشطة الـ27 في المكتبة المنشورة v48s (md5 c2d3832d848489efd8f90788b38b1101) — نفس المعرّفات ونفس التعبيرات، صفر اختلاف.",
- "unit_ar": "صف واحد لكل قاعدة نشطة · fired=true لو فايرت على شمعة الجلسة · syms = الأسهم · hits_n = عددها. غير النشطة ليها صف بـsession=null وسبب — الفرق بين «ما فايرتش» و«ما اتحسبتش» مقصود.",
+ "generated_at": "2026-12-29T03:53:59+02:00",
+ "library_md5": "7d19fa358b047159c12841158a241114",
+ "library_revision": "v53",
+ "library_rows_n": 98,
+ "basis_ar": "محسوب على القواعد النشطة الـ22 في المكتبة المنشورة v53 (md5 7d19fa358b047159c12841158a241114) — نفس المعرّفات ونفس التعبيرات، صفر اختلاف.",
+ "unit_ar": "صف واحد لكل قاعدة نشطة · fired=true لو فايرت على شمعة الجلسة · syms = الأسهم · hits_n = عددها. غير النشطة ليها صف بـsession=null وسبب.",
  "bars_ar": "bars-lite-2026-12-28 (md5 4a40a5a6b61507e847b6bf5dc44e22f7) + bars-hist-2026-12-28 (md5 17f7971550b358c80be7bdfcfaaa7f1b)",
  "counts": {
-  "active_rules_n": 27,
-  "fired_n": 18,
-  "no_fire_n": 9,
-  "hits_total": 53,
-  "symbols_n": 30,
-  "inactive_rows_n": 239,
-  "prev_session_fired_n": 21
+  "active_rules_n": 22,
+  "fired_n": 16,
+  "no_fire_n": 6,
+  "hits_total": 42,
+  "symbols_n": 25,
+  "inactive_rows_n": 76,
+  "prev_session_fired_n": 20
  },
- "counts_note_ar": "fired_n + no_fire_n = active_rules_n = 27 · hits_total = مجموع hits_n.",
+ "counts_note_ar": "fired_n + no_fire_n = active_rules_n = 22 · hits_total = مجموع hits_n.",
  "rules": [
   {
    "rule_id": "WYCKOFF-SOS-01",
@@ -107,29 +107,6 @@
    "prev_session": "2026-12-27",
    "prev_fired": true,
    "prev_hits_n": 3
-  },
-  {
-   "rule_id": "MIN-POCKET-01",
-   "name_ar": "الاختراق الجيبي (Pocket Pivot)",
-   "tier": "measured_below",
-   "session": "2026-12-28",
-   "fired": true,
-   "syms": [
-    "EFID",
-    "EFIH",
-    "FIRE",
-    "GIHD",
-    "MENA",
-    "MHOT",
-    "MOIL",
-    "SUCE",
-    "SUGR",
-    "TANM"
-   ],
-   "hits_n": 10,
-   "prev_session": "2026-12-27",
-   "prev_fired": true,
-   "prev_hits_n": 7
   },
   {
    "rule_id": "BROOKS-SECONDENTRY-01",
@@ -220,44 +197,6 @@
    "prev_session": "2026-12-27",
    "prev_fired": true,
    "prev_hits_n": 2
-  },
-  {
-   "rule_id": "wyckoff_spring_20",
-   "name_ar": "نابض وايكوف · كسر قاع 20 جلسة والعودة فوقه بحجم",
-   "tier": "measured_below",
-   "session": "2026-12-28",
-   "fired": false,
-   "syms": [],
-   "hits_n": 0,
-   "prev_session": "2026-12-27",
-   "prev_fired": false,
-   "prev_hits_n": 0
-  },
-  {
-   "rule_id": "breakout_atr_high",
-   "name_ar": "اختراق 20 جلسة في سهم متقلب (شريحة)",
-   "tier": "measured_below",
-   "session": "2026-12-28",
-   "fired": true,
-   "syms": [
-    "COSG"
-   ],
-   "hits_n": 1,
-   "prev_session": "2026-12-27",
-   "prev_fired": false,
-   "prev_hits_n": 0
-  },
-  {
-   "rule_id": "dtriup",
-   "name_ar": "مثلث هابط انكسر لفوق",
-   "tier": "measured_below",
-   "session": "2026-12-28",
-   "fired": false,
-   "syms": [],
-   "hits_n": 0,
-   "prev_session": "2026-12-27",
-   "prev_fired": false,
-   "prev_hits_n": 0
   },
   {
    "rule_id": "maru",
@@ -373,18 +312,6 @@
    "prev_hits_n": 4
   },
   {
-   "rule_id": "CMB-01",
-   "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط + اختراق 20 جلسة في سهم متقلب (شريحة)",
-   "tier": "measured_pass",
-   "session": "2026-12-28",
-   "fired": false,
-   "syms": [],
-   "hits_n": 0,
-   "prev_session": "2026-12-27",
-   "prev_fired": false,
-   "prev_hits_n": 0
-  },
-  {
    "rule_id": "CMB-02",
    "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط + ماروبوزو صاعد",
    "tier": "measured_pass",
@@ -423,7 +350,7 @@
  ],
  "inactive": [
   {
-   "rule_id": "BULK-THROW-01",
+   "rule_id": "MIN-POCKET-01",
    "session": null,
    "fired": null,
    "syms": null,
@@ -455,14 +382,6 @@
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
   },
   {
-   "rule_id": "inside_break",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
    "rule_id": "gap_hold",
    "session": null,
    "fired": null,
@@ -485,14 +404,6 @@
    "syms": null,
    "hits_n": null,
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "donchian_20",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
   },
   {
    "rule_id": "three_soldiers",
@@ -527,39 +438,7 @@
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
   },
   {
-   "rule_id": "pivot_cpr_narrow",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
    "rule_id": "pivot_woodie",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "ichimoku_kijun",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "ichimoku_cloud",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "livermore_pivotal",
    "session": null,
    "fired": null,
    "syms": null,
@@ -575,7 +454,7 @@
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
   },
   {
-   "rule_id": "rsi2_capit_breadth",
+   "rule_id": "wyckoff_spring_20",
    "session": null,
    "fired": null,
    "syms": null,
@@ -583,7 +462,7 @@
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
   },
   {
-   "rule_id": "ONEIL-AVGLOSS-01",
+   "rule_id": "breakout_atr_high",
    "session": null,
    "fired": null,
    "syms": null,
@@ -591,7 +470,7 @@
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
   },
   {
-   "rule_id": "ihs",
+   "rule_id": "dtriup",
    "session": null,
    "fired": null,
    "syms": null,
@@ -607,103 +486,7 @@
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
   },
   {
-   "rule_id": "dbot",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "box",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "symtri",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
    "rule_id": "beng",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "cuph_wide",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "tbot",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "dtl",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "cuph",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "bob",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "r3m",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "tws",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "pennant",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "cuph_filtered",
    "session": null,
    "fired": null,
    "syms": null,
@@ -727,300 +510,12 @@
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
   },
   {
-   "rule_id": "fchan",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
    "rule_id": "barr",
    "session": null,
    "fired": null,
    "syms": null,
    "hits_n": null,
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "rbot",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "dtridown",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "wedge_down",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "AS-JP-SHB-S01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S02",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S03",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S04",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S05",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S06",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S07",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S09",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S10",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S11",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S12",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S13",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S14",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S15",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S16",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S17",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S18",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S19",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S20",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S21",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S22",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S23",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S24",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S25",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S26",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S27",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S28",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S29",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S30",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S31",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S32",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S33",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
   },
   {
    "rule_id": "AS-JP-SHB-S34",
@@ -1031,119 +526,7 @@
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
   },
   {
-   "rule_id": "AS-JP-SHB-S35",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S36",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S37",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S38",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S39",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S40",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S41",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S42",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S43",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S44",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S45",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S46",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-S47",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
    "rule_id": "AS-JP-SHB-S48",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "AS-JP-SHB-G49",
    "session": null,
    "fired": null,
    "syms": null,
@@ -1159,68 +542,12 @@
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
   },
   {
-   "rule_id": "AS-JP-SHB-G55",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "AS-JP-SHB-G56",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
    "rule_id": "AS-JP-SHB-G59",
    "session": null,
    "fired": null,
    "syms": null,
    "hits_n": null,
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "AS-JP-SHB-G60",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-G61",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-G62",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-G63",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-G64",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
   },
   {
    "rule_id": "AS-JP-SHB-G65",
@@ -1231,124 +558,12 @@
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
   },
   {
-   "rule_id": "AS-JP-SHB-G66",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-G67",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-G68",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
    "rule_id": "AS-JP-SHB-G69",
    "session": null,
    "fired": null,
    "syms": null,
    "hits_n": null,
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "AS-JP-SHB-G70",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "AS-JP-SHB-G71",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "AS-JP-SHB-G72",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "AS-JP-SHB-G73",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-G74",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-G75",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-G76",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-G77",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-G78",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-G79",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-G80",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
   },
   {
    "rule_id": "AS-JP-SHB-G81",
@@ -1359,100 +574,12 @@
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
   },
   {
-   "rule_id": "AS-JP-SHB-G82",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-G83",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-G84",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-G85",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-G86",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
    "rule_id": "AS-JP-SHB-G87",
    "session": null,
    "fired": null,
    "syms": null,
    "hits_n": null,
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "AS-JP-SHB-G88",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-G89",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-G90",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-G91",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-G92",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "AS-JP-SHB-G93",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
   },
   {
    "rule_id": "AS-CN-FML-13",
@@ -1469,14 +596,6 @@
    "syms": null,
    "hits_n": null,
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "AS-JP-ICH-02",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
   },
   {
    "rule_id": "AS-JP-ICH-03",
@@ -1599,14 +718,6 @@
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
   },
   {
-   "rule_id": "AS-CN-LIM-08",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
    "rule_id": "AS-CN-AUC-01",
    "session": null,
    "fired": null,
@@ -1629,14 +740,6 @@
    "syms": null,
    "hits_n": null,
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "AS-CN-MA-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
   },
   {
    "rule_id": "AS-CN-FML-01",
@@ -1663,311 +766,7 @@
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
   },
   {
-   "rule_id": "WILD-PSAR-AF-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "WILD-PSAR-SIP-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "WILD-PSAR-EQ-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
    "rule_id": "WILD-PSAR-ENTRY-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "WILD-PSAR-RANGE-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "WILD-VOL-SAR-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "WILD-VOL-ENTRY-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "WILD-DM-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "WILD-DM-ENTRY-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "WILD-DM-ADXR-FILTER-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "WILD-TBP-ENTRY-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "WILD-TBP-EXIT-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "WILD-RSI-CALC-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "WILD-RSI-LEVELS-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "WILD-RSI-FAIL-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "WILD-RSI-DIV-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "WILD-RTS-PHASE-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "WILD-RTS-ENTRY-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "WILD-RTS-TREND-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "WILD-SISYS-ENTRY-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "ONEIL-LOSS-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "ONEIL-PROFIT-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "ONEIL-NOLOSS-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "ONEIL-PIVOT-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "ONEIL-VOL-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "ONEIL-CUP-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "ONEIL-C-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "ONEIL-A-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "ONEIL-RS-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "ONEIL-FTD-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "ONEIL-DIST-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "ONEIL-PRICE-01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "megaphone_bullish",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "adam_eve_bottom",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "quasimodo_bullish",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "harmonic_abcd_bullish",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "WILD_PSAR_ENTRY_01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "WILD_VOL_SAR_01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "WILD_RSI_LEVELS_01",
    "session": null,
    "fired": null,
    "syms": null,
@@ -1984,14 +783,6 @@
   },
   {
    "rule_id": "harmonic_bat",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "harmonic_alt_bat",
    "session": null,
    "fired": null,
    "syms": null,
@@ -2055,22 +846,6 @@
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
   },
   {
-   "rule_id": "outside_day",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "key_reversal",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
    "rule_id": "turtle_soup",
    "session": null,
    "fired": null,
@@ -2095,71 +870,7 @@
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
   },
   {
-   "rule_id": "fib_382_hold",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "fib_618_hold",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "triple_bottom",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "rounding_top",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "diamond_top",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "broadening_top",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "ascending_triangle",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
    "rule_id": "elliott_impulse",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "elliott_diagonal",
    "session": null,
    "fired": null,
    "syms": null,
@@ -2175,103 +886,7 @@
    "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
   },
   {
-   "rule_id": "WILD_DM_ENTRY_01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "WILD_DM_ADXR_FILTER_01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "WILD_TBP_ENTRY_01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "WILD_RSI_FAIL_01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "AS_JP_ICH_03",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "صف مكرر — بيتفرّع على قاعدة تانية، مفيش فايرنغ مستقل"
-  },
-  {
-   "rule_id": "ONEIL_VOL_14",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "ONEIL_VOL_15",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "ONEIL_PIVOT_5",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "WILD_SISYS_ENTRY_01",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "ONEIL_RS_80",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "ONEIL_RS_80_ALONE",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
    "rule_id": "WILD_RTS_HBOP",
-   "session": null,
-   "fired": null,
-   "syms": null,
-   "hits_n": null,
-   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
-  },
-  {
-   "rule_id": "INTRADAY-BREAK-01",
    "session": null,
    "fired": null,
    "syms": null,
@@ -2312,6 +927,14 @@
   },
   {
    "rule_id": "ICT-PD-01",
+   "session": null,
+   "fired": null,
+   "syms": null,
+   "hits_n": null,
+   "reason_ar": "قاعدة غير نشطة — الفايرنغ مش محسوب، وده مش «ما فايرتش»."
+  },
+  {
+   "rule_id": "CMB-01",
    "session": null,
    "fired": null,
    "syms": null,

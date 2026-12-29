@@ -153,10 +153,13 @@
    "no_positive": true,
    "no_fired_rule": true,
    "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه",
-   "source_type": "event",
+   "source_type": "news",
    "source_id": "CCRS",
    "source_edge_pct": null,
-   "source_label_ar": "المصدر: حدث خبر CCRS · تأثيره المقاس —"
+   "source_label_ar": "المصدر: خبر مباشر · حافته —",
+   "generator_id": "مباشر",
+   "generator_label_ar": "خبر",
+   "generator_reason_ar": "الصف مصدره خبر منشور"
   },
   {
    "code": "ADCI",
@@ -266,10 +269,13 @@
    "no_positive": true,
    "no_fired_rule": true,
    "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه",
-   "source_type": "event",
+   "source_type": "news",
    "source_id": "ADCI",
    "source_edge_pct": null,
-   "source_label_ar": "المصدر: حدث خبر ADCI · تأثيره المقاس —"
+   "source_label_ar": "المصدر: خبر مباشر · حافته —",
+   "generator_id": "مباشر",
+   "generator_label_ar": "خبر",
+   "generator_reason_ar": "الصف مصدره خبر منشور"
   },
   {
    "code": "GBCO",
@@ -391,10 +397,13 @@
    "negative_only": false,
    "no_positive": false,
    "no_fired_rule": false,
-   "source_type": "event",
+   "source_type": "news",
    "source_id": "GBCO",
    "source_edge_pct": 9.74,
-   "source_label_ar": "المصدر: حدث خبر GBCO · تأثيره المقاس +9.74%"
+   "source_label_ar": "المصدر: خبر البورصة · حافته +9.74%",
+   "generator_id": "البورصة",
+   "generator_label_ar": "خبر",
+   "generator_reason_ar": "الصف مصدره خبر منشور"
   },
   {
    "code": "EALR",
@@ -505,10 +514,13 @@
    "no_positive": true,
    "no_fired_rule": true,
    "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه",
-   "source_type": "event",
+   "source_type": "news",
    "source_id": "EALR",
    "source_edge_pct": null,
-   "source_label_ar": "المصدر: حدث خبر EALR · تأثيره المقاس —"
+   "source_label_ar": "المصدر: خبر آراب فاينانس · حافته —",
+   "generator_id": "آراب فاينانس",
+   "generator_label_ar": "خبر",
+   "generator_reason_ar": "الصف مصدره خبر منشور"
   }
  ],
  "news_feed": [
@@ -534,10 +546,11 @@
  "negative": [],
  "zero_row_streak": 0,
  "zero_row_rule_ar": "الجلسات اللي طلعت بصفر صف ورا بعض: 3 جلسات ورا بعض معناها إن مصدر الإفصاحات نفسه واقف، وده عيب في المصدر مش في السوق.",
- "updated_at": "2026-12-29T08:44:51+02:00",
+ "updated_at": "2026-12-29T08:47:23+02:00",
  "target_rule_ar": "أول ٣ مقاومات من السلم بعيدة ≥ ١× المخاطرة (main 2026-12-29 03:29)",
  "fired_rules_rule_ar": "fired_rules = القواعد النشطة (٢٢) اللي شرطها اتحقق فعلًا · موجب = حافة > 0 · سالب = حافة ≤ 0 · below_threshold = حافة موجبة بس t < 2 · الصفوف بلا قاعدة بتتعلم no_fired_rule",
  "fired_rules_source_ar": "fired-rules.json (md5 12b9691caca5c23deec033cac8fa5010) — الطبقة النشطة مش طبقة canonical",
  "source_type_rule_ar": "كل صف بيقول مصدره: rule (قاعدة من المكتبة) · pattern (نمط) · shape (شكل) · strategy (استراتيجية) · event (حدث خبر) · source_unknown (يتشال). القاعدة النشطة طبقة واحدة بس من دول — صف بلا قاعدة مش صف بلا سبب.",
- "source_counts_ar": "event 4"
+ "source_counts_ar": "news 4",
+ "generator_source_ar": "tab-rows-generators.json (md5 a3615f6aa2e4591c21870566cb53962c) — كل صف له مولّد مسمّى"
 }

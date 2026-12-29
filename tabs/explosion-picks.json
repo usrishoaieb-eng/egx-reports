@@ -125,7 +125,7 @@
    ],
    "t1_skip_note_ar": "تخطّينا 1 مستوى أقرب من المخاطرة (16.1) — مش أهداف",
    "edge_pct": 0.312,
-   "edge_proven": true,
+   "edge_proven": false,
    "edge_basis_ar": "حافة من measurement-library (avg_excess_pct) على نفس rule_id والفريم — العيّنة خارج التمرين لو موجودة · القاعدة barr · out-sample n=390",
    "fired_rules": [],
    "fired_rules_n": 0,
@@ -136,10 +136,18 @@
    "no_positive": true,
    "no_fired_rule": true,
    "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه",
-   "source_type": "pattern",
+   "source_type": "detector",
    "source_id": "barr",
    "source_edge_pct": 0.312,
-   "source_label_ar": "المصدر: نمط barr · حافته +0.312%"
+   "source_label_ar": "المصدر: كاشف barr · حافته +0.312%",
+   "generator_id": "barr",
+   "generator_label_ar": "كاشف تاني",
+   "generator_reason_ar": "قاعدة موجودة في المكتبة بس موقوفة — ومقاسة سالبة (حافة −1.998 · t −5.69 · n 512)",
+   "edge_negative": true,
+   "edge_generator_pct": -1.998,
+   "edge_t": -5.69,
+   "edge_generator_n": 512,
+   "edge_negative_reason_ar": "مولّده barr مقاسة سالبة: حافة −1.998 · t −5.69 · n 512 — معروض معلّم مش توصية نظيفة"
   },
   {
    "sym": "JUFO",
@@ -240,10 +248,13 @@
    "no_positive": true,
    "no_fired_rule": true,
    "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه",
-   "source_type": "pattern",
+   "source_type": "rule",
    "source_id": "maru",
    "source_edge_pct": 0.652,
-   "source_label_ar": "المصدر: نمط maru · حافته +0.652%"
+   "source_label_ar": "المصدر: قاعدة maru · حافته +0.652%",
+   "generator_id": "maru",
+   "generator_label_ar": "قاعدة نشطة",
+   "generator_reason_ar": "قاعدة من المكتبة النشطة"
   }
  ],
  "rows_n": 2,
@@ -260,7 +271,7 @@
   "APPC — بره المقصورة (board-membership)"
  ],
  "content_hash": "d88e0a1c46696fc5159c729eca99e6c6",
- "updated_at": "2026-12-29T08:44:51+02:00",
+ "updated_at": "2026-12-29T08:47:23+02:00",
  "trend_source_ar": "trends.json build 29aac41afbf9 — ٦٨ سهم",
  "rr_rule_ar": "rr = rr1 محسوب على الأهداف المقاسة (fib_ext) · الصف نمط مش توصية، ومايتشالش",
  "edge_rule_ar": "edge_pct = avg_excess_pct من measurement-library على نفس (rule_id, frame) · العيّنة خارج التمرين أولًا · sample_n = حجم العيّنة · edge_proven = الحافة > 0",
@@ -268,5 +279,6 @@
  "fired_rules_rule_ar": "fired_rules = القواعد النشطة (٢٢) اللي شرطها اتحقق فعلًا · موجب = حافة > 0 · سالب = حافة ≤ 0 · below_threshold = حافة موجبة بس t < 2 · الصفوف بلا قاعدة بتتعلم no_fired_rule",
  "fired_rules_source_ar": "fired-rules.json (md5 12b9691caca5c23deec033cac8fa5010) — الطبقة النشطة مش طبقة canonical",
  "source_type_rule_ar": "كل صف بيقول مصدره: rule (قاعدة من المكتبة) · pattern (نمط) · shape (شكل) · strategy (استراتيجية) · event (حدث خبر) · source_unknown (يتشال). القاعدة النشطة طبقة واحدة بس من دول — صف بلا قاعدة مش صف بلا سبب.",
- "source_counts_ar": "pattern 2"
+ "source_counts_ar": "detector 1 · rule 1",
+ "generator_source_ar": "tab-rows-generators.json (md5 a3615f6aa2e4591c21870566cb53962c) — كل صف له مولّد مسمّى"
 }

@@ -227,7 +227,10 @@
    "source_type": "pattern",
    "source_id": "abcd",
    "source_edge_pct": null,
-   "source_label_ar": "المصدر: نمط abcd · حافته —"
+   "source_label_ar": "المصدر: نمط abcd · حافته —",
+   "generator_id": "abcd",
+   "generator_label_ar": "نمط",
+   "generator_reason_ar": "النمط هو المولّد"
   },
   {
    "sym": "SPIN",
@@ -439,7 +442,11 @@
    "source_type": "pattern",
    "source_id": "abcd+barr",
    "source_edge_pct": null,
-   "source_label_ar": "المصدر: نمط abcd+barr · حافته —"
+   "source_label_ar": "المصدر: نمط abcd+barr · حافته —",
+   "generator_id": "abcd+barr",
+   "generator_label_ar": "نمط",
+   "generator_reason_ar": "نمط مركّب من أكتر من نمط",
+   "compound": true
   }
  ],
  "rows_n": 2,
@@ -453,7 +460,7 @@
  "board_filter_ar": "المقصورة: رمز بيتداول أقل من ١٢ جلسة من آخر ٢٠ جلسة بيتشال من التاب (قاعدة المالك ١٠/١٢). المصدر: board-membership.json — محسوبة من شموعنا، مش قايمة رسمية من البورصة.",
  "dropped_outside_main_ar": "اتشالوا: APPC (8/20 جلسة)",
  "dropped_outside_main_n": 0,
- "updated_at": "2026-12-29T08:44:51+02:00",
+ "updated_at": "2026-12-29T08:47:23+02:00",
  "dropped": [
   {
    "sym": "COSG",
@@ -593,5 +600,6 @@
  "fired_rules_rule_ar": "fired_rules = القواعد النشطة (٢٢) اللي شرطها اتحقق فعلًا · موجب = حافة > 0 · سالب = حافة ≤ 0 · below_threshold = حافة موجبة بس t < 2 · الصفوف بلا قاعدة بتتعلم no_fired_rule",
  "fired_rules_source_ar": "fired-rules.json (md5 12b9691caca5c23deec033cac8fa5010) — الطبقة النشطة مش طبقة canonical",
  "source_type_rule_ar": "كل صف بيقول مصدره: rule (قاعدة من المكتبة) · pattern (نمط) · shape (شكل) · strategy (استراتيجية) · event (حدث خبر) · source_unknown (يتشال). القاعدة النشطة طبقة واحدة بس من دول — صف بلا قاعدة مش صف بلا سبب.",
- "source_counts_ar": "pattern 2"
+ "source_counts_ar": "pattern 2",
+ "generator_source_ar": "tab-rows-generators.json (md5 a3615f6aa2e4591c21870566cb53962c) — كل صف له مولّد مسمّى"
 }

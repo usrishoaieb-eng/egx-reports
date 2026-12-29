@@ -1,7 +1,7 @@
 {
  "kind": "strategy-library",
- "v": 61,
- "generated_at": "2026-12-29T16:43:39+02:00",
+ "v": 63,
+ "generated_at": "2026-12-29T17:09:49+02:00",
  "session": "2026-12-29",
  "for_session": "2026-12-30",
  "measure_standard_id": "MS-V12-CR0-CLEAN",
@@ -108,7 +108,7 @@
    ]
   ]
  },
- "library_version": 61,
+ "library_version": 63,
  "verdicts_alignment_ar": "التيرز مطابقة لـrule-verdicts.json v2 المنشور (md5 8c91cc914792586a9c9382667991500e): معدّية 56 · تحت العتبة 101 · سالبة 23 · مش مقاسة 73 = 253",
  "counts_note_ar": "total_n = عدد القواعد كلها (253) · measured_positive_n = المعدّية + تحت العتبة (157) · measured_negative_n 23 · unmeasurable_n 73",
  "geometry_counts": {
@@ -11828,7 +11828,7 @@
    "numbers_source_ar": "rules-library v36 — الأساس القديم، محتاجة إعادة قياس على المعيار الحالي",
    "added_v60_ar": "اتضافت من جدول وكيل القياس (٣٤ قاعدة) — كانت في rules-library v36 ومش في مكتبتنا. مش نشطة لحد ما تتحسب على المعيار الحالي.",
    "reason_ar": "مقاسة ومعدّية",
-   "recommends": null,
+   "recommends": false,
    "edges_v8": {
     "source_file": "rule-edges.json v8",
     "source_md5": "0349a42eaebd3d59eb4d3e980cee4b3d",
@@ -11844,7 +11844,9 @@
     "verified": false,
     "runs": 0,
     "reason_ar": "قياس قديم (قبل فلتر القفزات وقبل تصحيح نافذة السوق وتكلفة ١٪) — بيتعاد بالشرائح، رقمه مش صالح للنشر"
-   }
+   },
+   "context_only_ar": "تأكيد وسياق: بيترسم على الشارت وبيتحسب في rules_checked — مش بيطلّع توصية لوحده.",
+   "recommends_note_ar": "رسب على t والنصف الزمني في الأساس الدولاري — يبقى false."
   },
   {
    "id": "ihs",
@@ -11854,7 +11856,7 @@
    "columns_used": null,
    "definition_origin": "source",
    "source_ar": "rules-library.json v36 (md5 914180801426b40b441618ec65f5f9d0)",
-   "active": false,
+   "active": true,
    "app_executable": true,
    "test_edge_pct": 0.755,
    "test_t": 0.7,
@@ -11864,23 +11866,25 @@
    "numbers_source_ar": "rules-library v36 — الأساس القديم، محتاجة إعادة قياس على المعيار الحالي",
    "added_v60_ar": "اتضافت من جدول وكيل القياس (٣٤ قاعدة) — كانت في rules-library v36 ومش في مكتبتنا. مش نشطة لحد ما تتحسب على المعيار الحالي.",
    "reason_ar": "مقاسة تحت العتبة",
-   "recommends": null,
+   "recommends": true,
    "edges_v8": {
-    "source_file": "rule-edges.json v8",
+    "source_file": "rule-edges.json v8 (تصحيح ihs)",
     "source_md5": "0349a42eaebd3d59eb4d3e980cee4b3d",
     "horizon": null,
-    "edge_trimmed_usd": null,
-    "edge_trimmed_egp": null,
+    "edge_trimmed_usd": 2.36,
+    "edge_trimmed_egp": 1.48,
     "edge_raw_usd": null,
     "edge_raw_egp": null,
-    "t_usd": null,
-    "t_egp": null,
-    "n_usd": null,
-    "n_egp": null,
-    "verified": false,
+    "t_usd": 3.01,
+    "t_egp": 2.01,
+    "n_usd": 315,
+    "n_egp": 304,
+    "verified": true,
     "runs": 0,
-    "reason_ar": "قياس قديم (قبل فلتر القفزات وقبل تصحيح نافذة السوق وتكلفة ١٪) — بيتعاد بالشرائح، رقمه مش صالح للنشر"
-   }
+    "reason_ar": "عدّى البوابتين بعد التصحيحين: USD 2.36 · t 3.01 · n 315 | EGP 1.48 · t 2.01 · n 304"
+   },
+   "recommends_note_ar": "اتغيّر من null لـtrue في v62 بقرار وكيل القياس — عابر على البوابتين بعد التصحيحين.",
+   "activated_v63_ar": "مفعّلة بقرار المالك (٢٩/١٢ ١٧:٠٩): قاعدة مقاسة موجبة في الفضاءين — USD 2.36 · t 3.01 · n 315 | EGP 1.48 · t 2.01 · n 304. مينفعش تكون recommends=true وactive=false."
   },
   {
    "id": "adam_eve_bottom",
@@ -12118,7 +12122,7 @@
  "regime_counts_active_scope_ar": "العدّ على القواعد المفردة النشطة (174) — التركيبات مش داخلة لأن مالها تقسيم اتجاه.",
  "definition_class_note_ar": "source = القاعدة زي ما المصدر بيقولها · composite = ركّبناها من مكوّنات ليها مصادر ومكتوبة في components_ar · ours = تعريفنا بلا مصدر. وkind=combo = تركيبة قاعدتين بـAND عدّت تقسيمين خارج العينة، وproven_edge=true للتركيبات بس.",
  "v48_note_ar": "v48: definition_class (source/composite/ours) + 6 تركيبات kind=combo بـproven_edge. القواعد المفردة زي v47.",
- "file_revision": "v61",
+ "file_revision": "v63",
  "combo_last_fired_session": "2026-12-23",
  "combo_fires_60": 84,
  "combo_sessions_60": 37,
@@ -12366,5 +12370,27 @@
   "added_n": 9,
   "gap_n": 7
  },
- "v61_note_ar": "v61 = v60 + تفعيل الأربعة اللي حافتهم موجبة (breakout_atr_high · cuph_oniel · tbot · donchian_20). الـ١٢ العابرين كلهم نشطين دلوقتي · الـ٢٠ السالبين نشطين كتأكيد بس · صفر حذف · صفر رقم اتغيّر."
+ "v61_note_ar": "v61 = v60 + تفعيل الأربعة اللي حافتهم موجبة (breakout_atr_high · cuph_oniel · tbot · donchian_20). الـ١٢ العابرين كلهم نشطين دلوقتي · الـ٢٠ السالبين نشطين كتأكيد بس · صفر حذف · صفر رقم اتغيّر.",
+ "counts_v62": {
+  "rules_n": 108,
+  "recommends_true_n": 13,
+  "recommends_false_n": 21,
+  "recommends_null_n": 74,
+  "active_n": 36,
+  "active_recommends_n": 12,
+  "active_context_n": 20,
+  "active_unmeasured_n": 4
+ },
+ "v62_note_ar": "v62 = v61 + ihs بقى recommends=true (عابر على البوابتين) + dbot بقى false (رسب على t والنصف الزمني في الدولاري). صفر تغيير تاني — صفر حذف، صفر رقم قياس اتغيّر.",
+ "counts_v63": {
+  "rules_n": 108,
+  "recommends_true_n": 13,
+  "recommends_false_n": 21,
+  "recommends_null_n": 74,
+  "active_n": 37,
+  "active_recommends_n": 13,
+  "active_context_n": 20,
+  "active_unmeasured_n": 4
+ },
+ "v63_note_ar": "v63 = v62 + تفعيل ihs (كان recommends=true وactive=false — تناقض). الـ١٣ العابرين كلهم نشطين دلوقتي. صفر تغيير تاني: صفر حذف، صفر رقم اتغيّر."
 }

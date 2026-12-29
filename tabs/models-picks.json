@@ -34,7 +34,7 @@
    "in_sample_n": 229,
    "out_sample_n": 275,
    "measure_frame": "D",
-   "edge_source_ar": "rule-edges.json · md5 4ba2883",
+   "edge_source_ar": "rule-edges.json v2 · md5 3ba632b",
    "state_ar": "دخول مباشر",
    "status": "مباشر",
    "rank": 1,
@@ -233,7 +233,7 @@
    "generator_reason_ar": "النمط هو المولّد",
    "rule_id_checked": "abcd",
    "rule_verified": false,
-   "rule_unverified_note_ar": "قاعدة مش متحققة — abcd مش في rule-edges.json، فمفيش رقم",
+   "rule_unverified_note_ar": "قاعدة مش متحقققة — abcd مش في rule-edges.json",
    "edge_pct": null,
    "edge_proven": false
   },
@@ -473,13 +473,14 @@
    "promote_reason_ar": "أقوى صفوف فورمنج بحافة شكل موجبة مقاسة — عشان تاب النماذج مايفضلش فاضي (main 2026-12-29 08:54)",
    "rule_id_checked": "atri",
    "rule_verified": false,
-   "rule_unverified_note_ar": "قاعدة مش متحققة — atri مش في rule-edges.json، فمفيش رقم",
+   "rule_unverified_note_ar": "الشكل ده مش منفّذ في الكاشف — الإشارة مش مبنية على تعريف",
    "edge_missing_reason_ar": "الشكل atri مش قاعدة في المكتبة ومش مقاس بالمُقيّم — الرقم (+1.80) اتشال لأنه بلا مصدر في ملف (وكيل القياس 2026-12-29 09:08)",
    "edge_removed_was": {
     "edge_pct": 1.8,
     "source": "رسالة main 2026-12-29 08:39 — مش في أي ملف"
    },
-   "edge_source_ar": "rule-edges.json · md5 4ba2883"
+   "edge_source_ar": "rule-edges.json v2 · md5 3ba632b",
+   "pattern_unimplemented_ar": "الشكل ده مش منفّذ في الكاشف — الإشارة مش مبنية على تعريف"
   },
   {
    "sym": "CCRS",
@@ -523,7 +524,7 @@
    "how_ar": "قمم هابطة + قيعان صاعدة",
    "source": "pivot_forming",
    "edge_pt": null,
-   "sample_n": 1716,
+   "sample_n": 1668,
    "no_edge_reason_ar": "صف متكوّن — القياس يبدأ بعد التفعيل.",
    "if_activated": {
     "rule_id": "symtri",
@@ -674,22 +675,17 @@
    "no_fired_rule": true,
    "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه",
    "rule_id": "symtri",
-   "edge_pct": null,
-   "edge_t": 5.39,
+   "edge_pct": 1.247,
+   "edge_t": 4.95,
    "edge_trim_pct": 1.043,
-   "edge_egp_check": {
-    "edge_pt": 2.139,
-    "t": 5.42,
-    "trim": 1.077,
-    "n": 1745
-   },
+   "edge_egp_check": 1.346,
    "edge_basis_ar": "measurement-library على rule_id=symtri — دولاري 2.083 · جنيهي 2.139 · trim 1.043 · n 1716",
    "edge_verdict_ar": "عدّى",
-   "edge_proven": false,
+   "edge_proven": true,
    "edge_negative": false,
    "source_type": "shape",
    "source_id": "symmetrical_triangle",
-   "source_edge_pct": null,
+   "source_edge_pct": 1.247,
    "source_label_ar": "المصدر: شكل symmetrical_triangle · حافته +2.083%",
    "generator_id": "symmetrical_triangle",
    "generator_label_ar": "شكل",
@@ -700,10 +696,9 @@
    "promoted_from": "tabs/forming-picks.json",
    "promote_reason_ar": "أقوى صفوف فورمنج بحافة شكل موجبة مقاسة — عشان تاب النماذج مايفضلش فاضي (main 2026-12-29 08:54)",
    "rule_id_checked": "symtri",
-   "rule_verified": false,
+   "rule_verified": true,
    "edge_was": 2.083,
-   "edge_source_ar": "rule-edges.json · md5 4ba2883",
-   "rule_unverified_note_ar": "قاعدة مش متحققة — symtri مش في rule-edges.json، فمفيش رقم"
+   "edge_source_ar": "rule-edges.json v2 · md5 3ba632b · 2026-12-29T09:15+02:00"
   },
   {
    "sym": "NEDA",
@@ -747,7 +742,7 @@
    "how_ar": "قمم هابطة + قيعان صاعدة",
    "source": "pivot_forming",
    "edge_pt": null,
-   "sample_n": 1716,
+   "sample_n": 1668,
    "no_edge_reason_ar": "صف متكوّن — القياس يبدأ بعد التفعيل.",
    "if_activated": {
     "rule_id": "symtri",
@@ -916,22 +911,17 @@
    "no_fired_rule": true,
    "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه",
    "rule_id": "symtri",
-   "edge_pct": null,
-   "edge_t": 5.39,
+   "edge_pct": 1.247,
+   "edge_t": 4.95,
    "edge_trim_pct": 1.043,
-   "edge_egp_check": {
-    "edge_pt": 2.139,
-    "t": 5.42,
-    "trim": 1.077,
-    "n": 1745
-   },
+   "edge_egp_check": 1.346,
    "edge_basis_ar": "measurement-library على rule_id=symtri — دولاري 2.083 · جنيهي 2.139 · trim 1.043 · n 1716",
    "edge_verdict_ar": "عدّى",
-   "edge_proven": false,
+   "edge_proven": true,
    "edge_negative": false,
    "source_type": "shape",
    "source_id": "symmetrical_triangle",
-   "source_edge_pct": null,
+   "source_edge_pct": 1.247,
    "source_label_ar": "المصدر: شكل symmetrical_triangle · حافته +2.083%",
    "generator_id": "symmetrical_triangle",
    "generator_label_ar": "شكل",
@@ -942,10 +932,9 @@
    "promoted_from": "tabs/forming-picks.json",
    "promote_reason_ar": "أقوى صفوف فورمنج بحافة شكل موجبة مقاسة — عشان تاب النماذج مايفضلش فاضي (main 2026-12-29 08:54)",
    "rule_id_checked": "symtri",
-   "rule_verified": false,
+   "rule_verified": true,
    "edge_was": 2.083,
-   "edge_source_ar": "rule-edges.json · md5 4ba2883",
-   "rule_unverified_note_ar": "قاعدة مش متحققة — symtri مش في rule-edges.json، فمفيش رقم"
+   "edge_source_ar": "rule-edges.json v2 · md5 3ba632b · 2026-12-29T09:15+02:00"
   },
   {
    "sym": "ARAB",
@@ -1158,7 +1147,7 @@
    "rule_id_checked": "pennant",
    "rule_verified": true,
    "edge_was": 1.412,
-   "edge_source_ar": "rule-edges.json · md5 4ba2883 · 2026-12-29T09:12+02:00"
+   "edge_source_ar": "rule-edges.json v2 · md5 3ba632b · 2026-12-29T09:15+02:00"
   },
   {
    "sym": "MPCO",
@@ -1382,7 +1371,7 @@
    "rule_id_checked": "pennant",
    "rule_verified": true,
    "edge_was": 1.412,
-   "edge_source_ar": "rule-edges.json · md5 4ba2883 · 2026-12-29T09:12+02:00"
+   "edge_source_ar": "rule-edges.json v2 · md5 3ba632b · 2026-12-29T09:15+02:00"
   },
   {
    "sym": "FAIT",
@@ -1426,7 +1415,7 @@
    "how_ar": "قاعين متقاربين",
    "source": "pivot_forming",
    "edge_pt": null,
-   "sample_n": 1823,
+   "sample_n": 1624,
    "no_edge_reason_ar": "صف متكوّن — القياس يبدأ بعد التفعيل.",
    "if_activated": {
     "rule_id": "adam_eve_bottom",
@@ -1578,22 +1567,17 @@
    "no_fired_rule": true,
    "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه",
    "rule_id": "adam_eve_bottom",
-   "edge_pct": null,
-   "edge_t": 4.21,
+   "edge_pct": 0.868,
+   "edge_t": 4.07,
    "edge_trim_pct": 0.62,
-   "edge_egp_check": {
-    "edge_pt": 1.18,
-    "t": 3.84,
-    "trim": 0.46,
-    "n": 1977
-   },
+   "edge_egp_check": 0.782,
    "edge_verdict_ar": "عدّى",
-   "edge_proven": false,
+   "edge_proven": true,
    "edge_negative": false,
    "edge_basis_ar": "measurement-library على rule_id=adam_eve_bottom — دولاري 1.360 · جنيهي 1.18 · trim 0.62 · n 1823",
    "source_type": "shape",
    "source_id": "adam_eve_bottom",
-   "source_edge_pct": null,
+   "source_edge_pct": 0.868,
    "source_label_ar": "المصدر: شكل adam_eve_bottom · حافته +1.36%",
    "generator_id": "adam_eve_bottom",
    "generator_label_ar": "شكل",
@@ -1603,9 +1587,8 @@
    "promoted_from": "tabs/forming-picks.json",
    "promote_reason_ar": "أقوى صفوف فورمنج بحافة شكل موجبة مقاسة — عشان تاب النماذج مايفضلش فاضي (main 2026-12-29 08:54)",
    "rule_id_checked": "adam_eve_bottom",
-   "rule_verified": false,
-   "rule_unverified_note_ar": "قاعدة مش متحققة — adam_eve_bottom مش في rule-edges.json، فمفيش رقم",
-   "edge_source_ar": "rule-edges.json · md5 4ba2883",
+   "rule_verified": true,
+   "edge_source_ar": "rule-edges.json v2 · md5 3ba632b · 2026-12-29T09:15+02:00",
    "edge_was": 1.36
   }
  ],
@@ -1620,7 +1603,7 @@
  "board_filter_ar": "المقصورة: رمز بيتداول أقل من ١٢ جلسة من آخر ٢٠ جلسة بيتشال من التاب (قاعدة المالك ١٠/١٢). المصدر: board-membership.json — محسوبة من شموعنا، مش قايمة رسمية من البورصة.",
  "dropped_outside_main_ar": "اتشالوا: APPC (8/20 جلسة)",
  "dropped_outside_main_n": 0,
- "updated_at": "2026-12-29T09:14:01+02:00",
+ "updated_at": "2026-12-29T09:16:52+02:00",
  "dropped": [
   {
    "sym": "COSG",
@@ -1773,7 +1756,8 @@
  "rule_verified_rule_ar": "rule_verified = القاعدة/الشكل من الـ١٣ اللي عدّوا اختبار الثبات (main 2026-12-29 09:03). أي صف على قاعدة تانية معلّم «قاعدة مش متحققة».",
  "rule_verified_counts_ar": "2 صف على قاعدة متحققة · 5 على قاعدة مش متحققة",
  "edge_provenance_rule_ar": "كل رقم حافة لازم يكون له ملف مصدر: shape-rule-map (symtri · pennant) أو measurement-library (maru · ICT-*) — أي رقم جاي من رسالة بس بيتعلّم edge_source_ar، وأي رقم بلا مصدر بيتشال",
- "edge_rule_ar": "edge_pct = edge_trimmed_usd من rule-edges.json وبس · sample_n = n_usd · مفيش رقم من أي مصدر تاني · rule_edge اتشال",
+ "edge_rule_ar": "edge_pct = edge_trimmed_usd من rule-edges.json v2 (md5 3ba632bb2b1e3e7fc5fd01794806476a) وبس · sample_n = n_usd · rule_edge اتشال",
  "edge_source_state_ar": "rule-edges.json: مش منشور بعد — كل الصفوف edge_pct=null بسبب مكتوب",
- "edge_counts_ar": "7 صف · 2 برقم من rule-edges.json · 5 بلا رقم (قاعدة مش متحققة)"
+ "edge_counts_ar": "7 صف · 5 برقم من rule-edges.json · 2 بلا رقم",
+ "pattern_unimplemented_rule_ar": "الأشكال atri · dbot · dtop · ihs · hs · dtri · flag · fwedge اسم متسجل بلا تنفيذ — أي إشارة عليها edge_pct=null مع pattern_unimplemented_ar"
 }

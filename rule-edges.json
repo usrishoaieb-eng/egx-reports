@@ -1,15 +1,55 @@
 {
  "file": "rule-edges.json",
- "version": 4,
- "supersedes": "v3 (5df1cb69a8fdaa160fc2569f53998bfa · 20 قاعدة)",
- "generated_at": "2026-12-29T09:25+02:00",
+ "version": 6,
+ "supersedes": "v5 (4d9dd85cf98e9d4f0792f73ecaef63b8 · 24 قاعدة)",
+ "generated_at": "2026-12-29T12:33+02:00",
  "definitions_verified": true,
  "source": "strategy-library.json",
  "source_md5": "0d2134a607ea2004928f5328330cc20d",
  "rule_ar": "edge_trimmed_usd هو الرقم الوحيد اللي أي تاب يعرضه. أي قاعدة verified=false متتعرضش في تاب.",
- "method_ar": "كل قاعدة في عمليتين منفصلتين لكل فضاء · الرقم مطابق بالحرف · هندسة التريل · منع تداخل · شطب أفضل ١٪ · n≥٣٠٠",
- "count": 22,
+ "method_ar": "كل قاعدة في عمليتين منفصلتين لكل فضاء · هندسة التريل · منع تداخل · شطب أفضل ١٪ · n≥٣٠٠",
+ "excluded_ar": {
+  "HORIZ-BREAK-VOL-01": "إشارة سليمة (t 8.2 بالتريل) — شبكة ٣٢ توليفة خروج: صفر عابرة في الفضاءين · أحسنها وقف 2×ATR بلا هدف h10: USD 0.66/−0.14 · EGP 0.53/−0.40",
+  "BOX-RECT-01": "إشارة سليمة (t 6.2 بالتريل) — شبكة ٣٢: صفر عابرة · أحسنها USD 1.14/0.47 t3.68 بس EGP −0.20",
+  "DBOT-POLKOVSKY-01": "n 71/57 أقل من ٣٠٠ · EGP سالب",
+  "REVERSAL-DAY-01": "مشطوب سالب −0.80/−1.03",
+  "SPRING-01": "حافة صفر · مشطوب −0.91/−0.98"
+ },
+ "count": 33,
  "rules": [
+  {
+   "rule_id": "livermore_pivot_50h",
+   "horizon": 20,
+   "edge_trimmed_usd": 2.689,
+   "edge_trimmed_egp": 2.985,
+   "edge_raw_usd": 4.318,
+   "edge_raw_egp": 5.024,
+   "t_usd": 5.76,
+   "t_egp": 5.82,
+   "n_usd": 1306,
+   "n_egp": 1825,
+   "verified": true,
+   "runs": 2,
+   "run_at": "2026-12-29T12:30+02:00",
+   "source_md5": "0d2134a607ea2004928f5328330cc20d"
+  },
+  {
+   "rule_id": "ihs",
+   "horizon": 10,
+   "edge_trimmed_usd": 2.69,
+   "edge_trimmed_egp": 1.982,
+   "edge_raw_usd": 5.298,
+   "edge_raw_egp": 4.805,
+   "t_usd": 2.3,
+   "t_egp": 2.02,
+   "n_usd": 316,
+   "n_egp": 306,
+   "verified": true,
+   "runs": 2,
+   "run_at": "2026-12-29T11:52+02:00",
+   "source_md5": "0d2134a607ea2004928f5328330cc20d",
+   "method": "sharded-6"
+  },
   {
    "rule_id": "WEIN-BREAKOUT-01",
    "horizon": 20,
@@ -43,6 +83,22 @@
    "source_md5": "0d2134a607ea2004928f5328330cc20d"
   },
   {
+   "rule_id": "dtriup",
+   "horizon": 20,
+   "edge_trimmed_usd": 2.071,
+   "edge_trimmed_egp": 2.087,
+   "edge_raw_usd": 3.356,
+   "edge_raw_egp": 3.847,
+   "t_usd": 6.85,
+   "t_egp": 5.79,
+   "n_usd": 1967,
+   "n_egp": 1857,
+   "verified": true,
+   "runs": 2,
+   "run_at": "2026-12-29T12:30+02:00",
+   "source_md5": "0d2134a607ea2004928f5328330cc20d"
+  },
+  {
    "rule_id": "near_52w_high",
    "horizon": 20,
    "edge_trimmed_usd": 1.692,
@@ -57,6 +113,23 @@
    "runs": 2,
    "run_at": "2026-12-29T09:25+02:00",
    "source_md5": "0d2134a607ea2004928f5328330cc20d"
+  },
+  {
+   "rule_id": "dbot",
+   "horizon": 20,
+   "edge_trimmed_usd": 1.556,
+   "edge_trimmed_egp": 2.146,
+   "edge_raw_usd": 2.508,
+   "edge_raw_egp": 3.976,
+   "t_usd": 3.49,
+   "t_egp": 3.56,
+   "n_usd": 691,
+   "n_egp": 731,
+   "verified": true,
+   "runs": 2,
+   "run_at": "2026-12-29T11:52+02:00",
+   "source_md5": "0d2134a607ea2004928f5328330cc20d",
+   "method": "sharded-12"
   },
   {
    "rule_id": "ICT-OB-01",
@@ -75,6 +148,22 @@
    "source_md5": "0d2134a607ea2004928f5328330cc20d"
   },
   {
+   "rule_id": "ONEIL-BASEDEPTH-01",
+   "horizon": 20,
+   "edge_trimmed_usd": 1.83,
+   "edge_trimmed_egp": 1.799,
+   "edge_raw_usd": 3.296,
+   "edge_raw_egp": 3.74,
+   "t_usd": 7.56,
+   "t_egp": 6.44,
+   "n_usd": 2900,
+   "n_egp": 3124,
+   "verified": true,
+   "runs": 2,
+   "run_at": "2026-12-29T12:30+02:00",
+   "source_md5": "0d2134a607ea2004928f5328330cc20d"
+  },
+  {
    "rule_id": "ONEIL-S-01",
    "horizon": 20,
    "edge_trimmed_usd": 1.814,
@@ -88,6 +177,22 @@
    "verified": true,
    "runs": 2,
    "run_at": "2026-12-29T09:25+02:00",
+   "source_md5": "0d2134a607ea2004928f5328330cc20d"
+  },
+  {
+   "rule_id": "cuph_oniel",
+   "horizon": 20,
+   "edge_trimmed_usd": 1.694,
+   "edge_trimmed_egp": 1.804,
+   "edge_raw_usd": 3.092,
+   "edge_raw_egp": 3.22,
+   "t_usd": 2.99,
+   "t_egp": 3.45,
+   "n_usd": 645,
+   "n_egp": 733,
+   "verified": true,
+   "runs": 2,
+   "run_at": "2026-12-29T12:30+02:00",
    "source_md5": "0d2134a607ea2004928f5328330cc20d"
   },
   {
@@ -139,6 +244,54 @@
    "source_md5": "0d2134a607ea2004928f5328330cc20d"
   },
   {
+   "rule_id": "breakout_atr_high",
+   "horizon": 10,
+   "edge_trimmed_usd": 1.614,
+   "edge_trimmed_egp": 1.526,
+   "edge_raw_usd": 3.102,
+   "edge_raw_egp": 2.924,
+   "t_usd": 5.3,
+   "t_egp": 5.19,
+   "n_usd": 1600,
+   "n_egp": 1673,
+   "verified": true,
+   "runs": 2,
+   "run_at": "2026-12-29T12:30+02:00",
+   "source_md5": "0d2134a607ea2004928f5328330cc20d"
+  },
+  {
+   "rule_id": "MIN-CHEAT-01",
+   "horizon": 20,
+   "edge_trimmed_usd": 1.568,
+   "edge_trimmed_egp": 1.468,
+   "edge_raw_usd": 2.91,
+   "edge_raw_egp": 3.155,
+   "t_usd": 7.96,
+   "t_egp": 7.0,
+   "n_usd": 3766,
+   "n_egp": 4265,
+   "verified": true,
+   "runs": 2,
+   "run_at": "2026-12-29T12:30+02:00",
+   "source_md5": "0d2134a607ea2004928f5328330cc20d"
+  },
+  {
+   "rule_id": "darvas_box",
+   "horizon": 10,
+   "edge_trimmed_usd": 1.513,
+   "edge_trimmed_egp": 1.444,
+   "edge_raw_usd": 2.583,
+   "edge_raw_egp": 2.529,
+   "t_usd": 9.86,
+   "t_egp": 9.93,
+   "n_usd": 5088,
+   "n_egp": 5508,
+   "verified": true,
+   "runs": 2,
+   "run_at": "2026-12-29T12:30+02:00",
+   "source_md5": "0d2134a607ea2004928f5328330cc20d"
+  },
+  {
    "rule_id": "ichimoku_chikou",
    "horizon": 10,
    "edge_trimmed_usd": 1.462,
@@ -152,6 +305,22 @@
    "verified": true,
    "runs": 2,
    "run_at": "2026-12-29T09:25+02:00",
+   "source_md5": "0d2134a607ea2004928f5328330cc20d"
+  },
+  {
+   "rule_id": "WEIS-BACKUP-01",
+   "horizon": 10,
+   "edge_trimmed_usd": 1.49,
+   "edge_trimmed_egp": 1.351,
+   "edge_raw_usd": 2.633,
+   "edge_raw_egp": 2.486,
+   "t_usd": 8.94,
+   "t_egp": 8.7,
+   "n_usd": 4548,
+   "n_egp": 4838,
+   "verified": true,
+   "runs": 2,
+   "run_at": "2026-12-29T12:30+02:00",
    "source_md5": "0d2134a607ea2004928f5328330cc20d"
   },
   {
@@ -232,6 +401,22 @@
    "verified": true,
    "runs": 2,
    "run_at": "2026-12-29T09:25+02:00",
+   "source_md5": "0d2134a607ea2004928f5328330cc20d"
+  },
+  {
+   "rule_id": "tbot",
+   "horizon": 10,
+   "edge_trimmed_usd": 0.943,
+   "edge_trimmed_egp": 1.316,
+   "edge_raw_usd": 1.629,
+   "edge_raw_egp": 2.266,
+   "t_usd": 5.15,
+   "t_egp": 7.23,
+   "n_usd": 1641,
+   "n_egp": 2482,
+   "verified": true,
+   "runs": 2,
+   "run_at": "2026-12-29T12:33+02:00",
    "source_md5": "0d2134a607ea2004928f5328330cc20d"
   },
   {
@@ -362,5 +547,6 @@
    "run_at": "2026-12-29T09:25+02:00",
    "source_md5": "0d2134a607ea2004928f5328330cc20d"
   }
- ]
+ ],
+ "grid_note_ar": "اتجربت ٣٢ توليفة خروج (وقف 0.5/1/1.5/2×ATR × هدف R1/R2/R3/بلا × أفق ٥/١٠) لكل قاعدة — الهدف دايمًا بيدمّر الحافة، والوقف لازم ≥1.5×ATR"
 }

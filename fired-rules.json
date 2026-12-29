@@ -4,7 +4,7 @@
  "id": "fired-rules.json",
  "session": "2026-12-29",
  "for_session": "2026-12-30",
- "generated_at": "2026-12-30T00:13:10+02:00",
+ "generated_at": "2026-12-30T00:34:01+02:00",
  "rule_ar": "«القاعدة اتطلقت» = شرطها اتحقق على شمعة الجلسة المقفولة 2026-12-29. الشرط بيتنفّذ زي ما هو مكتوب في المكتبة (expression) على نفس هيلبر المحرك (lib105.py) — مفيش ترجمة ولا تخمين. الإشارة = آخر شمعة مقفولة في السهم، والسهم اللي آخر شمعة عنده مش الجلسة بيتسجل out_of_session.",
  "library": {
   "file": "rules-library.json",
@@ -15,26 +15,630 @@
  "bars_source_ar": "chart-history/<SYM>.json — سلسلة يومية مقفولة (السعر ÷ price_scale)، ٢١٠ شمعة على الأقل.",
  "counts": {
   "rules_n": 108,
-  "rules_fired_n": 19,
-  "rules_active_fired_n": 15,
+  "rules_fired_n": 51,
+  "rules_active_fired_n": 24,
   "symbols_n": 264,
   "symbols_evaluated_n": 229,
   "symbols_out_of_session_n": 35,
-  "fires_n": 74,
-  "rules_error_n": 87,
-  "rules_executable_n": 21,
-  "rules_not_executable_n": 87,
-  "not_executable_name_error_n": 36,
-  "not_executable_syntax_n": 17,
+  "fires_n": 766,
+  "rules_error_n": 37,
+  "rules_executable_n": 71,
+  "rules_not_executable_n": 37,
+  "not_executable_name_error_n": 0,
+  "not_executable_syntax_n": 19,
   "not_executable_no_expression_n": 1,
-  "not_executable_type_error_n": 23,
-  "not_executable_value_error_n": 6,
+  "not_executable_type_error_n": 0,
+  "not_executable_value_error_n": 13,
   "not_executable_key_error_n": 4
  },
- "rules_executable_ar": "21 قاعدة بس بينفّذوا من 108. الباقي 87: 36 تعبيرهم بيرمي NameError (أسماء زي ref_close_1 مش موجودة في هيلبر المكتبة) · 17 خطأ صياغة · 23 TypeError · 6 ValueError · 4 KeyError · 1 من غير تعبير. ده حد المكتبة نفسها مش الفيد — كل قاعدة مسجّلة باسمها وسببها في rules[].error_ar.",
+ "rules_executable_ar": "71 قاعدة بس بينفّذوا من 108. الباقي 37: 0 تعبيرهم بيرمي NameError (أسماء زي ref_close_1 مش موجودة في هيلبر المكتبة) · 19 خطأ صياغة · 0 TypeError · 13 ValueError · 4 KeyError · 1 من غير تعبير. ده حد المكتبة نفسها مش الفيد — كل قاعدة مسجّلة باسمها وسببها في rules[].error_ar.",
  "counters_rules_ar": "rules_executable_n + rules_not_executable_n = rules_n = 108",
- "counters_check_ar": "fires_n = مجموع fired_n على كل القواعد = 74 · rules_fired_n = 19 من rules_n = 108",
+ "counters_check_ar": "fires_n = مجموع fired_n على كل القواعد = 766 · rules_fired_n = 51 من rules_n = 108",
  "rules": [
+  {
+   "rule_id": "AS-JP-ICH-01",
+   "rule_name_ar": "خط التحويل تينكان",
+   "condition_ar": "تعبير كامل",
+   "active": false,
+   "verdict_ar": "مقاسة سالبة",
+   "fired": true,
+   "fired_n": 144,
+   "symbols": [
+    "ABUK",
+    "ACAMD",
+    "ACGC",
+    "ACTF",
+    "ADIB",
+    "ADPC",
+    "AFDI",
+    "AIDC",
+    "AIFI",
+    "AIHC",
+    "ALCN",
+    "AMER",
+    "AMOC",
+    "AMPI",
+    "AREH",
+    "ASCM",
+    "ASPI",
+    "ATLC",
+    "BIGP",
+    "BINV",
+    "BONY",
+    "CCAP",
+    "CERA",
+    "CICH",
+    "CIRA",
+    "CLHO",
+    "CNFN",
+    "COMI",
+    "COPR",
+    "COSG",
+    "CSAG",
+    "DOMT",
+    "DSCW",
+    "DTPP",
+    "EALR",
+    "EASB",
+    "EBSC",
+    "EDFM",
+    "EFIC",
+    "EFID",
+    "EFIH",
+    "EGAL",
+    "EGBE",
+    "EGCH",
+    "EGS3I0S1C019",
+    "EGTS",
+    "EHDR",
+    "ELEC",
+    "ELKA",
+    "ELWA",
+    "EPCO",
+    "ETEL",
+    "ETRS",
+    "EXPA",
+    "FAIT",
+    "FERC",
+    "FIRE",
+    "FNAR",
+    "GBCO",
+    "GDWA",
+    "GGRN",
+    "GIHD",
+    "GPIM",
+    "GRCA",
+    "HBCO",
+    "HDBK",
+    "HELI",
+    "ICFC",
+    "IEEC",
+    "IFAP",
+    "INEG",
+    "IRON",
+    "ISMA",
+    "ISMQ",
+    "ISPH",
+    "JUFO",
+    "KABO",
+    "KRDI",
+    "KZPC",
+    "LUTS",
+    "MASR",
+    "MCQE",
+    "MCRO",
+    "MENA",
+    "MEPA",
+    "MFSC",
+    "MHOT",
+    "MICH",
+    "MIPH",
+    "MMAT",
+    "MOIL",
+    "MPCI",
+    "MPCO",
+    "MPRC",
+    "MTIE",
+    "NAHO",
+    "NCCW",
+    "NHPS",
+    "OBRI",
+    "ODIN",
+    "OFH",
+    "OIH",
+    "OLFI",
+    "ORAS",
+    "ORHD",
+    "ORWE",
+    "PHAR",
+    "PHDC",
+    "PHGC",
+    "POUL",
+    "PRDC",
+    "PRMH",
+    "QNBE",
+    "RACC",
+    "RAYA",
+    "RKAZ",
+    "RMDA",
+    "ROTO",
+    "RREI",
+    "SDTI",
+    "SIPC",
+    "SNFC",
+    "SPIN",
+    "SPMD",
+    "SUGR",
+    "SVCE",
+    "TALM",
+    "TANM",
+    "TAQA",
+    "TMGH",
+    "TRTO",
+    "TWSA",
+    "TYCN",
+    "UBEE",
+    "UEGC",
+    "UNIP",
+    "UNIT",
+    "UPMS",
+    "UTOP",
+    "VALU",
+    "VERT",
+    "VLMR",
+    "VLMRA",
+    "ZMID"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "AS-TW-LIB-01",
+   "rule_name_ar": "ترتيب الشراء المؤسسي المتتالي",
+   "condition_ar": "تعبير كامل",
+   "active": false,
+   "verdict_ar": "مقاسة سالبة",
+   "fired": true,
+   "fired_n": 100,
+   "symbols": [
+    "ABUK",
+    "ACGC",
+    "ADPC",
+    "AIFI",
+    "AIHC",
+    "ALCN",
+    "AMER",
+    "AMOC",
+    "AMPI",
+    "APSW",
+    "ARAB",
+    "AREH",
+    "ASPI",
+    "BIGP",
+    "BONY",
+    "CCAP",
+    "CICH",
+    "CIRA",
+    "CLHO",
+    "CNFN",
+    "COMI",
+    "COPR",
+    "COSG",
+    "DOMT",
+    "DSCW",
+    "EASB",
+    "EBSC",
+    "EDFM",
+    "EFID",
+    "EFIH",
+    "EGBE",
+    "EGREF",
+    "EGTS",
+    "ELEC",
+    "ELWA",
+    "EPCO",
+    "ETEL",
+    "ETRS",
+    "EXPA",
+    "FAIT",
+    "FAITA",
+    "FIRE",
+    "FNAR",
+    "GGRN",
+    "GIHD",
+    "GPIM",
+    "HBCO",
+    "HDBK",
+    "HELI",
+    "IBCT",
+    "ICFC",
+    "ICID",
+    "IFAP",
+    "INFI",
+    "KABO",
+    "KRDI",
+    "LUTS",
+    "MCQE",
+    "MCRO",
+    "MENA",
+    "MEPA",
+    "MHOT",
+    "MIPH",
+    "MMAT",
+    "MOIL",
+    "MPCO",
+    "MTIE",
+    "NAHO",
+    "NCCW",
+    "NHPS",
+    "OBRI",
+    "ODIN",
+    "OFH",
+    "OIH",
+    "OLFI",
+    "ORAS",
+    "ORWE",
+    "PHGC",
+    "PRDC",
+    "PRMH",
+    "QNBE",
+    "RACC",
+    "RAYA",
+    "RMDA",
+    "SNFC",
+    "SPIN",
+    "SPMD",
+    "SUGR",
+    "SVCE",
+    "TALM",
+    "TANM",
+    "TAQA",
+    "TWSA",
+    "TYCN",
+    "UEGC",
+    "UPMS",
+    "UTOP",
+    "VALU",
+    "VERT",
+    "VLMRA"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "AS-JP-ICH-04",
+   "rule_name_ar": "السبان الثاني",
+   "condition_ar": "تعبير كامل",
+   "active": false,
+   "verdict_ar": "مقاسة سالبة",
+   "fired": true,
+   "fired_n": 84,
+   "symbols": [
+    "ACGC",
+    "ADPC",
+    "ADRI",
+    "AFDI",
+    "AIDC",
+    "AIFI",
+    "AJWA",
+    "AMII",
+    "AMPI",
+    "ARAB",
+    "AREH",
+    "ASPI",
+    "CAED",
+    "CANA",
+    "CCRS",
+    "CICH",
+    "CIEB",
+    "CIRA",
+    "CLHO",
+    "CNFN",
+    "COMI",
+    "COPR",
+    "COSG",
+    "EAST",
+    "EBSC",
+    "EDFM",
+    "EEII",
+    "EFID",
+    "EFIH",
+    "EGBE",
+    "EGREF",
+    "EGS3I0S1C019",
+    "EGTS",
+    "ELSH",
+    "EMFD",
+    "ETEL",
+    "ETRS",
+    "FAIT",
+    "FAITA",
+    "FWRY",
+    "GIHD",
+    "GPIM",
+    "GRCA",
+    "HBCO",
+    "HDBK",
+    "IBCT",
+    "ICFC",
+    "ICID",
+    "IDRE",
+    "INFI",
+    "ISMA",
+    "KABO",
+    "MBEG",
+    "MHOT",
+    "MIPH",
+    "MMAT",
+    "MOIL",
+    "MOSC",
+    "MPCO",
+    "MPRC",
+    "NCCW",
+    "ODIN",
+    "OFH",
+    "OLFI",
+    "ORHD",
+    "PHGC",
+    "PRDC",
+    "QNBE",
+    "RACC",
+    "RAYA",
+    "SAUD",
+    "SDTI",
+    "SNFC",
+    "SPIN",
+    "SUGR",
+    "SVCE",
+    "SWDY",
+    "TALM",
+    "TANM",
+    "TMGH",
+    "TWSA",
+    "TYCN",
+    "UNIP",
+    "ZEOT"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "AS-JP-ICH-05",
+   "rule_name_ar": "الخط المتأخر تشيكو",
+   "condition_ar": "تعبير كامل",
+   "active": false,
+   "verdict_ar": "مقاسة سالبة",
+   "fired": true,
+   "fired_n": 78,
+   "symbols": [
+    "ACAP",
+    "ACGC",
+    "ADPC",
+    "ADRI",
+    "AFDI",
+    "AIDC",
+    "AIFI",
+    "AJWA",
+    "ALUM",
+    "AMER",
+    "AMPI",
+    "ARAB",
+    "AREH",
+    "ASCM",
+    "ASPI",
+    "CCAP",
+    "CCRS",
+    "CICH",
+    "CIRA",
+    "CNFN",
+    "COMI",
+    "COPR",
+    "COSG",
+    "EASB",
+    "EBSC",
+    "EDFM",
+    "EFID",
+    "EFIH",
+    "EGBE",
+    "EGTS",
+    "ELEC",
+    "ELSH",
+    "EPCO",
+    "ETEL",
+    "ETRS",
+    "FAIT",
+    "FAITA",
+    "FWRY",
+    "GIHD",
+    "GPIM",
+    "HELI",
+    "IBCT",
+    "ICFC",
+    "ICID",
+    "IEEC",
+    "IFAP",
+    "KABO",
+    "KRDI",
+    "MBEG",
+    "MEPA",
+    "MHOT",
+    "MMAT",
+    "MOIL",
+    "MPCO",
+    "MTIE",
+    "NCCW",
+    "OBRI",
+    "OFH",
+    "ORHD",
+    "PHGC",
+    "PRDC",
+    "QNBE",
+    "RACC",
+    "RAYA",
+    "SAUD",
+    "SCTS",
+    "SDTI",
+    "SKPC",
+    "SNFC",
+    "SPIN",
+    "SUGR",
+    "TANM",
+    "TAQA",
+    "TMGH",
+    "TWSA",
+    "UNIP",
+    "UNIT",
+    "ZEOT"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "AS-JP-ICH-03",
+   "rule_name_ar": "السبان الأول",
+   "condition_ar": "تعبير كامل",
+   "active": false,
+   "verdict_ar": "مقاسة سالبة",
+   "fired": true,
+   "fired_n": 61,
+   "symbols": [
+    "ACGC",
+    "ADPC",
+    "AIFI",
+    "AIHC",
+    "ALCN",
+    "AMER",
+    "AMPI",
+    "AREH",
+    "BONY",
+    "CCAP",
+    "CICH",
+    "CIRA",
+    "CLHO",
+    "CNFN",
+    "COMI",
+    "COSG",
+    "EASB",
+    "EFID",
+    "EFIH",
+    "EGBE",
+    "ELEC",
+    "ELWA",
+    "ETEL",
+    "ETRS",
+    "FAIT",
+    "FNAR",
+    "GIHD",
+    "GPIM",
+    "HELI",
+    "ICFC",
+    "IFAP",
+    "KABO",
+    "KRDI",
+    "MCRO",
+    "MENA",
+    "MEPA",
+    "MMAT",
+    "MOIL",
+    "MPCO",
+    "NAHO",
+    "NCCW",
+    "OFH",
+    "OIH",
+    "PHGC",
+    "PRMH",
+    "QNBE",
+    "RACC",
+    "RAYA",
+    "SNFC",
+    "SPIN",
+    "SUGR",
+    "SVCE",
+    "TANM",
+    "TAQA",
+    "TMGH",
+    "TRTO",
+    "TWSA",
+    "UEGC",
+    "UPMS",
+    "VALU",
+    "VERT"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "nr7_breakout",
+   "rule_name_ar": "اختراق أضيق مدى (NR7)",
+   "condition_ar": "مدى اليوم أضيق مدى في آخر 7 جلسات، ثم إغلاق فوق قمة اليوم",
+   "active": false,
+   "verdict_ar": "مش مقاسة",
+   "fired": true,
+   "fired_n": 25,
+   "symbols": [
+    "ACAP",
+    "AMER",
+    "AMES",
+    "BIGP",
+    "COMI",
+    "DSCW",
+    "EBSC",
+    "EXPA",
+    "FNAR",
+    "GGRN",
+    "GTWL",
+    "HBCO",
+    "KABO",
+    "LUTS",
+    "MCRO",
+    "MFSC",
+    "MOED",
+    "MPCO",
+    "MPRC",
+    "MTIE",
+    "NCCW",
+    "OCPH",
+    "SPMD",
+    "TALM",
+    "UEGC"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "ICT-BOS-01",
+   "rule_name_ar": "كسر هيكل صاعد",
+   "condition_ar": "إغلاق فوق آخر قمة مؤرجحة (k=2، آخر ٢٠ شمعة). بدون مسافة ATR.",
+   "active": false,
+   "verdict_ar": "مقاسة تحت العتبة",
+   "fired": true,
+   "fired_n": 21,
+   "symbols": [
+    "AREH",
+    "CERA",
+    "CICH",
+    "COSG",
+    "EFID",
+    "ELWA",
+    "FIRE",
+    "GBCO",
+    "GGRN",
+    "ICFC",
+    "KABO",
+    "MCQE",
+    "MCRO",
+    "MOIL",
+    "MTIE",
+    "ORAS",
+    "PHAR",
+    "PHGC",
+    "RAYA",
+    "SUGR",
+    "TAQA"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
   {
    "rule_id": "WILD_RTS_HBOP",
    "rule_name_ar": "اختراق HBOP (وايلدر RTS)",
@@ -42,12 +646,12 @@
    "active": false,
    "verdict_ar": "مقاسة تحت العتبة",
    "fired": true,
-   "fired_n": 15,
+   "fired_n": 19,
    "symbols": [
     "ALCN",
     "AREH",
     "EBSC",
-    "FNAR",
+    "GDWA",
     "GGRN",
     "HBCO",
     "ICFC",
@@ -57,7 +661,119 @@
     "MPCO",
     "MTIE",
     "NCCW",
-    "SCTS",
+    "PRCL",
+    "RKAZ",
+    "SCEM",
+    "SEIG",
+    "TAQA",
+    "VLMR"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "triple_bottom",
+   "rule_name_ar": "القاع الثلاثي",
+   "condition_ar": "3 قيعان كلها في نطاق 2% من بعضها، والرقبة = أعلى قمة بينهم",
+   "active": true,
+   "verdict_ar": null,
+   "fired": true,
+   "fired_n": 17,
+   "symbols": [
+    "ACAMD",
+    "AIHC",
+    "AMOC",
+    "COMI",
+    "EASB",
+    "EFIH",
+    "EGREF",
+    "ELEC",
+    "ELKA",
+    "FIRE",
+    "FNAR",
+    "ISPH",
+    "MEPA",
+    "NAHO",
+    "ORWE",
+    "SVCE",
+    "UEGC"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "ICT-SWEEP-01",
+   "rule_name_ar": "كنس سيولة",
+   "condition_ar": "أدنى من قاع مؤرجح ثم إغلاق فوقه في نفس الشمعة أو التالية.",
+   "active": false,
+   "verdict_ar": "مقاسة سالبة",
+   "fired": true,
+   "fired_n": 14,
+   "symbols": [
+    "ADIB",
+    "AMIA",
+    "AXPH",
+    "EGAS",
+    "EMFD",
+    "GMCI",
+    "GOUR",
+    "HBCO",
+    "ICID",
+    "MAAL",
+    "MBEG",
+    "NEDA",
+    "WCDF",
+    "WKOL"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "ICT-FVG-01",
+   "rule_name_ar": "فجوة قيمة عادلة",
+   "condition_ar": "قاع الشمعة ٣ أعلى من قمة الشمعة ١ (٣ شمعات) — بدون حد أدنى للحجم؛ الدخول عند امتلاء الفجوة والإغلاق فوق حدها.",
+   "active": false,
+   "verdict_ar": "مقاسة تحت العتبة",
+   "fired": true,
+   "fired_n": 13,
+   "symbols": [
+    "ACGC",
+    "AIFI",
+    "ARAB",
+    "COMI",
+    "EBSC",
+    "EGS3I0S1C019",
+    "ELEC",
+    "FAIT",
+    "MOIN",
+    "NIPH",
+    "ORAS",
+    "ORHD",
+    "SVCE"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "ICT-CHOCH-01",
+   "rule_name_ar": "تغيّر طابع صاعد",
+   "condition_ar": "إغلاق فوق آخر قمة هابطة (lower high) — أول كسر ضد الاتجاه الهابط.",
+   "active": false,
+   "verdict_ar": "مقاسة تحت العتبة",
+   "fired": true,
+   "fired_n": 12,
+   "symbols": [
+    "CERA",
+    "COSG",
+    "ELWA",
+    "GBCO",
+    "GGRN",
+    "MCQE",
+    "MCRO",
+    "MTIE",
+    "ORAS",
+    "PHAR",
+    "RAYA",
     "TAQA"
    ],
    "error_ar": null,
@@ -88,62 +804,89 @@
    "errors_n": 0
   },
   {
-   "rule_id": "MIN-POCKET-01",
-   "rule_name_ar": "الاختراق الجيبي (Pocket Pivot)",
-   "condition_ar": "حجم اليوم أكبر من أكبر حجم في يوم هابط خلال آخر 10 جلسات، والإغلاق فوقه (Pocket Pivot).",
-   "active": true,
-   "verdict_ar": "مقاسة تحت العتبة",
+   "rule_id": "ICT-PD-01",
+   "rule_name_ar": "خصم/علاوة",
+   "condition_ar": "موقع الإغلاق داخل مدى آخر قمة/قاع مؤرجحين؛ تحت ٥٠٪ = خصم + إغلاق فوق قمة أمس.",
+   "active": false,
+   "verdict_ar": "مقاسة سالبة",
    "fired": true,
    "fired_n": 10,
    "symbols": [
-    "AIFI",
-    "AMER",
-    "ARAB",
-    "BONY",
-    "CEFM",
-    "CIRA",
-    "COPR",
-    "ICFC",
-    "KABO",
-    "LUTS"
+    "ACAMD",
+    "AFMC",
+    "ALCN",
+    "ARCC",
+    "EBSC",
+    "GTWL",
+    "IEEC",
+    "MFSC",
+    "NIPH",
+    "OCPH"
    ],
    "error_ar": null,
    "errors_n": 0
   },
   {
-   "rule_id": "elliott_impulse",
-   "rule_name_ar": "Elliott Impulse (5 موجات)",
-   "condition_ar": "قاع L0 ثم قمة H1 ثم قاع L2 بترتد 23.6%-78.6% من الموجة 1؛ الدخول أول إغلاق فوق H1، والإبطال إغلاق تحت L2.",
+   "rule_id": "ICT-OB-01",
+   "rule_name_ar": "أوردر بلوك صاعد",
+   "condition_ar": "آخر شمعة هابطة قبل إغلاق جسم فوق قمة مؤرجحة، ثم عودة السعر للبلوك وإغلاق فوقه.",
+   "active": true,
+   "verdict_ar": "مقاسة ومعدّية",
+   "fired": true,
+   "fired_n": 9,
+   "symbols": [
+    "AIFI",
+    "AMER",
+    "AREH",
+    "CICH",
+    "GGRN",
+    "ICFC",
+    "KABO",
+    "MTIE",
+    "ORHD"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "turtle_soup",
+   "rule_name_ar": "حساء السلاحف",
+   "condition_ar": "قاع جديد تحت أدنى قاع 20 جلسة، ثم إغلاق فوق أدنى قاع 20 جلسة خلال جلستين",
    "active": false,
    "verdict_ar": "مش مقاسة",
    "fired": true,
-   "fired_n": 8,
+   "fired_n": 9,
    "symbols": [
-    "AIFI",
-    "AMER",
-    "ARAB",
-    "AREH",
-    "BONY",
-    "CEFM",
-    "CIRA",
-    "KABO"
+    "ARCC",
+    "EALR",
+    "EAST",
+    "MOSC",
+    "NEDA",
+    "PHTV",
+    "QNBE",
+    "RTVC",
+    "RUBX"
    ],
    "error_ar": null,
    "errors_n": 0
   },
   {
-   "rule_id": "AS-JP-SHB-S34",
-   "rule_name_ar": "قانون شيباتا الصاعد رقم 34 (نمط いも)",
-   "condition_ar": "اختراق صندوق التجميع",
+   "rule_id": "AS-JP-SHN-01",
+   "rule_name_ar": "شينّه سانبون أشي",
+   "condition_ar": "تعبير كامل",
    "active": false,
-   "verdict_ar": "مقاسة ومعدّية",
+   "verdict_ar": "مقاسة تحت العتبة",
    "fired": true,
-   "fired_n": 4,
+   "fired_n": 8,
    "symbols": [
+    "BIGP",
     "CICH",
-    "EFID",
-    "KABO",
-    "MOIL"
+    "ELWA",
+    "FIRE",
+    "HBCO",
+    "MOIL",
+    "MTIE",
+    "TALM"
    ],
    "error_ar": null,
    "errors_n": 0
@@ -155,29 +898,78 @@
    "active": true,
    "verdict_ar": "معدّية — تعريفنا (مش منشور)",
    "fired": true,
-   "fired_n": 4,
+   "fired_n": 8,
    "symbols": [
     "COSG",
     "EFID",
+    "FWRY",
+    "GTWL",
+    "IBCT",
     "ICFC",
-    "KABO"
+    "KABO",
+    "SDTI"
    ],
    "error_ar": null,
    "errors_n": 0
   },
   {
-   "rule_id": "WYCKOFF-SOS-01",
-   "rule_name_ar": "شمعة اتساع بحجم فوق قمة ١٠ جلسات — تعريفنا",
-   "condition_ar": "شمعة مداها 1.5× متوسط المدى 20 جلسة، وحجمها 1.5× متوسط الحجم، وإغلاقها في أعلى 25% من مداها وفوق أعلى قمة 10 جلسات.",
+   "rule_id": "maru",
+   "rule_name_ar": "ماروبوزو صاعد",
+   "condition_ar": "ماروبوزو صاعد",
    "active": true,
-   "verdict_ar": "معدّية — تعريفنا (مش منشور)",
+   "verdict_ar": "مقاسة ومعدّية",
    "fired": true,
-   "fired_n": 4,
+   "fired_n": 8,
    "symbols": [
-    "AREH",
-    "GGRN",
-    "KRDI",
-    "LUTS"
+    "ELWA",
+    "FAIT",
+    "JUFO",
+    "MEPA",
+    "MOSC",
+    "MTIE",
+    "QNBE",
+    "TALM"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "near_52w_high",
+   "rule_name_ar": "قريب من قمة 52 أسبوع",
+   "condition_ar": "الإغلاق عند 95% أو أكثر من أعلى قمة 250 جلسة.",
+   "active": true,
+   "verdict_ar": "مقاسة ومعدّية",
+   "fired": true,
+   "fired_n": 8,
+   "symbols": [
+    "AIFI",
+    "EFID",
+    "EGSA",
+    "ETRS",
+    "FAITA",
+    "ICFC",
+    "MOIL",
+    "SNFC"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "ICT-MIT-01",
+   "rule_name_ar": "Mitigation",
+   "condition_ar": "نفس البلوك، بس الدخول عند إغلاق صاعد داخل المنطقة (بلا شرط إغلاق فوقها).",
+   "active": true,
+   "verdict_ar": "مقاسة ومعدّية",
+   "fired": true,
+   "fired_n": 7,
+   "symbols": [
+    "COMI",
+    "ETEL",
+    "GMCI",
+    "MEPA",
+    "ORWE",
+    "RACC",
+    "SVCE"
    ],
    "error_ar": null,
    "errors_n": 0
@@ -189,11 +981,201 @@
    "active": true,
    "verdict_ar": "مش مقاسة",
    "fired": true,
-   "fired_n": 3,
+   "fired_n": 7,
    "symbols": [
     "COSG",
     "EFID",
-    "KABO"
+    "FWRY",
+    "GTWL",
+    "IBCT",
+    "KABO",
+    "SDTI"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "hammer",
+   "rule_name_ar": "مطرقة عند أدنى 10 جلسات",
+   "condition_ar": "شمعة مطرقة: ذيل سفلي طويل وجسم صغير في الأعلى.",
+   "active": false,
+   "verdict_ar": "مقاسة سالبة",
+   "fired": true,
+   "fired_n": 7,
+   "symbols": [
+    "AMIA",
+    "EGAS",
+    "GMCI",
+    "HBCO",
+    "ICID",
+    "NEDA",
+    "UEFM"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "AS-JP-SHB-S34",
+   "rule_name_ar": "قانون شيباتا الصاعد رقم 34 (نمط いも)",
+   "condition_ar": "اختراق صندوق التجميع",
+   "active": false,
+   "verdict_ar": "مقاسة ومعدّية",
+   "fired": true,
+   "fired_n": 6,
+   "symbols": [
+    "CICH",
+    "EFID",
+    "IBCT",
+    "KABO",
+    "MOIL",
+    "SDTI"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "AS-JP-SHN-02",
+   "rule_name_ar": "خمسة/عشرة أعمدة",
+   "condition_ar": "تعبير كامل",
+   "active": false,
+   "verdict_ar": "مقاسة تحت العتبة",
+   "fired": true,
+   "fired_n": 6,
+   "symbols": [
+    "BIGP",
+    "CICH",
+    "ELWA",
+    "FIRE",
+    "MOIL",
+    "MTIE"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "MIN-POCKET-01",
+   "rule_name_ar": "الاختراق الجيبي (Pocket Pivot)",
+   "condition_ar": "حجم اليوم أكبر من أكبر حجم في يوم هابط خلال آخر 10 جلسات، والإغلاق فوقه (Pocket Pivot).",
+   "active": true,
+   "verdict_ar": "مقاسة تحت العتبة",
+   "fired": true,
+   "fired_n": 6,
+   "symbols": [
+    "AIFI",
+    "AMER",
+    "ICFC",
+    "KABO",
+    "LUTS",
+    "SDTI"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "two_b_reversal",
+   "rule_name_ar": "انعكاس 2B",
+   "condition_ar": "قمة جديدة فوق قمة سابقة، تفشل خلال جلستين، وإغلاق تحت القمة السابقة",
+   "active": false,
+   "verdict_ar": "مش مقاسة",
+   "fired": true,
+   "fired_n": 6,
+   "symbols": [
+    "CCAP",
+    "IBCT",
+    "ICID",
+    "SPIN",
+    "SUGR",
+    "TWSA"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "vol_spike",
+   "rule_name_ar": "انفجار حجم مع إغلاق قوي",
+   "condition_ar": "حجم اليوم 2× متوسط 20 جلسة مع إغلاق صاعد.",
+   "active": true,
+   "verdict_ar": "مقاسة تحت العتبة",
+   "fired": true,
+   "fired_n": 6,
+   "symbols": [
+    "ELWA",
+    "GGRN",
+    "ICFC",
+    "KRDI",
+    "LUTS",
+    "TAQA"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "WYCKOFF-SOS-01",
+   "rule_name_ar": "شمعة اتساع بحجم فوق قمة ١٠ جلسات — تعريفنا",
+   "condition_ar": "شمعة مداها 1.5× متوسط المدى 20 جلسة، وحجمها 1.5× متوسط الحجم، وإغلاقها في أعلى 25% من مداها وفوق أعلى قمة 10 جلسات.",
+   "active": true,
+   "verdict_ar": "معدّية — تعريفنا (مش منشور)",
+   "fired": true,
+   "fired_n": 5,
+   "symbols": [
+    "AREH",
+    "GGRN",
+    "KRDI",
+    "LUTS",
+    "RAKT"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "beng",
+   "rule_name_ar": "ابتلاع صاعد",
+   "condition_ar": "ابتلاع صاعد",
+   "active": false,
+   "verdict_ar": "مقاسة تحت العتبة",
+   "fired": true,
+   "fired_n": 5,
+   "symbols": [
+    "EASB",
+    "FERC",
+    "FNAR",
+    "HBCO",
+    "QNBE"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "elliott_impulse",
+   "rule_name_ar": "Elliott Impulse (5 موجات)",
+   "condition_ar": "قاع L0 ثم قمة H1 ثم قاع L2 بترتد 23.6%-78.6% من الموجة 1؛ الدخول أول إغلاق فوق H1، والإبطال إغلاق تحت L2.",
+   "active": false,
+   "verdict_ar": "مش مقاسة",
+   "fired": true,
+   "fired_n": 5,
+   "symbols": [
+    "AIFI",
+    "AMER",
+    "AREH",
+    "KABO",
+    "SDTI"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "AS-JP-SHN-03",
+   "rule_name_ar": "انعكاس بدون أعمدة معاكسة",
+   "condition_ar": "تعبير كامل",
+   "active": false,
+   "verdict_ar": "مقاسة ومعدّية",
+   "fired": true,
+   "fired_n": 4,
+   "symbols": [
+    "CICH",
+    "ELWA",
+    "FIRE",
+    "MOIL"
    ],
    "error_ar": null,
    "errors_n": 0
@@ -205,10 +1187,76 @@
    "active": true,
    "verdict_ar": "معدّية — تعريفنا (مش منشور)",
    "fired": true,
-   "fired_n": 2,
+   "fired_n": 4,
    "symbols": [
     "EFID",
-    "KABO"
+    "IBCT",
+    "KABO",
+    "SDTI"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "breakout_20",
+   "rule_name_ar": "اختراق قمة 20 جلسة",
+   "condition_ar": "إغلاق فوق أعلى قمة آخر 20 جلسة منتهية عند أمس، بحجم 1.5× متوسط 20 جلسة.",
+   "active": true,
+   "verdict_ar": "مقاسة ومعدّية",
+   "fired": true,
+   "fired_n": 4,
+   "symbols": [
+    "EFID",
+    "IBCT",
+    "KABO",
+    "SDTI"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "oversold_rsi30",
+   "rule_name_ar": "ذروة بيع (RSI ≤ 30) مع شمعة صاعدة",
+   "condition_ar": "RSI عند 30 أو أقل ثم إغلاق أعلى من إغلاق أمس.",
+   "active": false,
+   "verdict_ar": "مقاسة سالبة",
+   "fired": true,
+   "fired_n": 3,
+   "symbols": [
+    "ARCC",
+    "CRST",
+    "UEFM"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "pennant",
+   "rule_name_ar": "راية مثلثة صاعدة",
+   "condition_ar": "راية مثلثة صاعدة",
+   "active": true,
+   "verdict_ar": null,
+   "fired": true,
+   "fired_n": 3,
+   "symbols": [
+    "HBCO",
+    "ICFC",
+    "IEEC"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "MURPHY-VOL-01",
+   "rule_name_ar": "الحجم يؤكد الاختراق",
+   "condition_ar": "إغلاق فوق أعلى قمة 20 جلسة بحجم 1.5× المتوسط، ومتوسط الحجم 5 جلسات أعلى 20% من متوسط 50 جلسة.",
+   "active": true,
+   "verdict_ar": "مقاسة ومعدّية",
+   "fired": true,
+   "fired_n": 2,
+   "symbols": [
+    "KABO",
+    "SDTI"
    ],
    "error_ar": null,
    "errors_n": 0
@@ -229,9 +1277,84 @@
    "errors_n": 0
   },
   {
-   "rule_id": "breakout_20",
-   "rule_name_ar": "اختراق قمة 20 جلسة",
-   "condition_ar": "إغلاق فوق أعلى قمة آخر 20 جلسة منتهية عند أمس، بحجم 1.5× متوسط 20 جلسة.",
+   "rule_id": "ONEIL-S-01",
+   "rule_name_ar": "الحجم عند الاختراق",
+   "condition_ar": "إغلاق فوق أعلى قمة 50 جلسة بحجم 1.4× متوسط 50 جلسة.",
+   "active": true,
+   "verdict_ar": "مقاسة ومعدّية",
+   "fired": true,
+   "fired_n": 2,
+   "symbols": [
+    "KABO",
+    "SDTI"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "WEIN-BREAKOUT-01",
+   "rule_name_ar": "اختراق قمة 60 فوق متوسط 150 صاعد — تعريفنا",
+   "condition_ar": "إغلاق فوق قمة 60 جلسة وفوق متوسط 150 جلسة الذي يرتفع خلال 5 جلسات، بحجم 1.3× المتوسط.",
+   "active": true,
+   "verdict_ar": "معدّية — تعريفنا (مش منشور)",
+   "fired": true,
+   "fired_n": 2,
+   "symbols": [
+    "KABO",
+    "SDTI"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "WEIS-BACKUP-01",
+   "rule_name_ar": "رجوع للسعر على خط الاختراق — تعريفنا",
+   "condition_ar": "اختراق قمة 20 جلسة بحجم 1.5× خلال آخر 15 جلسة، ثم رجوع للسعر عند خط الاختراق مع إغلاق فوقه (النسخة الاحتياطية).",
+   "active": true,
+   "verdict_ar": "معدّية — تعريفنا (مش منشور)",
+   "fired": true,
+   "fired_n": 2,
+   "symbols": [
+    "KABO",
+    "SDTI"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "donchian_20",
+   "rule_name_ar": "دونشيان 20",
+   "condition_ar": "إغلاق فوق أعلى قمة آخر 20 جلسة منتهية عند أمس.",
+   "active": true,
+   "verdict_ar": null,
+   "fired": true,
+   "fired_n": 2,
+   "symbols": [
+    "EFID",
+    "KABO"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "ichimoku_chikou",
+   "rule_name_ar": "تشيكو يؤكد",
+   "condition_ar": "إغلاق فوق أعلى قمة 26 جلسة، وإغلاق أمس كان عندها أو تحتها.",
+   "active": true,
+   "verdict_ar": "مقاسة ومعدّية",
+   "fired": true,
+   "fired_n": 2,
+   "symbols": [
+    "KABO",
+    "SDTI"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "kasr_55",
+   "rule_name_ar": "كسر أعلى 55 جلسة",
+   "condition_ar": "إغلاق فوق أعلى قمة 55 جلسة (كسر 55).",
    "active": true,
    "verdict_ar": "مقاسة ومعدّية",
    "fired": true,
@@ -244,30 +1367,29 @@
    "errors_n": 0
   },
   {
-   "rule_id": "tbot",
-   "rule_name_ar": "قاع ثلاثي",
-   "condition_ar": "قاع ثلاثي",
-   "active": true,
-   "verdict_ar": null,
+   "rule_id": "AS-CN-LIM-01",
+   "rule_name_ar": "أول حد أعلى (شو بان)",
+   "condition_ar": "تعبير كامل",
+   "active": false,
+   "verdict_ar": "مقاسة سالبة",
    "fired": true,
-   "fired_n": 2,
+   "fired_n": 1,
    "symbols": [
-    "ACAMD",
-    "AMES"
+    "LUTS"
    ],
    "error_ar": null,
    "errors_n": 0
   },
   {
-   "rule_id": "MURPHY-VOL-01",
-   "rule_name_ar": "الحجم يؤكد الاختراق",
-   "condition_ar": "إغلاق فوق أعلى قمة 20 جلسة بحجم 1.5× المتوسط، ومتوسط الحجم 5 جلسات أعلى 20% من متوسط 50 جلسة.",
-   "active": true,
-   "verdict_ar": "مقاسة ومعدّية",
+   "rule_id": "AS-KR-OVR-01",
+   "rule_name_ar": "رد الفعل المفرط بعد الحد الأعلى",
+   "condition_ar": "تعبير كامل",
+   "active": false,
+   "verdict_ar": "مقاسة سالبة",
    "fired": true,
    "fired_n": 1,
    "symbols": [
-    "KABO"
+    "DGTZ"
    ],
    "error_ar": null,
    "errors_n": 0
@@ -287,48 +1409,6 @@
    "errors_n": 0
   },
   {
-   "rule_id": "ONEIL-S-01",
-   "rule_name_ar": "الحجم عند الاختراق",
-   "condition_ar": "إغلاق فوق أعلى قمة 50 جلسة بحجم 1.4× متوسط 50 جلسة.",
-   "active": true,
-   "verdict_ar": "مقاسة ومعدّية",
-   "fired": true,
-   "fired_n": 1,
-   "symbols": [
-    "KABO"
-   ],
-   "error_ar": null,
-   "errors_n": 0
-  },
-  {
-   "rule_id": "WEIN-BREAKOUT-01",
-   "rule_name_ar": "اختراق قمة 60 فوق متوسط 150 صاعد — تعريفنا",
-   "condition_ar": "إغلاق فوق قمة 60 جلسة وفوق متوسط 150 جلسة الذي يرتفع خلال 5 جلسات، بحجم 1.3× المتوسط.",
-   "active": true,
-   "verdict_ar": "معدّية — تعريفنا (مش منشور)",
-   "fired": true,
-   "fired_n": 1,
-   "symbols": [
-    "KABO"
-   ],
-   "error_ar": null,
-   "errors_n": 0
-  },
-  {
-   "rule_id": "WEIS-BACKUP-01",
-   "rule_name_ar": "رجوع للسعر على خط الاختراق — تعريفنا",
-   "condition_ar": "اختراق قمة 20 جلسة بحجم 1.5× خلال آخر 15 جلسة، ثم رجوع للسعر عند خط الاختراق مع إغلاق فوقه (النسخة الاحتياطية).",
-   "active": true,
-   "verdict_ar": "معدّية — تعريفنا (مش منشور)",
-   "fired": true,
-   "fired_n": 1,
-   "symbols": [
-    "KABO"
-   ],
-   "error_ar": null,
-   "errors_n": 0
-  },
-  {
    "rule_id": "adam_eve_bottom",
    "rule_name_ar": "قاع آدم وحواء",
    "condition_ar": "قاعان: الأول حاد ضيق (آدم) والثاني مستدير عريض (حواء)، ثم إغلاق فوق خط الرقبة.",
@@ -343,15 +1423,43 @@
    "errors_n": 0
   },
   {
-   "rule_id": "ichimoku_chikou",
-   "rule_name_ar": "تشيكو يؤكد",
-   "condition_ar": "إغلاق فوق أعلى قمة 26 جلسة، وإغلاق أمس كان عندها أو تحتها.",
-   "active": true,
-   "verdict_ar": "مقاسة ومعدّية",
+   "rule_id": "dbot",
+   "rule_name_ar": "قاع مزدوج",
+   "condition_ar": "قاع مزدوج",
+   "active": false,
+   "verdict_ar": null,
    "fired": true,
    "fired_n": 1,
    "symbols": [
-    "KABO"
+    "COMI"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "elliott_zigzag_abc",
+   "rule_name_ar": "إليوت: التصحيح A-B-C",
+   "condition_ar": "تصحيح هابط A-B-C: B بترتد 38.2%-61.8% من A، وC تحت قاع A بفارق 0.618×A على الأقل؛ الدخول أول إغلاق فوق قمة B.",
+   "active": false,
+   "verdict_ar": "مش مقاسة",
+   "fired": true,
+   "fired_n": 1,
+   "symbols": [
+    "AREH"
+   ],
+   "error_ar": null,
+   "errors_n": 0
+  },
+  {
+   "rule_id": "tbot",
+   "rule_name_ar": "قاع ثلاثي",
+   "condition_ar": "قاع ثلاثي",
+   "active": true,
+   "verdict_ar": null,
+   "fired": true,
+   "fired_n": 1,
+   "symbols": [
+    "ACAMD"
    ],
    "error_ar": null,
    "errors_n": 0
@@ -365,8 +1473,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: NameError: name 'ref_close_1' is not defined",
-   "errors_n": 229
+   "error_ar": null,
+   "errors_n": 0
   },
   {
    "rule_id": "AS-CN-AUC-01",
@@ -429,18 +1537,6 @@
    "errors_n": 0
   },
   {
-   "rule_id": "AS-CN-LIM-01",
-   "rule_name_ar": "أول حد أعلى (شو بان)",
-   "condition_ar": "تعبير كامل",
-   "active": false,
-   "verdict_ar": "مقاسة سالبة",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
-  },
-  {
    "rule_id": "AS-CN-LIM-05",
    "rule_name_ar": "انعكاس N",
    "condition_ar": "تعبير كامل",
@@ -477,54 +1573,6 @@
    "errors_n": 0
   },
   {
-   "rule_id": "AS-JP-ICH-01",
-   "rule_name_ar": "خط التحويل تينكان",
-   "condition_ar": "تعبير كامل",
-   "active": false,
-   "verdict_ar": "مقاسة سالبة",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "AS-JP-ICH-03",
-   "rule_name_ar": "السبان الأول",
-   "condition_ar": "تعبير كامل",
-   "active": false,
-   "verdict_ar": "مقاسة سالبة",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "AS-JP-ICH-04",
-   "rule_name_ar": "السبان الثاني",
-   "condition_ar": "تعبير كامل",
-   "active": false,
-   "verdict_ar": "مقاسة سالبة",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "AS-JP-ICH-05",
-   "rule_name_ar": "الخط المتأخر تشيكو",
-   "condition_ar": "تعبير كامل",
-   "active": false,
-   "verdict_ar": "مقاسة سالبة",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
-  },
-  {
    "rule_id": "AS-JP-ICH-06",
    "rule_name_ar": "تأكيد الأدوار الثلاثة",
    "condition_ar": "تعبير كامل",
@@ -557,8 +1605,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
+   "error_ar": null,
+   "errors_n": 0
   },
   {
    "rule_id": "AS-JP-SAK-02",
@@ -569,8 +1617,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
+   "error_ar": null,
+   "errors_n": 0
   },
   {
    "rule_id": "AS-JP-SAK-04",
@@ -665,68 +1713,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "AS-JP-SHN-01",
-   "rule_name_ar": "شينّه سانبون أشي",
-   "condition_ar": "تعبير كامل",
-   "active": false,
-   "verdict_ar": "مقاسة تحت العتبة",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "AS-JP-SHN-02",
-   "rule_name_ar": "خمسة/عشرة أعمدة",
-   "condition_ar": "تعبير كامل",
-   "active": false,
-   "verdict_ar": "مقاسة تحت العتبة",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "AS-JP-SHN-03",
-   "rule_name_ar": "انعكاس بدون أعمدة معاكسة",
-   "condition_ar": "تعبير كامل",
-   "active": false,
-   "verdict_ar": "مقاسة ومعدّية",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "AS-KR-OVR-01",
-   "rule_name_ar": "رد الفعل المفرط بعد الحد الأعلى",
-   "condition_ar": "تعبير كامل",
-   "active": false,
-   "verdict_ar": "مقاسة سالبة",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: NameError: name 'ref_close_1' is not defined",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "AS-TW-LIB-01",
-   "rule_name_ar": "ترتيب الشراء المؤسسي المتتالي",
-   "condition_ar": "تعبير كامل",
-   "active": false,
-   "verdict_ar": "مقاسة سالبة",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
+   "error_ar": null,
+   "errors_n": 0
   },
   {
    "rule_id": "CMB-01",
@@ -785,8 +1773,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: TypeError: 'NoneType' object is not subscriptable",
-   "errors_n": 229
+   "error_ar": "تعبير غير مقروء: name 'last' is not defined",
+   "errors_n": 0
   },
   {
    "rule_id": "CMB-06",
@@ -797,92 +1785,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: TypeError: 'NoneType' object is not subscriptable",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "ICT-BOS-01",
-   "rule_name_ar": "كسر هيكل صاعد",
-   "condition_ar": "إغلاق فوق آخر قمة مؤرجحة (k=2، آخر ٢٠ شمعة). بدون مسافة ATR.",
-   "active": false,
-   "verdict_ar": "مقاسة تحت العتبة",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: TypeError: 'NoneType' object is not subscriptable",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "ICT-CHOCH-01",
-   "rule_name_ar": "تغيّر طابع صاعد",
-   "condition_ar": "إغلاق فوق آخر قمة هابطة (lower high) — أول كسر ضد الاتجاه الهابط.",
-   "active": false,
-   "verdict_ar": "مقاسة تحت العتبة",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: TypeError: 'NoneType' object is not subscriptable",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "ICT-FVG-01",
-   "rule_name_ar": "فجوة قيمة عادلة",
-   "condition_ar": "قاع الشمعة ٣ أعلى من قمة الشمعة ١ (٣ شمعات) — بدون حد أدنى للحجم؛ الدخول عند امتلاء الفجوة والإغلاق فوق حدها.",
-   "active": false,
-   "verdict_ar": "مقاسة تحت العتبة",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: TypeError: 'NoneType' object is not subscriptable",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "ICT-MIT-01",
-   "rule_name_ar": "Mitigation",
-   "condition_ar": "نفس البلوك، بس الدخول عند إغلاق صاعد داخل المنطقة (بلا شرط إغلاق فوقها).",
-   "active": true,
-   "verdict_ar": "مقاسة ومعدّية",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: TypeError: 'NoneType' object is not subscriptable",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "ICT-OB-01",
-   "rule_name_ar": "أوردر بلوك صاعد",
-   "condition_ar": "آخر شمعة هابطة قبل إغلاق جسم فوق قمة مؤرجحة، ثم عودة السعر للبلوك وإغلاق فوقه.",
-   "active": true,
-   "verdict_ar": "مقاسة ومعدّية",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: TypeError: 'NoneType' object is not subscriptable",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "ICT-PD-01",
-   "rule_name_ar": "خصم/علاوة",
-   "condition_ar": "موقع الإغلاق داخل مدى آخر قمة/قاع مؤرجحين؛ تحت ٥٠٪ = خصم + إغلاق فوق قمة أمس.",
-   "active": false,
-   "verdict_ar": "مقاسة سالبة",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: TypeError: 'NoneType' object is not subscriptable",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "ICT-SWEEP-01",
-   "rule_name_ar": "كنس سيولة",
-   "condition_ar": "أدنى من قاع مؤرجح ثم إغلاق فوقه في نفس الشمعة أو التالية.",
-   "active": false,
-   "verdict_ar": "مقاسة سالبة",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: TypeError: 'NoneType' object is not subscriptable",
-   "errors_n": 229
+   "error_ar": "تعبير غير مقروء: name 'last' is not defined",
+   "errors_n": 0
   },
   {
    "rule_id": "barr",
@@ -893,20 +1797,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: TypeError: barr() missing 1 required positional argument: 'i'",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "beng",
-   "rule_name_ar": "ابتلاع صاعد",
-   "condition_ar": "ابتلاع صاعد",
-   "active": false,
-   "verdict_ar": "مقاسة تحت العتبة",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: NameError: name 'ref_close_1' is not defined",
-   "errors_n": 229
+   "error_ar": null,
+   "errors_n": 0
   },
   {
    "rule_id": "breakout_atr_high",
@@ -917,8 +1809,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
+   "error_ar": "EFID: ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()",
+   "errors_n": 2
   },
   {
    "rule_id": "cuph_oniel",
@@ -933,30 +1825,6 @@
    "errors_n": 0
   },
   {
-   "rule_id": "dbot",
-   "rule_name_ar": "قاع مزدوج",
-   "condition_ar": "قاع مزدوج",
-   "active": false,
-   "verdict_ar": null,
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: TypeError: p_dbot() missing 1 required positional argument: 'i'",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "donchian_20",
-   "rule_name_ar": "دونشيان 20",
-   "condition_ar": "إغلاق فوق أعلى قمة آخر 20 جلسة منتهية عند أمس.",
-   "active": true,
-   "verdict_ar": null,
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
-  },
-  {
    "rule_id": "dtriup",
    "rule_name_ar": "مثلث هابط انكسر لفوق",
    "condition_ar": "مثلث هابط انكسر لفوق",
@@ -967,18 +1835,6 @@
    "symbols": [],
    "error_ar": null,
    "errors_n": 0
-  },
-  {
-   "rule_id": "elliott_zigzag_abc",
-   "rule_name_ar": "إليوت: التصحيح A-B-C",
-   "condition_ar": "تصحيح هابط A-B-C: B بترتد 38.2%-61.8% من A، وC تحت قاع A بفارق 0.618×A على الأقل؛ الدخول أول إغلاق فوق قمة B.",
-   "active": false,
-   "verdict_ar": "مش مقاسة",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: ValueError: could not convert string to float: '2001-05-16'",
-   "errors_n": 229
   },
   {
    "rule_id": "fchan",
@@ -1001,8 +1857,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: TypeError: flag() missing 1 required positional argument: 'i'",
-   "errors_n": 229
+   "error_ar": null,
+   "errors_n": 0
   },
   {
    "rule_id": "gap_hold",
@@ -1013,20 +1869,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: NameError: name 'ref_high_1' is not defined",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "hammer",
-   "rule_name_ar": "مطرقة عند أدنى 10 جلسات",
-   "condition_ar": "شمعة مطرقة: ذيل سفلي طويل وجسم صغير في الأعلى.",
-   "active": false,
-   "verdict_ar": "مقاسة سالبة",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: NameError: name 'low' is not defined",
-   "errors_n": 229
+   "error_ar": null,
+   "errors_n": 0
   },
   {
    "rule_id": "harmonic_bat",
@@ -1037,8 +1881,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: TypeError: _inr() missing 1 required positional argument: 'spec'",
-   "errors_n": 229
+   "error_ar": null,
+   "errors_n": 0
   },
   {
    "rule_id": "harmonic_butterfly",
@@ -1049,8 +1893,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: TypeError: _inr() missing 1 required positional argument: 'spec'",
-   "errors_n": 229
+   "error_ar": null,
+   "errors_n": 0
   },
   {
    "rule_id": "harmonic_crab",
@@ -1061,8 +1905,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: TypeError: _inr() missing 1 required positional argument: 'spec'",
-   "errors_n": 229
+   "error_ar": null,
+   "errors_n": 0
   },
   {
    "rule_id": "harmonic_cypher",
@@ -1073,8 +1917,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: TypeError: _inr() missing 1 required positional argument: 'spec'",
-   "errors_n": 229
+   "error_ar": null,
+   "errors_n": 0
   },
   {
    "rule_id": "harmonic_deep_crab",
@@ -1085,8 +1929,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: TypeError: _inr() missing 1 required positional argument: 'spec'",
-   "errors_n": 229
+   "error_ar": null,
+   "errors_n": 0
   },
   {
    "rule_id": "harmonic_five0",
@@ -1097,8 +1941,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: TypeError: _inr() missing 1 required positional argument: 'spec'",
-   "errors_n": 229
+   "error_ar": null,
+   "errors_n": 0
   },
   {
    "rule_id": "harmonic_gartley",
@@ -1109,8 +1953,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: TypeError: _inr() missing 1 required positional argument: 'spec'",
-   "errors_n": 229
+   "error_ar": null,
+   "errors_n": 0
   },
   {
    "rule_id": "harmonic_shark",
@@ -1121,8 +1965,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: TypeError: _inr() missing 1 required positional argument: 'spec'",
-   "errors_n": 229
+   "error_ar": null,
+   "errors_n": 0
   },
   {
    "rule_id": "ihs",
@@ -1133,8 +1977,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: TypeError: p_ihs() missing 1 required positional argument: 'i'",
-   "errors_n": 229
+   "error_ar": null,
+   "errors_n": 0
   },
   {
    "rule_id": "inside_break",
@@ -1145,8 +1989,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: NameError: name 'ref_high_1' is not defined",
-   "errors_n": 229
+   "error_ar": "AALR: ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()",
+   "errors_n": 182
   },
   {
    "rule_id": "island_reversal",
@@ -1157,20 +2001,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: ValueError: could not convert string to float: '2001-05-16'",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "kasr_55",
-   "rule_name_ar": "كسر أعلى 55 جلسة",
-   "condition_ar": "إغلاق فوق أعلى قمة 55 جلسة (كسر 55).",
-   "active": true,
-   "verdict_ar": "مقاسة ومعدّية",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
+   "error_ar": null,
+   "errors_n": 0
   },
   {
    "rule_id": "livermore_pivot_50h",
@@ -1181,8 +2013,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
+   "error_ar": "EFID: ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()",
+   "errors_n": 1
   },
   {
    "rule_id": "ma_cross_20_50",
@@ -1193,8 +2025,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: NameError: name 'ma20' is not defined",
-   "errors_n": 229
+   "error_ar": "ACGC: ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()",
+   "errors_n": 69
   },
   {
    "rule_id": "ma_stack",
@@ -1205,68 +2037,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: NameError: name 'ma20' is not defined",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "maru",
-   "rule_name_ar": "ماروبوزو صاعد",
-   "condition_ar": "ماروبوزو صاعد",
-   "active": true,
-   "verdict_ar": "مقاسة ومعدّية",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "near_52w_high",
-   "rule_name_ar": "قريب من قمة 52 أسبوع",
-   "condition_ar": "الإغلاق عند 95% أو أكثر من أعلى قمة 250 جلسة.",
-   "active": true,
-   "verdict_ar": "مقاسة ومعدّية",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "nr7_breakout",
-   "rule_name_ar": "اختراق أضيق مدى (NR7)",
-   "condition_ar": "مدى اليوم أضيق مدى في آخر 7 جلسات، ثم إغلاق فوق قمة اليوم",
-   "active": false,
-   "verdict_ar": "مش مقاسة",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: ValueError: could not convert string to float: '2001-05-16'",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "oversold_rsi30",
-   "rule_name_ar": "ذروة بيع (RSI ≤ 30) مع شمعة صاعدة",
-   "condition_ar": "RSI عند 30 أو أقل ثم إغلاق أعلى من إغلاق أمس.",
-   "active": false,
-   "verdict_ar": "مقاسة سالبة",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: NameError: name 'rsi14' is not defined",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "pennant",
-   "rule_name_ar": "راية مثلثة صاعدة",
-   "condition_ar": "راية مثلثة صاعدة",
-   "active": true,
-   "verdict_ar": null,
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: TypeError: p_pennant() missing 1 required positional argument: 'i'",
-   "errors_n": 229
+   "error_ar": "ACGC: ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()",
+   "errors_n": 69
   },
   {
    "rule_id": "pivot_camarilla",
@@ -1277,8 +2049,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
+   "error_ar": "ABUK: ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()",
+   "errors_n": 103
   },
   {
    "rule_id": "pivot_floor",
@@ -1289,8 +2061,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
+   "error_ar": "ACAMD: ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()",
+   "errors_n": 57
   },
   {
    "rule_id": "pivot_woodie",
@@ -1301,8 +2073,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
+   "error_ar": "ACAMD: ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()",
+   "errors_n": 58
   },
   {
    "rule_id": "pullback_resume",
@@ -1313,8 +2085,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
+   "error_ar": "ABUK: ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()",
+   "errors_n": 100
   },
   {
    "rule_id": "symtri",
@@ -1325,8 +2097,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: TypeError: symtri() missing 1 required positional argument: 'i'",
-   "errors_n": 229
+   "error_ar": null,
+   "errors_n": 0
   },
   {
    "rule_id": "tallnarrow",
@@ -1337,8 +2109,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: NameError: name 'high' is not defined",
-   "errors_n": 229
+   "error_ar": "ALCN: ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()",
+   "errors_n": 8
   },
   {
    "rule_id": "three_soldiers",
@@ -1349,44 +2121,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: NameError: name 'close' is not defined",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "triple_bottom",
-   "rule_name_ar": "القاع الثلاثي",
-   "condition_ar": "3 قيعان كلها في نطاق 2% من بعضها، والرقبة = أعلى قمة بينهم",
-   "active": true,
-   "verdict_ar": null,
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: ValueError: could not convert string to float: '2001-05-16'",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "turtle_soup",
-   "rule_name_ar": "حساء السلاحف",
-   "condition_ar": "قاع جديد تحت أدنى قاع 20 جلسة، ثم إغلاق فوق أدنى قاع 20 جلسة خلال جلستين",
-   "active": false,
-   "verdict_ar": "مش مقاسة",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: ValueError: could not convert string to float: '2001-05-16'",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "two_b_reversal",
-   "rule_name_ar": "انعكاس 2B",
-   "condition_ar": "قمة جديدة فوق قمة سابقة، تفشل خلال جلستين، وإغلاق تحت القمة السابقة",
-   "active": false,
-   "verdict_ar": "مش مقاسة",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: ValueError: could not convert string to float: '2001-05-16'",
-   "errors_n": 229
+   "error_ar": "ABUK: ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()",
+   "errors_n": 142
   },
   {
    "rule_id": "vcp_dryup_pivot",
@@ -1397,20 +2133,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: NameError: name 'range5' is not defined",
-   "errors_n": 229
-  },
-  {
-   "rule_id": "vol_spike",
-   "rule_name_ar": "انفجار حجم مع إغلاق قوي",
-   "condition_ar": "حجم اليوم 2× متوسط 20 جلسة مع إغلاق صاعد.",
-   "active": true,
-   "verdict_ar": "مقاسة تحت العتبة",
-   "fired": false,
-   "fired_n": 0,
-   "symbols": [],
-   "error_ar": "AALR: NameError: name 'volume' is not defined",
-   "errors_n": 229
+   "error_ar": "AALR: ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()",
+   "errors_n": 134
   },
   {
    "rule_id": "wyckoff_spring_20",
@@ -1421,8 +2145,8 @@
    "fired": false,
    "fired_n": 0,
    "symbols": [],
-   "error_ar": "AALR: NameError: name 'low' is not defined",
-   "errors_n": 229
+   "error_ar": "AMIA: ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()",
+   "errors_n": 9
   }
  ],
  "symbols": [
@@ -1440,8 +2164,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5979,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -1450,9 +2177,12 @@
    "bar_asof": "2026-12-29",
    "bars_n": 2058,
    "fired_rules": [
-    "tbot"
+    "AS-JP-ICH-01",
+    "ICT-PD-01",
+    "tbot",
+    "triple_bottom"
    ],
-   "fired_n": 1,
+   "fired_n": 4,
    "reason_ar": null
   },
   {
@@ -1460,8 +2190,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 872,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-05",
+    "nr7_breakout"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -1469,8 +2202,15 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5713,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-FVG-01"
+   ],
+   "fired_n": 6,
    "reason_ar": null
   },
   {
@@ -1478,8 +2218,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 591,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -1498,8 +2240,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 6120,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "ICT-SWEEP-01"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -1507,8 +2252,14 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 2538,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 5,
    "reason_ar": null
   },
   {
@@ -1516,8 +2267,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 2703,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -1525,8 +2279,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5932,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -1534,8 +2292,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5893,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "ICT-PD-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -1543,8 +2303,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 342,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -1553,10 +2317,18 @@
    "bar_asof": "2026-12-29",
    "bars_n": 3358,
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-FVG-01",
+    "ICT-OB-01",
     "MIN-POCKET-01",
-    "elliott_impulse"
+    "elliott_impulse",
+    "near_52w_high"
    ],
-   "fired_n": 2,
+   "fired_n": 10,
    "reason_ar": null
   },
   {
@@ -1564,8 +2336,13 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4689,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01",
+    "triple_bottom"
+   ],
+   "fired_n": 4,
    "reason_ar": null
   },
   {
@@ -1573,8 +2350,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3916,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -1583,10 +2363,14 @@
    "bar_asof": "2026-12-29",
    "bars_n": 5119,
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01",
+    "ICT-PD-01",
     "WILD-PSAR-ENTRY-01",
     "WILD_RTS_HBOP"
    ],
-   "fired_n": 2,
+   "fired_n": 6,
    "reason_ar": null
   },
   {
@@ -1603,8 +2387,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4455,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-05"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -1613,10 +2399,16 @@
    "bar_asof": "2026-12-29",
    "bars_n": 3855,
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-OB-01",
     "MIN-POCKET-01",
-    "elliott_impulse"
+    "elliott_impulse",
+    "nr7_breakout"
    ],
-   "fired_n": 2,
+   "fired_n": 8,
    "reason_ar": null
   },
   {
@@ -1625,7 +2417,7 @@
    "bar_asof": "2026-12-29",
    "bars_n": 2803,
    "fired_rules": [
-    "tbot"
+    "nr7_breakout"
    ],
    "fired_n": 1,
    "reason_ar": null
@@ -1635,8 +2427,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4061,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "ICT-SWEEP-01",
+    "hammer"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -1644,8 +2439,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3957,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -1653,8 +2450,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5136,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01",
+    "triple_bottom"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -1662,8 +2463,14 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3052,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 5,
    "reason_ar": null
   },
   {
@@ -1680,8 +2487,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5893,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -1690,11 +2499,13 @@
    "bar_asof": "2026-12-29",
    "bars_n": 2720,
    "fired_rules": [
-    "MIN-POCKET-01",
-    "adam_eve_bottom",
-    "elliott_impulse"
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-FVG-01",
+    "adam_eve_bottom"
    ],
-   "fired_n": 3,
+   "fired_n": 5,
    "reason_ar": null
   },
   {
@@ -1702,8 +2513,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3052,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "ICT-PD-01",
+    "oversold_rsi30",
+    "turtle_soup"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -1712,11 +2527,19 @@
    "bar_asof": "2026-12-29",
    "bars_n": 4580,
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-OB-01",
     "WILD_RTS_HBOP",
     "WYCKOFF-SOS-01",
-    "elliott_impulse"
+    "elliott_impulse",
+    "elliott_zigzag_abc"
    ],
-   "fired_n": 3,
+   "fired_n": 11,
    "reason_ar": null
   },
   {
@@ -1724,8 +2547,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4839,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-05"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -1733,8 +2559,13 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4454,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 4,
    "reason_ar": null
   },
   {
@@ -1742,8 +2573,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 2096,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -1760,8 +2593,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4858,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "ICT-SWEEP-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -1778,8 +2613,14 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3537,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-SHN-01",
+    "AS-JP-SHN-02",
+    "AS-TW-LIB-01",
+    "nr7_breakout"
+   ],
+   "fired_n": 5,
    "reason_ar": null
   },
   {
@@ -1787,8 +2628,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 2066,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -1806,10 +2649,11 @@
    "bar_asof": "2026-12-29",
    "bars_n": 355,
    "fired_rules": [
-    "MIN-POCKET-01",
-    "elliott_impulse"
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01"
    ],
-   "fired_n": 2,
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -1835,8 +2679,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 2583,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -1844,8 +2690,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5712,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -1853,8 +2701,14 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4106,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "two_b_reversal"
+   ],
+   "fired_n": 5,
    "reason_ar": null
   },
   {
@@ -1862,8 +2716,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4866,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -1871,11 +2728,8 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 6037,
-   "fired_rules": [
-    "MIN-POCKET-01",
-    "elliott_impulse"
-   ],
-   "fired_n": 2,
+   "fired_rules": [],
+   "fired_n": 0,
    "reason_ar": null
   },
   {
@@ -1883,8 +2737,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5211,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -1902,9 +2760,19 @@
    "bar_asof": "2026-12-29",
    "bars_n": 2100,
    "fired_rules": [
-    "AS-JP-SHB-S34"
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-JP-SHB-S34",
+    "AS-JP-SHN-01",
+    "AS-JP-SHN-02",
+    "AS-JP-SHN-03",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-OB-01"
    ],
-   "fired_n": 1,
+   "fired_n": 11,
    "reason_ar": null
   },
   {
@@ -1912,8 +2780,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5017,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -1922,10 +2792,13 @@
    "bar_asof": "2026-12-29",
    "bars_n": 1956,
    "fired_rules": [
-    "MIN-POCKET-01",
-    "elliott_impulse"
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
    ],
-   "fired_n": 2,
+   "fired_n": 5,
    "reason_ar": null
   },
   {
@@ -1933,8 +2806,13 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 2554,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 4,
    "reason_ar": null
   },
   {
@@ -1942,8 +2820,14 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 1721,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 5,
    "reason_ar": null
   },
   {
@@ -1951,8 +2835,19 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 6222,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-FVG-01",
+    "ICT-MIT-01",
+    "dbot",
+    "nr7_breakout",
+    "triple_bottom"
+   ],
+   "fired_n": 10,
    "reason_ar": null
   },
   {
@@ -1961,9 +2856,12 @@
    "bar_asof": "2026-12-29",
    "bars_n": 4360,
    "fired_rules": [
-    "MIN-POCKET-01"
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
    ],
-   "fired_n": 1,
+   "fired_n": 4,
    "reason_ar": null
   },
   {
@@ -1972,10 +2870,17 @@
    "bar_asof": "2026-12-29",
    "bars_n": 4665,
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01",
     "MIN-CHEAT-01",
     "darvas_box"
    ],
-   "fired_n": 2,
+   "fired_n": 9,
    "reason_ar": null
   },
   {
@@ -2001,8 +2906,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4569,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "oversold_rsi30"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -2010,8 +2917,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 6138,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -2046,8 +2955,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 773,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-KR-OVR-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -2055,8 +2966,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 2543,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -2064,8 +2978,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 2152,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01",
+    "nr7_breakout"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -2073,8 +2991,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3246,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -2082,8 +3002,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3345,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "turtle_soup"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -2091,8 +3014,15 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3767,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "beng",
+    "triple_bottom"
+   ],
+   "fired_n": 6,
    "reason_ar": null
   },
   {
@@ -2100,8 +3030,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5776,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "turtle_soup"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -2110,9 +3043,16 @@
    "bar_asof": "2026-12-29",
    "bars_n": 1640,
    "fired_rules": [
-    "WILD_RTS_HBOP"
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-FVG-01",
+    "ICT-PD-01",
+    "WILD_RTS_HBOP",
+    "nr7_breakout"
    ],
-   "fired_n": 1,
+   "fired_n": 8,
    "reason_ar": null
   },
   {
@@ -2129,8 +3069,13 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5558,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 4,
    "reason_ar": null
   },
   {
@@ -2138,8 +3083,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3401,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -2147,8 +3094,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 6122,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -2157,15 +3106,24 @@
    "bar_asof": "2026-12-29",
    "bars_n": 2638,
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
     "AS-JP-SHB-S34",
+    "AS-TW-LIB-01",
     "BROOKS-SECONDENTRY-01",
+    "ICT-BOS-01",
     "MIN-CHEAT-01",
     "ONEIL-BASEDEPTH-01",
     "ONEIL-FLAT-01",
     "breakout_20",
-    "darvas_box"
+    "darvas_box",
+    "donchian_20",
+    "kasr_55",
+    "near_52w_high"
    ],
-   "fired_n": 7,
+   "fired_n": 16,
    "reason_ar": null
   },
   {
@@ -2173,8 +3131,15 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 1261,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "triple_bottom"
+   ],
+   "fired_n": 6,
    "reason_ar": null
   },
   {
@@ -2182,8 +3147,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5584,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -2191,8 +3158,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5593,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "ICT-SWEEP-01",
+    "hammer"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -2200,8 +3170,14 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 6411,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 5,
    "reason_ar": null
   },
   {
@@ -2209,8 +3185,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5532,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -2218,8 +3196,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 938,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-TW-LIB-01",
+    "triple_bottom"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -2245,8 +3227,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3078,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "ICT-FVG-01"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -2272,8 +3258,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3469,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "near_52w_high"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -2281,8 +3269,13 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5381,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 4,
    "reason_ar": null
   },
   {
@@ -2290,8 +3283,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4869,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -2308,8 +3303,15 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 6196,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-FVG-01",
+    "triple_bottom"
+   ],
+   "fired_n": 6,
    "reason_ar": null
   },
   {
@@ -2317,8 +3319,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5911,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "triple_bottom"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -2335,8 +3340,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 6206,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -2344,8 +3352,19 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3382,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-SHN-01",
+    "AS-JP-SHN-02",
+    "AS-JP-SHN-03",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01",
+    "maru",
+    "vol_spike"
+   ],
+   "fired_n": 10,
    "reason_ar": null
   },
   {
@@ -2353,8 +3372,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 2791,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "ICT-SWEEP-01"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -2380,8 +3402,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5768,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -2398,8 +3424,15 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5087,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-MIT-01"
+   ],
+   "fired_n": 6,
    "reason_ar": null
   },
   {
@@ -2407,8 +3440,15 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4817,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "near_52w_high"
+   ],
+   "fired_n": 6,
    "reason_ar": null
   },
   {
@@ -2416,8 +3456,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 6153,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01",
+    "nr7_breakout"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -2425,8 +3469,16 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5096,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-FVG-01",
+    "maru"
+   ],
+   "fired_n": 7,
    "reason_ar": null
   },
   {
@@ -2434,8 +3486,13 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5493,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "near_52w_high"
+   ],
+   "fired_n": 4,
    "reason_ar": null
   },
   {
@@ -2443,8 +3500,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 823,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "beng"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -2452,8 +3512,16 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 1783,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-SHN-01",
+    "AS-JP-SHN-02",
+    "AS-JP-SHN-03",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "triple_bottom"
+   ],
+   "fired_n": 7,
    "reason_ar": null
   },
   {
@@ -2462,10 +3530,15 @@
    "bar_asof": "2026-12-29",
    "bars_n": 2166,
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01",
     "WILD-PSAR-ENTRY-01",
-    "WILD_RTS_HBOP"
+    "beng",
+    "nr7_breakout",
+    "triple_bottom"
    ],
-   "fired_n": 2,
+   "fired_n": 7,
    "reason_ar": null
   },
   {
@@ -2482,8 +3555,13 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 1797,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "MIN-CHEAT-01",
+    "darvas_box"
+   ],
+   "fired_n": 4,
    "reason_ar": null
   },
   {
@@ -2491,8 +3569,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4572,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -2500,8 +3582,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 1269,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "WILD_RTS_HBOP"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -2519,11 +3604,18 @@
    "bar_asof": "2026-12-29",
    "bars_n": 450,
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01",
+    "ICT-OB-01",
     "WILD-PSAR-ENTRY-01",
     "WILD_RTS_HBOP",
-    "WYCKOFF-SOS-01"
+    "WYCKOFF-SOS-01",
+    "nr7_breakout",
+    "vol_spike"
    ],
-   "fired_n": 3,
+   "fired_n": 10,
    "reason_ar": null
   },
   {
@@ -2531,8 +3623,14 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4364,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 5,
    "reason_ar": null
   },
   {
@@ -2540,8 +3638,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4166,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "ICT-MIT-01",
+    "ICT-SWEEP-01",
+    "hammer"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -2549,8 +3651,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 216,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "ICT-SWEEP-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -2558,8 +3662,14 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3647,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 5,
    "reason_ar": null
   },
   {
@@ -2576,8 +3686,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3063,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -2612,8 +3725,13 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 2466,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "ICT-PD-01",
+    "MIN-CHEAT-01",
+    "darvas_box",
+    "nr7_breakout"
+   ],
+   "fired_n": 4,
    "reason_ar": null
   },
   {
@@ -2622,9 +3740,18 @@
    "bar_asof": "2026-12-29",
    "bars_n": 487,
    "fired_rules": [
-    "WILD_RTS_HBOP"
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-SHN-01",
+    "AS-TW-LIB-01",
+    "ICT-SWEEP-01",
+    "WILD_RTS_HBOP",
+    "beng",
+    "hammer",
+    "nr7_breakout",
+    "pennant"
    ],
-   "fired_n": 1,
+   "fired_n": 10,
    "reason_ar": null
   },
   {
@@ -2632,8 +3759,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5848,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -2641,8 +3772,13 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5749,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 4,
    "reason_ar": null
   },
   {
@@ -2659,8 +3795,18 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 1569,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-JP-SHB-S34",
+    "AS-TW-LIB-01",
+    "BROOKS-SECONDENTRY-01",
+    "MIN-CHEAT-01",
+    "breakout_20",
+    "darvas_box",
+    "two_b_reversal"
+   ],
+   "fired_n": 9,
    "reason_ar": null
   },
   {
@@ -2669,12 +3815,22 @@
    "bar_asof": "2026-12-29",
    "bars_n": 2920,
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-OB-01",
     "MIN-CHEAT-01",
     "MIN-POCKET-01",
     "WILD-PSAR-ENTRY-01",
-    "WILD_RTS_HBOP"
+    "WILD_RTS_HBOP",
+    "near_52w_high",
+    "pennant",
+    "vol_spike"
    ],
-   "fired_n": 4,
+   "fired_n": 14,
    "reason_ar": null
   },
   {
@@ -2682,8 +3838,15 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4264,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-SWEEP-01",
+    "hammer",
+    "two_b_reversal"
+   ],
+   "fired_n": 6,
    "reason_ar": null
   },
   {
@@ -2700,8 +3863,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3378,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -2709,8 +3874,13 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 1215,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-05",
+    "ICT-PD-01",
+    "pennant"
+   ],
+   "fired_n": 4,
    "reason_ar": null
   },
   {
@@ -2718,8 +3888,13 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4744,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 4,
    "reason_ar": null
   },
   {
@@ -2727,8 +3902,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 2369,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -2736,8 +3913,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3970,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -2754,8 +3934,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5721,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -2763,8 +3945,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4476,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -2772,8 +3957,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 1358,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -2781,8 +3968,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 2196,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "triple_bottom"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -2790,8 +3980,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3970,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "maru"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -2800,8 +3993,15 @@
    "bar_asof": "2026-12-29",
    "bars_n": 5739,
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
     "AS-JP-SHB-S34",
+    "AS-TW-LIB-01",
     "BROOKS-SECONDENTRY-01",
+    "ICT-BOS-01",
+    "ICT-OB-01",
     "MIN-CHEAT-01",
     "MIN-POCKET-01",
     "MURPHY-VOL-01",
@@ -2811,10 +4011,13 @@
     "WEIS-BACKUP-01",
     "breakout_20",
     "darvas_box",
+    "donchian_20",
     "elliott_impulse",
-    "ichimoku_chikou"
+    "ichimoku_chikou",
+    "kasr_55",
+    "nr7_breakout"
    ],
-   "fired_n": 13,
+   "fired_n": 23,
    "reason_ar": null
   },
   {
@@ -2832,9 +4035,14 @@
    "bar_asof": "2026-12-29",
    "bars_n": 1192,
    "fired_rules": [
-    "WYCKOFF-SOS-01"
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "WYCKOFF-SOS-01",
+    "vol_spike"
    ],
-   "fired_n": 1,
+   "fired_n": 6,
    "reason_ar": null
   },
   {
@@ -2851,8 +4059,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5125,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -2879,12 +4089,17 @@
    "bar_asof": "2026-12-29",
    "bars_n": 869,
    "fired_rules": [
+    "AS-CN-LIM-01",
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01",
     "MIN-POCKET-01",
     "WILD-PSAR-ENTRY-01",
     "WILD_RTS_HBOP",
-    "WYCKOFF-SOS-01"
+    "WYCKOFF-SOS-01",
+    "nr7_breakout",
+    "vol_spike"
    ],
-   "fired_n": 4,
+   "fired_n": 9,
    "reason_ar": null
   },
   {
@@ -2892,8 +4107,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 2278,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "ICT-SWEEP-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -2901,8 +4118,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 6146,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -2910,8 +4129,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 2219,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "ICT-SWEEP-01"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -2928,8 +4151,13 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 6084,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01"
+   ],
+   "fired_n": 4,
    "reason_ar": null
   },
   {
@@ -2938,10 +4166,16 @@
    "bar_asof": "2026-12-29",
    "bars_n": 1184,
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01",
     "WILD-PSAR-ENTRY-01",
-    "WILD_RTS_HBOP"
+    "WILD_RTS_HBOP",
+    "nr7_breakout"
    ],
-   "fired_n": 2,
+   "fired_n": 8,
    "reason_ar": null
   },
   {
@@ -2958,8 +4192,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5560,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -2967,8 +4205,16 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3635,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-MIT-01",
+    "maru",
+    "triple_bottom"
+   ],
+   "fired_n": 7,
    "reason_ar": null
   },
   {
@@ -2986,9 +4232,12 @@
    "bar_asof": "2026-12-29",
    "bars_n": 5600,
    "fired_rules": [
-    "WILD_RTS_HBOP"
+    "AS-JP-ICH-01",
+    "ICT-PD-01",
+    "WILD_RTS_HBOP",
+    "nr7_breakout"
    ],
-   "fired_n": 1,
+   "fired_n": 4,
    "reason_ar": null
   },
   {
@@ -2996,8 +4245,13 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4955,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 4,
    "reason_ar": null
   },
   {
@@ -3005,8 +4259,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 6204,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -3024,9 +4280,12 @@
    "bar_asof": "2026-12-29",
    "bars_n": 2802,
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-TW-LIB-01",
     "WILD-PSAR-ENTRY-01"
    ],
-   "fired_n": 1,
+   "fired_n": 4,
    "reason_ar": null
   },
   {
@@ -3052,8 +4311,14 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 2652,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 5,
    "reason_ar": null
   },
   {
@@ -3061,8 +4326,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3162,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "nr7_breakout"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -3071,9 +4338,19 @@
    "bar_asof": "2026-12-29",
    "bars_n": 4504,
    "fired_rules": [
-    "AS-JP-SHB-S34"
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-JP-SHB-S34",
+    "AS-JP-SHN-01",
+    "AS-JP-SHN-02",
+    "AS-JP-SHN-03",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "near_52w_high"
    ],
-   "fired_n": 1,
+   "fired_n": 11,
    "reason_ar": null
   },
   {
@@ -3081,8 +4358,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4475,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "ICT-FVG-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -3090,8 +4369,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3868,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "maru",
+    "turtle_soup"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -3099,8 +4382,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4491,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -3109,9 +4394,15 @@
    "bar_asof": "2026-12-29",
    "bars_n": 4835,
    "fired_rules": [
-    "WILD_RTS_HBOP"
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "WILD_RTS_HBOP",
+    "nr7_breakout"
    ],
-   "fired_n": 1,
+   "fired_n": 7,
    "reason_ar": null
   },
   {
@@ -3119,8 +4410,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 6208,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "nr7_breakout"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -3129,9 +4424,19 @@
    "bar_asof": "2026-12-29",
    "bars_n": 2280,
    "fired_rules": [
-    "WILD_RTS_HBOP"
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-05",
+    "AS-JP-SHN-01",
+    "AS-JP-SHN-02",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01",
+    "ICT-OB-01",
+    "WILD_RTS_HBOP",
+    "maru",
+    "nr7_breakout"
    ],
-   "fired_n": 1,
+   "fired_n": 11,
    "reason_ar": null
   },
   {
@@ -3139,8 +4444,13 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4743,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01",
+    "triple_bottom"
+   ],
+   "fired_n": 4,
    "reason_ar": null
   },
   {
@@ -3176,10 +4486,16 @@
    "bar_asof": "2026-12-29",
    "bars_n": 5211,
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
     "WILD-PSAR-ENTRY-01",
-    "WILD_RTS_HBOP"
+    "WILD_RTS_HBOP",
+    "nr7_breakout"
    ],
-   "fired_n": 2,
+   "fired_n": 8,
    "reason_ar": null
   },
   {
@@ -3205,8 +4521,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4818,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "ICT-SWEEP-01",
+    "hammer",
+    "turtle_soup"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -3215,9 +4535,11 @@
    "bar_asof": "2026-12-29",
    "bars_n": 3317,
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01",
     "WILD-PSAR-ENTRY-01"
    ],
-   "fired_n": 1,
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -3234,8 +4556,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4434,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "ICT-FVG-01",
+    "ICT-PD-01"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -3243,8 +4568,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3090,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -3261,8 +4590,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 1279,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "ICT-PD-01",
+    "nr7_breakout"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -3270,8 +4602,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5346,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -3279,8 +4615,14 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 1424,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 5,
    "reason_ar": null
   },
   {
@@ -3288,8 +4630,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3618,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -3297,8 +4643,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 2307,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -3306,8 +4656,14 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 2858,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01",
+    "ICT-FVG-01"
+   ],
+   "fired_n": 5,
    "reason_ar": null
   },
   {
@@ -3315,8 +4671,14 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4674,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "ICT-FVG-01",
+    "ICT-OB-01"
+   ],
+   "fired_n": 5,
    "reason_ar": null
   },
   {
@@ -3324,8 +4686,13 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 6058,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01",
+    "ICT-MIT-01",
+    "triple_bottom"
+   ],
+   "fired_n": 4,
    "reason_ar": null
   },
   {
@@ -3342,8 +4709,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5636,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -3351,8 +4722,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4502,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -3361,9 +4734,15 @@
    "bar_asof": "2026-12-29",
    "bars_n": 657,
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
     "WILD-PSAR-ENTRY-01"
    ],
-   "fired_n": 1,
+   "fired_n": 7,
    "reason_ar": null
   },
   {
@@ -3371,8 +4750,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4029,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "turtle_soup"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -3380,8 +4761,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5562,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -3389,8 +4772,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5152,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "WILD_RTS_HBOP"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -3398,8 +4783,13 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 1269,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 4,
    "reason_ar": null
   },
   {
@@ -3407,8 +4797,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4048,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -3416,8 +4810,17 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5856,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "beng",
+    "maru",
+    "turtle_soup"
+   ],
+   "fired_n": 8,
    "reason_ar": null
   },
   {
@@ -3425,8 +4828,15 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 2089,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-MIT-01"
+   ],
+   "fired_n": 6,
    "reason_ar": null
   },
   {
@@ -3434,8 +4844,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5879,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "WYCKOFF-SOS-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -3443,8 +4855,16 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5166,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01"
+   ],
+   "fired_n": 7,
    "reason_ar": null
   },
   {
@@ -3452,8 +4872,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 2037,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "WILD_RTS_HBOP"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -3461,8 +4884,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 1712,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -3470,8 +4896,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4461,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -3479,8 +4907,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3727,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -3488,8 +4918,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4742,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "turtle_soup"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -3497,8 +4929,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4351,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "turtle_soup"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -3515,8 +4949,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5557,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -3524,8 +4961,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 6078,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "WILD_RTS_HBOP"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -3543,7 +4982,7 @@
    "bar_asof": "2026-12-29",
    "bars_n": 3305,
    "fired_rules": [
-    "WILD_RTS_HBOP"
+    "AS-JP-ICH-05"
    ],
    "fired_n": 1,
    "reason_ar": null
@@ -3553,8 +4992,24 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4886,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-JP-SHB-S34",
+    "BROOKS-SECONDENTRY-01",
+    "MIN-CHEAT-01",
+    "MIN-POCKET-01",
+    "MURPHY-VOL-01",
+    "ONEIL-S-01",
+    "WEIN-BREAKOUT-01",
+    "WEIS-BACKUP-01",
+    "breakout_20",
+    "darvas_box",
+    "elliott_impulse",
+    "ichimoku_chikou"
+   ],
+   "fired_n": 15,
    "reason_ar": null
   },
   {
@@ -3562,8 +5017,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3952,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "WILD_RTS_HBOP"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -3571,8 +5028,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 2835,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -3580,8 +5039,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5207,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-05"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -3607,8 +5068,15 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4581,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "near_52w_high"
+   ],
+   "fired_n": 6,
    "reason_ar": null
   },
   {
@@ -3634,8 +5102,15 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5544,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "two_b_reversal"
+   ],
+   "fired_n": 6,
    "reason_ar": null
   },
   {
@@ -3643,8 +5118,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 1867,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01",
+    "nr7_breakout"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -3661,8 +5140,16 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5165,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "two_b_reversal"
+   ],
+   "fired_n": 7,
    "reason_ar": null
   },
   {
@@ -3670,8 +5157,16 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5648,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-TW-LIB-01",
+    "ICT-FVG-01",
+    "ICT-MIT-01",
+    "triple_bottom"
+   ],
+   "fired_n": 7,
    "reason_ar": null
   },
   {
@@ -3679,8 +5174,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4951,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -3688,8 +5185,15 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 1384,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-SHN-01",
+    "AS-TW-LIB-01",
+    "maru",
+    "nr7_breakout"
+   ],
+   "fired_n": 6,
    "reason_ar": null
   },
   {
@@ -3697,8 +5201,14 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 1338,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 5,
    "reason_ar": null
   },
   {
@@ -3707,9 +5217,16 @@
    "bar_asof": "2026-12-29",
    "bars_n": 846,
    "fired_rules": [
-    "WILD_RTS_HBOP"
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01",
+    "WILD_RTS_HBOP",
+    "vol_spike"
    ],
-   "fired_n": 1,
+   "fired_n": 8,
    "reason_ar": null
   },
   {
@@ -3717,8 +5234,13 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4608,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05"
+   ],
+   "fired_n": 4,
    "reason_ar": null
   },
   {
@@ -3744,8 +5266,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3689,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -3753,8 +5278,15 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 276,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "two_b_reversal"
+   ],
+   "fired_n": 6,
    "reason_ar": null
   },
   {
@@ -3762,8 +5294,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 2896,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -3771,8 +5307,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 499,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -3780,8 +5318,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5494,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "hammer",
+    "oversold_rsi30"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -3789,8 +5330,14 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5753,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01",
+    "nr7_breakout",
+    "triple_bottom"
+   ],
+   "fired_n": 5,
    "reason_ar": null
   },
   {
@@ -3798,8 +5345,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4707,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -3807,8 +5358,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 6123,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-05"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -3816,8 +5370,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 1563,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -3825,8 +5383,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 2188,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -3834,8 +5395,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 373,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -3843,8 +5408,12 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 1450,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 3,
    "reason_ar": null
   },
   {
@@ -3852,8 +5421,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 6194,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "WILD_RTS_HBOP"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -3861,8 +5433,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 1283,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -3879,8 +5454,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 5786,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "ICT-SWEEP-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -3888,8 +5465,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 3309,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "ICT-SWEEP-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   },
   {
@@ -3897,8 +5476,11 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 6152,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05"
+   ],
+   "fired_n": 2,
    "reason_ar": null
   },
   {
@@ -3906,8 +5488,10 @@
    "status": "ok",
    "bar_asof": "2026-12-29",
    "bars_n": 4253,
-   "fired_rules": [],
-   "fired_n": 0,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_n": 1,
    "reason_ar": null
   }
  ],
@@ -3923,9 +5507,12 @@
   },
   {
    "sym": "ABUK",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -3933,9 +5520,12 @@
   {
    "sym": "ACAMD",
    "fired_rules": [
-    "tbot"
+    "AS-JP-ICH-01",
+    "ICT-PD-01",
+    "tbot",
+    "triple_bottom"
    ],
-   "fired_rules_n": 1,
+   "fired_rules_n": 4,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -3943,27 +5533,39 @@
   },
   {
    "sym": "ACAP",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-05",
+    "nr7_breakout"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "ACGC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-FVG-01"
+   ],
+   "fired_rules_n": 6,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "ACTF",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -3981,63 +5583,9 @@
   },
   {
    "sym": "ADIB",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
-   "symbol_covered": true,
-   "symbol_not_covered_reason_ar": null,
-   "bar_asof": "2026-12-29"
-  },
-  {
-   "sym": "ADPC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
-   "symbol_covered": true,
-   "symbol_not_covered_reason_ar": null,
-   "bar_asof": "2026-12-29"
-  },
-  {
-   "sym": "ADRI",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
-   "symbol_covered": true,
-   "symbol_not_covered_reason_ar": null,
-   "bar_asof": "2026-12-29"
-  },
-  {
-   "sym": "AFDI",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
-   "symbol_covered": true,
-   "symbol_not_covered_reason_ar": null,
-   "bar_asof": "2026-12-29"
-  },
-  {
-   "sym": "AFMC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
-   "symbol_covered": true,
-   "symbol_not_covered_reason_ar": null,
-   "bar_asof": "2026-12-29"
-  },
-  {
-   "sym": "AIDC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
-   "symbol_covered": true,
-   "symbol_not_covered_reason_ar": null,
-   "bar_asof": "2026-12-29"
-  },
-  {
-   "sym": "AIFI",
    "fired_rules": [
-    "MIN-POCKET-01",
-    "elliott_impulse"
+    "AS-JP-ICH-01",
+    "ICT-SWEEP-01"
    ],
    "fired_rules_n": 2,
    "no_fired_rule": false,
@@ -4046,19 +5594,111 @@
    "bar_asof": "2026-12-29"
   },
   {
+   "sym": "ADPC",
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 5,
+   "no_fired_rule": false,
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "bar_asof": "2026-12-29"
+  },
+  {
+   "sym": "ADRI",
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "bar_asof": "2026-12-29"
+  },
+  {
+   "sym": "AFDI",
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "bar_asof": "2026-12-29"
+  },
+  {
+   "sym": "AFMC",
+   "fired_rules": [
+    "ICT-PD-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "bar_asof": "2026-12-29"
+  },
+  {
+   "sym": "AIDC",
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "bar_asof": "2026-12-29"
+  },
+  {
+   "sym": "AIFI",
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-FVG-01",
+    "ICT-OB-01",
+    "MIN-POCKET-01",
+    "elliott_impulse",
+    "near_52w_high"
+   ],
+   "fired_rules_n": 10,
+   "no_fired_rule": false,
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "bar_asof": "2026-12-29"
+  },
+  {
    "sym": "AIHC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01",
+    "triple_bottom"
+   ],
+   "fired_rules_n": 4,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "AJWA",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -4066,10 +5706,14 @@
   {
    "sym": "ALCN",
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01",
+    "ICT-PD-01",
     "WILD-PSAR-ENTRY-01",
     "WILD_RTS_HBOP"
    ],
-   "fired_rules_n": 2,
+   "fired_rules_n": 6,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -4086,9 +5730,11 @@
   },
   {
    "sym": "ALUM",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-05"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -4096,10 +5742,16 @@
   {
    "sym": "AMER",
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-OB-01",
     "MIN-POCKET-01",
-    "elliott_impulse"
+    "elliott_impulse",
+    "nr7_breakout"
    ],
-   "fired_rules_n": 2,
+   "fired_rules_n": 8,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -4108,7 +5760,7 @@
   {
    "sym": "AMES",
    "fired_rules": [
-    "tbot"
+    "nr7_breakout"
    ],
    "fired_rules_n": 1,
    "no_fired_rule": false,
@@ -4118,36 +5770,51 @@
   },
   {
    "sym": "AMIA",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "ICT-SWEEP-01",
+    "hammer"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "AMII",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-04"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "AMOC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01",
+    "triple_bottom"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "AMPI",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 5,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -4163,9 +5830,11 @@
   },
   {
    "sym": "APSW",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -4173,11 +5842,13 @@
   {
    "sym": "ARAB",
    "fired_rules": [
-    "MIN-POCKET-01",
-    "adam_eve_bottom",
-    "elliott_impulse"
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-FVG-01",
+    "adam_eve_bottom"
    ],
-   "fired_rules_n": 3,
+   "fired_rules_n": 5,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -4185,19 +5856,10 @@
   },
   {
    "sym": "ARCC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
-   "symbol_covered": true,
-   "symbol_not_covered_reason_ar": null,
-   "bar_asof": "2026-12-29"
-  },
-  {
-   "sym": "AREH",
    "fired_rules": [
-    "WILD_RTS_HBOP",
-    "WYCKOFF-SOS-01",
-    "elliott_impulse"
+    "ICT-PD-01",
+    "oversold_rsi30",
+    "turtle_soup"
    ],
    "fired_rules_n": 3,
    "no_fired_rule": false,
@@ -4206,28 +5868,59 @@
    "bar_asof": "2026-12-29"
   },
   {
+   "sym": "AREH",
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-OB-01",
+    "WILD_RTS_HBOP",
+    "WYCKOFF-SOS-01",
+    "elliott_impulse",
+    "elliott_zigzag_abc"
+   ],
+   "fired_rules_n": 11,
+   "no_fired_rule": false,
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "bar_asof": "2026-12-29"
+  },
+  {
    "sym": "ASCM",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-05"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "ASPI",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 4,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "ATLC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -4243,9 +5936,11 @@
   },
   {
    "sym": "AXPH",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "ICT-SWEEP-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -4261,18 +5956,26 @@
   },
   {
    "sym": "BIGP",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-SHN-01",
+    "AS-JP-SHN-02",
+    "AS-TW-LIB-01",
+    "nr7_breakout"
+   ],
+   "fired_rules_n": 5,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "BINV",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -4289,10 +5992,11 @@
   {
    "sym": "BONY",
    "fired_rules": [
-    "MIN-POCKET-01",
-    "elliott_impulse"
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01"
    ],
-   "fired_rules_n": 2,
+   "fired_rules_n": 3,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -4318,45 +6022,46 @@
   },
   {
    "sym": "CAED",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-04"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "CANA",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-04"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "CCAP",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "two_b_reversal"
+   ],
+   "fired_rules_n": 5,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "CCRS",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
-   "symbol_covered": true,
-   "symbol_not_covered_reason_ar": null,
-   "bar_asof": "2026-12-29"
-  },
-  {
-   "sym": "CEFM",
    "fired_rules": [
-    "MIN-POCKET-01",
-    "elliott_impulse"
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05"
    ],
    "fired_rules_n": 2,
    "no_fired_rule": false,
@@ -4365,10 +6070,23 @@
    "bar_asof": "2026-12-29"
   },
   {
-   "sym": "CERA",
+   "sym": "CEFM",
    "fired_rules": [],
    "fired_rules_n": 0,
    "no_fired_rule": true,
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "bar_asof": "2026-12-29"
+  },
+  {
+   "sym": "CERA",
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -4385,9 +6103,19 @@
   {
    "sym": "CICH",
    "fired_rules": [
-    "AS-JP-SHB-S34"
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-JP-SHB-S34",
+    "AS-JP-SHN-01",
+    "AS-JP-SHN-02",
+    "AS-JP-SHN-03",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-OB-01"
    ],
-   "fired_rules_n": 1,
+   "fired_rules_n": 11,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -4395,9 +6123,11 @@
   },
   {
    "sym": "CIEB",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-04"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -4405,10 +6135,13 @@
   {
    "sym": "CIRA",
    "fired_rules": [
-    "MIN-POCKET-01",
-    "elliott_impulse"
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
    ],
-   "fired_rules_n": 2,
+   "fired_rules_n": 5,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -4416,27 +6149,49 @@
   },
   {
    "sym": "CLHO",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 4,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "CNFN",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 5,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "COMI",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-FVG-01",
+    "ICT-MIT-01",
+    "dbot",
+    "nr7_breakout",
+    "triple_bottom"
+   ],
+   "fired_rules_n": 10,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -4444,9 +6199,12 @@
   {
    "sym": "COPR",
    "fired_rules": [
-    "MIN-POCKET-01"
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
    ],
-   "fired_rules_n": 1,
+   "fired_rules_n": 4,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -4455,10 +6213,17 @@
   {
    "sym": "COSG",
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01",
     "MIN-CHEAT-01",
     "darvas_box"
    ],
-   "fired_rules_n": 2,
+   "fired_rules_n": 9,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -4484,18 +6249,22 @@
   },
   {
    "sym": "CRST",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "oversold_rsi30"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "CSAG",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -4529,63 +6298,87 @@
   },
   {
    "sym": "DGTZ",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-KR-OVR-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "DOMT",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "DSCW",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01",
+    "nr7_breakout"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "DTPP",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "EALR",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "turtle_soup"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "EASB",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "beng",
+    "triple_bottom"
+   ],
+   "fired_rules_n": 6,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "EAST",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "turtle_soup"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -4593,9 +6386,16 @@
   {
    "sym": "EBSC",
    "fired_rules": [
-    "WILD_RTS_HBOP"
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-FVG-01",
+    "ICT-PD-01",
+    "WILD_RTS_HBOP",
+    "nr7_breakout"
    ],
-   "fired_rules_n": 1,
+   "fired_rules_n": 8,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -4612,27 +6412,36 @@
   },
   {
    "sym": "EDFM",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 4,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "EEII",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-04"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "EFIC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -4640,15 +6449,24 @@
   {
    "sym": "EFID",
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
     "AS-JP-SHB-S34",
+    "AS-TW-LIB-01",
     "BROOKS-SECONDENTRY-01",
+    "ICT-BOS-01",
     "MIN-CHEAT-01",
     "ONEIL-BASEDEPTH-01",
     "ONEIL-FLAT-01",
     "breakout_20",
-    "darvas_box"
+    "darvas_box",
+    "donchian_20",
+    "kasr_55",
+    "near_52w_high"
    ],
-   "fired_rules_n": 7,
+   "fired_rules_n": 16,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -4656,54 +6474,78 @@
   },
   {
    "sym": "EFIH",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "triple_bottom"
+   ],
+   "fired_rules_n": 6,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "EGAL",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "EGAS",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "ICT-SWEEP-01",
+    "hammer"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "EGBE",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 5,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "EGCH",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "EGREF",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-TW-LIB-01",
+    "triple_bottom"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -4728,9 +6570,13 @@
   },
   {
    "sym": "EGS3I0S1C019",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "ICT-FVG-01"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -4755,27 +6601,36 @@
   },
   {
    "sym": "EGSA",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "near_52w_high"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "EGTS",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 4,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "EHDR",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -4791,18 +6646,28 @@
   },
   {
    "sym": "ELEC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-FVG-01",
+    "triple_bottom"
+   ],
+   "fired_rules_n": 6,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "ELKA",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "triple_bottom"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -4818,27 +6683,44 @@
   },
   {
    "sym": "ELSH",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "ELWA",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-SHN-01",
+    "AS-JP-SHN-02",
+    "AS-JP-SHN-03",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01",
+    "maru",
+    "vol_spike"
+   ],
+   "fired_rules_n": 10,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "EMFD",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "ICT-SWEEP-01"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -4863,9 +6745,13 @@
   },
   {
    "sym": "EPCO",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -4881,63 +6767,105 @@
   },
   {
    "sym": "ETEL",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-MIT-01"
+   ],
+   "fired_rules_n": 6,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "ETRS",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "near_52w_high"
+   ],
+   "fired_rules_n": 6,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "EXPA",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01",
+    "nr7_breakout"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "FAIT",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-FVG-01",
+    "maru"
+   ],
+   "fired_rules_n": 7,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "FAITA",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "near_52w_high"
+   ],
+   "fired_rules_n": 4,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "FERC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "beng"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "FIRE",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-SHN-01",
+    "AS-JP-SHN-02",
+    "AS-JP-SHN-03",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "triple_bottom"
+   ],
+   "fired_rules_n": 7,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -4945,10 +6873,15 @@
   {
    "sym": "FNAR",
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01",
     "WILD-PSAR-ENTRY-01",
-    "WILD_RTS_HBOP"
+    "beng",
+    "nr7_breakout",
+    "triple_bottom"
    ],
-   "fired_rules_n": 2,
+   "fired_rules_n": 7,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -4965,27 +6898,39 @@
   },
   {
    "sym": "FWRY",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "MIN-CHEAT-01",
+    "darvas_box"
+   ],
+   "fired_rules_n": 4,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "GBCO",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "GDWA",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "WILD_RTS_HBOP"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -5002,9 +6947,44 @@
   {
    "sym": "GGRN",
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01",
+    "ICT-OB-01",
     "WILD-PSAR-ENTRY-01",
     "WILD_RTS_HBOP",
-    "WYCKOFF-SOS-01"
+    "WYCKOFF-SOS-01",
+    "nr7_breakout",
+    "vol_spike"
+   ],
+   "fired_rules_n": 10,
+   "no_fired_rule": false,
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "bar_asof": "2026-12-29"
+  },
+  {
+   "sym": "GIHD",
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 5,
+   "no_fired_rule": false,
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "bar_asof": "2026-12-29"
+  },
+  {
+   "sym": "GMCI",
+   "fired_rules": [
+    "ICT-MIT-01",
+    "ICT-SWEEP-01",
+    "hammer"
    ],
    "fired_rules_n": 3,
    "no_fired_rule": false,
@@ -5013,37 +6993,27 @@
    "bar_asof": "2026-12-29"
   },
   {
-   "sym": "GIHD",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
-   "symbol_covered": true,
-   "symbol_not_covered_reason_ar": null,
-   "bar_asof": "2026-12-29"
-  },
-  {
-   "sym": "GMCI",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
-   "symbol_covered": true,
-   "symbol_not_covered_reason_ar": null,
-   "bar_asof": "2026-12-29"
-  },
-  {
    "sym": "GOUR",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "ICT-SWEEP-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "GPIM",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 5,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -5059,9 +7029,12 @@
   },
   {
    "sym": "GRCA",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -5095,9 +7068,14 @@
   },
   {
    "sym": "GTWL",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "ICT-PD-01",
+    "MIN-CHEAT-01",
+    "darvas_box",
+    "nr7_breakout"
+   ],
+   "fired_rules_n": 4,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -5105,9 +7083,18 @@
   {
    "sym": "HBCO",
    "fired_rules": [
-    "WILD_RTS_HBOP"
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-SHN-01",
+    "AS-TW-LIB-01",
+    "ICT-SWEEP-01",
+    "WILD_RTS_HBOP",
+    "beng",
+    "hammer",
+    "nr7_breakout",
+    "pennant"
    ],
-   "fired_rules_n": 1,
+   "fired_rules_n": 10,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -5115,18 +7102,27 @@
   },
   {
    "sym": "HDBK",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "HELI",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 4,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -5142,9 +7138,19 @@
   },
   {
    "sym": "IBCT",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-JP-SHB-S34",
+    "AS-TW-LIB-01",
+    "BROOKS-SECONDENTRY-01",
+    "MIN-CHEAT-01",
+    "breakout_20",
+    "darvas_box",
+    "two_b_reversal"
+   ],
+   "fired_rules_n": 9,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -5152,12 +7158,22 @@
   {
    "sym": "ICFC",
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-OB-01",
     "MIN-CHEAT-01",
     "MIN-POCKET-01",
     "WILD-PSAR-ENTRY-01",
-    "WILD_RTS_HBOP"
+    "WILD_RTS_HBOP",
+    "near_52w_high",
+    "pennant",
+    "vol_spike"
    ],
-   "fired_rules_n": 4,
+   "fired_rules_n": 14,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -5165,9 +7181,16 @@
   },
   {
    "sym": "ICID",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-SWEEP-01",
+    "hammer",
+    "two_b_reversal"
+   ],
+   "fired_rules_n": 6,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -5183,45 +7206,62 @@
   },
   {
    "sym": "IDRE",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-04"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "IEEC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-05",
+    "ICT-PD-01",
+    "pennant"
+   ],
+   "fired_rules_n": 4,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "IFAP",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 4,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "INEG",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "INFI",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -5237,45 +7277,58 @@
   },
   {
    "sym": "IRON",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "ISMA",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "ISMQ",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "ISPH",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "triple_bottom"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "JUFO",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "maru"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -5283,8 +7336,15 @@
   {
    "sym": "KABO",
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
     "AS-JP-SHB-S34",
+    "AS-TW-LIB-01",
     "BROOKS-SECONDENTRY-01",
+    "ICT-BOS-01",
+    "ICT-OB-01",
     "MIN-CHEAT-01",
     "MIN-POCKET-01",
     "MURPHY-VOL-01",
@@ -5294,10 +7354,13 @@
     "WEIS-BACKUP-01",
     "breakout_20",
     "darvas_box",
+    "donchian_20",
     "elliott_impulse",
-    "ichimoku_chikou"
+    "ichimoku_chikou",
+    "kasr_55",
+    "nr7_breakout"
    ],
-   "fired_rules_n": 13,
+   "fired_rules_n": 23,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -5315,9 +7378,14 @@
   {
    "sym": "KRDI",
    "fired_rules": [
-    "WYCKOFF-SOS-01"
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "WYCKOFF-SOS-01",
+    "vol_spike"
    ],
-   "fired_rules_n": 1,
+   "fired_rules_n": 6,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -5334,9 +7402,11 @@
   },
   {
    "sym": "KZPC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -5362,12 +7432,17 @@
   {
    "sym": "LUTS",
    "fired_rules": [
+    "AS-CN-LIM-01",
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01",
     "MIN-POCKET-01",
     "WILD-PSAR-ENTRY-01",
     "WILD_RTS_HBOP",
-    "WYCKOFF-SOS-01"
+    "WYCKOFF-SOS-01",
+    "nr7_breakout",
+    "vol_spike"
    ],
-   "fired_rules_n": 4,
+   "fired_rules_n": 9,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -5375,27 +7450,35 @@
   },
   {
    "sym": "MAAL",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "ICT-SWEEP-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "MASR",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "MBEG",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "ICT-SWEEP-01"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -5411,9 +7494,14 @@
   },
   {
    "sym": "MCQE",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01"
+   ],
+   "fired_rules_n": 4,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -5421,10 +7509,16 @@
   {
    "sym": "MCRO",
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01",
     "WILD-PSAR-ENTRY-01",
-    "WILD_RTS_HBOP"
+    "WILD_RTS_HBOP",
+    "nr7_breakout"
    ],
-   "fired_rules_n": 2,
+   "fired_rules_n": 8,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -5441,18 +7535,30 @@
   },
   {
    "sym": "MENA",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "MEPA",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-MIT-01",
+    "maru",
+    "triple_bottom"
+   ],
+   "fired_rules_n": 7,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -5469,9 +7575,12 @@
   {
    "sym": "MFSC",
    "fired_rules": [
-    "WILD_RTS_HBOP"
+    "AS-JP-ICH-01",
+    "ICT-PD-01",
+    "WILD_RTS_HBOP",
+    "nr7_breakout"
    ],
-   "fired_rules_n": 1,
+   "fired_rules_n": 4,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -5479,18 +7588,25 @@
   },
   {
    "sym": "MHOT",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 4,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "MICH",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -5507,9 +7623,12 @@
   {
    "sym": "MIPH",
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-TW-LIB-01",
     "WILD-PSAR-ENTRY-01"
    ],
-   "fired_rules_n": 1,
+   "fired_rules_n": 4,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -5535,18 +7654,26 @@
   },
   {
    "sym": "MMAT",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 5,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "MOED",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "nr7_breakout"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -5554,9 +7681,19 @@
   {
    "sym": "MOIL",
    "fired_rules": [
-    "AS-JP-SHB-S34"
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-JP-SHB-S34",
+    "AS-JP-SHN-01",
+    "AS-JP-SHN-02",
+    "AS-JP-SHN-03",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "near_52w_high"
    ],
-   "fired_rules_n": 1,
+   "fired_rules_n": 11,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -5564,27 +7701,35 @@
   },
   {
    "sym": "MOIN",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "ICT-FVG-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "MOSC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "maru",
+    "turtle_soup"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "MPCI",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -5592,9 +7737,15 @@
   {
    "sym": "MPCO",
    "fired_rules": [
-    "WILD_RTS_HBOP"
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "WILD_RTS_HBOP",
+    "nr7_breakout"
    ],
-   "fired_rules_n": 1,
+   "fired_rules_n": 7,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -5602,9 +7753,13 @@
   },
   {
    "sym": "MPRC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "nr7_breakout"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -5612,9 +7767,19 @@
   {
    "sym": "MTIE",
    "fired_rules": [
-    "WILD_RTS_HBOP"
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-05",
+    "AS-JP-SHN-01",
+    "AS-JP-SHN-02",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01",
+    "ICT-OB-01",
+    "WILD_RTS_HBOP",
+    "maru",
+    "nr7_breakout"
    ],
-   "fired_rules_n": 1,
+   "fired_rules_n": 11,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -5622,9 +7787,14 @@
   },
   {
    "sym": "NAHO",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01",
+    "triple_bottom"
+   ],
+   "fired_rules_n": 4,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -5659,10 +7829,16 @@
   {
    "sym": "NCCW",
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
     "WILD-PSAR-ENTRY-01",
-    "WILD_RTS_HBOP"
+    "WILD_RTS_HBOP",
+    "nr7_breakout"
    ],
-   "fired_rules_n": 2,
+   "fired_rules_n": 8,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -5688,9 +7864,13 @@
   },
   {
    "sym": "NEDA",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "ICT-SWEEP-01",
+    "hammer",
+    "turtle_soup"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -5698,9 +7878,11 @@
   {
    "sym": "NHPS",
    "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01",
     "WILD-PSAR-ENTRY-01"
    ],
-   "fired_rules_n": 1,
+   "fired_rules_n": 3,
    "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
@@ -5717,18 +7899,25 @@
   },
   {
    "sym": "NIPH",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "ICT-FVG-01",
+    "ICT-PD-01"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "OBRI",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -5744,72 +7933,110 @@
   },
   {
    "sym": "OCPH",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "ICT-PD-01",
+    "nr7_breakout"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "ODIN",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "OFH",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 5,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "OIH",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "OLFI",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "ORAS",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01",
+    "ICT-FVG-01"
+   ],
+   "fired_rules_n": 5,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "ORHD",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "ICT-FVG-01",
+    "ICT-OB-01"
+   ],
+   "fired_rules_n": 5,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "ORWE",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01",
+    "ICT-MIT-01",
+    "triple_bottom"
+   ],
+   "fired_rules_n": 4,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -5825,26 +8052,21 @@
   },
   {
    "sym": "PHAR",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "PHDC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
-   "symbol_covered": true,
-   "symbol_not_covered_reason_ar": null,
-   "bar_asof": "2026-12-29"
-  },
-  {
-   "sym": "PHGC",
    "fired_rules": [
-    "WILD-PSAR-ENTRY-01"
+    "AS-JP-ICH-01"
    ],
    "fired_rules_n": 1,
    "no_fired_rule": false,
@@ -5853,136 +8075,208 @@
    "bar_asof": "2026-12-29"
   },
   {
+   "sym": "PHGC",
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "WILD-PSAR-ENTRY-01"
+   ],
+   "fired_rules_n": 7,
+   "no_fired_rule": false,
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "bar_asof": "2026-12-29"
+  },
+  {
    "sym": "PHTV",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "turtle_soup"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "POUL",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "PRCL",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "WILD_RTS_HBOP"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "PRDC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 4,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "PRMH",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "QNBE",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "beng",
+    "maru",
+    "turtle_soup"
+   ],
+   "fired_rules_n": 8,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "RACC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-MIT-01"
+   ],
+   "fired_rules_n": 6,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "RAKT",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "WYCKOFF-SOS-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "RAYA",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01"
+   ],
+   "fired_rules_n": 7,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "RKAZ",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "WILD_RTS_HBOP"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "RMDA",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "ROTO",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "RREI",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "RTVC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "turtle_soup"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "RUBX",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "turtle_soup"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -5998,18 +8292,23 @@
   },
   {
    "sym": "SAUD",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "SCEM",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "WILD_RTS_HBOP"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -6026,7 +8325,7 @@
   {
    "sym": "SCTS",
    "fired_rules": [
-    "WILD_RTS_HBOP"
+    "AS-JP-ICH-05"
    ],
    "fired_rules_n": 1,
    "no_fired_rule": false,
@@ -6036,36 +8335,58 @@
   },
   {
    "sym": "SDTI",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-JP-SHB-S34",
+    "BROOKS-SECONDENTRY-01",
+    "MIN-CHEAT-01",
+    "MIN-POCKET-01",
+    "MURPHY-VOL-01",
+    "ONEIL-S-01",
+    "WEIN-BREAKOUT-01",
+    "WEIS-BACKUP-01",
+    "breakout_20",
+    "darvas_box",
+    "elliott_impulse",
+    "ichimoku_chikou"
+   ],
+   "fired_rules_n": 15,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "SEIG",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "WILD_RTS_HBOP"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "SIPC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "SKPC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-05"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -6090,9 +8411,16 @@
   },
   {
    "sym": "SNFC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "near_52w_high"
+   ],
+   "fired_rules_n": 6,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -6117,18 +8445,29 @@
   },
   {
    "sym": "SPIN",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "two_b_reversal"
+   ],
+   "fired_rules_n": 6,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "SPMD",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01",
+    "nr7_breakout"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -6144,53 +8483,42 @@
   },
   {
    "sym": "SUGR",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "two_b_reversal"
+   ],
+   "fired_rules_n": 7,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "SVCE",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-TW-LIB-01",
+    "ICT-FVG-01",
+    "ICT-MIT-01",
+    "triple_bottom"
+   ],
+   "fired_rules_n": 7,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "SWDY",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
-   "symbol_covered": true,
-   "symbol_not_covered_reason_ar": null,
-   "bar_asof": "2026-12-29"
-  },
-  {
-   "sym": "TALM",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
-   "symbol_covered": true,
-   "symbol_not_covered_reason_ar": null,
-   "bar_asof": "2026-12-29"
-  },
-  {
-   "sym": "TANM",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
-   "symbol_covered": true,
-   "symbol_not_covered_reason_ar": null,
-   "bar_asof": "2026-12-29"
-  },
-  {
-   "sym": "TAQA",
    "fired_rules": [
-    "WILD_RTS_HBOP"
+    "AS-JP-ICH-04"
    ],
    "fired_rules_n": 1,
    "no_fired_rule": false,
@@ -6199,10 +8527,64 @@
    "bar_asof": "2026-12-29"
   },
   {
+   "sym": "TALM",
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-SHN-01",
+    "AS-TW-LIB-01",
+    "maru",
+    "nr7_breakout"
+   ],
+   "fired_rules_n": 6,
+   "no_fired_rule": false,
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "bar_asof": "2026-12-29"
+  },
+  {
+   "sym": "TANM",
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 5,
+   "no_fired_rule": false,
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "bar_asof": "2026-12-29"
+  },
+  {
+   "sym": "TAQA",
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "ICT-BOS-01",
+    "ICT-CHOCH-01",
+    "WILD_RTS_HBOP",
+    "vol_spike"
+   ],
+   "fired_rules_n": 8,
+   "no_fired_rule": false,
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "bar_asof": "2026-12-29"
+  },
+  {
    "sym": "TMGH",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05"
+   ],
+   "fired_rules_n": 4,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -6227,126 +8609,179 @@
   },
   {
    "sym": "TRTO",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "TWSA",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05",
+    "AS-TW-LIB-01",
+    "two_b_reversal"
+   ],
+   "fired_rules_n": 6,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "TYCN",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "UBEE",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "UEFM",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "hammer",
+    "oversold_rsi30"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "UEGC",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01",
+    "nr7_breakout",
+    "triple_bottom"
+   ],
+   "fired_rules_n": 5,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "UNIP",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "UNIT",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-05"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "UPMS",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "UTOP",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "VALU",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "VERT",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-JP-ICH-03",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 3,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "VLMR",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "WILD_RTS_HBOP"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "VLMRA",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01",
+    "AS-TW-LIB-01"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -6362,36 +8797,45 @@
   },
   {
    "sym": "WCDF",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "ICT-SWEEP-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "WKOL",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "ICT-SWEEP-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "ZEOT",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-04",
+    "AS-JP-ICH-05"
+   ],
+   "fired_rules_n": 2,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
   },
   {
    "sym": "ZMID",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "no_fired_rule": true,
+   "fired_rules": [
+    "AS-JP-ICH-01"
+   ],
+   "fired_rules_n": 1,
+   "no_fired_rule": false,
    "symbol_covered": true,
    "symbol_not_covered_reason_ar": null,
    "bar_asof": "2026-12-29"
@@ -6399,5 +8843,5 @@
  ],
  "rows_n": 264,
  "shape_note_ar": "الشكل اتغيّر بقرار main 2026-12-29 23:58: الطبقة الأساسية بقت rules (قاعدة · شرط · عدد أسهم). rows اتسابت للتوافق: صف لكل سهم متفحص ومعه fired_rules. rows_n = عدد الأسهم المتفحصة (٢٦٤)، مش عدد أسهم التابات زي النسخة القديمة (٨١).",
- "build_id": "90f02ac80e31"
+ "build_id": "cc6bfdddd2c7"
 }

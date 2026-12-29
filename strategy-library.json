@@ -1,9 +1,9 @@
 {
  "kind": "strategy-library",
- "v": 53,
- "generated_at": "2026-12-28T17:11:37+02:00",
- "session": "2026-12-28",
- "for_session": "2026-12-29",
+ "v": 57,
+ "generated_at": "2026-12-29T14:38:57+02:00",
+ "session": "2026-12-29",
+ "for_session": "2026-12-30",
  "measure_standard_id": "MS-V12-CR0-CLEAN",
  "universe_n": 261,
  "window_ar": "2021-12-20 → 2026-12-21",
@@ -24,7 +24,8 @@
   "tier_hold_n": 2,
   "unmeasurable_n": 0,
   "duplicates_n": 0,
-  "active_n": 22
+  "active_n": 22,
+  "symbols_today_n": 31
  },
  "expression_note_ar": "الـ١٤ نشط كلهم تعبير Python تنفيذي بشكل def _r_X(df) على أعمدة CTX — مفيش نص عربي في expression.",
  "tier_definition_ar": "tier (حصري): measured_pass = الفرق ≥ 0.5 نقطة و t ≥ 2 و n ≥ 30 — دي اللي تدخل التابات. measured_below = مقاسة وموجبة بس تحت العتبة، بتفضل بكل أرقامها وسبب عدم عبورها في below_reason_ar. measured_negative = الفرق سالب. unmeasurable = مفيش قياس. مفيش رقم اتغيّر في النشرة دي — التقطيع بس.",
@@ -107,7 +108,7 @@
    ]
   ]
  },
- "library_version": 53,
+ "library_version": 57,
  "verdicts_alignment_ar": "التيرز مطابقة لـrule-verdicts.json v2 المنشور (md5 8c91cc914792586a9c9382667991500e): معدّية 56 · تحت العتبة 101 · سالبة 23 · مش مقاسة 73 = 253",
  "counts_note_ar": "total_n = عدد القواعد كلها (253) · measured_positive_n = المعدّية + تحت العتبة (157) · measured_negative_n 23 · unmeasurable_n 73",
  "geometry_counts": {
@@ -192,10 +193,15 @@
    "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف · بلا هدف سعري · خروج زمني بعد 10 جلسات · تكلفة 1% ذهاب وعودة · t محسوب cluster-robust (CR0) — المعيار MS-V12-CR0-CLEAN",
    "measured_standard_id": "MS-V12-CR0-CLEAN",
    "session_fired": {
-    "session": "2026-12-24",
-    "syms": [],
-    "n": 0,
-    "source_ar": "الشموع المنشورة (bars-hist + bars-lite 2026-12-24)"
+    "session": "2026-12-29",
+    "syms": [
+     "AREH",
+     "GGRN",
+     "KRDI",
+     "LUTS"
+    ],
+    "n": 4,
+    "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
    },
    "tier_source_ar": "tier على هندسة التطبيق (٥ جلسات · سقف ١٢٪) بداتا منظّفة من القفزات الاسمية > +100٪",
    "numbers_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
@@ -286,15 +292,12 @@
    "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف · بلا هدف سعري · خروج زمني بعد 10 جلسات · تكلفة 1% ذهاب وعودة · t محسوب cluster-robust (CR0) — المعيار MS-V12-CR0-CLEAN",
    "measured_standard_id": "MS-V12-CR0-CLEAN",
    "session_fired": {
-    "session": "2026-12-24",
+    "session": "2026-12-29",
     "syms": [
-     "AMPI",
-     "BIDI",
-     "MMAT",
-     "TWSA"
+     "KABO"
     ],
-    "n": 4,
-    "source_ar": "الشموع المنشورة (bars-hist + bars-lite 2026-12-24)"
+    "n": 1,
+    "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
    },
    "tier_source_ar": "tier على هندسة التطبيق (٥ جلسات · سقف ١٢٪) بداتا منظّفة من القفزات الاسمية > +100٪",
    "numbers_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
@@ -383,13 +386,12 @@
    "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف · بلا هدف سعري · خروج زمني بعد 10 جلسات · تكلفة 1% ذهاب وعودة · t محسوب cluster-robust (CR0) — المعيار MS-V12-CR0-CLEAN",
    "measured_standard_id": "MS-V12-CR0-CLEAN",
    "session_fired": {
-    "session": "2026-12-24",
+    "session": "2026-12-29",
     "syms": [
-     "AMPI",
-     "TWSA"
+     "KABO"
     ],
-    "n": 2,
-    "source_ar": "الشموع المنشورة (bars-hist + bars-lite 2026-12-24)"
+    "n": 1,
+    "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
    },
    "tier_source_ar": "tier على هندسة التطبيق (٥ جلسات · سقف ١٢٪) بداتا منظّفة من القفزات الاسمية > +100٪",
    "numbers_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
@@ -479,13 +481,12 @@
    "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف · بلا هدف سعري · خروج زمني بعد 10 جلسات · تكلفة 1% ذهاب وعودة · t محسوب cluster-robust (CR0) — المعيار MS-V12-CR0-CLEAN",
    "measured_standard_id": "MS-V12-CR0-CLEAN",
    "session_fired": {
-    "session": "2026-12-24",
+    "session": "2026-12-29",
     "syms": [
-     "AMPI",
-     "TWSA"
+     "KABO"
     ],
-    "n": 2,
-    "source_ar": "الشموع المنشورة (bars-hist + bars-lite 2026-12-24)"
+    "n": 1,
+    "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
    },
    "tier_source_ar": "tier على هندسة التطبيق (٥ جلسات · سقف ١٢٪) بداتا منظّفة من القفزات الاسمية > +100٪",
    "numbers_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
@@ -570,14 +571,15 @@
    "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف · بلا هدف سعري · خروج زمني بعد 10 جلسات · تكلفة 1% ذهاب وعودة · t محسوب cluster-robust (CR0) — المعيار MS-V12-CR0-CLEAN",
    "measured_standard_id": "MS-V12-CR0-CLEAN",
    "session_fired": {
-    "session": "2026-12-24",
+    "session": "2026-12-29",
     "syms": [
-     "AMPI",
-     "SNFC",
-     "SUGR"
+     "COSG",
+     "EFID",
+     "ICFC",
+     "KABO"
     ],
-    "n": 3,
-    "source_ar": "الشموع المنشورة (bars-hist + bars-lite 2026-12-24)"
+    "n": 4,
+    "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
    },
    "tier_source_ar": "tier على هندسة التطبيق (٥ جلسات · سقف ١٢٪) بداتا منظّفة من القفزات الاسمية > +100٪",
    "numbers_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
@@ -666,12 +668,12 @@
    "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف · بلا هدف سعري · خروج زمني بعد 10 جلسات · تكلفة 1% ذهاب وعودة · t محسوب cluster-robust (CR0) — المعيار MS-V12-CR0-CLEAN",
    "measured_standard_id": "MS-V12-CR0-CLEAN",
    "session_fired": {
-    "session": "2026-12-24",
+    "session": "2026-12-29",
     "syms": [
-     "AMPI"
+     "KABO"
     ],
     "n": 1,
-    "source_ar": "الشموع المنشورة (bars-hist + bars-lite 2026-12-24)"
+    "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
    },
    "tier_source_ar": "tier على هندسة التطبيق (٥ جلسات · سقف ١٢٪) بداتا منظّفة من القفزات الاسمية > +100٪",
    "numbers_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
@@ -857,13 +859,13 @@
    "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف · بلا هدف سعري · خروج زمني بعد 10 جلسات · تكلفة 1% ذهاب وعودة · t محسوب cluster-robust (CR0) — المعيار MS-V12-CR0-CLEAN",
    "measured_standard_id": "MS-V12-CR0-CLEAN",
    "session_fired": {
-    "session": "2026-12-24",
+    "session": "2026-12-29",
     "syms": [
-     "AMPI",
-     "TWSA"
+     "EFID",
+     "KABO"
     ],
     "n": 2,
-    "source_ar": "الشموع المنشورة (bars-hist + bars-lite 2026-12-24)"
+    "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
    },
    "tier_source_ar": "tier على هندسة التطبيق (٥ جلسات · سقف ١٢٪) بداتا منظّفة من القفزات الاسمية > +100٪",
    "numbers_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
@@ -967,13 +969,13 @@
    "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف · بلا هدف سعري · خروج زمني بعد 10 جلسات · تكلفة 1% ذهاب وعودة · t محسوب cluster-robust (CR0) — المعيار MS-V12-CR0-CLEAN",
    "measured_standard_id": "MS-V12-CR0-CLEAN",
    "session_fired": {
-    "session": "2026-12-24",
+    "session": "2026-12-29",
     "syms": [
-     "AMPI",
-     "TWSA"
+     "EFID",
+     "KABO"
     ],
     "n": 2,
-    "source_ar": "الشموع المنشورة (bars-hist + bars-lite 2026-12-24)"
+    "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
    },
    "tier_source_ar": "tier على هندسة التطبيق (٥ جلسات · سقف ١٢٪) بداتا منظّفة من القفزات الاسمية > +100٪",
    "numbers_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
@@ -1380,18 +1382,19 @@
    "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف · بلا هدف سعري · خروج زمني بعد 10 جلسات · تكلفة 1% ذهاب وعودة · t محسوب cluster-robust (CR0) — المعيار MS-V12-CR0-CLEAN",
    "measured_standard_id": "MS-V12-CR0-CLEAN",
    "session_fired": {
-    "session": "2026-12-24",
+    "session": "2026-12-29",
     "syms": [
-     "BIDI",
+     "AIFI",
      "EFID",
      "EGSA",
      "ETRS",
      "FAITA",
-     "MISR",
-     "MMAT"
+     "ICFC",
+     "MOIL",
+     "SNFC"
     ],
-    "n": 7,
-    "source_ar": "الشموع المنشورة (bars-hist + bars-lite 2026-12-24)"
+    "n": 8,
+    "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
    },
    "tier_source_ar": "tier على هندسة التطبيق (٥ جلسات · سقف ١٢٪) بداتا منظّفة من القفزات الاسمية > +100٪",
    "numbers_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
@@ -1801,15 +1804,13 @@
    "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف · بلا هدف سعري · خروج زمني بعد 10 جلسات · تكلفة 1% ذهاب وعودة · t محسوب cluster-robust (CR0) — المعيار MS-V12-CR0-CLEAN",
    "measured_standard_id": "MS-V12-CR0-CLEAN",
    "session_fired": {
-    "session": "2026-12-24",
+    "session": "2026-12-29",
     "syms": [
-     "AMPI",
-     "BIDI",
      "EFID",
-     "MMAT"
+     "KABO"
     ],
-    "n": 4,
-    "source_ar": "الشموع المنشورة (bars-hist + bars-lite 2026-12-24)"
+    "n": 2,
+    "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
    },
    "tier_source_ar": "tier على هندسة التطبيق (٥ جلسات · سقف ١٢٪) بداتا منظّفة من القفزات الاسمية > +100٪",
    "numbers_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
@@ -2605,14 +2606,12 @@
    "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف · بلا هدف سعري · خروج زمني بعد 10 جلسات · تكلفة 1% ذهاب وعودة · t محسوب cluster-robust (CR0) — المعيار MS-V12-CR0-CLEAN",
    "measured_standard_id": "MS-V12-CR0-CLEAN",
    "session_fired": {
-    "session": "2026-12-24",
+    "session": "2026-12-29",
     "syms": [
-     "AMPI",
-     "EFID",
-     "TWSA"
+     "KABO"
     ],
-    "n": 3,
-    "source_ar": "الشموع المنشورة (bars-hist + bars-lite 2026-12-24)"
+    "n": 1,
+    "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
    },
    "tier_source_ar": "tier على هندسة التطبيق (٥ جلسات · سقف ١٢٪) بداتا منظّفة من القفزات الاسمية > +100٪",
    "numbers_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
@@ -2800,10 +2799,12 @@
    "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف · بلا هدف سعري · خروج زمني بعد 10 جلسات · تكلفة 1% ذهاب وعودة · t محسوب cluster-robust (CR0) — المعيار MS-V12-CR0-CLEAN",
    "measured_standard_id": "MS-V12-CR0-CLEAN",
    "session_fired": {
-    "session": "2026-12-24",
-    "syms": [],
-    "n": 0,
-    "source_ar": "الشموع المنشورة (bars-hist + bars-lite 2026-12-24)"
+    "session": "2026-12-29",
+    "syms": [
+     "EFID"
+    ],
+    "n": 1,
+    "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
    },
    "tier_source_ar": "tier على هندسة التطبيق (٥ جلسات · سقف ١٢٪) بداتا منظّفة من القفزات الاسمية > +100٪",
    "numbers_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
@@ -3281,29 +3282,19 @@
    "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف · بلا هدف سعري · خروج زمني بعد 10 جلسات · تكلفة 1% ذهاب وعودة · t محسوب cluster-robust (CR0) — المعيار MS-V12-CR0-CLEAN",
    "measured_standard_id": "MS-V12-CR0-CLEAN",
    "session_fired": {
-    "session": "2026-12-24",
+    "session": "2026-12-29",
     "syms": [
-     "AIDC",
-     "APPC",
-     "BIDI",
-     "DEIN",
-     "EGS30AJ1C016-EGP",
-     "EGS3E071C013-EGP",
-     "ELKA",
-     "GTHE",
-     "ICLE",
+     "ELWA",
+     "FAIT",
      "JUFO",
-     "MISR",
-     "NDRL",
-     "ORAS",
-     "ORHD",
-     "SAIB",
-     "SMPP",
-     "SNFI",
-     "WATP"
+     "MEPA",
+     "MOSC",
+     "MTIE",
+     "QNBE",
+     "TALM"
     ],
-    "n": 18,
-    "source_ar": "الشموع المنشورة (bars-hist + bars-lite 2026-12-24)"
+    "n": 8,
+    "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
    },
    "tier_source_ar": "tier على هندسة التطبيق (٥ جلسات · سقف ١٢٪) بداتا منظّفة من القفزات الاسمية > +100٪",
    "numbers_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
@@ -4583,10 +4574,10 @@
    "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف · بلا هدف سعري · خروج زمني بعد 10 جلسات · تكلفة 1% ذهاب وعودة · t محسوب cluster-robust (CR0) — المعيار MS-V12-CR0-CLEAN",
    "measured_standard_id": "MS-V12-CR0-CLEAN",
    "session_fired": {
-    "session": "2026-12-24",
+    "session": "2026-12-29",
     "syms": [],
     "n": 0,
-    "source_ar": "الشموع المنشورة (bars-hist + bars-lite 2026-12-24)"
+    "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
    },
    "tier_source_ar": "tier على هندسة التطبيق (٥ جلسات · سقف ١٢٪) بداتا منظّفة من القفزات الاسمية > +100٪",
    "numbers_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
@@ -7793,7 +7784,16 @@
    "remeasure_dev_val_ar": "تطوير: +0.783 · t 3.33 · n 1,928 | تحقق: +0.621 · t 2.72 · n 2,354",
    "remeasure_t_cluster_ar": "t مجمّع على تاريخ الدخول 4.13",
    "tier_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
-   "regime_basis_ar": "على مرجع ١٠ جلسات"
+   "regime_basis_ar": "على مرجع ١٠ جلسات",
+   "session_fired": {
+    "session": "2026-12-29",
+    "syms": [
+     "EFID",
+     "KABO"
+    ],
+    "n": 2,
+    "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
+   }
   },
   {
    "id": "ONEIL-FLAT-01",
@@ -7883,7 +7883,15 @@
    "remeasure_dev_val_ar": "تطوير: +0.652 · t 2.58 · n 936 | تحقق: +0.476 · t 2.06 · n 1,539",
    "remeasure_t_cluster_ar": "t مجمّع على تاريخ الدخول 2.96",
    "tier_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
-   "regime_basis_ar": "على مرجع ١٠ جلسات"
+   "regime_basis_ar": "على مرجع ١٠ جلسات",
+   "session_fired": {
+    "session": "2026-12-29",
+    "syms": [
+     "EFID"
+    ],
+    "n": 1,
+    "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
+   }
   },
   {
    "id": "harmonic_gartley",
@@ -8597,7 +8605,17 @@
    "remeasure_dev_val_ar": "تطوير: +0.584 · t 3.04 · n 3,012 | تحقق: +0.354 · t 1.84 · n 3,575",
    "remeasure_t_cluster_ar": "t مجمّع على تاريخ الدخول 2.91",
    "tier_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
-   "regime_basis_ar": "على مرجع ١٠ جلسات"
+   "regime_basis_ar": "على مرجع ١٠ جلسات",
+   "session_fired": {
+    "session": "2026-12-29",
+    "syms": [
+     "COSG",
+     "EFID",
+     "KABO"
+    ],
+    "n": 3,
+    "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
+   }
   },
   {
    "id": "nr7_breakout",
@@ -9955,22 +9973,20 @@
    "expression_verified_ar": "شغّلت التعبير عندي على البانل المجمّع (264 سهم): 14702 إشارة مقابل 14698 في ملف القياس — فرق +0.027%. الفروق الصغيرة من الشموع التالفة والجلسات المكرّرة، مش من التعبير.",
    "signals_n_reproduced": 14702,
    "session_fired": {
-    "session": "2026-12-24",
+    "session": "2026-12-29",
     "syms": [
-     "ABUK",
-     "ACGC",
-     "ADPC",
+     "AIFI",
      "AMER",
-     "AMPI",
-     "APSW",
+     "AREH",
+     "CICH",
+     "GGRN",
      "ICFC",
-     "INEG",
-     "ORAS",
-     "RAYA",
-     "TWSA"
+     "KABO",
+     "MTIE",
+     "ORHD"
     ],
-    "n": 11,
-    "source_ar": "الشموع المنشورة (published_bars ref) · مقيّم ICT المخصّص"
+    "n": 9,
+    "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
    },
    "pass_ar": "حافة +1.459 · t 9.22 · n 8795 (صفقات غير متراكبة)",
    "m24": {
@@ -10113,15 +10129,18 @@
    "expression_verified_ar": "شغّلت التعبير عندي على البانل المجمّع (264 سهم): 13759 إشارة مقابل 13762 في ملف القياس — فرق -0.022%. الفروق الصغيرة من الشموع التالفة والجلسات المكرّرة، مش من التعبير.",
    "signals_n_reproduced": 13759,
    "session_fired": {
-    "session": "2026-12-24",
+    "session": "2026-12-29",
     "syms": [
-     "CCRS",
-     "NDRL",
-     "OFH",
-     "SUGR"
+     "COMI",
+     "ETEL",
+     "GMCI",
+     "MEPA",
+     "ORWE",
+     "RACC",
+     "SVCE"
     ],
-    "n": 4,
-    "source_ar": "الشموع المنشورة (published_bars ref) · مقيّم ICT المخصّص"
+    "n": 7,
+    "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
    },
    "pass_ar": "حافة +1.886 · t 9.76 · n 8309 (صفقات غير متراكبة)",
    "m24": {
@@ -10481,7 +10500,13 @@
    "edge_after_top1_removed_ar": "حافة بعد شيل أعلى ١٪: +2.866",
    "edge_median_ar": "الوسيط: +0.02",
    "combos_clean_ar": "صفقات 1,443 · أسهم 248 · أقصى تكدس يوم 0.8% · صفقات موجبة 50.0%",
-   "tier_basis_ar": "هندسة التطبيق النظيفة + فحص الذيل: الحافة بعد شيل أعلى ٥٪ لسه موجبة · ١٠ جلسات أعلى · صفر تكدس"
+   "tier_basis_ar": "هندسة التطبيق النظيفة + فحص الذيل: الحافة بعد شيل أعلى ٥٪ لسه موجبة · ١٠ جلسات أعلى · صفر تكدس",
+   "session_fired": {
+    "session": "2026-12-29",
+    "syms": [],
+    "n": 0,
+    "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
+   }
   },
   {
    "id": "CMB-03",
@@ -10550,7 +10575,13 @@
    "edge_after_top1_removed_ar": "حافة بعد شيل أعلى ١٪: +3.698",
    "edge_median_ar": "الوسيط: -0.32",
    "combos_clean_ar": "صفقات 511 · أسهم 174 · أقصى تكدس يوم 1.0% · صفقات موجبة 48.9%",
-   "tier_basis_ar": "هندسة التطبيق النظيفة + فحص الذيل: الحافة بعد شيل أعلى ٥٪ لسه موجبة · ١٠ جلسات أعلى · صفر تكدس"
+   "tier_basis_ar": "هندسة التطبيق النظيفة + فحص الذيل: الحافة بعد شيل أعلى ٥٪ لسه موجبة · ١٠ جلسات أعلى · صفر تكدس",
+   "session_fired": {
+    "session": "2026-12-29",
+    "syms": [],
+    "n": 0,
+    "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
+   }
   },
   {
    "id": "CMB-04",
@@ -10619,7 +10650,13 @@
    "edge_after_top1_removed_ar": "حافة بعد شيل أعلى ١٪: +3.491",
    "edge_median_ar": "الوسيط: -0.14",
    "combos_clean_ar": "صفقات 735 · أسهم 219 · أقصى تكدس يوم 1.1% · صفقات موجبة 49.4%",
-   "tier_basis_ar": "هندسة التطبيق النظيفة + فحص الذيل: الحافة بعد شيل أعلى ٥٪ لسه موجبة · ١٠ جلسات أعلى · صفر تكدس"
+   "tier_basis_ar": "هندسة التطبيق النظيفة + فحص الذيل: الحافة بعد شيل أعلى ٥٪ لسه موجبة · ١٠ جلسات أعلى · صفر تكدس",
+   "session_fired": {
+    "session": "2026-12-29",
+    "syms": [],
+    "n": 0,
+    "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
+   }
   },
   {
    "id": "CMB-05",
@@ -10790,7 +10827,7 @@
  "regime_counts_active_scope_ar": "العدّ على القواعد المفردة النشطة (174) — التركيبات مش داخلة لأن مالها تقسيم اتجاه.",
  "definition_class_note_ar": "source = القاعدة زي ما المصدر بيقولها · composite = ركّبناها من مكوّنات ليها مصادر ومكتوبة في components_ar · ours = تعريفنا بلا مصدر. وkind=combo = تركيبة قاعدتين بـAND عدّت تقسيمين خارج العينة، وproven_edge=true للتركيبات بس.",
  "v48_note_ar": "v48: definition_class (source/composite/ours) + 6 تركيبات kind=combo بـproven_edge. القواعد المفردة زي v47.",
- "file_revision": "v53",
+ "file_revision": "v57",
  "combo_last_fired_session": "2026-12-23",
  "combo_fires_60": 84,
  "combo_sessions_60": 37,
@@ -10952,5 +10989,42 @@
  "numbers_authority_ar": "أرقام test_edge_pct وt وn من وكيل القياس بس — محرّك داخلي بيطلّع حافة أعلى بـ+0.4 لـ+1.8 ومش أرقام نشر.",
  "unified_definition_status_ar": "التعريف الموحّد ref_hhv20_1 اتقرر (٢٨/١٢ ١٥:٥٨) ومش مطبّق على CMB-02/03/04 في النسخة دي: الأرقام المعتمدة المتاحة عليهم كلها على التعريف الحالي hhv20، وتطبيق تعريف جديد على رقم قديم = حافة على قاعدة اتغيّر تعريفها. CMB-01 هي القاعدة الوحيدة اللي القرار اتحط عليها بمنطق التعريف الموحّد.",
  "v53_note_ar": "v53 = v50 (md5 0898a8aaf57e923b132a2eaa38446dac) بالحرف + تغيير واحد: CMB-01 متوقفة. صفر رقم اتغيّر · الـ٤ تركيبات المثبتة زي ما هي · CMB-02 3.509 و CMB-04 4.198 بأرقام وكيل القياس · ١٧ معدّية · ٢٢ نشطة (كانت ٢٣).",
- "v53_source_md5": "0898a8aaf57e923b132a2eaa38446dac"
+ "v53_source_md5": "0898a8aaf57e923b132a2eaa38446dac",
+ "symbols_today": [
+  "AIFI",
+  "AMER",
+  "AREH",
+  "CICH",
+  "COMI",
+  "COSG",
+  "EFID",
+  "EGSA",
+  "ELWA",
+  "ETEL",
+  "ETRS",
+  "FAIT",
+  "FAITA",
+  "GGRN",
+  "GMCI",
+  "ICFC",
+  "JUFO",
+  "KABO",
+  "KRDI",
+  "LUTS",
+  "MEPA",
+  "MOIL",
+  "MOSC",
+  "MTIE",
+  "ORHD",
+  "ORWE",
+  "QNBE",
+  "RACC",
+  "SNFC",
+  "SVCE",
+  "TALM"
+ ],
+ "symbols_today_n": 31,
+ "symbols_today_rule_ar": "اتحاد الأسهم اللي فايرت عليها أي قاعدة نشطة على شمعة ٢٠٢٦-١٢-٢٩",
+ "universe_today_n": 228,
+ "v57_note_ar": "v57 = v53 المنشورة (md5 7d19fa358b047159c12841158a241114) + تجديد الجلسة: session 2026-12-29 · for_session 2026-12-30 · session_fired لكل قاعدة نشطة على شمعة ٢٩ · symbols_today (31 سهم). صفر رقم قياس اتغيّر · صفر تصنيف اتغيّر."
 }

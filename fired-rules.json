@@ -1,7 +1,7 @@
 {
  "kind": "fired-rules",
- "v": 1,
- "generated_at": "2026-12-29T08:26:52+02:00",
+ "v": 2,
+ "generated_at": "2026-12-29T08:43:46+02:00",
  "session": "2026-12-28",
  "for_session": "2026-12-29",
  "library": {
@@ -10,23 +10,75 @@
   "revision": "v53",
   "v": 53
  },
- "fires_source": "rules-fired-2026-12-28.json (محرّك داخلي) — مطابق لتعبيرات اللايف",
- "purpose_ar": "فيد fired_rules لكل صف: أنهي قاعدة فعّلت الصف، مقسومة موجب/سالب، وعلامة negative_only.",
+ "coverage_ar": "كل سهم في كل تاب توصيات: strongest · models-picks · explosion-picks · explosive-picks · weekly-picks · burst-picks · next3 · mild · usd-picks · library · bottom-picks · news-picks · forming-picks. symbol_covered=false = السهم مش متفحص (ومعاه السبب) — no_fired_rule=true = اتفحص ومفيش قاعدة فايرت. الفرق بينهم مقصود.",
+ "tabs_note_ar": "tabs/portfolio.json وtabs/gold.json مش موجودين في الريبو (404) — مش داخلين الاتحاد.",
  "polarity_rule_ar": "positive = حافة > 0 · negative = حافة ≤ 0 · below_threshold = حافة موجبة بس t < 2",
  "counts": {
-  "symbols_with_fires_n": 25,
-  "rules_active_n": 22,
-  "fires_n": 42,
-  "symbols_with_positive_n": 25,
+  "tabs_n": 13,
+  "symbols_n": 81,
+  "symbols_covered_n": 79,
+  "symbols_not_covered_n": 2,
+  "symbols_no_fired_rule_n": 61,
+  "symbols_with_positive_n": 18,
   "symbols_negative_only_n": 0,
-  "tab_rows_n": 18,
-  "tab_rows_with_positive_n": 16,
-  "tab_rows_negative_only_n": 0,
-  "tab_rows_no_fired_rules_n": 2
+  "fires_n": 34,
+  "rules_active_n": 22,
+  "rules_error_n": 0
  },
+ "rule_errors": {},
  "rows": [
   {
+   "sym": "ADCI",
+   "tabs": [
+    "news-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "ADIB",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "ADRI",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
    "sym": "AIFI",
+   "tabs": [
+    "library"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
    "fired_rules": [
     {
      "rule_id": "near_52w_high",
@@ -44,33 +96,109 @@
    ],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
+   "no_fired_rule": false,
+   "negative_only": false
   },
   {
-   "sym": "ALEX",
-   "fired_rules": [
-    {
-     "rule_id": "maru",
-     "name_ar": "ماروبوزو صاعد",
-     "tier": "measured_pass",
-     "edge_pct": 0.592,
-     "t": 4.88,
-     "n": 7482,
-     "polarity": "positive"
-    }
+   "sym": "AIH",
+   "tabs": [
+    "explosive-picks"
    ],
-   "fired_rules_n": 1,
-   "fired_rules_positive": [
-    "maru"
-   ],
+   "symbol_covered": false,
+   "symbol_not_covered_reason_ar": "آخر شمعة للسهم 2026-12-27 — مش جلسة ٢٠٢٦-١٢-٢٨",
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
+   "no_fired_rule": false,
+   "negative_only": false
+  },
+  {
+   "sym": "AIHC",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": false,
+   "symbol_not_covered_reason_ar": "السهم مش في داتا الشموع المحمّلة",
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": false,
+   "negative_only": false
+  },
+  {
+   "sym": "ALUM",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "AMER",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "AMOC",
+   "tabs": [
+    "weekly-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "AMPI",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
   },
   {
    "sym": "ARAB",
+   "tabs": [
+    "forming-picks",
+    "library",
+    "strongest",
+    "weekly-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
    "fired_rules": [
     {
      "rule_id": "ICT-MIT-01",
@@ -88,11 +216,79 @@
    ],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
+   "no_fired_rule": false,
+   "negative_only": false
+  },
+  {
+   "sym": "AREH",
+   "tabs": [
+    "explosive-picks",
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "ASPI",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "BONY",
+   "tabs": [
+    "explosive-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "CCRS",
+   "tabs": [
+    "forming-picks",
+    "news-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
   },
   {
    "sym": "CERA",
+   "tabs": [
+    "library",
+    "strongest"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
    "fired_rules": [
     {
      "rule_id": "ICT-OB-01",
@@ -110,48 +306,65 @@
    ],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
+   "no_fired_rule": false,
+   "negative_only": false
+  },
+  {
+   "sym": "CLHO",
+   "tabs": [
+    "bottom-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "CNFN",
+   "tabs": [
+    "explosive-picks",
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "COMI",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
   },
   {
    "sym": "COSG",
+   "tabs": [
+    "bottom-picks",
+    "explosive-picks",
+    "library"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
    "fired_rules": [
-    {
-     "rule_id": "kasr_55",
-     "name_ar": "كسر أعلى 55 جلسة",
-     "tier": "measured_pass",
-     "edge_pct": 0.923,
-     "t": 5.36,
-     "n": 4686,
-     "polarity": "positive"
-    },
-    {
-     "rule_id": "WEIN-BREAKOUT-01",
-     "name_ar": "اختراق قمة 60 فوق متوسط 150 صاعد — تعريفنا",
-     "tier": "measured_pass",
-     "edge_pct": 0.881,
-     "t": 4.27,
-     "n": 3257,
-     "polarity": "positive"
-    },
-    {
-     "rule_id": "ONEIL-S-01",
-     "name_ar": "الحجم عند الاختراق",
-     "tier": "measured_pass",
-     "edge_pct": 0.756,
-     "t": 4.22,
-     "n": 4200,
-     "polarity": "positive"
-    },
-    {
-     "rule_id": "ONEIL-BASEDEPTH-01",
-     "name_ar": "عمق القاعدة الطبيعي 12%-15% إلى 33%؛ وأي هبوط فوق 50% يحتاج 100% للتعافي",
-     "tier": "measured_pass",
-     "edge_pct": 0.694,
-     "t": 4.23,
-     "n": 4282,
-     "polarity": "positive"
-    },
     {
      "rule_id": "WEIS-BACKUP-01",
      "name_ar": "رجوع للسعر على خط الاختراق — تعريفنا",
@@ -159,33 +372,6 @@
      "edge_pct": 0.539,
      "t": 3.64,
      "n": 5683,
-     "polarity": "positive"
-    },
-    {
-     "rule_id": "BROOKS-SECONDENTRY-01",
-     "name_ar": "إعادة اختراق بعد فشل أول — تعريفنا",
-     "tier": "measured_unconfirmed",
-     "edge_pct": 0.522,
-     "t": 2.28,
-     "n": 2271,
-     "polarity": "positive"
-    },
-    {
-     "rule_id": "darvas_box",
-     "name_ar": "صندوق دارفاس",
-     "tier": "measured_below",
-     "edge_pct": 0.459,
-     "t": 3.37,
-     "n": 6587,
-     "polarity": "positive"
-    },
-    {
-     "rule_id": "MIN-CHEAT-01",
-     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
-     "tier": "measured_below",
-     "edge_pct": 0.458,
-     "t": 3.74,
-     "n": 7182,
      "polarity": "positive"
     },
     {
@@ -198,6 +384,42 @@
      "polarity": "positive"
     },
     {
+     "rule_id": "ONEIL-S-01",
+     "name_ar": "الحجم عند الاختراق",
+     "tier": "measured_pass",
+     "edge_pct": 0.756,
+     "t": 4.22,
+     "n": 4200,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "MIN-CHEAT-01",
+     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
+     "tier": "measured_below",
+     "edge_pct": 0.458,
+     "t": 3.74,
+     "n": 7182,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "WEIN-BREAKOUT-01",
+     "name_ar": "اختراق قمة 60 فوق متوسط 150 صاعد — تعريفنا",
+     "tier": "measured_pass",
+     "edge_pct": 0.881,
+     "t": 4.27,
+     "n": 3257,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "BROOKS-SECONDENTRY-01",
+     "name_ar": "إعادة اختراق بعد فشل أول — تعريفنا",
+     "tier": "measured_unconfirmed",
+     "edge_pct": 0.522,
+     "t": 2.28,
+     "n": 2271,
+     "polarity": "positive"
+    },
+    {
      "rule_id": "breakout_20",
      "name_ar": "اختراق قمة 20 جلسة",
      "tier": "measured_below",
@@ -205,29 +427,7 @@
      "t": 2.48,
      "n": 6074,
      "polarity": "positive"
-    }
-   ],
-   "fired_rules_n": 10,
-   "fired_rules_positive": [
-    "kasr_55",
-    "WEIN-BREAKOUT-01",
-    "ONEIL-S-01",
-    "ONEIL-BASEDEPTH-01",
-    "WEIS-BACKUP-01",
-    "BROOKS-SECONDENTRY-01",
-    "darvas_box",
-    "MIN-CHEAT-01",
-    "MURPHY-VOL-01",
-    "breakout_20"
-   ],
-   "fired_rules_negative": [],
-   "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
-  },
-  {
-   "sym": "EFID",
-   "fired_rules": [
+    },
     {
      "rule_id": "kasr_55",
      "name_ar": "كسر أعلى 55 جلسة",
@@ -238,12 +438,189 @@
      "polarity": "positive"
     },
     {
+     "rule_id": "ONEIL-BASEDEPTH-01",
+     "name_ar": "عمق القاعدة الطبيعي 12%-15% إلى 33%؛ وأي هبوط فوق 50% يحتاج 100% للتعافي",
+     "tier": "measured_pass",
+     "edge_pct": 0.694,
+     "t": 4.23,
+     "n": 4282,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "tier": "measured_below",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 10,
+   "fired_rules_positive": [
+    "WEIS-BACKUP-01",
+    "MURPHY-VOL-01",
+    "ONEIL-S-01",
+    "MIN-CHEAT-01",
+    "WEIN-BREAKOUT-01",
+    "BROOKS-SECONDENTRY-01",
+    "breakout_20",
+    "kasr_55",
+    "ONEIL-BASEDEPTH-01",
+    "darvas_box"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": false,
+   "negative_only": false
+  },
+  {
+   "sym": "CPME",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "CSAG",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "EALR",
+   "tabs": [
+    "news-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "EASB",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "EAST",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "ECAP",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "EDFM",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "EFID",
+   "tabs": [
+    "library"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [
+    {
+     "rule_id": "BROOKS-SECONDENTRY-01",
+     "name_ar": "إعادة اختراق بعد فشل أول — تعريفنا",
+     "tier": "measured_unconfirmed",
+     "edge_pct": 0.522,
+     "t": 2.28,
+     "n": 2271,
+     "polarity": "positive"
+    },
+    {
      "rule_id": "near_52w_high",
      "name_ar": "قريب من قمة 52 أسبوع",
      "tier": "measured_pass",
      "edge_pct": 0.757,
      "t": 5.23,
      "n": 5529,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "kasr_55",
+     "name_ar": "كسر أعلى 55 جلسة",
+     "tier": "measured_pass",
+     "edge_pct": 0.923,
+     "t": 5.36,
+     "n": 4686,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "ichimoku_chikou",
+     "name_ar": "تشيكو يؤكد",
+     "tier": "measured_below",
+     "edge_pct": 0.491,
+     "t": 3.57,
+     "n": 6268,
      "polarity": "positive"
     },
     {
@@ -265,24 +642,6 @@
      "polarity": "positive"
     },
     {
-     "rule_id": "BROOKS-SECONDENTRY-01",
-     "name_ar": "إعادة اختراق بعد فشل أول — تعريفنا",
-     "tier": "measured_unconfirmed",
-     "edge_pct": 0.522,
-     "t": 2.28,
-     "n": 2271,
-     "polarity": "positive"
-    },
-    {
-     "rule_id": "ichimoku_chikou",
-     "name_ar": "تشيكو يؤكد",
-     "tier": "measured_below",
-     "edge_pct": 0.491,
-     "t": 3.57,
-     "n": 6268,
-     "polarity": "positive"
-    },
-    {
      "rule_id": "darvas_box",
      "name_ar": "صندوق دارفاس",
      "tier": "measured_below",
@@ -294,21 +653,28 @@
    ],
    "fired_rules_n": 7,
    "fired_rules_positive": [
-    "kasr_55",
+    "BROOKS-SECONDENTRY-01",
     "near_52w_high",
+    "kasr_55",
+    "ichimoku_chikou",
     "ONEIL-BASEDEPTH-01",
     "ONEIL-FLAT-01",
-    "BROOKS-SECONDENTRY-01",
-    "ichimoku_chikou",
     "darvas_box"
    ],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
+   "no_fired_rule": false,
+   "negative_only": false
   },
   {
    "sym": "EFIH",
+   "tabs": [
+    "bottom-picks",
+    "explosive-picks",
+    "library"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
    "fired_rules": [
     {
      "rule_id": "near_52w_high",
@@ -326,55 +692,32 @@
    ],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
+   "no_fired_rule": false,
+   "negative_only": false
   },
   {
-   "sym": "EGBE",
-   "fired_rules": [
-    {
-     "rule_id": "ICT-OB-01",
-     "name_ar": "أوردر بلوك صاعد",
-     "tier": "measured_pass",
-     "edge_pct": 0.979,
-     "t": 10.58,
-     "n": 10962,
-     "polarity": "positive"
-    }
+   "sym": "EGS3I0S1C019",
+   "tabs": [
+    "explosive-picks"
    ],
-   "fired_rules_n": 1,
-   "fired_rules_positive": [
-    "ICT-OB-01"
-   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
-  },
-  {
-   "sym": "EGSA",
-   "fired_rules": [
-    {
-     "rule_id": "near_52w_high",
-     "name_ar": "قريب من قمة 52 أسبوع",
-     "tier": "measured_pass",
-     "edge_pct": 0.757,
-     "t": 5.23,
-     "n": 5529,
-     "polarity": "positive"
-    }
-   ],
-   "fired_rules_n": 1,
-   "fired_rules_positive": [
-    "near_52w_high"
-   ],
-   "fired_rules_negative": [],
-   "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
+   "no_fired_rule": true,
+   "negative_only": false
   },
   {
    "sym": "EHDR",
+   "tabs": [
+    "library",
+    "strongest"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
    "fired_rules": [
     {
      "rule_id": "ICT-MIT-01",
@@ -392,11 +735,61 @@
    ],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
+   "no_fired_rule": false,
+   "negative_only": false
+  },
+  {
+   "sym": "ELEC",
+   "tabs": [
+    "explosive-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "EMFD",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "EOSB",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
   },
   {
    "sym": "ETRS",
+   "tabs": [
+    "library"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
    "fired_rules": [
     {
      "rule_id": "near_52w_high",
@@ -414,43 +807,48 @@
    ],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
+   "no_fired_rule": false,
+   "negative_only": false
   },
   {
-   "sym": "FAITA",
-   "fired_rules": [
-    {
-     "rule_id": "near_52w_high",
-     "name_ar": "قريب من قمة 52 أسبوع",
-     "tier": "measured_pass",
-     "edge_pct": 0.757,
-     "t": 5.23,
-     "n": 5529,
-     "polarity": "positive"
-    },
-    {
-     "rule_id": "maru",
-     "name_ar": "ماروبوزو صاعد",
-     "tier": "measured_pass",
-     "edge_pct": 0.592,
-     "t": 4.88,
-     "n": 7482,
-     "polarity": "positive"
-    }
+   "sym": "FAIT",
+   "tabs": [
+    "forming-picks"
    ],
-   "fired_rules_n": 2,
-   "fired_rules_positive": [
-    "near_52w_high",
-    "maru"
-   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "FIRE",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
   },
   {
    "sym": "GBCO",
+   "tabs": [
+    "library",
+    "news-picks",
+    "strongest"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
    "fired_rules": [
     {
      "rule_id": "ICT-OB-01",
@@ -468,11 +866,92 @@
    ],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
+   "no_fired_rule": false,
+   "negative_only": false
+  },
+  {
+   "sym": "GPIM",
+   "tabs": [
+    "explosive-picks",
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "HDBK",
+   "tabs": [
+    "explosive-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "HELI",
+   "tabs": [
+    "bottom-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "IBCT",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "ICFC",
+   "tabs": [
+    "weekly-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
   },
   {
    "sym": "ICID",
+   "tabs": [
+    "explosive-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
    "fired_rules": [
     {
      "rule_id": "darvas_box",
@@ -490,11 +969,106 @@
    ],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
+   "no_fired_rule": false,
+   "negative_only": false
+  },
+  {
+   "sym": "IEEC",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "IFAP",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "INFI",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "IRON",
+   "tabs": [
+    "models-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "ISPH",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "JUFO",
+   "tabs": [
+    "explosion-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
   },
   {
    "sym": "KABO",
+   "tabs": [
+    "explosive-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
    "fired_rules": [
     {
      "rule_id": "darvas_box",
@@ -512,55 +1086,137 @@
    ],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
+   "no_fired_rule": false,
+   "negative_only": false
   },
   {
-   "sym": "MOIL",
-   "fired_rules": [
-    {
-     "rule_id": "MIN-CHEAT-01",
-     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
-     "tier": "measured_below",
-     "edge_pct": 0.458,
-     "t": 3.74,
-     "n": 7182,
-     "polarity": "positive"
-    }
+   "sym": "LCSW",
+   "tabs": [
+    "weekly-picks"
    ],
-   "fired_rules_n": 1,
-   "fired_rules_positive": [
-    "MIN-CHEAT-01"
-   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
+   "no_fired_rule": true,
+   "negative_only": false
   },
   {
-   "sym": "NBKE",
-   "fired_rules": [
-    {
-     "rule_id": "maru",
-     "name_ar": "ماروبوزو صاعد",
-     "tier": "measured_pass",
-     "edge_pct": 0.592,
-     "t": 4.88,
-     "n": 7482,
-     "polarity": "positive"
-    }
+   "sym": "MAAL",
+   "tabs": [
+    "forming-picks"
    ],
-   "fired_rules_n": 1,
-   "fired_rules_positive": [
-    "maru"
-   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "MIPH",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "MMAT",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "MPCO",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "MTIE",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "NEDA",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "OBRI",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
   },
   {
    "sym": "OIH",
+   "tabs": [
+    "library",
+    "strongest"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
    "fired_rules": [
     {
      "rule_id": "ICT-OB-01",
@@ -578,11 +1234,47 @@
    ],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
+   "no_fired_rule": false,
+   "negative_only": false
+  },
+  {
+   "sym": "OLFI",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "ORWE",
+   "tabs": [
+    "explosive-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
   },
   {
    "sym": "PHAR",
+   "tabs": [
+    "library",
+    "strongest"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
    "fired_rules": [
     {
      "rule_id": "ICT-OB-01",
@@ -600,11 +1292,32 @@
    ],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
+   "no_fired_rule": false,
+   "negative_only": false
+  },
+  {
+   "sym": "PHDC",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
   },
   {
    "sym": "PHGC",
+   "tabs": [
+    "library",
+    "strongest"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
    "fired_rules": [
     {
      "rule_id": "ICT-OB-01",
@@ -622,11 +1335,63 @@
    ],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
+   "no_fired_rule": false,
+   "negative_only": false
+  },
+  {
+   "sym": "PRCL",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "PRDC",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "QNBE",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
   },
   {
    "sym": "RAYA",
+   "tabs": [
+    "bottom-picks",
+    "library",
+    "strongest"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
    "fired_rules": [
     {
      "rule_id": "ICT-OB-01",
@@ -644,11 +1409,49 @@
    ],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
+   "no_fired_rule": false,
+   "negative_only": false
+  },
+  {
+   "sym": "SIPC",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "SKPC",
+   "tabs": [
+    "explosive-picks",
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
   },
   {
    "sym": "SNFC",
+   "tabs": [
+    "explosive-picks",
+    "forming-picks",
+    "library"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
    "fired_rules": [
     {
      "rule_id": "near_52w_high",
@@ -676,33 +1479,38 @@
    ],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
+   "no_fired_rule": false,
+   "negative_only": false
   },
   {
-   "sym": "SUCE",
-   "fired_rules": [
-    {
-     "rule_id": "maru",
-     "name_ar": "ماروبوزو صاعد",
-     "tier": "measured_pass",
-     "edge_pct": 0.592,
-     "t": 4.88,
-     "n": 7482,
-     "polarity": "positive"
-    }
+   "sym": "SPIN",
+   "tabs": [
+    "bottom-picks",
+    "explosion-picks",
+    "explosive-picks",
+    "forming-picks",
+    "models-picks"
    ],
-   "fired_rules_n": 1,
-   "fired_rules_positive": [
-    "maru"
-   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
+   "no_fired_rule": true,
+   "negative_only": false
   },
   {
    "sym": "SUGR",
+   "tabs": [
+    "bottom-picks",
+    "forming-picks",
+    "library",
+    "strongest"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
    "fired_rules": [
     {
      "rule_id": "ICT-MIT-01",
@@ -720,11 +1528,47 @@
    ],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
+   "no_fired_rule": false,
+   "negative_only": false
+  },
+  {
+   "sym": "SVCE",
+   "tabs": [
+    "explosive-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
+  },
+  {
+   "sym": "TMGH",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
   },
   {
    "sym": "TWSA",
+   "tabs": [
+    "library",
+    "strongest"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
    "fired_rules": [
     {
      "rule_id": "ICT-MIT-01",
@@ -742,192 +1586,68 @@
    ],
    "fired_rules_negative": [],
    "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": false
-  }
- ],
- "library_tab_rows": [
+   "no_fired_rule": false,
+   "negative_only": false
+  },
   {
-   "sym": "AJWA",
-   "has_fired_rules": false,
+   "sym": "UNIP",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
    "fired_rules_n": 0,
-   "positive_n": 0,
-   "negative_n": 0,
-   "negative_only": false,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
    "no_fired_rule": true,
-   "no_fired_rule_reason_ar": "قاعدة الصف ICT-MIT-01 آخر مرة فايرت 2026-11-26 (مش ٢٧ ولا ٢٨) — الصف مش مبني على فايرنغ الجلسة"
+   "negative_only": false
   },
   {
-   "sym": "ARAB",
-   "has_fired_rules": true,
-   "fired_rules_n": 1,
-   "positive_n": 1,
-   "negative_n": 0,
-   "negative_only": false,
-   "no_fired_rule": false,
-   "no_fired_rule_reason_ar": null
-  },
-  {
-   "sym": "EHDR",
-   "has_fired_rules": true,
-   "fired_rules_n": 1,
-   "positive_n": 1,
-   "negative_n": 0,
-   "negative_only": false,
-   "no_fired_rule": false,
-   "no_fired_rule_reason_ar": null
-  },
-  {
-   "sym": "SUGR",
-   "has_fired_rules": true,
-   "fired_rules_n": 1,
-   "positive_n": 1,
-   "negative_n": 0,
-   "negative_only": false,
-   "no_fired_rule": false,
-   "no_fired_rule_reason_ar": null
-  },
-  {
-   "sym": "TWSA",
-   "has_fired_rules": true,
-   "fired_rules_n": 1,
-   "positive_n": 1,
-   "negative_n": 0,
-   "negative_only": false,
-   "no_fired_rule": false,
-   "no_fired_rule_reason_ar": null
-  },
-  {
-   "sym": "CERA",
-   "has_fired_rules": true,
-   "fired_rules_n": 1,
-   "positive_n": 1,
-   "negative_n": 0,
-   "negative_only": false,
-   "no_fired_rule": false,
-   "no_fired_rule_reason_ar": null
-  },
-  {
-   "sym": "GBCO",
-   "has_fired_rules": true,
-   "fired_rules_n": 1,
-   "positive_n": 1,
-   "negative_n": 0,
-   "negative_only": false,
-   "no_fired_rule": false,
-   "no_fired_rule_reason_ar": null
-  },
-  {
-   "sym": "OIH",
-   "has_fired_rules": true,
-   "fired_rules_n": 1,
-   "positive_n": 1,
-   "negative_n": 0,
-   "negative_only": false,
-   "no_fired_rule": false,
-   "no_fired_rule_reason_ar": null
-  },
-  {
-   "sym": "PHAR",
-   "has_fired_rules": true,
-   "fired_rules_n": 1,
-   "positive_n": 1,
-   "negative_n": 0,
-   "negative_only": false,
-   "no_fired_rule": false,
-   "no_fired_rule_reason_ar": null
-  },
-  {
-   "sym": "RAYA",
-   "has_fired_rules": true,
-   "fired_rules_n": 1,
-   "positive_n": 1,
-   "negative_n": 0,
-   "negative_only": false,
-   "no_fired_rule": false,
-   "no_fired_rule_reason_ar": null
-  },
-  {
-   "sym": "MMAT",
-   "has_fired_rules": false,
+   "sym": "UPMS",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
    "fired_rules_n": 0,
-   "positive_n": 0,
-   "negative_n": 0,
-   "negative_only": false,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
    "no_fired_rule": true,
-   "no_fired_rule_reason_ar": "قاعدة الصف WEIN-BREAKOUT-01 ما فايرتش ٢٧ ولا ٢٨ · وقائمة rules في الصف جايه من كاشف التطبيق (٢٠ معرّف منهم AS-JP-SHB-G73 المكرر) — محرك تاني"
+   "negative_only": false
   },
   {
-   "sym": "AIFI",
-   "has_fired_rules": true,
-   "fired_rules_n": 1,
-   "positive_n": 1,
-   "negative_n": 0,
-   "negative_only": false,
-   "no_fired_rule": false,
-   "no_fired_rule_reason_ar": null
+   "sym": "VLMRA",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
   },
   {
-   "sym": "EFID",
-   "has_fired_rules": true,
-   "fired_rules_n": 7,
-   "positive_n": 7,
-   "negative_n": 0,
-   "negative_only": false,
-   "no_fired_rule": false,
-   "no_fired_rule_reason_ar": null
-  },
-  {
-   "sym": "ETRS",
-   "has_fired_rules": true,
-   "fired_rules_n": 1,
-   "positive_n": 1,
-   "negative_n": 0,
-   "negative_only": false,
-   "no_fired_rule": false,
-   "no_fired_rule_reason_ar": null
-  },
-  {
-   "sym": "SNFC",
-   "has_fired_rules": true,
-   "fired_rules_n": 2,
-   "positive_n": 2,
-   "negative_n": 0,
-   "negative_only": false,
-   "no_fired_rule": false,
-   "no_fired_rule_reason_ar": null
-  },
-  {
-   "sym": "EFIH",
-   "has_fired_rules": true,
-   "fired_rules_n": 1,
-   "positive_n": 1,
-   "negative_n": 0,
-   "negative_only": false,
-   "no_fired_rule": false,
-   "no_fired_rule_reason_ar": null
-  },
-  {
-   "sym": "COSG",
-   "has_fired_rules": true,
-   "fired_rules_n": 10,
-   "positive_n": 10,
-   "negative_n": 0,
-   "negative_only": false,
-   "no_fired_rule": false,
-   "no_fired_rule_reason_ar": null
-  },
-  {
-   "sym": "PHGC",
-   "has_fired_rules": true,
-   "fired_rules_n": 1,
-   "positive_n": 1,
-   "negative_n": 0,
-   "negative_only": false,
-   "no_fired_rule": false,
-   "no_fired_rule_reason_ar": null
+   "sym": "ZMID",
+   "tabs": [
+    "forming-picks"
+   ],
+   "symbol_covered": true,
+   "symbol_not_covered_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "no_fired_rule": true,
+   "negative_only": false
   }
- ],
- "v53_vs_v56_ar": "v56 = v53 + قاعدتين (DTL-BREAK-01 · DCH-BREAK-01) مش مقاسة وغير نشطة. مجموعة النشط متطابقة بالمعرّفات (٢٢) — فالفايرنغ في الفيد ده متطابق في النسختين، صفر فرق.",
- "note_ar": "الفيد محسوب على القواعد النشطة الـ22 في اللايف."
+ ]
 }

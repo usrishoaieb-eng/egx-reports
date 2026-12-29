@@ -10,7 +10,7 @@
  "week_start": "2026-12-20",
  "bar_asof": "2026-12-24",
  "generated_at": "2026-12-29T03:37:22+02:00",
- "updated_at": "2026-12-29T08:26:24+02:00",
+ "updated_at": "2026-12-29T08:45:06+02:00",
  "stale": false,
  "generated_at_note_ar": "الطابع بيتكتب في نفس لحظة حفظ الملف",
  "selection_rule_ar": "الاختيار على إغلاق آخر أسبوع مقفول — آخر جلسة فيه 2026-12-24 (الأسبوع الحالي مفتوح فمش داخل الحساب)",
@@ -211,7 +211,11 @@
    "fired_rules_below_threshold": [],
    "negative_only": false,
    "no_positive": false,
-   "no_fired_rule": false
+   "no_fired_rule": false,
+   "source_type": "rule",
+   "source_id": "MIN-CHEAT-01",
+   "source_edge_pct": 1.049,
+   "source_label_ar": "المصدر: قاعدة MIN-CHEAT-01 · حافتها +1.049%"
   },
   {
    "rank": 2,
@@ -348,7 +352,11 @@
    "negative_only": false,
    "no_positive": true,
    "no_fired_rule": true,
-   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه"
+   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه",
+   "source_type": "rule",
+   "source_id": "ICT-MIT-01",
+   "source_edge_pct": 1.795,
+   "source_label_ar": "المصدر: قاعدة ICT-MIT-01 · حافتها +1.795%"
   },
   {
    "rank": 3,
@@ -489,7 +497,11 @@
    "negative_only": false,
    "no_positive": true,
    "no_fired_rule": true,
-   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه"
+   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه",
+   "source_type": "rule",
+   "source_id": "ICT-MIT-01",
+   "source_edge_pct": 1.795,
+   "source_label_ar": "المصدر: قاعدة ICT-MIT-01 · حافتها +1.795%"
   },
   {
    "rank": 4,
@@ -620,7 +632,11 @@
    "negative_only": false,
    "no_positive": true,
    "no_fired_rule": true,
-   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه"
+   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه",
+   "source_type": "rule",
+   "source_id": "ICT-MIT-01",
+   "source_edge_pct": 1.795,
+   "source_label_ar": "المصدر: قاعدة ICT-MIT-01 · حافتها +1.795%"
   }
  ],
  "burst_rule_ar": "p5/p7/p10 = نسبة المرات اللي الجلسة اللي بعد الإشارة قفلت +٥/٧/١٠٪ أو أكتر · base7 = 3.63% على كل الأسهم كل الجلسات · lift7 = p7 − base7 · p_t = اختبار نسبتين",
@@ -682,5 +698,7 @@
  "trend_source_ar": "trends.json (frames.D) — نفس مصدر باقي التابات",
  "levels_rule_ar": "resistance_1..3 / support_1..3 من levels-ladder.json بالترتيب — الرد زون = من السعر لأول مقاومة، الجرين زون = من السعر لأول دعم. ممنوع أي مستوى من مصدر تاني.",
  "fired_rules_rule_ar": "fired_rules = القواعد النشطة (٢٢) اللي شرطها اتحقق فعلًا · موجب = حافة > 0 · سالب = حافة ≤ 0 · below_threshold = حافة موجبة بس t < 2 · الصفوف بلا قاعدة بتتعلم no_fired_rule",
- "fired_rules_source_ar": "fired-rules.json (md5 12b9691caca5c23deec033cac8fa5010) — الطبقة النشطة مش طبقة canonical"
+ "fired_rules_source_ar": "fired-rules.json (md5 12b9691caca5c23deec033cac8fa5010) — الطبقة النشطة مش طبقة canonical",
+ "source_type_rule_ar": "كل صف بيقول مصدره: rule (قاعدة من المكتبة) · pattern (نمط) · shape (شكل) · strategy (استراتيجية) · event (حدث خبر) · source_unknown (يتشال). القاعدة النشطة طبقة واحدة بس من دول — صف بلا قاعدة مش صف بلا سبب.",
+ "source_counts_ar": "rule 4"
 }

@@ -223,7 +223,11 @@
    "negative_only": false,
    "no_positive": true,
    "no_fired_rule": true,
-   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه"
+   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه",
+   "source_type": "pattern",
+   "source_id": "abcd",
+   "source_edge_pct": null,
+   "source_label_ar": "المصدر: نمط abcd · حافته —"
   },
   {
    "sym": "SPIN",
@@ -431,7 +435,11 @@
    "negative_only": false,
    "no_positive": true,
    "no_fired_rule": true,
-   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه"
+   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه",
+   "source_type": "pattern",
+   "source_id": "abcd+barr",
+   "source_edge_pct": null,
+   "source_label_ar": "المصدر: نمط abcd+barr · حافته —"
   }
  ],
  "rows_n": 2,
@@ -445,7 +453,7 @@
  "board_filter_ar": "المقصورة: رمز بيتداول أقل من ١٢ جلسة من آخر ٢٠ جلسة بيتشال من التاب (قاعدة المالك ١٠/١٢). المصدر: board-membership.json — محسوبة من شموعنا، مش قايمة رسمية من البورصة.",
  "dropped_outside_main_ar": "اتشالوا: APPC (8/20 جلسة)",
  "dropped_outside_main_n": 0,
- "updated_at": "2026-12-29T08:26:24+02:00",
+ "updated_at": "2026-12-29T08:44:51+02:00",
  "dropped": [
   {
    "sym": "COSG",
@@ -583,5 +591,7 @@
  "usd_rule_ar": "قاعدة المالك 2026-12-11: أسهم الدولار مايتعرضوش في أي تاب — المصدر usd-traded.json",
  "trend_source_ar": "trends.json build 29aac41afbf9 — ٦٨ سهم",
  "fired_rules_rule_ar": "fired_rules = القواعد النشطة (٢٢) اللي شرطها اتحقق فعلًا · موجب = حافة > 0 · سالب = حافة ≤ 0 · below_threshold = حافة موجبة بس t < 2 · الصفوف بلا قاعدة بتتعلم no_fired_rule",
- "fired_rules_source_ar": "fired-rules.json (md5 12b9691caca5c23deec033cac8fa5010) — الطبقة النشطة مش طبقة canonical"
+ "fired_rules_source_ar": "fired-rules.json (md5 12b9691caca5c23deec033cac8fa5010) — الطبقة النشطة مش طبقة canonical",
+ "source_type_rule_ar": "كل صف بيقول مصدره: rule (قاعدة من المكتبة) · pattern (نمط) · shape (شكل) · strategy (استراتيجية) · event (حدث خبر) · source_unknown (يتشال). القاعدة النشطة طبقة واحدة بس من دول — صف بلا قاعدة مش صف بلا سبب.",
+ "source_counts_ar": "pattern 2"
 }

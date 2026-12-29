@@ -126,7 +126,16 @@
    "t1_skip_note_ar": "تخطّينا 1 مستوى أقرب من المخاطرة (16.1) — مش أهداف",
    "edge_pct": 0.312,
    "edge_proven": true,
-   "edge_basis_ar": "حافة من measurement-library (avg_excess_pct) على نفس rule_id والفريم — العيّنة خارج التمرين لو موجودة · القاعدة barr · out-sample n=390"
+   "edge_basis_ar": "حافة من measurement-library (avg_excess_pct) على نفس rule_id والفريم — العيّنة خارج التمرين لو موجودة · القاعدة barr · out-sample n=390",
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": true,
+   "no_fired_rule": true,
+   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه"
   },
   {
    "sym": "JUFO",
@@ -217,7 +226,16 @@
    "t1_skip_note_ar": "تخطّينا 1 مستوى أقرب من المخاطرة (21.08) — مش أهداف",
    "edge_pct": 0.652,
    "edge_proven": true,
-   "edge_basis_ar": "حافة من measurement-library (avg_excess_pct) على نفس rule_id والفريم — العيّنة خارج التمرين لو موجودة · القاعدة maru · out-sample n=4533"
+   "edge_basis_ar": "حافة من measurement-library (avg_excess_pct) على نفس rule_id والفريم — العيّنة خارج التمرين لو موجودة · القاعدة maru · out-sample n=4533",
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": true,
+   "no_fired_rule": true,
+   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه"
   }
  ],
  "rows_n": 2,
@@ -234,9 +252,11 @@
   "APPC — بره المقصورة (board-membership)"
  ],
  "content_hash": "d88e0a1c46696fc5159c729eca99e6c6",
- "updated_at": "2026-12-29T08:24:34+02:00",
+ "updated_at": "2026-12-29T08:26:24+02:00",
  "trend_source_ar": "trends.json build 29aac41afbf9 — ٦٨ سهم",
  "rr_rule_ar": "rr = rr1 محسوب على الأهداف المقاسة (fib_ext) · الصف نمط مش توصية، ومايتشالش",
  "edge_rule_ar": "edge_pct = avg_excess_pct من measurement-library على نفس (rule_id, frame) · العيّنة خارج التمرين أولًا · sample_n = حجم العيّنة · edge_proven = الحافة > 0",
- "edge_source_build_ar": "measurement-library md5 ac8b2478ad37ed795bece3cf5c610500"
+ "edge_source_build_ar": "measurement-library md5 ac8b2478ad37ed795bece3cf5c610500",
+ "fired_rules_rule_ar": "fired_rules = القواعد النشطة (٢٢) اللي شرطها اتحقق فعلًا · موجب = حافة > 0 · سالب = حافة ≤ 0 · below_threshold = حافة موجبة بس t < 2 · الصفوف بلا قاعدة بتتعلم no_fired_rule",
+ "fired_rules_source_ar": "fired-rules.json (md5 12b9691caca5c23deec033cac8fa5010) — الطبقة النشطة مش طبقة canonical"
 }

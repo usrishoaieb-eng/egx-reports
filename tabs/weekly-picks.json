@@ -10,7 +10,7 @@
  "week_start": "2026-12-20",
  "bar_asof": "2026-12-24",
  "generated_at": "2026-12-29T03:37:22+02:00",
- "updated_at": "2026-12-29T03:37:22+02:00",
+ "updated_at": "2026-12-29T08:26:24+02:00",
  "stale": false,
  "generated_at_note_ar": "الطابع بيتكتب في نفس لحظة حفظ الملف",
  "selection_rule_ar": "الاختيار على إغلاق آخر أسبوع مقفول — آخر جلسة فيه 2026-12-24 (الأسبوع الحالي مفتوح فمش داخل الحساب)",
@@ -191,7 +191,27 @@
    "rr2": null,
    "t3": null,
    "rr3": null,
-   "t1_null_reason_ar": "قايمة السلم فوق الدخول خلصت قبل مستوى بعيد ≥ المخاطرة (1 مستوى متاح)"
+   "t1_null_reason_ar": "قايمة السلم فوق الدخول خلصت قبل مستوى بعيد ≥ المخاطرة (1 مستوى متاح)",
+   "fired_rules": [
+    {
+     "rule_id": "ICT-MIT-01",
+     "name_ar": "Mitigation",
+     "tier": "measured_pass",
+     "edge_pct": 1.153,
+     "t": 13.45,
+     "n": 10644,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "ICT-MIT-01"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "no_fired_rule": false
   },
   {
    "rank": 2,
@@ -319,7 +339,16 @@
    "rr2": null,
    "t3": null,
    "rr3": null,
-   "t1_null_reason_ar": "قايمة السلم فوق الدخول خلصت قبل مستوى بعيد ≥ المخاطرة (0 مستوى متاح)"
+   "t1_null_reason_ar": "قايمة السلم فوق الدخول خلصت قبل مستوى بعيد ≥ المخاطرة (0 مستوى متاح)",
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": true,
+   "no_fired_rule": true,
+   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه"
   },
   {
    "rank": 3,
@@ -451,7 +480,16 @@
    "t1_null_reason_ar": null,
    "t1_note_ar": "أول مقاومة من السلم",
    "weak_rr": false,
-   "weak_reason_ar": null
+   "weak_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": true,
+   "no_fired_rule": true,
+   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه"
   },
   {
    "rank": 4,
@@ -573,7 +611,16 @@
    "t1_null_reason_ar": null,
    "t1_note_ar": "أول مقاومة من السلم",
    "weak_rr": false,
-   "weak_reason_ar": null
+   "weak_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": true,
+   "no_fired_rule": true,
+   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه"
   }
  ],
  "burst_rule_ar": "p5/p7/p10 = نسبة المرات اللي الجلسة اللي بعد الإشارة قفلت +٥/٧/١٠٪ أو أكتر · base7 = 3.63% على كل الأسهم كل الجلسات · lift7 = p7 − base7 · p_t = اختبار نسبتين",
@@ -633,5 +680,7 @@
  "measure_source_ar": "measurement-library-2026-12-28 · rows[frame=W] · avg_excess_pct + total.n",
  "pattern_name_rule_ar": "عمود الشكل عربي بالكامل؛ أي اسم أصلي لاتيني بيتحفظ في pattern_id_original / rule_name_original.",
  "trend_source_ar": "trends.json (frames.D) — نفس مصدر باقي التابات",
- "levels_rule_ar": "resistance_1..3 / support_1..3 من levels-ladder.json بالترتيب — الرد زون = من السعر لأول مقاومة، الجرين زون = من السعر لأول دعم. ممنوع أي مستوى من مصدر تاني."
+ "levels_rule_ar": "resistance_1..3 / support_1..3 من levels-ladder.json بالترتيب — الرد زون = من السعر لأول مقاومة، الجرين زون = من السعر لأول دعم. ممنوع أي مستوى من مصدر تاني.",
+ "fired_rules_rule_ar": "fired_rules = القواعد النشطة (٢٢) اللي شرطها اتحقق فعلًا · موجب = حافة > 0 · سالب = حافة ≤ 0 · below_threshold = حافة موجبة بس t < 2 · الصفوف بلا قاعدة بتتعلم no_fired_rule",
+ "fired_rules_source_ar": "fired-rules.json (md5 12b9691caca5c23deec033cac8fa5010) — الطبقة النشطة مش طبقة canonical"
 }

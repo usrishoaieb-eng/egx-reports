@@ -132,7 +132,27 @@
    "edge_pct": 1.15,
    "sample_n": 6255,
    "edge_proven": true,
-   "edge_basis_ar": "حافة من measurement-library (avg_excess_pct) على نفس rule_id والفريم — العيّنة خارج التمرين لو موجودة · القاعدة ICT-OB-01 · out-sample n=6255"
+   "edge_basis_ar": "حافة من measurement-library (avg_excess_pct) على نفس rule_id والفريم — العيّنة خارج التمرين لو موجودة · القاعدة ICT-OB-01 · out-sample n=6255",
+   "fired_rules": [
+    {
+     "rule_id": "ICT-OB-01",
+     "name_ar": "أوردر بلوك صاعد",
+     "tier": "measured_pass",
+     "edge_pct": 0.979,
+     "t": 10.58,
+     "n": 10962,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "ICT-OB-01"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "no_fired_rule": false
   },
   {
    "sym": "GBCO",
@@ -230,7 +250,27 @@
    "edge_pct": 1.15,
    "sample_n": 6255,
    "edge_proven": true,
-   "edge_basis_ar": "حافة من measurement-library (avg_excess_pct) على نفس rule_id والفريم — العيّنة خارج التمرين لو موجودة · القاعدة ICT-OB-01 · out-sample n=6255"
+   "edge_basis_ar": "حافة من measurement-library (avg_excess_pct) على نفس rule_id والفريم — العيّنة خارج التمرين لو موجودة · القاعدة ICT-OB-01 · out-sample n=6255",
+   "fired_rules": [
+    {
+     "rule_id": "ICT-OB-01",
+     "name_ar": "أوردر بلوك صاعد",
+     "tier": "measured_pass",
+     "edge_pct": 0.979,
+     "t": 10.58,
+     "n": 10962,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "ICT-OB-01"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "no_fired_rule": false
   },
   {
    "sym": "RAYA",
@@ -357,7 +397,27 @@
    "edge_pct": 1.15,
    "sample_n": 6255,
    "edge_proven": true,
-   "edge_basis_ar": "حافة من measurement-library (avg_excess_pct) على نفس rule_id والفريم — العيّنة خارج التمرين لو موجودة · القاعدة ICT-OB-01 · out-sample n=6255"
+   "edge_basis_ar": "حافة من measurement-library (avg_excess_pct) على نفس rule_id والفريم — العيّنة خارج التمرين لو موجودة · القاعدة ICT-OB-01 · out-sample n=6255",
+   "fired_rules": [
+    {
+     "rule_id": "ICT-OB-01",
+     "name_ar": "أوردر بلوك صاعد",
+     "tier": "measured_pass",
+     "edge_pct": 0.979,
+     "t": 10.58,
+     "n": 10962,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "ICT-OB-01"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "no_fired_rule": false
   }
  ],
  "golden_reason_ar": null,
@@ -374,11 +434,13 @@
   }
  ],
  "targets_rule_ar": "t1/t2/t3 من levels-ladder frames.D.above · rr=rr1",
- "updated_at": "2026-12-29T08:24:34+02:00",
+ "updated_at": "2026-12-29T08:26:24+02:00",
  "trend_source_ar": "trends.json build 29aac41afbf9 — ٦٨ سهم",
  "rows_n": 3,
  "rr_rule_ar": "rr = rr1 محسوب على الأهداف المقاسة (fib_ext) · الصف نمط مش توصية، ومايتشالش",
  "row_state_rule_ar": "كل صف بيقول فريمه وحالته: نفس السهم + نفس الفريم + نفس الحالة = نفس الأرقام في كل تاب (main 2026-12-29 03:35)",
  "edge_rule_ar": "edge_pct = avg_excess_pct من measurement-library على نفس (rule_id, frame) · العيّنة خارج التمرين أولًا · sample_n = حجم العيّنة · edge_proven = الحافة > 0",
- "edge_source_build_ar": "measurement-library md5 ac8b2478ad37ed795bece3cf5c610500"
+ "edge_source_build_ar": "measurement-library md5 ac8b2478ad37ed795bece3cf5c610500",
+ "fired_rules_rule_ar": "fired_rules = القواعد النشطة (٢٢) اللي شرطها اتحقق فعلًا · موجب = حافة > 0 · سالب = حافة ≤ 0 · below_threshold = حافة موجبة بس t < 2 · الصفوف بلا قاعدة بتتعلم no_fired_rule",
+ "fired_rules_source_ar": "fired-rules.json (md5 12b9691caca5c23deec033cac8fa5010) — الطبقة النشطة مش طبقة canonical"
 }

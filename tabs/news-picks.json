@@ -143,7 +143,16 @@
    "t1_null_reason_ar": null,
    "t1_note_ar": "أول مقاومة بعيدة ≥ المخاطرة · تخطّينا 1 مستوى أقرب",
    "weak_rr": false,
-   "weak_reason_ar": null
+   "weak_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": true,
+   "no_fired_rule": true,
+   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه"
   },
   {
    "code": "ADCI",
@@ -243,7 +252,16 @@
    "t1_null_reason_ar": null,
    "t1_note_ar": "أول مقاومة بعيدة ≥ المخاطرة · تخطّينا 1 مستوى أقرب",
    "weak_rr": false,
-   "weak_reason_ar": null
+   "weak_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": true,
+   "no_fired_rule": true,
+   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه"
   },
   {
    "code": "GBCO",
@@ -344,7 +362,27 @@
    "t1_null_reason_ar": null,
    "t1_note_ar": "أول مقاومة من السلم",
    "weak_rr": false,
-   "weak_reason_ar": null
+   "weak_reason_ar": null,
+   "fired_rules": [
+    {
+     "rule_id": "ICT-OB-01",
+     "name_ar": "أوردر بلوك صاعد",
+     "tier": "measured_pass",
+     "edge_pct": 0.979,
+     "t": 10.58,
+     "n": 10962,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "ICT-OB-01"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "no_fired_rule": false
   },
   {
    "code": "EALR",
@@ -445,7 +483,16 @@
    "t1_null_reason_ar": null,
    "t1_note_ar": "أول مقاومة بعيدة ≥ المخاطرة · تخطّينا 2 مستوى أقرب",
    "weak_rr": false,
-   "weak_reason_ar": null
+   "weak_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": true,
+   "no_fired_rule": true,
+   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه"
   }
  ],
  "news_feed": [
@@ -471,6 +518,8 @@
  "negative": [],
  "zero_row_streak": 0,
  "zero_row_rule_ar": "الجلسات اللي طلعت بصفر صف ورا بعض: 3 جلسات ورا بعض معناها إن مصدر الإفصاحات نفسه واقف، وده عيب في المصدر مش في السوق.",
- "updated_at": "2026-12-29T03:41:50+02:00",
- "target_rule_ar": "أول ٣ مقاومات من السلم بعيدة ≥ ١× المخاطرة (main 2026-12-29 03:29)"
+ "updated_at": "2026-12-29T08:26:24+02:00",
+ "target_rule_ar": "أول ٣ مقاومات من السلم بعيدة ≥ ١× المخاطرة (main 2026-12-29 03:29)",
+ "fired_rules_rule_ar": "fired_rules = القواعد النشطة (٢٢) اللي شرطها اتحقق فعلًا · موجب = حافة > 0 · سالب = حافة ≤ 0 · below_threshold = حافة موجبة بس t < 2 · الصفوف بلا قاعدة بتتعلم no_fired_rule",
+ "fired_rules_source_ar": "fired-rules.json (md5 12b9691caca5c23deec033cac8fa5010) — الطبقة النشطة مش طبقة canonical"
 }

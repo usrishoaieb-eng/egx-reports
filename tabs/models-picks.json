@@ -214,7 +214,16 @@
    "t1_skipped_prices": [
     24.9
    ],
-   "t1_skip_note_ar": "تخطّينا 1 مستوى أقرب من المخاطرة (24.9) — مش أهداف"
+   "t1_skip_note_ar": "تخطّينا 1 مستوى أقرب من المخاطرة (24.9) — مش أهداف",
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": true,
+   "no_fired_rule": true,
+   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه"
   },
   {
    "sym": "SPIN",
@@ -413,7 +422,16 @@
    "t1_skipped_prices": [
     16.1
    ],
-   "t1_skip_note_ar": "تخطّينا 1 مستوى أقرب من المخاطرة (16.1) — مش أهداف"
+   "t1_skip_note_ar": "تخطّينا 1 مستوى أقرب من المخاطرة (16.1) — مش أهداف",
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": true,
+   "no_fired_rule": true,
+   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه"
   }
  ],
  "rows_n": 2,
@@ -427,7 +445,7 @@
  "board_filter_ar": "المقصورة: رمز بيتداول أقل من ١٢ جلسة من آخر ٢٠ جلسة بيتشال من التاب (قاعدة المالك ١٠/١٢). المصدر: board-membership.json — محسوبة من شموعنا، مش قايمة رسمية من البورصة.",
  "dropped_outside_main_ar": "اتشالوا: APPC (8/20 جلسة)",
  "dropped_outside_main_n": 0,
- "updated_at": "2026-12-29T03:37:22+02:00",
+ "updated_at": "2026-12-29T08:26:24+02:00",
  "dropped": [
   {
    "sym": "COSG",
@@ -563,5 +581,7 @@
  "fib_nearest_rule_ar": "fib_nearest_pct = بُعد أقرب مستوى فيبوناتشي عن السعر — >20٪ يبقى سياق باهت",
  "usd_excluded_ar": "اتشالوا للدولار: EGSA, FAITA, VLMR",
  "usd_rule_ar": "قاعدة المالك 2026-12-11: أسهم الدولار مايتعرضوش في أي تاب — المصدر usd-traded.json",
- "trend_source_ar": "trends.json build 29aac41afbf9 — ٦٨ سهم"
+ "trend_source_ar": "trends.json build 29aac41afbf9 — ٦٨ سهم",
+ "fired_rules_rule_ar": "fired_rules = القواعد النشطة (٢٢) اللي شرطها اتحقق فعلًا · موجب = حافة > 0 · سالب = حافة ≤ 0 · below_threshold = حافة موجبة بس t < 2 · الصفوف بلا قاعدة بتتعلم no_fired_rule",
+ "fired_rules_source_ar": "fired-rules.json (md5 12b9691caca5c23deec033cac8fa5010) — الطبقة النشطة مش طبقة canonical"
 }

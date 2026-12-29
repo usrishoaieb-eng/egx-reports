@@ -1,0 +1,896 @@
+{
+ "kind": "fired-rules",
+ "v": 1,
+ "generated_at": "2026-12-29T08:25:06+02:00",
+ "session": "2026-12-28",
+ "for_session": "2026-12-29",
+ "library": {
+  "file": "strategy-library.json",
+  "md5": "7d19fa358b047159c12841158a241114",
+  "revision": "v53",
+  "v": 53
+ },
+ "fires_source": "rules-fired-2026-12-28.json (محرّك داخلي) — مطابق لتعبيرات اللايف",
+ "purpose_ar": "فيد fired_rules لكل صف: أنهي قاعدة فعّلت الصف، مقسومة موجب/سالب، وعلامة negative_only.",
+ "polarity_rule_ar": "positive = حافة > 0 · negative = حافة ≤ 0 · below_threshold = حافة موجبة بس t < 2",
+ "counts": {
+  "symbols_with_fires_n": 25,
+  "rules_active_n": 22,
+  "fires_n": 42,
+  "symbols_with_positive_n": 25,
+  "symbols_negative_only_n": 0,
+  "tab_rows_n": 18,
+  "tab_rows_with_positive_n": 16,
+  "tab_rows_negative_only_n": 0,
+  "tab_rows_no_fired_rules_n": 2
+ },
+ "rows": [
+  {
+   "sym": "AIFI",
+   "fired_rules": [
+    {
+     "rule_id": "near_52w_high",
+     "name_ar": "قريب من قمة 52 أسبوع",
+     "tier": "measured_pass",
+     "edge_pct": 0.757,
+     "t": 5.23,
+     "n": 5529,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "near_52w_high"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "ALEX",
+   "fired_rules": [
+    {
+     "rule_id": "maru",
+     "name_ar": "ماروبوزو صاعد",
+     "tier": "measured_pass",
+     "edge_pct": 0.592,
+     "t": 4.88,
+     "n": 7482,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "maru"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "ARAB",
+   "fired_rules": [
+    {
+     "rule_id": "ICT-MIT-01",
+     "name_ar": "Mitigation",
+     "tier": "measured_pass",
+     "edge_pct": 1.153,
+     "t": 13.45,
+     "n": 10644,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "ICT-MIT-01"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "CERA",
+   "fired_rules": [
+    {
+     "rule_id": "ICT-OB-01",
+     "name_ar": "أوردر بلوك صاعد",
+     "tier": "measured_pass",
+     "edge_pct": 0.979,
+     "t": 10.58,
+     "n": 10962,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "ICT-OB-01"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "COSG",
+   "fired_rules": [
+    {
+     "rule_id": "kasr_55",
+     "name_ar": "كسر أعلى 55 جلسة",
+     "tier": "measured_pass",
+     "edge_pct": 0.923,
+     "t": 5.36,
+     "n": 4686,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "WEIN-BREAKOUT-01",
+     "name_ar": "اختراق قمة 60 فوق متوسط 150 صاعد — تعريفنا",
+     "tier": "measured_pass",
+     "edge_pct": 0.881,
+     "t": 4.27,
+     "n": 3257,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "ONEIL-S-01",
+     "name_ar": "الحجم عند الاختراق",
+     "tier": "measured_pass",
+     "edge_pct": 0.756,
+     "t": 4.22,
+     "n": 4200,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "ONEIL-BASEDEPTH-01",
+     "name_ar": "عمق القاعدة الطبيعي 12%-15% إلى 33%؛ وأي هبوط فوق 50% يحتاج 100% للتعافي",
+     "tier": "measured_pass",
+     "edge_pct": 0.694,
+     "t": 4.23,
+     "n": 4282,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "WEIS-BACKUP-01",
+     "name_ar": "رجوع للسعر على خط الاختراق — تعريفنا",
+     "tier": "measured_pass",
+     "edge_pct": 0.539,
+     "t": 3.64,
+     "n": 5683,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "BROOKS-SECONDENTRY-01",
+     "name_ar": "إعادة اختراق بعد فشل أول — تعريفنا",
+     "tier": "measured_unconfirmed",
+     "edge_pct": 0.522,
+     "t": 2.28,
+     "n": 2271,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "tier": "measured_below",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "MIN-CHEAT-01",
+     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
+     "tier": "measured_below",
+     "edge_pct": 0.458,
+     "t": 3.74,
+     "n": 7182,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "MURPHY-VOL-01",
+     "name_ar": "الحجم يؤكد الاختراق",
+     "tier": "measured_below",
+     "edge_pct": 0.395,
+     "t": 2.38,
+     "n": 4619,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "breakout_20",
+     "name_ar": "اختراق قمة 20 جلسة",
+     "tier": "measured_below",
+     "edge_pct": 0.34,
+     "t": 2.48,
+     "n": 6074,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 10,
+   "fired_rules_positive": [
+    "kasr_55",
+    "WEIN-BREAKOUT-01",
+    "ONEIL-S-01",
+    "ONEIL-BASEDEPTH-01",
+    "WEIS-BACKUP-01",
+    "BROOKS-SECONDENTRY-01",
+    "darvas_box",
+    "MIN-CHEAT-01",
+    "MURPHY-VOL-01",
+    "breakout_20"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "EFID",
+   "fired_rules": [
+    {
+     "rule_id": "kasr_55",
+     "name_ar": "كسر أعلى 55 جلسة",
+     "tier": "measured_pass",
+     "edge_pct": 0.923,
+     "t": 5.36,
+     "n": 4686,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "near_52w_high",
+     "name_ar": "قريب من قمة 52 أسبوع",
+     "tier": "measured_pass",
+     "edge_pct": 0.757,
+     "t": 5.23,
+     "n": 5529,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "ONEIL-BASEDEPTH-01",
+     "name_ar": "عمق القاعدة الطبيعي 12%-15% إلى 33%؛ وأي هبوط فوق 50% يحتاج 100% للتعافي",
+     "tier": "measured_pass",
+     "edge_pct": 0.694,
+     "t": 4.23,
+     "n": 4282,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "ONEIL-FLAT-01",
+     "name_ar": "القاعدة الأفقية: تصحيح جانبي لا يزيد عن 10%-15%",
+     "tier": "measured_pass",
+     "edge_pct": 0.542,
+     "t": 3.15,
+     "n": 2475,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "BROOKS-SECONDENTRY-01",
+     "name_ar": "إعادة اختراق بعد فشل أول — تعريفنا",
+     "tier": "measured_unconfirmed",
+     "edge_pct": 0.522,
+     "t": 2.28,
+     "n": 2271,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "ichimoku_chikou",
+     "name_ar": "تشيكو يؤكد",
+     "tier": "measured_below",
+     "edge_pct": 0.491,
+     "t": 3.57,
+     "n": 6268,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "tier": "measured_below",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 7,
+   "fired_rules_positive": [
+    "kasr_55",
+    "near_52w_high",
+    "ONEIL-BASEDEPTH-01",
+    "ONEIL-FLAT-01",
+    "BROOKS-SECONDENTRY-01",
+    "ichimoku_chikou",
+    "darvas_box"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "EFIH",
+   "fired_rules": [
+    {
+     "rule_id": "near_52w_high",
+     "name_ar": "قريب من قمة 52 أسبوع",
+     "tier": "measured_pass",
+     "edge_pct": 0.757,
+     "t": 5.23,
+     "n": 5529,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "near_52w_high"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "EGBE",
+   "fired_rules": [
+    {
+     "rule_id": "ICT-OB-01",
+     "name_ar": "أوردر بلوك صاعد",
+     "tier": "measured_pass",
+     "edge_pct": 0.979,
+     "t": 10.58,
+     "n": 10962,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "ICT-OB-01"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "EGSA",
+   "fired_rules": [
+    {
+     "rule_id": "near_52w_high",
+     "name_ar": "قريب من قمة 52 أسبوع",
+     "tier": "measured_pass",
+     "edge_pct": 0.757,
+     "t": 5.23,
+     "n": 5529,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "near_52w_high"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "EHDR",
+   "fired_rules": [
+    {
+     "rule_id": "ICT-MIT-01",
+     "name_ar": "Mitigation",
+     "tier": "measured_pass",
+     "edge_pct": 1.153,
+     "t": 13.45,
+     "n": 10644,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "ICT-MIT-01"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "ETRS",
+   "fired_rules": [
+    {
+     "rule_id": "near_52w_high",
+     "name_ar": "قريب من قمة 52 أسبوع",
+     "tier": "measured_pass",
+     "edge_pct": 0.757,
+     "t": 5.23,
+     "n": 5529,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "near_52w_high"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "FAITA",
+   "fired_rules": [
+    {
+     "rule_id": "near_52w_high",
+     "name_ar": "قريب من قمة 52 أسبوع",
+     "tier": "measured_pass",
+     "edge_pct": 0.757,
+     "t": 5.23,
+     "n": 5529,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "maru",
+     "name_ar": "ماروبوزو صاعد",
+     "tier": "measured_pass",
+     "edge_pct": 0.592,
+     "t": 4.88,
+     "n": 7482,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 2,
+   "fired_rules_positive": [
+    "near_52w_high",
+    "maru"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "GBCO",
+   "fired_rules": [
+    {
+     "rule_id": "ICT-OB-01",
+     "name_ar": "أوردر بلوك صاعد",
+     "tier": "measured_pass",
+     "edge_pct": 0.979,
+     "t": 10.58,
+     "n": 10962,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "ICT-OB-01"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "ICID",
+   "fired_rules": [
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "tier": "measured_below",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "darvas_box"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "KABO",
+   "fired_rules": [
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "tier": "measured_below",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "darvas_box"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "MOIL",
+   "fired_rules": [
+    {
+     "rule_id": "MIN-CHEAT-01",
+     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
+     "tier": "measured_below",
+     "edge_pct": 0.458,
+     "t": 3.74,
+     "n": 7182,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "MIN-CHEAT-01"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "NBKE",
+   "fired_rules": [
+    {
+     "rule_id": "maru",
+     "name_ar": "ماروبوزو صاعد",
+     "tier": "measured_pass",
+     "edge_pct": 0.592,
+     "t": 4.88,
+     "n": 7482,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "maru"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "OIH",
+   "fired_rules": [
+    {
+     "rule_id": "ICT-OB-01",
+     "name_ar": "أوردر بلوك صاعد",
+     "tier": "measured_pass",
+     "edge_pct": 0.979,
+     "t": 10.58,
+     "n": 10962,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "ICT-OB-01"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "PHAR",
+   "fired_rules": [
+    {
+     "rule_id": "ICT-OB-01",
+     "name_ar": "أوردر بلوك صاعد",
+     "tier": "measured_pass",
+     "edge_pct": 0.979,
+     "t": 10.58,
+     "n": 10962,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "ICT-OB-01"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "PHGC",
+   "fired_rules": [
+    {
+     "rule_id": "ICT-OB-01",
+     "name_ar": "أوردر بلوك صاعد",
+     "tier": "measured_pass",
+     "edge_pct": 0.979,
+     "t": 10.58,
+     "n": 10962,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "ICT-OB-01"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "RAYA",
+   "fired_rules": [
+    {
+     "rule_id": "ICT-OB-01",
+     "name_ar": "أوردر بلوك صاعد",
+     "tier": "measured_pass",
+     "edge_pct": 0.979,
+     "t": 10.58,
+     "n": 10962,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "ICT-OB-01"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "SNFC",
+   "fired_rules": [
+    {
+     "rule_id": "near_52w_high",
+     "name_ar": "قريب من قمة 52 أسبوع",
+     "tier": "measured_pass",
+     "edge_pct": 0.757,
+     "t": 5.23,
+     "n": 5529,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "tier": "measured_below",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 2,
+   "fired_rules_positive": [
+    "near_52w_high",
+    "darvas_box"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "SUCE",
+   "fired_rules": [
+    {
+     "rule_id": "maru",
+     "name_ar": "ماروبوزو صاعد",
+     "tier": "measured_pass",
+     "edge_pct": 0.592,
+     "t": 4.88,
+     "n": 7482,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "maru"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "SUGR",
+   "fired_rules": [
+    {
+     "rule_id": "ICT-MIT-01",
+     "name_ar": "Mitigation",
+     "tier": "measured_pass",
+     "edge_pct": 1.153,
+     "t": 13.45,
+     "n": 10644,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "ICT-MIT-01"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  },
+  {
+   "sym": "TWSA",
+   "fired_rules": [
+    {
+     "rule_id": "ICT-MIT-01",
+     "name_ar": "Mitigation",
+     "tier": "measured_pass",
+     "edge_pct": 1.153,
+     "t": 13.45,
+     "n": 10644,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "ICT-MIT-01"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false
+  }
+ ],
+ "library_tab_rows": [
+  {
+   "sym": "AJWA",
+   "has_fired_rules": false,
+   "fired_rules_n": 0,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false
+  },
+  {
+   "sym": "ARAB",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false
+  },
+  {
+   "sym": "EHDR",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false
+  },
+  {
+   "sym": "SUGR",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false
+  },
+  {
+   "sym": "TWSA",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false
+  },
+  {
+   "sym": "CERA",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false
+  },
+  {
+   "sym": "GBCO",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false
+  },
+  {
+   "sym": "OIH",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false
+  },
+  {
+   "sym": "PHAR",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false
+  },
+  {
+   "sym": "RAYA",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false
+  },
+  {
+   "sym": "MMAT",
+   "has_fired_rules": false,
+   "fired_rules_n": 0,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false
+  },
+  {
+   "sym": "AIFI",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false
+  },
+  {
+   "sym": "EFID",
+   "has_fired_rules": true,
+   "fired_rules_n": 7,
+   "positive_n": 7,
+   "negative_n": 0,
+   "negative_only": false
+  },
+  {
+   "sym": "ETRS",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false
+  },
+  {
+   "sym": "SNFC",
+   "has_fired_rules": true,
+   "fired_rules_n": 2,
+   "positive_n": 2,
+   "negative_n": 0,
+   "negative_only": false
+  },
+  {
+   "sym": "EFIH",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false
+  },
+  {
+   "sym": "COSG",
+   "has_fired_rules": true,
+   "fired_rules_n": 10,
+   "positive_n": 10,
+   "negative_n": 0,
+   "negative_only": false
+  },
+  {
+   "sym": "PHGC",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false
+  }
+ ],
+ "note_ar": "الفيد محسوب على القواعد النشطة الـ22 في اللايف."
+}

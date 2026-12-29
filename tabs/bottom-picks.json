@@ -7,7 +7,7 @@
  "tab_title_ar": "تاب القيعان",
  "generated_at": "2026-12-29T03:41:50+02:00",
  "at": "2026-12-28T15:27:34+02:00",
- "updated_at": "2026-12-29T03:41:50+02:00",
+ "updated_at": "2026-12-29T08:26:24+02:00",
  "session": "2026-12-28",
  "for_session": "2026-12-29",
  "universe_n": 250,
@@ -223,7 +223,27 @@
    "t1_null_reason_ar": null,
    "t1_note_ar": "أول مقاومة من السلم",
    "weak_rr": false,
-   "weak_reason_ar": null
+   "weak_reason_ar": null,
+   "fired_rules": [
+    {
+     "rule_id": "near_52w_high",
+     "name_ar": "قريب من قمة 52 أسبوع",
+     "tier": "measured_pass",
+     "edge_pct": 0.757,
+     "t": 5.23,
+     "n": 5529,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "near_52w_high"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "no_fired_rule": false
   },
   {
    "symbol": "HELI",
@@ -308,7 +328,16 @@
    "t1_null_reason_ar": null,
    "t1_note_ar": "أول مقاومة بعيدة ≥ المخاطرة · تخطّينا 1 مستوى أقرب",
    "weak_rr": false,
-   "weak_reason_ar": null
+   "weak_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": true,
+   "no_fired_rule": true,
+   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه"
   },
   {
    "symbol": "SUGR",
@@ -393,7 +422,27 @@
    "t1_null_reason_ar": null,
    "t1_note_ar": "أول مقاومة بعيدة ≥ المخاطرة · تخطّينا 1 مستوى أقرب",
    "weak_rr": false,
-   "weak_reason_ar": null
+   "weak_reason_ar": null,
+   "fired_rules": [
+    {
+     "rule_id": "ICT-MIT-01",
+     "name_ar": "Mitigation",
+     "tier": "measured_pass",
+     "edge_pct": 1.153,
+     "t": 13.45,
+     "n": 10644,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "ICT-MIT-01"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "no_fired_rule": false
   },
   {
    "symbol": "CLHO",
@@ -478,7 +527,16 @@
    "t1_null_reason_ar": null,
    "t1_note_ar": "أول مقاومة بعيدة ≥ المخاطرة · تخطّينا 1 مستوى أقرب",
    "weak_rr": false,
-   "weak_reason_ar": null
+   "weak_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": true,
+   "no_fired_rule": true,
+   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه"
   },
   {
    "symbol": "COSG",
@@ -564,7 +622,117 @@
    "t1_null_reason_ar": null,
    "t1_note_ar": "أول مقاومة بعيدة ≥ المخاطرة · تخطّينا 2 مستوى أقرب",
    "weak_rr": false,
-   "weak_reason_ar": null
+   "weak_reason_ar": null,
+   "fired_rules": [
+    {
+     "rule_id": "kasr_55",
+     "name_ar": "كسر أعلى 55 جلسة",
+     "tier": "measured_pass",
+     "edge_pct": 0.923,
+     "t": 5.36,
+     "n": 4686,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "WEIN-BREAKOUT-01",
+     "name_ar": "اختراق قمة 60 فوق متوسط 150 صاعد — تعريفنا",
+     "tier": "measured_pass",
+     "edge_pct": 0.881,
+     "t": 4.27,
+     "n": 3257,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "ONEIL-S-01",
+     "name_ar": "الحجم عند الاختراق",
+     "tier": "measured_pass",
+     "edge_pct": 0.756,
+     "t": 4.22,
+     "n": 4200,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "ONEIL-BASEDEPTH-01",
+     "name_ar": "عمق القاعدة الطبيعي 12%-15% إلى 33%؛ وأي هبوط فوق 50% يحتاج 100% للتعافي",
+     "tier": "measured_pass",
+     "edge_pct": 0.694,
+     "t": 4.23,
+     "n": 4282,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "WEIS-BACKUP-01",
+     "name_ar": "رجوع للسعر على خط الاختراق — تعريفنا",
+     "tier": "measured_pass",
+     "edge_pct": 0.539,
+     "t": 3.64,
+     "n": 5683,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "BROOKS-SECONDENTRY-01",
+     "name_ar": "إعادة اختراق بعد فشل أول — تعريفنا",
+     "tier": "measured_unconfirmed",
+     "edge_pct": 0.522,
+     "t": 2.28,
+     "n": 2271,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "tier": "measured_below",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "MIN-CHEAT-01",
+     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
+     "tier": "measured_below",
+     "edge_pct": 0.458,
+     "t": 3.74,
+     "n": 7182,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "MURPHY-VOL-01",
+     "name_ar": "الحجم يؤكد الاختراق",
+     "tier": "measured_below",
+     "edge_pct": 0.395,
+     "t": 2.38,
+     "n": 4619,
+     "polarity": "positive"
+    },
+    {
+     "rule_id": "breakout_20",
+     "name_ar": "اختراق قمة 20 جلسة",
+     "tier": "measured_below",
+     "edge_pct": 0.34,
+     "t": 2.48,
+     "n": 6074,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 10,
+   "fired_rules_positive": [
+    "kasr_55",
+    "WEIN-BREAKOUT-01",
+    "ONEIL-S-01",
+    "ONEIL-BASEDEPTH-01",
+    "WEIS-BACKUP-01",
+    "BROOKS-SECONDENTRY-01",
+    "darvas_box",
+    "MIN-CHEAT-01",
+    "MURPHY-VOL-01",
+    "breakout_20"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "no_fired_rule": false
   },
   {
    "symbol": "RAYA",
@@ -649,7 +817,27 @@
    "t1_null_reason_ar": null,
    "t1_note_ar": "أول مقاومة بعيدة ≥ المخاطرة · تخطّينا 1 مستوى أقرب",
    "weak_rr": false,
-   "weak_reason_ar": null
+   "weak_reason_ar": null,
+   "fired_rules": [
+    {
+     "rule_id": "ICT-OB-01",
+     "name_ar": "أوردر بلوك صاعد",
+     "tier": "measured_pass",
+     "edge_pct": 0.979,
+     "t": 10.58,
+     "n": 10962,
+     "polarity": "positive"
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "ICT-OB-01"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "no_fired_rule": false
   },
   {
    "symbol": "SPIN",
@@ -741,7 +929,16 @@
    "t1_null_reason_ar": null,
    "t1_note_ar": "أول مقاومة بعيدة ≥ المخاطرة · تخطّينا 1 مستوى أقرب",
    "weak_rr": false,
-   "weak_reason_ar": null
+   "weak_reason_ar": null,
+   "fired_rules": [],
+   "fired_rules_n": 0,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": true,
+   "no_fired_rule": true,
+   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه"
   }
  ],
  "rules_coverage_ar": {
@@ -937,5 +1134,7 @@
   }
  ],
  "dropped_n": 2,
- "target_rule_ar": "أول ٣ مقاومات من السلم بعيدة ≥ ١× المخاطرة (main 2026-12-29 03:29)"
+ "target_rule_ar": "أول ٣ مقاومات من السلم بعيدة ≥ ١× المخاطرة (main 2026-12-29 03:29)",
+ "fired_rules_rule_ar": "fired_rules = القواعد النشطة (٢٢) اللي شرطها اتحقق فعلًا · موجب = حافة > 0 · سالب = حافة ≤ 0 · below_threshold = حافة موجبة بس t < 2 · الصفوف بلا قاعدة بتتعلم no_fired_rule",
+ "fired_rules_source_ar": "fired-rules.json (md5 12b9691caca5c23deec033cac8fa5010) — الطبقة النشطة مش طبقة canonical"
 }

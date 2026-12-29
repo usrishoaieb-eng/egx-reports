@@ -1,7 +1,7 @@
 {
  "kind": "strategy-library",
- "v": 63,
- "generated_at": "2026-12-29T17:09:49+02:00",
+ "v": 64,
+ "generated_at": "2026-12-30T00:10:25+02:00",
  "session": "2026-12-29",
  "for_session": "2026-12-30",
  "measure_standard_id": "MS-V12-CR0-CLEAN",
@@ -108,7 +108,7 @@
    ]
   ]
  },
- "library_version": 63,
+ "library_version": 64,
  "verdicts_alignment_ar": "التيرز مطابقة لـrule-verdicts.json v2 المنشور (md5 8c91cc914792586a9c9382667991500e): معدّية 56 · تحت العتبة 101 · سالبة 23 · مش مقاسة 73 = 253",
  "counts_note_ar": "total_n = عدد القواعد كلها (253) · measured_positive_n = المعدّية + تحت العتبة (157) · measured_negative_n 23 · unmeasurable_n 73",
  "geometry_counts": {
@@ -5556,7 +5556,7 @@
    "id": "AS-JP-ICH-03",
    "name_ar": "السبان الأول",
    "condition_ar": "تعبير كامل",
-   "expression": "close > max((hhv9+llv9)/2,(hhv26+llv26)/2)",
+   "expression": "close > np.maximum((hhv9+llv9)/2,(hhv26+llv26)/2)",
    "columns_used": [
     "close"
    ],
@@ -5705,7 +5705,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_fix_v64_ar": "max/min على سلاسل → np.maximum/np.minimum"
   },
   {
    "id": "AS-JP-ICH-04",
@@ -6059,7 +6060,7 @@
    "id": "AS-JP-ICH-06",
    "name_ar": "تأكيد الأدوار الثلاثة",
    "condition_ar": "تعبير كامل",
-   "expression": "(hhv9+llv9)/2 > (hhv26+llv26)/2 AND close > max((hhv9+llv9)/2,(hhv26+llv26)/2) AND close > ref_close_26",
+   "expression": "(hhv9+llv9)/2 > (hhv26+llv26)/2 AND close > np.maximum((hhv9+llv9)/2,(hhv26+llv26)/2) AND close > ref_close_26",
    "columns_used": [
     "close"
    ],
@@ -6175,13 +6176,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_fix_v64_ar": "max/min على سلاسل → np.maximum/np.minimum"
   },
   {
    "id": "AS-JP-ICH-07",
    "name_ar": "انعكاس الأدوار الثلاثة",
    "condition_ar": "تعبير كامل",
-   "expression": "(hhv9+llv9)/2 < (hhv26+llv26)/2 AND close < min((hhv9+llv9)/2,(hhv26+llv26)/2) AND close < ref_close_26",
+   "expression": "(hhv9+llv9)/2 < (hhv26+llv26)/2 AND close < np.minimum((hhv9+llv9)/2,(hhv26+llv26)/2) AND close < ref_close_26",
    "columns_used": [
     "close"
    ],
@@ -6360,7 +6362,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_fix_v64_ar": "max/min على سلاسل → np.maximum/np.minimum"
   },
   {
    "id": "AS-JP-SHN-01",
@@ -11616,7 +11619,7 @@
      },
      {
       "id": "ICT-OB-01",
-      "expression": "import numpy as np\ndef _r_ob(df):\n    h=df.h.values.astype(float); l=df.l.values.astype(float)\n    c=df.c.values.astype(float); o=df.o.values.astype(float)\n    n=len(df); m=np.zeros(n,bool); k=2\n    ph=np.zeros(n,bool); pl=np.zeros(n,bool)\n    for i in range(k,n-k):\n        if h[i]>=h[i-k:i+k+1].max(): ph[i]=True\n        if l[i]<=l[i-k:i+k+1].min(): pl[i]=True\n    def last(flags,i,window):\n        lo=max(0,i-window); idx=np.flatnonzero(flags[lo:max(lo,i-1)])\n        return lo+int(idx[-1]) if len(idx) else None\n    ev=[]\n    for t in range(6,n):\n        p=last(ph,t-1,20)\n        if p is None: continue\n        if not (c[t]>h[p]): continue\n        b=None\n        for kk in range(t-1,max(-1,t-6),-1):\n            if c[kk]<o[kk]: b=kk; break\n        if b is not None: ev.append((b,h[b],l[b]))\n    for b,hi,low in ev:\n        for t in range(b+1,min(b+11,n)):\n            if l[t]<=hi and c[t]>hi:\n                m[t]=True; break\n    return m\n"
+      "expression": "import numpy as np\ndef _r_ob(df):\n    h=df.h.values.astype(float); l=df.l.values.astype(float)\n    c=df.c.values.astype(float); o=df.o.values.astype(float)\n    n=len(df.c); m=np.zeros(n,bool); k=2\n    ph=np.zeros(n,bool); pl=np.zeros(n,bool)\n    for i in range(k,n-k):\n        if h[i]>=h[i-k:i+k+1].max(): ph[i]=True\n        if l[i]<=l[i-k:i+k+1].min(): pl[i]=True\n    def last(flags,i,window):\n        lo=max(0,i-window); idx=np.flatnonzero(flags[lo:max(lo,i-1)])\n        return lo+int(idx[-1]) if len(idx) else None\n    ev=[]\n    for t in range(6,n):\n        p=last(ph,t-1,20)\n        if p is None: continue\n        if not (c[t]>h[p]): continue\n        b=None\n        for kk in range(t-1,max(-1,t-6),-1):\n            if c[kk]<o[kk]: b=kk; break\n        if b is not None: ev.append((b,h[b],l[b]))\n    for b,hi,low in ev:\n        for t in range(b+1,min(b+11,n)):\n            if l[t]<=hi and c[t]>hi:\n                m[t]=True; break\n    return m\n"
      }
     ]
    },
@@ -11665,7 +11668,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_fix_v64_ar": "len(df) كان بيرجّع عدد مفاتيح الـFrame (١١) مش طول السلسلة (١٢٥٠) → len(df.c)"
   },
   {
    "id": "CMB-06",
@@ -11681,11 +11685,11 @@
     "members": [
      {
       "id": "ICT-MIT-01",
-      "expression": "import numpy as np\ndef _r_mit(df):\n    h=df.h.values.astype(float); l=df.l.values.astype(float)\n    c=df.c.values.astype(float); o=df.o.values.astype(float)\n    n=len(df); m=np.zeros(n,bool); k=2\n    ph=np.zeros(n,bool); pl=np.zeros(n,bool)\n    for i in range(k,n-k):\n        if h[i]>=h[i-k:i+k+1].max(): ph[i]=True\n        if l[i]<=l[i-k:i+k+1].min(): pl[i]=True\n    def last(flags,i,window):\n        lo=max(0,i-window); idx=np.flatnonzero(flags[lo:max(lo,i-1)])\n        return lo+int(idx[-1]) if len(idx) else None\n    ev=[]\n    for t in range(6,n):\n        p=last(ph,t-1,20)\n        if p is None: continue\n        if not (c[t]>h[p]): continue\n        b=None\n        for kk in range(t-1,max(-1,t-6),-1):\n            if c[kk]<o[kk]: b=kk; break\n        if b is not None: ev.append((b,h[b],l[b]))\n    for b,hi,low in ev:\n        for t in range(b+1,min(b+21,n)):\n            if l[t]<=hi and low<=c[t]<=hi and c[t]>o[t]:\n                m[t]=True; break\n    return m\n"
+      "expression": "import numpy as np\ndef _r_mit(df):\n    h=df.h.values.astype(float); l=df.l.values.astype(float)\n    c=df.c.values.astype(float); o=df.o.values.astype(float)\n    n=len(df.c); m=np.zeros(n,bool); k=2\n    ph=np.zeros(n,bool); pl=np.zeros(n,bool)\n    for i in range(k,n-k):\n        if h[i]>=h[i-k:i+k+1].max(): ph[i]=True\n        if l[i]<=l[i-k:i+k+1].min(): pl[i]=True\n    def last(flags,i,window):\n        lo=max(0,i-window); idx=np.flatnonzero(flags[lo:max(lo,i-1)])\n        return lo+int(idx[-1]) if len(idx) else None\n    ev=[]\n    for t in range(6,n):\n        p=last(ph,t-1,20)\n        if p is None: continue\n        if not (c[t]>h[p]): continue\n        b=None\n        for kk in range(t-1,max(-1,t-6),-1):\n            if c[kk]<o[kk]: b=kk; break\n        if b is not None: ev.append((b,h[b],l[b]))\n    for b,hi,low in ev:\n        for t in range(b+1,min(b+21,n)):\n            if l[t]<=hi and low<=c[t]<=hi and c[t]>o[t]:\n                m[t]=True; break\n    return m\n"
      },
      {
       "id": "ICT-OB-01",
-      "expression": "import numpy as np\ndef _r_ob(df):\n    h=df.h.values.astype(float); l=df.l.values.astype(float)\n    c=df.c.values.astype(float); o=df.o.values.astype(float)\n    n=len(df); m=np.zeros(n,bool); k=2\n    ph=np.zeros(n,bool); pl=np.zeros(n,bool)\n    for i in range(k,n-k):\n        if h[i]>=h[i-k:i+k+1].max(): ph[i]=True\n        if l[i]<=l[i-k:i+k+1].min(): pl[i]=True\n    def last(flags,i,window):\n        lo=max(0,i-window); idx=np.flatnonzero(flags[lo:max(lo,i-1)])\n        return lo+int(idx[-1]) if len(idx) else None\n    ev=[]\n    for t in range(6,n):\n        p=last(ph,t-1,20)\n        if p is None: continue\n        if not (c[t]>h[p]): continue\n        b=None\n        for kk in range(t-1,max(-1,t-6),-1):\n            if c[kk]<o[kk]: b=kk; break\n        if b is not None: ev.append((b,h[b],l[b]))\n    for b,hi,low in ev:\n        for t in range(b+1,min(b+11,n)):\n            if l[t]<=hi and c[t]>hi:\n                m[t]=True; break\n    return m\n"
+      "expression": "import numpy as np\ndef _r_ob(df):\n    h=df.h.values.astype(float); l=df.l.values.astype(float)\n    c=df.c.values.astype(float); o=df.o.values.astype(float)\n    n=len(df.c); m=np.zeros(n,bool); k=2\n    ph=np.zeros(n,bool); pl=np.zeros(n,bool)\n    for i in range(k,n-k):\n        if h[i]>=h[i-k:i+k+1].max(): ph[i]=True\n        if l[i]<=l[i-k:i+k+1].min(): pl[i]=True\n    def last(flags,i,window):\n        lo=max(0,i-window); idx=np.flatnonzero(flags[lo:max(lo,i-1)])\n        return lo+int(idx[-1]) if len(idx) else None\n    ev=[]\n    for t in range(6,n):\n        p=last(ph,t-1,20)\n        if p is None: continue\n        if not (c[t]>h[p]): continue\n        b=None\n        for kk in range(t-1,max(-1,t-6),-1):\n            if c[kk]<o[kk]: b=kk; break\n        if b is not None: ev.append((b,h[b],l[b]))\n    for b,hi,low in ev:\n        for t in range(b+1,min(b+11,n)):\n            if l[t]<=hi and c[t]>hi:\n                m[t]=True; break\n    return m\n"
      }
     ]
    },
@@ -11734,7 +11738,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_fix_v64_ar": "len(df) كان بيرجّع عدد مفاتيح الـFrame (١١) مش طول السلسلة (١٢٥٠) → len(df.c)"
   },
   {
    "id": "tbot",
@@ -12122,7 +12127,7 @@
  "regime_counts_active_scope_ar": "العدّ على القواعد المفردة النشطة (174) — التركيبات مش داخلة لأن مالها تقسيم اتجاه.",
  "definition_class_note_ar": "source = القاعدة زي ما المصدر بيقولها · composite = ركّبناها من مكوّنات ليها مصادر ومكتوبة في components_ar · ours = تعريفنا بلا مصدر. وkind=combo = تركيبة قاعدتين بـAND عدّت تقسيمين خارج العينة، وproven_edge=true للتركيبات بس.",
  "v48_note_ar": "v48: definition_class (source/composite/ours) + 6 تركيبات kind=combo بـproven_edge. القواعد المفردة زي v47.",
- "file_revision": "v63",
+ "file_revision": "v64",
  "combo_last_fired_session": "2026-12-23",
  "combo_fires_60": 84,
  "combo_sessions_60": 37,
@@ -12392,5 +12397,13 @@
   "active_context_n": 20,
   "active_unmeasured_n": 4
  },
- "v63_note_ar": "v63 = v62 + تفعيل ihs (كان recommends=true وactive=false — تناقض). الـ١٣ العابرين كلهم نشطين دلوقتي. صفر تغيير تاني: صفر حذف، صفر رقم اتغيّر."
+ "v63_note_ar": "v63 = v62 + تفعيل ihs (كان recommends=true وactive=false — تناقض). الـ١٣ العابرين كلهم نشطين دلوقتي. صفر تغيير تاني: صفر حذف، صفر رقم اتغيّر.",
+ "v64_note_ar": "v64 = v63 + إصلاح تعبيرات: max/min على سلاسل → np.maximum/np.minimum (٣ قواعد) · len(df) → len(df.c) في تركيبتين · fchan اتعلمت not_implementable لإن مفيش تعبير. صفر رقم قياس اتغيّر وصفر قاعدة اتشالت.",
+ "expression_fixed_ids": [
+  "AS-JP-ICH-03",
+  "AS-JP-ICH-06",
+  "AS-JP-ICH-07",
+  "CMB-05",
+  "CMB-06"
+ ]
 }

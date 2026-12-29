@@ -3,11 +3,11 @@
  "kind": "canonical",
  "session": "2026-12-29",
  "for_session": "2026-12-30",
- "generated_at": "2026-12-29T16:46:37+02:00",
+ "generated_at": "2026-12-30T00:06:09+02:00",
  "bar_asof": "2026-12-29",
  "session_source_ar": "session من التواب المنشورة نفسها (frame-picks) · for_session = أول جلسة تداول بعدها",
- "rows_n": 249,
- "library_version": 58,
+ "rows_n": 23,
+ "library_version": 63,
  "built_against_ar": "أحكام وحواف الصفوف متقرية من strategy-library.json النسخة المكتوبة في library_version وقت البناء — مش نسخة قديمة محفوظة.",
  "tabs_note_ar": "كل تاب = فلتر على الملف ده عن طريق tabs[] · الكارت والتاب والإشعار بيقروا نفس الصف",
  "authority_rule_ar": "الحكم لوكيل القياس لأنه أقرب للشموع وبيحسب من bar_asof. الاستثناء: صف اتنشر ونزل المتابعة -> authority=published_history وقيمته المنشورة تفضل زي ما هي",
@@ -31,42 +31,37 @@
  "rules_rows_n": 1,
  "rules_rows_rule_ar": "صفوف اتضافت للقواعد اللي فايرت على شمعة الجلسة وماكانش لها صف في أي تاب: دخول = إغلاق الجلسة · وقف ٢٫٥×ATR14 بأرضية ٢٪ · التير من المكتبة.",
  "stop_cap_pct": 8.0,
- "stop_over_cap_n": 145,
+ "stop_over_cap_n": 148,
  "stop_over_cap_rows": [
   {
-   "sym": "AIFI",
+   "sym": "AMER",
    "frame": "D",
-   "stop_dist_pct": 10.03
+   "stop_dist_pct": 9.71
   },
   {
-   "sym": "ARAB",
+   "sym": "AREH",
    "frame": "D",
-   "stop_dist_pct": 11.25
+   "stop_dist_pct": 9.68
   },
   {
-   "sym": "COPR",
+   "sym": "KABO",
    "frame": "D",
-   "stop_dist_pct": 10.52
+   "stop_dist_pct": 8.86
   },
   {
-   "sym": "MICH",
+   "sym": "CCAP",
    "frame": "D",
-   "stop_dist_pct": 10.01
-  },
-  {
-   "sym": "NCCW",
-   "frame": "D",
-   "stop_dist_pct": 10.26
-  },
-  {
-   "sym": "SMFR",
-   "frame": "D",
-   "stop_dist_pct": 8.45
+   "stop_dist_pct": 10.41
   },
   {
    "sym": "SUGR",
    "frame": "D",
    "stop_dist_pct": 10.87
+  },
+  {
+   "sym": "ARAB",
+   "frame": "D",
+   "stop_dist_pct": 11.38
   },
   {
    "sym": "EHDR",
@@ -169,6 +164,11 @@
    "stop_dist_pct": 9.57
   },
   {
+   "sym": "AIFI",
+   "frame": "D",
+   "stop_dist_pct": 9.62
+  },
+  {
    "sym": "ALEX",
    "frame": "D",
    "stop_dist_pct": 12.0
@@ -239,11 +239,6 @@
    "stop_dist_pct": 8.69
   },
   {
-   "sym": "CCAP",
-   "frame": "D",
-   "stop_dist_pct": 8.59
-  },
-  {
    "sym": "CCRS",
    "frame": "D",
    "stop_dist_pct": 12.0
@@ -262,6 +257,11 @@
    "sym": "CLHO",
    "frame": "D",
    "stop_dist_pct": 8.27
+  },
+  {
+   "sym": "COPR",
+   "frame": "D",
+   "stop_dist_pct": 11.26
   },
   {
    "sym": "CPCI",
@@ -479,6 +479,11 @@
    "stop_dist_pct": 10.84
   },
   {
+   "sym": "MICH",
+   "frame": "D",
+   "stop_dist_pct": 10.03
+  },
+  {
    "sym": "MILS",
    "frame": "D",
    "stop_dist_pct": 11.4
@@ -532,6 +537,11 @@
    "sym": "NBKE",
    "frame": "D",
    "stop_dist_pct": 12.0
+  },
+  {
+   "sym": "NCCW",
+   "frame": "D",
+   "stop_dist_pct": 10.12
   },
   {
    "sym": "NEDA",
@@ -649,6 +659,11 @@
    "stop_dist_pct": 11.03
   },
   {
+   "sym": "SMFR",
+   "frame": "D",
+   "stop_dist_pct": 8.83
+  },
+  {
    "sym": "SPIN",
    "frame": "D",
    "stop_dist_pct": 8.96
@@ -739,7 +754,7 @@
    "stop_dist_pct": 10.53
   }
  ],
- "measured_geometry_n": 25,
+ "measured_geometry_n": 23,
  "measured_geometry_rule_ar": "measured_geometry = الهندسة اللي الحافة اتقاست عليها فعلاً، من قاعدة الصف في strategy-library v34: stop_atr_mult = measured_stop_atr_mult · stop_floor_pct = measured_stop_floor_pct · exit_sessions = measured_exit_sessions · target_pct = measured_exit_pct (null لما القياس مكنش على هدف سعري). الصف اللي مفيش له قاعدة مقاسة -> measured_geometry = null وسبب مكتوب. الهندسة المعروضة في الصف (stop المنشور) مش هي دي بالضرورة — دي هندسة القياس.",
  "measured_geometry_cost_ar": "cost_pct = ١٫٠ في كل صف — تكلفة القياس في معيار MS-V12-CR0-CLEAN؛ مفيش حقل تكلفة في strategy-library v34 فالثابت متكتب في المولّد هنا.",
  "measured_standard_id": null,
@@ -747,13 +762,16 @@
  "resistance_far_rule_ar": "resistance_far = المقاومة التالية بعد resistance_1: قمة سوية فوق السعر وفوق المستوى الأقرب بتسامح ±١٫٢٪، في آخر ١٤٠ شمعة، باختبارين متمايزين على الأقل (أعلى الشمعة جوه ±١٫٢٪ والإغلاق تحت المستوى · فاصل ١٠ جلسات). مسافة وأقوى/أضعف بنفس قواعد resistance_1. مستوى جاي من مصدر منشور مبيتكتبش فوقه.",
  "calc_rule_ar": "entry_age_bars وdist_to_entry_pct وstop_dist_pct محسوبين هنا مرة واحدة — ممنوع أي تاب يحسبهم تاني",
  "by_tab": {
-  "bottom": 11,
-  "burst-full": 11,
+  "bottom": 7,
+  "burst-full": 21,
+  "tracking": 2,
+  "frame-picks": 12,
+  "library": 15,
   "rules": 1,
-  "tracking": 1
+  "models": 3
  },
- "conflicts_n": 26,
- "conflicts_resolved_n": 74,
+ "conflicts_n": 21,
+ "conflicts_resolved_n": 129,
  "tab_sources_ar": {
   "library": "tabs-session-library.json (تاب المكتبة، ٢٨٥ صف) — مش library-picks.json (٤٨ صف، ملك صاحب المكتبة)",
   "frame-picks": "frame-picks.json",
@@ -767,8 +785,8 @@
  "status_row_rule_ar": "status_row مشتق من rule_tier_own (تير القاعدة اللي رصدت الصف نفسه) حرفيًا: مقاسة ومعدّية -> مؤكد · مقاسة تحت العتبة -> مرشح · مقاسة سالبة أو مش مقاسة -> مرفوض. مفيش استثناء ومفيش صف ياخد حالته من مصدر تاني.",
  "status_row_derived_n": 253,
  "status_row_rejected_with_reason_n": 0,
- "edge_pct_n": 25,
- "rule_id_null_n": 228,
+ "edge_pct_n": 23,
+ "rule_id_null_n": 230,
  "resistance_cleared_n": 0,
  "target_pct_n": 26,
  "target_pct_source_ar": "target_pct = ٤٫٠ لكل صف مؤكد — الهدف اللي القياس اتبنى عليه، وقاعدة الخروج تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪.",
@@ -787,7 +805,7 @@
   "SNFC",
   "AIH"
  ],
- "conflicts_kept_newer_n": 51,
+ "conflicts_kept_newer_n": 89,
  "conflict_policy_ar": "لما مصدرين يختلفوا على صف واحد: الشمعة الأحدث (bar_asof) هي الصحيحة — أرقامها بتكسب. الشمعة الأقدم مالهاش حق تكتب فوق أحدث؛ اختلافها بيتسجل في merge_conflict_ar بـ resolved=kept_newer_bar. ولو الشمعتين متساويين، أسبقية المصدر القديمة تفضل زي ما هي. conflicts_resolved_n = عدد اختلافات الحقول اللي القاعدة حكمت فيها، وconflicts_kept_newer_n = منها اللي اترفض فيها رقم أقدم.",
  "conflicts": [
   {
@@ -795,15 +813,103 @@
    "frame": "D",
    "changes": [
     {
+     "field": "entry",
+     "was": 126.5,
+     "now": 128.01,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "stop",
+     "was": 121.35,
+     "now": 123.8071,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 128.01,
+     "now": 127.4,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-29"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "stop",
+     "was": 123.8071,
+     "now": 122.1,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-29"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 127.4,
+     "now": 126.5,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 122.1,
+     "now": 121.35,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
      "field": "t1",
      "was": 134.5,
      "now": 127.4,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
-      "kept": "2026-12-28"
+      "kept": "2026-12-29"
      },
-     "resolved": "newer_bar_wins"
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
     }
    ]
   },
@@ -812,15 +918,81 @@
    "frame": "D",
    "changes": [
     {
+     "field": "entry",
+     "was": 143.51,
+     "now": 144.0,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "stop",
+     "was": 134.7618,
+     "now": 136.9179,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 144.0,
+     "now": 143.51,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 136.9179,
+     "now": 134.7618,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
      "field": "t1",
      "was": 156.0,
      "now": 147.0,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
-      "kept": "2026-12-28"
+      "kept": "2026-12-29"
      },
-     "resolved": "newer_bar_wins"
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
     }
    ]
   },
@@ -829,15 +1001,81 @@
    "frame": "D",
    "changes": [
     {
+     "field": "entry",
+     "was": 1.46,
+     "now": 1.4904,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "stop",
+     "was": 1.2848,
+     "now": 1.3861,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 1.4904,
+     "now": 1.46,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 1.3861,
+     "now": 1.2848,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
      "field": "t1",
      "was": 1.66,
      "now": 1.54,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
-      "kept": "2026-12-28"
+      "kept": "2026-12-29"
      },
-     "resolved": "newer_bar_wins"
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
     }
    ]
   },
@@ -846,15 +1084,59 @@
    "frame": "D",
    "changes": [
     {
+     "field": "entry",
+     "was": 1.32,
+     "now": 1.33,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
      "field": "stop",
      "was": 1.2165,
+     "now": 1.2388,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 1.33,
+     "now": 1.32,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 1.2388,
      "now": 1.2164,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
-      "kept": "2026-12-28"
+      "kept": "2026-12-29"
      },
-     "resolved": "newer_bar_wins"
+     "resolved": "kept_newer_bar"
     },
     {
      "field": "t1",
@@ -863,9 +1145,20 @@
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
-      "kept": "2026-12-28"
+      "kept": "2026-12-29"
      },
-     "resolved": "newer_bar_wins"
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
     }
    ]
   },
@@ -874,15 +1167,59 @@
    "frame": "D",
    "changes": [
     {
+     "field": "entry",
+     "was": 23.12,
+     "now": 23.28,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
      "field": "stop",
      "was": 21.6128,
+     "now": 22.0941,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 23.28,
+     "now": 23.12,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 22.0941,
      "now": 21.6129,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
-      "kept": "2026-12-28"
+      "kept": "2026-12-29"
      },
-     "resolved": "newer_bar_wins"
+     "resolved": "kept_newer_bar"
     },
     {
      "field": "t1",
@@ -891,9 +1228,20 @@
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
-      "kept": "2026-12-28"
+      "kept": "2026-12-29"
      },
-     "resolved": "newer_bar_wins"
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
     }
    ]
   },
@@ -902,15 +1250,59 @@
    "frame": "D",
    "changes": [
     {
+     "field": "entry",
+     "was": 8.23,
+     "now": 8.27,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
      "field": "stop",
      "was": 7.6585,
+     "now": 7.7789,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 8.27,
+     "now": 8.23,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 7.7789,
      "now": 7.6586,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
-      "kept": "2026-12-28"
+      "kept": "2026-12-29"
      },
-     "resolved": "newer_bar_wins"
+     "resolved": "kept_newer_bar"
     },
     {
      "field": "t1",
@@ -919,9 +1311,20 @@
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
-      "kept": "2026-12-28"
+      "kept": "2026-12-29"
      },
-     "resolved": "newer_bar_wins"
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
     }
    ]
   },
@@ -930,15 +1333,59 @@
    "frame": "D",
    "changes": [
     {
+     "field": "entry",
+     "was": 8.6,
+     "now": 8.68,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
      "field": "stop",
      "was": 7.8802,
+     "now": 8.0693,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 8.68,
+     "now": 8.6,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 8.0693,
      "now": 7.8804,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
-      "kept": "2026-12-28"
+      "kept": "2026-12-29"
      },
-     "resolved": "newer_bar_wins"
+     "resolved": "kept_newer_bar"
     },
     {
      "field": "t1",
@@ -947,9 +1394,20 @@
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
-      "kept": "2026-12-28"
+      "kept": "2026-12-29"
      },
-     "resolved": "newer_bar_wins"
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
     }
    ]
   },
@@ -958,15 +1416,70 @@
    "frame": "D",
    "changes": [
     {
+     "field": "entry",
+     "was": 3.79,
+     "now": 3.88,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
      "field": "stop",
      "was": 3.3685,
+     "now": 3.5033,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 3.88,
+     "now": 3.79,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 3.5033,
      "now": 3.3686,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
-      "kept": "2026-12-28"
+      "kept": "2026-12-29"
      },
-     "resolved": "newer_bar_wins"
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
     }
    ]
   },
@@ -975,15 +1488,92 @@
    "frame": "D",
    "changes": [
     {
+     "field": "entry",
+     "was": 1.14,
+     "now": 1.22,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "stop",
+     "was": 1.0132,
+     "now": 1.1019,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
      "field": "t1",
      "was": 1.27,
+     "now": 1.41,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 1.22,
+     "now": 1.14,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 1.1019,
+     "now": 1.0132,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "t1",
+     "was": 1.41,
      "now": 1.16,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
-      "kept": "2026-12-28"
+      "kept": "2026-12-29"
      },
-     "resolved": "newer_bar_wins"
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
     }
    ]
   },
@@ -992,12 +1582,23 @@
    "frame": "D",
    "changes": [
     {
-     "field": "stop",
-     "was": 9.414,
-     "now": 9.4139,
+     "field": "entry",
+     "was": 10.18,
+     "now": 10.3816,
      "authority": "measurement",
      "bars": {
-      "incoming": "2026-12-28",
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "stop",
+     "was": 9.414,
+     "now": 9.7279,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
       "kept": "2026-12-28"
      },
      "resolved": "newer_bar_wins"
@@ -1005,13 +1606,68 @@
     {
      "field": "t1",
      "was": 11.0,
+     "now": 11.49,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 10.3816,
+     "now": 10.18,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 9.7279,
+     "now": 9.4139,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "t1",
+     "was": 11.49,
      "now": 10.3,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
-      "kept": "2026-12-28"
+      "kept": "2026-12-29"
      },
-     "resolved": "newer_bar_wins"
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
     }
    ]
   },
@@ -1020,15 +1676,81 @@
    "frame": "D",
    "changes": [
     {
+     "field": "entry",
+     "was": 0.894,
+     "now": 0.945,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "stop",
+     "was": 0.832,
+     "now": 0.8834,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 0.945,
+     "now": 0.894,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 0.8834,
+     "now": 0.832,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
      "field": "t1",
      "was": 1.04,
      "now": 0.911,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
-      "kept": "2026-12-28"
+      "kept": "2026-12-29"
      },
-     "resolved": "newer_bar_wins"
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
     }
    ]
   },
@@ -1037,15 +1759,59 @@
    "frame": "D",
    "changes": [
     {
+     "field": "entry",
+     "was": 8.79,
+     "now": 9.25,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
      "field": "stop",
      "was": 7.8435,
+     "now": 8.4308,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 9.25,
+     "now": 8.79,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 8.4308,
      "now": 7.8436,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
-      "kept": "2026-12-28"
+      "kept": "2026-12-29"
      },
-     "resolved": "newer_bar_wins"
+     "resolved": "kept_newer_bar"
     },
     {
      "field": "t1",
@@ -1054,9 +1820,20 @@
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
-      "kept": "2026-12-28"
+      "kept": "2026-12-29"
      },
-     "resolved": "newer_bar_wins"
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
     }
    ]
   },
@@ -1065,15 +1842,26 @@
    "frame": "D",
    "changes": [
     {
+     "field": "entry",
+     "was": 6.65,
+     "now": 6.46,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
      "field": "stop",
-     "was": 5.7885,
+     "was": 6.1706,
      "now": 5.7886,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
-      "kept": "2026-12-28"
+      "kept": "2026-12-29"
      },
-     "resolved": "newer_bar_wins"
+     "resolved": "kept_newer_bar"
     },
     {
      "field": "t1",
@@ -1082,9 +1870,31 @@
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
-      "kept": "2026-12-28"
+      "kept": "2026-12-29"
      },
-     "resolved": "newer_bar_wins"
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "price",
+     "was": 6.65,
+     "now": 6.46,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
     }
    ]
   },
@@ -1093,15 +1903,26 @@
    "frame": "D",
    "changes": [
     {
+     "field": "entry",
+     "was": 10.26,
+     "now": 10.15,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
      "field": "stop",
-     "was": 9.416,
+     "was": 9.665,
      "now": 9.4161,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
-      "kept": "2026-12-28"
+      "kept": "2026-12-29"
      },
-     "resolved": "newer_bar_wins"
+     "resolved": "kept_newer_bar"
     },
     {
      "field": "t1",
@@ -1110,9 +1931,31 @@
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
-      "kept": "2026-12-28"
+      "kept": "2026-12-29"
      },
-     "resolved": "newer_bar_wins"
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "price",
+     "was": 10.26,
+     "now": 10.15,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
     }
    ]
   },
@@ -1121,48 +1964,42 @@
    "frame": "D",
    "changes": [
     {
+     "field": "entry",
+     "was": 0.336,
+     "now": 0.325,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 0.3155,
+     "now": 0.305,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
      "field": "t1",
-     "was": 0.3507,
+     "was": 0.3614,
      "now": 0.341,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
-      "kept": "2026-12-28"
-     },
-     "resolved": "newer_bar_wins"
-    }
-   ]
-  },
-  {
-   "sym": "AIFI",
-   "frame": "D",
-   "changes": [
-    {
-     "field": "entry",
-     "was": 2.83,
-     "now": 2.84,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "stop",
-     "was": 2.5461,
-     "now": 2.5668,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
       "kept": "2026-12-29"
      },
      "resolved": "kept_newer_bar"
     },
     {
      "field": "price",
-     "was": 2.87,
-     "now": 2.84,
+     "was": 0.336,
+     "now": 0.325,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1184,24 +2021,13 @@
    ]
   },
   {
-   "sym": "ARAB",
+   "sym": "EXPA",
    "frame": "D",
    "changes": [
     {
-     "field": "entry",
-     "was": 0.289,
-     "now": 0.284,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
      "field": "stop",
-     "was": 0.2565,
-     "now": 0.2517,
+     "was": 12.7,
+     "now": 12.4825,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1211,8 +2037,8 @@
     },
     {
      "field": "t1",
-     "was": 0.318,
-     "now": 0.285,
+     "was": 14.0835,
+     "now": 13.43,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1222,8 +2048,8 @@
     },
     {
      "field": "price",
-     "was": 0.292,
-     "now": 0.284,
+     "was": 13.31,
+     "now": 13.22,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1245,13 +2071,13 @@
    ]
   },
   {
-   "sym": "COPR",
+   "sym": "ACTF",
    "frame": "D",
    "changes": [
     {
      "field": "entry",
-     "was": 0.4564,
-     "now": 0.444,
+     "was": 1.97,
+     "now": 1.93,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1261,8 +2087,8 @@
     },
     {
      "field": "stop",
-     "was": 0.4084,
-     "now": 0.394,
+     "was": 1.89,
+     "now": 1.8211,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1272,8 +2098,8 @@
     },
     {
      "field": "t1",
-     "was": 0.463,
-     "now": 0.449,
+     "was": 2.2,
+     "now": 1.97,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1283,8 +2109,8 @@
     },
     {
      "field": "price",
-     "was": 0.464,
-     "now": 0.444,
+     "was": 1.95,
+     "now": 1.93,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1306,13 +2132,13 @@
    ]
   },
   {
-   "sym": "IFAP",
+   "sym": "CCAP",
    "frame": "D",
    "changes": [
     {
      "field": "entry",
-     "was": 16.8,
-     "now": 16.57,
+     "was": 5.8489,
+     "now": 5.82,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1322,8 +2148,8 @@
     },
     {
      "field": "stop",
-     "was": 15.5107,
-     "now": 15.3611,
+     "was": 5.24,
+     "now": 5.32,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1333,8 +2159,8 @@
     },
     {
      "field": "t1",
-     "was": 17.1,
-     "now": 16.75,
+     "was": 6.873,
+     "now": 5.8489,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1344,8 +2170,8 @@
     },
     {
      "field": "price",
-     "was": 17.1,
-     "now": 16.57,
+     "was": 5.77,
+     "now": 5.82,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1367,13 +2193,13 @@
    ]
   },
   {
-   "sym": "MCQE",
+   "sym": "EDFM",
    "frame": "D",
    "changes": [
     {
      "field": "entry",
-     "was": 168.99,
-     "now": 168.79,
+     "was": 362.8,
+     "now": 358.96,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1383,8 +2209,8 @@
     },
     {
      "field": "stop",
-     "was": 158.7275,
-     "now": 158.4418,
+     "was": 344.02,
+     "now": 336.0118,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1394,8 +2220,8 @@
     },
     {
      "field": "t1",
-     "was": 172.0,
-     "now": 168.99,
+     "was": 390.0,
+     "now": 360.0,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1405,8 +2231,8 @@
     },
     {
      "field": "price",
-     "was": 170.18,
-     "now": 168.79,
+     "was": 357.7,
+     "now": 358.96,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1428,13 +2254,13 @@
    ]
   },
   {
-   "sym": "MICH",
+   "sym": "CIEB",
    "frame": "D",
    "changes": [
     {
      "field": "entry",
-     "was": 41.4381,
-     "now": 41.14,
+     "was": 23.39,
+     "now": 23.0,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1444,8 +2270,8 @@
     },
     {
      "field": "stop",
-     "was": 37.2881,
-     "now": 37.015,
+     "was": 22.58,
+     "now": 21.8107,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1455,19 +2281,8 @@
     },
     {
      "field": "t1",
-     "was": 42.8,
-     "now": 41.98,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 42.2,
-     "now": 41.14,
+     "was": 24.5,
+     "now": 23.2,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1489,41 +2304,13 @@
    ]
   },
   {
-   "sym": "PHGC",
-   "frame": "D",
-   "changes": [
-    {
-     "field": "t1",
-     "was": 0.082,
-     "now": 0.081,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-28",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    }
-   ]
-  },
-  {
-   "sym": "TAQA",
+   "sym": "APSW",
    "frame": "D",
    "changes": [
     {
      "field": "entry",
-     "was": 13.6,
-     "now": 13.25,
+     "was": 7.6,
+     "now": 7.47,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1533,8 +2320,8 @@
     },
     {
      "field": "stop",
-     "was": 12.5357,
-     "now": 12.2732,
+     "was": 7.21,
+     "now": 6.9807,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1544,202 +2331,8 @@
     },
     {
      "field": "t1",
-     "was": 13.74,
-     "now": 13.47,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 13.67,
-     "now": 13.25,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-28",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    }
-   ]
-  },
-  {
-   "sym": "NCCW",
-   "frame": "D",
-   "changes": [
-    {
-     "field": "entry",
-     "was": 5.4804,
-     "now": 5.33,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "stop",
-     "was": 4.9179,
-     "now": 4.7907,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "t1",
-     "was": 5.6917,
-     "now": 5.5,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 5.59,
-     "now": 5.33,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-28",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    }
-   ]
-  },
-  {
-   "sym": "SMFR",
-   "frame": "D",
-   "changes": [
-    {
-     "field": "entry",
-     "was": 203.5,
-     "now": 203.36,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "stop",
-     "was": 186.3071,
-     "now": 185.41,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "t1",
-     "was": 210.31,
-     "now": 216.0,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 205.55,
-     "now": 203.36,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-28",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    }
-   ]
-  },
-  {
-   "sym": "FAIT",
-   "frame": "D",
-   "changes": [
-    {
-     "field": "entry",
-     "was": 47.59,
-     "now": 46.7,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "stop",
-     "was": 44.6525,
-     "now": 43.8161,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "t1",
-     "was": 48.35,
-     "now": 47.59,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 48.58,
-     "now": 46.7,
+     "was": 8.07,
+     "now": 7.48,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1888,7 +2481,7 @@
   "other": 13
  },
  "universe_note_ar": "currency من symbol-flags.usd_traded · in_indices من index-constituents.json · board من outside_main_board. العدّادات على صفوف الكانيكال نفسها.",
- "library_md5": "6ecd95abfda0496616835fc2f59d39d7",
+ "library_md5": "9f8ce7c49f0a26f5b6a8d3eed739447c",
  "frame_eval_missing": true,
  "burst_source_session": "2026-12-28",
  "burst_source_note_ar": "جلسة ملف الطفرة اللي التاب اتبني عليه (burst-ranking-full). لو أقل من جلسة الكانيكال يبقى صفوف الطفرة شمعتها أقدم — وده بيبان في bar_asof لكل صف.",
@@ -1922,36 +2515,32 @@
  "frames_closed_rule_ar": "٤س و١س مقفولين على التوصيات بقرار ٢٧/١٢ ١:٠٧م: مفيش قاعدة معدّية عليهم. الصفوف بتاخد rule_tier = «مش مقاسة» صريح + no_rule_n، وpassing_n بيفضل صفر. الفتح قرار بيتاخد بالقياس لما قاعدة تعدّي فعلًا — مش بطلب.",
  "rows": [
   {
-   "sym": "AIFI",
+   "sym": "ACTF",
    "frame": "D",
    "tabs": [
     "bottom",
     "burst-full"
    ],
-   "rules": [
-    "double_bottom"
-   ],
+   "rules": [],
    "authority": "measurement",
-   "price": 2.87,
+   "price": 1.95,
    "bar_asof": "2026-12-29",
-   "entry": 2.83,
-   "entry_kind": "breakout_level",
+   "entry": 1.97,
+   "entry_kind": "neckline",
    "entry_date": null,
    "entry_age_bars": 0,
-   "dist_to_entry_pct": 1.41,
-   "stop": 2.5461,
-   "t1": 2.86,
-   "t2": 2.89,
+   "dist_to_entry_pct": -1.02,
+   "stop": 1.89,
+   "t1": 2.2,
+   "t2": 2.3,
    "resistance_1": null,
    "resistance_source": null,
    "resistance_far": null,
    "setup": null,
-   "status": "متفعّل",
+   "status": "لم يتفعّل",
    "edge_pct": null,
-   "name_ar": "اطلس لاستصلاح الاراضى",
-   "stop_dist_pct": 10.03,
-   "_rule_rank": 0,
-   "rule_id_own": "double_bottom",
+   "name_ar": "أكت فاينانشال للاستشارات ش م م",
+   "stop_dist_pct": 4.06,
    "status_row": "مرفوض",
    "rule_tier": "مش مقاسة",
    "rule_tier_own": "مش مقاسة",
@@ -1960,8 +2549,8 @@
    "merge_conflict_ar": [
     {
      "field": "entry",
-     "was": 2.83,
-     "now": 2.84,
+     "was": 1.97,
+     "now": 1.93,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1971,8 +2560,19 @@
     },
     {
      "field": "stop",
-     "was": 2.5461,
-     "now": 2.5668,
+     "was": 1.89,
+     "now": 1.8211,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "t1",
+     "was": 2.2,
+     "now": 1.97,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1982,8 +2582,8 @@
     },
     {
      "field": "price",
-     "was": 2.87,
-     "now": 2.84,
+     "was": 1.95,
+     "now": 1.93,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -2025,7 +2625,6 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "rule_note_ar": "القاعدة double_bottom مش موجودة في strategy-library — مفيش حافة مقاسة لها، فالحالة مش مقاسة -> مرفوض",
    "resistance_1_touches": null,
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
@@ -2034,17 +2633,17 @@
    "resistance_far_distance_pct": null,
    "resistance_far_strength": null,
    "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
-   "stop_touches": 2,
-   "stop_cap_exceeded": true,
-   "stop_cap_note_ar": "الوقف أبعد من ٨٪ من الدخول — الصف مش صالح كتوصية (المستويات معروضة للوصف)",
+   "stop_touches": 1,
+   "stop_cap_exceeded": false,
+   "stop_cap_note_ar": null,
    "measured_geometry": null,
-   "geometry_basis_ar": "القاعدة double_bottom مش عندها هندسة مقاسة في strategy-library",
+   "geometry_basis_ar": "مفيش قاعدة مقاسة مربوطة بالصف، فمفيش هندسة قياس (ممنوع هندسة مخترعة)",
    "geometry_rule_ar": null,
    "geometry_exit_rule_ar": null,
    "measured_standard_id": null,
-   "support_1": 2.43,
+   "support_1": 1.95,
    "support_1_touches": 2,
-   "support_1_distance_pct": -14.13,
+   "support_1_distance_pct": -1.02,
    "support_1_strength": "ضعيفة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
@@ -2052,45 +2651,146 @@
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
   },
   {
-   "sym": "ARAB",
+   "sym": "AIH",
    "frame": "D",
    "tabs": [
-    "bottom",
-    "burst-full"
+    "tracking"
    ],
-   "rules": [
-    "double_bottom"
-   ],
-   "authority": "measurement",
-   "price": 0.292,
+   "rules": [],
+   "authority": "published_history",
+   "price": 0.78,
    "bar_asof": "2026-12-29",
-   "entry": 0.289,
+   "entry": 0.772,
    "entry_kind": "breakout_level",
-   "entry_date": null,
-   "entry_age_bars": 0,
+   "entry_date": "2026-12-21",
+   "entry_age_bars": 6,
    "dist_to_entry_pct": 1.04,
-   "stop": 0.2565,
-   "t1": 0.318,
-   "t2": null,
+   "stop": 0.735,
+   "t1": 0.836,
+   "t2": 0.86,
    "resistance_1": null,
    "resistance_source": null,
    "resistance_far": null,
    "setup": null,
    "status": "متفعّل",
    "edge_pct": null,
-   "name_ar": "المطورون العرب القابضة",
-   "stop_dist_pct": 11.25,
-   "_rule_rank": 0,
-   "rule_id_own": "double_bottom",
-   "status_row": "مرفوض",
+   "name_ar": "العربية للاستثمارات",
+   "stop_dist_pct": 4.79,
+   "corporate_status": "normal",
+   "levels_blocked": false,
+   "currency": "EGP",
+   "currency_source_ar": "symbol-flags.json usd_traded",
+   "in_indices": [],
+   "board": "main",
+   "board_note_ar": "board من symbol-flags.outside_main_board — nilex مش متفرّق عن main في المصدر",
+   "bar_last_trade_date": null,
+   "bar_fresh": null,
+   "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية —",
+   "below_stop": false,
    "rule_tier": "مش مقاسة",
-   "rule_tier_own": "مقاسة ومعدّية",
-   "symbol_best_tier": "مقاسة ومعدّية",
+   "rule_tier_source_ar": "مفيش قياس على الفريم ده (كل القياسات على اليومي) — الصف مصنّف مش مقاسة صريح",
+   "status_row": "مرفوض",
+   "status_row_note_ar": "الصفوف الأسبوعية مش مقاسة على فريمها، فبقت مش مقاسة -> مرفوض: إشارة على فريم مش مقاس عليه مايصحش تتعرض كتوصية، وتظهر في المكتبة بس",
+   "rule_id": null,
+   "rule_name_ar": null,
+   "t": null,
+   "n": null,
+   "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "resistance_far_touches": null,
+   "resistance_far_distance_pct": null,
+   "resistance_far_strength": null,
+   "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
+   "stop_touches": 0,
+   "stop_cap_exceeded": false,
+   "stop_cap_note_ar": null,
+   "measured_geometry": null,
+   "geometry_basis_ar": "مفيش قاعدة مقاسة مربوطة بالصف، فمفيش هندسة قياس (ممنوع هندسة مخترعة)",
+   "geometry_rule_ar": null,
+   "geometry_exit_rule_ar": null,
+   "measured_standard_id": null,
+   "support_1": null,
+   "support_1_touches": null,
+   "support_1_distance_pct": null,
+   "support_1_strength": null,
+   "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة",
+   "price_stale": false,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
+  },
+  {
+   "sym": "AMER",
+   "frame": "D",
+   "tabs": [
+    "frame-picks",
+    "library",
+    "burst-full"
+   ],
+   "rules": [
+    "ICT-OB-01"
+   ],
+   "authority": "measurement",
+   "price": null,
+   "bar_asof": "2026-12-29",
+   "entry": 3.88,
+   "entry_kind": null,
+   "entry_date": null,
+   "entry_age_bars": null,
+   "dist_to_entry_pct": null,
+   "stop": 3.5033,
+   "t1": 4.26,
+   "t2": 4.65,
+   "resistance_1": null,
+   "resistance_source": null,
+   "resistance_far": null,
+   "setup": null,
+   "status": null,
+   "edge_pct": 0.979,
+   "name_ar": "عامر جروب",
+   "stop_dist_pct": 9.71,
+   "rule_tier": "مقاسة ومعدّية",
+   "_rule_rank": 0,
+   "rule_id_own": "ICT-OB-01",
    "merge_conflict_ar": [
     {
      "field": "entry",
-     "was": 0.289,
-     "now": 0.284,
+     "was": 3.79,
+     "now": 3.88,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "stop",
+     "was": 3.3685,
+     "now": 3.5033,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 3.88,
+     "now": 3.79,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -2100,30 +2800,8 @@
     },
     {
      "field": "stop",
-     "was": 0.2565,
-     "now": 0.2517,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "t1",
-     "was": 0.318,
-     "now": 0.285,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 0.292,
-     "now": 0.284,
+     "was": 3.5033,
+     "now": 3.3686,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -2143,10 +2821,12 @@
      "resolved": "kept_newer_bar"
     }
    ],
-   "setup_rule_ar": "Mitigation",
+   "status_row": "مؤكد",
+   "rule_tier_own": "مقاسة ومعدّية",
+   "symbol_best_tier": "مش مقاسة",
+   "reject_reason_ar": "مفيش قاعدة رصدته",
+   "setup_rule_ar": null,
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
-   "edge_library_pct": 1.153,
-   "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
    "levels_blocked": false,
@@ -2161,13 +2841,17 @@
    "bar_last_trade_date": "2026-12-29",
    "bar_fresh": true,
    "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية 2026-12-29",
-   "below_stop": false,
-   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد",
-   "rule_id": null,
-   "rule_name_ar": null,
-   "t": null,
-   "n": null,
-   "rule_note_ar": "القاعدة double_bottom مش موجودة في strategy-library — مفيش حافة مقاسة لها، فالحالة مش مقاسة -> مرفوض",
+   "status_row_source_ar": "مشتق من تير المكتبة v63: مقاسة ومعدّية -> مؤكد",
+   "rule_id": "ICT-OB-01",
+   "rule_name_ar": "أوردر بلوك صاعد",
+   "t": 10.58,
+   "n": 10962,
+   "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (ICT-OB-01): test_edge_pct · t · n",
+   "rule_tier_own_was": "مش مقاسة",
+   "verdict_source_ar": "strategy-library v63 — tier القاعدة ICT-OB-01 (مش من ملف المصدر)",
+   "status_row_was": "مرفوض",
+   "target_pct": 4.0,
+   "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
    "resistance_1_touches": null,
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
@@ -2176,17 +2860,327 @@
    "resistance_far_distance_pct": null,
    "resistance_far_strength": null,
    "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
-   "stop_touches": 5,
+   "stop_touches": 4,
    "stop_cap_exceeded": true,
    "stop_cap_note_ar": "الوقف أبعد من ٨٪ من الدخول — الصف مش صالح كتوصية (المستويات معروضة للوصف)",
+   "measured_geometry": {
+    "stop_atr_mult": 2.5,
+    "stop_floor_pct": 2.0,
+    "exit_sessions": 10,
+    "target_pct": null,
+    "cost_pct": 1.0
+   },
+   "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 بأرضية 2% · بلا هدف · خروج زمني 10 جلسات · تكلفة 1% · MS-V12-CR0-CLEAN",
+   "geometry_rule_ar": "وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف",
+   "geometry_exit_rule_ar": "خروج زمني: إغلاق الجلسة العاشرة بعد الإشارة",
+   "measured_standard_id": null,
+   "support_1": 3.8,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -2.06,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
+   "price_stale": false,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
+  },
+  {
+   "sym": "APSW",
+   "frame": "D",
+   "tabs": [
+    "bottom",
+    "burst-full"
+   ],
+   "rules": [],
+   "authority": "measurement",
+   "price": 7.47,
+   "bar_asof": "2026-12-29",
+   "entry": 7.6,
+   "entry_kind": "neckline",
+   "entry_date": null,
+   "entry_age_bars": 0,
+   "dist_to_entry_pct": -1.71,
+   "stop": 7.21,
+   "t1": 8.07,
+   "t2": 8.27,
+   "resistance_1": null,
+   "resistance_source": null,
+   "resistance_far": null,
+   "setup": null,
+   "status": "لم يتفعّل",
+   "edge_pct": null,
+   "name_ar": "العربية وبولفارا للغزل والنسيج (يونيراب)",
+   "stop_dist_pct": 5.13,
+   "status_row": "مرفوض",
+   "rule_tier": "مش مقاسة",
+   "rule_tier_own": "مش مقاسة",
+   "symbol_best_tier": "مش مقاسة",
+   "reject_reason_ar": "مفيش قاعدة رصدته",
+   "merge_conflict_ar": [
+    {
+     "field": "entry",
+     "was": 7.6,
+     "now": 7.47,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 7.21,
+     "now": 6.9807,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "t1",
+     "was": 8.07,
+     "now": 7.48,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    }
+   ],
+   "setup_rule_ar": null,
+   "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
+   "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
+   "corporate_status": "normal",
+   "levels_blocked": false,
+   "currency": "EGP",
+   "currency_source_ar": "symbol-flags.json usd_traded",
+   "in_indices": [],
+   "board": "main",
+   "board_note_ar": "board من symbol-flags.outside_main_board — nilex مش متفرّق عن main في المصدر",
+   "bar_last_trade_date": "2026-12-29",
+   "bar_fresh": true,
+   "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية 2026-12-29",
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض",
+   "rule_id": null,
+   "rule_name_ar": null,
+   "t": null,
+   "n": null,
+   "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "resistance_far_touches": null,
+   "resistance_far_distance_pct": null,
+   "resistance_far_strength": null,
+   "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
+   "stop_touches": 4,
+   "stop_cap_exceeded": false,
+   "stop_cap_note_ar": null,
    "measured_geometry": null,
-   "geometry_basis_ar": "القاعدة double_bottom مش عندها هندسة مقاسة في strategy-library",
+   "geometry_basis_ar": "مفيش قاعدة مقاسة مربوطة بالصف، فمفيش هندسة قياس (ممنوع هندسة مخترعة)",
    "geometry_rule_ar": null,
    "geometry_exit_rule_ar": null,
    "measured_standard_id": null,
-   "support_1": 0.258,
+   "support_1": 7.32,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -3.68,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
+   "price_stale": false,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
+  },
+  {
+   "sym": "AREH",
+   "frame": "D",
+   "tabs": [
+    "frame-picks",
+    "library",
+    "burst-full"
+   ],
+   "rules": [
+    "ICT-OB-01"
+   ],
+   "authority": "measurement",
+   "price": null,
+   "bar_asof": "2026-12-29",
+   "entry": 1.22,
+   "entry_kind": null,
+   "entry_date": null,
+   "entry_age_bars": null,
+   "dist_to_entry_pct": null,
+   "stop": 1.1019,
+   "t1": 1.41,
+   "t2": 1.33,
+   "resistance_1": null,
+   "resistance_source": null,
+   "resistance_far": null,
+   "setup": null,
+   "status": null,
+   "edge_pct": 0.979,
+   "name_ar": "المجموعة المصرية العقارية",
+   "stop_dist_pct": 9.68,
+   "rule_tier": "مقاسة ومعدّية",
+   "_rule_rank": 0,
+   "rule_id_own": "ICT-OB-01",
+   "merge_conflict_ar": [
+    {
+     "field": "entry",
+     "was": 1.14,
+     "now": 1.22,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "stop",
+     "was": 1.0132,
+     "now": 1.1019,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "t1",
+     "was": 1.27,
+     "now": 1.41,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 1.22,
+     "now": 1.14,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 1.1019,
+     "now": 1.0132,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "t1",
+     "was": 1.41,
+     "now": 1.16,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    }
+   ],
+   "status_row": "مؤكد",
+   "rule_tier_own": "مقاسة ومعدّية",
+   "symbol_best_tier": "مش مقاسة",
+   "reject_reason_ar": "مفيش قاعدة رصدته",
+   "setup_rule_ar": null,
+   "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
+   "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
+   "corporate_status": "normal",
+   "levels_blocked": false,
+   "currency": "EGP",
+   "currency_source_ar": "symbol-flags.json usd_traded",
+   "in_indices": [],
+   "board": "main",
+   "board_note_ar": "board من symbol-flags.outside_main_board — nilex مش متفرّق عن main في المصدر",
+   "bar_last_trade_date": "2026-12-29",
+   "bar_fresh": true,
+   "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية 2026-12-29",
+   "status_row_source_ar": "مشتق من تير المكتبة v63: مقاسة ومعدّية -> مؤكد",
+   "rule_id": "ICT-OB-01",
+   "rule_name_ar": "أوردر بلوك صاعد",
+   "t": 10.58,
+   "n": 10962,
+   "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (ICT-OB-01): test_edge_pct · t · n",
+   "rule_tier_own_was": "مش مقاسة",
+   "verdict_source_ar": "strategy-library v63 — tier القاعدة ICT-OB-01 (مش من ملف المصدر)",
+   "status_row_was": "مرفوض",
+   "target_pct": 4.0,
+   "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
+   "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "resistance_far_touches": null,
+   "resistance_far_distance_pct": null,
+   "resistance_far_strength": null,
+   "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
+   "stop_touches": 4,
+   "stop_cap_exceeded": true,
+   "stop_cap_note_ar": "الوقف أبعد من ٨٪ من الدخول — الصف مش صالح كتوصية (المستويات معروضة للوصف)",
+   "measured_geometry": {
+    "stop_atr_mult": 2.5,
+    "stop_floor_pct": 2.0,
+    "exit_sessions": 10,
+    "target_pct": null,
+    "cost_pct": 1.0
+   },
+   "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 بأرضية 2% · بلا هدف · خروج زمني 10 جلسات · تكلفة 1% · MS-V12-CR0-CLEAN",
+   "geometry_rule_ar": "وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف",
+   "geometry_exit_rule_ar": "خروج زمني: إغلاق الجلسة العاشرة بعد الإشارة",
+   "measured_standard_id": null,
+   "support_1": 1.14,
    "support_1_touches": 4,
-   "support_1_distance_pct": -10.73,
+   "support_1_distance_pct": -6.56,
    "support_1_strength": "متوسطة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
@@ -2251,7 +3245,7 @@
    "status_row_source_ar": "مشتق من rule_tier: مقاسة سالبة -> مرفوض",
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (three_soldiers): test_edge_pct · t · n",
    "rule_tier": "مقاسة سالبة",
-   "verdict_source_ar": "strategy-library v58 — tier القاعدة three_soldiers (مش من ملف المصدر)",
+   "verdict_source_ar": "strategy-library v63 — tier القاعدة three_soldiers (مش من ملف المصدر)",
    "resistance_1_touches": null,
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
@@ -2284,37 +3278,32 @@
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
   },
   {
-   "sym": "COPR",
+   "sym": "CCAP",
    "frame": "D",
    "tabs": [
     "bottom",
-    "burst-full",
-    "tracking"
+    "burst-full"
    ],
-   "rules": [
-    "double_bottom"
-   ],
+   "rules": [],
    "authority": "measurement",
-   "price": 0.464,
+   "price": 5.77,
    "bar_asof": "2026-12-29",
-   "entry": 0.4564,
-   "entry_kind": "breakout_level",
+   "entry": 5.8489,
+   "entry_kind": "neckline",
    "entry_date": null,
    "entry_age_bars": 0,
-   "dist_to_entry_pct": 1.67,
-   "stop": 0.4084,
-   "t1": 0.463,
-   "t2": 0.515,
+   "dist_to_entry_pct": -1.35,
+   "stop": 5.24,
+   "t1": 6.873,
+   "t2": 7.2078,
    "resistance_1": null,
    "resistance_source": null,
    "resistance_far": null,
    "setup": null,
-   "status": "متفعّل",
+   "status": "لم يتفعّل",
    "edge_pct": null,
-   "name_ar": "كوبر للاستثمار التجاري والتطوير العقاري",
-   "stop_dist_pct": 10.52,
-   "_rule_rank": 0,
-   "rule_id_own": "double_bottom",
+   "name_ar": "القلعة للاستثمارات المالية ش م م (القلعة القابضة)",
+   "stop_dist_pct": 10.41,
    "status_row": "مرفوض",
    "rule_tier": "مش مقاسة",
    "rule_tier_own": "مش مقاسة",
@@ -2323,8 +3312,8 @@
    "merge_conflict_ar": [
     {
      "field": "entry",
-     "was": 0.4564,
-     "now": 0.444,
+     "was": 5.8489,
+     "now": 5.82,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -2334,8 +3323,8 @@
     },
     {
      "field": "stop",
-     "was": 0.4084,
-     "now": 0.394,
+     "was": 5.24,
+     "now": 5.32,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -2345,8 +3334,8 @@
     },
     {
      "field": "t1",
-     "was": 0.463,
-     "now": 0.449,
+     "was": 6.873,
+     "now": 5.8489,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -2356,8 +3345,660 @@
     },
     {
      "field": "price",
-     "was": 0.464,
-     "now": 0.444,
+     "was": 5.77,
+     "now": 5.82,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    }
+   ],
+   "setup_rule_ar": null,
+   "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
+   "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
+   "corporate_status": "normal",
+   "levels_blocked": false,
+   "currency": "EGP",
+   "currency_source_ar": "symbol-flags.json usd_traded",
+   "in_indices": [
+    "EGX100",
+    "EGX30"
+   ],
+   "board": "main",
+   "board_note_ar": "board من symbol-flags.outside_main_board — nilex مش متفرّق عن main في المصدر",
+   "bar_last_trade_date": "2026-12-29",
+   "bar_fresh": true,
+   "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية 2026-12-29",
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض",
+   "rule_id": null,
+   "rule_name_ar": null,
+   "t": null,
+   "n": null,
+   "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "resistance_far_touches": null,
+   "resistance_far_distance_pct": null,
+   "resistance_far_strength": null,
+   "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
+   "stop_touches": 3,
+   "stop_cap_exceeded": true,
+   "stop_cap_note_ar": "الوقف أبعد من ٨٪ من الدخول — الصف مش صالح كتوصية (المستويات معروضة للوصف)",
+   "measured_geometry": null,
+   "geometry_basis_ar": "مفيش قاعدة مقاسة مربوطة بالصف، فمفيش هندسة قياس (ممنوع هندسة مخترعة)",
+   "geometry_rule_ar": null,
+   "geometry_exit_rule_ar": null,
+   "measured_standard_id": null,
+   "support_1": 5.78,
+   "support_1_touches": 5,
+   "support_1_distance_pct": -1.18,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
+   "price_stale": false,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
+  },
+  {
+   "sym": "CICH",
+   "frame": "D",
+   "tabs": [
+    "frame-picks",
+    "library",
+    "burst-full"
+   ],
+   "rules": [
+    "ICT-OB-01"
+   ],
+   "authority": "measurement",
+   "price": null,
+   "bar_asof": "2026-12-29",
+   "entry": 10.3816,
+   "entry_kind": null,
+   "entry_date": null,
+   "entry_age_bars": null,
+   "dist_to_entry_pct": null,
+   "stop": 9.7279,
+   "t1": 11.49,
+   "t2": 11.49,
+   "resistance_1": null,
+   "resistance_source": null,
+   "resistance_far": null,
+   "setup": null,
+   "status": null,
+   "edge_pct": 0.979,
+   "name_ar": "سي اي كابيتال القابضة",
+   "stop_dist_pct": 6.3,
+   "rule_tier": "مقاسة ومعدّية",
+   "_rule_rank": 0,
+   "rule_id_own": "ICT-OB-01",
+   "merge_conflict_ar": [
+    {
+     "field": "entry",
+     "was": 10.18,
+     "now": 10.3816,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "stop",
+     "was": 9.414,
+     "now": 9.7279,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "t1",
+     "was": 11.0,
+     "now": 11.49,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 10.3816,
+     "now": 10.18,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 9.7279,
+     "now": 9.4139,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "t1",
+     "was": 11.49,
+     "now": 10.3,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    }
+   ],
+   "status_row": "مؤكد",
+   "rule_tier_own": "مقاسة ومعدّية",
+   "symbol_best_tier": "مش مقاسة",
+   "reject_reason_ar": "مفيش قاعدة رصدته",
+   "setup_rule_ar": null,
+   "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
+   "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
+   "corporate_status": "normal",
+   "rules_fired": [
+    {
+     "rule_id": "three_soldiers",
+     "name_ar": "ثلاثة جنود بيض",
+     "edge_pct": -0.641,
+     "t": -7.85,
+     "n": 10576,
+     "tier_ar": "مقاسة سالبة"
+    }
+   ],
+   "levels_blocked": false,
+   "currency": "EGP",
+   "currency_source_ar": "symbol-flags.json usd_traded",
+   "in_indices": [],
+   "board": "main",
+   "board_note_ar": "board من symbol-flags.outside_main_board — nilex مش متفرّق عن main في المصدر",
+   "bar_last_trade_date": "2026-12-29",
+   "bar_fresh": true,
+   "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية 2026-12-29",
+   "status_row_source_ar": "مشتق من تير المكتبة v63: مقاسة ومعدّية -> مؤكد",
+   "rule_id": "ICT-OB-01",
+   "rule_name_ar": "أوردر بلوك صاعد",
+   "t": 10.58,
+   "n": 10962,
+   "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (ICT-OB-01): test_edge_pct · t · n",
+   "rule_tier_own_was": "مش مقاسة",
+   "verdict_source_ar": "strategy-library v63 — tier القاعدة ICT-OB-01 (مش من ملف المصدر)",
+   "status_row_was": "مرفوض",
+   "target_pct": 4.0,
+   "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
+   "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "resistance_far_touches": null,
+   "resistance_far_distance_pct": null,
+   "resistance_far_strength": null,
+   "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
+   "stop_touches": 3,
+   "stop_cap_exceeded": false,
+   "stop_cap_note_ar": null,
+   "measured_geometry": {
+    "stop_atr_mult": 2.5,
+    "stop_floor_pct": 2.0,
+    "exit_sessions": 10,
+    "target_pct": null,
+    "cost_pct": 1.0
+   },
+   "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 بأرضية 2% · بلا هدف · خروج زمني 10 جلسات · تكلفة 1% · MS-V12-CR0-CLEAN",
+   "geometry_rule_ar": "وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف",
+   "geometry_exit_rule_ar": "خروج زمني: إغلاق الجلسة العاشرة بعد الإشارة",
+   "measured_standard_id": null,
+   "support_1": 10.25,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -1.27,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
+   "price_stale": false,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
+  },
+  {
+   "sym": "CIEB",
+   "frame": "D",
+   "tabs": [
+    "bottom",
+    "burst-full",
+    "tracking"
+   ],
+   "rules": [],
+   "authority": "measurement",
+   "price": 23.0,
+   "bar_asof": "2026-12-29",
+   "entry": 23.39,
+   "entry_kind": "neckline",
+   "entry_date": null,
+   "entry_age_bars": 0,
+   "dist_to_entry_pct": -1.67,
+   "stop": 22.58,
+   "t1": 24.5,
+   "t2": 25.59,
+   "resistance_1": null,
+   "resistance_source": null,
+   "resistance_far": null,
+   "setup": null,
+   "status": "لم يتفعّل",
+   "edge_pct": null,
+   "name_ar": "كريدي أجريكول - مصر",
+   "stop_dist_pct": 3.46,
+   "status_row": "مرفوض",
+   "rule_tier": "مش مقاسة",
+   "rule_tier_own": "مش مقاسة",
+   "symbol_best_tier": "مش مقاسة",
+   "reject_reason_ar": "مفيش قاعدة رصدته",
+   "merge_conflict_ar": [
+    {
+     "field": "entry",
+     "was": 23.39,
+     "now": 23.0,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 22.58,
+     "now": 21.8107,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "t1",
+     "was": 24.5,
+     "now": 23.2,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    }
+   ],
+   "setup_rule_ar": null,
+   "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
+   "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
+   "corporate_status": "normal",
+   "levels_blocked": false,
+   "currency": "EGP",
+   "currency_source_ar": "symbol-flags.json usd_traded",
+   "in_indices": [
+    "EGX100",
+    "EGX70"
+   ],
+   "board": "main",
+   "board_note_ar": "board من symbol-flags.outside_main_board — nilex مش متفرّق عن main في المصدر",
+   "bar_last_trade_date": "2026-12-29",
+   "bar_fresh": true,
+   "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية 2026-12-29",
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض",
+   "rule_id": null,
+   "rule_name_ar": null,
+   "t": null,
+   "n": null,
+   "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "resistance_far_touches": null,
+   "resistance_far_distance_pct": null,
+   "resistance_far_strength": null,
+   "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
+   "stop_touches": 5,
+   "stop_cap_exceeded": false,
+   "stop_cap_note_ar": null,
+   "measured_geometry": null,
+   "geometry_basis_ar": "مفيش قاعدة مقاسة مربوطة بالصف، فمفيش هندسة قياس (ممنوع هندسة مخترعة)",
+   "geometry_rule_ar": null,
+   "geometry_exit_rule_ar": null,
+   "measured_standard_id": null,
+   "support_1": 23.3,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.38,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
+   "price_stale": false,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
+  },
+  {
+   "sym": "COMI",
+   "frame": "D",
+   "tabs": [
+    "frame-picks",
+    "library",
+    "bottom",
+    "burst-full",
+    "models"
+   ],
+   "rules": [
+    "ICT-MIT-01",
+    "double_bottom"
+   ],
+   "authority": "measurement",
+   "price": null,
+   "bar_asof": "2026-12-29",
+   "entry": 127.4,
+   "entry_kind": null,
+   "entry_date": null,
+   "entry_age_bars": null,
+   "dist_to_entry_pct": null,
+   "stop": 122.1,
+   "t1": 134.5,
+   "t2": 136.8,
+   "resistance_1": null,
+   "resistance_source": null,
+   "resistance_far": null,
+   "setup": null,
+   "status": null,
+   "edge_pct": null,
+   "name_ar": "البنك التجاري الدولي",
+   "stop_dist_pct": 4.16,
+   "rule_tier": "مش مقاسة",
+   "_rule_rank": 0,
+   "rule_id_own": "double_bottom",
+   "merge_conflict_ar": [
+    {
+     "field": "entry",
+     "was": 126.5,
+     "now": 128.01,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "stop",
+     "was": 121.35,
+     "now": 123.8071,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 128.01,
+     "now": 127.4,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-29"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "stop",
+     "was": 123.8071,
+     "now": 122.1,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-29"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 127.4,
+     "now": 126.5,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 122.1,
+     "now": 121.35,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "t1",
+     "was": 134.5,
+     "now": 127.4,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    }
+   ],
+   "status_row": "مرفوض",
+   "rule_tier_own": "مش مقاسة",
+   "symbol_best_tier": "مش مقاسة",
+   "reject_reason_ar": "مفيش قاعدة رصدته",
+   "setup_rule_ar": null,
+   "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
+   "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
+   "corporate_status": "normal",
+   "rules_fired": [
+    {
+     "rule_id": "three_soldiers",
+     "name_ar": "ثلاثة جنود بيض",
+     "edge_pct": -0.641,
+     "t": -7.85,
+     "n": 10576,
+     "tier_ar": "مقاسة سالبة"
+    }
+   ],
+   "levels_blocked": false,
+   "currency": "EGP",
+   "currency_source_ar": "symbol-flags.json usd_traded",
+   "in_indices": [
+    "EGX100",
+    "EGX30"
+   ],
+   "board": "main",
+   "board_note_ar": "board من symbol-flags.outside_main_board — nilex مش متفرّق عن main في المصدر",
+   "bar_last_trade_date": "2026-12-29",
+   "bar_fresh": true,
+   "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية 2026-12-29",
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض",
+   "rule_id": null,
+   "rule_name_ar": null,
+   "t": null,
+   "n": null,
+   "rule_note_ar": "القاعدة double_bottom مش موجودة في strategy-library — مفيش حافة مقاسة لها، فالحالة مش مقاسة -> مرفوض",
+   "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "resistance_far_touches": null,
+   "resistance_far_distance_pct": null,
+   "resistance_far_strength": null,
+   "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
+   "stop_touches": 3,
+   "stop_cap_exceeded": false,
+   "stop_cap_note_ar": null,
+   "measured_geometry": null,
+   "geometry_basis_ar": "القاعدة double_bottom مش عندها هندسة مقاسة في strategy-library",
+   "geometry_rule_ar": null,
+   "geometry_exit_rule_ar": null,
+   "measured_standard_id": null,
+   "support_1": 126.81,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -0.46,
+   "support_1_strength": "قوية",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
+   "price_stale": false,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
+  },
+  {
+   "sym": "EDFM",
+   "frame": "D",
+   "tabs": [
+    "bottom",
+    "burst-full"
+   ],
+   "rules": [],
+   "authority": "measurement",
+   "price": 357.7,
+   "bar_asof": "2026-12-29",
+   "entry": 362.8,
+   "entry_kind": "neckline",
+   "entry_date": null,
+   "entry_age_bars": 0,
+   "dist_to_entry_pct": -1.41,
+   "stop": 344.02,
+   "t1": 390.0,
+   "t2": 410.0,
+   "resistance_1": null,
+   "resistance_source": null,
+   "resistance_far": null,
+   "setup": null,
+   "status": "لم يتفعّل",
+   "edge_pct": null,
+   "name_ar": "مطاحن شرق الدلتا",
+   "stop_dist_pct": 5.18,
+   "status_row": "مرفوض",
+   "rule_tier": "مش مقاسة",
+   "rule_tier_own": "مش مقاسة",
+   "symbol_best_tier": "مش مقاسة",
+   "reject_reason_ar": "مفيش قاعدة رصدته",
+   "merge_conflict_ar": [
+    {
+     "field": "entry",
+     "was": 362.8,
+     "now": 358.96,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 344.02,
+     "now": 336.0118,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "t1",
+     "was": 390.0,
+     "now": 360.0,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "price",
+     "was": 357.7,
+     "now": 358.96,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -2396,7 +4037,6 @@
    "rule_name_ar": null,
    "t": null,
    "n": null,
-   "rule_note_ar": "القاعدة double_bottom مش موجودة في strategy-library — مفيش حافة مقاسة لها، فالحالة مش مقاسة -> مرفوض",
    "resistance_1_touches": null,
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
@@ -2406,203 +4046,95 @@
    "resistance_far_strength": null,
    "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
    "stop_touches": 5,
-   "stop_cap_exceeded": true,
-   "stop_cap_note_ar": "الوقف أبعد من ٨٪ من الدخول — الصف مش صالح كتوصية (المستويات معروضة للوصف)",
-   "measured_geometry": null,
-   "geometry_basis_ar": "القاعدة double_bottom مش عندها هندسة مقاسة في strategy-library",
-   "geometry_rule_ar": null,
-   "geometry_exit_rule_ar": null,
-   "measured_standard_id": null,
-   "support_1": 0.455,
-   "support_1_touches": 3,
-   "support_1_distance_pct": -0.31,
-   "support_1_strength": "متوسطة",
-   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
-   "price_stale": false,
-   "recommendation_ok": false,
-   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
-  },
-  {
-   "sym": "FAIT",
-   "frame": "D",
-   "tabs": [
-    "bottom",
-    "burst-full"
-   ],
-   "rules": [
-    "double_bottom"
-   ],
-   "authority": "measurement",
-   "price": 48.58,
-   "bar_asof": "2026-12-29",
-   "entry": 47.59,
-   "entry_kind": "breakout_level",
-   "entry_date": null,
-   "entry_age_bars": 0,
-   "dist_to_entry_pct": 2.08,
-   "stop": 44.6525,
-   "t1": 48.35,
-   "t2": 50.93,
-   "resistance_1": null,
-   "resistance_source": null,
-   "resistance_far": null,
-   "setup": null,
-   "status": "متفعّل",
-   "edge_pct": null,
-   "name_ar": "بنك فيصل الإسلامي المصري",
-   "stop_dist_pct": 6.17,
-   "_rule_rank": 0,
-   "rule_id_own": "double_bottom",
-   "status_row": "مرفوض",
-   "rule_tier": "مش مقاسة",
-   "rule_tier_own": "مش مقاسة",
-   "symbol_best_tier": "مش مقاسة",
-   "reject_reason_ar": "مفيش قاعدة رصدته",
-   "merge_conflict_ar": [
-    {
-     "field": "entry",
-     "was": 47.59,
-     "now": 46.7,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "stop",
-     "was": 44.6525,
-     "now": 43.8161,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "t1",
-     "was": 48.35,
-     "now": 47.59,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 48.58,
-     "now": 46.7,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-28",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    }
-   ],
-   "setup_rule_ar": null,
-   "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
-   "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
-   "corporate_status": "normal",
-   "levels_blocked": false,
-   "currency": "EGP",
-   "currency_source_ar": "symbol-flags.json usd_traded",
-   "in_indices": [
-    "EGX33"
-   ],
-   "board": "main",
-   "board_note_ar": "board من symbol-flags.outside_main_board — nilex مش متفرّق عن main في المصدر",
-   "bar_last_trade_date": "2026-12-29",
-   "bar_fresh": true,
-   "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية 2026-12-29",
-   "below_stop": false,
-   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض",
-   "rule_id": null,
-   "rule_name_ar": null,
-   "t": null,
-   "n": null,
-   "rule_note_ar": "القاعدة double_bottom مش موجودة في strategy-library — مفيش حافة مقاسة لها، فالحالة مش مقاسة -> مرفوض",
-   "resistance_1_touches": null,
-   "resistance_1_distance_pct": null,
-   "resistance_1_strength": null,
-   "resistance_1_strength_reason_ar": null,
-   "resistance_far_touches": null,
-   "resistance_far_distance_pct": null,
-   "resistance_far_strength": null,
-   "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
-   "stop_touches": 3,
    "stop_cap_exceeded": false,
    "stop_cap_note_ar": null,
    "measured_geometry": null,
-   "geometry_basis_ar": "القاعدة double_bottom مش عندها هندسة مقاسة في strategy-library",
+   "geometry_basis_ar": "مفيش قاعدة مقاسة مربوطة بالصف، فمفيش هندسة قياس (ممنوع هندسة مخترعة)",
    "geometry_rule_ar": null,
    "geometry_exit_rule_ar": null,
    "measured_standard_id": null,
-   "support_1": 47.39,
-   "support_1_touches": 4,
-   "support_1_distance_pct": -0.42,
-   "support_1_strength": "متوسطة",
+   "support_1": 360.01,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -0.77,
+   "support_1_strength": "ضعيفة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
    "recommendation_ok": false,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
   },
   {
-   "sym": "IFAP",
+   "sym": "ETEL",
    "frame": "D",
    "tabs": [
-    "bottom",
-    "burst-full"
+    "frame-picks",
+    "library",
+    "burst-full",
+    "models"
    ],
    "rules": [
+    "ICT-MIT-01",
     "double_bottom"
    ],
    "authority": "measurement",
-   "price": 17.1,
+   "price": null,
    "bar_asof": "2026-12-29",
-   "entry": 16.8,
-   "entry_kind": "breakout_level",
+   "entry": 144.0,
+   "entry_kind": null,
    "entry_date": null,
-   "entry_age_bars": 0,
-   "dist_to_entry_pct": 1.79,
-   "stop": 15.5107,
-   "t1": 17.1,
-   "t2": 17.3,
+   "entry_age_bars": null,
+   "dist_to_entry_pct": null,
+   "stop": 136.9179,
+   "t1": 156.0,
+   "t2": null,
    "resistance_1": null,
    "resistance_source": null,
    "resistance_far": null,
    "setup": null,
-   "status": "متفعّل",
+   "status": null,
    "edge_pct": null,
-   "name_ar": "الدولية للمحاصيل الزراعية",
-   "stop_dist_pct": 7.67,
+   "name_ar": "المصرية للاتصالات",
+   "stop_dist_pct": 4.92,
+   "rule_tier": "مش مقاسة",
    "_rule_rank": 0,
    "rule_id_own": "double_bottom",
-   "status_row": "مرفوض",
-   "rule_tier": "مش مقاسة",
-   "rule_tier_own": "مش مقاسة",
-   "symbol_best_tier": "مش مقاسة",
-   "reject_reason_ar": "مفيش قاعدة رصدته",
    "merge_conflict_ar": [
     {
      "field": "entry",
-     "was": 16.8,
-     "now": 16.57,
+     "was": 143.51,
+     "now": 144.0,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "stop",
+     "was": 134.7618,
+     "now": 136.9179,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 144.0,
+     "now": 143.51,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -2612,8 +4144,8 @@
     },
     {
      "field": "stop",
-     "was": 15.5107,
-     "now": 15.3611,
+     "was": 136.9179,
+     "now": 134.7618,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -2623,19 +4155,8 @@
     },
     {
      "field": "t1",
-     "was": 17.1,
-     "now": 16.75,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 17.1,
-     "now": 16.57,
+     "was": 156.0,
+     "now": 147.0,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -2655,6 +4176,10 @@
      "resolved": "kept_newer_bar"
     }
    ],
+   "status_row": "مرفوض",
+   "rule_tier_own": "مش مقاسة",
+   "symbol_best_tier": "مش مقاسة",
+   "reject_reason_ar": "مفيش قاعدة رصدته",
    "setup_rule_ar": null,
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
@@ -2673,7 +4198,139 @@
    "currency": "EGP",
    "currency_source_ar": "symbol-flags.json usd_traded",
    "in_indices": [
+    "EGX100",
+    "EGX30",
     "EGX33"
+   ],
+   "board": "main",
+   "board_note_ar": "board من symbol-flags.outside_main_board — nilex مش متفرّق عن main في المصدر",
+   "bar_last_trade_date": "2026-12-29",
+   "bar_fresh": true,
+   "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية 2026-12-29",
+   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض",
+   "rule_id": null,
+   "rule_name_ar": null,
+   "t": null,
+   "n": null,
+   "rule_note_ar": "القاعدة double_bottom مش موجودة في strategy-library — مفيش حافة مقاسة لها، فالحالة مش مقاسة -> مرفوض",
+   "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "resistance_far_touches": null,
+   "resistance_far_distance_pct": null,
+   "resistance_far_strength": null,
+   "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
+   "stop_touches": 4,
+   "stop_cap_exceeded": false,
+   "stop_cap_note_ar": null,
+   "measured_geometry": null,
+   "geometry_basis_ar": "القاعدة double_bottom مش عندها هندسة مقاسة في strategy-library",
+   "geometry_rule_ar": null,
+   "geometry_exit_rule_ar": null,
+   "measured_standard_id": null,
+   "support_1": 142.51,
+   "support_1_touches": 2,
+   "support_1_distance_pct": -1.03,
+   "support_1_strength": "ضعيفة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
+   "price_stale": false,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
+  },
+  {
+   "sym": "EXPA",
+   "frame": "D",
+   "tabs": [
+    "bottom",
+    "burst-full",
+    "models"
+   ],
+   "rules": [
+    "double_bottom"
+   ],
+   "authority": "measurement",
+   "price": 13.31,
+   "bar_asof": "2026-12-29",
+   "entry": 13.22,
+   "entry_kind": "neckline",
+   "entry_date": null,
+   "entry_age_bars": 0,
+   "dist_to_entry_pct": 0.68,
+   "stop": 12.7,
+   "t1": 14.0835,
+   "t2": 14.4311,
+   "resistance_1": null,
+   "resistance_source": null,
+   "resistance_far": null,
+   "setup": null,
+   "status": "متفعّل",
+   "edge_pct": null,
+   "name_ar": "البنك المصري لتنمية الصادرات",
+   "stop_dist_pct": 3.93,
+   "status_row": "مرفوض",
+   "rule_tier": "مش مقاسة",
+   "rule_tier_own": "مش مقاسة",
+   "symbol_best_tier": "مش مقاسة",
+   "reject_reason_ar": "مفيش قاعدة رصدته",
+   "merge_conflict_ar": [
+    {
+     "field": "stop",
+     "was": 12.7,
+     "now": 12.4825,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "t1",
+     "was": 14.0835,
+     "now": 13.43,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "price",
+     "was": 13.31,
+     "now": 13.22,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    }
+   ],
+   "setup_rule_ar": null,
+   "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
+   "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
+   "_rule_rank": 0,
+   "rule_id_own": "double_bottom",
+   "corporate_status": "normal",
+   "levels_blocked": false,
+   "currency": "EGP",
+   "currency_source_ar": "symbol-flags.json usd_traded",
+   "in_indices": [
+    "EGX100",
+    "EGX70"
    ],
    "board": "main",
    "board_note_ar": "board من symbol-flags.outside_main_board — nilex مش متفرّق عن main في المصدر",
@@ -2695,7 +4352,7 @@
    "resistance_far_distance_pct": null,
    "resistance_far_strength": null,
    "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
-   "stop_touches": 3,
+   "stop_touches": 1,
    "stop_cap_exceeded": false,
    "stop_cap_note_ar": null,
    "measured_geometry": null,
@@ -2703,9 +4360,9 @@
    "geometry_rule_ar": null,
    "geometry_exit_rule_ar": null,
    "measured_standard_id": null,
-   "support_1": 15.8,
-   "support_1_touches": 4,
-   "support_1_distance_pct": -5.95,
+   "support_1": 13.13,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.68,
    "support_1_strength": "متوسطة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
@@ -2713,46 +4370,76 @@
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
   },
   {
-   "sym": "MCQE",
+   "sym": "GGRN",
    "frame": "D",
    "tabs": [
-    "bottom",
+    "frame-picks",
+    "library",
     "burst-full"
    ],
    "rules": [
-    "double_bottom"
+    "ICT-OB-01"
    ],
    "authority": "measurement",
-   "price": 170.18,
+   "price": null,
    "bar_asof": "2026-12-29",
-   "entry": 168.99,
-   "entry_kind": "breakout_level",
+   "entry": 0.945,
+   "entry_kind": null,
    "entry_date": null,
-   "entry_age_bars": 0,
-   "dist_to_entry_pct": 0.7,
-   "stop": 158.7275,
-   "t1": 172.0,
-   "t2": 181.84,
+   "entry_age_bars": null,
+   "dist_to_entry_pct": null,
+   "stop": 0.8834,
+   "t1": 1.04,
+   "t2": 1.09,
    "resistance_1": null,
    "resistance_source": null,
    "resistance_far": null,
    "setup": null,
-   "status": "متفعّل",
-   "edge_pct": null,
-   "name_ar": "مصر للأسمنت - قنا",
-   "stop_dist_pct": 6.07,
+   "status": null,
+   "edge_pct": 0.979,
+   "name_ar": "جو جرين للاستثمار الزراعي والتنمية",
+   "stop_dist_pct": 6.52,
+   "rule_tier": "مقاسة ومعدّية",
    "_rule_rank": 0,
-   "rule_id_own": "double_bottom",
-   "status_row": "مرفوض",
-   "rule_tier": "مش مقاسة",
-   "rule_tier_own": "مش مقاسة",
-   "symbol_best_tier": "مش مقاسة",
-   "reject_reason_ar": "مفيش قاعدة رصدته",
+   "rule_id_own": "ICT-OB-01",
    "merge_conflict_ar": [
     {
      "field": "entry",
-     "was": 168.99,
-     "now": 168.79,
+     "was": 0.894,
+     "now": 0.945,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "stop",
+     "was": 0.832,
+     "now": 0.8834,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 0.945,
+     "now": 0.894,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -2762,8 +4449,8 @@
     },
     {
      "field": "stop",
-     "was": 158.7275,
-     "now": 158.4418,
+     "was": 0.8834,
+     "now": 0.832,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -2773,8 +4460,505 @@
     },
     {
      "field": "t1",
-     "was": 172.0,
-     "now": 168.99,
+     "was": 1.04,
+     "now": 0.911,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    }
+   ],
+   "status_row": "مؤكد",
+   "rule_tier_own": "مقاسة ومعدّية",
+   "symbol_best_tier": "مش مقاسة",
+   "reject_reason_ar": "مفيش قاعدة رصدته",
+   "setup_rule_ar": null,
+   "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
+   "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
+   "corporate_status": "normal",
+   "levels_blocked": false,
+   "currency": "EGP",
+   "currency_source_ar": "symbol-flags.json usd_traded",
+   "in_indices": [],
+   "board": "main",
+   "board_note_ar": "board من symbol-flags.outside_main_board — nilex مش متفرّق عن main في المصدر",
+   "bar_last_trade_date": "2026-12-29",
+   "bar_fresh": true,
+   "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية 2026-12-29",
+   "status_row_source_ar": "مشتق من تير المكتبة v63: مقاسة ومعدّية -> مؤكد",
+   "rule_id": "ICT-OB-01",
+   "rule_name_ar": "أوردر بلوك صاعد",
+   "t": 10.58,
+   "n": 10962,
+   "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (ICT-OB-01): test_edge_pct · t · n",
+   "rule_tier_own_was": "مش مقاسة",
+   "verdict_source_ar": "strategy-library v63 — tier القاعدة ICT-OB-01 (مش من ملف المصدر)",
+   "status_row_was": "مرفوض",
+   "target_pct": 4.0,
+   "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
+   "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "resistance_far_touches": null,
+   "resistance_far_distance_pct": null,
+   "resistance_far_strength": null,
+   "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
+   "stop_touches": 2,
+   "stop_cap_exceeded": false,
+   "stop_cap_note_ar": null,
+   "measured_geometry": {
+    "stop_atr_mult": 2.5,
+    "stop_floor_pct": 2.0,
+    "exit_sessions": 10,
+    "target_pct": null,
+    "cost_pct": 1.0
+   },
+   "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 بأرضية 2% · بلا هدف · خروج زمني 10 جلسات · تكلفة 1% · MS-V12-CR0-CLEAN",
+   "geometry_rule_ar": "وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف",
+   "geometry_exit_rule_ar": "خروج زمني: إغلاق الجلسة العاشرة بعد الإشارة",
+   "measured_standard_id": null,
+   "support_1": 0.94,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.53,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
+   "price_stale": false,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
+  },
+  {
+   "sym": "GMCI",
+   "frame": "D",
+   "tabs": [
+    "frame-picks",
+    "library",
+    "burst-full"
+   ],
+   "rules": [
+    "ICT-MIT-01"
+   ],
+   "authority": "measurement",
+   "price": null,
+   "bar_asof": "2026-12-29",
+   "entry": 1.4904,
+   "entry_kind": null,
+   "entry_date": null,
+   "entry_age_bars": null,
+   "dist_to_entry_pct": null,
+   "stop": 1.3861,
+   "t1": 1.66,
+   "t2": 1.76,
+   "resistance_1": null,
+   "resistance_source": null,
+   "resistance_far": null,
+   "setup": null,
+   "status": null,
+   "edge_pct": 1.153,
+   "name_ar": "جى إم سى",
+   "stop_dist_pct": 7.0,
+   "rule_tier": "مقاسة ومعدّية",
+   "_rule_rank": 0,
+   "rule_id_own": "ICT-MIT-01",
+   "merge_conflict_ar": [
+    {
+     "field": "entry",
+     "was": 1.46,
+     "now": 1.4904,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "stop",
+     "was": 1.2848,
+     "now": 1.3861,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 1.4904,
+     "now": 1.46,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 1.3861,
+     "now": 1.2848,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "t1",
+     "was": 1.66,
+     "now": 1.54,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    }
+   ],
+   "status_row": "مؤكد",
+   "rule_tier_own": "مقاسة ومعدّية",
+   "symbol_best_tier": "مش مقاسة",
+   "reject_reason_ar": "مفيش قاعدة رصدته",
+   "setup_rule_ar": null,
+   "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
+   "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
+   "corporate_status": "normal",
+   "levels_blocked": false,
+   "currency": "EGP",
+   "currency_source_ar": "symbol-flags.json usd_traded",
+   "in_indices": [],
+   "board": "main",
+   "board_note_ar": "board من symbol-flags.outside_main_board — nilex مش متفرّق عن main في المصدر",
+   "bar_last_trade_date": "2026-12-29",
+   "bar_fresh": true,
+   "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية 2026-12-29",
+   "status_row_source_ar": "مشتق من تير المكتبة v63: مقاسة ومعدّية -> مؤكد",
+   "rule_id": "ICT-MIT-01",
+   "rule_name_ar": "Mitigation",
+   "t": 13.45,
+   "n": 10644,
+   "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (ICT-MIT-01): test_edge_pct · t · n",
+   "rule_tier_own_was": "مش مقاسة",
+   "verdict_source_ar": "strategy-library v63 — tier القاعدة ICT-MIT-01 (مش من ملف المصدر)",
+   "status_row_was": "مرفوض",
+   "target_pct": 4.0,
+   "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
+   "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "resistance_far_touches": null,
+   "resistance_far_distance_pct": null,
+   "resistance_far_strength": null,
+   "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
+   "stop_touches": 2,
+   "stop_cap_exceeded": false,
+   "stop_cap_note_ar": null,
+   "measured_geometry": {
+    "stop_atr_mult": 2.5,
+    "stop_floor_pct": 2.0,
+    "exit_sessions": 10,
+    "target_pct": null,
+    "cost_pct": 1.0
+   },
+   "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 بأرضية 2% · بلا هدف · خروج زمني 10 جلسات · تكلفة 1% · MS-V12-CR0-CLEAN",
+   "geometry_rule_ar": "وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف",
+   "geometry_exit_rule_ar": "خروج زمني: إغلاق الجلسة العاشرة بعد الإشارة",
+   "measured_standard_id": null,
+   "support_1": 1.49,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.03,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
+   "price_stale": false,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
+  },
+  {
+   "sym": "KABO",
+   "frame": "D",
+   "tabs": [
+    "frame-picks",
+    "library",
+    "burst-full"
+   ],
+   "rules": [
+    "ICT-OB-01"
+   ],
+   "authority": "measurement",
+   "price": null,
+   "bar_asof": "2026-12-29",
+   "entry": 9.25,
+   "entry_kind": null,
+   "entry_date": null,
+   "entry_age_bars": null,
+   "dist_to_entry_pct": null,
+   "stop": 8.4308,
+   "t1": 10.17,
+   "t2": null,
+   "resistance_1": null,
+   "resistance_source": null,
+   "resistance_far": null,
+   "setup": null,
+   "status": null,
+   "edge_pct": 0.979,
+   "name_ar": "كابو",
+   "stop_dist_pct": 8.86,
+   "rule_tier": "مقاسة ومعدّية",
+   "_rule_rank": 0,
+   "rule_id_own": "ICT-OB-01",
+   "merge_conflict_ar": [
+    {
+     "field": "entry",
+     "was": 8.79,
+     "now": 9.25,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "stop",
+     "was": 7.8435,
+     "now": 8.4308,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 9.25,
+     "now": 8.79,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 8.4308,
+     "now": 7.8436,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "t1",
+     "was": 10.17,
+     "now": 8.9,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    }
+   ],
+   "status_row": "مؤكد",
+   "rule_tier_own": "مقاسة ومعدّية",
+   "symbol_best_tier": "مقاسة تحت العتبة",
+   "setup_rule_ar": "صندوق دارفاس",
+   "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
+   "edge_library_pct": 0.459,
+   "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
+   "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
+   "corporate_status": "normal",
+   "rules_fired": [
+    {
+     "rule_id": "three_soldiers",
+     "name_ar": "ثلاثة جنود بيض",
+     "edge_pct": -0.641,
+     "t": -7.85,
+     "n": 10576,
+     "tier_ar": "مقاسة سالبة"
+    }
+   ],
+   "levels_blocked": false,
+   "currency": "EGP",
+   "currency_source_ar": "symbol-flags.json usd_traded",
+   "in_indices": [
+    "EGX100",
+    "EGX70"
+   ],
+   "board": "main",
+   "board_note_ar": "board من symbol-flags.outside_main_board — nilex مش متفرّق عن main في المصدر",
+   "bar_last_trade_date": "2026-12-29",
+   "bar_fresh": true,
+   "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية 2026-12-29",
+   "status_row_source_ar": "مشتق من تير المكتبة v63: مقاسة ومعدّية -> مؤكد",
+   "rule_id": "ICT-OB-01",
+   "rule_name_ar": "أوردر بلوك صاعد",
+   "t": 10.58,
+   "n": 10962,
+   "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (ICT-OB-01): test_edge_pct · t · n",
+   "rule_tier_own_was": "مقاسة تحت العتبة",
+   "verdict_source_ar": "strategy-library v63 — tier القاعدة ICT-OB-01 (مش من ملف المصدر)",
+   "status_row_was": "مرشح",
+   "target_pct": 4.0,
+   "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
+   "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "resistance_far_touches": null,
+   "resistance_far_distance_pct": null,
+   "resistance_far_strength": null,
+   "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
+   "stop_touches": 2,
+   "stop_cap_exceeded": true,
+   "stop_cap_note_ar": "الوقف أبعد من ٨٪ من الدخول — الصف مش صالح كتوصية (المستويات معروضة للوصف)",
+   "measured_geometry": {
+    "stop_atr_mult": 2.5,
+    "stop_floor_pct": 2.0,
+    "exit_sessions": 10,
+    "target_pct": null,
+    "cost_pct": 1.0
+   },
+   "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 بأرضية 2% · بلا هدف · خروج زمني 10 جلسات · تكلفة 1% · MS-V12-CR0-CLEAN",
+   "geometry_rule_ar": "وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف",
+   "geometry_exit_rule_ar": "خروج زمني: إغلاق الجلسة العاشرة بعد الإشارة",
+   "measured_standard_id": null,
+   "support_1": 9.2,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -0.54,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
+   "price_stale": false,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
+  },
+  {
+   "sym": "KRDI",
+   "frame": "D",
+   "tabs": [
+    "library",
+    "burst-full"
+   ],
+   "rules": [
+    "WYCKOFF-SOS-01"
+   ],
+   "authority": "measurement",
+   "price": 0.336,
+   "bar_asof": "2026-12-29",
+   "entry": 0.336,
+   "entry_kind": null,
+   "entry_date": null,
+   "entry_age_bars": null,
+   "dist_to_entry_pct": 0.0,
+   "stop": 0.3155,
+   "t1": 0.3614,
+   "t2": 0.3697,
+   "resistance_1": null,
+   "resistance_source": null,
+   "resistance_far": null,
+   "setup": null,
+   "status": null,
+   "edge_pct": 0.825,
+   "name_ar": "نهر الخير للتنمية والأستثمار الزراعى والخدمات البيئية",
+   "stop_dist_pct": 6.1,
+   "rule_tier": "مقاسة ومعدّية",
+   "_rule_rank": 0,
+   "rule_id_own": "WYCKOFF-SOS-01",
+   "status_row": "مؤكد",
+   "rule_tier_own": "مقاسة ومعدّية",
+   "symbol_best_tier": "مش مقاسة",
+   "reject_reason_ar": "مفيش قاعدة رصدته",
+   "merge_conflict_ar": [
+    {
+     "field": "entry",
+     "was": 0.336,
+     "now": 0.325,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 0.3155,
+     "now": 0.305,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "t1",
+     "was": 0.3614,
+     "now": 0.341,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -2784,8 +4968,494 @@
     },
     {
      "field": "price",
-     "was": 170.18,
-     "now": 168.79,
+     "was": 0.336,
+     "now": 0.325,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    }
+   ],
+   "setup_rule_ar": null,
+   "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
+   "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
+   "corporate_status": "normal",
+   "levels_blocked": false,
+   "currency": "EGP",
+   "currency_source_ar": "symbol-flags.json usd_traded",
+   "in_indices": [],
+   "board": "main",
+   "board_note_ar": "board من symbol-flags.outside_main_board — nilex مش متفرّق عن main في المصدر",
+   "bar_last_trade_date": "2026-12-29",
+   "bar_fresh": true,
+   "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية 2026-12-29",
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من تير المكتبة v63: مقاسة ومعدّية -> مؤكد",
+   "rule_id": "WYCKOFF-SOS-01",
+   "rule_name_ar": "شمعة اتساع بحجم فوق قمة ١٠ جلسات — تعريفنا",
+   "t": 4.65,
+   "n": 4218,
+   "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (WYCKOFF-SOS-01): test_edge_pct · t · n",
+   "rule_tier_own_was": "مش مقاسة",
+   "verdict_source_ar": "strategy-library v63 — tier القاعدة WYCKOFF-SOS-01 (مش من ملف المصدر)",
+   "status_row_was": "مرفوض",
+   "target_pct": 4.0,
+   "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
+   "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "resistance_far_touches": null,
+   "resistance_far_distance_pct": null,
+   "resistance_far_strength": null,
+   "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
+   "stop_touches": 2,
+   "stop_cap_exceeded": false,
+   "stop_cap_note_ar": null,
+   "measured_geometry": {
+    "stop_atr_mult": 2.5,
+    "stop_floor_pct": 2.0,
+    "exit_sessions": 10,
+    "target_pct": null,
+    "cost_pct": 1.0
+   },
+   "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف · بلا هدف سعري · خروج زمني بعد 10 جلسات · تكلفة 1% ذهاب وعودة · t محسوب cluster-robust (CR0) — المعيار MS-V12-CR0-CLEAN",
+   "geometry_rule_ar": "وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف",
+   "geometry_exit_rule_ar": "خروج زمني: إغلاق الجلسة العاشرة بعد الإشارة",
+   "measured_standard_id": "MS-V12-CR0-CLEAN",
+   "support_1": 0.335,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -0.3,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
+   "price_stale": false,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
+  },
+  {
+   "sym": "MEPA",
+   "frame": "D",
+   "tabs": [
+    "frame-picks",
+    "library",
+    "burst-full"
+   ],
+   "rules": [
+    "ICT-MIT-01"
+   ],
+   "authority": "measurement",
+   "price": null,
+   "bar_asof": "2026-12-29",
+   "entry": 1.33,
+   "entry_kind": null,
+   "entry_date": null,
+   "entry_age_bars": null,
+   "dist_to_entry_pct": null,
+   "stop": 1.2388,
+   "t1": 1.47,
+   "t2": 1.54,
+   "resistance_1": null,
+   "resistance_source": null,
+   "resistance_far": null,
+   "setup": null,
+   "status": null,
+   "edge_pct": 1.153,
+   "name_ar": "العبوات الطبية",
+   "stop_dist_pct": 6.86,
+   "rule_tier": "مقاسة ومعدّية",
+   "_rule_rank": 0,
+   "rule_id_own": "ICT-MIT-01",
+   "merge_conflict_ar": [
+    {
+     "field": "entry",
+     "was": 1.32,
+     "now": 1.33,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "stop",
+     "was": 1.2165,
+     "now": 1.2388,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 1.33,
+     "now": 1.32,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 1.2388,
+     "now": 1.2164,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "t1",
+     "was": 1.47,
+     "now": 1.34,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    }
+   ],
+   "status_row": "مؤكد",
+   "rule_tier_own": "مقاسة ومعدّية",
+   "symbol_best_tier": "مش مقاسة",
+   "reject_reason_ar": "مفيش قاعدة رصدته",
+   "setup_rule_ar": null,
+   "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
+   "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
+   "corporate_status": "normal",
+   "rules_fired": [
+    {
+     "rule_id": "inside_break",
+     "name_ar": "اختراق شمعة داخلية",
+     "edge_pct": 0.388,
+     "t": 2.53,
+     "n": 9770,
+     "tier_ar": "مقاسة تحت العتبة"
+    }
+   ],
+   "levels_blocked": false,
+   "currency": "EGP",
+   "currency_source_ar": "symbol-flags.json usd_traded",
+   "in_indices": [
+    "EGX100",
+    "EGX70"
+   ],
+   "board": "main",
+   "board_note_ar": "board من symbol-flags.outside_main_board — nilex مش متفرّق عن main في المصدر",
+   "bar_last_trade_date": "2026-12-29",
+   "bar_fresh": true,
+   "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية 2026-12-29",
+   "status_row_source_ar": "مشتق من تير المكتبة v63: مقاسة ومعدّية -> مؤكد",
+   "rule_id": "ICT-MIT-01",
+   "rule_name_ar": "Mitigation",
+   "t": 13.45,
+   "n": 10644,
+   "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (ICT-MIT-01): test_edge_pct · t · n",
+   "rule_tier_own_was": "مش مقاسة",
+   "verdict_source_ar": "strategy-library v63 — tier القاعدة ICT-MIT-01 (مش من ملف المصدر)",
+   "status_row_was": "مرفوض",
+   "target_pct": 4.0,
+   "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
+   "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "resistance_far_touches": null,
+   "resistance_far_distance_pct": null,
+   "resistance_far_strength": null,
+   "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
+   "stop_touches": 3,
+   "stop_cap_exceeded": false,
+   "stop_cap_note_ar": null,
+   "measured_geometry": {
+    "stop_atr_mult": 2.5,
+    "stop_floor_pct": 2.0,
+    "exit_sessions": 10,
+    "target_pct": null,
+    "cost_pct": 1.0
+   },
+   "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 بأرضية 2% · بلا هدف · خروج زمني 10 جلسات · تكلفة 1% · MS-V12-CR0-CLEAN",
+   "geometry_rule_ar": "وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف",
+   "geometry_exit_rule_ar": "خروج زمني: إغلاق الجلسة العاشرة بعد الإشارة",
+   "measured_standard_id": null,
+   "support_1": 1.31,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -1.5,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
+   "price_stale": false,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
+  },
+  {
+   "sym": "MTIE",
+   "frame": "D",
+   "tabs": [
+    "library",
+    "burst-full"
+   ],
+   "rules": [
+    "ICT-OB-01"
+   ],
+   "authority": "measurement",
+   "price": 6.65,
+   "bar_asof": "2026-12-29",
+   "entry": 6.65,
+   "entry_kind": null,
+   "entry_date": null,
+   "entry_age_bars": null,
+   "dist_to_entry_pct": 0.0,
+   "stop": 6.1706,
+   "t1": 7.17,
+   "t2": 7.625,
+   "resistance_1": null,
+   "resistance_source": null,
+   "resistance_far": null,
+   "setup": null,
+   "status": null,
+   "edge_pct": 0.979,
+   "name_ar": "إم تي أي",
+   "stop_dist_pct": 7.21,
+   "rule_tier": "مقاسة ومعدّية",
+   "_rule_rank": 0,
+   "rule_id_own": "ICT-OB-01",
+   "status_row": "مؤكد",
+   "rule_tier_own": "مقاسة ومعدّية",
+   "symbol_best_tier": "مش مقاسة",
+   "reject_reason_ar": "مفيش قاعدة رصدته",
+   "merge_conflict_ar": [
+    {
+     "field": "entry",
+     "was": 6.65,
+     "now": 6.46,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 6.1706,
+     "now": 5.7886,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "t1",
+     "was": 7.17,
+     "now": 6.6,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "price",
+     "was": 6.65,
+     "now": 6.46,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    }
+   ],
+   "setup_rule_ar": null,
+   "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
+   "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
+   "corporate_status": "normal",
+   "levels_blocked": false,
+   "currency": "EGP",
+   "currency_source_ar": "symbol-flags.json usd_traded",
+   "in_indices": [
+    "EGX100",
+    "EGX33",
+    "EGX70"
+   ],
+   "board": "main",
+   "board_note_ar": "board من symbol-flags.outside_main_board — nilex مش متفرّق عن main في المصدر",
+   "bar_last_trade_date": "2026-12-29",
+   "bar_fresh": true,
+   "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية 2026-12-29",
+   "below_stop": false,
+   "status_row_source_ar": "مشتق من تير المكتبة v63: مقاسة ومعدّية -> مؤكد",
+   "rule_id": "ICT-OB-01",
+   "rule_name_ar": "أوردر بلوك صاعد",
+   "t": 10.58,
+   "n": 10962,
+   "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (ICT-OB-01): test_edge_pct · t · n",
+   "rule_tier_own_was": "مش مقاسة",
+   "verdict_source_ar": "strategy-library v63 — tier القاعدة ICT-OB-01 (مش من ملف المصدر)",
+   "status_row_was": "مرفوض",
+   "target_pct": 4.0,
+   "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
+   "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "resistance_far_touches": null,
+   "resistance_far_distance_pct": null,
+   "resistance_far_strength": null,
+   "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
+   "stop_touches": 3,
+   "stop_cap_exceeded": false,
+   "stop_cap_note_ar": null,
+   "measured_geometry": {
+    "stop_atr_mult": 2.5,
+    "stop_floor_pct": 2.0,
+    "exit_sessions": 10,
+    "target_pct": null,
+    "cost_pct": 1.0
+   },
+   "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 بأرضية 2% · بلا هدف · خروج زمني 10 جلسات · تكلفة 1% · MS-V12-CR0-CLEAN",
+   "geometry_rule_ar": "وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف",
+   "geometry_exit_rule_ar": "خروج زمني: إغلاق الجلسة العاشرة بعد الإشارة",
+   "measured_standard_id": null,
+   "support_1": 6.46,
+   "support_1_touches": 3,
+   "support_1_distance_pct": -2.86,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
+   "price_stale": false,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
+  },
+  {
+   "sym": "ORHD",
+   "frame": "D",
+   "tabs": [
+    "library",
+    "burst-full"
+   ],
+   "rules": [
+    "ICT-OB-01"
+   ],
+   "authority": "measurement",
+   "price": 10.26,
+   "bar_asof": "2026-12-29",
+   "entry": 10.26,
+   "entry_kind": null,
+   "entry_date": null,
+   "entry_age_bars": null,
+   "dist_to_entry_pct": 0.0,
+   "stop": 9.665,
+   "t1": 11.4,
+   "t2": 12.0476,
+   "resistance_1": null,
+   "resistance_source": null,
+   "resistance_far": null,
+   "setup": null,
+   "status": null,
+   "edge_pct": 0.979,
+   "name_ar": "اوراسكوم للتنمية مصر",
+   "stop_dist_pct": 5.8,
+   "rule_tier": "مقاسة ومعدّية",
+   "_rule_rank": 0,
+   "rule_id_own": "ICT-OB-01",
+   "status_row": "مؤكد",
+   "rule_tier_own": "مقاسة ومعدّية",
+   "symbol_best_tier": "مش مقاسة",
+   "reject_reason_ar": "مفيش قاعدة رصدته",
+   "merge_conflict_ar": [
+    {
+     "field": "entry",
+     "was": 10.26,
+     "now": 10.15,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 9.665,
+     "now": 9.4161,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "t1",
+     "was": 11.4,
+     "now": 10.25,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "price",
+     "was": 10.26,
+     "now": 10.15,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -2823,12 +5493,202 @@
    "bar_fresh": true,
    "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية 2026-12-29",
    "below_stop": false,
-   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض",
-   "rule_id": null,
-   "rule_name_ar": null,
-   "t": null,
-   "n": null,
-   "rule_note_ar": "القاعدة double_bottom مش موجودة في strategy-library — مفيش حافة مقاسة لها، فالحالة مش مقاسة -> مرفوض",
+   "status_row_source_ar": "مشتق من تير المكتبة v63: مقاسة ومعدّية -> مؤكد",
+   "rule_id": "ICT-OB-01",
+   "rule_name_ar": "أوردر بلوك صاعد",
+   "t": 10.58,
+   "n": 10962,
+   "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (ICT-OB-01): test_edge_pct · t · n",
+   "rule_tier_own_was": "مش مقاسة",
+   "verdict_source_ar": "strategy-library v63 — tier القاعدة ICT-OB-01 (مش من ملف المصدر)",
+   "status_row_was": "مرفوض",
+   "target_pct": 4.0,
+   "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
+   "resistance_1_touches": null,
+   "resistance_1_distance_pct": null,
+   "resistance_1_strength": null,
+   "resistance_1_strength_reason_ar": null,
+   "resistance_far_touches": null,
+   "resistance_far_distance_pct": null,
+   "resistance_far_strength": null,
+   "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
+   "stop_touches": 2,
+   "stop_cap_exceeded": false,
+   "stop_cap_note_ar": null,
+   "measured_geometry": {
+    "stop_atr_mult": 2.5,
+    "stop_floor_pct": 2.0,
+    "exit_sessions": 10,
+    "target_pct": null,
+    "cost_pct": 1.0
+   },
+   "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 بأرضية 2% · بلا هدف · خروج زمني 10 جلسات · تكلفة 1% · MS-V12-CR0-CLEAN",
+   "geometry_rule_ar": "وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف",
+   "geometry_exit_rule_ar": "خروج زمني: إغلاق الجلسة العاشرة بعد الإشارة",
+   "measured_standard_id": null,
+   "support_1": 10.09,
+   "support_1_touches": 4,
+   "support_1_distance_pct": -1.66,
+   "support_1_strength": "متوسطة",
+   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
+   "price_stale": false,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
+  },
+  {
+   "sym": "ORWE",
+   "frame": "D",
+   "tabs": [
+    "frame-picks",
+    "library",
+    "burst-full"
+   ],
+   "rules": [
+    "ICT-MIT-01"
+   ],
+   "authority": "measurement",
+   "price": null,
+   "bar_asof": "2026-12-29",
+   "entry": 23.28,
+   "entry_kind": null,
+   "entry_date": null,
+   "entry_age_bars": null,
+   "dist_to_entry_pct": null,
+   "stop": 22.0941,
+   "t1": 25.0,
+   "t2": 25.66,
+   "resistance_1": null,
+   "resistance_source": null,
+   "resistance_far": null,
+   "setup": null,
+   "status": null,
+   "edge_pct": 1.153,
+   "name_ar": "النساجون الشرقيون",
+   "stop_dist_pct": 5.09,
+   "rule_tier": "مقاسة ومعدّية",
+   "_rule_rank": 0,
+   "rule_id_own": "ICT-MIT-01",
+   "merge_conflict_ar": [
+    {
+     "field": "entry",
+     "was": 23.12,
+     "now": 23.28,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "stop",
+     "was": 21.6128,
+     "now": 22.0941,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 23.28,
+     "now": 23.12,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 22.0941,
+     "now": 21.6129,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "t1",
+     "was": 25.0,
+     "now": 23.22,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-29",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-29"
+     },
+     "resolved": "kept_newer_bar"
+    }
+   ],
+   "status_row": "مؤكد",
+   "rule_tier_own": "مقاسة ومعدّية",
+   "symbol_best_tier": "مش مقاسة",
+   "reject_reason_ar": "مفيش قاعدة رصدته",
+   "setup_rule_ar": null,
+   "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
+   "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
+   "corporate_status": "normal",
+   "rules_fired": [
+    {
+     "rule_id": "inside_break",
+     "name_ar": "اختراق شمعة داخلية",
+     "edge_pct": 0.388,
+     "t": 2.53,
+     "n": 9770,
+     "tier_ar": "مقاسة تحت العتبة"
+    }
+   ],
+   "levels_blocked": false,
+   "currency": "EGP",
+   "currency_source_ar": "symbol-flags.json usd_traded",
+   "in_indices": [
+    "EGX100",
+    "EGX33",
+    "EGX70"
+   ],
+   "board": "main",
+   "board_note_ar": "board من symbol-flags.outside_main_board — nilex مش متفرّق عن main في المصدر",
+   "bar_last_trade_date": "2026-12-29",
+   "bar_fresh": true,
+   "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية 2026-12-29",
+   "status_row_source_ar": "مشتق من تير المكتبة v63: مقاسة ومعدّية -> مؤكد",
+   "rule_id": "ICT-MIT-01",
+   "rule_name_ar": "Mitigation",
+   "t": 13.45,
+   "n": 10644,
+   "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (ICT-MIT-01): test_edge_pct · t · n",
+   "rule_tier_own_was": "مش مقاسة",
+   "verdict_source_ar": "strategy-library v63 — tier القاعدة ICT-MIT-01 (مش من ملف المصدر)",
+   "status_row_was": "مرفوض",
+   "target_pct": 4.0,
+   "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
    "resistance_1_touches": null,
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
@@ -2840,293 +5700,20 @@
    "stop_touches": 3,
    "stop_cap_exceeded": false,
    "stop_cap_note_ar": null,
-   "measured_geometry": null,
-   "geometry_basis_ar": "القاعدة double_bottom مش عندها هندسة مقاسة في strategy-library",
-   "geometry_rule_ar": null,
-   "geometry_exit_rule_ar": null,
+   "measured_geometry": {
+    "stop_atr_mult": 2.5,
+    "stop_floor_pct": 2.0,
+    "exit_sessions": 10,
+    "target_pct": null,
+    "cost_pct": 1.0
+   },
+   "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 بأرضية 2% · بلا هدف · خروج زمني 10 جلسات · تكلفة 1% · MS-V12-CR0-CLEAN",
+   "geometry_rule_ar": "وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف",
+   "geometry_exit_rule_ar": "خروج زمني: إغلاق الجلسة العاشرة بعد الإشارة",
    "measured_standard_id": null,
-   "support_1": 167.03,
-   "support_1_touches": 4,
+   "support_1": 23.01,
+   "support_1_touches": 6,
    "support_1_distance_pct": -1.16,
-   "support_1_strength": "متوسطة",
-   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
-   "price_stale": false,
-   "recommendation_ok": false,
-   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
-  },
-  {
-   "sym": "MICH",
-   "frame": "D",
-   "tabs": [
-    "bottom",
-    "burst-full"
-   ],
-   "rules": [
-    "double_bottom"
-   ],
-   "authority": "measurement",
-   "price": 42.2,
-   "bar_asof": "2026-12-29",
-   "entry": 41.4381,
-   "entry_kind": "breakout_level",
-   "entry_date": null,
-   "entry_age_bars": 0,
-   "dist_to_entry_pct": 1.84,
-   "stop": 37.2881,
-   "t1": 42.8,
-   "t2": 43.24,
-   "resistance_1": null,
-   "resistance_source": null,
-   "resistance_far": null,
-   "setup": null,
-   "status": "متفعّل",
-   "edge_pct": null,
-   "name_ar": "مصر لصناعة الكيماويات",
-   "stop_dist_pct": 10.01,
-   "_rule_rank": 0,
-   "rule_id_own": "double_bottom",
-   "status_row": "مرفوض",
-   "rule_tier": "مش مقاسة",
-   "rule_tier_own": "مش مقاسة",
-   "symbol_best_tier": "مش مقاسة",
-   "reject_reason_ar": "مفيش قاعدة رصدته",
-   "merge_conflict_ar": [
-    {
-     "field": "entry",
-     "was": 41.4381,
-     "now": 41.14,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "stop",
-     "was": 37.2881,
-     "now": 37.015,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "t1",
-     "was": 42.8,
-     "now": 41.98,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 42.2,
-     "now": 41.14,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-28",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    }
-   ],
-   "setup_rule_ar": null,
-   "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
-   "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
-   "corporate_status": "normal",
-   "levels_blocked": false,
-   "currency": "EGP",
-   "currency_source_ar": "symbol-flags.json usd_traded",
-   "in_indices": [],
-   "board": "main",
-   "board_note_ar": "board من symbol-flags.outside_main_board — nilex مش متفرّق عن main في المصدر",
-   "bar_last_trade_date": "2026-12-29",
-   "bar_fresh": true,
-   "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية 2026-12-29",
-   "below_stop": false,
-   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض",
-   "rule_id": null,
-   "rule_name_ar": null,
-   "t": null,
-   "n": null,
-   "rule_note_ar": "القاعدة double_bottom مش موجودة في strategy-library — مفيش حافة مقاسة لها، فالحالة مش مقاسة -> مرفوض",
-   "resistance_1_touches": null,
-   "resistance_1_distance_pct": null,
-   "resistance_1_strength": null,
-   "resistance_1_strength_reason_ar": null,
-   "resistance_far_touches": null,
-   "resistance_far_distance_pct": null,
-   "resistance_far_strength": null,
-   "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
-   "stop_touches": 4,
-   "stop_cap_exceeded": true,
-   "stop_cap_note_ar": "الوقف أبعد من ٨٪ من الدخول — الصف مش صالح كتوصية (المستويات معروضة للوصف)",
-   "measured_geometry": null,
-   "geometry_basis_ar": "القاعدة double_bottom مش عندها هندسة مقاسة في strategy-library",
-   "geometry_rule_ar": null,
-   "geometry_exit_rule_ar": null,
-   "measured_standard_id": null,
-   "support_1": 40.5,
-   "support_1_touches": 3,
-   "support_1_distance_pct": -2.26,
-   "support_1_strength": "متوسطة",
-   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
-   "price_stale": false,
-   "recommendation_ok": false,
-   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
-  },
-  {
-   "sym": "NCCW",
-   "frame": "D",
-   "tabs": [
-    "bottom",
-    "burst-full"
-   ],
-   "rules": [
-    "symtri"
-   ],
-   "authority": "measurement",
-   "price": 5.59,
-   "bar_asof": "2026-12-29",
-   "entry": 5.4804,
-   "entry_kind": "breakout_level",
-   "entry_date": null,
-   "entry_age_bars": 0,
-   "dist_to_entry_pct": 2.0,
-   "stop": 4.9179,
-   "t1": 5.6917,
-   "t2": 5.7583,
-   "resistance_1": null,
-   "resistance_source": null,
-   "resistance_far": null,
-   "setup": null,
-   "status": "متفعّل",
-   "edge_pct": null,
-   "name_ar": "النصر للأعمال المدنية",
-   "stop_dist_pct": 10.26,
-   "_rule_rank": 0,
-   "rule_id_own": "symtri",
-   "status_row": "مرفوض",
-   "rule_tier": "مش مقاسة",
-   "rule_tier_own": "مش مقاسة",
-   "symbol_best_tier": "مش مقاسة",
-   "reject_reason_ar": "مفيش قاعدة رصدته",
-   "merge_conflict_ar": [
-    {
-     "field": "entry",
-     "was": 5.4804,
-     "now": 5.33,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "stop",
-     "was": 4.9179,
-     "now": 4.7907,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "t1",
-     "was": 5.6917,
-     "now": 5.5,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 5.59,
-     "now": 5.33,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-28",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    }
-   ],
-   "setup_rule_ar": null,
-   "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
-   "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
-   "corporate_status": "normal",
-   "levels_blocked": false,
-   "currency": "EGP",
-   "currency_source_ar": "symbol-flags.json usd_traded",
-   "in_indices": [
-    "EGX100",
-    "EGX70"
-   ],
-   "board": "main",
-   "board_note_ar": "board من symbol-flags.outside_main_board — nilex مش متفرّق عن main في المصدر",
-   "bar_last_trade_date": "2026-12-29",
-   "bar_fresh": true,
-   "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية 2026-12-29",
-   "below_stop": false,
-   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض",
-   "rule_id": null,
-   "rule_name_ar": null,
-   "t": null,
-   "n": null,
-   "rule_note_ar": "القاعدة symtri مش موجودة في strategy-library — مفيش حافة مقاسة لها، فالحالة مش مقاسة -> مرفوض",
-   "resistance_1_touches": null,
-   "resistance_1_distance_pct": null,
-   "resistance_1_strength": null,
-   "resistance_1_strength_reason_ar": null,
-   "resistance_far_touches": null,
-   "resistance_far_distance_pct": null,
-   "resistance_far_strength": null,
-   "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
-   "stop_touches": 2,
-   "stop_cap_exceeded": true,
-   "stop_cap_note_ar": "الوقف أبعد من ٨٪ من الدخول — الصف مش صالح كتوصية (المستويات معروضة للوصف)",
-   "measured_geometry": null,
-   "geometry_basis_ar": "القاعدة symtri مش عندها هندسة مقاسة في strategy-library",
-   "geometry_rule_ar": null,
-   "geometry_exit_rule_ar": null,
-   "measured_standard_id": null,
-   "support_1": 5.45,
-   "support_1_touches": 5,
-   "support_1_distance_pct": -0.55,
    "support_1_strength": "قوية",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
@@ -3134,152 +5721,76 @@
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
   },
   {
-   "sym": "PHGC",
+   "sym": "RACC",
    "frame": "D",
    "tabs": [
-    "bottom",
+    "frame-picks",
+    "library",
     "burst-full"
    ],
    "rules": [
-    "double_bottom"
+    "ICT-MIT-01"
    ],
    "authority": "measurement",
-   "price": 0.08,
+   "price": null,
    "bar_asof": "2026-12-29",
-   "entry": 0.08,
-   "entry_kind": "breakout_level",
+   "entry": 8.27,
+   "entry_kind": null,
    "entry_date": null,
-   "entry_age_bars": 0,
-   "dist_to_entry_pct": 0.0,
-   "stop": 0.0737,
-   "t1": 0.082,
-   "t2": 0.083,
+   "entry_age_bars": null,
+   "dist_to_entry_pct": null,
+   "stop": 7.7789,
+   "t1": 9.03,
+   "t2": 9.41,
    "resistance_1": null,
    "resistance_source": null,
    "resistance_far": null,
    "setup": null,
-   "status": "متفعّل",
-   "edge_pct": null,
-   "name_ar": "بريميم هيلثكير جروب",
-   "stop_dist_pct": 7.88,
+   "status": null,
+   "edge_pct": 1.153,
+   "name_ar": "راية لخدمات مراكز الاتصالات",
+   "stop_dist_pct": 5.94,
+   "rule_tier": "مقاسة ومعدّية",
    "_rule_rank": 0,
-   "rule_id_own": "double_bottom",
-   "status_row": "مرفوض",
-   "rule_tier": "مش مقاسة",
-   "rule_tier_own": "مقاسة ومعدّية",
-   "symbol_best_tier": "مقاسة ومعدّية",
-   "merge_conflict_ar": [
-    {
-     "field": "t1",
-     "was": 0.082,
-     "now": 0.081,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-28",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    }
-   ],
-   "setup_rule_ar": "أوردر بلوك صاعد",
-   "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
-   "edge_library_pct": 0.979,
-   "edge_note_ar": "حافة المكتبة المقاسة (test_edge_pct) — مش الفرق عن السوق",
-   "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
-   "corporate_status": "normal",
-   "levels_blocked": false,
-   "currency": "EGP",
-   "currency_source_ar": "symbol-flags.json usd_traded",
-   "in_indices": [],
-   "board": "main",
-   "board_note_ar": "board من symbol-flags.outside_main_board — nilex مش متفرّق عن main في المصدر",
-   "bar_last_trade_date": "2026-12-29",
-   "bar_fresh": true,
-   "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية 2026-12-29",
-   "below_stop": false,
-   "status_row_source_ar": "مشتق من rule_tier: مقاسة ومعدّية -> مؤكد",
-   "rule_id": null,
-   "rule_name_ar": null,
-   "t": null,
-   "n": null,
-   "rule_note_ar": "القاعدة double_bottom مش موجودة في strategy-library — مفيش حافة مقاسة لها، فالحالة مش مقاسة -> مرفوض",
-   "resistance_1_touches": null,
-   "resistance_1_distance_pct": null,
-   "resistance_1_strength": null,
-   "resistance_1_strength_reason_ar": null,
-   "resistance_far_touches": null,
-   "resistance_far_distance_pct": null,
-   "resistance_far_strength": null,
-   "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
-   "stop_touches": 1,
-   "stop_cap_exceeded": false,
-   "stop_cap_note_ar": null,
-   "measured_geometry": null,
-   "geometry_basis_ar": "القاعدة double_bottom مش عندها هندسة مقاسة في strategy-library",
-   "geometry_rule_ar": null,
-   "geometry_exit_rule_ar": null,
-   "measured_standard_id": null,
-   "support_1": 0.078,
-   "support_1_touches": 2,
-   "support_1_distance_pct": -2.5,
-   "support_1_strength": "ضعيفة",
-   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
-   "price_stale": false,
-   "recommendation_ok": false,
-   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
-  },
-  {
-   "sym": "SMFR",
-   "frame": "D",
-   "tabs": [
-    "bottom",
-    "burst-full"
-   ],
-   "rules": [
-    "ihs"
-   ],
-   "authority": "measurement",
-   "price": 205.55,
-   "bar_asof": "2026-12-29",
-   "entry": 203.5,
-   "entry_kind": "breakout_level",
-   "entry_date": null,
-   "entry_age_bars": 0,
-   "dist_to_entry_pct": 1.01,
-   "stop": 186.3071,
-   "t1": 210.31,
-   "t2": 214.0,
-   "resistance_1": null,
-   "resistance_source": null,
-   "resistance_far": null,
-   "setup": null,
-   "status": "متفعّل",
-   "edge_pct": null,
-   "name_ar": "ايجيفرت",
-   "stop_dist_pct": 8.45,
-   "_rule_rank": 0,
-   "rule_id_own": "ihs",
-   "status_row": "مرفوض",
-   "rule_tier": "مش مقاسة",
-   "rule_tier_own": "مش مقاسة",
-   "symbol_best_tier": "مش مقاسة",
-   "reject_reason_ar": "مفيش قاعدة رصدته",
+   "rule_id_own": "ICT-MIT-01",
    "merge_conflict_ar": [
     {
      "field": "entry",
-     "was": 203.5,
-     "now": 203.36,
+     "was": 8.23,
+     "now": 8.27,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "stop",
+     "was": 7.6585,
+     "now": 7.7789,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 8.27,
+     "now": 8.23,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -3289,8 +5800,8 @@
     },
     {
      "field": "stop",
-     "was": 186.3071,
-     "now": 185.41,
+     "was": 7.7789,
+     "now": 7.6586,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -3300,19 +5811,8 @@
     },
     {
      "field": "t1",
-     "was": 210.31,
-     "now": 216.0,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 205.55,
-     "now": 203.36,
+     "was": 9.03,
+     "now": 8.39,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -3332,26 +5832,46 @@
      "resolved": "kept_newer_bar"
     }
    ],
+   "status_row": "مؤكد",
+   "rule_tier_own": "مقاسة ومعدّية",
+   "symbol_best_tier": "مش مقاسة",
+   "reject_reason_ar": "مفيش قاعدة رصدته",
    "setup_rule_ar": null,
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
    "corporate_status": "normal",
+   "rules_fired": [
+    {
+     "rule_id": "three_soldiers",
+     "name_ar": "ثلاثة جنود بيض",
+     "edge_pct": -0.641,
+     "t": -7.85,
+     "n": 10576,
+     "tier_ar": "مقاسة سالبة"
+    }
+   ],
    "levels_blocked": false,
    "currency": "EGP",
    "currency_source_ar": "symbol-flags.json usd_traded",
-   "in_indices": [],
+   "in_indices": [
+    "EGX33"
+   ],
    "board": "main",
    "board_note_ar": "board من symbol-flags.outside_main_board — nilex مش متفرّق عن main في المصدر",
    "bar_last_trade_date": "2026-12-29",
    "bar_fresh": true,
    "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية 2026-12-29",
-   "below_stop": false,
-   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض",
-   "rule_id": null,
-   "rule_name_ar": null,
-   "t": null,
-   "n": null,
-   "rule_note_ar": "القاعدة ihs مش موجودة في strategy-library — مفيش حافة مقاسة لها، فالحالة مش مقاسة -> مرفوض",
+   "status_row_source_ar": "مشتق من تير المكتبة v63: مقاسة ومعدّية -> مؤكد",
+   "rule_id": "ICT-MIT-01",
+   "rule_name_ar": "Mitigation",
+   "t": 13.45,
+   "n": 10644,
+   "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (ICT-MIT-01): test_edge_pct · t · n",
+   "rule_tier_own_was": "مش مقاسة",
+   "verdict_source_ar": "strategy-library v63 — tier القاعدة ICT-MIT-01 (مش من ملف المصدر)",
+   "status_row_was": "مرفوض",
+   "target_pct": 4.0,
+   "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
    "resistance_1_touches": null,
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
@@ -3360,17 +5880,23 @@
    "resistance_far_distance_pct": null,
    "resistance_far_strength": null,
    "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
-   "stop_touches": 2,
-   "stop_cap_exceeded": true,
-   "stop_cap_note_ar": "الوقف أبعد من ٨٪ من الدخول — الصف مش صالح كتوصية (المستويات معروضة للوصف)",
-   "measured_geometry": null,
-   "geometry_basis_ar": "القاعدة ihs مش عندها هندسة مقاسة في strategy-library",
-   "geometry_rule_ar": null,
-   "geometry_exit_rule_ar": null,
+   "stop_touches": 3,
+   "stop_cap_exceeded": false,
+   "stop_cap_note_ar": null,
+   "measured_geometry": {
+    "stop_atr_mult": 2.5,
+    "stop_floor_pct": 2.0,
+    "exit_sessions": 10,
+    "target_pct": null,
+    "cost_pct": 1.0
+   },
+   "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 بأرضية 2% · بلا هدف · خروج زمني 10 جلسات · تكلفة 1% · MS-V12-CR0-CLEAN",
+   "geometry_rule_ar": "وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف",
+   "geometry_exit_rule_ar": "خروج زمني: إغلاق الجلسة العاشرة بعد الإشارة",
    "measured_standard_id": null,
-   "support_1": 202,
+   "support_1": 8,
    "support_1_touches": 4,
-   "support_1_distance_pct": -0.74,
+   "support_1_distance_pct": -3.26,
    "support_1_strength": "متوسطة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
@@ -3378,46 +5904,76 @@
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-29"
   },
   {
-   "sym": "TAQA",
+   "sym": "SVCE",
    "frame": "D",
    "tabs": [
-    "bottom",
+    "frame-picks",
+    "library",
     "burst-full"
    ],
    "rules": [
-    "double_bottom"
+    "ICT-MIT-01"
    ],
    "authority": "measurement",
-   "price": 13.67,
+   "price": null,
    "bar_asof": "2026-12-29",
-   "entry": 13.6,
-   "entry_kind": "breakout_level",
+   "entry": 8.68,
+   "entry_kind": null,
    "entry_date": null,
-   "entry_age_bars": 0,
-   "dist_to_entry_pct": 0.51,
-   "stop": 12.5357,
-   "t1": 13.74,
-   "t2": 14.01,
+   "entry_age_bars": null,
+   "dist_to_entry_pct": null,
+   "stop": 8.0693,
+   "t1": 9.47,
+   "t2": 9.81,
    "resistance_1": null,
    "resistance_source": null,
    "resistance_far": null,
    "setup": null,
-   "status": "متفعّل",
-   "edge_pct": null,
-   "name_ar": "طاقة عربية ش.م.م",
-   "stop_dist_pct": 7.83,
+   "status": null,
+   "edge_pct": 1.153,
+   "name_ar": "جنوب الوادي للاسمنت",
+   "stop_dist_pct": 7.04,
+   "rule_tier": "مقاسة ومعدّية",
    "_rule_rank": 0,
-   "rule_id_own": "double_bottom",
-   "status_row": "مرفوض",
-   "rule_tier": "مش مقاسة",
-   "rule_tier_own": "مش مقاسة",
-   "symbol_best_tier": "مش مقاسة",
-   "reject_reason_ar": "مفيش قاعدة رصدته",
+   "rule_id_own": "ICT-MIT-01",
    "merge_conflict_ar": [
     {
      "field": "entry",
-     "was": 13.6,
-     "now": 13.25,
+     "was": 8.6,
+     "now": 8.68,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "stop",
+     "was": 7.8802,
+     "now": 8.0693,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-28",
+     "now": "2026-12-29",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-29",
+      "kept": "2026-12-28"
+     },
+     "resolved": "newer_bar_wins"
+    },
+    {
+     "field": "entry",
+     "was": 8.68,
+     "now": 8.6,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -3427,8 +5983,8 @@
     },
     {
      "field": "stop",
-     "was": 12.5357,
-     "now": 12.2732,
+     "was": 8.0693,
+     "now": 7.8804,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -3438,19 +5994,8 @@
     },
     {
      "field": "t1",
-     "was": 13.74,
-     "now": 13.47,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 13.67,
-     "now": 13.25,
+     "was": 9.47,
+     "now": 8.75,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -3470,6 +6015,10 @@
      "resolved": "kept_newer_bar"
     }
    ],
+   "status_row": "مؤكد",
+   "rule_tier_own": "مقاسة ومعدّية",
+   "symbol_best_tier": "مش مقاسة",
+   "reject_reason_ar": "مفيش قاعدة رصدته",
    "setup_rule_ar": null,
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
@@ -3486,13 +6035,17 @@
    "bar_last_trade_date": "2026-12-29",
    "bar_fresh": true,
    "bar_session_note_ar": "الشمعة على 2026-12-29 · آخر شمعة تداول فعلية 2026-12-29",
-   "below_stop": false,
-   "status_row_source_ar": "مشتق من rule_tier: مش مقاسة -> مرفوض",
-   "rule_id": null,
-   "rule_name_ar": null,
-   "t": null,
-   "n": null,
-   "rule_note_ar": "القاعدة double_bottom مش موجودة في strategy-library — مفيش حافة مقاسة لها، فالحالة مش مقاسة -> مرفوض",
+   "status_row_source_ar": "مشتق من تير المكتبة v63: مقاسة ومعدّية -> مؤكد",
+   "rule_id": "ICT-MIT-01",
+   "rule_name_ar": "Mitigation",
+   "t": 13.45,
+   "n": 10644,
+   "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (ICT-MIT-01): test_edge_pct · t · n",
+   "rule_tier_own_was": "مش مقاسة",
+   "verdict_source_ar": "strategy-library v63 — tier القاعدة ICT-MIT-01 (مش من ملف المصدر)",
+   "status_row_was": "مرفوض",
+   "target_pct": 4.0,
+   "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
    "resistance_1_touches": null,
    "resistance_1_distance_pct": null,
    "resistance_1_strength": null,
@@ -3501,18 +6054,24 @@
    "resistance_far_distance_pct": null,
    "resistance_far_strength": null,
    "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
-   "stop_touches": 1,
+   "stop_touches": 3,
    "stop_cap_exceeded": false,
    "stop_cap_note_ar": null,
-   "measured_geometry": null,
-   "geometry_basis_ar": "القاعدة double_bottom مش عندها هندسة مقاسة في strategy-library",
-   "geometry_rule_ar": null,
-   "geometry_exit_rule_ar": null,
+   "measured_geometry": {
+    "stop_atr_mult": 2.5,
+    "stop_floor_pct": 2.0,
+    "exit_sessions": 10,
+    "target_pct": null,
+    "cost_pct": 1.0
+   },
+   "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 بأرضية 2% · بلا هدف · خروج زمني 10 جلسات · تكلفة 1% · MS-V12-CR0-CLEAN",
+   "geometry_rule_ar": "وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف",
+   "geometry_exit_rule_ar": "خروج زمني: إغلاق الجلسة العاشرة بعد الإشارة",
    "measured_standard_id": null,
-   "support_1": 13.29,
-   "support_1_touches": 4,
-   "support_1_distance_pct": -2.28,
-   "support_1_strength": "متوسطة",
+   "support_1": 8.45,
+   "support_1_touches": 6,
+   "support_1_distance_pct": -2.65,
+   "support_1_strength": "قوية",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
    "recommendation_ok": false,
@@ -3527,7 +6086,7 @@
  "frame_rules_counts": {
   "D": {
    "rules_n": 305,
-   "rules_seen_n": 4,
+   "rules_seen_n": 5,
    "rules_outside_library_n": 302
   },
   "W": {
@@ -3547,15 +6106,16 @@
   }
  },
  "frame_rules_counts_rule_ar": "rules_n = قواعد rules-canonical على الفريم · rules_seen_n = منها اللي ظهر على صفوف الفريم · rules_outside_library_n = منها بره المكتبة (in_library=false). frames-summary بيطبع نفس الأرقام — رقمين مختلفين = مفيش نشر.",
- "excluded_stale_rows": 237,
+ "rows_built_n": 249,
+ "rows_n_note_ar": "rows_n = عدد الصفوف في rows بعد استبعاد الصفوف القديمة · rows_built_n = اللي البناء طلّعهم قبل الاستبعاد · والفرق = excluded_stale_rows.",
+ "excluded_stale_rows": 226,
  "excluded_sources": [
   "burst",
   "burst-full",
-  "frame-picks",
-  "library",
+  "models",
   "tracking"
  ],
- "excluded_reason_ar": "237 صف اتشالوا من الكون: مستوياتهم محسوبة على شمعة أقدم من آخر جلسة مقفولة (2026-12-29). الصف اللي مستواه قديم بيتشال ويظهر عدده، ومش بيتعرض على الشاشة بـprice أو entry فاضي. المصادر اللي جابتهم: burst · burst-full · frame-picks · library · tracking.",
+ "excluded_reason_ar": "226 صف اتشالوا من الكون: مستوياتهم محسوبة على شمعة أقدم من آخر جلسة مقفولة (2026-12-29). الصف اللي مستواه قديم بيتشال ويظهر عدده، ومش بيتعرض على الشاشة بـprice أو entry فاضي. المصادر اللي جابتهم: burst · burst-full · models · tracking.",
  "by_tab_rule_ar": "by_tab بعد استبعاد الصفوف القديمة: الصف بيتعد على كل تاب بيظهر فيه، فالمجموع مش لازم يساوي rows_n — والاستبعاد مكتوب في excluded_stale_rows.",
  "frame_rules_counts_note_ar": "محسوب على الصفوف الباقية بعد الاستبعاد — مش على صفوف اتشالت. frames-summary بيقرا من هنا، فأي فرق بين الرقمين = تناقض مرفوض."
 }

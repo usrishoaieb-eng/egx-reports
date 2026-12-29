@@ -4,7 +4,7 @@
  "id": "fired-rules.json",
  "session": "2026-12-29",
  "for_session": "2026-12-30",
- "generated_at": "2026-12-30T00:03:15+02:00",
+ "generated_at": "2026-12-30T00:06:20+02:00",
  "rule_ar": "«القاعدة اتطلقت» = شرطها اتحقق على شمعة الجلسة المقفولة 2026-12-29. الشرط بيتنفّذ زي ما هو مكتوب في المكتبة (expression) على نفس هيلبر المحرك (lib105.py) — مفيش ترجمة ولا تخمين. الإشارة = آخر شمعة مقفولة في السهم، والسهم اللي آخر شمعة عنده مش الجلسة بيتسجل out_of_session.",
  "library": {
   "file": "rules-library.json",
@@ -21,8 +21,18 @@
   "symbols_evaluated_n": 229,
   "symbols_out_of_session_n": 35,
   "fires_n": 74,
-  "rules_error_n": 87
+  "rules_error_n": 87,
+  "rules_executable_n": 21,
+  "rules_not_executable_n": 87,
+  "not_executable_name_error_n": 36,
+  "not_executable_syntax_n": 17,
+  "not_executable_no_expression_n": 1,
+  "not_executable_type_error_n": 23,
+  "not_executable_value_error_n": 6,
+  "not_executable_key_error_n": 4
  },
+ "rules_executable_ar": "21 قاعدة بس بينفّذوا من 108. الباقي 87: 36 تعبيرهم بيرمي NameError (أسماء زي ref_close_1 مش موجودة في هيلبر المكتبة) · 17 خطأ صياغة · 23 TypeError · 6 ValueError · 4 KeyError · 1 من غير تعبير. ده حد المكتبة نفسها مش الفيد — كل قاعدة مسجّلة باسمها وسببها في rules[].error_ar.",
+ "counters_rules_ar": "rules_executable_n + rules_not_executable_n = rules_n = 108",
  "counters_check_ar": "fires_n = مجموع fired_n على كل القواعد = 74 · rules_fired_n = 19 من rules_n = 108",
  "rules": [
   {
@@ -6389,5 +6399,5 @@
  ],
  "rows_n": 264,
  "shape_note_ar": "الشكل اتغيّر بقرار main 2026-12-29 23:58: الطبقة الأساسية بقت rules (قاعدة · شرط · عدد أسهم). rows اتسابت للتوافق: صف لكل سهم متفحص ومعه fired_rules. rows_n = عدد الأسهم المتفحصة (٢٦٤)، مش عدد أسهم التابات زي النسخة القديمة (٨١).",
- "build_id": "98990e1e03c8"
+ "build_id": "69de3f1523dd"
 }

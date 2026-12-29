@@ -8,14 +8,14 @@
  "last_closed_bar": "2026-12-28",
  "for_session": "2026-12-29",
  "generated_at": "2026-12-29T08:39:27+02:00",
- "updated_at": "2026-12-29T08:47:23+02:00",
+ "updated_at": "2026-12-29T08:49:46+02:00",
  "rows": [
   {
    "sym": "CCRS",
    "name_ar": "الخليجية الكندية للاستثمار العقاري العربي",
    "frame": "weekly",
    "frame_ar": "أسبوعي",
-   "shape": "symmetrical_triangle",
+   "shape": "symtri",
    "shape_ar": "مثلث متماثل",
    "direction": 1,
    "status": "متكوّن",
@@ -222,14 +222,15 @@
    "source_label_ar": "المصدر: شكل symmetrical_triangle · حافته +2.083%",
    "generator_id": "symmetrical_triangle",
    "generator_label_ar": "شكل",
-   "generator_reason_ar": "صف متكوّن من شكل — الشكل هو المولّد"
+   "generator_reason_ar": "صف متكوّن من شكل — الشكل هو المولّد",
+   "shape_was": "symmetrical_triangle"
   },
   {
    "sym": "NEDA",
    "name_ar": "نيوداب",
    "frame": "weekly",
    "frame_ar": "أسبوعي",
-   "shape": "symmetrical_triangle",
+   "shape": "symtri",
    "shape_ar": "مثلث متماثل",
    "direction": 1,
    "status": "متكوّن",
@@ -454,7 +455,8 @@
    "source_label_ar": "المصدر: شكل symmetrical_triangle · حافته +2.083%",
    "generator_id": "symmetrical_triangle",
    "generator_label_ar": "شكل",
-   "generator_reason_ar": "صف متكوّن من شكل — الشكل هو المولّد"
+   "generator_reason_ar": "صف متكوّن من شكل — الشكل هو المولّد",
+   "shape_was": "symmetrical_triangle"
   },
   {
    "sym": "ARAB",
@@ -6251,7 +6253,7 @@
    "name_ar": "الشرقية الوطنية للامن الغذائي",
    "frame": "weekly",
    "frame_ar": "أسبوعي",
-   "shape": "ascending_triangle",
+   "shape": "atri",
    "shape_ar": "مثلث صاعد",
    "direction": 1,
    "status": "متكوّن",
@@ -6453,7 +6455,7 @@
    "negative_only": false,
    "no_positive": false,
    "no_fired_rule": false,
-   "rule_id": "ascending_triangle",
+   "rule_id": "atri",
    "edge_pct": 1.8,
    "edge_t": 4.61,
    "edge_trim_pct": null,
@@ -6473,7 +6475,9 @@
    "source_label_ar": "المصدر: شكل ascending_triangle · حافته +1.8%",
    "generator_id": "ascending_triangle",
    "generator_label_ar": "شكل",
-   "generator_reason_ar": "صف متكوّن من شكل — الشكل هو المولّد"
+   "generator_reason_ar": "صف متكوّن من شكل — الشكل هو المولّد",
+   "rule_id_was": "ascending_triangle",
+   "shape_was": "ascending_triangle"
   },
   {
    "sym": "SUGR",
@@ -11032,5 +11036,6 @@
  "edge_counts_ar": "موجب 30 · سالب 19 · مش مقاس 1 = 50 صف",
  "source_type_rule_ar": "كل صف بيقول مصدره: rule (قاعدة من المكتبة) · pattern (نمط) · shape (شكل) · strategy (استراتيجية) · event (حدث خبر) · source_unknown (يتشال). القاعدة النشطة طبقة واحدة بس من دول — صف بلا قاعدة مش صف بلا سبب.",
  "source_counts_ar": "shape 50",
- "generator_source_ar": "tab-rows-generators.json (md5 a3615f6aa2e4591c21870566cb53962c) — كل صف له مولّد مسمّى"
+ "generator_source_ar": "tab-rows-generators.json (md5 a3615f6aa2e4591c21870566cb53962c) — كل صف له مولّد مسمّى",
+ "pattern_id_rule_ar": "المعرّفات موحّدة على pattern-id-registry (md5 950dd03e660c13c353b9e93d615c861a) — الاسم القديم محفوظ في <field>_was"
 }

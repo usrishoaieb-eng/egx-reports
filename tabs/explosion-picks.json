@@ -9,147 +9,6 @@
  "generated_at": "2026-12-29T03:37:22+02:00",
  "rows": [
   {
-   "sym": "SPIN",
-   "name_ar": "سبينالكس",
-   "frame": "daily",
-   "rules": [
-    "barr"
-   ],
-   "rules_n": 1,
-   "rule_name_ar": "BARR ، فقاعة وانعكاس",
-   "entry": 15.54,
-   "stop": 14.452,
-   "t1": 17.1,
-   "t2": 17.79,
-   "rr": 1.434,
-   "risk_pct": 7,
-   "size_pct": 14.28,
-   "price": 15.54,
-   "price_as_of": "2026-12-28",
-   "edge_pt": 0.454,
-   "out_edge_pt": 0.312,
-   "sample_n": 390,
-   "hit_pct": 11.3,
-   "breakout_date": "2026-12-28",
-   "bars_since_breakout": 0,
-   "state_ar": "مؤكد — إشارة على شمعة الجلسة",
-   "status": "confirmed",
-   "rank": 1,
-   "rank_in_tab": 1,
-   "is_top3": true,
-   "t1_pct": 10.04,
-   "rr1": 1.434,
-   "t2_pct": 14.48,
-   "rr2": 2.068,
-   "t3": 20.0,
-   "t3_pct": 28.7,
-   "rr3": 4.099,
-   "t1_source": "levels-ladder",
-   "t2_null_reason_ar": null,
-   "t3_null_reason_ar": null,
-   "targets_rule_ar": "t1/t2/t3 = أول ٣ مقاومات حقيقية من levels-ladder.json (frames.<D|W>) بعيدة عن الدخول مسافة ≥ ١× المخاطرة · المقاومة الأقرب من المخاطرة تتخطى · الشورت بالعكس على الدعوم · لو خلصت القايمة قبل ٣ → null. مفيش هدف من أي مصدر تاني، وfib_ext حقول رسم بس (main 2026-12-29 03:29)",
-   "t1_null_reason_ar": null,
-   "zone_red": {
-    "from": 15.54,
-    "to": 16.1,
-    "meaning_ar": "منطقة الرد — بين السعر وأول مقاومة"
-   },
-   "zone_green": {
-    "from": 14.57,
-    "to": 15.54,
-    "meaning_ar": "الجرين زون — بين السعر وأول دعم"
-   },
-   "fib_ext_0618": 16.448,
-   "fib_ext_1000": 17.01,
-   "fib_ext_1272": 17.41,
-   "fib_ext_1618": 17.918,
-   "fib_ret_236": 14.417,
-   "fib_ret_382": 14.632,
-   "fib_ret_500": 14.805,
-   "fib_ret_786": 15.225,
-   "fib_swing_from": 14.07,
-   "fib_swing_to": 15.54,
-   "fib_swing_bars": 8,
-   "fib_swing_label_ar": "آخر ضلع زجزاج (L → H)",
-   "fib_source": "zigzag_last_leg",
-   "fib_at_price": {
-    "key": "fib_ret_786",
-    "level": 15.225,
-    "pct": -2.03
-   },
-   "fib_nearest_pct": 2.03,
-   "trend_up": null,
-   "trend_down": {
-    "p1": {
-     "d": "2026-09-29",
-     "p": 17.1
-    },
-    "p2": {
-     "d": "2026-11-29",
-     "p": 16.1
-    },
-    "touches": 5,
-    "touch_dates": [
-     "2026-09-29",
-     "2026-11-11",
-     "2026-11-29",
-     "2026-12-07",
-     "2026-12-23"
-    ],
-    "line_at_last": 15.6,
-    "price_side_ok": true,
-    "slope": -0.02381
-   },
-   "channel": null,
-   "trend_rule_ar": "الترند/القناة من trends.json — نقاط جاهزة للرسم، والمعتمد بس لو price_side_ok=true",
-   "t2_source": "levels-ladder",
-   "t3_source": "levels-ladder",
-   "target_rule_ar": "t1/t2/t3 = أول ٣ مقاومات حقيقية من levels-ladder.json (frames.<D|W>) بعيدة عن الدخول مسافة ≥ ١× المخاطرة · المقاومة الأقرب من المخاطرة تتخطى · الشورت بالعكس على الدعوم · لو خلصت القايمة قبل ٣ → null. مفيش هدف من أي مصدر تاني، وfib_ext حقول رسم بس (main 2026-12-29 03:29)",
-   "levels_rule_ar": "resistance_1..3 / support_1..3 من levels-ladder.json بالترتيب — الرد زون = من السعر لأول مقاومة، الجرين زون = من السعر لأول دعم. ممنوع أي مستوى من مصدر تاني.",
-   "resistance_1": 16.1,
-   "resistance_2": 17.1,
-   "resistance_3": 17.79,
-   "support_1": 14.57,
-   "support_2": 14.0,
-   "support_3": 13.3,
-   "t1_note_ar": "أول مقاومة بعيدة ≥ المخاطرة · تخطّينا 1 مستوى أقرب",
-   "t1_raw": 16.1,
-   "weak_rr": false,
-   "weak_reason_ar": null,
-   "target_source": "levels-ladder:e2eea0e4f19a",
-   "fib_role_ar": "fib_ext_* امتدادات فيبوناتشي للرسم بس — مش أهداف",
-   "levels_frame": "D",
-   "t1_skipped_n": 1,
-   "t1_skipped_prices": [
-    16.1
-   ],
-   "t1_skip_note_ar": "تخطّينا 1 مستوى أقرب من المخاطرة (16.1) — مش أهداف",
-   "edge_pct": 0.312,
-   "edge_proven": false,
-   "edge_basis_ar": "حافة من measurement-library (avg_excess_pct) على نفس rule_id والفريم — العيّنة خارج التمرين لو موجودة · القاعدة barr · out-sample n=390",
-   "fired_rules": [],
-   "fired_rules_n": 0,
-   "fired_rules_positive": [],
-   "fired_rules_negative": [],
-   "fired_rules_below_threshold": [],
-   "negative_only": false,
-   "no_positive": true,
-   "no_fired_rule": true,
-   "no_fired_rule_reason_ar": "السهم مش في فيد fired-rules (٢٥ سهم) — مفيش قاعدة نشطة فايرت عليه",
-   "source_type": "detector",
-   "source_id": "barr",
-   "source_edge_pct": 0.312,
-   "source_label_ar": "المصدر: كاشف barr · حافته +0.312%",
-   "generator_id": "barr",
-   "generator_label_ar": "كاشف تاني",
-   "generator_reason_ar": "قاعدة موجودة في المكتبة بس موقوفة — ومقاسة سالبة (حافة −1.998 · t −5.69 · n 512)",
-   "edge_negative": true,
-   "edge_generator_pct": -1.998,
-   "edge_t": -5.69,
-   "edge_generator_n": 512,
-   "edge_negative_reason_ar": "مولّده barr مقاسة سالبة: حافة −1.998 · t −5.69 · n 512 — معروض معلّم مش توصية نظيفة"
-  },
-  {
    "sym": "JUFO",
    "name_ar": "جهينة",
    "frame": "daily",
@@ -257,7 +116,7 @@
    "generator_reason_ar": "قاعدة من المكتبة النشطة"
   }
  ],
- "rows_n": 2,
+ "rows_n": 1,
  "symbols_n": 2,
  "gate_ar": "بوابة القياس: الحافة ≥ ٠٫١٥ نقطة + خارج العينة موجب + عيّنة ≥ ٣٠٠ (main 2026-12-29 02:21)",
  "gate_rules_n": 102,
@@ -271,7 +130,7 @@
   "APPC — بره المقصورة (board-membership)"
  ],
  "content_hash": "d88e0a1c46696fc5159c729eca99e6c6",
- "updated_at": "2026-12-29T08:47:23+02:00",
+ "updated_at": "2026-12-29T08:49:46+02:00",
  "trend_source_ar": "trends.json build 29aac41afbf9 — ٦٨ سهم",
  "rr_rule_ar": "rr = rr1 محسوب على الأهداف المقاسة (fib_ext) · الصف نمط مش توصية، ومايتشالش",
  "edge_rule_ar": "edge_pct = avg_excess_pct من measurement-library على نفس (rule_id, frame) · العيّنة خارج التمرين أولًا · sample_n = حجم العيّنة · edge_proven = الحافة > 0",
@@ -280,5 +139,15 @@
  "fired_rules_source_ar": "fired-rules.json (md5 12b9691caca5c23deec033cac8fa5010) — الطبقة النشطة مش طبقة canonical",
  "source_type_rule_ar": "كل صف بيقول مصدره: rule (قاعدة من المكتبة) · pattern (نمط) · shape (شكل) · strategy (استراتيجية) · event (حدث خبر) · source_unknown (يتشال). القاعدة النشطة طبقة واحدة بس من دول — صف بلا قاعدة مش صف بلا سبب.",
  "source_counts_ar": "detector 1 · rule 1",
- "generator_source_ar": "tab-rows-generators.json (md5 a3615f6aa2e4591c21870566cb53962c) — كل صف له مولّد مسمّى"
+ "generator_source_ar": "tab-rows-generators.json (md5 a3615f6aa2e4591c21870566cb53962c) — كل صف له مولّد مسمّى",
+ "dropped": [
+  {
+   "sym": "SPIN",
+   "frame": "daily",
+   "pattern_id": null,
+   "why_ar": "مولّده barr مقاس سالب (−1.998 · t −5.69 · n 512) والمركّب abcd+barr حكمه أضعف مكوّن — صف توصية على قاعدة سالبة مايتنشرش (main 2026-12-29 08:47)"
+  }
+ ],
+ "dropped_n": 1,
+ "pattern_id_rule_ar": "المعرّفات موحّدة على pattern-id-registry (md5 950dd03e660c13c353b9e93d615c861a) — الاسم القديم محفوظ في <field>_was"
 }

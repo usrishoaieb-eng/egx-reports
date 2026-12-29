@@ -6,7 +6,7 @@
  "title_ar": "انفجارية",
  "session": "2026-12-28",
  "for_session": "2026-12-29",
- "generated_at": "2026-12-29T03:37:22+02:00",
+ "generated_at": "2026-12-29T09:26:52+02:00",
  "rows": [
   {
    "sym": "JUFO",
@@ -26,8 +26,6 @@
    "size_pct": 21.57,
    "price": 20.45,
    "price_as_of": "2026-12-28",
-   "edge_pt": 0.42,
-   "out_edge_pt": 0.652,
    "sample_n": 6337,
    "hit_pct": 10.68,
    "breakout_date": "2026-12-27",
@@ -97,7 +95,6 @@
    "t1_skip_note_ar": "تخطّينا 1 مستوى أقرب من المخاطرة (21.08) — مش أهداف",
    "edge_pct": 1.544,
    "edge_proven": true,
-   "edge_basis_ar": "حافة من measurement-library (avg_excess_pct) على نفس rule_id والفريم — العيّنة خارج التمرين لو موجودة · القاعدة maru · out-sample n=4533",
    "fired_rules": [],
    "fired_rules_n": 0,
    "fired_rules_positive": [],
@@ -110,16 +107,14 @@
    "source_type": "rule",
    "source_id": "maru",
    "source_edge_pct": 1.544,
-   "source_label_ar": "المصدر: قاعدة maru · حافته +0.652%",
+   "source_label_ar": "المصدر: قاعدة maru · حافته +1.544%",
    "generator_id": "maru",
    "generator_label_ar": "قاعدة نشطة",
    "generator_reason_ar": "قاعدة من المكتبة النشطة",
    "rule_id_checked": "maru",
    "rule_verified": true,
-   "edge_was": 0.652,
-   "edge_source_ar": "rule-edges.json v2 · md5 3ba632b · 2026-12-29T09:15+02:00",
-   "edge_t": 9.74,
-   "edge_egp_check": 1.597
+   "edge_source_ar": "rule-edges.json v4 · md5 31a711eb · edge_trimmed_usd 1.544 · n 6337 · t 9.74",
+   "edge_t": 9.74
   }
  ],
  "rows_n": 1,
@@ -136,10 +131,10 @@
   "APPC — بره المقصورة (board-membership)"
  ],
  "content_hash": "d88e0a1c46696fc5159c729eca99e6c6",
- "updated_at": "2026-12-29T09:19:56+02:00",
+ "updated_at": "2026-12-29T09:26:52+02:00",
  "trend_source_ar": "trends.json build 29aac41afbf9 — ٦٨ سهم",
  "rr_rule_ar": "rr = rr1 محسوب على الأهداف المقاسة (fib_ext) · الصف نمط مش توصية، ومايتشالش",
- "edge_rule_ar": "edge_pct = edge_trimmed_usd من rule-edges.json v2 (md5 3ba632bb2b1e3e7fc5fd01794806476a) وبس · sample_n = n_usd · rule_edge اتشال",
+ "edge_rule_ar": "أي رقم حافة في الملف ده = edge_trimmed_usd من rule-edges.json v4 · مفيش رقم تاني لنفس القاعدة",
  "edge_source_build_ar": "measurement-library md5 ac8b2478ad37ed795bece3cf5c610500",
  "fired_rules_rule_ar": "fired_rules = القواعد النشطة (٢٢) اللي شرطها اتحقق فعلًا · موجب = حافة > 0 · سالب = حافة ≤ 0 · below_threshold = حافة موجبة بس t < 2 · الصفوف بلا قاعدة بتتعلم no_fired_rule",
  "fired_rules_source_ar": "fired-rules.json (md5 12b9691caca5c23deec033cac8fa5010) — الطبقة النشطة مش طبقة canonical",
@@ -160,5 +155,7 @@
  "rule_verified_counts_ar": "0 صف على قاعدة متحققة · 1 على قاعدة مش متحققة",
  "edge_source_state_ar": "rule-edges.json: مش منشور بعد — كل الصفوف edge_pct=null بسبب مكتوب",
  "edge_counts_ar": "1 صف · 1 برقم من rule-edges.json · 0 بلا رقم",
- "edge_unmeasured_rule_ar": "edge_pct=null معناها «القاعدة مش مقاسة — مش في rule-edges.json»، مش «الشكل غير منفّذ». الأشكال atri · dbot · ihs · rbot · abcd منفّذة فعلًا (main 2026-12-29 09:19)"
+ "edge_unmeasured_rule_ar": "edge_pct=null معناها «القاعدة مش مقاسة — مش في rule-edges.json»، مش «الشكل غير منفّذ». الأشكال atri · dbot · ihs · rbot · abcd منفّذة فعلًا (main 2026-12-29 09:19)",
+ "edge_source_ar": "rule-edges.json v4 · md5 31a711eb77f85ad112b266cd948b7dfa · 22 قاعدة · edge_trimmed_usd هو الرقم الوحيد",
+ "edge_source_md5": "31a711eb77f85ad112b266cd948b7dfa"
 }

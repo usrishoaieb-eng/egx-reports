@@ -1,7 +1,7 @@
 {
  "kind": "strategy-library",
- "v": 64,
- "generated_at": "2026-12-30T00:10:25+02:00",
+ "v": 65,
+ "generated_at": "2026-12-30T00:36:43+02:00",
  "session": "2026-12-29",
  "for_session": "2026-12-30",
  "measure_standard_id": "MS-V12-CR0-CLEAN",
@@ -108,7 +108,7 @@
    ]
   ]
  },
- "library_version": 64,
+ "library_version": 65,
  "verdicts_alignment_ar": "التيرز مطابقة لـrule-verdicts.json v2 المنشور (md5 8c91cc914792586a9c9382667991500e): معدّية 56 · تحت العتبة 101 · سالبة 23 · مش مقاسة 73 = 253",
  "counts_note_ar": "total_n = عدد القواعد كلها (253) · measured_positive_n = المعدّية + تحت العتبة (157) · measured_negative_n 23 · unmeasurable_n 73",
  "geometry_counts": {
@@ -1258,7 +1258,7 @@
    "id": "ma_cross_20_50",
    "name_ar": "تقاطع متوسط 20 فوق 50",
    "condition_ar": "متوسط 20 جلسة يعبر فوق متوسط 50 جلسة.",
-   "expression": "ma20 > ma50 and ref_ma20 <= ref_ma50",
+   "expression": "def _r_ma_cross_20_50(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((rm(c,20)) > (rm(c,50))) & ((sh(rm(c,20))) <= (sh(rm(c,50))))),bool)\n",
    "columns_used": [
     "ma20",
     "ma50"
@@ -1358,13 +1358,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "pullback_resume",
    "name_ar": "عودة بعد تصحيح لمتوسط 20",
    "condition_ar": "إغلاق فوق متوسط 20 جلسة بعد إغلاق تحته، ومتوسط 50 فوق متوسط 200.",
-   "expression": "close > ma20 and ref_close_1 < ref_ma20 and ma50 > ma200",
+   "expression": "def _r_pullback_resume(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) > (rm(c,20))) & (sh(c,1) < (sh(rm(c,20)))) & ((rm(c,50)) > (rm(c,200)))),bool)\n",
    "columns_used": [
     "close",
     "ma20",
@@ -1473,13 +1474,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "vol_spike",
    "name_ar": "انفجار حجم مع إغلاق قوي",
    "condition_ar": "حجم اليوم 2× متوسط 20 جلسة مع إغلاق صاعد.",
-   "expression": "volume >= 2*vol_ma10 and (close-low)/(high-low) >= 0.7 and (close-ref_close_1)/ref_close_1*100 >= 2",
+   "expression": "def _r_vol_spike(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((v) >= 2*(rm(v,10))) & (((c)-(l))/((h)-(l)) >= 0.7) & (((c)-sh(c,1))/sh(c,1)*100 >= 2)),bool)\n",
    "columns_used": [
     "high",
     "low",
@@ -1596,13 +1598,14 @@
     "runs": 2,
     "reason_ar": "الحافة بعد شطب أفضل ١٪ غير موجبة (USD -0.09 · EGP 0.62) · نصف زمني سالب (USD)"
    },
-   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها."
+   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "near_52w_high",
    "name_ar": "قريب من قمة 52 أسبوع",
    "condition_ar": "الإغلاق عند 95% أو أكثر من أعلى قمة 250 جلسة.",
-   "expression": "close >= 0.95*hhv250",
+   "expression": "def _r_near_52w_high(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= 0.95*(rmax(h,250)))),bool)\n",
    "columns_used": [
     "close"
    ],
@@ -1726,13 +1729,14 @@
     "verified": true,
     "runs": 2,
     "reason_ar": "عدّى كل البوابات"
-   }
+   },
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "gap_hold",
    "name_ar": "فتحة سعرية متماسكة",
    "condition_ar": "افتتاح فوق أعلى قمة أمس والإغلاق فوق الافتتاح (فجوة صاعدة متماسكة).",
-   "expression": "open > ref_high_1 and close >= open",
+   "expression": "def _r_gap_hold(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((o) > sh(h,1)) & ((c) >= (o))),bool)\n",
    "columns_used": [
     "open",
     "close",
@@ -1829,13 +1833,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "ma_stack",
    "name_ar": "ترتيب متوسطات صاعد",
    "condition_ar": "ترتيب المتوسطات: 20 فوق 50 فوق 200.",
-   "expression": "ma20 > ma50 and ma50 > ma200 and close > ma20 and (close-ref_close_1)/ref_close_1*100 >= 1",
+   "expression": "def _r_ma_stack(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((rm(c,20)) > (rm(c,50))) & ((rm(c,50)) > (rm(c,200))) & ((c) > (rm(c,20))) & (((c)-sh(c,1))/sh(c,1)*100 >= 1)),bool)\n",
    "columns_used": [
     "close",
     "ma20",
@@ -1962,13 +1967,14 @@
     "runs": 2,
     "reason_ar": "الحافة بعد شطب أفضل ١٪ غير موجبة (USD -0.46 · EGP 0.49) · t أقل من ٢ (USD 1.22 · EGP 7.90) · نصف زمني سالب (USD)"
    },
-   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها."
+   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "hammer",
    "name_ar": "مطرقة عند أدنى 10 جلسات",
    "condition_ar": "شمعة مطرقة: ذيل سفلي طويل وجسم صغير في الأعلى.",
-   "expression": "low <= llv10 and (close-low)/(high-low) >= 0.6",
+   "expression": "def _r_hammer(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((l) <= (rmin(l,10))) & (((c)-(l))/((h)-(l)) >= 0.6)),bool)\n",
    "columns_used": [
     "high",
     "low",
@@ -2078,13 +2084,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "kasr_55",
    "name_ar": "كسر أعلى 55 جلسة",
    "condition_ar": "إغلاق فوق أعلى قمة 55 جلسة (كسر 55).",
-   "expression": "close > ref_hhv55_1",
+   "expression": "def _r_kasr_55(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) > sh(rmax(h,55),1))),bool)\n",
    "columns_used": [
     "close"
    ],
@@ -2196,13 +2203,14 @@
     "verified": true,
     "runs": 2,
     "reason_ar": "عدّى كل البوابات"
-   }
+   },
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "three_soldiers",
    "name_ar": "ثلاثة جنود بيض",
    "condition_ar": "ثلاث شموع صاعدة متتالية كل واحدة تغلق فوق سابقتها.",
-   "expression": "close > ref_close_1 and ref_close_1 > ref_close_2 and open > ref_open_1 and ref_open_1 > ref_open_2",
+   "expression": "def _r_three_soldiers(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) > sh(c,1)) & (sh(c,1) > sh(c,2)) & ((o) > sh(o,1)) & (sh(o,1) > sh(o,2))),bool)\n",
    "columns_used": [
     "open",
     "close",
@@ -2321,13 +2329,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "oversold_rsi30",
    "name_ar": "ذروة بيع (RSI ≤ 30) مع شمعة صاعدة",
    "condition_ar": "RSI عند 30 أو أقل ثم إغلاق أعلى من إغلاق أمس.",
-   "expression": "rsi14 <= 30 and close > ref_close_1",
+   "expression": "def _r_oversold_rsi30(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((rsi(c,14)) <= 30) & ((c) > sh(c,1))),bool)\n",
    "columns_used": [
     "close",
     "rsi14",
@@ -2424,13 +2433,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "pivot_floor",
    "name_ar": "بيفوت Floor · كسر R1",
    "condition_ar": "إغلاق فوق مستوى الارتكاز اليومي (Pivot) المحسوب من أمس.",
-   "expression": "close > (2*(ref_high_1+ref_low_1+ref_close_1)/3 - ref_low_1) and ref_close_1 <= (2*(ref_high_2+ref_low_2+ref_close_2)/3 - ref_low_2)",
+   "expression": "def _r_pivot_floor(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) > (2*(sh(h,1)+sh(l,1)+sh(c,1))/3 - sh(l,1))) & (sh(c,1) <= (2*(sh(h,2)+sh(l,2)+sh(c,2))/3 - sh(l,2)))),bool)\n",
    "columns_used": [
     "close",
     "ref_close_1",
@@ -2574,13 +2584,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "pivot_camarilla",
    "name_ar": "بيفوت Camarilla · كسر H3",
    "condition_ar": "إغلاق فوق مستوى الكاماريلا H3 المحسوب من أمس.",
-   "expression": "close > (ref_close_1 + (ref_high_1-ref_low_1)*1.1/4) and ref_close_1 <= (ref_close_2 + (ref_high_2-ref_low_2)*1.1/4)",
+   "expression": "def _r_pivot_camarilla(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) > (sh(c,1) + (sh(h,1)-sh(l,1))*1.1/4)) & (sh(c,1) <= (sh(c,2) + (sh(h,2)-sh(l,2))*1.1/4))),bool)\n",
    "columns_used": [
     "close",
     "ref_close_1",
@@ -2758,13 +2769,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "pivot_woodie",
    "name_ar": "بيفوت Woodie · كسر R1",
    "condition_ar": "إغلاق فوق ارتكاز Woodie المحسوب من أمس.",
-   "expression": "close > (2*((ref_high_1+ref_low_1+2*ref_close_1)/4) - ref_low_1) and ref_close_1 <= (2*((ref_high_2+ref_low_2+2*ref_close_2)/4) - ref_low_2)",
+   "expression": "def _r_pivot_woodie(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) > (2*((sh(h,1)+sh(l,1)+2*sh(c,1))/4) - sh(l,1))) & (sh(c,1) <= (2*((sh(h,2)+sh(l,2)+2*sh(c,2))/4) - sh(l,2)))),bool)\n",
    "columns_used": [
     "close",
     "ref_close_1",
@@ -2915,7 +2927,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "ichimoku_chikou",
@@ -3049,7 +3062,7 @@
    "id": "vcp_dryup_pivot",
    "name_ar": "انضغاط مينرفيني مع جفاف حجم ثم اختراق المحور",
    "condition_ar": "انضغاط المدى (مدى 5 جلسات 55% من مدى 20) مع جفاف حجم ثم اختراق بحجم 1.3×.",
-   "expression": "range5/range20 <= 0.55 and vol_ma5 <= 0.8*vol_ma20 and close >= 0.97*hhv20_close and close > ref_close_1 and volume >= 1.3*vol_ma20",
+   "expression": "def _r_vcp_dryup_pivot(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((rmax(rng,5))/(rmax(rng,20)) <= 0.55) & ((rm(v,5)) <= 0.8*(rm(v,20))) & ((c) >= 0.97*(rmax(c,20))) & ((c) > sh(c,1)) & ((v) >= 1.3*(rm(v,20)))),bool)\n",
    "columns_used": [
     "close",
     "volume",
@@ -3163,13 +3176,14 @@
     "runs": 2,
     "reason_ar": "الحافة الخام غير موجبة في الفضاءين · الحافة بعد شطب أفضل ١٪ غير موجبة (USD -0.51 · EGP 0.41) · t أقل من ٢ (USD -0.02 · EGP 2.60) · نصف زمني سالب (USD)"
    },
-   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها."
+   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "livermore_pivot_50h",
    "name_ar": "نقطة ليفرمور المحورية · قمة 50 جلسة قرب قمة السنة",
    "condition_ar": "إغلاق فوق قمة 50 جلسة وعند 95% من قمة 250 جلسة بحجم 1.5×.",
-   "expression": "close > ref_hhv50_1 and close >= 0.95*hhv250 and volume >= 1.5*vol_ma20",
+   "expression": "def _r_livermore_pivot_50h(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) > sh(rmax(h,50),1)) & ((c) >= 0.95*(rmax(h,250))) & ((v) >= 1.5*(rm(v,20)))),bool)\n",
    "columns_used": [
     "close",
     "volume",
@@ -3287,13 +3301,14 @@
     "verified": true,
     "runs": 2,
     "reason_ar": "عدّى كل البوابات"
-   }
+   },
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "wyckoff_spring_20",
    "name_ar": "نابض وايكوف · كسر قاع 20 جلسة والعودة فوقه بحجم",
    "condition_ar": "كسر قاع 20 جلسة ثم إغلاق فوقه بحجم 2× وإغلاق في أعلى 30% من المدى وفوق متوسط 200.",
-   "expression": "low <= ref_llv20_1 and close >= ref_llv20_1 and volume >= 2*vol_ma20 and (close-low)/(high-low) >= 0.7 and close > sma200",
+   "expression": "def _r_wyckoff_spring_20(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((l) <= sh(rmin(l,20),1)) & ((c) >= sh(rmin(l,20),1)) & ((v) >= 2*(rm(v,20))) & (((c)-(l))/((h)-(l)) >= 0.7) & ((c) > (rm(c,200)))),bool)\n",
    "columns_used": [
     "high",
     "low",
@@ -3391,13 +3406,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "measurement_gap_ar": "مش داخلة القياس — كود بطيء/عينة صغيرة",
-   "recommends": null
+   "recommends": null,
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "breakout_atr_high",
    "name_ar": "اختراق 20 جلسة في سهم متقلب (شريحة)",
    "condition_ar": "إغلاق فوق قمة 20 جلسة بحجم 1.5× في سهم تقلبه (ATR/السعر) 5% أو أكثر.",
-   "expression": "close > ref_hhv20_1 and volume >= 1.5*vol_ma20 and atr14/close >= 0.05",
+   "expression": "def _r_breakout_atr_high(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) > sh(rmax(h,20),1)) & ((v) >= 1.5*(rm(v,20))) & ((rm(tr(),14))/(c) >= 0.05)),bool)\n",
    "columns_used": [
     "close",
     "volume",
@@ -3512,7 +3528,8 @@
     "runs": 2,
     "reason_ar": "عدّى كل البوابات"
    },
-   "activated_v61_ar": "مفعّلة بقرار المالك (٢٩/١٢ ١٦:٤٣): حافة مقاسة موجبة بـt عالي — تعديل معايير مش تعديل شكل."
+   "activated_v61_ar": "مفعّلة بقرار المالك (٢٩/١٢ ١٦:٤٣): حافة مقاسة موجبة بـt عالي — تعديل معايير مش تعديل شكل.",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "dtriup",
@@ -3738,7 +3755,7 @@
    "id": "maru",
    "name_ar": "ماروبوزو صاعد",
    "condition_ar": "ماروبوزو صاعد",
-   "expression": "(close-open)/(high-low) >= 0.9 and (high-close)/(high-low) <= 0.05",
+   "expression": "def _r_maru(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray(((((c)-(o))/((h)-(l)) >= 0.9) & (((h)-(c))/((h)-(l)) <= 0.05)),bool)\n",
    "columns_used": [
     "open",
     "high",
@@ -3867,13 +3884,14 @@
     "verified": true,
     "runs": 2,
     "reason_ar": "عدّى كل البوابات"
-   }
+   },
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "beng",
    "name_ar": "ابتلاع صاعد",
    "condition_ar": "ابتلاع صاعد",
-   "expression": "ref_close_1 < ref_open_1 and close > open and close > ref_open_1 and open < ref_close_1 and (close-open) > (ref_open_1-ref_close_1)",
+   "expression": "def _r_beng(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray(((sh(c,1) < sh(o,1)) & ((c) > (o)) & ((c) > sh(o,1)) & ((o) < sh(c,1)) & (((c)-(o)) > (sh(o,1)-sh(c,1)))),bool)\n",
    "columns_used": [
     "open",
     "close",
@@ -3970,7 +3988,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "flag",
@@ -4066,7 +4085,7 @@
    "id": "tallnarrow",
    "name_ar": "TALLNARROW",
    "condition_ar": "شمعة مداها ≥1.5×ATR14 والإغلاق في النص العلوي والحجم أقل من متوسط 20 والإغلاق أعلى من أمس",
-   "expression": "(high-low) >= 1.5*atr14 and (close-low)/(high-low) >= 0.5 and volume < vol_ma20 and close > ref_close_1",
+   "expression": "def _r_tallnarrow(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray(((((h)-(l)) >= 1.5*(rm(tr(),14))) & (((c)-(l))/((h)-(l)) >= 0.5) & ((v) < (rm(v,20))) & ((c) > sh(c,1))),bool)\n",
    "columns_used": [
     "high",
     "low",
@@ -4166,7 +4185,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "barr",
@@ -4372,7 +4392,7 @@
    "id": "AS-JP-SHB-S48",
    "name_ar": "قانون شيباتا الصاعد رقم 48 (نمط いく)",
    "condition_ar": "بوابة القمة السابقة",
-   "expression": "close >= swing_high_1",
+   "expression": "def _r_AS_JP_SHB_S48(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= (sh(sw(h,'h'))))),bool)\n",
    "columns_used": [
     "close"
    ],
@@ -4488,13 +4508,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-JP-SHB-G54",
    "name_ar": "قانون شيباتا العكسي رقم 54 (نمط ほ)",
    "condition_ar": "أمس إغلاق منتصف، النهارده اختراق",
-   "expression": "abs(ref_close_1-(ref_high_1+ref_low_1)/2) <= 0.25*(ref_high_1-ref_low_1) AND close > ref_high_1",
+   "expression": "def _r_AS_JP_SHB_G54(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray(((abs(sh(c,1)-(sh(h,1)+sh(l,1))/2) <= 0.25*(sh(h,1)-sh(l,1))) & ((c) > sh(h,1))),bool)\n",
    "columns_used": [
     "close",
     "ref_close_1",
@@ -4577,13 +4598,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-JP-SHB-G59",
    "name_ar": "قانون شيباتا العكسي رقم 59 (نمط ん)",
    "condition_ar": "أمس شمعة معاكسة، النهارده اختراق قمتها",
-   "expression": "ref_close_1 < ref_open_1 AND ref_close_2 > ref_open_2 AND close > ref_high_1",
+   "expression": "def _r_AS_JP_SHB_G59(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray(((sh(c,1) < sh(o,1)) & (sh(c,2) > sh(o,2)) & ((c) > sh(h,1))),bool)\n",
    "columns_used": [
     "close",
     "ref_close_1",
@@ -4690,13 +4712,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-JP-SHB-G65",
    "name_ar": "قانون شيباتا العكسي رقم 65 (نمط め)",
    "condition_ar": "ذهاب وعودة: صعد ثم رجع لمستوى قبل جلستين",
-   "expression": "ref_close_1 > ref_close_2 AND close <= ref_close_2",
+   "expression": "def _r_AS_JP_SHB_G65(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray(((sh(c,1) > sh(c,2)) & ((c) <= sh(c,2))),bool)\n",
    "columns_used": [
     "close",
     "ref_close_1"
@@ -4802,13 +4825,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-JP-SHB-G69",
    "name_ar": "قانون شيباتا العكسي رقم 69 (نمط ら)",
    "condition_ar": "أمس شمعة طويلة، النهارده اختراق",
-   "expression": "(ref_high_1-ref_low_1) >= 1.5*atr14 AND close > ref_high_1",
+   "expression": "def _r_AS_JP_SHB_G69(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((sh(h,1)-sh(l,1)) >= 1.5*(rm(tr(),14))) & ((c) > sh(h,1))),bool)\n",
    "columns_used": [
     "close",
     "atr14",
@@ -4891,13 +4915,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-JP-SHB-G81",
    "name_ar": "قانون شيباتا العكسي رقم 81 (نمط な)",
    "condition_ar": "أمس شمعة داخلية، النهارده اختراق قمتها",
-   "expression": "ref_high_1 <= ref_high_2 AND ref_low_1 >= ref_low_2 AND close > ref_high_1",
+   "expression": "def _r_AS_JP_SHB_G81(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray(((sh(h,1) <= sh(h,2)) & (sh(l,1) >= sh(l,2)) & ((c) > sh(h,1))),bool)\n",
    "columns_used": [
     "close",
     "ref_high_1",
@@ -5003,13 +5028,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-JP-SHB-G87",
    "name_ar": "قانون شيباتا العكسي رقم 87 (نمط む)",
    "condition_ar": "أمس مبتلعة، النهارده اختراق قمتها",
-   "expression": "ref_high_1 > ref_high_2 AND ref_low_1 < ref_low_2 AND close > ref_high_1",
+   "expression": "def _r_AS_JP_SHB_G87(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray(((sh(h,1) > sh(h,2)) & (sh(l,1) < sh(l,2)) & ((c) > sh(h,1))),bool)\n",
    "columns_used": [
     "close",
     "ref_high_1",
@@ -5106,13 +5132,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-CN-FML-12",
    "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط",
    "condition_ar": "تعبير كامل",
-   "expression": "close >= hhv20 AND volume > 1.5*vol_ma20",
+   "expression": "def _r_AS_CN_FML_12(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= (rmax(h,20))) & ((v) > 1.5*(rm(v,20)))),bool)\n",
    "columns_used": [
     "close",
     "volume",
@@ -5206,13 +5233,14 @@
    "can_trigger_tab": true,
    "badge_eligible": true,
    "measurement_gap_ar": "مش داخلة القياس — لسه مش داخلة القياس",
-   "recommends": null
+   "recommends": null,
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-CN-FML-13",
    "name_ar": "نسبة حجم ≥٢ + ارتفاع ≥٢٪ + اختراق MA20",
    "condition_ar": "تعبير كامل",
-   "expression": "volume/vol_ma5_1 >= 2 AND close/ref_close_1 >= 1.02 AND close > open AND close > ma20 AND ref_close_1 <= ma20",
+   "expression": "def _r_AS_CN_FML_13(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((v)/(sh(rm(v,5))) >= 2) & ((c)/sh(c,1) >= 1.02) & ((c) > (o)) & ((c) > (rm(c,20))) & (sh(c,1) <= (rm(c,20)))),bool)\n",
    "columns_used": [
     "open",
     "close",
@@ -5313,13 +5341,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-JP-ICH-01",
    "name_ar": "خط التحويل تينكان",
    "condition_ar": "تعبير كامل",
-   "expression": "close > (hhv9+llv9)/2",
+   "expression": "def _r_AS_JP_ICH_01(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) > ((rmax(h,9))+(rmin(l,9)))/2)),bool)\n",
    "columns_used": [
     "close"
    ],
@@ -5550,13 +5579,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-JP-ICH-03",
    "name_ar": "السبان الأول",
    "condition_ar": "تعبير كامل",
-   "expression": "close > np.maximum((hhv9+llv9)/2,(hhv26+llv26)/2)",
+   "expression": "def _r_AS_JP_ICH_03(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) > np.maximum(((rmax(h,9))+(rmin(l,9)))/2,((rmax(h,26))+(rmin(l,26)))/2))),bool)\n",
    "columns_used": [
     "close"
    ],
@@ -5706,13 +5736,14 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_fix_v64_ar": "max/min على سلاسل → np.maximum/np.minimum"
+   "expression_fix_v64_ar": "max/min على سلاسل → np.maximum/np.minimum",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-JP-ICH-04",
    "name_ar": "السبان الثاني",
    "condition_ar": "تعبير كامل",
-   "expression": "close > (hhv52+llv52)/2",
+   "expression": "def _r_AS_JP_ICH_04(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) > ((rmax(h,52))+(rmin(l,52)))/2)),bool)\n",
    "columns_used": [
     "close"
    ],
@@ -5896,13 +5927,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-JP-ICH-05",
    "name_ar": "الخط المتأخر تشيكو",
    "condition_ar": "تعبير كامل",
-   "expression": "close > ref_close_26",
+   "expression": "def _r_AS_JP_ICH_05(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) > sh(c,26))),bool)\n",
    "columns_used": [
     "close"
    ],
@@ -6054,13 +6086,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-JP-ICH-06",
    "name_ar": "تأكيد الأدوار الثلاثة",
    "condition_ar": "تعبير كامل",
-   "expression": "(hhv9+llv9)/2 > (hhv26+llv26)/2 AND close > np.maximum((hhv9+llv9)/2,(hhv26+llv26)/2) AND close > ref_close_26",
+   "expression": "def _r_AS_JP_ICH_06(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray(((((rmax(h,9))+(rmin(l,9)))/2 > ((rmax(h,26))+(rmin(l,26)))/2) & ((c) > np.maximum(((rmax(h,9))+(rmin(l,9)))/2,((rmax(h,26))+(rmin(l,26)))/2)) & ((c) > sh(c,26))),bool)\n",
    "columns_used": [
     "close"
    ],
@@ -6177,13 +6210,14 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_fix_v64_ar": "max/min على سلاسل → np.maximum/np.minimum"
+   "expression_fix_v64_ar": "max/min على سلاسل → np.maximum/np.minimum",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-JP-ICH-07",
    "name_ar": "انعكاس الأدوار الثلاثة",
    "condition_ar": "تعبير كامل",
-   "expression": "(hhv9+llv9)/2 < (hhv26+llv26)/2 AND close < np.minimum((hhv9+llv9)/2,(hhv26+llv26)/2) AND close < ref_close_26",
+   "expression": "def _r_AS_JP_ICH_07(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray(((((rmax(h,9))+(rmin(l,9)))/2 < ((rmax(h,26))+(rmin(l,26)))/2) & ((c) < np.minimum(((rmax(h,9))+(rmin(l,9)))/2,((rmax(h,26))+(rmin(l,26)))/2)) & ((c) < sh(c,26))),bool)\n",
    "columns_used": [
     "close"
    ],
@@ -6363,13 +6397,14 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_fix_v64_ar": "max/min على سلاسل → np.maximum/np.minimum"
+   "expression_fix_v64_ar": "max/min على سلاسل → np.maximum/np.minimum",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-JP-SHN-01",
    "name_ar": "شينّه سانبون أشي",
    "condition_ar": "تعبير كامل",
-   "expression": "close >= hhv3",
+   "expression": "def _r_AS_JP_SHN_01(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= (rmax(h,3)))),bool)\n",
    "columns_used": [
     "close"
    ],
@@ -6477,13 +6512,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-JP-SHN-02",
    "name_ar": "خمسة/عشرة أعمدة",
    "condition_ar": "تعبير كامل",
-   "expression": "close >= hhv5",
+   "expression": "def _r_AS_JP_SHN_02(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= (rmax(h,5)))),bool)\n",
    "columns_used": [
     "close",
     "hhv5"
@@ -6588,13 +6624,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-JP-SHN-03",
    "name_ar": "انعكاس بدون أعمدة معاكسة",
    "condition_ar": "تعبير كامل",
-   "expression": "close >= hhv10",
+   "expression": "def _r_AS_JP_SHN_03(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= (rmax(h,10)))),bool)\n",
    "columns_used": [
     "close"
    ],
@@ -6691,13 +6728,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-JP-SAK-01",
    "name_ar": "الجبل الثلاثي",
    "condition_ar": "تعبير كامل",
-   "expression": "close < swing_low_1",
+   "expression": "def _r_AS_JP_SAK_01(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) < (sh(sw(l,'l'))))),bool)\n",
    "columns_used": [
     "close"
    ],
@@ -6806,13 +6844,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-JP-SAK-02",
    "name_ar": "الأنهار الثلاثة",
    "condition_ar": "تعبير كامل",
-   "expression": "close > swing_high_1",
+   "expression": "def _r_AS_JP_SAK_02(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) > (sh(sw(h,'h'))))),bool)\n",
    "columns_used": [
     "close"
    ],
@@ -6927,13 +6966,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-JP-SAK-04",
    "name_ar": "الجنود الثلاثة",
    "condition_ar": "تعبير كامل",
-   "expression": "close > open AND ref_close_1 > ref_open_1 AND ref_close_2 > ref_open_2",
+   "expression": "def _r_AS_JP_SAK_04(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) > (o)) & (sh(c,1) > sh(o,1)) & (sh(c,2) > sh(o,2))),bool)\n",
    "columns_used": [
     "open",
     "close",
@@ -7059,13 +7099,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-CN-LIM-01",
    "name_ar": "أول حد أعلى (شو بان)",
    "condition_ar": "تعبير كامل",
-   "expression": "close >= 1.095*ref_close_1",
+   "expression": "def _r_AS_CN_LIM_01(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= 1.095*sh(c,1))),bool)\n",
    "columns_used": [
     "close",
     "ref_close_1"
@@ -7161,13 +7202,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-CN-LIM-05",
    "name_ar": "انعكاس N",
    "condition_ar": "تعبير كامل",
-   "expression": "ref_close_1 < ref_open_1 AND close >= ref_high_1",
+   "expression": "def _r_AS_CN_LIM_05(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray(((sh(c,1) < sh(o,1)) & ((c) >= sh(h,1))),bool)\n",
    "columns_used": [
     "close",
     "ref_close_1",
@@ -7288,13 +7330,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-CN-QLT-04",
    "name_ar": "شروط تتابع الحد الثاني",
    "condition_ar": "تعبير كامل",
-   "expression": "open/ref_close_1 >= 1.03 AND open/ref_close_1 <= 1.07",
+   "expression": "def _r_AS_CN_QLT_04(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((o)/sh(c,1) >= 1.03) & ((o)/sh(c,1) <= 1.07)),bool)\n",
    "columns_used": [
     "open",
     "ref_close_1"
@@ -7394,13 +7437,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-CN-1TO2-02",
    "name_ar": "عامل عدم الفتح: موضع الافتتاح",
    "condition_ar": "تعبير كامل",
-   "expression": "open >= 1.089*ref_close_1",
+   "expression": "def _r_AS_CN_1TO2_02(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((o) >= 1.089*sh(c,1))),bool)\n",
    "columns_used": [
     "open",
     "ref_close_1"
@@ -7495,13 +7539,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-CN-AUC-01",
    "name_ar": "فلتر فجوة الافتتاح",
    "condition_ar": "تعبير كامل",
-   "expression": "open/ref_close_1 >= 1.02 AND open/ref_close_1 <= 1.05 AND volume/vol_ma5_1 > 3",
+   "expression": "def _r_AS_CN_AUC_01(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((o)/sh(c,1) >= 1.02) & ((o)/sh(c,1) <= 1.05) & ((v)/(sh(rm(v,5))) > 3)),bool)\n",
    "columns_used": [
     "open",
     "volume",
@@ -7595,13 +7640,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-KR-OVR-01",
    "name_ar": "رد الفعل المفرط بعد الحد الأعلى",
    "condition_ar": "تعبير كامل",
-   "expression": "open/ref_close_1 > 1.04",
+   "expression": "def _r_AS_KR_OVR_01(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((o)/sh(c,1) > 1.04)),bool)\n",
    "columns_used": [
     "open",
     "ref_close_1"
@@ -7702,13 +7748,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-TW-LIB-01",
    "name_ar": "ترتيب الشراء المؤسسي المتتالي",
    "condition_ar": "تعبير كامل",
-   "expression": "close > ma20",
+   "expression": "def _r_AS_TW_LIB_01(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) > (rm(c,20)))),bool)\n",
    "columns_used": [
     "close",
     "ma20"
@@ -7876,13 +7923,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-CN-FML-01",
    "name_ar": "ترتيب المتوسطات + دوران > ٢٪ (كود تونغداشين)",
    "condition_ar": "تعبير كامل",
-   "expression": "ma5 > ma20 AND ma20 > ma50",
+   "expression": "def _r_AS_CN_FML_01(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((rm(c,5)) > (rm(c,20))) & ((rm(c,20)) > (rm(c,50)))),bool)\n",
    "columns_used": [
     "ma20",
     "ma50"
@@ -8011,13 +8059,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-CN-FML-02",
    "name_ar": "تلاصق المتوسطات ثم اختراق",
    "condition_ar": "تعبير كامل",
-   "expression": "close > ma20 AND close > ma50 AND ma20 > ma50",
+   "expression": "def _r_AS_CN_FML_02(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) > (rm(c,20))) & ((c) > (rm(c,50))) & ((rm(c,20)) > (rm(c,50)))),bool)\n",
    "columns_used": [
     "close",
     "ma20",
@@ -8150,13 +8199,14 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "AS-JP-DAY-01",
    "name_ar": "قالب المضاربة اليومية على ٥ دقايق",
    "condition_ar": "تعبير كامل",
-   "expression": "close > ma5 AND close > ref_close_1 AND volume > vol_ma5_1",
+   "expression": "def _r_AS_JP_DAY_01(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) > (rm(c,5))) & ((c) > sh(c,1)) & ((v) > (sh(rm(v,5))))),bool)\n",
    "columns_used": [
     "close",
     "volume",
@@ -8292,7 +8342,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "WILD-PSAR-ENTRY-01",
@@ -11782,7 +11833,7 @@
    "id": "donchian_20",
    "name_ar": "دونشيان 20",
    "condition_ar": "إغلاق فوق أعلى قمة آخر 20 جلسة منتهية عند أمس.",
-   "expression": "close > ref_hhv20_1",
+   "expression": "def _r_donchian_20(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) > sh(rmax(h,20),1))),bool)\n",
    "columns_used": null,
    "definition_origin": "source",
    "source_ar": "rules-library.json v36 (md5 914180801426b40b441618ec65f5f9d0)",
@@ -11813,7 +11864,8 @@
     "runs": 2,
     "reason_ar": "عدّى كل البوابات"
    },
-   "activated_v61_ar": "مفعّلة بقرار المالك (٢٩/١٢ ١٦:٤٣): حافة مقاسة موجبة بـt عالي — تعديل معايير مش تعديل شكل."
+   "activated_v61_ar": "مفعّلة بقرار المالك (٢٩/١٢ ١٦:٤٣): حافة مقاسة موجبة بـt عالي — تعديل معايير مش تعديل شكل.",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "dbot",
@@ -12043,7 +12095,7 @@
    "id": "inside_break",
    "name_ar": "اختراق شمعة داخلية",
    "condition_ar": "شمعة داخلية (مداها داخل مدى أمس) ثم كسر لأعلى.",
-   "expression": "ref_high_1 <= ref_high_2 and ref_low_1 >= ref_low_2 and close > ref_high_1",
+   "expression": "def _r_inside_break(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray(((sh(h,1) <= sh(h,2)) & (sh(l,1) >= sh(l,2)) & ((c) > sh(h,1))),bool)\n",
    "columns_used": null,
    "definition_origin": "source",
    "source_ar": "rules-library.json v36 (md5 914180801426b40b441618ec65f5f9d0)",
@@ -12074,7 +12126,8 @@
     "runs": 2,
     "reason_ar": "الحافة بعد شطب أفضل ١٪ غير موجبة (USD -0.52 · EGP -0.47) · t أقل من ٢ (USD 0.27 · EGP 0.76) · نصف زمني سالب (USD) · نصف زمني سالب (EGP)"
    },
-   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها."
+   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
   },
   {
    "id": "fchan",
@@ -12127,7 +12180,7 @@
  "regime_counts_active_scope_ar": "العدّ على القواعد المفردة النشطة (174) — التركيبات مش داخلة لأن مالها تقسيم اتجاه.",
  "definition_class_note_ar": "source = القاعدة زي ما المصدر بيقولها · composite = ركّبناها من مكوّنات ليها مصادر ومكتوبة في components_ar · ours = تعريفنا بلا مصدر. وkind=combo = تركيبة قاعدتين بـAND عدّت تقسيمين خارج العينة، وproven_edge=true للتركيبات بس.",
  "v48_note_ar": "v48: definition_class (source/composite/ours) + 6 تركيبات kind=combo بـproven_edge. القواعد المفردة زي v47.",
- "file_revision": "v64",
+ "file_revision": "v65",
  "combo_last_fired_session": "2026-12-23",
  "combo_fires_60": 84,
  "combo_sessions_60": 37,
@@ -12405,5 +12458,61 @@
   "AS-JP-ICH-07",
   "CMB-05",
   "CMB-06"
+ ],
+ "v65_note_ar": "v65 = v64 + تحويل كل تعبيرات DSL (‏AND/OR نصية) لدوال بايثون مستقلة بتشتغل على مصفوفة كاملة بدون أي هيلبر خارجي. 53 قاعدة اتحوّلت · 0 فشلت.",
+ "converted_ids": [
+  "ma_cross_20_50",
+  "pullback_resume",
+  "vol_spike",
+  "near_52w_high",
+  "gap_hold",
+  "ma_stack",
+  "hammer",
+  "kasr_55",
+  "three_soldiers",
+  "oversold_rsi30",
+  "pivot_floor",
+  "pivot_camarilla",
+  "pivot_woodie",
+  "vcp_dryup_pivot",
+  "livermore_pivot_50h",
+  "wyckoff_spring_20",
+  "breakout_atr_high",
+  "maru",
+  "beng",
+  "tallnarrow",
+  "AS-JP-SHB-S48",
+  "AS-JP-SHB-G54",
+  "AS-JP-SHB-G59",
+  "AS-JP-SHB-G65",
+  "AS-JP-SHB-G69",
+  "AS-JP-SHB-G81",
+  "AS-JP-SHB-G87",
+  "AS-CN-FML-12",
+  "AS-CN-FML-13",
+  "AS-JP-ICH-01",
+  "AS-JP-ICH-03",
+  "AS-JP-ICH-04",
+  "AS-JP-ICH-05",
+  "AS-JP-ICH-06",
+  "AS-JP-ICH-07",
+  "AS-JP-SHN-01",
+  "AS-JP-SHN-02",
+  "AS-JP-SHN-03",
+  "AS-JP-SAK-01",
+  "AS-JP-SAK-02",
+  "AS-JP-SAK-04",
+  "AS-CN-LIM-01",
+  "AS-CN-LIM-05",
+  "AS-CN-QLT-04",
+  "AS-CN-1TO2-02",
+  "AS-CN-AUC-01",
+  "AS-KR-OVR-01",
+  "AS-TW-LIB-01",
+  "AS-CN-FML-01",
+  "AS-CN-FML-02",
+  "AS-JP-DAY-01",
+  "donchian_20",
+  "inside_break"
  ]
 }

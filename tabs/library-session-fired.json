@@ -3,150 +3,210 @@
  "tab": "library-session-fired",
  "id": "library-session-fired",
  "v": 1,
- "session": "2026-12-29",
- "generated_at": "2026-12-29T16:59:14+02:00",
- "library_md5": "6ecd95abfda0496616835fc2f59d39d7",
- "library_revision": "v58",
+ "session": "2026-12-30",
+ "generated_at": "2026-12-30T14:51:53+02:00",
+ "library_md5": "5786a3a784930738f68a1c23c25732b6",
+ "library_revision": "v65",
  "counts": {
-  "active_rules_n": 22,
-  "fired_n": 18,
-  "no_fire_n": 4,
-  "hits_total": 55,
-  "symbols_n": 28,
-  "no_bar_symbols_n": 17
+  "active_rules_n": 37,
+  "fired_n": 25,
+  "no_fire_n": 12,
+  "hits_total": 156,
+  "symbols_n": 73,
+  "no_bar_symbols_n": 5
  },
  "rules": [
   {
    "rule_id": "WYCKOFF-SOS-01",
    "name_ar": "شمعة اتساع بحجم فوق قمة ١٠ جلسات — تعريفنا",
    "tier": "measured_pass",
-   "session": "2026-12-29",
+   "session": "2026-12-30",
    "fired": true,
    "syms": [
-    "AREH",
-    "GGRN",
-    "KRDI",
-    "LUTS"
+    "CERA",
+    "EHDR",
+    "ELEC",
+    "NAPR",
+    "ODIN"
    ],
-   "hits_n": 4
+   "hits_n": 5
   },
   {
    "rule_id": "WEIS-BACKUP-01",
    "name_ar": "رجوع للسعر على خط الاختراق — تعريفنا",
    "tier": "measured_pass",
-   "session": "2026-12-29",
+   "session": "2026-12-30",
    "fired": true,
    "syms": [
-    "KABO"
+    "ELEC",
+    "ODIN"
    ],
-   "hits_n": 1
+   "hits_n": 2
   },
   {
    "rule_id": "MURPHY-VOL-01",
    "name_ar": "الحجم يؤكد الاختراق",
    "tier": "measured_below",
-   "session": "2026-12-29",
+   "session": "2026-12-30",
    "fired": true,
    "syms": [
-    "KABO"
+    "ELEC",
+    "ODIN"
    ],
-   "hits_n": 1
+   "hits_n": 2
   },
   {
    "rule_id": "ONEIL-S-01",
    "name_ar": "الحجم عند الاختراق",
    "tier": "measured_pass",
-   "session": "2026-12-29",
-   "fired": true,
-   "syms": [
-    "KABO"
-   ],
-   "hits_n": 1
+   "session": "2026-12-30",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
   },
   {
    "rule_id": "MIN-CHEAT-01",
    "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
    "tier": "measured_below",
-   "session": "2026-12-29",
+   "session": "2026-12-30",
    "fired": true,
    "syms": [
-    "COSG",
-    "EFID",
-    "ICFC",
-    "KABO"
+    "FAIT",
+    "MMAT"
    ],
-   "hits_n": 4
+   "hits_n": 2
   },
   {
    "rule_id": "WEIN-BREAKOUT-01",
    "name_ar": "اختراق قمة 60 فوق متوسط 150 صاعد — تعريفنا",
    "tier": "measured_pass",
-   "session": "2026-12-29",
+   "session": "2026-12-30",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "MIN-POCKET-01",
+   "name_ar": "الاختراق الجيبي (Pocket Pivot)",
+   "tier": "measured_below",
+   "session": "2026-12-30",
    "fired": true,
    "syms": [
-    "KABO"
+    "AFMC",
+    "CIRA",
+    "EGS3I0S1C019",
+    "FAIT",
+    "MBSC",
+    "MMAT",
+    "MPRC",
+    "NAPR"
    ],
-   "hits_n": 1
+   "hits_n": 8
   },
   {
    "rule_id": "BROOKS-SECONDENTRY-01",
    "name_ar": "إعادة اختراق بعد فشل أول — تعريفنا",
    "tier": "measured_unconfirmed",
-   "session": "2026-12-29",
-   "fired": true,
-   "syms": [
-    "EFID",
-    "KABO"
-   ],
-   "hits_n": 2
+   "session": "2026-12-30",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
   },
   {
    "rule_id": "breakout_20",
    "name_ar": "اختراق قمة 20 جلسة",
    "tier": "measured_below",
-   "session": "2026-12-29",
+   "session": "2026-12-30",
    "fired": true,
    "syms": [
-    "EFID",
-    "KABO"
+    "ELEC",
+    "ODIN"
    ],
    "hits_n": 2
+  },
+  {
+   "rule_id": "vol_spike",
+   "name_ar": "انفجار حجم مع إغلاق قوي",
+   "tier": "measured_negative",
+   "session": "2026-12-30",
+   "fired": true,
+   "syms": [
+    "CERA",
+    "CIRA",
+    "EGS3I0S1C019",
+    "EHDR",
+    "ELEC",
+    "NAPR",
+    "ODIN",
+    "VALU"
+   ],
+   "hits_n": 8
   },
   {
    "rule_id": "near_52w_high",
    "name_ar": "قريب من قمة 52 أسبوع",
    "tier": "measured_pass",
-   "session": "2026-12-29",
+   "session": "2026-12-30",
    "fired": true,
    "syms": [
     "AIFI",
     "EFID",
+    "EFIH",
     "ETRS",
+    "FAIT",
     "ICFC",
-    "SNFC"
+    "ICID",
+    "MMAT"
    ],
-   "hits_n": 5
+   "hits_n": 8
+  },
+  {
+   "rule_id": "ma_stack",
+   "name_ar": "ترتيب متوسطات صاعد",
+   "tier": "measured_negative",
+   "session": "2026-12-30",
+   "fired": true,
+   "syms": [
+    "CIRA",
+    "EFID",
+    "EFIH",
+    "EGS3I0S1C019",
+    "ETEL",
+    "MMAT",
+    "QNBE",
+    "TWSA"
+   ],
+   "hits_n": 8
   },
   {
    "rule_id": "kasr_55",
    "name_ar": "كسر أعلى 55 جلسة",
    "tier": "measured_pass",
-   "session": "2026-12-29",
-   "fired": true,
-   "syms": [
-    "EFID",
-    "KABO"
-   ],
-   "hits_n": 2
+   "session": "2026-12-30",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
   },
   {
    "rule_id": "ichimoku_chikou",
    "name_ar": "تشيكو يؤكد",
    "tier": "measured_below",
-   "session": "2026-12-29",
+   "session": "2026-12-30",
    "fired": true,
    "syms": [
-    "KABO"
+    "CICH",
+    "ELEC"
+   ],
+   "hits_n": 2
+  },
+  {
+   "rule_id": "vcp_dryup_pivot",
+   "name_ar": "انضغاط مينرفيني مع جفاف حجم ثم اختراق المحور",
+   "tier": "measured_negative",
+   "session": "2026-12-30",
+   "fired": true,
+   "syms": [
+    "EPCO"
    ],
    "hits_n": 1
   },
@@ -154,10 +214,41 @@
    "rule_id": "livermore_pivot_50h",
    "name_ar": "نقطة ليفرمور المحورية · قمة 50 جلسة قرب قمة السنة",
    "tier": "measured_pass",
-   "session": "2026-12-29",
+   "session": "2026-12-30",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "breakout_atr_high",
+   "name_ar": "اختراق 20 جلسة في سهم متقلب (شريحة)",
+   "tier": "measured_below",
+   "session": "2026-12-30",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "dtriup",
+   "name_ar": "مثلث هابط انكسر لفوق",
+   "tier": "measured_below",
+   "session": "2026-12-30",
    "fired": true,
    "syms": [
-    "EFID"
+    "EFIH",
+    "ELEC",
+    "ODIN"
+   ],
+   "hits_n": 3
+  },
+  {
+   "rule_id": "cuph_oniel",
+   "name_ar": "كوب بمقبض ، مقبض 8-12% وميل ≤ +2%",
+   "tier": "measured_negative",
+   "session": "2026-12-30",
+   "fired": true,
+   "syms": [
+    "ISPH"
    ],
    "hits_n": 1
   },
@@ -165,25 +256,33 @@
    "rule_id": "maru",
    "name_ar": "ماروبوزو صاعد",
    "tier": "measured_pass",
-   "session": "2026-12-29",
+   "session": "2026-12-30",
    "fired": true,
    "syms": [
+    "ACTF",
+    "ALEX",
+    "CIRA",
+    "DSCW",
+    "EALR",
+    "EFIH",
+    "EHDR",
+    "ELKA",
     "ELWA",
-    "FAIT",
+    "ETEL",
+    "FIRE",
     "JUFO",
-    "MEPA",
-    "MOSC",
-    "MTIE",
-    "QNBE",
-    "TALM"
+    "MASR",
+    "ODIN",
+    "PRDC",
+    "SPMD"
    ],
-   "hits_n": 8
+   "hits_n": 16
   },
   {
    "rule_id": "AS-CN-FML-12",
    "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط",
    "tier": "measured_pass",
-   "session": "2026-12-29",
+   "session": "2026-12-30",
    "fired": false,
    "syms": [],
    "hits_n": 0
@@ -192,79 +291,86 @@
    "rule_id": "ONEIL-BASEDEPTH-01",
    "name_ar": "عمق القاعدة الطبيعي 12%-15% إلى 33%؛ وأي هبوط فوق 50% يحتاج 100% للتعافي",
    "tier": "measured_pass",
-   "session": "2026-12-29",
+   "session": "2026-12-30",
    "fired": true,
    "syms": [
-    "EFID",
-    "KABO"
+    "ELEC"
    ],
-   "hits_n": 2
+   "hits_n": 1
   },
   {
    "rule_id": "ONEIL-FLAT-01",
    "name_ar": "القاعدة الأفقية: تصحيح جانبي لا يزيد عن 10%-15%",
    "tier": "measured_pass",
-   "session": "2026-12-29",
+   "session": "2026-12-30",
    "fired": true,
    "syms": [
-    "EFID"
+    "CICH",
+    "ELEC"
    ],
-   "hits_n": 1
+   "hits_n": 2
   },
   {
    "rule_id": "darvas_box",
    "name_ar": "صندوق دارفاس",
    "tier": "measured_below",
-   "session": "2026-12-29",
+   "session": "2026-12-30",
    "fired": true,
    "syms": [
-    "COSG",
-    "EFID",
+    "CICH",
+    "ELEC",
+    "IFAP",
     "KABO"
    ],
-   "hits_n": 3
+   "hits_n": 4
   },
   {
    "rule_id": "ICT-OB-01",
    "name_ar": "أوردر بلوك صاعد",
    "tier": "measured_pass",
-   "session": "2026-12-29",
+   "session": "2026-12-30",
    "fired": true,
    "syms": [
-    "AIFI",
-    "AMER",
-    "AREH",
-    "CICH",
-    "GGRN",
-    "ICFC",
-    "KABO",
-    "MTIE",
-    "ORHD"
+    "EFIH",
+    "EGS3I0S1C019",
+    "EHDR",
+    "ELKA",
+    "EPCO",
+    "ETEL",
+    "GDWA",
+    "GSSC",
+    "ISPH",
+    "JUFO",
+    "MASR",
+    "MHOT",
+    "NAPR",
+    "ODIN",
+    "QNBE",
+    "TALM",
+    "TMGH",
+    "TWSA"
    ],
-   "hits_n": 9
+   "hits_n": 18
   },
   {
    "rule_id": "ICT-MIT-01",
    "name_ar": "Mitigation",
    "tier": "measured_pass",
-   "session": "2026-12-29",
+   "session": "2026-12-30",
    "fired": true,
    "syms": [
-    "COMI",
+    "EFID",
     "ETEL",
-    "GMCI",
     "MEPA",
-    "ORWE",
-    "RACC",
-    "SVCE"
+    "ORAS"
    ],
-   "hits_n": 7
+   "hits_n": 4
   },
   {
    "rule_id": "CMB-02",
    "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط + ماروبوزو صاعد",
    "tier": "measured_pass",
-   "session": "2026-12-29",
+   "session": "2026-12-30",
    "fired": false,
    "syms": [],
    "hits_n": 0
@@ -273,7 +379,7 @@
    "rule_id": "CMB-03",
    "name_ar": "اختراق 20 جلسة في سهم متقلب (شريحة) + ماروبوزو صاعد",
    "tier": "measured_pass",
-   "session": "2026-12-29",
+   "session": "2026-12-30",
    "fired": false,
    "syms": [],
    "hits_n": 0
@@ -282,10 +388,148 @@
    "rule_id": "CMB-04",
    "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط + نقطة ليفرمور المحورية · قمة 50 جلسة قرب قمة السنة",
    "tier": "measured_pass",
-   "session": "2026-12-29",
+   "session": "2026-12-30",
    "fired": false,
    "syms": [],
    "hits_n": 0
+  },
+  {
+   "rule_id": "tbot",
+   "name_ar": "قاع ثلاثي",
+   "tier": "measured_pass",
+   "session": "2026-12-30",
+   "fired": true,
+   "syms": [
+    "CERA",
+    "GDWA",
+    "MOED"
+   ],
+   "hits_n": 3
+  },
+  {
+   "rule_id": "donchian_20",
+   "name_ar": "دونشيان 20",
+   "tier": "measured_pass",
+   "session": "2026-12-30",
+   "fired": true,
+   "syms": [
+    "CICH",
+    "EFIH",
+    "ELEC",
+    "ODIN"
+   ],
+   "hits_n": 4
+  },
+  {
+   "rule_id": "ihs",
+   "name_ar": "رأس وكتفين مقلوب",
+   "tier": "measured_below",
+   "session": "2026-12-30",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "adam_eve_bottom",
+   "name_ar": "قاع آدم وحواء",
+   "tier": "measured_below",
+   "session": "2026-12-30",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "pennant",
+   "name_ar": "راية مثلثة صاعدة",
+   "tier": "measured_pass",
+   "session": "2026-12-30",
+   "fired": true,
+   "syms": [
+    "MMAT",
+    "TMGH"
+   ],
+   "hits_n": 2
+  },
+  {
+   "rule_id": "symtri",
+   "name_ar": "المثلث المتماثل",
+   "tier": "measured_pass",
+   "session": "2026-12-30",
+   "fired": true,
+   "syms": [
+    "FAIT",
+    "MHOT"
+   ],
+   "hits_n": 2
+  },
+  {
+   "rule_id": "triple_bottom",
+   "name_ar": "القاع الثلاثي",
+   "tier": "measured_below",
+   "session": "2026-12-30",
+   "fired": true,
+   "syms": [
+    "ACAMD",
+    "ADCI",
+    "AMOC",
+    "CERA",
+    "COMI",
+    "EASB",
+    "EFIH",
+    "EGREF",
+    "EGTS",
+    "ELEC",
+    "ELKA",
+    "FIRE",
+    "FNAR",
+    "ISPH",
+    "MEPA",
+    "MOED",
+    "ORWE",
+    "RAKT",
+    "SPMD",
+    "SVCE",
+    "UEGC",
+    "WKOL"
+   ],
+   "hits_n": 22
+  },
+  {
+   "rule_id": "inside_break",
+   "name_ar": "اختراق شمعة داخلية",
+   "tier": "measured_below",
+   "session": "2026-12-30",
+   "fired": true,
+   "syms": [
+    "ASPI",
+    "BINV",
+    "CEFM",
+    "CERA",
+    "CIRA",
+    "CNFN",
+    "DOMT",
+    "EPCO",
+    "FTNS",
+    "FWRY",
+    "ISMA",
+    "ISPH",
+    "JUFO",
+    "MASR",
+    "MILS",
+    "MMAT",
+    "MOIN",
+    "MOSC",
+    "NAPR",
+    "ODIN",
+    "POUL",
+    "PRDC",
+    "QNBE",
+    "RAYA",
+    "SCFM",
+    "TWSA"
+   ],
+   "hits_n": 26
   }
- ]
+ ],
+ "for_session": "2026-12-31"
 }

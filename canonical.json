@@ -3,10 +3,10 @@
  "kind": "canonical",
  "session": "2026-12-30",
  "for_session": "2026-12-31",
- "generated_at": "2026-12-30T15:22:48+02:00",
+ "generated_at": "2026-12-30T15:24:05+02:00",
  "bar_asof": "2026-12-30",
  "session_source_ar": "session من التواب المنشورة نفسها (frame-picks) · for_session = أول جلسة تداول بعدها",
- "rows_n": 14,
+ "rows_n": 13,
  "library_version": 68,
  "built_against_ar": "أحكام وحواف الصفوف متقرية من strategy-library.json النسخة المكتوبة في library_version وقت البناء — مش نسخة قديمة محفوظة.",
  "tabs_note_ar": "كل تاب = فلتر على الملف ده عن طريق tabs[] · الكارت والتاب والإشعار بيقروا نفس الصف",
@@ -728,7 +728,6 @@
  "calc_rule_ar": "entry_age_bars وdist_to_entry_pct وstop_dist_pct محسوبين هنا مرة واحدة — ممنوع أي تاب يحسبهم تاني",
  "by_tab": {
   "tracking": 1,
-  "rules": 1,
   "library": 12,
   "burst-full": 12,
   "frame-picks": 3,
@@ -2475,96 +2474,6 @@
    "support_1_distance_pct": null,
    "support_1_strength": null,
    "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة",
-   "price_stale": false,
-   "recommendation_ok": false,
-   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-30"
-  },
-  {
-   "sym": "BIDI",
-   "frame": "D",
-   "tabs": [
-    "rules"
-   ],
-   "authority": "rules_rows",
-   "price": 2.12,
-   "bar_asof": "2026-12-30",
-   "name_ar": "البدر للبلاستيك",
-   "entry": 2.12,
-   "entry_kind": "session_close",
-   "entry_date": "2026-12-30",
-   "stop": 1.8968,
-   "stop_dist_pct": 10.53,
-   "t1": null,
-   "t2": null,
-   "resistance_1": null,
-   "resistance_source": "شموع ٢٣/١٢ (قمة سوية فوق الدخول)",
-   "resistance_note_ar": "مفيش مقاومة محسوبة — مفيش قمة سوية فوق الدخول باختبارين في آخر ١٤٠ شمعة",
-   "resistance_far": null,
-   "setup": "ثلاثة جنود بيض",
-   "status": null,
-   "rule_id": "three_soldiers",
-   "rule_id_own": "three_soldiers",
-   "rule_name_ar": "ثلاثة جنود بيض",
-   "edge_pct": -0.641,
-   "t": -7.85,
-   "n": 10576,
-   "rule_tier_own": "مقاسة سالبة",
-   "rules_fired": [
-    {
-     "rule_id": "three_soldiers",
-     "name_ar": "ثلاثة جنود بيض",
-     "edge_pct": -0.641,
-     "t": -7.85,
-     "n": 10576,
-     "tier_ar": "مقاسة سالبة"
-    }
-   ],
-   "row_source_ar": "صف قاعدة اتضاف ٢٠٢٦-١٢-٢٤: القاعدة فايرت على شمعة ٢٣/١٢ في analysis-all وماكانش لها صف في أي تاب. دخول = إغلاق الجلسة · وقف ٢٫٥×ATR14 بأرضية ٢٪.",
-   "levels_blocked": false,
-   "entry_age_bars": 0,
-   "dist_to_entry_pct": 0.0,
-   "currency": "EGP",
-   "currency_source_ar": "symbol-flags.json usd_traded",
-   "in_indices": [],
-   "board": "main",
-   "board_note_ar": "board من symbol-flags.outside_main_board — nilex مش متفرّق عن main في المصدر",
-   "suspended": true,
-   "bar_last_trade_date": "2026-07-20",
-   "bar_fresh": false,
-   "bar_session_note_ar": "الشمعة على 2026-12-30 · آخر شمعة تداول فعلية 2026-07-20 — السهم ما اتداولش في 2026-12-30، والسعر آخر تداول معروف",
-   "below_stop": false,
-   "status_row": "مرفوض",
-   "status_row_source_ar": "مشتق من rule_tier: مقاسة سالبة -> مرفوض",
-   "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (three_soldiers): test_edge_pct · t · n",
-   "rule_tier": "مقاسة سالبة",
-   "verdict_source_ar": "strategy-library v68 — tier القاعدة three_soldiers (مش من ملف المصدر)",
-   "resistance_1_touches": null,
-   "resistance_1_distance_pct": null,
-   "resistance_1_strength": null,
-   "resistance_1_strength_reason_ar": null,
-   "resistance_far_touches": null,
-   "resistance_far_distance_pct": null,
-   "resistance_far_strength": null,
-   "resistance_far_note_ar": "مفيش مقاومة_١ منشورة للصف، فمفيش \"اللي بعدها\"",
-   "stop_touches": 0,
-   "stop_cap_exceeded": true,
-   "stop_cap_note_ar": "الوقف أبعد من ٨٪ من الدخول — الصف مش صالح كتوصية (المستويات معروضة للوصف)",
-   "measured_geometry": {
-    "stop_atr_mult": 2.5,
-    "stop_floor_pct": 2.0,
-    "exit_sessions": 10,
-    "target_pct": null,
-    "cost_pct": 1.0
-   },
-   "geometry_basis_ar": "اتقاست على: دخول افتتاح الجلسة التالية · وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف · بلا هدف سعري · خروج زمني بعد 10 جلسات · تكلفة 1% ذهاب وعودة · t محسوب cluster-robust (CR0) — المعيار MS-V12-CR0-CLEAN",
-   "geometry_rule_ar": "وقف 2.5×ATR14 تحت الدخول بأرضية 2% وبدون سقف",
-   "geometry_exit_rule_ar": "خروج زمني: إغلاق الجلسة العاشرة بعد الإشارة",
-   "measured_standard_id": "MS-V12-CR0-CLEAN",
-   "support_1": 1.32,
-   "support_1_touches": 4,
-   "support_1_distance_pct": -37.74,
-   "support_1_strength": "متوسطة",
-   "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
    "recommendation_ok": false,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-30"
@@ -4490,7 +4399,7 @@
  "frame_rules_counts": {
   "D": {
    "rules_n": 305,
-   "rules_seen_n": 8,
+   "rules_seen_n": 7,
    "rules_outside_library_n": 302
   },
   "W": {
@@ -4510,23 +4419,166 @@
   }
  },
  "frame_rules_counts_rule_ar": "rules_n = قواعد rules-canonical على الفريم · rules_seen_n = منها اللي ظهر على صفوف الفريم · rules_outside_library_n = منها بره المكتبة (in_library=false). frames-summary بيطبع نفس الأرقام — رقمين مختلفين = مفيش نشر.",
+ "illiquid_excluded": [
+  {
+   "sym": "ALEX",
+   "avg_vol_20": 846.1,
+   "traded_of_20": 8,
+   "why_ar": "متوسط الحجم 846.1 سهم/جلسة · اتداول 8 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "BIDI",
+   "avg_vol_20": 0.0,
+   "traded_of_20": 0,
+   "why_ar": "متوسط الحجم 0.0 سهم/جلسة · اتداول 0 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "DCRC",
+   "avg_vol_20": 313.5,
+   "traded_of_20": 8,
+   "why_ar": "متوسط الحجم 313.5 سهم/جلسة · اتداول 8 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "DEIN",
+   "avg_vol_20": 786.3,
+   "traded_of_20": 3,
+   "why_ar": "متوسط الحجم 786.3 سهم/جلسة · اتداول 3 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "EGS3E071C013-EGP",
+   "avg_vol_20": 42.0,
+   "traded_of_20": 3,
+   "why_ar": "متوسط الحجم 42.0 سهم/جلسة · اتداول 3 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "EGSA",
+   "avg_vol_20": 175.4,
+   "traded_of_20": 16,
+   "why_ar": "متوسط الحجم 175.4 سهم/جلسة · اتداول 16 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "EITP",
+   "avg_vol_20": 466.4,
+   "traded_of_20": 5,
+   "why_ar": "متوسط الحجم 466.4 سهم/جلسة · اتداول 5 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "ELNA",
+   "avg_vol_20": 317.6,
+   "traded_of_20": 8,
+   "why_ar": "متوسط الحجم 317.6 سهم/جلسة · اتداول 8 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "EPPK",
+   "avg_vol_20": 0.0,
+   "traded_of_20": 0,
+   "why_ar": "متوسط الحجم 0.0 سهم/جلسة · اتداول 0 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "GPPL",
+   "avg_vol_20": 2724.3,
+   "traded_of_20": 3,
+   "why_ar": "متوسط الحجم 2724.3 سهم/جلسة · اتداول 3 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "ICLE",
+   "avg_vol_20": 1.0,
+   "traded_of_20": 1,
+   "why_ar": "متوسط الحجم 1.0 سهم/جلسة · اتداول 1 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "IRAX",
+   "avg_vol_20": 15.3,
+   "traded_of_20": 6,
+   "why_ar": "متوسط الحجم 15.3 سهم/جلسة · اتداول 6 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "MEGM",
+   "avg_vol_20": 0.0,
+   "traded_of_20": 0,
+   "why_ar": "متوسط الحجم 0.0 سهم/جلسة · اتداول 0 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "MIPH",
+   "avg_vol_20": 344.9,
+   "traded_of_20": 20,
+   "why_ar": "متوسط الحجم 344.9 سهم/جلسة · اتداول 20 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "MISR",
+   "avg_vol_20": 1.0,
+   "traded_of_20": 1,
+   "why_ar": "متوسط الحجم 1.0 سهم/جلسة · اتداول 1 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "NBKE",
+   "avg_vol_20": 710.5,
+   "traded_of_20": 6,
+   "why_ar": "متوسط الحجم 710.5 سهم/جلسة · اتداول 6 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "NCGC",
+   "avg_vol_20": 167.5,
+   "traded_of_20": 2,
+   "why_ar": "متوسط الحجم 167.5 سهم/جلسة · اتداول 2 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "NDRL",
+   "avg_vol_20": 0.0,
+   "traded_of_20": 0,
+   "why_ar": "متوسط الحجم 0.0 سهم/جلسة · اتداول 0 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "PACH",
+   "avg_vol_20": 47.6,
+   "traded_of_20": 5,
+   "why_ar": "متوسط الحجم 47.6 سهم/جلسة · اتداول 5 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "SAIB",
+   "avg_vol_20": 92202.8,
+   "traded_of_20": 4,
+   "why_ar": "متوسط الحجم 92202.8 سهم/جلسة · اتداول 4 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "SMPP",
+   "avg_vol_20": 5.3,
+   "traded_of_20": 3,
+   "why_ar": "متوسط الحجم 5.3 سهم/جلسة · اتداول 3 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "SPHT",
+   "avg_vol_20": 0.0,
+   "traded_of_20": 0,
+   "why_ar": "متوسط الحجم 0.0 سهم/جلسة · اتداول 0 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "TOUR",
+   "avg_vol_20": 0.0,
+   "traded_of_20": 0,
+   "why_ar": "متوسط الحجم 0.0 سهم/جلسة · اتداول 0 من آخر ٢٠ جلسة"
+  },
+  {
+   "sym": "WCDF",
+   "avg_vol_20": 986.0,
+   "traded_of_20": 20,
+   "why_ar": "متوسط الحجم 986.0 سهم/جلسة · اتداول 20 من آخر ٢٠ جلسة"
+  }
+ ],
+ "illiquid_excluded_n": 24,
+ "illiquid_rule_ar": "فلتر سيولة بالحجم بالسهم بس (main ٣٠/١٢ ٣:٢٣): متوسط ٢٠ جلسة < ١٠٠٠ سهم أو تداول < ٥ من ٢٠ → مش خطة. مفيش فلتر قيمة تداول.",
+ "rows_built_n": 237,
  "level_suspect_rows": [
   {
    "sym": "ELEC",
    "frame": "D",
    "why_ar": "entry 1.5403 بعيد 48.1% عن الكوت 1.04 · price 1.5403 بعيد 48.1% عن الكوت 1.04 · t1 1.728 بعيد 66.2% عن الكوت 1.04 · t2 1.78 بعيد 71.2% عن الكوت 1.04"
-  },
-  {
-   "sym": "PACH",
-   "frame": "D",
-   "why_ar": "price 51.22 بعيد 39.7% عن الكوت 85"
   }
  ],
- "level_suspect_n": 2,
+ "level_suspect_n": 1,
  "level_suspect_note_ar": "صفوف مستوياتها بعيدة أكتر من ٢٠٪ عن كوت الجلسة اتشالت من الكون ومتسجلة في level_suspect_rows بسببها — سعر قديم أو هندسة قبل إجراء مؤسسي.",
- "rows_built_n": 247,
  "rows_n_note_ar": "rows_n = عدد الصفوف في rows بعد استبعاد الصفوف القديمة · rows_built_n = اللي البناء طلّعهم قبل الاستبعاد · والفرق = excluded_stale_rows.",
- "excluded_stale_rows": 233,
+ "excluded_stale_rows": 224,
  "excluded_sources": [
   "burst",
   "burst-full",
@@ -4535,7 +4587,7 @@
   "tracking",
   "usd"
  ],
- "excluded_reason_ar": "233 صف اتشالوا من الكون: مستوياتهم محسوبة على شمعة أقدم من آخر جلسة مقفولة (2026-12-30). الصف اللي مستواه قديم بيتشال ويظهر عدده، ومش بيتعرض على الشاشة بـprice أو entry فاضي. المصادر اللي جابتهم: burst · burst-full · frame-picks · models · tracking · usd.",
+ "excluded_reason_ar": "224 صف اتشالوا من الكون: مستوياتهم محسوبة على شمعة أقدم من آخر جلسة مقفولة (2026-12-30). الصف اللي مستواه قديم بيتشال ويظهر عدده، ومش بيتعرض على الشاشة بـprice أو entry فاضي. المصادر اللي جابتهم: burst · burst-full · frame-picks · models · tracking · usd.",
  "by_tab_rule_ar": "by_tab بعد استبعاد الصفوف القديمة: الصف بيتعد على كل تاب بيظهر فيه، فالمجموع مش لازم يساوي rows_n — والاستبعاد مكتوب في excluded_stale_rows.",
  "frame_rules_counts_note_ar": "محسوب على الصفوف الباقية بعد الاستبعاد — مش على صفوف اتشالت. frames-summary بيقرا من هنا، فأي فرق بين الرقمين = تناقض مرفوض."
 }

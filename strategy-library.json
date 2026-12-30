@@ -1,7 +1,7 @@
 {
  "kind": "strategy-library",
- "v": 69,
- "generated_at": "2026-12-30T15:38:17+02:00",
+ "v": 71,
+ "generated_at": "2026-12-30T15:40:39+02:00",
  "session": "2026-12-30",
  "for_session": "2026-12-31",
  "measure_standard_id": "MS-V12-CR0-CLEAN",
@@ -26,7 +26,7 @@
   "duplicates_n": 0,
   "active_n": 38,
   "symbols_today_n": 73,
-  "recommends_n": 12
+  "recommends_n": 9
  },
  "expression_note_ar": "الـ١٤ نشط كلهم تعبير Python تنفيذي بشكل def _r_X(df) على أعمدة CTX — مفيش نص عربي في expression.",
  "tier_definition_ar": "tier (حصري): measured_pass = الفرق ≥ 0.5 نقطة و t ≥ 2 و n ≥ 30 — دي اللي تدخل التابات. measured_below = مقاسة وموجبة بس تحت العتبة، بتفضل بكل أرقامها وسبب عدم عبورها في below_reason_ar. measured_negative = الفرق سالب. unmeasurable = مفيش قياس. مفيش رقم اتغيّر في النشرة دي — التقطيع بس.",
@@ -1730,7 +1730,7 @@
    "symbols_today_source_ar": "الشموع المنشورة (bars-hist-2026-12-28.json + bars-lite-2026-12-29.json)",
    "can_trigger_tab": true,
    "badge_eligible": true,
-   "recommends": true,
+   "recommends": false,
    "edges_v8": {
     "source_file": "rule-edges.json v8",
     "source_md5": "0349a42eaebd3d59eb4d3e980cee4b3d",
@@ -1747,7 +1747,9 @@
     "runs": 2,
     "reason_ar": "عدّى كل البوابات"
    },
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "recommends_before": true,
+   "recommends_note_ar": "مش موصى بها: حافة 0.757 أقل من ١٫٠ — تحت بوابة التوصية"
   },
   {
    "id": "gap_hold",
@@ -2213,7 +2215,7 @@
    "symbols_today_source_ar": "الشموع المنشورة (bars-hist-2026-12-28.json + bars-lite-2026-12-29.json)",
    "can_trigger_tab": true,
    "badge_eligible": true,
-   "recommends": true,
+   "recommends": false,
    "edges_v8": {
     "source_file": "rule-edges.json v8",
     "source_md5": "0349a42eaebd3d59eb4d3e980cee4b3d",
@@ -2230,7 +2232,9 @@
     "runs": 2,
     "reason_ar": "عدّى كل البوابات"
    },
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "recommends_before": true,
+   "recommends_note_ar": "مش موصى بها: حافة 0.923 أقل من ١٫٠ — تحت بوابة التوصية"
   },
   {
    "id": "three_soldiers",
@@ -3545,7 +3549,7 @@
    "deactivation_reason_ar": "توقفت بقرار بعد جلسة 2026-12-28: t = 1.23 أقل من 2 (تحت العتبة · مش سالبة). edge 0.423 · n 1767.",
    "can_trigger_tab": false,
    "badge_eligible": false,
-   "recommends": true,
+   "recommends": false,
    "edges_v8": {
     "source_file": "rule-edges.json v8",
     "source_md5": "0349a42eaebd3d59eb4d3e980cee4b3d",
@@ -3564,7 +3568,9 @@
    },
    "activated_v61_ar": "مفعّلة بقرار المالك (٢٩/١٢ ١٦:٤٣): حافة مقاسة موجبة بـt عالي — تعديل معايير مش تعديل شكل.",
    "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
-   "symbols_today": []
+   "symbols_today": [],
+   "recommends_before": true,
+   "recommends_note_ar": "مش موصى بها: حافة 0.423 أقل من ١٫٠ · t 1.23 أقل من ٢ — تحت بوابة التوصية"
   },
   {
    "id": "dtriup",
@@ -3772,7 +3778,7 @@
    "regime_basis_ar": "على مرجع ١٠ جلسات",
    "can_trigger_tab": false,
    "badge_eligible": false,
-   "recommends": true,
+   "recommends": false,
    "edges_v8": {
     "source_file": "rule-edges.json v8",
     "source_md5": "0349a42eaebd3d59eb4d3e980cee4b3d",
@@ -3792,7 +3798,9 @@
    "activated_v61_ar": "مفعّلة بقرار المالك (٢٩/١٢ ١٦:٤٣): حافة مقاسة موجبة بـt عالي — تعديل معايير مش تعديل شكل.",
    "symbols_today": [
     "ISPH"
-   ]
+   ],
+   "recommends_before": true,
+   "recommends_note_ar": "مش موصى بها: حافة -0.21 أقل من ١٫٠ · t -0.84 أقل من ٢ — تحت بوابة التوصية"
   },
   {
    "id": "maru",
@@ -3919,7 +3927,7 @@
    "symbols_today_source_ar": "الشموع المنشورة (bars-hist-2026-12-28.json + bars-lite-2026-12-29.json)",
    "can_trigger_tab": true,
    "badge_eligible": true,
-   "recommends": true,
+   "recommends": false,
    "edges_v8": {
     "source_file": "rule-edges.json v8",
     "source_md5": "0349a42eaebd3d59eb4d3e980cee4b3d",
@@ -3936,7 +3944,9 @@
     "runs": 2,
     "reason_ar": "عدّى كل البوابات"
    },
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "recommends_before": true,
+   "recommends_note_ar": "مش موصى بها: حافة 0.592 أقل من ١٫٠ — تحت بوابة التوصية"
   },
   {
    "id": "beng",
@@ -5296,8 +5306,10 @@
    "can_trigger_tab": true,
    "badge_eligible": true,
    "measurement_gap_ar": "مش داخلة القياس — لسه مش داخلة القياس",
-   "recommends": null,
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "recommends": true,
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "recommends_before": null,
+   "recommends_note_ar": "موصى بها: حافة 1.864 ≥ ١ و t 6.21 ≥ ٢ · الحقل كان فاضي (null) ومفيش قرار مالك بيمنع التوصية"
   },
   {
    "id": "AS-CN-FML-13",
@@ -8632,7 +8644,7 @@
    "symbols_today_source_ar": "الشموع المنشورة (bars-hist-2026-12-28.json + bars-lite-2026-12-29.json)",
    "can_trigger_tab": true,
    "badge_eligible": true,
-   "recommends": true,
+   "recommends": false,
    "edges_v8": {
     "source_file": "rule-edges.json v8",
     "source_md5": "0349a42eaebd3d59eb4d3e980cee4b3d",
@@ -8648,7 +8660,9 @@
     "verified": true,
     "runs": 2,
     "reason_ar": "عدّى كل البوابات"
-   }
+   },
+   "recommends_before": true,
+   "recommends_note_ar": "مش موصى بها: حافة 0.694 أقل من ١٫٠ — تحت بوابة التوصية"
   },
   {
    "id": "ONEIL-FLAT-01",
@@ -8756,7 +8770,7 @@
    "symbols_today_source_ar": "الشموع المنشورة (bars-hist-2026-12-28.json + bars-lite-2026-12-29.json)",
    "can_trigger_tab": true,
    "badge_eligible": true,
-   "recommends": true,
+   "recommends": false,
    "edges_v8": {
     "source_file": "rule-edges.json v8",
     "source_md5": "0349a42eaebd3d59eb4d3e980cee4b3d",
@@ -8772,7 +8786,9 @@
     "verified": true,
     "runs": 2,
     "reason_ar": "عدّى كل البوابات"
-   }
+   },
+   "recommends_before": true,
+   "recommends_note_ar": "مش موصى بها: حافة 0.542 أقل من ١٫٠ — تحت بوابة التوصية"
   },
   {
    "id": "harmonic_gartley",
@@ -11081,7 +11097,7 @@
    "symbols_today_source_ar": "الشموع المنشورة (bars-hist-2026-12-28.json + bars-lite-2026-12-29.json)",
    "can_trigger_tab": true,
    "badge_eligible": true,
-   "recommends": true,
+   "recommends": false,
    "edges_v8": {
     "source_file": "rule-edges.json v8",
     "source_md5": "0349a42eaebd3d59eb4d3e980cee4b3d",
@@ -11097,7 +11113,9 @@
     "verified": true,
     "runs": 2,
     "reason_ar": "عدّى كل البوابات"
-   }
+   },
+   "recommends_before": true,
+   "recommends_note_ar": "مش موصى بها: حافة 0.979 أقل من ١٫٠ — تحت بوابة التوصية"
   },
   {
    "id": "ICT-MIT-01",
@@ -11599,7 +11617,9 @@
    "can_trigger_tab": true,
    "badge_eligible": true,
    "measurement_gap_ar": "مش داخلة القياس — تعريفها فاضي — مش قابلة للقياس",
-   "recommends": null
+   "recommends": true,
+   "recommends_before": null,
+   "recommends_note_ar": "موصى بها: حافة 3.509 ≥ ١ و t 9.38 ≥ ٢ · الحقل كان فاضي (null) ومفيش قرار مالك بيمنع التوصية"
   },
   {
    "id": "CMB-03",
@@ -11682,7 +11702,9 @@
    "can_trigger_tab": true,
    "badge_eligible": true,
    "measurement_gap_ar": "مش داخلة القياس — تعريفها فاضي — مش قابلة للقياس",
-   "recommends": null
+   "recommends": true,
+   "recommends_before": null,
+   "recommends_note_ar": "موصى بها: حافة 4.437 ≥ ١ و t 5.49 ≥ ٢ · الحقل كان فاضي (null) ومفيش قرار مالك بيمنع التوصية"
   },
   {
    "id": "CMB-04",
@@ -11765,7 +11787,9 @@
    "can_trigger_tab": true,
    "badge_eligible": true,
    "measurement_gap_ar": "مش داخلة القياس — تعريفها فاضي — مش قابلة للقياس",
-   "recommends": null
+   "recommends": true,
+   "recommends_before": null,
+   "recommends_note_ar": "موصى بها: حافة 4.198 ≥ ١ و t 7.14 ≥ ٢ · الحقل كان فاضي (null) ومفيش قرار مالك بيمنع التوصية"
   },
   {
    "id": "CMB-05",
@@ -12188,7 +12212,7 @@
    "numbers_source_ar": "rules-library v36 — الأساس القديم، محتاجة إعادة قياس على المعيار الحالي",
    "added_v60_ar": "اتضافت من جدول وكيل القياس (٣٤ قاعدة) — كانت في rules-library v36 ومش في مكتبتنا. مش نشطة لحد ما تتحسب على المعيار الحالي.",
    "reason_ar": "مقاسة ومعدّية",
-   "recommends": false,
+   "recommends": true,
    "edges_v8": {
     "source_file": "rule-edges.json v8",
     "source_md5": "0349a42eaebd3d59eb4d3e980cee4b3d",
@@ -12209,7 +12233,9 @@
    "symbols_today": [
     "FAIT",
     "MHOT"
-   ]
+   ],
+   "recommends_before": false,
+   "recommends_note_ar": "موصى بها: حافة 1.895 ≥ ١ و t 3.32 ≥ ٢ · الحقل كان false من غير سبب مكتوب ومفيش قرار مالك بيمنع التوصية"
   },
   {
    "id": "triple_bottom",
@@ -12807,7 +12833,42 @@
    "adam_eve_bottom",
    "triple_bottom"
   ],
-  "note_ar": "الحلقة اقترحت توقيف الستة؛ مطبّقش التوقيف لأن قرار المالك ٢٩/١٢ ٥:٢٥م: «القواعد الساقطة مهمة ومينفعش تسقط» والحلقة تغيّر recommends بس."
+  "note_ar": "الحلقة اقترحت توقيف الستة؛ مطبّقش التوقيف لأن قرار المالك ٢٩/١٢ ٥:٢٥م: «القواعد الساقطة مهمة ومينفعش تسقط» والحلقة تغيّر recommends بس.",
+  "recommends_fixed": [
+   {
+    "rule_id": "AS-CN-FML-12",
+    "before": null
+   },
+   {
+    "rule_id": "CMB-02",
+    "before": null
+   },
+   {
+    "rule_id": "CMB-03",
+    "before": null
+   },
+   {
+    "rule_id": "CMB-04",
+    "before": null
+   },
+   {
+    "rule_id": "symtri",
+    "before": false
+   }
+  ],
+  "recommends_cleaned": [
+   "near_52w_high",
+   "kasr_55",
+   "breakout_atr_high",
+   "cuph_oniel",
+   "maru",
+   "ONEIL-BASEDEPTH-01",
+   "ONEIL-FLAT-01",
+   "ICT-OB-01"
+  ]
  },
- "recommendable_note_ar": "الرقم اللي يهم المالك: من 38 قاعدة نشطة، **4 بس** قابلة للتوصية فعلًا (نشطة + recommends + حافة ≥ ١ + t ≥ ٢). الباقي تأكيد وسياق بأرقامه وسببه."
+ "recommendable_note_ar": "من 38 نشطة: 9 فوق البوابة · 9 موصى بها · 29 تحت البوابة (منهم ٢٣ محميين بقرار المالك).",
+ "v70_note_ar": "ضبط recommends على ٥ قواعد عدّت البوابة وكان الحقل ناقص أو false من غير سبب مكتوب: AS-CN-FML-12 · CMB-02 · CMB-03 · CMB-04 · symtri. مفيش قاعدة اتغيّر فيها active ولا رقم قياس.",
+ "recommends_below_gate_ar": [],
+ "v71_note_ar": "تنظيف التوصية: 8 قاعدة كانت recommends: true وهي تحت البوابة بلا سبب مالك → false. النتيجة: recommends: true = 9 = عدد القواعد فوق البوابة = 9."
 }

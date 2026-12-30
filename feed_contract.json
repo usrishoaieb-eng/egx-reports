@@ -1,0 +1,731 @@
+{
+ "v": 1,
+ "kind": "feed-contract",
+ "app_version": "1.0.296",
+ "generated_at": "2026-12-30T17:52:00+02:00",
+ "by": "main (2026-12-30 17:30) — بوابة عقد قبل كل رفعة",
+ "source_ar": "أسماء الحقول والأنواع مأخوذة من كود التطبيق نفسه: APK maqsoura-1.0.296 · assets/www/app.js (الدوال المكتوبة في evidence لكل فيد). مفيش اسم حقل من التخمين.",
+ "rules_ar": "required = التطبيق بيقراه وبيعتمد عليه في الرسم/العرض. any = مجموعة أسماء مقبولة، واحد منها لازم يكون موجود. الحقل اللي قيمته null مسموح لو نوعه منتهي بـ ? (التطبيق بيعرض «مش منشور»). soft = التطبيق بيعرض بديل لما الحقل يغيب، فغيابه تحذير مش مخالفة.",
+ "feeds": [
+  {
+   "path": "trendlines.json",
+   "app_reads": true,
+   "evidence": [
+    "trendRowOf (app.js:11921)",
+    "trendOf (app.js:11945)",
+    "chartFrameOf (app.js:11933)"
+   ],
+   "top": {
+    "required": {
+     "rows": "array"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "rows"
+    ],
+    "required": {
+     "sym": "string",
+     "frames": "object"
+    },
+    "any": []
+   },
+   "frame": {
+    "required_keys": [
+     "trend_up",
+     "trend_down",
+     "channel"
+    ],
+    "line_required": [
+     "p1",
+     "p2",
+     "slope",
+     "touches",
+     "line_at_last",
+     "price_side_ok"
+    ],
+    "line_nested": {
+     "p1": [
+      "d",
+      "p"
+     ],
+     "p2": [
+      "d",
+      "p"
+     ]
+    },
+    "line_types": {
+     "slope": "number",
+     "touches": "number",
+     "price_side_ok": "boolean"
+    }
+   },
+   "note_ar": "التطبيق بيرسم p1/p2 حرفيًا وبيخفي الخط لو price_side_ok === false · وبيقرا trend_up/trend_down/channel من كائن الفريم، ومش من مصفوفة trendlines."
+  },
+  {
+   "path": "analysis-all.json",
+   "app_reads": true,
+   "evidence": [
+    "aaOf (app.js:12102)",
+    "namesMap (app.js:799)",
+    "closePrice (app.js:12111)",
+    "dispLevels (app.js:12122)"
+   ],
+   "top": {
+    "required": {
+     "session": "string",
+     "symbols": "array"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "symbols",
+     "rows"
+    ],
+    "required": {
+     "sym": "string",
+     "close": "number?",
+     "session": "string",
+     "rules": "array",
+     "patterns": "array"
+    },
+    "any": []
+   },
+   "row_object": {
+    "field": "levels",
+    "required": {
+     "resistance": "number?",
+     "support": "number?",
+     "targets": "array",
+     "t1": "number?",
+     "t2": "number?"
+    }
+   },
+   "note_ar": "levels = null مسموح للرمز اللي مش في السجل الموحّد · لكن أي رمز في السجل لازم levels بتاعه.",
+   "soft": [
+    {
+     "rule": "row.any",
+     "field": "name/name_ar",
+     "keys": [
+      "name",
+      "name_ar"
+     ],
+     "detail_ar": "صفوف بلا اسم عربي منشور (التطبيق بيعرض الرمز) — فجوة بيانات مش عطل رسم."
+    }
+   ]
+  },
+  {
+   "path": "tabs/strongest.json",
+   "app_reads": true,
+   "evidence": [
+    "renderStrongFrom (app.js:9547)",
+    "strongestPick (app.js:10339)",
+    "mergedRows (app.js:9712)"
+   ],
+   "top": {
+    "required": {
+     "session": "string"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "rows",
+     "picks"
+    ],
+    "required": {
+     "sym": "string",
+     "entry": "number",
+     "stop": "number",
+     "t1": "number"
+    },
+    "any": [
+     [
+      "rule_edge",
+      "edge_pct"
+     ],
+     [
+      "rule_id"
+     ]
+    ]
+   },
+   "note_ar": "أقوى الأسهم: الصف بيتفلتر بـ entry/stop/t1، والحافة من rule_edge وإلا edge_pct."
+  },
+  {
+   "path": "tabs/models-picks.json",
+   "app_reads": true,
+   "evidence": [
+    "renderModels (app.js:10041)",
+    "isFormingRow (app.js:12961)",
+    "shapeDropped (app.js:13069)",
+    "tradeModelOf (app.js:12919)"
+   ],
+   "top": {
+    "required": {
+     "session": "string"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "rows",
+     "picks"
+    ],
+    "required": {
+     "sym": "string",
+     "frame": "string",
+     "entry": "number",
+     "stop": "number",
+     "t1": "number"
+    },
+    "any": [
+     [
+      "status",
+      "state_ar",
+      "signal"
+     ]
+    ]
+   },
+   "note_ar": "الحالة بتتقرا من status أو state_ar أو signal — واحدة منهم لازم تكون موجودة."
+  },
+  {
+   "path": "tabs/forming-picks.json",
+   "app_reads": true,
+   "evidence": [
+    "formingOf (app.js:10215)",
+    "renderForming (app.js:10238)",
+    "formCardHtml (app.js:13137)"
+   ],
+   "top": {
+    "required": {
+     "session": "string"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "rows",
+     "picks"
+    ],
+    "required": {
+     "sym": "string",
+     "frame": "string",
+     "stop": "number",
+     "t1": "number"
+    },
+    "any": [
+     [
+      "entry",
+      "trigger_price"
+     ],
+     [
+      "status",
+      "state_ar"
+     ]
+    ]
+   },
+   "note_ar": "قسم التكوين: الدخول من entry أو trigger_price."
+  },
+  {
+   "path": "tabs/weekly-picks.json",
+   "app_reads": true,
+   "evidence": [
+    "strongRows (app.js:9442)",
+    "renderWeeklyTab (app.js:9546)"
+   ],
+   "top": {
+    "required": {
+     "session": "string"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "rows",
+     "picks"
+    ],
+    "required": {
+     "sym": "string",
+     "entry": "number",
+     "stop": "number",
+     "t1": "number",
+     "rule_id": "string"
+    },
+    "any": [
+     [
+      "rule_edge",
+      "edge_pct"
+     ]
+    ]
+   },
+   "empty_ok": false,
+   "note_ar": "تاب الأسبوعي · الفيد فاضي من غير سبب مكتوب = عطل ظاهر للمالك."
+  },
+  {
+   "path": "tabs/breakout-retest.json",
+   "app_reads": true,
+   "evidence": [
+    "brekRows (app.js:11188)",
+    "brekDist (app.js:11181)",
+    "brekClassOf (app.js:11110)",
+    "brekFrameKey (app.js:11117)"
+   ],
+   "top": {
+    "required": {
+     "session": "string"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "rows",
+     "symbols"
+    ],
+    "required": {
+     "frame": "string",
+     "broken_level": "number",
+     "price": "number"
+    },
+    "any": [
+     [
+      "symbol",
+      "sym"
+     ]
+    ]
+   },
+   "note_ar": "الفريم لازم يكون 4H أو D أو W (brekFrameKey) وإلا الصف مايظهرش خالص."
+  },
+  {
+   "path": "tabs/explosion-picks.json",
+   "app_reads": true,
+   "evidence": [
+    "explosiveRowsOf (app.js:9248)",
+    "renderExplosion (app.js:10287)"
+   ],
+   "top": {
+    "required": {
+     "session": "string"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "rows",
+     "picks"
+    ],
+    "required": {
+     "entry": "number",
+     "stop": "number",
+     "t1": "number"
+    },
+    "any": [
+     [
+      "sym",
+      "code"
+     ],
+     [
+      "rule_name_ar",
+      "rules"
+     ],
+     [
+      "edge_pt",
+      "edge_pct"
+     ]
+    ]
+   },
+   "note_ar": "الانفجارية: التطبيق بيقبل مرادفات كتير للاحتمال والقاعدة، فالمطلوب هو واحد من كل مجموعة."
+  },
+  {
+   "path": "canonical.json",
+   "app_reads": true,
+   "evidence": [
+    "loadCanon (app.js:2092)",
+    "canonRow (app.js:11833)",
+    "canonOf (app.js:11801)",
+    "lvOf (app.js:2199)"
+   ],
+   "top": {
+    "required": {
+     "session": "string",
+     "rows": "array"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "rows"
+    ],
+    "required": {
+     "sym": "string",
+     "frame": "string",
+     "entry": "number",
+     "stop": "number",
+     "t1": "number",
+     "bar_asof": "string"
+    },
+    "any": []
+   },
+   "note_ar": "الكانونيكال هو مرجع التوصيات · أي صف بلا entry/stop/t1 مش خطة."
+  },
+  {
+   "path": "quotes-lite.json",
+   "app_reads": true,
+   "evidence": [
+    "priceOf (app.js:1726)",
+    "priceCells (app.js:1749)",
+    "loadLive (app.js:254)"
+   ],
+   "top": {
+    "required": {
+     "rows": "array"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "rows"
+    ],
+    "required": {
+     "sym": "string",
+     "price": "number?"
+    },
+    "any": [
+     [
+      "bar_date",
+      "bar_asof"
+     ]
+    ]
+   },
+   "note_ar": "الأسعار الحيّة · priceOf بياخد الصف بالرمز مباشرة."
+  },
+  {
+   "path": "tabs/freshness.json",
+   "app_reads": true,
+   "evidence": [
+    "freshOf (app.js:9799)",
+    "freshStale (app.js:9811)",
+    "freshBlockHtml (app.js:9904)"
+   ],
+   "top": {
+    "required": {
+     "feeds": "array"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "feeds"
+    ],
+    "required": {
+     "state": "string"
+    },
+    "any": [
+     [
+      "feed",
+      "path"
+     ]
+    ]
+   },
+   "note_ar": "الطزاجة: التطبيق بيقفل التاب لو state مش ok وبيعرض reason_ar."
+  },
+  {
+   "path": "alerts.json",
+   "app_reads": true,
+   "evidence": [
+    "loadAlerts (app.js:996)",
+    "bellAlertRow (app.js:1086)",
+    "bellIdOf (app.js:1022)"
+   ],
+   "top": {
+    "required": {
+     "items": "array"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "items"
+    ],
+    "required": {
+     "kind": "string"
+    },
+    "any": [
+     [
+      "ts",
+      "alert_time",
+      "sent_at"
+     ],
+     [
+      "title",
+      "body"
+     ]
+    ]
+   },
+   "note_ar": "الجرس: kind بيحدد التسمية، والوقت من ts أو alert_time أو sent_at."
+  },
+  {
+   "path": "news.json",
+   "app_reads": true,
+   "evidence": [
+    "newsItems (app.js:948)",
+    "newsHtml (app.js:969)",
+    "sentiOf (app.js:952)"
+   ],
+   "top": {
+    "required": {
+     "items": "array"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "items"
+    ],
+    "required": {
+     "time": "string"
+    },
+    "any": [
+     [
+      "headline_ar",
+      "headline"
+     ],
+     [
+      "body",
+      "summary_ar"
+     ]
+    ]
+   },
+   "note_ar": "الأخبار: الترتيب على time، والعنوان والنص بواحد من أسمين لكل واحد."
+  },
+  {
+   "path": "pattern-points.json",
+   "app_reads": true,
+   "evidence": [
+    "ppRows (app.js:12033)",
+    "ppOf (app.js:12039)",
+    "patternNameAr (app.js:9948)"
+   ],
+   "top": {
+    "required": {
+     "session": "string"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "rows",
+     "patterns"
+    ],
+    "required": {
+     "sym": "string",
+     "frame": "string?"
+    },
+    "any": [
+     [
+      "pattern_id",
+      "pattern_key"
+     ],
+     [
+      "pattern_name_ar",
+      "pattern_ar",
+      "name_ar"
+     ]
+    ]
+   },
+   "note_ar": "النماذج المرصودة: المعرّف من pattern_id أو pattern_key، والاسم بالعربي من واحدة من التلاتة."
+  },
+  {
+   "path": "levels-ladder.json",
+   "app_reads": true,
+   "evidence": [
+    "ladderOf (app.js:13207)",
+    "planLineLevel (app.js:5600)"
+   ],
+   "top": {
+    "required": {
+     "rows": "array"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "rows",
+     "symbols"
+    ],
+    "required": {
+     "frames": "object"
+    },
+    "any": [
+     [
+      "symbol",
+      "sym"
+     ]
+    ]
+   },
+   "frame_object": {
+    "field": "frames",
+    "frame_keys": [
+     "D",
+     "daily"
+    ],
+    "required": {
+     "available": "boolean"
+    }
+   },
+   "note_ar": "سلم المستويات: التطبيق بياخد frames.D (أو daily) وبس لو available === true."
+  },
+  {
+   "path": "rsi-14.json",
+   "app_reads": true,
+   "evidence": [
+    "loadTech (app.js:6522)",
+    "techBlockHtml (app.js:6537)"
+   ],
+   "top": {
+    "required": {
+     "session": "string",
+     "frames": "object"
+    },
+    "any": []
+   },
+   "map": {
+    "field": "frames",
+    "key": "D",
+    "type": "object"
+   },
+   "note_ar": "RSI: frames.D خريطة رمز → رقم (أو كائن بقيمة)."
+  },
+  {
+   "path": "macd.json",
+   "app_reads": true,
+   "evidence": [
+    "loadTech (app.js:6522)",
+    "techBlockHtml (app.js:6537)"
+   ],
+   "top": {
+    "required": {
+     "session": "string"
+    },
+    "any": [
+     [
+      "series"
+     ]
+    ]
+   },
+   "map": {
+    "field": "series",
+    "key": "D",
+    "type": "object"
+   },
+   "note_ar": "MACD: frames قايمة الفريمات المتاحة، والبيانات في series.D (زي app.js: series.D[sym])."
+  },
+  {
+   "path": "volume-profile.json",
+   "app_reads": true,
+   "evidence": [
+    "loadVp (app.js:5904)",
+    "vpBlockHtml (app.js:5914)"
+   ],
+   "top": {
+    "required": {
+     "symbols": "object"
+    },
+    "any": []
+   },
+   "map": {
+    "field": "symbols",
+    "key": null,
+    "row_required": {
+     "status": "string",
+     "w60": "object"
+    }
+   },
+   "note_ar": "البروفايل الحجمي: خريطة رمز → {status, w60{poc, vah, val, bins[]}} — التطبيق بيرسم bins وبيكتب POC/VAH/VAL من w60.",
+   "map_nested": {
+    "field": "w60",
+    "required": {
+     "poc": "number?",
+     "vah": "number?",
+     "val": "number?",
+     "bins": "array"
+    }
+   }
+  },
+  {
+   "path": "tabs/frames-summary.json",
+   "app_reads": true,
+   "evidence": [
+    "frmFrames (app.js:7340)",
+    "frameVerdictLine (app.js:7396)"
+   ],
+   "top": {
+    "required": {
+     "frames": "array"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "frames"
+    ],
+    "required": {},
+    "any": [
+     [
+      "frame",
+      "f",
+      "key",
+      "id"
+     ]
+    ]
+   },
+   "note_ar": "ملخص الفريمات: كل عنصر لازم يبان له مفتاح فريم، والحكم من verdict_ar أو verdict.",
+   "soft": [
+    {
+     "rule": "row.any",
+     "field": "verdict_ar/verdict",
+     "keys": [
+      "verdict_ar",
+      "verdict"
+     ],
+     "detail_ar": "عناصر فريم بلا حكم منشور (التطبيق بيكتب «والحكم مش منشور») — فجوة محتوى مش عطل رسم."
+    }
+   ]
+  },
+  {
+   "path": "tabs/frame-picks.json",
+   "app_reads": true,
+   "evidence": [
+    "fpRowsOf (app.js:7607)",
+    "frameLines (app.js:7614)",
+    "framePicksHtml (app.js:9405)"
+   ],
+   "top": {
+    "required": {
+     "session": "string",
+     "rows": "array"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "rows"
+    ],
+    "required": {
+     "sym": "string",
+     "frame": "string",
+     "entry": "number",
+     "stop": "number",
+     "t1": "number"
+    },
+    "any": [
+     [
+      "rule_id"
+     ]
+    ]
+   },
+   "note_ar": "قراءة الفريمات: frameLines بتبني سطر لكل فريم من x.frame — صف بلا frame مايظهرش في صفحة السهم."
+  }
+ ]
+}

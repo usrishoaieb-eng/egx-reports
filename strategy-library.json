@@ -1,7 +1,7 @@
 {
  "kind": "strategy-library",
- "v": 68,
- "generated_at": "2026-12-30T15:16:51+02:00",
+ "v": 69,
+ "generated_at": "2026-12-30T15:38:17+02:00",
  "session": "2026-12-30",
  "for_session": "2026-12-31",
  "measure_standard_id": "MS-V12-CR0-CLEAN",
@@ -24,8 +24,9 @@
   "tier_hold_n": 2,
   "unmeasurable_n": 0,
   "duplicates_n": 0,
-  "active_n": 37,
-  "symbols_today_n": 73
+  "active_n": 38,
+  "symbols_today_n": 73,
+  "recommends_n": 12
  },
  "expression_note_ar": "الـ١٤ نشط كلهم تعبير Python تنفيذي بشكل def _r_X(df) على أعمدة CTX — مفيش نص عربي في expression.",
  "tier_definition_ar": "tier (حصري): measured_pass = الفرق ≥ 0.5 نقطة و t ≥ 2 و n ≥ 30 — دي اللي تدخل التابات. measured_below = مقاسة وموجبة بس تحت العتبة، بتفضل بكل أرقامها وسبب عدم عبورها في below_reason_ar. measured_negative = الفرق سالب. unmeasurable = مفيش قياس. مفيش رقم اتغيّر في النشرة دي — التقطيع بس.",
@@ -11792,7 +11793,7 @@
    "tier": "tier_hold",
    "tier_ar": "موقوفة — مش مقاسة على هندسة التطبيق",
    "verdict_ar": "مقاسة ومعدّية",
-   "status_ar": "مقاسة ومعدّية",
+   "status_ar": "مش مقاسة",
    "rule_pass": true,
    "proven_edge": true,
    "proven_note_ar": "عدّت تقسيمين خارج العينة (70/30 و50/50) — الوسم ده للتركيبات بس",
@@ -11832,10 +11833,11 @@
    "deactivation_reason_ar": "موقوفة: أعضاؤها مواصفة dict مش كود، ومفيش تقسيم نظيف — مش مقاسة على هندسة التطبيق، فمش بتفير كمعدّية.",
    "can_trigger_tab": false,
    "badge_eligible": false,
-   "recommends": null,
+   "recommends": false,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
    "expression_fix_v64_ar": "len(df) كان بيرجّع عدد مفاتيح الـFrame (١١) مش طول السلسلة (١٢٥٠) → len(df.c)",
-   "symbols_today": []
+   "symbols_today": [],
+   "unmeasured_note_ar": "مفيش رقم قياس لسه — مش صفر ومش موقوفة"
   },
   {
    "id": "CMB-06",
@@ -11863,7 +11865,7 @@
    "tier": "tier_hold",
    "tier_ar": "موقوفة — مش مقاسة على هندسة التطبيق",
    "verdict_ar": "مقاسة ومعدّية",
-   "status_ar": "مقاسة ومعدّية",
+   "status_ar": "مش مقاسة",
    "rule_pass": true,
    "proven_edge": true,
    "proven_note_ar": "عدّت تقسيمين خارج العينة (70/30 و50/50) — الوسم ده للتركيبات بس",
@@ -11903,10 +11905,11 @@
    "deactivation_reason_ar": "موقوفة: أعضاؤها مواصفة dict مش كود، ومفيش تقسيم نظيف — مش مقاسة على هندسة التطبيق، فمش بتفير كمعدّية.",
    "can_trigger_tab": false,
    "badge_eligible": false,
-   "recommends": null,
+   "recommends": false,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
    "expression_fix_v64_ar": "len(df) كان بيرجّع عدد مفاتيح الـFrame (١١) مش طول السلسلة (١٢٥٠) → len(df.c)",
-   "symbols_today": []
+   "symbols_today": [],
+   "unmeasured_note_ar": "مفيش رقم قياس لسه — مش صفر ومش موقوفة"
   },
   {
    "id": "tbot",
@@ -11968,7 +11971,7 @@
    "numbers_source_ar": "rules-library v36 — الأساس القديم، محتاجة إعادة قياس على المعيار الحالي",
    "added_v60_ar": "اتضافت من جدول وكيل القياس (٣٤ قاعدة) — كانت في rules-library v36 ومش في مكتبتنا. مش نشطة لحد ما تتحسب على المعيار الحالي.",
    "reason_ar": "مقاسة ومعدّية",
-   "recommends": true,
+   "recommends": false,
    "edges_v8": {
     "source_file": "rule-edges.json v8",
     "source_md5": "0349a42eaebd3d59eb4d3e980cee4b3d",
@@ -11992,7 +11995,11 @@
     "EFIH",
     "ELEC",
     "ODIN"
-   ]
+   ],
+   "recommends_note_ar": "مش موصى بها: حافة 0.993 أقل من ١٫٠ (اقترحت الحلقة توقيفها — القاعدة فضلت نشطة كتأكيد وسياق)",
+   "loop_proposed_deactivate": true,
+   "loop_proposed_deactivate_reason_ar": "حافة 0.993 أقل من ١٫٠",
+   "recommends_before": true
   },
   {
    "id": "dbot",
@@ -12002,7 +12009,7 @@
    "columns_used": null,
    "definition_origin": "source",
    "source_ar": "rules-library.json v36 (md5 914180801426b40b441618ec65f5f9d0)",
-   "active": false,
+   "active": true,
    "app_executable": true,
    "test_edge_pct": 1.885,
    "test_t": 2.71,
@@ -12012,7 +12019,7 @@
    "numbers_source_ar": "rules-library v36 — الأساس القديم، محتاجة إعادة قياس على المعيار الحالي",
    "added_v60_ar": "اتضافت من جدول وكيل القياس (٣٤ قاعدة) — كانت في rules-library v36 ومش في مكتبتنا. مش نشطة لحد ما تتحسب على المعيار الحالي.",
    "reason_ar": "مقاسة ومعدّية",
-   "recommends": false,
+   "recommends": true,
    "edges_v8": {
     "source_file": "rule-edges.json v8",
     "source_md5": "0349a42eaebd3d59eb4d3e980cee4b3d",
@@ -12030,8 +12037,9 @@
     "reason_ar": "قياس قديم (قبل فلتر القفزات وقبل تصحيح نافذة السوق وتكلفة ١٪) — بيتعاد بالشرائح، رقمه مش صالح للنشر"
    },
    "context_only_ar": "تأكيد وسياق: بيترسم على الشارت وبيتحسب في rules_checked — مش بيطلّع توصية لوحده.",
-   "recommends_note_ar": "رسب على t والنصف الزمني في الأساس الدولاري — يبقى false.",
-   "symbols_today": []
+   "recommends_note_ar": "موصى بها: حافة ≥ ١ و t ≥ ٢",
+   "symbols_today": [],
+   "active_note_ar": "مفعّلة بقرار الحلقة بعد القياس — حافة 1.885 · t 2.71 · n 409 (جلسة ٣٠/١٢)"
   },
   {
    "id": "ihs",
@@ -12051,7 +12059,7 @@
    "numbers_source_ar": "rules-library v36 — الأساس القديم، محتاجة إعادة قياس على المعيار الحالي",
    "added_v60_ar": "اتضافت من جدول وكيل القياس (٣٤ قاعدة) — كانت في rules-library v36 ومش في مكتبتنا. مش نشطة لحد ما تتحسب على المعيار الحالي.",
    "reason_ar": "مقاسة تحت العتبة",
-   "recommends": true,
+   "recommends": false,
    "edges_v8": {
     "source_file": "rule-edges.json v8 (تصحيح ihs)",
     "source_md5": "0349a42eaebd3d59eb4d3e980cee4b3d",
@@ -12068,9 +12076,12 @@
     "runs": 0,
     "reason_ar": "عدّى البوابتين بعد التصحيحين: USD 2.36 · t 3.01 · n 315 | EGP 1.48 · t 2.01 · n 304"
    },
-   "recommends_note_ar": "اتغيّر من null لـtrue في v62 بقرار وكيل القياس — عابر على البوابتين بعد التصحيحين.",
+   "recommends_note_ar": "مش موصى بها: حافة 0.755 أقل من ١٫٠ · t 0.7 أقل من ٢ (اقترحت الحلقة توقيفها — القاعدة فضلت نشطة كتأكيد وسياق)",
    "activated_v63_ar": "مفعّلة بقرار المالك (٢٩/١٢ ١٧:٠٩): قاعدة مقاسة موجبة في الفضاءين — USD 2.36 · t 3.01 · n 315 | EGP 1.48 · t 2.01 · n 304. مينفعش تكون recommends=true وactive=false.",
-   "symbols_today": []
+   "symbols_today": [],
+   "loop_proposed_deactivate": true,
+   "loop_proposed_deactivate_reason_ar": "حافة 0.755 أقل من ١٫٠ · t 0.7",
+   "recommends_before": true
   },
   {
    "id": "adam_eve_bottom",
@@ -12108,7 +12119,11 @@
     "reason_ar": "الحافة بعد شطب أفضل ١٪ غير موجبة (USD -0.15 · EGP 0.56) · t أقل من ٢ (USD 1.43 · EGP 3.21)"
    },
    "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
-   "symbols_today": []
+   "symbols_today": [],
+   "recommends_note_ar": "مش موصى بها: حافة 0.829 أقل من ١٫٠ · t 1.92 أقل من ٢ (اقترحت الحلقة توقيفها — القاعدة فضلت نشطة كتأكيد وسياق)",
+   "loop_proposed_deactivate": true,
+   "loop_proposed_deactivate_reason_ar": "حافة 0.829 أقل من ١٫٠ · t 1.92",
+   "recommends_before": false
   },
   {
    "id": "pennant",
@@ -12149,7 +12164,11 @@
    "symbols_today": [
     "MMAT",
     "TMGH"
-   ]
+   ],
+   "recommends_note_ar": "مش موصى بها: حافة 0.684 أقل من ١٫٠ (اقترحت الحلقة توقيفها — القاعدة فضلت نشطة كتأكيد وسياق)",
+   "loop_proposed_deactivate": true,
+   "loop_proposed_deactivate_reason_ar": "حافة 0.684 أقل من ١٫٠",
+   "recommends_before": false
   },
   {
    "id": "symtri",
@@ -12251,7 +12270,11 @@
     "SVCE",
     "UEGC",
     "WKOL"
-   ]
+   ],
+   "recommends_note_ar": "مش موصى بها: حافة 0.351 أقل من ١٫٠ · t 0.92 أقل من ٢ (اقترحت الحلقة توقيفها — القاعدة فضلت نشطة كتأكيد وسياق)",
+   "loop_proposed_deactivate": true,
+   "loop_proposed_deactivate_reason_ar": "حافة 0.351 أقل من ١٫٠ · t 0.92",
+   "recommends_before": false
   },
   {
    "id": "inside_break",
@@ -12317,7 +12340,11 @@
     "RAYA",
     "SCFM",
     "TWSA"
-   ]
+   ],
+   "recommends_note_ar": "مش موصى بها: حافة 0.388 أقل من ١٫٠ (اقترحت الحلقة توقيفها — القاعدة فضلت نشطة كتأكيد وسياق)",
+   "loop_proposed_deactivate": true,
+   "loop_proposed_deactivate_reason_ar": "حافة 0.388 أقل من ١٫٠",
+   "recommends_before": false
   },
   {
    "id": "fchan",
@@ -12326,11 +12353,13 @@
    "expression": null,
    "active": false,
    "app_executable": false,
-   "recommends": null,
+   "recommends": false,
    "measurement_gap_ar": "مش داخلة القياس — كود بطيء/عينة صغيرة",
    "reason_ar": "مسجلة كفجوة قياس — مفيش تعريف كامل عندنا لسه، ومش متسمّاة نشط مقاس",
    "added_v60_ar": "سطر صريح للفجوة (مش قاعدة بتولّد إشارات)",
-   "symbols_today": []
+   "symbols_today": [],
+   "status_ar": "مش مقاسة",
+   "unmeasured_note_ar": "مفيش رقم قياس لسه — مش صفر ومش موقوفة"
   }
  ],
  "legacy_note_ar": "legacy_tier = تصنيف v36 القديم (test_edge_pct بتاع v36). مش معتمد — الحكم الحالي في tier المشتق من m24.",
@@ -12751,5 +12780,34 @@
  "rules_n": 108,
  "v67_note_ar": "جلسة ٣٠: symbols_today اتحسبت من إشارات ٣٠ على bars-lite-2026-12-30 · 25 قاعدة فايرت · 73 سهم. العدادات rules_n/active_n/symbols_today_n/universe_today_n اتحسبوا من الصفوف في البناء ده وبقوا متسقين فوق وجوه counts. أرقام القياس (test_edge_pct/test_t/test_n/tier/active) زي ما نشرها وكيل القياس، وكل قاعدة متطابقة بالحرف مع المنشور ما عدا symbols_today.",
  "consistency_check_ar": "اتحقق في البناء: rules_n = counts.rules_n = 108 · active_n = counts.active_n = 37 · symbols_today_n = counts.symbols_today_n = طول symbols_today = طول الاتحاد = 73 · universe_today_n = 230. · مجموع (قاعدة×سهم) = 156",
- "universe_today_n_note_ar": "universe_today_n = عدد أسهم الكون اللي عندها شمعة على 2026-12-30 بعد استبعاد الـ١٦ سهم الدولاري = 230. مختلف عن universe_n (261) اللي هو كون القياس الكامل."
+ "universe_today_n_note_ar": "universe_today_n = عدد أسهم الكون اللي عندها شمعة على 2026-12-30 بعد استبعاد الـ١٦ سهم الدولاري = 230. مختلف عن universe_n (261) اللي هو كون القياس الكامل.",
+ "v69_note_ar": "حلقة القواعد جلسة ٣٠/١٢: تفعيل dbot بعد القياس (حافة 1.885 · t 2.71 · n 409) · إيقاف التوصية عن ٦ قواعد تحت البوابة (donchian_20 · pennant · inside_break · ihs · adam_eve_bottom · triple_bottom) — القواعد دي **فضلت نشطة** كتأكيد وسياق زي قرار المالك ٢٩/١٢، واللي اتغيّر فيها recommends بس. CMB-05 · CMB-06 · fchan فضلوا مش مقاسة.",
+ "loop_2026_12_30": {
+  "activated": [
+   "dbot"
+  ],
+  "recommends_off": [
+   "donchian_20",
+   "pennant",
+   "inside_break",
+   "ihs",
+   "adam_eve_bottom",
+   "triple_bottom"
+  ],
+  "unmeasured": [
+   "CMB-05",
+   "CMB-06",
+   "fchan"
+  ],
+  "proposed_deactivate_not_applied": [
+   "donchian_20",
+   "pennant",
+   "inside_break",
+   "ihs",
+   "adam_eve_bottom",
+   "triple_bottom"
+  ],
+  "note_ar": "الحلقة اقترحت توقيف الستة؛ مطبّقش التوقيف لأن قرار المالك ٢٩/١٢ ٥:٢٥م: «القواعد الساقطة مهمة ومينفعش تسقط» والحلقة تغيّر recommends بس."
+ },
+ "recommendable_note_ar": "الرقم اللي يهم المالك: من 38 قاعدة نشطة، **4 بس** قابلة للتوصية فعلًا (نشطة + recommends + حافة ≥ ١ + t ≥ ٢). الباقي تأكيد وسياق بأرقامه وسببه."
 }

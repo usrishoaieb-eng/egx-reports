@@ -4,7 +4,7 @@
  "id": "golden-pick.json",
  "session": "2026-12-30",
  "for_session": "2026-12-31",
- "generated_at": "2026-12-30T15:53:16+02:00",
+ "generated_at": "2026-12-30T15:59:45+02:00",
  "rule_ar": "السهم الذهبي = من صفوف التابات على جلسة النهاردة: rr1 ≥ 1.5 · هدف أول ≥ 4٪ من الدخول · قاعدته مش blocked · الترتيب بعدد الإشارات تنازليًا ثم rr1 · وأعلى 1–3 بس.",
  "rr_rule_ar": "rr1 = مسافة الهدف الأول ÷ مسافة الوقف · والصفر مش رقم افتراضي: الصف بلا rr1 أو بلا هدف بيتسجل في golden_excluded بسببه.",
  "t1_rule_ar": "هدف ≥ ٤٪ = (t1 ÷ الدخول − ١) × ١٠٠ ≥ 4.",
@@ -80,11 +80,11 @@
  },
  "counts": {
   "golden_n": 3,
-  "candidates_n": 41,
-  "excluded_n": 168,
+  "candidates_n": 39,
+  "excluded_n": 170,
   "feeds_on_session_n": 10
  },
- "counters_check_ar": "golden_n = 3 · candidates_n = 41 · excluded_n = 168",
+ "counters_check_ar": "golden_n = 3 · candidates_n = 39 · excluded_n = 170",
  "golden": [
   {
    "sym": "ETEL",
@@ -155,38 +155,38 @@
    "rr3": 6.515
   },
   {
-   "sym": "EGS3I0S1C019",
-   "symbol": "EGS3I0S1C019",
-   "name_ar": "ايكمي",
-   "frame": "W",
-   "rule_id": "ICT-MIT-01",
-   "rule_name_ar": "Mitigation",
-   "source_feed": "weekly-picks",
-   "entry": 8.9,
-   "trigger_price": 8.9,
-   "stop": 7.832,
-   "risk_pct": 12.0,
-   "t1": 10.9118,
-   "t1_pct": 22.6,
-   "t2": null,
-   "t3": null,
-   "t2_pct": null,
-   "t3_pct": null,
-   "rr1": 1.884,
-   "signal_count": 3,
+   "sym": "GDWA",
+   "symbol": "GDWA",
+   "name_ar": "جدوى للتنمية الصناعية",
+   "frame": "daily",
+   "rule_id": "tbot",
+   "rule_name_ar": "قاع ثلاثي",
+   "source_feed": "explosion-picks",
+   "entry": 0.518,
+   "trigger_price": 0.518,
+   "stop": 0.505,
+   "risk_pct": 2.51,
+   "t1": 0.558,
+   "t1_pct": 7.72,
+   "t2": 0.578,
+   "t3": 0.588,
+   "t2_pct": 11.58,
+   "t3_pct": 13.51,
+   "rr1": 3.077,
+   "signal_count": 2,
    "duration_ar": null,
-   "edge_pt": null,
-   "edge_pct": 1.153,
-   "t_stat": 13.45,
+   "edge_pt": 1.233,
+   "edge_pct": null,
+   "t_stat": 2.92,
    "bar_asof": "2026-12-30",
    "row_session": "2026-12-30",
-   "price": 8.9,
+   "price": 0.518,
    "rule_active": true,
-   "rule_state_ar": "مقاسة ومعدّية",
-   "size_pct": 8,
+   "rule_state_ar": "نشط",
+   "size_pct": 20,
    "direction_ar": "شراء",
-   "rr2": null,
-   "rr3": null
+   "rr2": 4.614,
+   "rr3": 5.382
   }
  ],
  "golden_excluded": [
@@ -278,7 +278,7 @@
    "sym": "EGS3I0S1C019",
    "feed": "library",
    "rule_id": "ICT-OB-01",
-   "why_ar": "rr1 1.34 أقل من 1.5"
+   "why_ar": "rr1 1.34 أقل من 1.5 · مش سهم: كود الأداة EGS3I0S1C019 (سند/أداة مش حروف لاتينية ٢-٦)"
   },
   {
    "sym": "EHDR",
@@ -614,13 +614,25 @@
    "sym": "EGS3I0S1C019",
    "feed": "frame-picks",
    "rule_id": "ICT-OB-01",
-   "why_ar": "rr1 1.364 أقل من 1.5"
+   "why_ar": "rr1 1.364 أقل من 1.5 · مش سهم: كود الأداة EGS3I0S1C019 (سند/أداة مش حروف لاتينية ٢-٦)"
+  },
+  {
+   "sym": "ELEC",
+   "feed": "weekly-picks",
+   "rule_id": "ICT-OB-01",
+   "why_ar": "هدف على مقياس ما قبل الحقوق: هدف ١ بعيد 71.15٪ عن الدخول — السهم عليه إجراء مؤسسي"
   },
   {
    "sym": "ALEX",
    "feed": "weekly-picks",
    "rule_id": "ICT-MIT-01",
    "why_ar": "سيولة ضعيفة: متوسط 846 سهم/جلسة · اتداول 8 من ٢٠"
+  },
+  {
+   "sym": "EGS3I0S1C019",
+   "feed": "weekly-picks",
+   "rule_id": "ICT-MIT-01",
+   "why_ar": "مش سهم: كود الأداة EGS3I0S1C019 (سند/أداة مش حروف لاتينية ٢-٦)"
   },
   {
    "sym": "MHOT",
@@ -686,7 +698,7 @@
    "sym": "EGS3I0S1C019",
    "feed": "explosion-picks",
    "rule_id": "ICT-OB-01",
-   "why_ar": "هدف أول 3.37٪ أقل من ٤٪"
+   "why_ar": "هدف أول 3.37٪ أقل من ٤٪ · مش سهم: كود الأداة EGS3I0S1C019 (سند/أداة مش حروف لاتينية ٢-٦)"
   },
   {
    "sym": "EPCO",
@@ -1200,5 +1212,5 @@
   }
  ],
  "rows_n": 3,
- "build_id": "15fdd565b65b"
+ "build_id": "f4ec929461d8"
 }

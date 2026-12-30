@@ -71,47 +71,13 @@
   }
  },
  "counts": {
-  "golden_n": 3,
+  "golden_n": 2,
   "candidates_n": 77,
-  "excluded_n": 130,
+  "excluded_n": 131,
   "feeds_on_session_n": 9
  },
  "counters_check_ar": "golden_n = 3 · candidates_n = 77 · excluded_n = 130",
  "golden": [
-  {
-   "sym": "ELEC",
-   "symbol": "ELEC",
-   "name_ar": "الكابلات الكهربائية المصرية",
-   "frame": "D",
-   "rule_id": "donchian_20",
-   "rule_name_ar": "دونشيان 20",
-   "source_feed": "library",
-   "entry": 1.5403,
-   "trigger_price": 1.5403,
-   "stop": 1.4334,
-   "risk_pct": 6.94,
-   "t1": 1.728,
-   "t1_pct": 12.19,
-   "t2": 1.78,
-   "t3": 1.94,
-   "t2_pct": 15.56,
-   "t3_pct": 25.95,
-   "rr1": 1.756,
-   "signal_count": 12,
-   "duration_ar": null,
-   "edge_pt": null,
-   "edge_pct": 0.993,
-   "t_stat": 2.95,
-   "bar_asof": "2026-12-30",
-   "row_session": "2026-12-30",
-   "price": 1.5403,
-   "rule_active": true,
-   "rule_state_ar": "نشط",
-   "size_pct": 14,
-   "direction_ar": "شراء",
-   "rr2": 2.242,
-   "rr3": 3.739
-  },
   {
    "sym": "NAPR",
    "symbol": "NAPR",
@@ -961,8 +927,20 @@
    "feed": "usd-picks",
    "rule_id": null,
    "why_ar": "rr1 None أقل من 1.5 · هدف أول None٪ أقل من ٤٪"
+  },
+  {
+   "sym": "ELEC",
+   "feed": "library",
+   "rule_id": "donchian_20",
+   "why_ar": "اتشال من المنشور ٣٠/١٢ ٣:٢١م — دخوله 1.5403 مقابل كوت الجلسة 1.03 (بعيد ٤٩.٥٪): سعر ما قبل حقوق ELEC"
   }
  ],
- "rows_n": 3,
- "build_id": "43e2fa5dd935"
+ "rows_n": 2,
+ "build_id": "4add8682db99",
+ "criteria_ar": {
+  "price_tolerance_pct": 20.0,
+  "note_ar": "حاجز السعر ٢٠٪ مقابل كوت الجلسة — تصحيح عطل (تاب فيه سعر قبل الحقوق). ELEC اتشال بسبب الحاجز ده."
+ },
+ "removed_ar": "ELEC اتشال من المنشور: دخوله 1.5403 وكوت الجلسة 1.03 (بعيد ٤٩.٥٪) — سعر ما قبل الحقوق في library.json. باقي الصفوف زي ما هي.",
+ "golden_pick_fixed_at": "2026-12-30T15:21:30+02:00"
 }

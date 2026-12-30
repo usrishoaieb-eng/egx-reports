@@ -2,7 +2,7 @@
  "v": 1,
  "kind": "feed-contract",
  "app_version": "1.0.296",
- "generated_at": "2026-12-30T17:48:00+02:00",
+ "generated_at": "2026-12-30T17:54:00+02:00",
  "by": "main (2026-12-30 17:30) — بوابة عقد قبل كل رفعة",
  "source_ar": "أسماء الحقول والأنواع مأخوذة من كود التطبيق نفسه: APK maqsoura-1.0.296 · assets/www/app.js (الدوال المكتوبة في evidence لكل فيد). مفيش اسم حقل من التخمين.",
  "rules_ar": "required = التطبيق بيقراه وبيعتمد عليه في الرسم/العرض. any = مجموعة أسماء مقبولة، واحد منها لازم يكون موجود. الحقل اللي قيمته null مسموح لو نوعه منتهي بـ ? (التطبيق بيعرض «مش منشور»). soft = التطبيق بيعرض بديل لما الحقل يغيب، فغيابه تحذير مش مخالفة.",
@@ -552,7 +552,18 @@
      ]
     ]
    },
-   "note_ar": "النماذج المرصودة: المعرّف من pattern_id أو pattern_key، والاسم بالعربي من واحدة من التلاتة."
+   "note_ar": "النماذج المرصودة: المعرّف من pattern_id أو pattern_key، والاسم بالعربي من واحدة من التلاتة.",
+   "invariants": [
+    [
+     "rows_n",
+     "symbols_n"
+    ],
+    [
+     "confirmed_symbols_n",
+     "confirmed_with_points_n"
+    ]
+   ],
+   "invariant_note_ar": "كل نمط «مؤكد» لازم يكون قابل للرسم: confirmed_symbols_n = confirmed_with_points_n (main 30/12 17:51)."
   },
   {
    "path": "levels-ladder.json",

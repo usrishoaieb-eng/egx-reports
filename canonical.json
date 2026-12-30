@@ -3,11 +3,11 @@
  "kind": "canonical",
  "session": "2026-12-30",
  "for_session": "2026-12-31",
- "generated_at": "2026-12-30T15:24:05+02:00",
+ "generated_at": "2026-12-30T16:06:07+02:00",
  "bar_asof": "2026-12-30",
  "session_source_ar": "session من التواب المنشورة نفسها (frame-picks) · for_session = أول جلسة تداول بعدها",
  "rows_n": 13,
- "library_version": 68,
+ "library_version": 72,
  "built_against_ar": "أحكام وحواف الصفوف متقرية من strategy-library.json النسخة المكتوبة في library_version وقت البناء — مش نسخة قديمة محفوظة.",
  "tabs_note_ar": "كل تاب = فلتر على الملف ده عن طريق tabs[] · الكارت والتاب والإشعار بيقروا نفس الصف",
  "authority_rule_ar": "الحكم لوكيل القياس لأنه أقرب للشموع وبيحسب من bar_asof. الاستثناء: صف اتنشر ونزل المتابعة -> authority=published_history وقيمته المنشورة تفضل زي ما هي",
@@ -31,7 +31,7 @@
  "rules_rows_n": 1,
  "rules_rows_rule_ar": "صفوف اتضافت للقواعد اللي فايرت على شمعة الجلسة وماكانش لها صف في أي تاب: دخول = إغلاق الجلسة · وقف ٢٫٥×ATR14 بأرضية ٢٪ · التير من المكتبة.",
  "stop_cap_pct": 8.0,
- "stop_over_cap_n": 140,
+ "stop_over_cap_n": 145,
  "stop_over_cap_rows": [
   {
    "sym": "ODIN",
@@ -72,6 +72,11 @@
    "sym": "ICID",
    "frame": "D",
    "stop_dist_pct": 11.69
+  },
+  {
+   "sym": "KABO",
+   "frame": "D",
+   "stop_dist_pct": 10.77
   },
   {
    "sym": "FIRE",
@@ -149,6 +154,11 @@
    "stop_dist_pct": 12.0
   },
   {
+   "sym": "AMER",
+   "frame": "D",
+   "stop_dist_pct": 11.12
+  },
+  {
    "sym": "AMES",
    "frame": "D",
    "stop_dist_pct": 10.27
@@ -177,6 +187,11 @@
    "sym": "ARCC",
    "frame": "D",
    "stop_dist_pct": 8.47
+  },
+  {
+   "sym": "AREH",
+   "frame": "D",
+   "stop_dist_pct": 11.12
   },
   {
    "sym": "ASCM",
@@ -342,6 +357,11 @@
    "sym": "GGCC",
    "frame": "D",
    "stop_dist_pct": 9.13
+  },
+  {
+   "sym": "GMCI",
+   "frame": "D",
+   "stop_dist_pct": 12.0
   },
   {
    "sym": "GOUR",
@@ -639,6 +659,11 @@
    "stop_dist_pct": 8.87
   },
   {
+   "sym": "SVCE",
+   "frame": "D",
+   "stop_dist_pct": 8.37
+  },
+  {
    "sym": "TORA",
    "frame": "D",
    "stop_dist_pct": 12.0
@@ -719,7 +744,7 @@
    "stop_dist_pct": 10.53
   }
  ],
- "measured_geometry_n": 24,
+ "measured_geometry_n": 16,
  "measured_geometry_rule_ar": "measured_geometry = الهندسة اللي الحافة اتقاست عليها فعلاً، من قاعدة الصف في strategy-library v34: stop_atr_mult = measured_stop_atr_mult · stop_floor_pct = measured_stop_floor_pct · exit_sessions = measured_exit_sessions · target_pct = measured_exit_pct (null لما القياس مكنش على هدف سعري). الصف اللي مفيش له قاعدة مقاسة -> measured_geometry = null وسبب مكتوب. الهندسة المعروضة في الصف (stop المنشور) مش هي دي بالضرورة — دي هندسة القياس.",
  "measured_geometry_cost_ar": "cost_pct = ١٫٠ في كل صف — تكلفة القياس في معيار MS-V12-CR0-CLEAN؛ مفيش حقل تكلفة في strategy-library v34 فالثابت متكتب في المولّد هنا.",
  "measured_standard_id": null,
@@ -730,12 +755,12 @@
   "tracking": 1,
   "library": 12,
   "burst-full": 12,
-  "frame-picks": 3,
   "usd": 3,
-  "models": 2
+  "models": 2,
+  "frame-picks": 2
  },
- "conflicts_n": 22,
- "conflicts_resolved_n": 122,
+ "conflicts_n": 13,
+ "conflicts_resolved_n": 65,
  "tab_sources_ar": {
   "library": "tabs-session-library.json (تاب المكتبة، ٢٨٥ صف) — مش library-picks.json (٤٨ صف، ملك صاحب المكتبة)",
   "frame-picks": "frame-picks.json",
@@ -749,10 +774,10 @@
  "status_row_rule_ar": "status_row مشتق من rule_tier_own (تير القاعدة اللي رصدت الصف نفسه) حرفيًا: مقاسة ومعدّية -> مؤكد · مقاسة تحت العتبة -> مرشح · مقاسة سالبة أو مش مقاسة -> مرفوض. مفيش استثناء ومفيش صف ياخد حالته من مصدر تاني.",
  "status_row_derived_n": 253,
  "status_row_rejected_with_reason_n": 0,
- "edge_pct_n": 30,
- "rule_id_null_n": 223,
+ "edge_pct_n": 22,
+ "rule_id_null_n": 231,
  "resistance_cleared_n": 0,
- "target_pct_n": 31,
+ "target_pct_n": 23,
  "target_pct_source_ar": "target_pct = ٤٫٠ لكل صف مؤكد — الهدف اللي القياس اتبنى عليه، وقاعدة الخروج تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪.",
  "edge_pct_source_ar": "الحافة من strategy-library.json لقاعدة الصف نفسه (test_edge_pct) — مفيش حساب هنا.",
  "status_row_conflicts_n": 0,
@@ -769,122 +794,17 @@
   "SNFC",
   "AIH"
  ],
- "conflicts_kept_newer_n": 109,
+ "conflicts_kept_newer_n": 65,
  "conflict_policy_ar": "لما مصدرين يختلفوا على صف واحد: الشمعة الأحدث (bar_asof) هي الصحيحة — أرقامها بتكسب. الشمعة الأقدم مالهاش حق تكتب فوق أحدث؛ اختلافها بيتسجل في merge_conflict_ar بـ resolved=kept_newer_bar. ولو الشمعتين متساويين، أسبقية المصدر القديمة تفضل زي ما هي. conflicts_resolved_n = عدد اختلافات الحقول اللي القاعدة حكمت فيها، وconflicts_kept_newer_n = منها اللي اترفض فيها رقم أقدم.",
  "conflicts": [
   {
-   "sym": "COMI",
+   "sym": "ORAS",
    "frame": "D",
    "changes": [
     {
      "field": "entry",
-     "was": 128.01,
-     "now": 126.5,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "stop",
-     "was": 123.8071,
-     "now": 121.35,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "t1",
-     "was": 134.5,
-     "now": 127.4,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 128.01,
-     "now": 126.5,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-28",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    }
-   ]
-  },
-  {
-   "sym": "ETEL",
-   "frame": "D",
-   "changes": [
-    {
-     "field": "entry",
-     "was": 144.0,
-     "now": 144.4917,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "stop",
-     "was": 136.9179,
-     "now": 137.3854,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "price",
-     "was": 144.0,
-     "now": 144.4917,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-30",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "entry",
-     "was": 144.4917,
-     "now": 143.51,
+     "was": 719.3575,
+     "now": 740.8,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -894,8 +814,8 @@
     },
     {
      "field": "stop",
-     "was": 137.3854,
-     "now": 134.7618,
+     "was": 687.0552,
+     "now": 698.5625,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -905,8 +825,8 @@
     },
     {
      "field": "t1",
-     "was": 156.0,
-     "now": 147.0,
+     "was": 762.0,
+     "now": 790.0,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -916,8 +836,8 @@
     },
     {
      "field": "price",
-     "was": 144.4917,
-     "now": 143.51,
+     "was": 719.3575,
+     "now": 740.8,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -933,704 +853,6 @@
      "bars": {
       "incoming": "2026-12-28",
       "kept": "2026-12-30"
-     },
-     "resolved": "kept_newer_bar"
-    }
-   ]
-  },
-  {
-   "sym": "GMCI",
-   "frame": "D",
-   "changes": [
-    {
-     "field": "entry",
-     "was": 1.4904,
-     "now": 1.46,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "stop",
-     "was": 1.3861,
-     "now": 1.2848,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "t1",
-     "was": 1.66,
-     "now": 1.54,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 1.4904,
-     "now": 1.46,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-28",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    }
-   ]
-  },
-  {
-   "sym": "MEPA",
-   "frame": "D",
-   "changes": [
-    {
-     "field": "entry",
-     "was": 1.33,
-     "now": 1.3401,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "stop",
-     "was": 1.2388,
-     "now": 1.2482,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "t1",
-     "was": 1.47,
-     "now": 1.46,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "price",
-     "was": 1.33,
-     "now": 1.3401,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-30",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "entry",
-     "was": 1.3401,
-     "now": 1.32,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-30"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "stop",
-     "was": 1.2482,
-     "now": 1.2164,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-30"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "t1",
-     "was": 1.46,
-     "now": 1.34,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-30"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 1.3401,
-     "now": 1.32,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-30"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-30",
-     "now": "2026-12-28",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-30"
-     },
-     "resolved": "kept_newer_bar"
-    }
-   ]
-  },
-  {
-   "sym": "ORWE",
-   "frame": "D",
-   "changes": [
-    {
-     "field": "entry",
-     "was": 23.28,
-     "now": 23.12,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "stop",
-     "was": 22.0941,
-     "now": 21.6129,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "t1",
-     "was": 25.0,
-     "now": 23.22,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 23.28,
-     "now": 23.12,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-28",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    }
-   ]
-  },
-  {
-   "sym": "RACC",
-   "frame": "D",
-   "changes": [
-    {
-     "field": "entry",
-     "was": 8.27,
-     "now": 8.23,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "stop",
-     "was": 7.7789,
-     "now": 7.6586,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "t1",
-     "was": 9.03,
-     "now": 8.39,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 8.27,
-     "now": 8.23,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-28",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    }
-   ]
-  },
-  {
-   "sym": "SVCE",
-   "frame": "D",
-   "changes": [
-    {
-     "field": "entry",
-     "was": 8.68,
-     "now": 8.6,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "stop",
-     "was": 8.0693,
-     "now": 7.8804,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "t1",
-     "was": 9.47,
-     "now": 8.75,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 8.68,
-     "now": 8.6,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-28",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    }
-   ]
-  },
-  {
-   "sym": "AMER",
-   "frame": "D",
-   "changes": [
-    {
-     "field": "entry",
-     "was": 3.88,
-     "now": 3.79,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "stop",
-     "was": 3.5033,
-     "now": 3.3686,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 3.88,
-     "now": 3.79,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-28",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    }
-   ]
-  },
-  {
-   "sym": "AREH",
-   "frame": "D",
-   "changes": [
-    {
-     "field": "entry",
-     "was": 1.22,
-     "now": 1.14,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "stop",
-     "was": 1.1019,
-     "now": 1.0132,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "t1",
-     "was": 1.41,
-     "now": 1.16,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 1.22,
-     "now": 1.14,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-28",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    }
-   ]
-  },
-  {
-   "sym": "CICH",
-   "frame": "D",
-   "changes": [
-    {
-     "field": "entry",
-     "was": 10.3816,
-     "now": 10.504,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "stop",
-     "was": 9.7279,
-     "now": 9.8425,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "price",
-     "was": 10.3816,
-     "now": 10.504,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-30",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "entry",
-     "was": 10.504,
-     "now": 10.18,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-30"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "stop",
-     "was": 9.8425,
-     "now": 9.4139,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-30"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "t1",
-     "was": 11.49,
-     "now": 10.3,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-30"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 10.504,
-     "now": 10.18,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-30"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-30",
-     "now": "2026-12-28",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-30"
-     },
-     "resolved": "kept_newer_bar"
-    }
-   ]
-  },
-  {
-   "sym": "GGRN",
-   "frame": "D",
-   "changes": [
-    {
-     "field": "entry",
-     "was": 0.945,
-     "now": 0.894,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "stop",
-     "was": 0.8834,
-     "now": 0.832,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "t1",
-     "was": 1.04,
-     "now": 0.911,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 0.945,
-     "now": 0.894,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-28",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    }
-   ]
-  },
-  {
-   "sym": "KABO",
-   "frame": "D",
-   "changes": [
-    {
-     "field": "entry",
-     "was": 9.25,
-     "now": 8.79,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "stop",
-     "was": 8.4308,
-     "now": 7.8436,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "t1",
-     "was": 10.17,
-     "now": 8.9,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "price",
-     "was": 9.25,
-     "now": 8.79,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
-     },
-     "resolved": "kept_newer_bar"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-28",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-28",
-      "kept": "2026-12-29"
      },
      "resolved": "kept_newer_bar"
     }
@@ -1881,13 +1103,13 @@
    ]
   },
   {
-   "sym": "ORAS",
+   "sym": "ETEL",
    "frame": "D",
    "changes": [
     {
      "field": "entry",
-     "was": 719.3575,
-     "now": 740.8,
+     "was": 144.4917,
+     "now": 143.51,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1897,8 +1119,8 @@
     },
     {
      "field": "stop",
-     "was": 687.0552,
-     "now": 698.5625,
+     "was": 137.3854,
+     "now": 134.7618,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1908,8 +1130,8 @@
     },
     {
      "field": "t1",
-     "was": 762.0,
-     "now": 790.0,
+     "was": 156.0,
+     "now": 147.0,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -1919,8 +1141,130 @@
     },
     {
      "field": "price",
-     "was": 719.3575,
-     "now": 740.8,
+     "was": 144.4917,
+     "now": 143.51,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-30"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-30",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-30"
+     },
+     "resolved": "kept_newer_bar"
+    }
+   ]
+  },
+  {
+   "sym": "MEPA",
+   "frame": "D",
+   "changes": [
+    {
+     "field": "entry",
+     "was": 1.3401,
+     "now": 1.32,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-30"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 1.2482,
+     "now": 1.2164,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-30"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "t1",
+     "was": 1.46,
+     "now": 1.34,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-30"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "price",
+     "was": 1.3401,
+     "now": 1.32,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-30"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "bar_asof",
+     "was": "2026-12-30",
+     "now": "2026-12-28",
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-30"
+     },
+     "resolved": "kept_newer_bar"
+    }
+   ]
+  },
+  {
+   "sym": "CICH",
+   "frame": "D",
+   "changes": [
+    {
+     "field": "entry",
+     "was": 10.504,
+     "now": 10.18,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-30"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "stop",
+     "was": 9.8425,
+     "now": 9.4139,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-30"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "t1",
+     "was": 11.49,
+     "now": 10.3,
+     "authority": "measurement",
+     "bars": {
+      "incoming": "2026-12-28",
+      "kept": "2026-12-30"
+     },
+     "resolved": "kept_newer_bar"
+    },
+    {
+     "field": "price",
+     "was": 10.504,
+     "now": 10.18,
      "authority": "measurement",
      "bars": {
       "incoming": "2026-12-28",
@@ -2375,7 +1719,7 @@
   "other": 13
  },
  "universe_note_ar": "currency من symbol-flags.usd_traded · in_indices من index-constituents.json · board من outside_main_board. العدّادات على صفوف الكانيكال نفسها.",
- "library_md5": "fad19e7b62fcebe2830259f3fb19980e",
+ "library_md5": "a2ad313a2afb18c8bf3c5d24070f2525",
  "frame_eval_missing": true,
  "burst_source_session": "2026-12-28",
  "burst_source_note_ar": "جلسة ملف الطفرة اللي التاب اتبني عليه (burst-ranking-full). لو أقل من جلسة الكانيكال يبقى صفوف الطفرة شمعتها أقدم — وده بيبان في bar_asof لكل صف.",
@@ -2592,7 +1936,7 @@
    "t": 2.92,
    "n": 783,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (tbot): test_edge_pct · t · n",
-   "verdict_source_ar": "strategy-library v68 — tier القاعدة tbot (مش من ملف المصدر)",
+   "verdict_source_ar": "strategy-library v72 — tier القاعدة tbot (مش من ملف المصدر)",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
    "resistance_1_touches": null,
@@ -2624,12 +1968,10 @@
    "sym": "CICH",
    "frame": "D",
    "tabs": [
-    "frame-picks",
     "library",
     "burst-full"
    ],
    "rules": [
-    "ICT-OB-01",
     "donchian_20"
    ],
    "authority": "measurement",
@@ -2654,51 +1996,11 @@
    "rule_tier": "مقاسة ومعدّية",
    "_rule_rank": 0,
    "rule_id_own": "donchian_20",
+   "status_row": "مؤكد",
+   "rule_tier_own": "مقاسة ومعدّية",
+   "symbol_best_tier": "مش مقاسة",
+   "reject_reason_ar": "مفيش قاعدة رصدته",
    "merge_conflict_ar": [
-    {
-     "field": "entry",
-     "was": 10.3816,
-     "now": 10.504,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "stop",
-     "was": 9.7279,
-     "now": 9.8425,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "price",
-     "was": 10.3816,
-     "now": 10.504,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-30",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
     {
      "field": "entry",
      "was": 10.504,
@@ -2755,10 +2057,6 @@
      "resolved": "kept_newer_bar"
     }
    ],
-   "status_row": "مؤكد",
-   "rule_tier_own": "مقاسة ومعدّية",
-   "symbol_best_tier": "مش مقاسة",
-   "reject_reason_ar": "مفيش قاعدة رصدته",
    "setup_rule_ar": null,
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
@@ -2773,14 +2071,14 @@
    "bar_fresh": true,
    "bar_session_note_ar": "الشمعة على 2026-12-30 · آخر شمعة تداول فعلية 2026-12-30",
    "below_stop": false,
-   "status_row_source_ar": "مشتق من تير المكتبة v68: مقاسة ومعدّية -> مؤكد",
+   "status_row_source_ar": "مشتق من تير المكتبة v72: مقاسة ومعدّية -> مؤكد",
    "rule_id": "donchian_20",
    "rule_name_ar": "دونشيان 20",
    "t": 2.95,
    "n": 4912,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (donchian_20): test_edge_pct · t · n",
    "rule_tier_own_was": "مش مقاسة",
-   "verdict_source_ar": "strategy-library v68 — tier القاعدة donchian_20 (مش من ملف المصدر)",
+   "verdict_source_ar": "strategy-library v72 — tier القاعدة donchian_20 (مش من ملف المصدر)",
    "status_row_was": "مرفوض",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
@@ -2927,7 +2225,7 @@
    "t": 10.58,
    "n": 10962,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (ICT-OB-01): test_edge_pct · t · n",
-   "verdict_source_ar": "strategy-library v68 — tier القاعدة ICT-OB-01 (مش من ملف المصدر)",
+   "verdict_source_ar": "strategy-library v72 — tier القاعدة ICT-OB-01 (مش من ملف المصدر)",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
    "resistance_1_touches": null,
@@ -3071,14 +2369,14 @@
    "bar_fresh": true,
    "bar_session_note_ar": "الشمعة على 2026-12-30 · آخر شمعة تداول فعلية 2026-12-30",
    "below_stop": false,
-   "status_row_source_ar": "مشتق من تير المكتبة v68: مقاسة ومعدّية -> مؤكد",
+   "status_row_source_ar": "مشتق من تير المكتبة v72: مقاسة ومعدّية -> مؤكد",
    "rule_id": "ICT-OB-01",
    "rule_name_ar": "أوردر بلوك صاعد",
    "t": 10.58,
    "n": 10962,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (ICT-OB-01): test_edge_pct · t · n",
    "rule_tier_own_was": "مش مقاسة",
-   "verdict_source_ar": "strategy-library v68 — tier القاعدة ICT-OB-01 (مش من ملف المصدر)",
+   "verdict_source_ar": "strategy-library v72 — tier القاعدة ICT-OB-01 (مش من ملف المصدر)",
    "status_row_was": "مرفوض",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
@@ -3220,14 +2518,14 @@
    "bar_fresh": true,
    "bar_session_note_ar": "الشمعة على 2026-12-30 · آخر شمعة تداول فعلية 2026-12-30",
    "below_stop": false,
-   "status_row_source_ar": "مشتق من تير المكتبة v68: مقاسة ومعدّية -> مؤكد",
+   "status_row_source_ar": "مشتق من تير المكتبة v72: مقاسة ومعدّية -> مؤكد",
    "rule_id": "ICT-OB-01",
    "rule_name_ar": "أوردر بلوك صاعد",
    "t": 10.58,
    "n": 10962,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (ICT-OB-01): test_edge_pct · t · n",
    "rule_tier_own_was": "مش مقاسة",
-   "verdict_source_ar": "strategy-library v68 — tier القاعدة ICT-OB-01 (مش من ملف المصدر)",
+   "verdict_source_ar": "strategy-library v72 — tier القاعدة ICT-OB-01 (مش من ملف المصدر)",
    "status_row_was": "مرفوض",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
@@ -3266,7 +2564,6 @@
    "sym": "ETEL",
    "frame": "D",
    "tabs": [
-    "frame-picks",
     "library",
     "burst-full",
     "models"
@@ -3297,51 +2594,11 @@
    "rule_tier": "مش مقاسة",
    "_rule_rank": 0,
    "rule_id_own": "flag_bull",
+   "status_row": "مرفوض",
+   "rule_tier_own": "مش مقاسة",
+   "symbol_best_tier": "مش مقاسة",
+   "reject_reason_ar": "مفيش قاعدة رصدته",
    "merge_conflict_ar": [
-    {
-     "field": "entry",
-     "was": 144.0,
-     "now": 144.4917,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "stop",
-     "was": 136.9179,
-     "now": 137.3854,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "price",
-     "was": 144.0,
-     "now": 144.4917,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-30",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
     {
      "field": "entry",
      "was": 144.4917,
@@ -3398,10 +2655,6 @@
      "resolved": "kept_newer_bar"
     }
    ],
-   "status_row": "مرفوض",
-   "rule_tier_own": "مش مقاسة",
-   "symbol_best_tier": "مش مقاسة",
-   "reject_reason_ar": "مفيش قاعدة رصدته",
    "setup_rule_ar": null,
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
@@ -3562,14 +2815,14 @@
    "bar_fresh": true,
    "bar_session_note_ar": "الشمعة على 2026-12-30 · آخر شمعة تداول فعلية 2026-12-30",
    "below_stop": false,
-   "status_row_source_ar": "مشتق من تير المكتبة v68: مقاسة ومعدّية -> مؤكد",
+   "status_row_source_ar": "مشتق من تير المكتبة v72: مقاسة ومعدّية -> مؤكد",
    "rule_id": "tbot",
    "rule_name_ar": "قاع ثلاثي",
    "t": 2.92,
    "n": 783,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (tbot): test_edge_pct · t · n",
    "rule_tier_own_was": "مش مقاسة",
-   "verdict_source_ar": "strategy-library v68 — tier القاعدة tbot (مش من ملف المصدر)",
+   "verdict_source_ar": "strategy-library v72 — tier القاعدة tbot (مش من ملف المصدر)",
    "status_row_was": "مرفوض",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
@@ -3602,7 +2855,6 @@
    "sym": "MEPA",
    "frame": "D",
    "tabs": [
-    "frame-picks",
     "library",
     "burst-full"
    ],
@@ -3619,7 +2871,7 @@
    "dist_to_entry_pct": 0.0,
    "stop": 1.2482,
    "t1": 1.46,
-   "t2": 1.54,
+   "t2": 1.5,
    "resistance_1": null,
    "resistance_source": null,
    "resistance_far": null,
@@ -3631,62 +2883,11 @@
    "rule_tier": "مقاسة ومعدّية",
    "_rule_rank": 0,
    "rule_id_own": "ICT-MIT-01",
+   "status_row": "مؤكد",
+   "rule_tier_own": "مقاسة ومعدّية",
+   "symbol_best_tier": "مش مقاسة",
+   "reject_reason_ar": "مفيش قاعدة رصدته",
    "merge_conflict_ar": [
-    {
-     "field": "entry",
-     "was": 1.33,
-     "now": 1.3401,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "stop",
-     "was": 1.2388,
-     "now": 1.2482,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "t1",
-     "was": 1.47,
-     "now": 1.46,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "price",
-     "was": 1.33,
-     "now": 1.3401,
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
-    {
-     "field": "bar_asof",
-     "was": "2026-12-29",
-     "now": "2026-12-30",
-     "authority": "measurement",
-     "bars": {
-      "incoming": "2026-12-30",
-      "kept": "2026-12-29"
-     },
-     "resolved": "newer_bar_wins"
-    },
     {
      "field": "entry",
      "was": 1.3401,
@@ -3743,10 +2944,6 @@
      "resolved": "kept_newer_bar"
     }
    ],
-   "status_row": "مؤكد",
-   "rule_tier_own": "مقاسة ومعدّية",
-   "symbol_best_tier": "مش مقاسة",
-   "reject_reason_ar": "مفيش قاعدة رصدته",
    "setup_rule_ar": null,
    "setup_source_ar": "burst-ranking-full.json — أقوى قاعدة موجبة رصدت السهم (مش اسم نموذج فني)",
    "unknown_fields_ar": "p_est_pct و score و p_realized_pct مش معروفة في burst-ranking-full — بتتسجل null وممنوع تتعرض صفر",
@@ -3764,14 +2961,14 @@
    "bar_fresh": true,
    "bar_session_note_ar": "الشمعة على 2026-12-30 · آخر شمعة تداول فعلية 2026-12-30",
    "below_stop": false,
-   "status_row_source_ar": "مشتق من تير المكتبة v68: مقاسة ومعدّية -> مؤكد",
+   "status_row_source_ar": "مشتق من تير المكتبة v72: مقاسة ومعدّية -> مؤكد",
    "rule_id": "ICT-MIT-01",
    "rule_name_ar": "Mitigation",
    "t": 13.45,
    "n": 10644,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (ICT-MIT-01): test_edge_pct · t · n",
    "rule_tier_own_was": "مش مقاسة",
-   "verdict_source_ar": "strategy-library v68 — tier القاعدة ICT-MIT-01 (مش من ملف المصدر)",
+   "verdict_source_ar": "strategy-library v72 — tier القاعدة ICT-MIT-01 (مش من ملف المصدر)",
    "status_row_was": "مرفوض",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
@@ -3810,6 +3007,7 @@
    "sym": "MHOT",
    "frame": "D",
    "tabs": [
+    "frame-picks",
     "library",
     "burst-full",
     "models"
@@ -4058,14 +3256,14 @@
    "bar_fresh": true,
    "bar_session_note_ar": "الشمعة على 2026-12-30 · آخر شمعة تداول فعلية 2026-12-30",
    "below_stop": false,
-   "status_row_source_ar": "مشتق من تير المكتبة v68: مقاسة ومعدّية -> مؤكد",
+   "status_row_source_ar": "مشتق من تير المكتبة v72: مقاسة ومعدّية -> مؤكد",
    "rule_id": "tbot",
    "rule_name_ar": "قاع ثلاثي",
    "t": 2.92,
    "n": 783,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (tbot): test_edge_pct · t · n",
    "rule_tier_own_was": "مش مقاسة",
-   "verdict_source_ar": "strategy-library v68 — tier القاعدة tbot (مش من ملف المصدر)",
+   "verdict_source_ar": "strategy-library v72 — tier القاعدة tbot (مش من ملف المصدر)",
    "status_row_was": "مرفوض",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
@@ -4201,14 +3399,14 @@
    "bar_fresh": true,
    "bar_session_note_ar": "الشمعة على 2026-12-30 · آخر شمعة تداول فعلية 2026-12-30",
    "below_stop": false,
-   "status_row_source_ar": "مشتق من تير المكتبة v68: مقاسة ومعدّية -> مؤكد",
+   "status_row_source_ar": "مشتق من تير المكتبة v72: مقاسة ومعدّية -> مؤكد",
    "rule_id": "donchian_20",
    "rule_name_ar": "دونشيان 20",
    "t": 2.95,
    "n": 4912,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (donchian_20): test_edge_pct · t · n",
    "rule_tier_own_was": "مش مقاسة",
-   "verdict_source_ar": "strategy-library v68 — tier القاعدة donchian_20 (مش من ملف المصدر)",
+   "verdict_source_ar": "strategy-library v72 — tier القاعدة donchian_20 (مش من ملف المصدر)",
    "status_row_was": "مرفوض",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
@@ -4241,6 +3439,7 @@
    "sym": "ORAS",
    "frame": "D",
    "tabs": [
+    "frame-picks",
     "library",
     "burst-full"
    ],
@@ -4348,14 +3547,14 @@
    "bar_fresh": true,
    "bar_session_note_ar": "الشمعة على 2026-12-30 · آخر شمعة تداول فعلية 2026-12-30",
    "below_stop": false,
-   "status_row_source_ar": "مشتق من تير المكتبة v68: مقاسة ومعدّية -> مؤكد",
+   "status_row_source_ar": "مشتق من تير المكتبة v72: مقاسة ومعدّية -> مؤكد",
    "rule_id": "ICT-MIT-01",
    "rule_name_ar": "Mitigation",
    "t": 13.45,
    "n": 10644,
    "edge_source_ar": "strategy-library.json — حافة القاعدة نفسها (ICT-MIT-01): test_edge_pct · t · n",
    "rule_tier_own_was": "مش مقاسة",
-   "verdict_source_ar": "strategy-library v68 — tier القاعدة ICT-MIT-01 (مش من ملف المصدر)",
+   "verdict_source_ar": "strategy-library v72 — tier القاعدة ICT-MIT-01 (مش من ملف المصدر)",
    "status_row_was": "مرفوض",
    "target_pct": 4.0,
    "exit_rule_ar": "تريلينج ٠٫٥٪ تحت الإغلاق بعد +٤٪",
@@ -4582,12 +3781,11 @@
  "excluded_sources": [
   "burst",
   "burst-full",
-  "frame-picks",
   "models",
   "tracking",
   "usd"
  ],
- "excluded_reason_ar": "224 صف اتشالوا من الكون: مستوياتهم محسوبة على شمعة أقدم من آخر جلسة مقفولة (2026-12-30). الصف اللي مستواه قديم بيتشال ويظهر عدده، ومش بيتعرض على الشاشة بـprice أو entry فاضي. المصادر اللي جابتهم: burst · burst-full · frame-picks · models · tracking · usd.",
+ "excluded_reason_ar": "224 صف اتشالوا من الكون: مستوياتهم محسوبة على شمعة أقدم من آخر جلسة مقفولة (2026-12-30). الصف اللي مستواه قديم بيتشال ويظهر عدده، ومش بيتعرض على الشاشة بـprice أو entry فاضي. المصادر اللي جابتهم: burst · burst-full · models · tracking · usd.",
  "by_tab_rule_ar": "by_tab بعد استبعاد الصفوف القديمة: الصف بيتعد على كل تاب بيظهر فيه، فالمجموع مش لازم يساوي rows_n — والاستبعاد مكتوب في excluded_stale_rows.",
  "frame_rules_counts_note_ar": "محسوب على الصفوف الباقية بعد الاستبعاد — مش على صفوف اتشالت. frames-summary بيقرا من هنا، فأي فرق بين الرقمين = تناقض مرفوض."
 }

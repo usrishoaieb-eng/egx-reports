@@ -2,7 +2,7 @@
  "v": 1,
  "kind": "feed-contract",
  "app_version": "1.0.296",
- "generated_at": "2026-12-30T17:52:00+02:00",
+ "generated_at": "2026-12-30T17:48:00+02:00",
  "by": "main (2026-12-30 17:30) — بوابة عقد قبل كل رفعة",
  "source_ar": "أسماء الحقول والأنواع مأخوذة من كود التطبيق نفسه: APK maqsoura-1.0.296 · assets/www/app.js (الدوال المكتوبة في evidence لكل فيد). مفيش اسم حقل من التخمين.",
  "rules_ar": "required = التطبيق بيقراه وبيعتمد عليه في الرسم/العرض. any = مجموعة أسماء مقبولة، واحد منها لازم يكون موجود. الحقل اللي قيمته null مسموح لو نوعه منتهي بـ ? (التطبيق بيعرض «مش منشور»). soft = التطبيق بيعرض بديل لما الحقل يغيب، فغيابه تحذير مش مخالفة.",
@@ -126,118 +126,8 @@
    ],
    "top": {
     "required": {
-     "session": "string"
-    },
-    "any": []
-   },
-   "rows": {
-    "key": [
-     "rows",
-     "picks"
-    ],
-    "required": {
-     "sym": "string",
-     "entry": "number",
-     "stop": "number",
-     "t1": "number"
-    },
-    "any": [
-     [
-      "rule_edge",
-      "edge_pct"
-     ],
-     [
-      "rule_id"
-     ]
-    ]
-   },
-   "note_ar": "أقوى الأسهم: الصف بيتفلتر بـ entry/stop/t1، والحافة من rule_edge وإلا edge_pct."
-  },
-  {
-   "path": "tabs/models-picks.json",
-   "app_reads": true,
-   "evidence": [
-    "renderModels (app.js:10041)",
-    "isFormingRow (app.js:12961)",
-    "shapeDropped (app.js:13069)",
-    "tradeModelOf (app.js:12919)"
-   ],
-   "top": {
-    "required": {
-     "session": "string"
-    },
-    "any": []
-   },
-   "rows": {
-    "key": [
-     "rows",
-     "picks"
-    ],
-    "required": {
-     "sym": "string",
-     "frame": "string",
-     "entry": "number",
-     "stop": "number",
-     "t1": "number"
-    },
-    "any": [
-     [
-      "status",
-      "state_ar",
-      "signal"
-     ]
-    ]
-   },
-   "note_ar": "الحالة بتتقرا من status أو state_ar أو signal — واحدة منهم لازم تكون موجودة."
-  },
-  {
-   "path": "tabs/forming-picks.json",
-   "app_reads": true,
-   "evidence": [
-    "formingOf (app.js:10215)",
-    "renderForming (app.js:10238)",
-    "formCardHtml (app.js:13137)"
-   ],
-   "top": {
-    "required": {
-     "session": "string"
-    },
-    "any": []
-   },
-   "rows": {
-    "key": [
-     "rows",
-     "picks"
-    ],
-    "required": {
-     "sym": "string",
-     "frame": "string",
-     "stop": "number",
-     "t1": "number"
-    },
-    "any": [
-     [
-      "entry",
-      "trigger_price"
-     ],
-     [
-      "status",
-      "state_ar"
-     ]
-    ]
-   },
-   "note_ar": "قسم التكوين: الدخول من entry أو trigger_price."
-  },
-  {
-   "path": "tabs/weekly-picks.json",
-   "app_reads": true,
-   "evidence": [
-    "strongRows (app.js:9442)",
-    "renderWeeklyTab (app.js:9546)"
-   ],
-   "top": {
-    "required": {
-     "session": "string"
+     "session": "string",
+     "schema_ar": "string"
     },
     "any": []
    },
@@ -251,7 +141,128 @@
      "entry": "number",
      "stop": "number",
      "t1": "number",
-     "rule_id": "string"
+     "direction": "string"
+    },
+    "any": [
+     [
+      "rule_edge",
+      "edge_pct"
+     ],
+     [
+      "rule_id"
+     ]
+    ]
+   },
+   "note_ar": "أقوى الأسهم: الصف بيتفلتر بـ entry/stop/t1، والحافة من rule_edge وإلا edge_pct.",
+   "schema_note_ar": "direction/entry_semantics/schema_ar جزء من العقد — أي rebuild لازم يطلعهم من أول بناء (main 30/12 17:46)."
+  },
+  {
+   "path": "tabs/models-picks.json",
+   "app_reads": true,
+   "evidence": [
+    "renderModels (app.js:10041)",
+    "isFormingRow (app.js:12961)",
+    "shapeDropped (app.js:13069)",
+    "tradeModelOf (app.js:12919)"
+   ],
+   "top": {
+    "required": {
+     "session": "string",
+     "schema_ar": "string"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "rows",
+     "picks"
+    ],
+    "required": {
+     "sym": "string",
+     "frame": "string",
+     "entry": "number",
+     "stop": "number",
+     "t1": "number",
+     "direction": "string"
+    },
+    "any": [
+     [
+      "status",
+      "state_ar",
+      "signal"
+     ]
+    ]
+   },
+   "note_ar": "الحالة بتتقرا من status أو state_ar أو signal — واحدة منهم لازم تكون موجودة.",
+   "schema_note_ar": "direction/entry_semantics/schema_ar جزء من العقد — أي rebuild لازم يطلعهم من أول بناء (main 30/12 17:46)."
+  },
+  {
+   "path": "tabs/forming-picks.json",
+   "app_reads": true,
+   "evidence": [
+    "formingOf (app.js:10215)",
+    "renderForming (app.js:10238)",
+    "formCardHtml (app.js:13137)"
+   ],
+   "top": {
+    "required": {
+     "session": "string",
+     "schema_ar": "string"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "rows",
+     "picks"
+    ],
+    "required": {
+     "sym": "string",
+     "frame": "string",
+     "stop": "number",
+     "t1": "number",
+     "direction": "string"
+    },
+    "any": [
+     [
+      "entry",
+      "trigger_price"
+     ],
+     [
+      "status",
+      "state_ar"
+     ]
+    ]
+   },
+   "note_ar": "قسم التكوين: الدخول من entry أو trigger_price.",
+   "schema_note_ar": "direction/entry_semantics/schema_ar جزء من العقد — أي rebuild لازم يطلعهم من أول بناء (main 30/12 17:46)."
+  },
+  {
+   "path": "tabs/weekly-picks.json",
+   "app_reads": true,
+   "evidence": [
+    "strongRows (app.js:9442)",
+    "renderWeeklyTab (app.js:9546)"
+   ],
+   "top": {
+    "required": {
+     "session": "string",
+     "schema_ar": "string"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "rows",
+     "picks"
+    ],
+    "required": {
+     "sym": "string",
+     "entry": "number",
+     "stop": "number",
+     "t1": "number",
+     "rule_id": "string",
+     "direction": "string"
     },
     "any": [
      [
@@ -261,7 +272,8 @@
     ]
    },
    "empty_ok": false,
-   "note_ar": "تاب الأسبوعي · الفيد فاضي من غير سبب مكتوب = عطل ظاهر للمالك."
+   "note_ar": "تاب الأسبوعي · الفيد فاضي من غير سبب مكتوب = عطل ظاهر للمالك.",
+   "schema_note_ar": "direction/entry_semantics/schema_ar جزء من العقد — أي rebuild لازم يطلعهم من أول بناء (main 30/12 17:46)."
   },
   {
    "path": "tabs/breakout-retest.json",
@@ -274,7 +286,8 @@
    ],
    "top": {
     "required": {
-     "session": "string"
+     "session": "string",
+     "schema_ar": "string"
     },
     "any": []
    },
@@ -286,7 +299,8 @@
     "required": {
      "frame": "string",
      "broken_level": "number",
-     "price": "number"
+     "price": "number",
+     "direction": "string"
     },
     "any": [
      [
@@ -295,7 +309,8 @@
      ]
     ]
    },
-   "note_ar": "الفريم لازم يكون 4H أو D أو W (brekFrameKey) وإلا الصف مايظهرش خالص."
+   "note_ar": "الفريم لازم يكون 4H أو D أو W (brekFrameKey) وإلا الصف مايظهرش خالص.",
+   "schema_note_ar": "direction/entry_semantics/schema_ar جزء من العقد — أي rebuild لازم يطلعهم من أول بناء (main 30/12 17:46)."
   },
   {
    "path": "tabs/explosion-picks.json",
@@ -306,7 +321,8 @@
    ],
    "top": {
     "required": {
-     "session": "string"
+     "session": "string",
+     "schema_ar": "string"
     },
     "any": []
    },
@@ -318,7 +334,8 @@
     "required": {
      "entry": "number",
      "stop": "number",
-     "t1": "number"
+     "t1": "number",
+     "direction": "string"
     },
     "any": [
      [
@@ -335,7 +352,8 @@
      ]
     ]
    },
-   "note_ar": "الانفجارية: التطبيق بيقبل مرادفات كتير للاحتمال والقاعدة، فالمطلوب هو واحد من كل مجموعة."
+   "note_ar": "الانفجارية: التطبيق بيقبل مرادفات كتير للاحتمال والقاعدة، فالمطلوب هو واحد من كل مجموعة.",
+   "schema_note_ar": "direction/entry_semantics/schema_ar جزء من العقد — أي rebuild لازم يطلعهم من أول بناء (main 30/12 17:46)."
   },
   {
    "path": "canonical.json",
@@ -704,7 +722,8 @@
    "top": {
     "required": {
      "session": "string",
-     "rows": "array"
+     "rows": "array",
+     "schema_ar": "string"
     },
     "any": []
    },
@@ -717,7 +736,8 @@
      "frame": "string",
      "entry": "number",
      "stop": "number",
-     "t1": "number"
+     "t1": "number",
+     "direction": "string"
     },
     "any": [
      [
@@ -725,7 +745,9 @@
      ]
     ]
    },
-   "note_ar": "قراءة الفريمات: frameLines بتبني سطر لكل فريم من x.frame — صف بلا frame مايظهرش في صفحة السهم."
+   "note_ar": "قراءة الفريمات: frameLines بتبني سطر لكل فريم من x.frame — صف بلا frame مايظهرش في صفحة السهم.",
+   "schema_note_ar": "direction/entry_semantics/schema_ar جزء من العقد — أي rebuild لازم يطلعهم من أول بناء (main 30/12 17:46)."
   }
- ]
+ ],
+ "multi_array_rule_ar": "أي ملف فيه أكتر من مفتاح مصفوفة من (rows · patterns · picks · items · symbols · feeds) لازم كلهم يكونوا متطابقين بالحرف — لأن [] في جافاسكريبت truthy، فأي قارئ بياخد مفتاح فاضي بيقرا صفر صف (main 30/12 17:46)."
 }

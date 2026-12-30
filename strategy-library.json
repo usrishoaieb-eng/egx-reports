@@ -1,9 +1,9 @@
 {
  "kind": "strategy-library",
- "v": 65,
- "generated_at": "2026-12-30T00:36:43+02:00",
- "session": "2026-12-29",
- "for_session": "2026-12-30",
+ "v": 68,
+ "generated_at": "2026-12-30T15:16:51+02:00",
+ "session": "2026-12-30",
+ "for_session": "2026-12-31",
  "measure_standard_id": "MS-V12-CR0-CLEAN",
  "universe_n": 261,
  "window_ar": "2021-12-20 → 2026-12-21",
@@ -12,7 +12,7 @@
  "n_definition_ar": "n = عدد الصفقات غير المتراكبة (صفقة واحدة لكل قاعدة لكل سهم حتى نهاية نافذة الحجز ١٠ جلسات)؛ signals_n = كل الإشارات قبل شيل التراكب.",
  "note_ar": "٢٥٢ قاعدة كلهم active=true بقرار المالك. الجودة في tier مش في active: ١٥١ موجبة مقاسة · ١٥ سالبة مقاسة · ٨٦ بلا رقم. test_edge_pct/test_n/test_t زي ما هم، وmeasured زي ما هو.",
  "counts": {
-  "rules_n": 98,
+  "rules_n": 108,
   "working_n": 91,
   "pass_n": 13,
   "combo_proven_n": 4,
@@ -24,8 +24,8 @@
   "tier_hold_n": 2,
   "unmeasurable_n": 0,
   "duplicates_n": 0,
-  "active_n": 22,
-  "symbols_today_n": 31
+  "active_n": 37,
+  "symbols_today_n": 73
  },
  "expression_note_ar": "الـ١٤ نشط كلهم تعبير Python تنفيذي بشكل def _r_X(df) على أعمدة CTX — مفيش نص عربي في expression.",
  "tier_definition_ar": "tier (حصري): measured_pass = الفرق ≥ 0.5 نقطة و t ≥ 2 و n ≥ 30 — دي اللي تدخل التابات. measured_below = مقاسة وموجبة بس تحت العتبة، بتفضل بكل أرقامها وسبب عدم عبورها في below_reason_ar. measured_negative = الفرق سالب. unmeasurable = مفيش قياس. مفيش رقم اتغيّر في النشرة دي — التقطيع بس.",
@@ -245,10 +245,11 @@
    "reference_10s_clean_ar": "مرجع ١٠ جلسات نظيف: edge +0.770 (هندسة بلا سقف وخروج ١٠ جلسات)",
    "regime_basis_ar": "على مرجع ١٠ جلسات",
    "symbols_today": [
-    "AREH",
-    "GGRN",
-    "KRDI",
-    "LUTS"
+    "CERA",
+    "EHDR",
+    "ELEC",
+    "NAPR",
+    "ODIN"
    ],
    "symbols_today_n": 4,
    "symbols_today_session": "2026-12-29",
@@ -368,7 +369,8 @@
    "reference_10s_clean_ar": "مرجع ١٠ جلسات نظيف: edge +0.452 (هندسة بلا سقف وخروج ١٠ جلسات)",
    "regime_basis_ar": "على مرجع ١٠ جلسات",
    "symbols_today": [
-    "KABO"
+    "ELEC",
+    "ODIN"
    ],
    "symbols_today_n": 1,
    "symbols_today_session": "2026-12-29",
@@ -489,7 +491,8 @@
    "remeasure_t_cluster_ar": "t مجمّع على تاريخ الدخول 1.74",
    "regime_basis_ar": "على مرجع ١٠ جلسات",
    "symbols_today": [
-    "KABO"
+    "ELEC",
+    "ODIN"
    ],
    "symbols_today_n": 1,
    "symbols_today_session": "2026-12-29",
@@ -604,9 +607,7 @@
    "legacy_test_n": 3545,
    "reference_10s_clean_ar": "مرجع ١٠ جلسات نظيف: edge +0.771 (هندسة بلا سقف وخروج ١٠ جلسات)",
    "regime_basis_ar": "على مرجع ١٠ جلسات",
-   "symbols_today": [
-    "KABO"
-   ],
+   "symbols_today": [],
    "symbols_today_n": 1,
    "symbols_today_session": "2026-12-29",
    "symbols_today_source_ar": "الشموع المنشورة (bars-hist-2026-12-28.json + bars-lite-2026-12-29.json)",
@@ -728,10 +729,8 @@
    "remeasure_t_cluster_ar": "t مجمّع على تاريخ الدخول 2.75",
    "regime_basis_ar": "على مرجع ١٠ جلسات",
    "symbols_today": [
-    "COSG",
-    "EFID",
-    "ICFC",
-    "KABO"
+    "FAIT",
+    "MMAT"
    ],
    "symbols_today_n": 4,
    "symbols_today_session": "2026-12-29",
@@ -850,9 +849,7 @@
    "legacy_test_n": 2760,
    "reference_10s_clean_ar": "مرجع ١٠ جلسات نظيف: edge +0.898 (هندسة بلا سقف وخروج ١٠ جلسات)",
    "regime_basis_ar": "على مرجع ١٠ جلسات",
-   "symbols_today": [
-    "KABO"
-   ],
+   "symbols_today": [],
    "symbols_today_n": 1,
    "symbols_today_session": "2026-12-29",
    "symbols_today_source_ar": "الشموع المنشورة (bars-hist-2026-12-28.json + bars-lite-2026-12-29.json)",
@@ -992,7 +989,17 @@
     "runs": 2,
     "reason_ar": "الحافة الخام غير موجبة في الفضاءين · الحافة بعد شطب أفضل ١٪ غير موجبة (USD -1.25 · EGP 0.65) · t أقل من ٢ (USD -4.71 · EGP 9.23) · نصف زمني سالب (USD)"
    },
-   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها."
+   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
+   "symbols_today": [
+    "AFMC",
+    "CIRA",
+    "EGS3I0S1C019",
+    "FAIT",
+    "MBSC",
+    "MMAT",
+    "MPRC",
+    "NAPR"
+   ]
   },
   {
    "id": "BROOKS-SECONDENTRY-01",
@@ -1088,10 +1095,7 @@
    "remeasure_dev_val_ar": "تطوير: +0.713 · t 2.09 · n 1,040 | تحقق: +0.360 · t 1.16 · n 1,231",
    "remeasure_t_cluster_ar": "t مجمّع على تاريخ الدخول 1.55",
    "regime_basis_ar": "على مرجع ١٠ جلسات",
-   "symbols_today": [
-    "EFID",
-    "KABO"
-   ],
+   "symbols_today": [],
    "symbols_today_n": 2,
    "symbols_today_session": "2026-12-29",
    "symbols_today_source_ar": "الشموع المنشورة (bars-hist-2026-12-28.json + bars-lite-2026-12-29.json)",
@@ -1227,8 +1231,8 @@
    "remeasure_t_cluster_ar": "t مجمّع على تاريخ الدخول 2.12",
    "regime_basis_ar": "على مرجع ١٠ جلسات",
    "symbols_today": [
-    "EFID",
-    "KABO"
+    "ELEC",
+    "ODIN"
    ],
    "symbols_today_n": 2,
    "symbols_today_session": "2026-12-29",
@@ -1359,7 +1363,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "pullback_resume",
@@ -1475,7 +1480,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "vol_spike",
@@ -1599,7 +1605,17 @@
     "reason_ar": "الحافة بعد شطب أفضل ١٪ غير موجبة (USD -0.09 · EGP 0.62) · نصف زمني سالب (USD)"
    },
    "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": [
+    "CERA",
+    "CIRA",
+    "EGS3I0S1C019",
+    "EHDR",
+    "ELEC",
+    "NAPR",
+    "ODIN",
+    "VALU"
+   ]
   },
   {
    "id": "near_52w_high",
@@ -1701,12 +1717,12 @@
    "symbols_today": [
     "AIFI",
     "EFID",
-    "EGSA",
+    "EFIH",
     "ETRS",
-    "FAITA",
+    "FAIT",
     "ICFC",
-    "MOIL",
-    "SNFC"
+    "ICID",
+    "MMAT"
    ],
    "symbols_today_n": 8,
    "symbols_today_session": "2026-12-29",
@@ -1834,7 +1850,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "ma_stack",
@@ -1968,7 +1985,17 @@
     "reason_ar": "الحافة بعد شطب أفضل ١٪ غير موجبة (USD -0.46 · EGP 0.49) · t أقل من ٢ (USD 1.22 · EGP 7.90) · نصف زمني سالب (USD)"
    },
    "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": [
+    "CIRA",
+    "EFID",
+    "EFIH",
+    "EGS3I0S1C019",
+    "ETEL",
+    "MMAT",
+    "QNBE",
+    "TWSA"
+   ]
   },
   {
    "id": "hammer",
@@ -2085,7 +2112,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "kasr_55",
@@ -2178,10 +2206,7 @@
    "legacy_test_n": 3824,
    "reference_10s_clean_ar": "مرجع ١٠ جلسات نظيف: edge +0.886 (هندسة بلا سقف وخروج ١٠ جلسات)",
    "regime_basis_ar": "على مرجع ١٠ جلسات",
-   "symbols_today": [
-    "EFID",
-    "KABO"
-   ],
+   "symbols_today": [],
    "symbols_today_n": 2,
    "symbols_today_session": "2026-12-29",
    "symbols_today_source_ar": "الشموع المنشورة (bars-hist-2026-12-28.json + bars-lite-2026-12-29.json)",
@@ -2330,7 +2355,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "oversold_rsi30",
@@ -2434,7 +2460,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "pivot_floor",
@@ -2585,7 +2612,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "pivot_camarilla",
@@ -2770,7 +2798,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "pivot_woodie",
@@ -2928,7 +2957,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "ichimoku_chikou",
@@ -3032,7 +3062,8 @@
    "remeasure_t_cluster_ar": "t مجمّع على تاريخ الدخول 3.00",
    "regime_basis_ar": "على مرجع ١٠ جلسات",
    "symbols_today": [
-    "KABO"
+    "CICH",
+    "ELEC"
    ],
    "symbols_today_n": 1,
    "symbols_today_session": "2026-12-29",
@@ -3177,7 +3208,10 @@
     "reason_ar": "الحافة الخام غير موجبة في الفضاءين · الحافة بعد شطب أفضل ١٪ غير موجبة (USD -0.51 · EGP 0.41) · t أقل من ٢ (USD -0.02 · EGP 2.60) · نصف زمني سالب (USD)"
    },
    "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": [
+    "EPCO"
+   ]
   },
   {
    "id": "livermore_pivot_50h",
@@ -3277,9 +3311,7 @@
    "legacy_test_n": 1869,
    "reference_10s_clean_ar": "مرجع ١٠ جلسات نظيف: edge +1.773 (هندسة بلا سقف وخروج ١٠ جلسات)",
    "regime_basis_ar": "على مرجع ١٠ جلسات",
-   "symbols_today": [
-    "EFID"
-   ],
+   "symbols_today": [],
    "symbols_today_n": 1,
    "symbols_today_session": "2026-12-29",
    "symbols_today_source_ar": "الشموع المنشورة (bars-hist-2026-12-28.json + bars-lite-2026-12-29.json)",
@@ -3407,7 +3439,8 @@
    "badge_eligible": false,
    "measurement_gap_ar": "مش داخلة القياس — كود بطيء/عينة صغيرة",
    "recommends": null,
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "breakout_atr_high",
@@ -3529,7 +3562,8 @@
     "reason_ar": "عدّى كل البوابات"
    },
    "activated_v61_ar": "مفعّلة بقرار المالك (٢٩/١٢ ١٦:٤٣): حافة مقاسة موجبة بـt عالي — تعديل معايير مش تعديل شكل.",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "dtriup",
@@ -3638,7 +3672,12 @@
     "runs": 2,
     "reason_ar": "الحافة الخام غير موجبة في الفضاءين · الحافة بعد شطب أفضل ١٪ غير موجبة (USD -0.80 · EGP -0.84) · t أقل من ٢ (USD -0.56 · EGP -0.66) · نصف زمني سالب (USD) · نصف زمني سالب (EGP)"
    },
-   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها."
+   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
+   "symbols_today": [
+    "EFIH",
+    "ELEC",
+    "ODIN"
+   ]
   },
   {
    "id": "cuph_oniel",
@@ -3749,7 +3788,10 @@
     "runs": 2,
     "reason_ar": "عدّى كل البوابات"
    },
-   "activated_v61_ar": "مفعّلة بقرار المالك (٢٩/١٢ ١٦:٤٣): حافة مقاسة موجبة بـt عالي — تعديل معايير مش تعديل شكل."
+   "activated_v61_ar": "مفعّلة بقرار المالك (٢٩/١٢ ١٦:٤٣): حافة مقاسة موجبة بـt عالي — تعديل معايير مش تعديل شكل.",
+   "symbols_today": [
+    "ISPH"
+   ]
   },
   {
    "id": "maru",
@@ -3854,14 +3896,22 @@
    "reference_10s_clean_ar": "مرجع ١٠ جلسات نظيف: edge +0.496 (هندسة بلا سقف وخروج ١٠ جلسات)",
    "regime_basis_ar": "على مرجع ١٠ جلسات",
    "symbols_today": [
+    "ACTF",
+    "ALEX",
+    "CIRA",
+    "DSCW",
+    "EALR",
+    "EFIH",
+    "EHDR",
+    "ELKA",
     "ELWA",
-    "FAIT",
+    "ETEL",
+    "FIRE",
     "JUFO",
-    "MEPA",
-    "MOSC",
-    "MTIE",
-    "QNBE",
-    "TALM"
+    "MASR",
+    "ODIN",
+    "PRDC",
+    "SPMD"
    ],
    "symbols_today_n": 8,
    "symbols_today_session": "2026-12-29",
@@ -3989,7 +4039,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "flag",
@@ -4079,7 +4130,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "tallnarrow",
@@ -4186,7 +4238,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "barr",
@@ -4276,7 +4329,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "AS-JP-SHB-S34",
@@ -4386,7 +4440,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "AS-JP-SHB-S48",
@@ -4509,7 +4564,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-JP-SHB-G54",
@@ -4599,7 +4655,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-JP-SHB-G59",
@@ -4713,7 +4770,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-JP-SHB-G65",
@@ -4826,7 +4884,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-JP-SHB-G69",
@@ -4916,7 +4975,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-JP-SHB-G81",
@@ -5029,7 +5089,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-JP-SHB-G87",
@@ -5133,7 +5194,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-CN-FML-12",
@@ -5342,7 +5404,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-JP-ICH-01",
@@ -5580,7 +5643,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-JP-ICH-03",
@@ -5737,7 +5801,8 @@
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
    "expression_fix_v64_ar": "max/min على سلاسل → np.maximum/np.minimum",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-JP-ICH-04",
@@ -5928,7 +5993,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-JP-ICH-05",
@@ -6087,7 +6153,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-JP-ICH-06",
@@ -6211,7 +6278,8 @@
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
    "expression_fix_v64_ar": "max/min على سلاسل → np.maximum/np.minimum",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-JP-ICH-07",
@@ -6398,7 +6466,8 @@
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
    "expression_fix_v64_ar": "max/min على سلاسل → np.maximum/np.minimum",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-JP-SHN-01",
@@ -6513,7 +6582,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-JP-SHN-02",
@@ -6625,7 +6695,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-JP-SHN-03",
@@ -6729,7 +6800,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-JP-SAK-01",
@@ -6845,7 +6917,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-JP-SAK-02",
@@ -6967,7 +7040,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-JP-SAK-04",
@@ -7100,7 +7174,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-CN-LIM-01",
@@ -7203,7 +7278,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-CN-LIM-05",
@@ -7331,7 +7407,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-CN-QLT-04",
@@ -7438,7 +7515,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-CN-1TO2-02",
@@ -7540,7 +7618,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-CN-AUC-01",
@@ -7641,7 +7720,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-KR-OVR-01",
@@ -7749,7 +7829,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-TW-LIB-01",
@@ -7924,7 +8005,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-CN-FML-01",
@@ -8060,7 +8142,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-CN-FML-02",
@@ -8200,7 +8283,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "AS-JP-DAY-01",
@@ -8343,7 +8427,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": []
   },
   {
    "id": "WILD-PSAR-ENTRY-01",
@@ -8437,7 +8522,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "ONEIL-BASEDEPTH-01",
@@ -8538,8 +8624,7 @@
     "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
    },
    "symbols_today": [
-    "EFID",
-    "KABO"
+    "ELEC"
    ],
    "symbols_today_n": 2,
    "symbols_today_session": "2026-12-29",
@@ -8662,7 +8747,8 @@
     "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
    },
    "symbols_today": [
-    "EFID"
+    "CICH",
+    "ELEC"
    ],
    "symbols_today_n": 1,
    "symbols_today_session": "2026-12-29",
@@ -8767,7 +8853,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "harmonic_bat",
@@ -8849,7 +8936,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "harmonic_butterfly",
@@ -8931,7 +9019,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "harmonic_crab",
@@ -9012,7 +9101,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "harmonic_deep_crab",
@@ -9094,7 +9184,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "harmonic_shark",
@@ -9176,7 +9267,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "harmonic_cypher",
@@ -9258,7 +9350,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "harmonic_five0",
@@ -9340,7 +9433,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "darvas_box",
@@ -9443,8 +9537,9 @@
     "source_ar": "الشموع المنشورة (bars-hist-2026-12-28 + bars-lite-2026-12-29)"
    },
    "symbols_today": [
-    "COSG",
-    "EFID",
+    "CICH",
+    "ELEC",
+    "IFAP",
     "KABO"
    ],
    "symbols_today_n": 3,
@@ -9560,7 +9655,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "turtle_soup",
@@ -9648,7 +9744,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "two_b_reversal",
@@ -9736,7 +9833,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "island_reversal",
@@ -9825,7 +9923,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "elliott_impulse",
@@ -9923,7 +10022,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "elliott_zigzag_abc",
@@ -10010,7 +10110,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "WILD_RTS_HBOP",
@@ -10134,7 +10235,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "ICT-BOS-01",
@@ -10309,7 +10411,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "ICT-CHOCH-01",
@@ -10475,7 +10578,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "ICT-SWEEP-01",
@@ -10629,7 +10733,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "ICT-FVG-01",
@@ -10792,7 +10897,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "ICT-OB-01",
@@ -10950,15 +11056,24 @@
    "reference_10s_clean_ar": "مرجع ١٠ جلسات نظيف: edge +1.121 (هندسة بلا سقف وخروج ١٠ جلسات)",
    "regime_basis_ar": "على مرجع ١٠ جلسات",
    "symbols_today": [
-    "AIFI",
-    "AMER",
-    "AREH",
-    "CICH",
-    "GGRN",
-    "ICFC",
-    "KABO",
-    "MTIE",
-    "ORHD"
+    "EFIH",
+    "EGS3I0S1C019",
+    "EHDR",
+    "ELKA",
+    "EPCO",
+    "ETEL",
+    "GDWA",
+    "GSSC",
+    "ISPH",
+    "JUFO",
+    "MASR",
+    "MHOT",
+    "NAPR",
+    "ODIN",
+    "QNBE",
+    "TALM",
+    "TMGH",
+    "TWSA"
    ],
    "symbols_today_n": 9,
    "symbols_today_session": "2026-12-29",
@@ -11137,13 +11252,10 @@
    "reference_10s_clean_ar": "مرجع ١٠ جلسات نظيف: edge +1.440 (هندسة بلا سقف وخروج ١٠ جلسات)",
    "regime_basis_ar": "على مرجع ١٠ جلسات",
    "symbols_today": [
-    "COMI",
+    "EFID",
     "ETEL",
-    "GMCI",
     "MEPA",
-    "ORWE",
-    "RACC",
-    "SVCE"
+    "ORAS"
    ],
    "symbols_today_n": 7,
    "symbols_today_session": "2026-12-29",
@@ -11324,7 +11436,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "recommends": null,
-   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية"
+   "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
+   "symbols_today": []
   },
   {
    "id": "CMB-01",
@@ -11401,7 +11514,8 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "measurement_gap_ar": "مش داخلة القياس — تعريفها فاضي — مش قابلة للقياس",
-   "recommends": null
+   "recommends": null,
+   "symbols_today": []
   },
   {
    "id": "CMB-02",
@@ -11720,7 +11834,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_fix_v64_ar": "len(df) كان بيرجّع عدد مفاتيح الـFrame (١١) مش طول السلسلة (١٢٥٠) → len(df.c)"
+   "expression_fix_v64_ar": "len(df) كان بيرجّع عدد مفاتيح الـFrame (١١) مش طول السلسلة (١٢٥٠) → len(df.c)",
+   "symbols_today": []
   },
   {
    "id": "CMB-06",
@@ -11790,7 +11905,8 @@
    "badge_eligible": false,
    "recommends": null,
    "recommends_null_reason_ar": "مش في جدول القياس v8 (٣٤ قاعدة) — مفيش حكم توصية",
-   "expression_fix_v64_ar": "len(df) كان بيرجّع عدد مفاتيح الـFrame (١١) مش طول السلسلة (١٢٥٠) → len(df.c)"
+   "expression_fix_v64_ar": "len(df) كان بيرجّع عدد مفاتيح الـFrame (١١) مش طول السلسلة (١٢٥٠) → len(df.c)",
+   "symbols_today": []
   },
   {
    "id": "tbot",
@@ -11827,7 +11943,12 @@
     "runs": 2,
     "reason_ar": "عدّى كل البوابات"
    },
-   "activated_v61_ar": "مفعّلة بقرار المالك (٢٩/١٢ ١٦:٤٣): حافة مقاسة موجبة بـt عالي — تعديل معايير مش تعديل شكل."
+   "activated_v61_ar": "مفعّلة بقرار المالك (٢٩/١٢ ١٦:٤٣): حافة مقاسة موجبة بـt عالي — تعديل معايير مش تعديل شكل.",
+   "symbols_today": [
+    "CERA",
+    "GDWA",
+    "MOED"
+   ]
   },
   {
    "id": "donchian_20",
@@ -11865,7 +11986,13 @@
     "reason_ar": "عدّى كل البوابات"
    },
    "activated_v61_ar": "مفعّلة بقرار المالك (٢٩/١٢ ١٦:٤٣): حافة مقاسة موجبة بـt عالي — تعديل معايير مش تعديل شكل.",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": [
+    "CICH",
+    "EFIH",
+    "ELEC",
+    "ODIN"
+   ]
   },
   {
    "id": "dbot",
@@ -11903,7 +12030,8 @@
     "reason_ar": "قياس قديم (قبل فلتر القفزات وقبل تصحيح نافذة السوق وتكلفة ١٪) — بيتعاد بالشرائح، رقمه مش صالح للنشر"
    },
    "context_only_ar": "تأكيد وسياق: بيترسم على الشارت وبيتحسب في rules_checked — مش بيطلّع توصية لوحده.",
-   "recommends_note_ar": "رسب على t والنصف الزمني في الأساس الدولاري — يبقى false."
+   "recommends_note_ar": "رسب على t والنصف الزمني في الأساس الدولاري — يبقى false.",
+   "symbols_today": []
   },
   {
    "id": "ihs",
@@ -11941,7 +12069,8 @@
     "reason_ar": "عدّى البوابتين بعد التصحيحين: USD 2.36 · t 3.01 · n 315 | EGP 1.48 · t 2.01 · n 304"
    },
    "recommends_note_ar": "اتغيّر من null لـtrue في v62 بقرار وكيل القياس — عابر على البوابتين بعد التصحيحين.",
-   "activated_v63_ar": "مفعّلة بقرار المالك (٢٩/١٢ ١٧:٠٩): قاعدة مقاسة موجبة في الفضاءين — USD 2.36 · t 3.01 · n 315 | EGP 1.48 · t 2.01 · n 304. مينفعش تكون recommends=true وactive=false."
+   "activated_v63_ar": "مفعّلة بقرار المالك (٢٩/١٢ ١٧:٠٩): قاعدة مقاسة موجبة في الفضاءين — USD 2.36 · t 3.01 · n 315 | EGP 1.48 · t 2.01 · n 304. مينفعش تكون recommends=true وactive=false.",
+   "symbols_today": []
   },
   {
    "id": "adam_eve_bottom",
@@ -11978,7 +12107,8 @@
     "runs": 2,
     "reason_ar": "الحافة بعد شطب أفضل ١٪ غير موجبة (USD -0.15 · EGP 0.56) · t أقل من ٢ (USD 1.43 · EGP 3.21)"
    },
-   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها."
+   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
+   "symbols_today": []
   },
   {
    "id": "pennant",
@@ -12015,7 +12145,11 @@
     "runs": 2,
     "reason_ar": "الحافة بعد شطب أفضل ١٪ غير موجبة (USD -0.25 · EGP 0.63)"
    },
-   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها."
+   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
+   "symbols_today": [
+    "MMAT",
+    "TMGH"
+   ]
   },
   {
    "id": "symtri",
@@ -12052,7 +12186,11 @@
     "runs": 2,
     "reason_ar": "الحافة بعد شطب أفضل ١٪ غير موجبة (USD -0.00 · EGP 0.10) · نصف زمني سالب (USD)"
    },
-   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها."
+   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
+   "symbols_today": [
+    "FAIT",
+    "MHOT"
+   ]
   },
   {
    "id": "triple_bottom",
@@ -12089,7 +12227,31 @@
     "runs": 2,
     "reason_ar": "الحافة بعد شطب أفضل ١٪ غير موجبة (USD -0.47 · EGP -0.29) · t أقل من ٢ (USD 0.28 · EGP 1.36) · نصف زمني سالب (USD)"
    },
-   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها."
+   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
+   "symbols_today": [
+    "ACAMD",
+    "ADCI",
+    "AMOC",
+    "CERA",
+    "COMI",
+    "EASB",
+    "EFIH",
+    "EGREF",
+    "EGTS",
+    "ELEC",
+    "ELKA",
+    "FIRE",
+    "FNAR",
+    "ISPH",
+    "MEPA",
+    "MOED",
+    "ORWE",
+    "RAKT",
+    "SPMD",
+    "SVCE",
+    "UEGC",
+    "WKOL"
+   ]
   },
   {
    "id": "inside_break",
@@ -12127,7 +12289,35 @@
     "reason_ar": "الحافة بعد شطب أفضل ١٪ غير موجبة (USD -0.52 · EGP -0.47) · t أقل من ٢ (USD 0.27 · EGP 0.76) · نصف زمني سالب (USD) · نصف زمني سالب (EGP)"
    },
    "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "symbols_today": [
+    "ASPI",
+    "BINV",
+    "CEFM",
+    "CERA",
+    "CIRA",
+    "CNFN",
+    "DOMT",
+    "EPCO",
+    "FTNS",
+    "FWRY",
+    "ISMA",
+    "ISPH",
+    "JUFO",
+    "MASR",
+    "MILS",
+    "MMAT",
+    "MOIN",
+    "MOSC",
+    "NAPR",
+    "ODIN",
+    "POUL",
+    "PRDC",
+    "QNBE",
+    "RAYA",
+    "SCFM",
+    "TWSA"
+   ]
   },
   {
    "id": "fchan",
@@ -12139,7 +12329,8 @@
    "recommends": null,
    "measurement_gap_ar": "مش داخلة القياس — كود بطيء/عينة صغيرة",
    "reason_ar": "مسجلة كفجوة قياس — مفيش تعريف كامل عندنا لسه، ومش متسمّاة نشط مقاس",
-   "added_v60_ar": "سطر صريح للفجوة (مش قاعدة بتولّد إشارات)"
+   "added_v60_ar": "سطر صريح للفجوة (مش قاعدة بتولّد إشارات)",
+   "symbols_today": []
   }
  ],
  "legacy_note_ar": "legacy_tier = تصنيف v36 القديم (test_edge_pct بتاع v36). مش معتمد — الحكم الحالي في tier المشتق من m24.",
@@ -12220,7 +12411,7 @@
  "not_executable_note_ar": "٦ قواعد ليها تعبير بس مش قابلة للتنفيذ على المحرك — عمود ناقص: pivot_cpr_narrow (ref_tc) · ichimoku_cloud (ref_cloud_top_26) · livermore_pivotal (pivot_high_20_confirm5) · rsi2_capit_breadth (breadth_5d) · ONEIL-AVGLOSS-01 (avg_loss_pct) · AS-JP-SHB-G49 (X).",
  "tier_basis_note_ar": "tier بقى على هندسة التطبيق (٥ جلسات · سقف ١٢٪) بداتا منظّفة من القفزات الاسمية > +100٪ — للأساس اللي البرنامج شغال بيه. أرقام ١٠ جلسات محفوظة كمرجع في reference_10s_ar لكل قاعدة اتغيّر تصنيفها.",
  "v48l_note_ar": "v48l: تعليم ١٥ قاعدة ميتة (app_executable false + dead_rule_note_ar) · ملاحظة الـ٦ غير القابلة للتنفيذ بأسمدة الأعمدة الناقصة · tier_source_ar اتصلح في كل الصفوف (كان لسه بيقول «مشتق من m24»). صفر تعطيل · صفر تغيير في active · صفر تغيير في أي رقم قياس.",
- "active_n": 27,
+ "active_n": 37,
  "tier_vocabulary_note_ar": "مفردة جديدة في التصنيف: measured_unconfirmed = مقاسة وموجبة بس t المجمّع تحت ٢ — مش مؤكدة. التصنيفات: measured_pass · measured_below · measured_negative · measured_unconfirmed · unmeasurable.",
  "v48m_note_ar": "v48m: ٣٠ قاعدة اتوقفت (٢٨ measured_negative + AS-JP-SHB-S34 وAS-JP-SHN-03 اللي أرقامهم كانت ملوّثة) · ١٧ قاعدة اتغيّر تصنيفها لهندسة التطبيق (١١ معدّية · ٥ تحت العتبة · ١ مش مؤكدة) · ٦ تركيبات على tier_hold_ar. صفر تغيير في test_edge_pct أو test_t أو test_n — الأرقام الجديدة في remeasure_2026_12_26_ar وreference_10s_ar.",
  "regime_counts_basis_ar": "العدّادات الأربعة محسوبة من regime_ar للمعدّيين في نفس البناء: 11 من 13 — regime_ar على مرجع ١٠ جلسات.",
@@ -12344,43 +12535,85 @@
  "v53_note_ar": "v53 = v50 (md5 0898a8aaf57e923b132a2eaa38446dac) بالحرف + تغيير واحد: CMB-01 متوقفة. صفر رقم اتغيّر · الـ٤ تركيبات المثبتة زي ما هي · CMB-02 3.509 و CMB-04 4.198 بأرقام وكيل القياس · ١٧ معدّية · ٢٢ نشطة (كانت ٢٣).",
  "v53_source_md5": "0898a8aaf57e923b132a2eaa38446dac",
  "symbols_today": [
+  "ACAMD",
+  "ACTF",
+  "ADCI",
+  "AFMC",
   "AIFI",
-  "AMER",
-  "AREH",
+  "ALEX",
+  "AMOC",
+  "ASPI",
+  "BINV",
+  "CEFM",
+  "CERA",
   "CICH",
+  "CIRA",
+  "CNFN",
   "COMI",
-  "COSG",
+  "DOMT",
+  "DSCW",
+  "EALR",
+  "EASB",
   "EFID",
-  "EGSA",
+  "EFIH",
+  "EGREF",
+  "EGS3I0S1C019",
+  "EGTS",
+  "EHDR",
+  "ELEC",
+  "ELKA",
   "ELWA",
+  "EPCO",
   "ETEL",
   "ETRS",
   "FAIT",
-  "FAITA",
-  "GGRN",
-  "GMCI",
+  "FIRE",
+  "FNAR",
+  "FTNS",
+  "FWRY",
+  "GDWA",
+  "GSSC",
   "ICFC",
+  "ICID",
+  "IFAP",
+  "ISMA",
+  "ISPH",
   "JUFO",
   "KABO",
-  "KRDI",
-  "LUTS",
+  "MASR",
+  "MBSC",
   "MEPA",
-  "MOIL",
+  "MHOT",
+  "MILS",
+  "MMAT",
+  "MOED",
+  "MOIN",
   "MOSC",
-  "MTIE",
-  "ORHD",
+  "MPRC",
+  "NAPR",
+  "ODIN",
+  "ORAS",
   "ORWE",
+  "POUL",
+  "PRDC",
   "QNBE",
-  "RACC",
-  "SNFC",
+  "RAKT",
+  "RAYA",
+  "SCFM",
+  "SPMD",
   "SVCE",
-  "TALM"
+  "TALM",
+  "TMGH",
+  "TWSA",
+  "UEGC",
+  "VALU",
+  "WKOL"
  ],
- "symbols_today_n": 31,
- "symbols_today_rule_ar": "اتحاد الأسهم اللي فايرت عليها أي قاعدة نشطة على شمعة 2026-12-29 — ومعه symbols_today جوه كل قاعدة (الرموز اللي فايرت عليها القاعدة دي بس)",
- "universe_today_n": 228,
+ "symbols_today_n": 73,
+ "symbols_today_rule_ar": "symbols_today = اتحاد symbols_today لكل قاعدة على جلسة ٣٠ — يعني كل سهم فايرت عليه قاعدة واحدة على الأقل. مفيش معنى تاني للمصفوفة، ومفيش سهم فيها من غير قاعدة.",
+ "universe_today_n": 230,
  "v57_note_ar": "v57 = v53 المنشورة (md5 7d19fa358b047159c12841158a241114) + تجديد الجلسة: session 2026-12-29 · for_session 2026-12-30 · session_fired لكل قاعدة نشطة على شمعة ٢٩ · symbols_today (31 سهم). صفر رقم قياس اتغيّر · صفر تصنيف اتغيّر.",
- "symbols_today_per_rule_note_ar": "symbols_today جوه القاعدة = الرموز اللي فايرت عليها القاعدة دي على شمعة 2026-12-29. مجموع أطوالهم = 58 صف (قاعدة×سهم)، موزّعين على 18 قاعدة فايرت من 22 نشطة.",
+ "symbols_today_per_rule_note_ar": "symbols_today جوه القاعدة = الرموز اللي فايرت عليها القاعدة دي على شمعة 2026-12-30. مجموع أطوالهم = 156 صف (قاعدة×سهم)، موزّعين على 25 قاعدة فايرت من 37 نشطة.",
  "counts_fired_29": {
   "active_rules_n": 22,
   "fired_rules_n": 18,
@@ -12514,5 +12747,9 @@
   "AS-JP-DAY-01",
   "donchian_20",
   "inside_break"
- ]
+ ],
+ "rules_n": 108,
+ "v67_note_ar": "جلسة ٣٠: symbols_today اتحسبت من إشارات ٣٠ على bars-lite-2026-12-30 · 25 قاعدة فايرت · 73 سهم. العدادات rules_n/active_n/symbols_today_n/universe_today_n اتحسبوا من الصفوف في البناء ده وبقوا متسقين فوق وجوه counts. أرقام القياس (test_edge_pct/test_t/test_n/tier/active) زي ما نشرها وكيل القياس، وكل قاعدة متطابقة بالحرف مع المنشور ما عدا symbols_today.",
+ "consistency_check_ar": "اتحقق في البناء: rules_n = counts.rules_n = 108 · active_n = counts.active_n = 37 · symbols_today_n = counts.symbols_today_n = طول symbols_today = طول الاتحاد = 73 · universe_today_n = 230. · مجموع (قاعدة×سهم) = 156",
+ "universe_today_n_note_ar": "universe_today_n = عدد أسهم الكون اللي عندها شمعة على 2026-12-30 بعد استبعاد الـ١٦ سهم الدولاري = 230. مختلف عن universe_n (261) اللي هو كون القياس الكامل."
 }

@@ -2,7 +2,7 @@
  "v": 1,
  "kind": "feed-contract",
  "app_version": "1.0.296",
- "generated_at": "2026-12-30T17:54:00+02:00",
+ "generated_at": "2026-12-30T18:09:00+02:00",
  "by": "main (2026-12-30 17:30) — بوابة عقد قبل كل رفعة",
  "source_ar": "أسماء الحقول والأنواع مأخوذة من كود التطبيق نفسه: APK maqsoura-1.0.296 · assets/www/app.js (الدوال المكتوبة في evidence لكل فيد). مفيش اسم حقل من التخمين.",
  "rules_ar": "required = التطبيق بيقراه وبيعتمد عليه في الرسم/العرض. any = مجموعة أسماء مقبولة، واحد منها لازم يكون موجود. الحقل اللي قيمته null مسموح لو نوعه منتهي بـ ? (التطبيق بيعرض «مش منشور»). soft = التطبيق بيعرض بديل لما الحقل يغيب، فغيابه تحذير مش مخالفة.",
@@ -182,7 +182,7 @@
      "frame": "string",
      "entry": "number",
      "stop": "number",
-     "t1": "number",
+     "t1": "number?",
      "direction": "string"
     },
     "any": [
@@ -194,7 +194,16 @@
     ]
    },
    "note_ar": "الحالة بتتقرا من status أو state_ar أو signal — واحدة منهم لازم تكون موجودة.",
-   "schema_note_ar": "direction/entry_semantics/schema_ar جزء من العقد — أي rebuild لازم يطلعهم من أول بناء (main 30/12 17:46)."
+   "schema_note_ar": "direction/entry_semantics/schema_ar جزء من العقد — أي rebuild لازم يطلعهم من أول بناء (main 30/12 17:46).",
+   "row_conditional": [
+    {
+     "if_null": "t1",
+     "then_present": [
+      "t1_reason_ar"
+     ]
+    }
+   ],
+   "no_target_rule_ar": "صف بلا هدف مايتشالش: t1 = null + t1_reason_ar، وrr = null يتعرض «—» (قرار المالك ١٠/١٢ · main 30/12 18:07)."
   },
   {
    "path": "tabs/forming-picks.json",

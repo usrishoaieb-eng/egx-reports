@@ -1,20 +1,20 @@
 {
  "kind": "rule-status",
- "v": 17,
+ "v": 19,
  "session": "2026-12-30",
  "tier_counts": {
-  "measured_positive": 16,
-  "measured_negative": 25,
+  "measured_positive": 15,
+  "measured_negative": 26,
   "unmeasurable": 0
  },
  "counts": {
-  "نشط": 16,
+  "نشط": 15,
   "مكرر": 0,
-  "مرشح": 25,
+  "مرشح": 26,
   "متشال": 2
  },
- "active_conditions_n": 16,
- "active_distinct_ids_n": 16,
+ "active_conditions_n": 15,
+ "active_distinct_ids_n": 15,
  "archived_n": 73,
  "retired": [
   {
@@ -194,29 +194,6 @@
    "reason_ar": "عدّى كل البوابات",
    "caveat_ar": "مطابق عدديًا لـ`livermore_pivot_50h` (2.06/1506 · 2.25/2132): العضو التاني (AS-CN-FML-12) متحقّق تلقائيًا لأن الإغلاق فوق قمة ٥٠ جلسة فوق قمة ٢٠ جلسة. التركيبة مش قاعدة جديدة، هي نفس القاعدة مكتوبة مرتين",
    "median_basis_ar": "الوسيط من قياس ٢٩ (تمريرة الوسيط مش معادة على ٣٠)"
-  },
-  {
-   "id": "ihs",
-   "tier": "measured_positive",
-   "recommends": true,
-   "frame": "daily",
-   "horizon": 10,
-   "edge_pct": 2.363,
-   "t": 3.01,
-   "n": 315,
-   "edge_pct_egp": 1.476,
-   "t_egp": 2.01,
-   "n_egp": 304,
-   "trimmed_usd": 1.756,
-   "trimmed_egp": 0.885,
-   "median_usd": null,
-   "median_egp": null,
-   "basis": "unified",
-   "basis_session": "2026-12-29",
-   "verified": true,
-   "reason_ar": "عدّى كل البوابات",
-   "null_reason_ar": "الوسيط لسه مش محسوب لهذه القاعدة — محركها لكل شمعة أو الدفعة ما وصلتهاش، ومحتاج تمريرة شرائح خاصة. الحافة المتوسطة مقاسة، الوسيط مش مخترع",
-   "note_ar": "مقاس على جلسة ٢٩ — محرك لكل شمعة محتاج تمريرة شرائح على ٣٠"
   },
   {
    "id": "ICT-MIT-01",
@@ -461,6 +438,28 @@
    "reason_ar": "عدّى كل البوابات",
    "caveat_ar": "الوسيط سالب (−1.88 USD) — الحافة من الذيل مش من التكرار · أكبر صفقة ١٫٨٪ من الحافة · الحافة بتفضل بعد فلتر السيولة",
    "median_basis_ar": "الوسيط من قياس ٢٩ (تمريرة الوسيط مش معادة على ٣٠)"
+  },
+  {
+   "id": "ihs",
+   "tier": "measured_negative",
+   "recommends": false,
+   "frame": "daily",
+   "horizon": 20,
+   "edge_pct": 2.867,
+   "t": 2.92,
+   "n": 308,
+   "edge_pct_egp": 1.836,
+   "t_egp": 2.0,
+   "n_egp": 295,
+   "trimmed_usd": 2.056,
+   "trimmed_egp": 1.339,
+   "median_usd": null,
+   "median_egp": null,
+   "basis": "unified",
+   "basis_session": "2026-12-30",
+   "verified": true,
+   "reason_ar": "العينة أقل من ٣٠٠ (USD 308 · EGP 295)",
+   "note_ar": "مقاس على جلسة ٢٩ — محرك لكل شمعة محتاج تمريرة شرائح على ٣٠"
   },
   {
    "id": "dbot",
@@ -999,6 +998,6 @@
   }
  ],
  "tier_rule_ar": "measured_positive = نشط على فريم واحد على الأقل بكل شروط المعيار · measured_negative = مقاسة وحافتها دون الأعمى/سالبة · unmeasurable = تعريف ناقص أو عينة <30، مع السبب. القاعدة بلا test_edge_pct وtest_n لا ترفع سهمًا في أي ترتيب.",
- "note_ar": "v17 (٣٠/١٢): ٤١ قاعدة على بانل ٣٠ بعد تصحيح حقوق ELEC. ١٦ recommends=true · ٢٥ false. نزلوا من ١٨ (سقطوا tbot وcuph_oniel). ihs/dbot/fchan أساسهم ٢٩ ومتوسمين.",
- "generated_from": "rule-edges.json v11 md5 8a6d74477bfb5f96917ae5c40184a1f8"
+ "note_ar": "v19 (٣٠/١٢): ٤١ قاعدة على بانل ٣٠ بعد تصحيح حقوق ELEC. ١٥ recommends=true · ٢٦ false. سقطوا من ١٨: tbot · cuph_oniel · ihs (ihs على ٣٠: EGP n ٢٩٥ أقل من ٣٠٠). dbot/fchan أساسهم ٢٩ ومتوسمين.",
+ "generated_from": "rule-edges.json v12 md5 de7d754eefeea5db79d72ee711249735"
 }

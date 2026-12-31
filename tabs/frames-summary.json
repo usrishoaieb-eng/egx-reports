@@ -6,7 +6,7 @@
  "basis_session": "2026-12-31",
  "generated_at": "2026-12-31T15:47:27+02:00",
  "source_file": "tabs-2026-12-31 (library.json + frame-picks.json + weekly-picks.json)",
- "source_md5": "609d82154d15bcf0c1b8f6f39d45b0b0",
+ "source_md5": "9ac4b7a01e81b4400a406b554358ddc6",
  "rules_file": "library-session-fired.json",
  "rules_md5": "e26174b5a1a7729b5f19839c3acdf7d4",
  "counters_source_ar": "كل عدّاد محسوب من صفوف التابات نفسها في نفس البناء.",
@@ -71,5 +71,14 @@
  "build_id": "ec3a2b54208f",
  "bar_asof": "2026-12-31",
  "schema_ar": "schema_ar: sym · name_ar · frame · rule_id · entry · stop · t1 · rr1 · price · price_basis · price_asof · price_symbol · direction (long|short) · fired_rules[] (rule_id · name_ar · edge_pct · t · n · gate · expression) · tag (مؤكد|مرشح|غير مقاس) · tag_reason_ar · rank. كل صف اتجاهه long إلا لو مكتوب غير كده.",
- "source_md5_note_ar": "md5 تاب المكتبة بعد الوسم (نفس الصفوف اللي اتبنى عليها الملخص)."
+ "source_md5_note_ar": "md5 تاب المكتبة بعد الوسم (نفس الصفوف اللي اتبنى عليها الملخص).",
+ "library_md5": "b6c97c227216f5a09498be7de8b24fbc",
+ "library_version": 73,
+ "rules_library_md5": "b0c6055b376442396cc52a9fd0caf32c",
+ "rules_library_version": 73,
+ "library_source_ar": "library_md5 = بصمة tabs/library.json (المصدر الوحيد) · rules_library_md5 = بصمة strategy-library.json v73",
+ "rank_by": "frame_order",
+ "rank_field": "—",
+ "rank_rule_ar": "الترتيب: الفريم — اليومي الأول ثم الأسبوعي. مفيش ترتيب داخل الفريم: ده ملخص عدادات، مش قايمة توصيات.",
+ "library_md5_rule_ar": "library_md5 = md5 للمحتوى القانوني للملف: json.dumps(المحتوى بعد شيل مفتاح library_md5 نفسه, sort_keys=True, ensure_ascii=False, separators=(\",\",\":\")) — يعني أي حد يعيد حسابه من الملف المنشور يطلع نفس القيمة."
 }

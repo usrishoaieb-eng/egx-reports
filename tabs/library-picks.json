@@ -4,7 +4,7 @@
  "id": "library-picks",
  "session": "2026-12-31",
  "generated_at": "2026-12-31T15:47:21+02:00",
- "library_md5": "44b82e32e01c9e6a02d32a53ac97dfe1",
+ "library_md5": "b6c97c227216f5a09498be7de8b24fbc",
  "target_rule_ar": "t1 = أول مقاومة حقيقية من levels-ladder.json (build 474ff944eb9e) بعيدة عن الدخول ≥ ١× المخاطرة — مش أقرب مقاومة. أقرب مقاومة اسمها «مقاومة مرجعية» ومش هدف. صف مالوش t1 مستبعد من أي إحصائية أهداف.",
  "counts": {
   "rows_n": 15
@@ -1260,5 +1260,13 @@
  "build_id": "6f28fb3690df",
  "for_session": "2027-01-03",
  "bar_asof": "2026-12-31",
- "schema_ar": "schema_ar: sym · name_ar · frame · rule_id · entry · stop · t1 · rr1 · price · price_basis · price_asof · price_symbol · direction (long|short) · fired_rules[] (rule_id · name_ar · edge_pct · t · n · gate · expression) · tag (مؤكد|مرشح|غير مقاس) · tag_reason_ar · rank. كل صف اتجاهه long إلا لو مكتوب غير كده."
+ "schema_ar": "schema_ar: sym · name_ar · frame · rule_id · entry · stop · t1 · rr1 · price · price_basis · price_asof · price_symbol · direction (long|short) · fired_rules[] (rule_id · name_ar · edge_pct · t · n · gate · expression) · tag (مؤكد|مرشح|غير مقاس) · tag_reason_ar · rank. كل صف اتجاهه long إلا لو مكتوب غير كده.",
+ "library_version": 73,
+ "rules_library_md5": "b0c6055b376442396cc52a9fd0caf32c",
+ "rules_library_version": 73,
+ "library_source_ar": "library_md5 = بصمة tabs/library.json (المصدر الوحيد) · rules_library_md5 = بصمة strategy-library.json v73",
+ "rank_by": "tag_then_edge_desc_then_sym",
+ "rank_field": "edge_pct",
+ "rank_rule_ar": "الترتيب: مؤكد ثم مرشح ثم غير مقاس · وجوه كل وسم تنازلي بحافة القاعدة (edge_pct) · والتعادل بالرمز أبجديًا. الصف الأول = أقوى مؤكد.",
+ "library_md5_rule_ar": "library_md5 = md5 للمحتوى القانوني للملف: json.dumps(المحتوى بعد شيل مفتاح library_md5 نفسه, sort_keys=True, ensure_ascii=False, separators=(\",\",\":\")) — يعني أي حد يعيد حسابه من الملف المنشور يطلع نفس القيمة."
 }

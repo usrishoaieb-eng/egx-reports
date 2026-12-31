@@ -6,15 +6,15 @@
  "session": "2026-12-31",
  "for_session": "2027-01-03",
  "generated_at": "2026-12-31T15:45:48+02:00",
- "library_md5": "5786a3a784930738f68a1c23c25732b6",
+ "library_md5": "b6c97c227216f5a09498be7de8b24fbc",
  "pattern_levels_md5": "2f3de29ec172b2efb31523e151dbbb38",
  "pattern_levels_session": "2026-12-30",
  "pattern_levels_note_ar": "مدموج بهندسة ٢٩ + شمعة ٣٠: خط العنق والبطلان من pattern-levels (جلسة ٢٩)، وأي سهم كسر بطلانه في شمعة ٣٠ اتشال بسبب مكتوب",
  "t1_basis_session": "2026-12-29",
  "t1_basis_note_ar": "مستويات levels-ladder المنشورة لسه على إغلاق ٢٩ — الأهداف منها، والدخول من إغلاق ٣٠",
  "source_ar": "كاشف أشكال داخلي على شموع bars-lite (جلسة ٢٩) + قياس تاريخي على ٢٤٥ سهم × التاريخ الكامل",
- "rank_by": "pattern_edge",
- "rank_rule_ar": "الترتيب بحافة الشكل المقاسة تنازليًا — الشكل الأقوى قياسًا فوق. مش بالـrr ومش بالعدد.",
+ "rank_by": "tag_then_edge_desc_then_sym",
+ "rank_rule_ar": "الترتيب: مؤكد ثم مرشح ثم غير مقاس · وجوه كل وسم تنازلي بحافة النموذج (edge_pt) · والتعادل بالرمز أبجديًا. الحقل rank_by القديم pattern_edge اتشال لأنه مش وصف الترتيب الفعلي.",
  "edge_floor": 0.3,
  "edge_floor_ar": "أرضية الحافة للدخول في التاب: ٠.٣ نقطة. اللي تحتها مكانه rejected_rows بسبب edge_below_floor.",
  "measure_ar": {
@@ -1914,5 +1914,11 @@
  "tag_counter_ar": "مؤكد 5 · مرشح 5 · غير مقاس 9",
  "tag_rule_ar": "مؤكد = قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300) · مرشح = فاير بقواعد تحت البوابة أو سالبة · غير مقاس = قواعده بلا قياس. مفيش صف اتشال.",
  "bar_asof": "2026-12-31",
- "schema_ar": "schema_ar: sym · name_ar · frame · rule_id · entry · stop · t1 · rr1 · price · price_basis · price_asof · price_symbol · direction (long|short) · fired_rules[] (rule_id · name_ar · edge_pct · t · n · gate · expression) · tag (مؤكد|مرشح|غير مقاس) · tag_reason_ar · rank. كل صف اتجاهه long إلا لو مكتوب غير كده."
+ "schema_ar": "schema_ar: sym · name_ar · frame · rule_id · entry · stop · t1 · rr1 · price · price_basis · price_asof · price_symbol · direction (long|short) · fired_rules[] (rule_id · name_ar · edge_pct · t · n · gate · expression) · tag (مؤكد|مرشح|غير مقاس) · tag_reason_ar · rank. كل صف اتجاهه long إلا لو مكتوب غير كده.",
+ "library_version": 73,
+ "rules_library_md5": "b0c6055b376442396cc52a9fd0caf32c",
+ "rules_library_version": 73,
+ "library_source_ar": "library_md5 = بصمة tabs/library.json (المصدر الوحيد) · rules_library_md5 = بصمة strategy-library.json v73",
+ "rank_field": "edge_pt",
+ "library_md5_rule_ar": "library_md5 = md5 للمحتوى القانوني للملف: json.dumps(المحتوى بعد شيل مفتاح library_md5 نفسه, sort_keys=True, ensure_ascii=False, separators=(\",\",\":\")) — يعني أي حد يعيد حسابه من الملف المنشور يطلع نفس القيمة."
 }

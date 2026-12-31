@@ -6,9 +6,10 @@
  "session": "2026-12-31",
  "for_session": "2027-01-03",
  "library": {
-  "md5": "7d35c3462cf921e8dcb17ea95e7740d7",
+  "md5": "b0c6055b376442396cc52a9fd0caf32c",
   "revision": 73,
-  "session": "2026-12-30"
+  "session": "2026-12-30",
+  "source": "strategy-library.json"
  },
  "fires_source": "شموع حتى 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars + strategy-library.json v73 (md5 7d35c346)",
  "purpose_ar": "فيد fired_rules لكل صف: أنهي قاعدة فعّلت الصف، مقسومة موجب/سالب، وعلامة negative_only.",
@@ -3675,5 +3676,14 @@
  "generator_agent": "agent-01MABVV7SK0CMCMQTPGSZDTD0J",
  "build_id": "c02ebceeb4f4",
  "bar_asof": "2026-12-31",
- "schema_ar": "schema_ar: sym · name_ar · frame · rule_id · entry · stop · t1 · rr1 · price · price_basis · price_asof · price_symbol · direction (long|short) · fired_rules[] (rule_id · name_ar · edge_pct · t · n · gate · expression) · tag (مؤكد|مرشح|غير مقاس) · tag_reason_ar · rank. كل صف اتجاهه long إلا لو مكتوب غير كده."
+ "schema_ar": "schema_ar: sym · name_ar · frame · rule_id · entry · stop · t1 · rr1 · price · price_basis · price_asof · price_symbol · direction (long|short) · fired_rules[] (rule_id · name_ar · edge_pct · t · n · gate · expression) · tag (مؤكد|مرشح|غير مقاس) · tag_reason_ar · rank. كل صف اتجاهه long إلا لو مكتوب غير كده.",
+ "library_md5": "b6c97c227216f5a09498be7de8b24fbc",
+ "library_version": 73,
+ "rules_library_md5": "b0c6055b376442396cc52a9fd0caf32c",
+ "rules_library_version": 73,
+ "library_source_ar": "library_md5 = بصمة tabs/library.json (المصدر الوحيد) · rules_library_md5 = بصمة strategy-library.json v73",
+ "rank_by": "tag_then_edge_desc_then_sym",
+ "rank_field": "edge_pct",
+ "rank_rule_ar": "الترتيب: مؤكد ثم مرشح ثم غير مقاس (وسم الرمز من أقوى قاعدة فايرت عليه) · وجوه كل وسم تنازلي بحافة القاعدة (edge_pct) · والتعادل بالرمز أبجديًا. التاب بيحكي إشارات الجلسة، مش توصية.",
+ "library_md5_rule_ar": "library_md5 = md5 للمحتوى القانوني للملف: json.dumps(المحتوى بعد شيل مفتاح library_md5 نفسه, sort_keys=True, ensure_ascii=False, separators=(\",\",\":\")) — يعني أي حد يعيد حسابه من الملف المنشور يطلع نفس القيمة."
 }

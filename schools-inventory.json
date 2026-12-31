@@ -1,0 +1,1206 @@
+{
+ "generated": "2026-12-31",
+ "v": 1,
+ "note_ar": "جرد المدارس المسمّاة عالميًا. لكل مدرسة مؤسسها وأعمالها المرجعية وقواعدها الرقمية ومصدر كل قاعدة. المدرسة اللي نصّها مش عندنا معلّمة needs_source وبلا أرقام مخترعة.",
+ "families": {
+  "trend-structure": [
+   "SCH-DOW",
+   "SCH-CLASSIC-TA"
+  ],
+  "pattern-statistics": [
+   "SCH-STAT-PATTERNS",
+   "SCH-HARMONIC"
+  ],
+  "volume-behavior": [
+   "SCH-WYCKOFF",
+   "SCH-VSA",
+   "SCH-VOLUME-PROFILE",
+   "SCH-CN-VOL"
+  ],
+  "indicator-math": [
+   "SCH-TECHNICAL-SYSTEMS"
+  ],
+  "growth-momentum": [
+   "SCH-CANSLIM",
+   "SCH-SEPA",
+   "SCH-IN-VCP"
+  ],
+  "breakout-box": [
+   "SCH-DARVAS",
+   "SCH-IN-DARVAS"
+  ],
+  "breakout-momentum": [
+   "SCH-LIVERMORE",
+   "SCH-CN-LIMIT"
+  ],
+  "geometry-time": [
+   "SCH-GANN",
+   "SCH-ASTRO"
+  ],
+  "wave-counting": [
+   "SCH-ELLIOTT"
+  ],
+  "geometry-ratio": [
+   "SCH-FIB"
+  ],
+  "auction-value": [
+   "SCH-MARKET-PROFILE"
+  ],
+  "breakout-trend": [
+   "SCH-TURTLE",
+   "SCH-DONCHIAN"
+  ],
+  "mean-reversion": [
+   "SCH-CONNORS"
+  ],
+  "candle-patterns": [
+   "SCH-SAKATA"
+  ],
+  "trend-cloud": [
+   "SCH-ICHIMOKU"
+  ],
+  "chart-construction": [
+   "SCH-RENKO",
+   "SCH-KAGI",
+   "SCH-PF"
+  ],
+  "structure-recursion": [
+   "SCH-CHANLUN",
+   "SCH-ICT",
+   "SCH-SMC"
+  ],
+  "translation": [
+   "SCH-TR",
+   "SCH-GULF"
+  ],
+  "order-flow": [
+   "SCH-RU",
+   "SCH-LATAM",
+   "SCH-ORDERFLOW"
+  ],
+  "price-action": [
+   "SCH-BROOKS"
+  ],
+  "zone-trading": [
+   "SCH-SUPPLYDEMAND"
+  ],
+  "quant-factor": [
+   "SCH-QUANT"
+  ],
+  "behavioral": [
+   "SCH-BEHAV"
+  ],
+  "fundamental": [
+   "SCH-NEWS"
+  ]
+ },
+ "family_note_ar": "العائلات دي مش مدارس منفصلة — كل عائلة فكرة واحدة بأسماء متعددة. مثال: breakout-trend فيها ٥ أسماء (دارفاس · ليفرمور · السلاحف · دونشيان · حد السعر الصيني) وكلهم «اختراق قمة/صندوق + حجم». لا تُعد خمس مدارس.",
+ "schools": [
+  {
+   "id": "SCH-DOW",
+   "name_ar": "مدرسة داو",
+   "name_en": "Dow Theory",
+   "founder": "Charles H. Dow",
+   "era": "1890s-1900s",
+   "country": "USA",
+   "family": "trend-structure",
+   "canonical_works": [
+    "editorials 1900-1902؛ Hamilton «The Stock Market Barometer» 1922"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "قمم وقيعان صاعدة = اتجاه صاعد",
+     "source": "Murphy 1999 ص25 (MUR-DOW-01)"
+    },
+    {
+     "rule": "تأكيد بين المؤشرات",
+     "source": "Murphy ص25-26"
+    }
+   ],
+   "measurable": "yes",
+   "in_engine_or_library": true
+  },
+  {
+   "id": "SCH-CLASSIC-TA",
+   "name_ar": "المدرسة الكلاسيكية (الأنماط والاتجاه)",
+   "name_en": "Classical Chart Analysis",
+   "founder": "Robert D. Edwards & John Magee",
+   "era": "1948",
+   "country": "USA",
+   "family": "trend-structure",
+   "canonical_works": [
+    "Technical Analysis of Stock Trends (9th ed.)"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "كسر خط اتجاه بفلتر 3% أو قاعدتان",
+     "source": "Murphy ص71"
+    },
+    {
+     "rule": "هدف الحركة المقاسة",
+     "source": "E&M ص32 Measuring Implications"
+    },
+    {
+     "rule": "وقف 5%-15% حسب السعر",
+     "source": "E&M ص437-438"
+    }
+   ],
+   "measurable": "yes",
+   "in_engine_or_library": true
+  },
+  {
+   "id": "SCH-STAT-PATTERNS",
+   "name_ar": "مدرسة الأنماط الإحصائية",
+   "name_en": "Statistical Chart Patterns",
+   "founder": "Thomas Bulkowski",
+   "era": "1996-",
+   "country": "USA",
+   "family": "pattern-statistics",
+   "canonical_works": [
+    "Encyclopedia of Chart Patterns 2nd"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "تعريفات رقمية لكل نمط (جداول Identification)",
+     "source": "Bulkowski جداول 4.1، 9.1، 12.1، 13.1… ص67-750"
+    },
+    {
+     "rule": "فلتر طويل وضيق",
+     "source": "Bulkowski ص21،39،57،75،93،107،125،143"
+    },
+    {
+     "rule": "Throwback = عودة لسعر الكسر خلال 30 يومًا",
+     "source": "Bulkowski ص984-992"
+    }
+   ],
+   "measurable": "yes",
+   "in_engine_or_library": true
+  },
+  {
+   "id": "SCH-WYCKOFF",
+   "name_ar": "مدرسة وايكوف",
+   "name_en": "Wyckoff Method",
+   "founder": "Richard D. Wyckoff",
+   "era": "1910-1934",
+   "country": "USA",
+   "family": "volume-behavior",
+   "canonical_works": [
+    "Studies in Tape Reading 1910؛ How I Trade and Invest 1924"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "لا تداول ضد مجرى المال الكبير — لا رقم",
+     "source": "Wyckoff 1924"
+    },
+    {
+     "rule": "وقف زمني 2-3 أيام (نقلًا عن ليفرمور)",
+     "source": "Wyckoff 1924 ص119-120"
+    },
+    {
+     "rule": "نابض/اختبار بحجم منخفض",
+     "source": "Weis 2013 ص91 و96"
+    }
+   ],
+   "measurable": "partial",
+   "in_engine_or_library": true,
+   "note_ar": "نماذج التجميع/التوزيع وSOS/LPS/UTAD أُضيفت بعد وفاته — ويس ص21. مفيش مصدر أصلي رقمي."
+  },
+  {
+   "id": "SCH-VSA",
+   "name_ar": "مدرسة VSA",
+   "name_en": "Volume Spread Analysis",
+   "founder": "Tom Williams (عن وايكوف)",
+   "era": "1990s-2009",
+   "country": "UK",
+   "family": "volume-behavior",
+   "canonical_works": [
+    "Master the Markets 2009"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "اختراق بحجم +40-50%",
+     "source": "Williams ص81 (مقتبسًا ممارسة)"
+    },
+    {
+     "rule": "قيعان متتالية أعلى = علامة قوة",
+     "source": "Williams ص50"
+    },
+    {
+     "rule": "اختبار بحجم منخفض = إشارة شراء",
+     "source": "Williams ص32"
+    }
+   ],
+   "measurable": "yes",
+   "in_engine_or_library": true
+  },
+  {
+   "id": "SCH-TECHNICAL-SYSTEMS",
+   "name_ar": "مدرسة الأنظمة الرياضية",
+   "name_en": "Mechanical Technical Systems",
+   "founder": "J. Welles Wilder Jr.",
+   "era": "1978",
+   "country": "USA",
+   "family": "indicator-math",
+   "canonical_works": [
+    "New Concepts in Technical Trading Systems"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "ARC = ATR7 × 3.0 (2.8-3.1) — وقف متحرك من SIC",
+     "source": "Wilder ص24-26"
+    },
+    {
+     "rule": "Parabolic SAR: AF 0.02→0.20",
+     "source": "Wilder ص9-11"
+    },
+    {
+     "rule": "ADXR>25 تشغيل · <20 إيقاف",
+     "source": "Wilder ص47"
+    },
+    {
+     "rule": "وقف TBP: X∓TR · هدف 2X−L",
+     "source": "Wilder ص56-57"
+    }
+   ],
+   "measurable": "yes",
+   "in_engine_or_library": true
+  },
+  {
+   "id": "SCH-CANSLIM",
+   "name_ar": "مدرسة CAN SLIM",
+   "name_en": "CAN SLIM",
+   "founder": "William J. O'Neil",
+   "era": "1988-",
+   "country": "USA",
+   "family": "growth-momentum",
+   "canonical_works": [
+    "How to Make Money in Stocks (ط2 1995 / ط4)"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "وقف 7-8% من سعر الشراء",
+     "source": "O'Neil ط2 ص91"
+    },
+    {
+     "rule": "ربح 20-25%",
+     "source": "O'Neil ط2 ص101"
+    },
+    {
+     "rule": "حجم الاختراق +40-50%",
+     "source": "O'Neil ط2 ص26"
+    },
+    {
+     "rule": "RS ≥80 · نمو ربعي ≥18-20% · ROE ≥17%",
+     "source": "O'Neil ط2 ص35-36؛ ط4 ص216"
+    },
+    {
+     "rule": "يوم متابعة 1% من اليوم 4-7 (ط2) / 1.5-2% (ط4)",
+     "source": "O'Neil ط2 ص59"
+    }
+   ],
+   "measurable": "yes",
+   "in_engine_or_library": true
+  },
+  {
+   "id": "SCH-SEPA",
+   "name_ar": "مدرسة مينرفيني",
+   "name_en": "SEPA / VCP",
+   "founder": "Mark Minervini",
+   "era": "2013-",
+   "country": "USA",
+   "family": "growth-momentum",
+   "canonical_works": [
+    "Trade Like a Stock Market Wizard 2013؛ Think & Trade Like a Champion"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "VCP: انضغاط تدريجي + جفاف حجم قبل الاختراق",
+     "source": "— (الكتاب مش عندنا)"
+    },
+    {
+     "rule": "pocket pivot / cheat entry",
+     "source": "— (الكتاب مش عندنا)"
+    }
+   ],
+   "measurable": "unknown",
+   "in_engine_or_library": false,
+   "note_ar": "الكتاب مش في مكتبتنا — مفيش تعريف رقمي موثّق. مكتبة القواعد فيها أسماء vcp_dryup_pivot وMIN-CHEAT-01 وMIN-POCKET-01 بلا نص.",
+   "needs_source": true,
+   "blocker_ar": "محتاج كتاب مينرفيني «Trade Like a Stock Market Wizard» — مستني نسخة المالك."
+  },
+  {
+   "id": "SCH-DARVAS",
+   "name_ar": "مدرسة دارفاس",
+   "name_en": "Darvas Box",
+   "founder": "Nicolas Darvas",
+   "era": "1960",
+   "country": "USA/Hungary",
+   "family": "breakout-box",
+   "canonical_works": [
+    "How I Made $2,000,000 in the Stock Market 1960"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "صندوق: قمة وقاع محددان ثم اختراق",
+     "source": "— (مش في مكتبتنا)"
+    }
+   ],
+   "measurable": "unknown",
+   "in_engine_or_library": false,
+   "note_ar": "المكتبة فيها darvas_box كمقياس لكن النص الأصلي مش عندنا.",
+   "needs_source": true,
+   "blocker_ar": "محتاج كتاب دارفاس «How I Made $2,000,000 in the Stock Market» (1960)."
+  },
+  {
+   "id": "SCH-LIVERMORE",
+   "name_ar": "مدرسة ليفرمور",
+   "name_en": "Pivotal Point Trading",
+   "founder": "Jesse Livermore",
+   "era": "1923-1940",
+   "country": "USA",
+   "family": "breakout-momentum",
+   "canonical_works": [
+    "Reminiscences of a Stock Operator 1923؛ How to Trade in Stocks 1940"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "نقطة محورية: اختراق قمة تاريخية",
+     "source": "— (مش عندنا)"
+    }
+   ],
+   "measurable": "unknown",
+   "in_engine_or_library": false,
+   "needs_source": true,
+   "blocker_ar": "محتاج «How to Trade in Stocks» (1940) لليفرمور نفسه."
+  },
+  {
+   "id": "SCH-GANN",
+   "name_ar": "مدرسة جان",
+   "name_en": "Gann Angles & Time Cycles",
+   "founder": "W. D. Gann",
+   "era": "1920s-1950s",
+   "country": "USA",
+   "family": "geometry-time",
+   "canonical_works": [
+    "Truth of the Stock Tape 1923؛ 45 Years in Wall Street 1949"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "زوايا 45° وزوايا زمن/سعر",
+     "source": "— (مش عندنا)"
+    }
+   ],
+   "measurable": "unknown",
+   "in_engine_or_library": false,
+   "note_ar": "قواعدها هندسية زمنية — تحتاج محركًا زمنيًا مش شمعات فقط.",
+   "needs_source": true,
+   "blocker_ar": "محتاج «Truth of the Stock Tape» / «New Stock Trend Detector» — المالك شغال عليه."
+  },
+  {
+   "id": "SCH-ELLIOTT",
+   "name_ar": "مدرسة إليوت",
+   "name_en": "Elliott Wave",
+   "founder": "R. N. Elliott",
+   "era": "1938",
+   "country": "USA",
+   "family": "wave-counting",
+   "canonical_works": [
+    "The Wave Principle 1938؛ Nature's Law 1946"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "5 موجات دافعة + 3 تصحيحية",
+     "source": "— (مش عندنا)"
+    }
+   ],
+   "measurable": "partial",
+   "in_engine_or_library": false,
+   "note_ar": "المكتبة فيها elliott_impulse وelliott_zigzag_abc بلا نص أصلي — العدّ الموجي فيه ذاتية عالية.",
+   "needs_source": true,
+   "blocker_ar": "ميرفي عندنا فيه نسب التصحيح بس؛ العدّ نفسه محتاج «Elliott Wave Principle» (Frost & Prechter)."
+  },
+  {
+   "id": "SCH-FIB",
+   "name_ar": "مدرسة فيبوناتشي",
+   "name_en": "Fibonacci Retracements",
+   "founder": "Fibonacci (تراث) / تطبيق فني",
+   "era": "1202 / 1930s-",
+   "country": "إيطاليا/عالمي",
+   "family": "geometry-ratio",
+   "canonical_works": [
+    "Liber Abaci (المصدر الأصلي)"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "ارتداد 38.2% / 50% / 61.8%",
+     "source": "Murphy ص402 (ارتداد 40-60%)"
+    },
+    {
+     "rule": "أهداف امتداد 1.618",
+     "source": "— (ناقص)"
+    }
+   ],
+   "measurable": "partial",
+   "in_engine_or_library": true
+  },
+  {
+   "id": "SCH-MARKET-PROFILE",
+   "name_ar": "مدرسة الملف السوقي",
+   "name_en": "Market Profile / Auction",
+   "founder": "J. Peter Steidlmayer",
+   "era": "1980s",
+   "country": "USA",
+   "family": "auction-value",
+   "canonical_works": [
+    "Markets and Market Logic 1986"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "TPO profile · قيمة عادلة · مناطق توازن",
+     "source": "— (مش عندنا)"
+    }
+   ],
+   "measurable": "unknown",
+   "in_engine_or_library": false,
+   "note_ar": "يحتاج بيانات داخل اليوم (TPO) — مش شمعات يومية.",
+   "needs_source": true,
+   "blocker_ar": "محتاج مصدر (Steidlmayer «Markets & Market Logic») + بيانات تيك — مش شمعات يومية."
+  },
+  {
+   "id": "SCH-VOLUME-PROFILE",
+   "name_ar": "مدرسة الفوليوم بروفايل",
+   "name_en": "Volume Profile / VPVR",
+   "founder": "— (تطوير مجتمعي)",
+   "era": "1990s-",
+   "country": "USA",
+   "family": "volume-behavior",
+   "canonical_works": [
+    "—"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "POC · HVN · LVN",
+     "source": "— (مش عندنا)"
+    }
+   ],
+   "measurable": "unknown",
+   "in_engine_or_library": false,
+   "note_ar": "مشتقة من Market Profile — عائلة واحدة معه، مش مدرسة مستقلة.",
+   "needs_source": true,
+   "blocker_ar": "محتاج «Mind Over Markets» (Dalton) — عندنا المستويات بس مش إشارة."
+  },
+  {
+   "id": "SCH-TURTLE",
+   "name_ar": "مدرسة السلاحف",
+   "name_en": "Turtle Trading",
+   "founder": "Richard Dennis & William Eckhardt",
+   "era": "1983",
+   "country": "USA",
+   "family": "breakout-trend",
+   "canonical_works": [
+    "Turtle Rules (وثيقة القواعد 1983)"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "اختراق 20 يومًا للدخول و10 للخروج",
+     "source": "— (مش عندنا)"
+    },
+    {
+     "rule": "وحدة مخاطرة = 1% / ATR",
+     "source": "— (مش عندنا)"
+    }
+   ],
+   "measurable": "unknown",
+   "in_engine_or_library": false,
+   "note_ar": "قواعدها منشورة رسميًا (وثيقة 1983) — أقرب مدرسة لقابلة للقياس، بس النص مش عندنا.",
+   "needs_source": true,
+   "blocker_ar": "محتاج «The Original Turtle Trading Rules» (Curtis Faith)."
+  },
+  {
+   "id": "SCH-DONCHIAN",
+   "name_ar": "مدرسة دونشيان",
+   "name_en": "Channel Breakout",
+   "founder": "Richard Donchian",
+   "era": "1950s-60s",
+   "country": "USA",
+   "family": "breakout-trend",
+   "canonical_works": [
+    "—"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "اختراق قناة 20 جلسة",
+     "source": "Murphy ص216 (قاعدة الأربعة أسابيع)"
+    }
+   ],
+   "measurable": "yes",
+   "in_engine_or_library": true,
+   "note_ar": "نفس عائلة السلاحف — لا تُعد مدرسة منفصلة."
+  },
+  {
+   "id": "SCH-CONNORS",
+   "name_ar": "مدرسة كونورز",
+   "name_en": "Short-Term Mean Reversion",
+   "founder": "Larry Connors",
+   "era": "2000s",
+   "country": "USA",
+   "family": "mean-reversion",
+   "canonical_works": [
+    "Short Term Trading Strategies That Work"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "RSI(2) < 5 فوق متوسط 200",
+     "source": "— (مش عندنا)"
+    }
+   ],
+   "measurable": "unknown",
+   "in_engine_or_library": false,
+   "note_ar": "المكتبة فيها rsi2_capit_breadth بلا نص أصلي.",
+   "needs_source": true,
+   "blocker_ar": "محتاج «Short Term Trading Strategies That Work» (Connors & Alvarez)."
+  },
+  {
+   "id": "SCH-SAKATA",
+   "name_ar": "مدرسة ساكاتا (الشموع اليابانية)",
+   "name_en": "Sakata / Candlestick",
+   "founder": "Munehisa Homma",
+   "era": "1700s",
+   "country": "اليابان",
+   "family": "candle-patterns",
+   "canonical_works": [
+    "The Japanese Chart of Charts (Seiki Shimizu)؛ Sakata Goho"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "أنماط شموع انعكاسية (مطرقة، ابتلاع، نجمة الصباح)",
+     "source": "— (نص ساكاتا الأصلي مش عندنا)"
+    }
+   ],
+   "measurable": "partial",
+   "in_engine_or_library": false,
+   "note_ar": "المكتبة فيها maru · beng · r3m · tws كأسماء بلا تعريف رقمي موثّق.",
+   "needs_source": true,
+   "blocker_ar": "محتاج «Japanese Candlestick Charting Techniques» (Nison) أو Shimizu — النص الأصلي مش عندنا."
+  },
+  {
+   "id": "SCH-ICHIMOKU",
+   "name_ar": "مدرسة إيشيموكو",
+   "name_en": "Ichimoku Kinko Hyo",
+   "founder": "Goichi Hosoda",
+   "era": "1930s-1969",
+   "country": "اليابان",
+   "family": "trend-cloud",
+   "canonical_works": [
+    "Ichimoku Kinko Hyo (1969)"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "تينكان 9 · كيجون 26 · سبان A/B · تشيكو 26",
+     "source": "المكتبة: ichimoku_kijun · ichimoku_cloud · ichimoku_chikou (نص Hosoda مش عندنا)"
+    }
+   ],
+   "measurable": "yes",
+   "in_engine_or_library": true,
+   "note_ar": "الأرقام 9/26/52 مشهورة ومنشورة، بس النص الأصلي مش في مكتبتنا — الأرقام مسجلة كأسماء قواعد لا كاقتباس."
+  },
+  {
+   "id": "SCH-RENKO",
+   "name_ar": "مدرسة رينكو",
+   "name_en": "Renko Charts",
+   "founder": "— (تطوير ياباني)",
+   "era": "1900s",
+   "country": "اليابان",
+   "family": "chart-construction",
+   "canonical_works": [
+    "—"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "طوب بسعر ثابت (box size)",
+     "source": "—"
+    }
+   ],
+   "measurable": "unknown",
+   "in_engine_or_library": false,
+   "note_ar": "بناء شارت لا قواعد دخول. ممكن يتقاس كتحويل سعري فقط.",
+   "needs_source": true,
+   "blocker_ar": "بناء شارت لا إشارة دخول — محتاج مصدر لو المطلوب تحويله لقاعدة."
+  },
+  {
+   "id": "SCH-KAGI",
+   "name_ar": "مدرسة كاجي",
+   "name_en": "Kagi Charts",
+   "founder": "—",
+   "era": "1900s",
+   "country": "اليابان",
+   "family": "chart-construction",
+   "canonical_works": [
+    "—"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "خط كاجي بتغيير سعر محدد",
+     "source": "—"
+    }
+   ],
+   "measurable": "unknown",
+   "in_engine_or_library": false,
+   "note_ar": "بناء شارت.",
+   "needs_source": true,
+   "blocker_ar": "بناء شارت لا إشارة دخول — محتاج مصدر."
+  },
+  {
+   "id": "SCH-PF",
+   "name_ar": "مدرسة النقاط والأرقام",
+   "name_en": "Point & Figure",
+   "founder": "Victor de Villiers / Owen Taylor",
+   "era": "1930s",
+   "country": "USA",
+   "family": "chart-construction",
+   "canonical_works": [
+    "The Point and Figure Method 1933"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "صندوق × وحدة انعكاس (مثال 3 صناديق)",
+     "source": "Weis ص149 (يستخدم شارت وايكوف P&F)"
+    }
+   ],
+   "measurable": "partial",
+   "in_engine_or_library": true,
+   "note_ar": "ويس ص١٤٩ يشرح استخدامه للحساب السعري — لا قاعدة دخول رقمية كاملة."
+  },
+  {
+   "id": "SCH-CHANLUN",
+   "name_ar": "مدرسة تشان لون (الصينية)",
+   "name_en": "缠论 Chanlun",
+   "founder": "Li Biao (chanzhongshuochan)",
+   "era": "2000s",
+   "country": "الصين",
+   "family": "structure-recursion",
+   "canonical_works": [
+    "缠中说禅 (مدونات 2006-2008)"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "قلم/قطعة/مركز/انحراف — هيكل تكراري",
+     "source": "— (مش عندنا)"
+    }
+   ],
+   "measurable": "unknown",
+   "in_engine_or_library": false,
+   "note_ar": "بنية تَكرارية معقدة — تحتاج محركًا هيكليًا لا شموع فقط.",
+   "needs_source": true,
+   "blocker_ar": "محتاج نص تشان لون (صيني) + محرك هيكلي تكراري."
+  },
+  {
+   "id": "SCH-CN-LIMIT",
+   "name_ar": "مدرسة حد السعر الصيني (打板)",
+   "name_en": "Limit-Up Chasing",
+   "founder": "— (مجتمعي)",
+   "era": "1990s-",
+   "country": "الصين",
+   "family": "breakout-momentum",
+   "canonical_works": [
+    "—"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "شراء عند حد أعلى 10% (أو 20% للستار)",
+     "source": "المكتبة: AS-CN-LIM-01 · AS-CN-LIM-05 · AS-CN-QLT-04 (مسح آسيا)"
+    }
+   ],
+   "measurable": "yes",
+   "in_engine_or_library": true,
+   "note_ar": "قواعدها مرتبطة بآلية حد سعر — على EGX الحد 10% كذلك، فقابلة للنقل بشرط تعديل."
+  },
+  {
+   "id": "SCH-CN-VOL",
+   "name_ar": "مدرسة الحجم الصينية",
+   "name_en": "量价 Volume-Price",
+   "founder": "— (مجتمعي)",
+   "era": "1990s-",
+   "country": "الصين",
+   "family": "volume-behavior",
+   "canonical_works": [
+    "—"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "حجم ≥2× + ارتفاع ≥2% + اختراق MA20",
+     "source": "المكتبة: AS-CN-FML-13 · AS-CN-FML-12"
+    }
+   ],
+   "measurable": "yes",
+   "in_engine_or_library": true,
+   "note_ar": "AS-CN-FML-12 هي أقوى حافة في rule-edges (3.60 USD · t 7.95) — فالعائلة دي عندنا ومقاسة."
+  },
+  {
+   "id": "SCH-IN-VCP",
+   "name_ar": "مدرسة الهند — الانضغاط",
+   "name_en": "VCP (Indian adaptation)",
+   "founder": "Minervini (نقلًا) + مجتمع هندي",
+   "era": "2010s",
+   "country": "الهند",
+   "family": "growth-momentum",
+   "canonical_works": [
+    "—"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "نفس VCP — لا فرق رقمي موثّق",
+     "source": "—"
+    }
+   ],
+   "measurable": "unknown",
+   "in_engine_or_library": false,
+   "note_ar": "نفس عائلة مينرفيني — لا تُعد مدرسة مستقلة بلا نص خاص.",
+   "needs_source": true,
+   "blocker_ar": "نفس مينرفيني نقلًا — مفيش نص هندي مستقل."
+  },
+  {
+   "id": "SCH-IN-DARVAS",
+   "name_ar": "مدرسة الهند — دارفاس",
+   "name_en": "Darvas Box (Indian use)",
+   "founder": "Nicolas Darvas",
+   "era": "1960-",
+   "country": "الهند/أمريكا",
+   "family": "breakout-box",
+   "canonical_works": [
+    "How I Made $2,000,000 in the Stock Market"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "نفس صندوق دارفاس",
+     "source": "—"
+    }
+   ],
+   "measurable": "unknown",
+   "in_engine_or_library": false,
+   "note_ar": "نفس مدرسة دارفاس — لا نسخة هندية مستقلة.",
+   "needs_source": true,
+   "blocker_ar": "نفس دارفاس — مفيش نسخة هندية مستقلة."
+  },
+  {
+   "id": "SCH-TR",
+   "name_ar": "مدرسة تركيا",
+   "name_en": "Borsa İstanbul Teknik Analiz",
+   "founder": "— (ترجمات وممارسة محلية)",
+   "era": "1990s-",
+   "country": "تركيا",
+   "family": "translation",
+   "canonical_works": [
+    "ترجمات ميرفي وإليوت"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "لا قاعدة أصلية — ترجمة",
+     "source": "—"
+    }
+   ],
+   "measurable": "no",
+   "in_engine_or_library": false,
+   "note_ar": "لا مدرسة أصلية؛ ممارسة مترجمة. غير قابلة للقياس ككيان مستقل.",
+   "needs_source": true,
+   "blocker_ar": "ترجمة لميرفي وإليوت — مفيش مصدر أصلي."
+  },
+  {
+   "id": "SCH-GULF",
+   "name_ar": "مدرسة الخليج",
+   "name_en": "Gulf Technical Practice",
+   "founder": "—",
+   "era": "2000s-",
+   "country": "الخليج",
+   "family": "translation",
+   "canonical_works": [
+    "ترجمات عربية"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "لا قاعدة أصلية",
+     "source": "—"
+    }
+   ],
+   "measurable": "no",
+   "in_engine_or_library": false,
+   "note_ar": "ممارسة مترجمة لا مدرسة.",
+   "needs_source": true,
+   "blocker_ar": "ترجمة عربية لميرفي وإليوت — مفيش مصدر أصلي."
+  },
+  {
+   "id": "SCH-RU",
+   "name_ar": "مدرسة روسيا",
+   "name_en": "Russian Order Flow / Биржевая",
+   "founder": "—",
+   "era": "2000s-",
+   "country": "روسيا",
+   "family": "order-flow",
+   "canonical_works": [
+    "—"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "تدفق أوامر وكلستر",
+     "source": "—"
+    }
+   ],
+   "measurable": "unknown",
+   "in_engine_or_library": false,
+   "note_ar": "يحتاج بيانات تيك — مش شمعات يومية.",
+   "needs_source": true,
+   "blocker_ar": "يحتاج بيانات تدفق أوامر (تيك) — مش متاحة."
+  },
+  {
+   "id": "SCH-LATAM",
+   "name_ar": "مدرسة أمريكا اللاتينية",
+   "name_en": "Análise Técnica / Fluxo (BR)",
+   "founder": "—",
+   "era": "1990s-",
+   "country": "البرازيل",
+   "family": "order-flow",
+   "canonical_works": [
+    "—"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "fluxo = تدفق مؤسسي",
+     "source": "—"
+    }
+   ],
+   "measurable": "unknown",
+   "in_engine_or_library": false,
+   "note_ar": "يحتاج بيانات تدفق — غير متاحة.",
+   "needs_source": true,
+   "blocker_ar": "يحتاج بيانات تدفق مؤسسي (تيك) — مش متاحة."
+  },
+  {
+   "id": "SCH-ORDERFLOW",
+   "name_ar": "مدرسة تدفق الأوامر",
+   "name_en": "Order Flow / Footprint",
+   "founder": "— (مجتمعي)",
+   "era": "2000s-",
+   "country": "عالمي",
+   "family": "order-flow",
+   "canonical_works": [
+    "—"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "دلتا البائع/المشتري · عدم توازن",
+     "source": "—"
+    }
+   ],
+   "measurable": "unknown",
+   "in_engine_or_library": false,
+   "note_ar": "يحتاج تيك.",
+   "needs_source": true,
+   "blocker_ar": "يحتاج بيانات تيك — مش متاحة."
+  },
+  {
+   "id": "SCH-BROOKS",
+   "name_ar": "مدرسة برايس أكشن (بروكس)",
+   "name_en": "Price Action (Brooks)",
+   "founder": "Al Brooks",
+   "era": "2009-",
+   "country": "USA",
+   "family": "price-action",
+   "canonical_works": [
+    "Reading Price Charts Bar by Bar 2009؛ Trading Price Action (3 vols)"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "second entry · always-in · measured move",
+     "source": "— (مش عندنا)"
+    }
+   ],
+   "measurable": "unknown",
+   "in_engine_or_library": false,
+   "needs_source": true,
+   "blocker_ar": "محتاج «Reading Price Charts Bar by Bar» + «Trading Price Action» (٣ مجلدات)."
+  },
+  {
+   "id": "SCH-SUPPLYDEMAND",
+   "name_ar": "مدرسة العرض والطلب",
+   "name_en": "Supply & Demand Zones",
+   "founder": "Sam Seiden",
+   "era": "2000s",
+   "country": "USA",
+   "family": "zone-trading",
+   "canonical_works": [
+    "—"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "منطقة = شمعة قوية قبل حركة",
+     "source": "—"
+    }
+   ],
+   "measurable": "unknown",
+   "in_engine_or_library": false,
+   "note_ar": "قريبة جدًا من ICT order block — نفس العائلة، مش مدرسة منفصلة.",
+   "needs_source": true,
+   "blocker_ar": "سيدن مفيش له كتاب مرجعي — كورس فقط؛ ونفس عائلة ICT."
+  },
+  {
+   "id": "SCH-ICT",
+   "name_ar": "مدرسة ICT",
+   "name_en": "Inner Circle Trader",
+   "founder": "Michael J. Huddleston",
+   "era": "2010s",
+   "country": "USA",
+   "family": "structure-recursion",
+   "canonical_works": [
+    "Mentorship 2022 (فيديو) — مش عندنا"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "FVG = 3 شمعات بلا تداخل جسم الوسطى مع الذيول",
+     "source": "ICT Glossary ص6 (community)"
+    },
+    {
+     "rule": "BOS = إغلاق خارج قمة/قاع التأرجح",
+     "source": "ICT Glossary ص5"
+    },
+    {
+     "rule": "Premium/Discount = تقسيم 50%",
+     "source": "ICT Glossary ص3-4"
+    }
+   ],
+   "measurable": "partial",
+   "in_engine_or_library": true,
+   "note_ar": "التعريفات من Glossary مجتمعي لا من مواد هادلستون. killzone/order block وصفية."
+  },
+  {
+   "id": "SCH-SMC",
+   "name_ar": "مدرسة SMC",
+   "name_en": "Smart Money Concepts",
+   "founder": "— (تفرّع عن ICT)",
+   "era": "2010s-",
+   "country": "عالمي",
+   "family": "structure-recursion",
+   "canonical_works": [
+    "—"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "order block · mitigation · liquidity sweep",
+     "source": "ICT Glossary ص5-7"
+    }
+   ],
+   "measurable": "partial",
+   "in_engine_or_library": true,
+   "note_ar": "نفس عائلة ICT — مش مدرسة مستقلة. الفرق تسمية لا تعريف."
+  },
+  {
+   "id": "SCH-HARMONIC",
+   "name_ar": "مدرسة الهارمونيك",
+   "name_en": "Harmonic Patterns",
+   "founder": "H. M. Gartley",
+   "era": "1935-",
+   "country": "USA",
+   "family": "pattern-statistics",
+   "canonical_works": [
+    "Profits in the Stock Market 1935"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "نسب فيبوناتشي بين XABCD (Gartley/Bat/Butterfly/Crab)",
+     "source": "المكتبة: harmonic_* (٩ كواشف) — النص الأصلي مش عندنا"
+    }
+   ],
+   "measurable": "yes",
+   "in_engine_or_library": true,
+   "note_ar": "الكواشف موجودة ومقاسة في المكتبة؛ النص الأصلي ناقص."
+  },
+  {
+   "id": "SCH-QUANT",
+   "name_ar": "مدرسة العوامل الكمية",
+   "name_en": "Factor Investing",
+   "founder": "Fama-French ومَن بعدهم",
+   "era": "1960s-",
+   "country": "USA",
+   "family": "quant-factor",
+   "canonical_works": [
+    "أوراق أكاديمية"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "حجم/قيمة/زخم/جودة كعوامل",
+     "source": "—"
+    }
+   ],
+   "measurable": "unknown",
+   "in_engine_or_library": false,
+   "note_ar": "ليست مدرسة توقيت دخول — تخصيص أصول. خارج نطاق محرك الإشارات.",
+   "needs_source": true,
+   "blocker_ar": "يحتاج بيانات عوامل أساسية — خارج خط القياس السعري."
+  },
+  {
+   "id": "SCH-BEHAV",
+   "name_ar": "مدرسة السلوك المالي",
+   "name_en": "Behavioral Finance",
+   "founder": "Kahneman & Tversky",
+   "era": "1970s-",
+   "country": "USA/إسرائيل",
+   "family": "behavioral",
+   "canonical_works": [
+    "أوراق 1979 Prospect Theory"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "لا إشارة تنفيذية — تفسير أخطاء",
+     "source": "—"
+    }
+   ],
+   "measurable": "no",
+   "in_engine_or_library": false,
+   "note_ar": "مدرسة تفسيرية لا إشارية — غير قابلة للقياس كقاعدة دخول.",
+   "blocker_ar": "تفسيري — لا إشارة تنفيذية."
+  },
+  {
+   "id": "SCH-ASTRO",
+   "name_ar": "مدرسة الفلك/الدورات",
+   "name_en": "Financial Astrology / Cycles",
+   "founder": "W. D. Gann ومَن بعده",
+   "era": "1900s-",
+   "country": "USA",
+   "family": "geometry-time",
+   "canonical_works": [
+    "—"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "دورات زمنية ثابتة",
+     "source": "—"
+    }
+   ],
+   "measurable": "no",
+   "in_engine_or_library": false,
+   "note_ar": "لا تعريف رقمي قابل للتحقق — تُسجل غير قابلة للقياس.",
+   "blocker_ar": "تفسيري — لا تعريف رقمي قابل للتحقق."
+  },
+  {
+   "id": "SCH-NEWS",
+   "name_ar": "مدرسة الأخبار والأساسيات",
+   "name_en": "Fundamental / News-Driven",
+   "founder": "Graham & Dodd",
+   "era": "1934-",
+   "country": "USA",
+   "family": "fundamental",
+   "canonical_works": [
+    "Security Analysis 1934"
+   ],
+   "numeric_rules": [
+    {
+     "rule": "قيمة دفترية/ربحية — تحتاج بيانات أساسية",
+     "source": "O'Neil ط4 ص216 (شروط C وA)"
+    }
+   ],
+   "measurable": "no",
+   "in_engine_or_library": false,
+   "note_ar": "خط قياسنا سعري فقط — لا بيانات أساسية. غير قابلة للقياس حاليًا.",
+   "blocker_ar": "يحتاج بيانات أساسية (أرباح/ميزانية) — مش عندنا."
+  }
+ ],
+ "non_measurable_ar": [
+  "SCH-TR",
+  "SCH-GULF",
+  "SCH-BEHAV",
+  "SCH-ASTRO",
+  "SCH-NEWS"
+ ],
+ "measurable_ar": [
+  "SCH-DOW",
+  "SCH-CLASSIC-TA",
+  "SCH-STAT-PATTERNS",
+  "SCH-VSA",
+  "SCH-TECHNICAL-SYSTEMS",
+  "SCH-CANSLIM",
+  "SCH-DONCHIAN",
+  "SCH-ICHIMOKU",
+  "SCH-CN-LIMIT",
+  "SCH-CN-VOL",
+  "SCH-HARMONIC"
+ ],
+ "needs_source_ar": [
+  "SCH-SEPA",
+  "SCH-DARVAS",
+  "SCH-LIVERMORE",
+  "SCH-GANN",
+  "SCH-ELLIOTT",
+  "SCH-MARKET-PROFILE",
+  "SCH-VOLUME-PROFILE",
+  "SCH-TURTLE",
+  "SCH-CONNORS",
+  "SCH-SAKATA",
+  "SCH-RENKO",
+  "SCH-KAGI",
+  "SCH-CHANLUN",
+  "SCH-IN-VCP",
+  "SCH-IN-DARVAS",
+  "SCH-TR",
+  "SCH-GULF",
+  "SCH-RU",
+  "SCH-LATAM",
+  "SCH-ORDERFLOW",
+  "SCH-BROOKS",
+  "SCH-SUPPLYDEMAND",
+  "SCH-QUANT"
+ ],
+ "coverage_from_our_books": {
+  "note_ar": "جواب سؤال: كام عائلة ليها قواعد رقمية كاملة في الكتب اللي على الجهاز بالفعل؟",
+  "full": {
+   "trend-structure": "ميرفي (٣٦ قاعدة كاملة) + إدواردز ومايجي (٣٢/٣٢).",
+   "indicator-math": "وايلدر ١٩٧٨ (٥٧/٥٧).",
+   "pattern-statistics": "بولكوفسكي ECP2 (١٥٢/١٥٢).",
+   "geometry-ratio": "ميرفي: MUR-EW-04 (تصحيح ٣٨-٦٢%) + MUR-DOW-02 (٣٣-٦٦%) — نسب وليس عدّ موجات."
+  },
+  "partial": {
+   "volume-behavior": "وايكوف + VSA + الحجم الصيني عندنا؛ الناقص بروفايل الحجم كإشارة (Dalton).",
+   "growth-momentum": "أو'نيل ٢٠/٢٠ عندنا؛ الناقص مينرفيني SEPA.",
+   "wave-counting": "ميرفي EW-04 وEW-07 كاملين؛ العدّ نفسه غير رقمي (محتاج Prechter).",
+   "breakout-trend": "breakout_20 عندنا ومقاس؛ السلاحف/دونشيان بلا كتاب.",
+   "breakout-box": "darvas_box مقاس في المكتبة، لكن كتاب دارفاس نفسه مش عندنا."
+  },
+  "totals_ar": "٤ عائلات كاملة من كتب على الجهاز · ٥ جزئية · ١٥ لا (مصدر جديد أو غير قابلة للقياس).",
+  "missing_parts": {
+   "volume-behavior": [
+    {
+     "missing": "بروفايل الحجم كإشارة دخول",
+     "source": "Dalton — Mind Over Markets (1990) — الفصول 1-4 (TPO / منطقة القيمة)",
+     "note": "يحتاج بيانات داخل اليوم"
+    }
+   ],
+   "growth-momentum": [
+    {
+     "missing": "SEPA: قالب الاتجاه + VCP",
+     "source": "Minervini — Trade Like a Stock Market Wizard — الفصول 6-8",
+     "note": "مستني نسخة المالك"
+    }
+   ],
+   "wave-counting": [
+    {
+     "missing": "قواعد العدّ نفسها",
+     "source": "Frost & Prechter — Elliott Wave Principle (ط10) — الفصول 1-4",
+     "note": "ميرفي يغطي نسب التصحيح فقط"
+    }
+   ],
+   "breakout-trend": [
+    {
+     "missing": "قناة دونشيان والسلاحف",
+     "source": "Curtis Faith — The Original Turtle Trading Rules (2003) — الفصول 1-3",
+     "note": "منشور مجانًا"
+    }
+   ],
+   "breakout-box": [
+    {
+     "missing": "تعريف صندوق دارفاس",
+     "source": "Darvas — How I Made $2,000,000 in the Stock Market (1960) — الفصول 1-12",
+     "note": "darvas_box مقاس في المكتبة بلا نص"
+    }
+   ]
+  },
+  "built_ar": "trend-structure وindicator-math وgeometry-ratio وmoney-management اتبنوا فعليًا في expressions-batch1.json (١٠٧ تعبيرًا)."
+ }
+}

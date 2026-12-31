@@ -792,6 +792,7 @@
   "tabs/world-owner-only.json",
   "tabs/world-rules.json",
   "track-store.json",
+  "trendlines-broken.json",
   "trendlines.json",
   "trends.json",
   "usd-rate.json",
@@ -1140,7 +1141,7 @@
  "files_added_2026_12_31_ar": "ضم ٣١ فيد للفهرس بقرار main 2026-12-31: كل فيد التطبيق بيقراه لازم يبقى تحت الفحص (feed-light · pattern-geometry · pattern-points · pattern-measure · chart-geometry · trendlines · trends · macd · rsi-14 · bearish-flags · golden-pick · last-session-result · session-learning · scan-depth · index-constituents · والتابات التحليلية · corporate-actions)",
  "unowned": [],
  "unowned_ar": "فيدات مفيش لها مولّد معروف لحد ٣١/١٢: trendlines (المولّد الأصلي مش على الجهاز، وإعادة إنتاجه فشلت ٠/٢٥) · golden-pick · levels-ladder · session-scan. ممنوع تتصلح بالظن — تتعلّم كده وتفضل على حالها لحد ما صاحبها أو كودها يظهر.",
- "files_n": 229,
+ "files_n": 230,
  "coverage_rule_ar": "الفهرس بيغطي كل مسار JSON منشور في الريبو ما عدا ملفات داخلية (تقارير البوابات، عقود، نسخ .bak، مسودات spec). أي فيد جديد لازم يتضاف هنا في نفس الكوميت.",
  "owned_by_publisher": [
   "golden-pick.json",
@@ -1174,6 +1175,18 @@
    "generator": null,
    "owner": "لا أحد",
    "note_ar": "مفيش مولّد — محتاج قرار"
+  },
+  "trendlines-broken.json": {
+   "generator": "mk_trendlines.py",
+   "owner": "وكيل المكتبة",
+   "purpose": "engine-only",
+   "note_ar": "الخطوط المكسورة (859 خط على 240 سهم · 89 كسروا 31/12) — للمحرك مش للشاشة. التطبيق مبيطلبهوش."
+  },
+  "trendlines.json": {
+   "generator": "mk_trendlines.py",
+   "owner": "وكيل المكتبة",
+   "purpose": "screen",
+   "note_ar": "الخطوط السليمة بس (1433 خط). مش بتاعي — مولّد وكيل المكتبة."
   }
  }
 }

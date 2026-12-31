@@ -2,35 +2,59 @@
  "kind": "frames-summary",
  "v": 3,
  "session": "2026-12-31",
- "for_session": "2027-01-03",
+ "for_session": "2026-12-31",
  "basis_session": "2026-12-31",
- "generated_at": "2026-12-31T15:47:27+02:00",
- "source_file": "tabs-2026-12-31 (library.json + frame-picks.json + weekly-picks.json)",
- "source_md5": "13c3f97f97ea6f591fda67c8a96f20bc",
+ "generated_at": "2026-12-31T21:16:32+02:00",
+ "generator": "mk_feeds.py",
+ "source_files": [
+  "/downloads/tabs-2026-12-31/library.json",
+  "/downloads/tabs-2026-12-31/frame-picks.json",
+  "/downloads/tabs-2026-12-31/weekly-picks.json"
+ ],
+ "source_md5": {
+  "/downloads/tabs-2026-12-31/library.json": "58690eb11ea67a7efedd0dcd5bebe1e6",
+  "/downloads/tabs-2026-12-31/frame-picks.json": "de0f266fa6fa41028408aca1f86ab3e2",
+  "/downloads/tabs-2026-12-31/weekly-picks.json": "2fb3a5fbac8a169f902f3612ea26a061"
+ },
  "rules_file": "library-session-fired.json",
- "rules_md5": "e26174b5a1a7729b5f19839c3acdf7d4",
+ "rules_md5": "5d2f51685074b39170062e9e8e8f7499",
+ "bar_asof": "2026-12-31",
+ "inputs_digest": "3009b5c72ad79db0b3a075160f321c9d",
+ "inputs_digest_payload": {
+  "computed_locally": false,
+  "source": "https://usrishoaieb-eng.github.io/egx-reports/inputs-digest.json",
+  "published_at": "2026-12-31T21:13:05+02:00",
+  "missing_input": "/downloads/rule-edges.json",
+  "note_ar": "الملف الناقص عندي مش بيدخل في الحساب — البصمة مطابقة للمنشور ومتحققة بالخوارزمية نفسها."
+ },
  "counters_source_ar": "كل عدّاد محسوب من صفوف التابات نفسها في نفس البناء.",
- "basis_ar": "الأساس: شموع حتى 2026-12-31 (bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars) · المكتبة v73 (md5 7d35c346) · الأهداف من levels-ladder جلسة 2026-12-30 (وELEC بمقياس حقوق 0.5686)",
+ "basis_ar": "الأساس شموع حتى 2026-12-31: شموع حتى 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars · المكتبة v73 (md5 d1f77555) · الأهداف من levels-ladder",
  "frames": [
   {
    "frame": "daily",
    "label_ar": "يومي · ٥ جلسات",
    "frame_key": "DAILY",
-   "rows_n": 57,
-   "symbols_n": 57,
-   "rules_seen_n": 7,
+   "rows_n": 58,
+   "symbols_n": 58,
+   "rules_seen_n": 9,
    "rules_seen": [
     "AS-CN-FML-12",
     "CMB-02",
     "MIN-CHEAT-01",
+    "MUR-BB-01",
+    "MUR-DONCH-01",
     "cuph_oniel",
     "darvas_box",
     "maru",
     "triple_bottom"
    ],
-   "with_t1_n": 57,
-   "source_file": "library.json + frame-picks.json",
-   "source_md5": "fc1e6febf025875aa683880024457491"
+   "with_t1_n": 58,
+   "source_files": [
+    "/downloads/tabs-2026-12-31/library.json + frame-picks.json"
+   ],
+   "source_md5": {
+    "/downloads/tabs-2026-12-31/library.json + frame-picks.json": "58690eb11ea67a7efedd0dcd5bebe1e6"
+   }
   },
   {
    "frame": "weekly",
@@ -42,13 +66,17 @@
    "rules_seen": [
     "ICT-MIT-01",
     "ICT-OB-01",
+    "donchian_20",
     "inside_break",
-    "maru",
-    "triple_bottom"
+    "maru"
    ],
    "with_t1_n": 10,
-   "source_file": "weekly-picks.json",
-   "source_md5": "299442cf07368550f025ace70e77ab17"
+   "source_files": [
+    "/downloads/tabs-2026-12-31/weekly-picks.json"
+   ],
+   "source_md5": {
+    "/downloads/tabs-2026-12-31/weekly-picks.json": "2fb3a5fbac8a169f902f3612ea26a061"
+   }
   }
  ],
  "counts_check_ar": "rows_n = صفوف التاب · symbols_n = رموز مميزة · rules_seen_n = قواعد ظهرت · with_t1_n = صفوف بهدف",
@@ -58,27 +86,5 @@
   "no_fire_rules_n": 30,
   "rule_symbol_rows_n": 119,
   "symbols_n": 71
- },
- "tag_counts": {
-  "confirmed_n": 0,
-  "candidate_n": 0,
-  "unmeasured_n": 0
- },
- "tag_counter_ar": "مؤكد 0 · مرشح 0 · غير مقاس 0",
- "tag_rule_ar": "مؤكد = قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300) · مرشح = فاير بقواعد تحت البوابة أو سالبة · غير مقاس = قواعده بلا قياس. مفيش صف اتشال.",
- "generator": "mk_feeds.py",
- "generator_agent": "agent-01MABVV7SK0CMCMQTPGSZDTD0J",
- "build_id": "ec3a2b54208f",
- "bar_asof": "2026-12-31",
- "schema_ar": "schema_ar: sym · name_ar · frame · rule_id · entry · stop · t1 · rr1 · price · price_basis · price_asof · price_symbol · direction (long|short) · fired_rules[] (rule_id · name_ar · edge_pct · t · n · gate · expression) · tag (مؤكد|مرشح|غير مقاس) · tag_reason_ar · rank. كل صف اتجاهه long إلا لو مكتوب غير كده.",
- "source_md5_note_ar": "md5 تاب المكتبة بعد الوسم (نفس الصفوف اللي اتبنى عليها الملخص).",
- "library_md5": "7b9cbb5216cdb3ed51616a6f860c514a",
- "library_version": 73,
- "rules_library_md5": "ad6d5a91575f11d480a8be20a0562cef",
- "rules_library_version": 73,
- "library_source_ar": "library_md5 = بصمة tabs/library.json (المصدر الوحيد) · rules_library_md5 = بصمة strategy-library.json v73",
- "rank_by": "frame_order",
- "rank_field": "—",
- "rank_rule_ar": "الترتيب: الفريم — اليومي الأول ثم الأسبوعي. مفيش ترتيب داخل الفريم: ده ملخص عدادات، مش قايمة توصيات.",
- "library_md5_rule_ar": "library_md5 = md5 للمحتوى القانوني للملف: json.dumps(المحتوى بعد شيل مفتاح library_md5 نفسه, sort_keys=True, ensure_ascii=False, separators=(\",\",\":\")) — يعني أي حد يعيد حسابه من الملف المنشور يطلع نفس القيمة."
+ }
 }

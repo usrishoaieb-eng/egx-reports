@@ -1,0 +1,3536 @@
+{
+ "kind": "tab",
+ "id": "fired-rules",
+ "v": 1,
+ "generated_at": "2026-12-31T15:47:27+02:00",
+ "session": "2026-12-31",
+ "for_session": "2027-01-03",
+ "library": {
+  "md5": "7d35c3462cf921e8dcb17ea95e7740d7",
+  "revision": 73,
+  "session": "2026-12-30"
+ },
+ "fires_source": "bars-lite-2026-12-30 + strategy-library.json (٩ قواعد نشطة=٣٧)",
+ "purpose_ar": "فيد fired_rules لكل صف: أنهي قاعدة فعّلت الصف، مقسومة موجب/سالب، وعلامة negative_only.",
+ "polarity_rule_ar": "positive = حافة > 0 و t ≥ 2 · negative = حافة ≤ 0 · below_threshold = حافة موجبة بس t < 2",
+ "counts": {
+  "symbols_with_fires_n": 71,
+  "rules_active_n": 38,
+  "fires_n": 119,
+  "symbols_with_positive_n": 30,
+  "symbols_negative_only_n": 2,
+  "tab_rows_n": 57,
+  "tab_rows_with_positive_n": 19,
+  "tab_rows_negative_only_n": 2,
+  "tab_rows_no_fired_rules_n": 0
+ },
+ "rows": [
+  {
+   "sym": "ACGC",
+   "fired_rules": [
+    {
+     "rule_id": "MIN-CHEAT-01",
+     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
+     "edge_pct": 0.458,
+     "t": 3.74,
+     "n": 7182,
+     "gate": "passed",
+     "expression": "def _r_CHEAT(df):\n    X=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    piv_=hh(X['h'],60,1)\n    return (c>=piv_*0.95)&(c>X['sma10'])&(c>o)&(v>=1.3*X['av20'])",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "MIN-CHEAT-01"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 1,
+   "fired_under_n": 0,
+   "fired_negative_n": 0,
+   "rank": 1,
+   "is_top3": true,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "ACGC"
+  },
+  {
+   "sym": "AIFI",
+   "fired_rules": [
+    {
+     "rule_id": "MIN-CHEAT-01",
+     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
+     "edge_pct": 0.458,
+     "t": 3.74,
+     "n": 7182,
+     "gate": "passed",
+     "expression": "def _r_CHEAT(df):\n    X=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    piv_=hh(X['h'],60,1)\n    return (c>=piv_*0.95)&(c>X['sma10'])&(c>o)&(v>=1.3*X['av20'])",
+     "number_basis": null
+    },
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "gate": "passed",
+     "expression": "def _r_DARVAS(df):\n    X=CTX(df); return X['c']>hh(X['h'],25,2)*1.005",
+     "number_basis": null
+    },
+    {
+     "rule_id": "near_52w_high",
+     "name_ar": "قريب من قمة 52 أسبوع",
+     "edge_pct": 0.757,
+     "t": 5.23,
+     "n": 5529,
+     "gate": "passed",
+     "expression": "def _r_near_52w_high(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= 0.95*(rmax(h,250)))),bool)\n",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 3,
+   "fired_rules_positive": [
+    "MIN-CHEAT-01",
+    "darvas_box",
+    "near_52w_high"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 3,
+   "fired_under_n": 0,
+   "fired_negative_n": 0,
+   "rank": 2,
+   "is_top3": true,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "AIFI"
+  },
+  {
+   "sym": "AMIA",
+   "fired_rules": [
+    {
+     "rule_id": "maru",
+     "name_ar": "ماروبوزو صاعد",
+     "edge_pct": 0.592,
+     "t": 4.88,
+     "n": 7482,
+     "gate": "passed",
+     "expression": "def _r_maru(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray(((((c)-(o))/((h)-(l)) >= 0.9) & (((h)-(c))/((h)-(l)) <= 0.05)),bool)\n",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "maru"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 1,
+   "fired_under_n": 0,
+   "fired_negative_n": 0,
+   "rank": 3,
+   "is_top3": true,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "AMIA"
+  },
+  {
+   "sym": "BONY",
+   "fired_rules": [
+    {
+     "rule_id": "MIN-CHEAT-01",
+     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
+     "edge_pct": 0.458,
+     "t": 3.74,
+     "n": 7182,
+     "gate": "passed",
+     "expression": "def _r_CHEAT(df):\n    X=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    piv_=hh(X['h'],60,1)\n    return (c>=piv_*0.95)&(c>X['sma10'])&(c>o)&(v>=1.3*X['av20'])",
+     "number_basis": null
+    },
+    {
+     "rule_id": "cuph_oniel",
+     "name_ar": "كوب بمقبض ، مقبض 8-12% وميل ≤ +2%",
+     "edge_pct": -0.21,
+     "t": -0.84,
+     "n": 830,
+     "gate": "negative",
+     "expression": "def _r_CUPH(df):\n    X=CTX(df); c=X['c']; h=X['h']; l=X['l']; n=len(c); out=np.zeros(n,bool)\n    for i in range(60,n):\n        seg=c[i-50:i+1]; lo=int(np.argmin(seg))\n        if lo<10 or lo>40: continue\n        left=float(seg[:lo].max()); right=float(seg[lo:].max())\n        if left<=0 or right<=0: continue\n        depth=(max(left,right)-seg[lo])/max(left,right)*100\n        if not (depth>=10 and c[i]>right*0.99 and abs(left-right)/max(left,right)<=0.10): continue\n        for w in (5,8,10,15):\n            if i-w+1<0: continue\n            hh_=float(h[i-w+1:i+1].max()); ll_=float(l[i-w+1:i+1].min())\n            if hh_<=0 or ll_<=0: continue\n            dep=(hh_-ll_)/hh_*100; sl=(float(c[i])-float(c[i-w+1]))/float(c[i-w+1])*100\n            if 8.0<=dep<=12.0 and sl<=2.0: out[i]=True; break\n    return out",
+     "number_basis": null
+    },
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 3,
+   "fired_rules_positive": [
+    "MIN-CHEAT-01"
+   ],
+   "fired_rules_negative": [
+    "cuph_oniel"
+   ],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 1,
+   "fired_under_n": 1,
+   "fired_negative_n": 1,
+   "rank": 4,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "BONY"
+  },
+  {
+   "sym": "CICH",
+   "fired_rules": [
+    {
+     "rule_id": "AS-CN-FML-12",
+     "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط",
+     "edge_pct": 1.864,
+     "t": 6.21,
+     "n": 2071,
+     "gate": "passed",
+     "expression": "def _r_AS_CN_FML_12(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= (rmax(h,20))) & ((v) > 1.5*(rm(v,20)))),bool)\n",
+     "number_basis": null
+    },
+    {
+     "rule_id": "MIN-CHEAT-01",
+     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
+     "edge_pct": 0.458,
+     "t": 3.74,
+     "n": 7182,
+     "gate": "passed",
+     "expression": "def _r_CHEAT(df):\n    X=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    piv_=hh(X['h'],60,1)\n    return (c>=piv_*0.95)&(c>X['sma10'])&(c>o)&(v>=1.3*X['av20'])",
+     "number_basis": null
+    },
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "gate": "passed",
+     "expression": "def _r_DARVAS(df):\n    X=CTX(df); return X['c']>hh(X['h'],25,2)*1.005",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 3,
+   "fired_rules_positive": [
+    "AS-CN-FML-12",
+    "MIN-CHEAT-01",
+    "darvas_box"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 3,
+   "fired_under_n": 0,
+   "fired_negative_n": 0,
+   "rank": 5,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "CICH"
+  },
+  {
+   "sym": "EAST",
+   "fired_rules": [
+    {
+     "rule_id": "maru",
+     "name_ar": "ماروبوزو صاعد",
+     "edge_pct": 0.592,
+     "t": 4.88,
+     "n": 7482,
+     "gate": "passed",
+     "expression": "def _r_maru(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray(((((c)-(o))/((h)-(l)) >= 0.9) & (((h)-(c))/((h)-(l)) <= 0.05)),bool)\n",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "maru"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 1,
+   "fired_under_n": 0,
+   "fired_negative_n": 0,
+   "rank": 6,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "EAST"
+  },
+  {
+   "sym": "EDFM",
+   "fired_rules": [
+    {
+     "rule_id": "MIN-CHEAT-01",
+     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
+     "edge_pct": 0.458,
+     "t": 3.74,
+     "n": 7182,
+     "gate": "passed",
+     "expression": "def _r_CHEAT(df):\n    X=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    piv_=hh(X['h'],60,1)\n    return (c>=piv_*0.95)&(c>X['sma10'])&(c>o)&(v>=1.3*X['av20'])",
+     "number_basis": null
+    },
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "gate": "passed",
+     "expression": "def _r_DARVAS(df):\n    X=CTX(df); return X['c']>hh(X['h'],25,2)*1.005",
+     "number_basis": null
+    },
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 3,
+   "fired_rules_positive": [
+    "MIN-CHEAT-01",
+    "darvas_box"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 2,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 7,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "EDFM"
+  },
+  {
+   "sym": "EFID",
+   "fired_rules": [
+    {
+     "rule_id": "MIN-CHEAT-01",
+     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
+     "edge_pct": 0.458,
+     "t": 3.74,
+     "n": 7182,
+     "gate": "passed",
+     "expression": "def _r_CHEAT(df):\n    X=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    piv_=hh(X['h'],60,1)\n    return (c>=piv_*0.95)&(c>X['sma10'])&(c>o)&(v>=1.3*X['av20'])",
+     "number_basis": null
+    },
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "gate": "passed",
+     "expression": "def _r_DARVAS(df):\n    X=CTX(df); return X['c']>hh(X['h'],25,2)*1.005",
+     "number_basis": null
+    },
+    {
+     "rule_id": "near_52w_high",
+     "name_ar": "قريب من قمة 52 أسبوع",
+     "edge_pct": 0.757,
+     "t": 5.23,
+     "n": 5529,
+     "gate": "passed",
+     "expression": "def _r_near_52w_high(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= 0.95*(rmax(h,250)))),bool)\n",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 3,
+   "fired_rules_positive": [
+    "MIN-CHEAT-01",
+    "darvas_box",
+    "near_52w_high"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 3,
+   "fired_under_n": 0,
+   "fired_negative_n": 0,
+   "rank": 8,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "EFID"
+  },
+  {
+   "sym": "EFIH",
+   "fired_rules": [
+    {
+     "rule_id": "MIN-CHEAT-01",
+     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
+     "edge_pct": 0.458,
+     "t": 3.74,
+     "n": 7182,
+     "gate": "passed",
+     "expression": "def _r_CHEAT(df):\n    X=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    piv_=hh(X['h'],60,1)\n    return (c>=piv_*0.95)&(c>X['sma10'])&(c>o)&(v>=1.3*X['av20'])",
+     "number_basis": null
+    },
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "gate": "passed",
+     "expression": "def _r_DARVAS(df):\n    X=CTX(df); return X['c']>hh(X['h'],25,2)*1.005",
+     "number_basis": null
+    },
+    {
+     "rule_id": "near_52w_high",
+     "name_ar": "قريب من قمة 52 أسبوع",
+     "edge_pct": 0.757,
+     "t": 5.23,
+     "n": 5529,
+     "gate": "passed",
+     "expression": "def _r_near_52w_high(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= 0.95*(rmax(h,250)))),bool)\n",
+     "number_basis": null
+    },
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 4,
+   "fired_rules_positive": [
+    "MIN-CHEAT-01",
+    "darvas_box",
+    "near_52w_high"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 3,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 9,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "EFIH"
+  },
+  {
+   "sym": "ELWA",
+   "fired_rules": [
+    {
+     "rule_id": "AS-CN-FML-12",
+     "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط",
+     "edge_pct": 1.864,
+     "t": 6.21,
+     "n": 2071,
+     "gate": "passed",
+     "expression": "def _r_AS_CN_FML_12(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= (rmax(h,20))) & ((v) > 1.5*(rm(v,20)))),bool)\n",
+     "number_basis": null
+    },
+    {
+     "rule_id": "CMB-02",
+     "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط + ماروبوزو صاعد",
+     "edge_pct": 3.509,
+     "t": 9.38,
+     "n": 1443,
+     "gate": "passed",
+     "expression": {
+      "op": "AND",
+      "members": [
+       {
+        "id": "AS-CN-FML-12",
+        "expression": "close >= hhv20 AND volume > 1.5*vol_ma20"
+       },
+       {
+        "id": "maru",
+        "expression": "(close-open)/(high-low) >= 0.9 and (high-close)/(high-low) <= 0.05"
+       }
+      ]
+     },
+     "number_basis": null
+    },
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "gate": "passed",
+     "expression": "def _r_DARVAS(df):\n    X=CTX(df); return X['c']>hh(X['h'],25,2)*1.005",
+     "number_basis": null
+    },
+    {
+     "rule_id": "maru",
+     "name_ar": "ماروبوزو صاعد",
+     "edge_pct": 0.592,
+     "t": 4.88,
+     "n": 7482,
+     "gate": "passed",
+     "expression": "def _r_maru(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray(((((c)-(o))/((h)-(l)) >= 0.9) & (((h)-(c))/((h)-(l)) <= 0.05)),bool)\n",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 4,
+   "fired_rules_positive": [
+    "AS-CN-FML-12",
+    "CMB-02",
+    "darvas_box",
+    "maru"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 4,
+   "fired_under_n": 0,
+   "fired_negative_n": 0,
+   "rank": 10,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "ELWA"
+  },
+  {
+   "sym": "ETEL",
+   "fired_rules": [
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "gate": "passed",
+     "expression": "def _r_DARVAS(df):\n    X=CTX(df); return X['c']>hh(X['h'],25,2)*1.005",
+     "number_basis": null
+    },
+    {
+     "rule_id": "near_52w_high",
+     "name_ar": "قريب من قمة 52 أسبوع",
+     "edge_pct": 0.757,
+     "t": 5.23,
+     "n": 5529,
+     "gate": "passed",
+     "expression": "def _r_near_52w_high(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= 0.95*(rmax(h,250)))),bool)\n",
+     "number_basis": null
+    },
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 3,
+   "fired_rules_positive": [
+    "darvas_box",
+    "near_52w_high"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 2,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 11,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "ETEL"
+  },
+  {
+   "sym": "ETRS",
+   "fired_rules": [
+    {
+     "rule_id": "near_52w_high",
+     "name_ar": "قريب من قمة 52 أسبوع",
+     "edge_pct": 0.757,
+     "t": 5.23,
+     "n": 5529,
+     "gate": "passed",
+     "expression": "def _r_near_52w_high(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= 0.95*(rmax(h,250)))),bool)\n",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "near_52w_high"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 1,
+   "fired_under_n": 0,
+   "fired_negative_n": 0,
+   "rank": 12,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "ETRS"
+  },
+  {
+   "sym": "FAIT",
+   "fired_rules": [
+    {
+     "rule_id": "MIN-CHEAT-01",
+     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
+     "edge_pct": 0.458,
+     "t": 3.74,
+     "n": 7182,
+     "gate": "passed",
+     "expression": "def _r_CHEAT(df):\n    X=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    piv_=hh(X['h'],60,1)\n    return (c>=piv_*0.95)&(c>X['sma10'])&(c>o)&(v>=1.3*X['av20'])",
+     "number_basis": null
+    },
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "gate": "passed",
+     "expression": "def _r_DARVAS(df):\n    X=CTX(df); return X['c']>hh(X['h'],25,2)*1.005",
+     "number_basis": null
+    },
+    {
+     "rule_id": "near_52w_high",
+     "name_ar": "قريب من قمة 52 أسبوع",
+     "edge_pct": 0.757,
+     "t": 5.23,
+     "n": 5529,
+     "gate": "passed",
+     "expression": "def _r_near_52w_high(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= 0.95*(rmax(h,250)))),bool)\n",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 3,
+   "fired_rules_positive": [
+    "MIN-CHEAT-01",
+    "darvas_box",
+    "near_52w_high"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 3,
+   "fired_under_n": 0,
+   "fired_negative_n": 0,
+   "rank": 13,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "FAIT"
+  },
+  {
+   "sym": "GIHD",
+   "fired_rules": [
+    {
+     "rule_id": "MIN-CHEAT-01",
+     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
+     "edge_pct": 0.458,
+     "t": 3.74,
+     "n": 7182,
+     "gate": "passed",
+     "expression": "def _r_CHEAT(df):\n    X=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    piv_=hh(X['h'],60,1)\n    return (c>=piv_*0.95)&(c>X['sma10'])&(c>o)&(v>=1.3*X['av20'])",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "MIN-CHEAT-01"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 1,
+   "fired_under_n": 0,
+   "fired_negative_n": 0,
+   "rank": 14,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "GIHD"
+  },
+  {
+   "sym": "GOUR",
+   "fired_rules": [
+    {
+     "rule_id": "maru",
+     "name_ar": "ماروبوزو صاعد",
+     "edge_pct": 0.592,
+     "t": 4.88,
+     "n": 7482,
+     "gate": "passed",
+     "expression": "def _r_maru(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray(((((c)-(o))/((h)-(l)) >= 0.9) & (((h)-(c))/((h)-(l)) <= 0.05)),bool)\n",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "maru"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 1,
+   "fired_under_n": 0,
+   "fired_negative_n": 0,
+   "rank": 15,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "GOUR"
+  },
+  {
+   "sym": "HDBK",
+   "fired_rules": [
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "gate": "passed",
+     "expression": "def _r_DARVAS(df):\n    X=CTX(df); return X['c']>hh(X['h'],25,2)*1.005",
+     "number_basis": null
+    },
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 2,
+   "fired_rules_positive": [
+    "darvas_box"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 1,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 16,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "HDBK"
+  },
+  {
+   "sym": "ICFC",
+   "fired_rules": [
+    {
+     "rule_id": "cuph_oniel",
+     "name_ar": "كوب بمقبض ، مقبض 8-12% وميل ≤ +2%",
+     "edge_pct": -0.21,
+     "t": -0.84,
+     "n": 830,
+     "gate": "negative",
+     "expression": "def _r_CUPH(df):\n    X=CTX(df); c=X['c']; h=X['h']; l=X['l']; n=len(c); out=np.zeros(n,bool)\n    for i in range(60,n):\n        seg=c[i-50:i+1]; lo=int(np.argmin(seg))\n        if lo<10 or lo>40: continue\n        left=float(seg[:lo].max()); right=float(seg[lo:].max())\n        if left<=0 or right<=0: continue\n        depth=(max(left,right)-seg[lo])/max(left,right)*100\n        if not (depth>=10 and c[i]>right*0.99 and abs(left-right)/max(left,right)<=0.10): continue\n        for w in (5,8,10,15):\n            if i-w+1<0: continue\n            hh_=float(h[i-w+1:i+1].max()); ll_=float(l[i-w+1:i+1].min())\n            if hh_<=0 or ll_<=0: continue\n            dep=(hh_-ll_)/hh_*100; sl=(float(c[i])-float(c[i-w+1]))/float(c[i-w+1])*100\n            if 8.0<=dep<=12.0 and sl<=2.0: out[i]=True; break\n    return out",
+     "number_basis": null
+    },
+    {
+     "rule_id": "near_52w_high",
+     "name_ar": "قريب من قمة 52 أسبوع",
+     "edge_pct": 0.757,
+     "t": 5.23,
+     "n": 5529,
+     "gate": "passed",
+     "expression": "def _r_near_52w_high(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= 0.95*(rmax(h,250)))),bool)\n",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 2,
+   "fired_rules_positive": [
+    "near_52w_high"
+   ],
+   "fired_rules_negative": [
+    "cuph_oniel"
+   ],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 1,
+   "fired_under_n": 0,
+   "fired_negative_n": 1,
+   "rank": 17,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "ICFC"
+  },
+  {
+   "sym": "ICID",
+   "fired_rules": [
+    {
+     "rule_id": "MIN-CHEAT-01",
+     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
+     "edge_pct": 0.458,
+     "t": 3.74,
+     "n": 7182,
+     "gate": "passed",
+     "expression": "def _r_CHEAT(df):\n    X=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    piv_=hh(X['h'],60,1)\n    return (c>=piv_*0.95)&(c>X['sma10'])&(c>o)&(v>=1.3*X['av20'])",
+     "number_basis": null
+    },
+    {
+     "rule_id": "near_52w_high",
+     "name_ar": "قريب من قمة 52 أسبوع",
+     "edge_pct": 0.757,
+     "t": 5.23,
+     "n": 5529,
+     "gate": "passed",
+     "expression": "def _r_near_52w_high(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= 0.95*(rmax(h,250)))),bool)\n",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 2,
+   "fired_rules_positive": [
+    "MIN-CHEAT-01",
+    "near_52w_high"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 2,
+   "fired_under_n": 0,
+   "fired_negative_n": 0,
+   "rank": 18,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "ICID"
+  },
+  {
+   "sym": "INFI",
+   "fired_rules": [
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "gate": "passed",
+     "expression": "def _r_DARVAS(df):\n    X=CTX(df); return X['c']>hh(X['h'],25,2)*1.005",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [
+    "darvas_box"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 1,
+   "fired_under_n": 0,
+   "fired_negative_n": 0,
+   "rank": 19,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "INFI"
+  },
+  {
+   "sym": "MFPC",
+   "fired_rules": [
+    {
+     "rule_id": "maru",
+     "name_ar": "ماروبوزو صاعد",
+     "edge_pct": 0.592,
+     "t": 4.88,
+     "n": 7482,
+     "gate": "passed",
+     "expression": "def _r_maru(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray(((((c)-(o))/((h)-(l)) >= 0.9) & (((h)-(c))/((h)-(l)) <= 0.05)),bool)\n",
+     "number_basis": null
+    },
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 2,
+   "fired_rules_positive": [
+    "maru"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 1,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 20,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "MFPC"
+  },
+  {
+   "sym": "MIPH",
+   "fired_rules": [
+    {
+     "rule_id": "MIN-CHEAT-01",
+     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
+     "edge_pct": 0.458,
+     "t": 3.74,
+     "n": 7182,
+     "gate": "passed",
+     "expression": "def _r_CHEAT(df):\n    X=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    piv_=hh(X['h'],60,1)\n    return (c>=piv_*0.95)&(c>X['sma10'])&(c>o)&(v>=1.3*X['av20'])",
+     "number_basis": null
+    },
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "gate": "passed",
+     "expression": "def _r_DARVAS(df):\n    X=CTX(df); return X['c']>hh(X['h'],25,2)*1.005",
+     "number_basis": null
+    },
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 3,
+   "fired_rules_positive": [
+    "MIN-CHEAT-01",
+    "darvas_box"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 2,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 21,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "MIPH"
+  },
+  {
+   "sym": "MMAT",
+   "fired_rules": [
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "gate": "passed",
+     "expression": "def _r_DARVAS(df):\n    X=CTX(df); return X['c']>hh(X['h'],25,2)*1.005",
+     "number_basis": null
+    },
+    {
+     "rule_id": "near_52w_high",
+     "name_ar": "قريب من قمة 52 أسبوع",
+     "edge_pct": 0.757,
+     "t": 5.23,
+     "n": 5529,
+     "gate": "passed",
+     "expression": "def _r_near_52w_high(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= 0.95*(rmax(h,250)))),bool)\n",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 2,
+   "fired_rules_positive": [
+    "darvas_box",
+    "near_52w_high"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 2,
+   "fired_under_n": 0,
+   "fired_negative_n": 0,
+   "rank": 22,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "MMAT"
+  },
+  {
+   "sym": "MPCO",
+   "fired_rules": [
+    {
+     "rule_id": "MIN-CHEAT-01",
+     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
+     "edge_pct": 0.458,
+     "t": 3.74,
+     "n": 7182,
+     "gate": "passed",
+     "expression": "def _r_CHEAT(df):\n    X=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    piv_=hh(X['h'],60,1)\n    return (c>=piv_*0.95)&(c>X['sma10'])&(c>o)&(v>=1.3*X['av20'])",
+     "number_basis": null
+    },
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "gate": "passed",
+     "expression": "def _r_DARVAS(df):\n    X=CTX(df); return X['c']>hh(X['h'],25,2)*1.005",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 2,
+   "fired_rules_positive": [
+    "MIN-CHEAT-01",
+    "darvas_box"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 2,
+   "fired_under_n": 0,
+   "fired_negative_n": 0,
+   "rank": 23,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "MPCO"
+  },
+  {
+   "sym": "NAPR",
+   "fired_rules": [
+    {
+     "rule_id": "MIN-CHEAT-01",
+     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
+     "edge_pct": 0.458,
+     "t": 3.74,
+     "n": 7182,
+     "gate": "passed",
+     "expression": "def _r_CHEAT(df):\n    X=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    piv_=hh(X['h'],60,1)\n    return (c>=piv_*0.95)&(c>X['sma10'])&(c>o)&(v>=1.3*X['av20'])",
+     "number_basis": null
+    },
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "gate": "passed",
+     "expression": "def _r_DARVAS(df):\n    X=CTX(df); return X['c']>hh(X['h'],25,2)*1.005",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 2,
+   "fired_rules_positive": [
+    "MIN-CHEAT-01",
+    "darvas_box"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 2,
+   "fired_under_n": 0,
+   "fired_negative_n": 0,
+   "rank": 24,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "NAPR"
+  },
+  {
+   "sym": "OLFI",
+   "fired_rules": [
+    {
+     "rule_id": "AS-CN-FML-12",
+     "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط",
+     "edge_pct": 1.864,
+     "t": 6.21,
+     "n": 2071,
+     "gate": "passed",
+     "expression": "def _r_AS_CN_FML_12(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= (rmax(h,20))) & ((v) > 1.5*(rm(v,20)))),bool)\n",
+     "number_basis": null
+    },
+    {
+     "rule_id": "CMB-02",
+     "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط + ماروبوزو صاعد",
+     "edge_pct": 3.509,
+     "t": 9.38,
+     "n": 1443,
+     "gate": "passed",
+     "expression": {
+      "op": "AND",
+      "members": [
+       {
+        "id": "AS-CN-FML-12",
+        "expression": "close >= hhv20 AND volume > 1.5*vol_ma20"
+       },
+       {
+        "id": "maru",
+        "expression": "(close-open)/(high-low) >= 0.9 and (high-close)/(high-low) <= 0.05"
+       }
+      ]
+     },
+     "number_basis": null
+    },
+    {
+     "rule_id": "MIN-CHEAT-01",
+     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
+     "edge_pct": 0.458,
+     "t": 3.74,
+     "n": 7182,
+     "gate": "passed",
+     "expression": "def _r_CHEAT(df):\n    X=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    piv_=hh(X['h'],60,1)\n    return (c>=piv_*0.95)&(c>X['sma10'])&(c>o)&(v>=1.3*X['av20'])",
+     "number_basis": null
+    },
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "gate": "passed",
+     "expression": "def _r_DARVAS(df):\n    X=CTX(df); return X['c']>hh(X['h'],25,2)*1.005",
+     "number_basis": null
+    },
+    {
+     "rule_id": "maru",
+     "name_ar": "ماروبوزو صاعد",
+     "edge_pct": 0.592,
+     "t": 4.88,
+     "n": 7482,
+     "gate": "passed",
+     "expression": "def _r_maru(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray(((((c)-(o))/((h)-(l)) >= 0.9) & (((h)-(c))/((h)-(l)) <= 0.05)),bool)\n",
+     "number_basis": null
+    },
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 6,
+   "fired_rules_positive": [
+    "AS-CN-FML-12",
+    "CMB-02",
+    "MIN-CHEAT-01",
+    "darvas_box",
+    "maru"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 5,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 25,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "OLFI"
+  },
+  {
+   "sym": "ORWE",
+   "fired_rules": [
+    {
+     "rule_id": "AS-CN-FML-12",
+     "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط",
+     "edge_pct": 1.864,
+     "t": 6.21,
+     "n": 2071,
+     "gate": "passed",
+     "expression": "def _r_AS_CN_FML_12(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= (rmax(h,20))) & ((v) > 1.5*(rm(v,20)))),bool)\n",
+     "number_basis": null
+    },
+    {
+     "rule_id": "CMB-02",
+     "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط + ماروبوزو صاعد",
+     "edge_pct": 3.509,
+     "t": 9.38,
+     "n": 1443,
+     "gate": "passed",
+     "expression": {
+      "op": "AND",
+      "members": [
+       {
+        "id": "AS-CN-FML-12",
+        "expression": "close >= hhv20 AND volume > 1.5*vol_ma20"
+       },
+       {
+        "id": "maru",
+        "expression": "(close-open)/(high-low) >= 0.9 and (high-close)/(high-low) <= 0.05"
+       }
+      ]
+     },
+     "number_basis": null
+    },
+    {
+     "rule_id": "MIN-CHEAT-01",
+     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
+     "edge_pct": 0.458,
+     "t": 3.74,
+     "n": 7182,
+     "gate": "passed",
+     "expression": "def _r_CHEAT(df):\n    X=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    piv_=hh(X['h'],60,1)\n    return (c>=piv_*0.95)&(c>X['sma10'])&(c>o)&(v>=1.3*X['av20'])",
+     "number_basis": null
+    },
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "gate": "passed",
+     "expression": "def _r_DARVAS(df):\n    X=CTX(df); return X['c']>hh(X['h'],25,2)*1.005",
+     "number_basis": null
+    },
+    {
+     "rule_id": "maru",
+     "name_ar": "ماروبوزو صاعد",
+     "edge_pct": 0.592,
+     "t": 4.88,
+     "n": 7482,
+     "gate": "passed",
+     "expression": "def _r_maru(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray(((((c)-(o))/((h)-(l)) >= 0.9) & (((h)-(c))/((h)-(l)) <= 0.05)),bool)\n",
+     "number_basis": null
+    },
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 6,
+   "fired_rules_positive": [
+    "AS-CN-FML-12",
+    "CMB-02",
+    "MIN-CHEAT-01",
+    "darvas_box",
+    "maru"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 5,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 26,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "ORWE"
+  },
+  {
+   "sym": "SDTI",
+   "fired_rules": [
+    {
+     "rule_id": "AS-CN-FML-12",
+     "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط",
+     "edge_pct": 1.864,
+     "t": 6.21,
+     "n": 2071,
+     "gate": "passed",
+     "expression": "def _r_AS_CN_FML_12(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= (rmax(h,20))) & ((v) > 1.5*(rm(v,20)))),bool)\n",
+     "number_basis": null
+    },
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 2,
+   "fired_rules_positive": [
+    "AS-CN-FML-12"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 1,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 27,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "SDTI"
+  },
+  {
+   "sym": "TAQA",
+   "fired_rules": [
+    {
+     "rule_id": "AS-CN-FML-12",
+     "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط",
+     "edge_pct": 1.864,
+     "t": 6.21,
+     "n": 2071,
+     "gate": "passed",
+     "expression": "def _r_AS_CN_FML_12(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= (rmax(h,20))) & ((v) > 1.5*(rm(v,20)))),bool)\n",
+     "number_basis": null
+    },
+    {
+     "rule_id": "MIN-CHEAT-01",
+     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
+     "edge_pct": 0.458,
+     "t": 3.74,
+     "n": 7182,
+     "gate": "passed",
+     "expression": "def _r_CHEAT(df):\n    X=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    piv_=hh(X['h'],60,1)\n    return (c>=piv_*0.95)&(c>X['sma10'])&(c>o)&(v>=1.3*X['av20'])",
+     "number_basis": null
+    },
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "gate": "passed",
+     "expression": "def _r_DARVAS(df):\n    X=CTX(df); return X['c']>hh(X['h'],25,2)*1.005",
+     "number_basis": null
+    },
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 4,
+   "fired_rules_positive": [
+    "AS-CN-FML-12",
+    "MIN-CHEAT-01",
+    "darvas_box"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 3,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 28,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "TAQA"
+  },
+  {
+   "sym": "VALU",
+   "fired_rules": [
+    {
+     "rule_id": "AS-CN-FML-12",
+     "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط",
+     "edge_pct": 1.864,
+     "t": 6.21,
+     "n": 2071,
+     "gate": "passed",
+     "expression": "def _r_AS_CN_FML_12(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) >= (rmax(h,20))) & ((v) > 1.5*(rm(v,20)))),bool)\n",
+     "number_basis": null
+    },
+    {
+     "rule_id": "MIN-CHEAT-01",
+     "name_ar": "دخول مبكر داخل 5٪ تحت قمة 60 جلسة — تعريفنا",
+     "edge_pct": 0.458,
+     "t": 3.74,
+     "n": 7182,
+     "gate": "passed",
+     "expression": "def _r_CHEAT(df):\n    X=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    piv_=hh(X['h'],60,1)\n    return (c>=piv_*0.95)&(c>X['sma10'])&(c>o)&(v>=1.3*X['av20'])",
+     "number_basis": null
+    },
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "gate": "passed",
+     "expression": "def _r_DARVAS(df):\n    X=CTX(df); return X['c']>hh(X['h'],25,2)*1.005",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 3,
+   "fired_rules_positive": [
+    "AS-CN-FML-12",
+    "MIN-CHEAT-01",
+    "darvas_box"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 3,
+   "fired_under_n": 0,
+   "fired_negative_n": 0,
+   "rank": 29,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "VALU"
+  },
+  {
+   "sym": "VLMRA",
+   "fired_rules": [
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "gate": "passed",
+     "expression": "def _r_DARVAS(df):\n    X=CTX(df); return X['c']>hh(X['h'],25,2)*1.005",
+     "number_basis": null
+    },
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 2,
+   "fired_rules_positive": [
+    "darvas_box"
+   ],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": false,
+   "tag": "مؤكد",
+   "tag_reason_ar": "قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300)",
+   "fired_passed_n": 1,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 30,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "VLMRA"
+  },
+  {
+   "sym": "ABUK",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 31,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "ABUK"
+  },
+  {
+   "sym": "ACAMD",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 32,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "ACAMD"
+  },
+  {
+   "sym": "ADCI",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 33,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "ADCI"
+  },
+  {
+   "sym": "AIHC",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 34,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "AIHC"
+  },
+  {
+   "sym": "ALUM",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 35,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "ALUM"
+  },
+  {
+   "sym": "AMER",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 36,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "AMER"
+  },
+  {
+   "sym": "AMOC",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 37,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "AMOC"
+  },
+  {
+   "sym": "AMPI",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 38,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "AMPI"
+  },
+  {
+   "sym": "AREH",
+   "fired_rules": [
+    {
+     "rule_id": "cuph_oniel",
+     "name_ar": "كوب بمقبض ، مقبض 8-12% وميل ≤ +2%",
+     "edge_pct": -0.21,
+     "t": -0.84,
+     "n": 830,
+     "gate": "negative",
+     "expression": "def _r_CUPH(df):\n    X=CTX(df); c=X['c']; h=X['h']; l=X['l']; n=len(c); out=np.zeros(n,bool)\n    for i in range(60,n):\n        seg=c[i-50:i+1]; lo=int(np.argmin(seg))\n        if lo<10 or lo>40: continue\n        left=float(seg[:lo].max()); right=float(seg[lo:].max())\n        if left<=0 or right<=0: continue\n        depth=(max(left,right)-seg[lo])/max(left,right)*100\n        if not (depth>=10 and c[i]>right*0.99 and abs(left-right)/max(left,right)<=0.10): continue\n        for w in (5,8,10,15):\n            if i-w+1<0: continue\n            hh_=float(h[i-w+1:i+1].max()); ll_=float(l[i-w+1:i+1].min())\n            if hh_<=0 or ll_<=0: continue\n            dep=(hh_-ll_)/hh_*100; sl=(float(c[i])-float(c[i-w+1]))/float(c[i-w+1])*100\n            if 8.0<=dep<=12.0 and sl<=2.0: out[i]=True; break\n    return out",
+     "number_basis": null
+    },
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 2,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [
+    "cuph_oniel"
+   ],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 1,
+   "rank": 39,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "AREH"
+  },
+  {
+   "sym": "BINV",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 40,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "BINV"
+  },
+  {
+   "sym": "CERA",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 41,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "CERA"
+  },
+  {
+   "sym": "CIEB",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 42,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "CIEB"
+  },
+  {
+   "sym": "COMI",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 43,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "COMI"
+  },
+  {
+   "sym": "DOMT",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 44,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "DOMT"
+  },
+  {
+   "sym": "DSCW",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 45,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "DSCW"
+  },
+  {
+   "sym": "EGREF",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 46,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "EGREF"
+  },
+  {
+   "sym": "EGTS",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 47,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "EGTS"
+  },
+  {
+   "sym": "ELEC",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 48,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "ELEC"
+  },
+  {
+   "sym": "ELKA",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 49,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "ELKA"
+  },
+  {
+   "sym": "FTNS",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 50,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "FTNS"
+  },
+  {
+   "sym": "GDWA",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 51,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "GDWA"
+  },
+  {
+   "sym": "GPIM",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 52,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "GPIM"
+  },
+  {
+   "sym": "GRCA",
+   "fired_rules": [
+    {
+     "rule_id": "cuph_oniel",
+     "name_ar": "كوب بمقبض ، مقبض 8-12% وميل ≤ +2%",
+     "edge_pct": -0.21,
+     "t": -0.84,
+     "n": 830,
+     "gate": "negative",
+     "expression": "def _r_CUPH(df):\n    X=CTX(df); c=X['c']; h=X['h']; l=X['l']; n=len(c); out=np.zeros(n,bool)\n    for i in range(60,n):\n        seg=c[i-50:i+1]; lo=int(np.argmin(seg))\n        if lo<10 or lo>40: continue\n        left=float(seg[:lo].max()); right=float(seg[lo:].max())\n        if left<=0 or right<=0: continue\n        depth=(max(left,right)-seg[lo])/max(left,right)*100\n        if not (depth>=10 and c[i]>right*0.99 and abs(left-right)/max(left,right)<=0.10): continue\n        for w in (5,8,10,15):\n            if i-w+1<0: continue\n            hh_=float(h[i-w+1:i+1].max()); ll_=float(l[i-w+1:i+1].min())\n            if hh_<=0 or ll_<=0: continue\n            dep=(hh_-ll_)/hh_*100; sl=(float(c[i])-float(c[i-w+1]))/float(c[i-w+1])*100\n            if 8.0<=dep<=12.0 and sl<=2.0: out[i]=True; break\n    return out",
+     "number_basis": null
+    },
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 2,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [
+    "cuph_oniel"
+   ],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 1,
+   "rank": 53,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "GRCA"
+  },
+  {
+   "sym": "IFAP",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 54,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "IFAP"
+  },
+  {
+   "sym": "ISMQ",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 55,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "ISMQ"
+  },
+  {
+   "sym": "ISPH",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 56,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "ISPH"
+  },
+  {
+   "sym": "KABO",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 57,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "KABO"
+  },
+  {
+   "sym": "MBSC",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 58,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "MBSC"
+  },
+  {
+   "sym": "MEPA",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 59,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "MEPA"
+  },
+  {
+   "sym": "MHOT",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 60,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "MHOT"
+  },
+  {
+   "sym": "MOED",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 61,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "MOED"
+  },
+  {
+   "sym": "OCPH",
+   "fired_rules": [
+    {
+     "rule_id": "cuph_oniel",
+     "name_ar": "كوب بمقبض ، مقبض 8-12% وميل ≤ +2%",
+     "edge_pct": -0.21,
+     "t": -0.84,
+     "n": 830,
+     "gate": "negative",
+     "expression": "def _r_CUPH(df):\n    X=CTX(df); c=X['c']; h=X['h']; l=X['l']; n=len(c); out=np.zeros(n,bool)\n    for i in range(60,n):\n        seg=c[i-50:i+1]; lo=int(np.argmin(seg))\n        if lo<10 or lo>40: continue\n        left=float(seg[:lo].max()); right=float(seg[lo:].max())\n        if left<=0 or right<=0: continue\n        depth=(max(left,right)-seg[lo])/max(left,right)*100\n        if not (depth>=10 and c[i]>right*0.99 and abs(left-right)/max(left,right)<=0.10): continue\n        for w in (5,8,10,15):\n            if i-w+1<0: continue\n            hh_=float(h[i-w+1:i+1].max()); ll_=float(l[i-w+1:i+1].min())\n            if hh_<=0 or ll_<=0: continue\n            dep=(hh_-ll_)/hh_*100; sl=(float(c[i])-float(c[i-w+1]))/float(c[i-w+1])*100\n            if 8.0<=dep<=12.0 and sl<=2.0: out[i]=True; break\n    return out",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [
+    "cuph_oniel"
+   ],
+   "fired_rules_below_threshold": [],
+   "negative_only": true,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 0,
+   "fired_negative_n": 1,
+   "rank": 62,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "OCPH"
+  },
+  {
+   "sym": "PRDC",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 63,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "PRDC"
+  },
+  {
+   "sym": "PRMH",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 64,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "PRMH"
+  },
+  {
+   "sym": "RACC",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 65,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "RACC"
+  },
+  {
+   "sym": "RAYA",
+   "fired_rules": [
+    {
+     "rule_id": "cuph_oniel",
+     "name_ar": "كوب بمقبض ، مقبض 8-12% وميل ≤ +2%",
+     "edge_pct": -0.21,
+     "t": -0.84,
+     "n": 830,
+     "gate": "negative",
+     "expression": "def _r_CUPH(df):\n    X=CTX(df); c=X['c']; h=X['h']; l=X['l']; n=len(c); out=np.zeros(n,bool)\n    for i in range(60,n):\n        seg=c[i-50:i+1]; lo=int(np.argmin(seg))\n        if lo<10 or lo>40: continue\n        left=float(seg[:lo].max()); right=float(seg[lo:].max())\n        if left<=0 or right<=0: continue\n        depth=(max(left,right)-seg[lo])/max(left,right)*100\n        if not (depth>=10 and c[i]>right*0.99 and abs(left-right)/max(left,right)<=0.10): continue\n        for w in (5,8,10,15):\n            if i-w+1<0: continue\n            hh_=float(h[i-w+1:i+1].max()); ll_=float(l[i-w+1:i+1].min())\n            if hh_<=0 or ll_<=0: continue\n            dep=(hh_-ll_)/hh_*100; sl=(float(c[i])-float(c[i-w+1]))/float(c[i-w+1])*100\n            if 8.0<=dep<=12.0 and sl<=2.0: out[i]=True; break\n    return out",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [
+    "cuph_oniel"
+   ],
+   "fired_rules_below_threshold": [],
+   "negative_only": true,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 0,
+   "fired_negative_n": 1,
+   "rank": 66,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "RAYA"
+  },
+  {
+   "sym": "ROTO",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 67,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "ROTO"
+  },
+  {
+   "sym": "SVCE",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 68,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "SVCE"
+  },
+  {
+   "sym": "TALM",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 69,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "TALM"
+  },
+  {
+   "sym": "TMGH",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 70,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "TMGH"
+  },
+  {
+   "sym": "UEGC",
+   "fired_rules": [
+    {
+     "rule_id": "triple_bottom",
+     "name_ar": "القاع الثلاثي",
+     "edge_pct": 0.351,
+     "t": 0.92,
+     "n": 5963,
+     "gate": "under",
+     "expression": "def _prev(a,k=1):\n    out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n\ndef _rmax(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].max()\n    return out\n\ndef _rmin(a,n):\n    out=np.full(len(a),np.nan)\n    for i in range(n-1,len(a)): out[i]=a[i-n+1:i+1].min()\n    return out\n\ndef f_triple_bottom(d):\n    h,l,c=d['h'],d['l'],d['c']; n=len(c); out=np.zeros(n,bool); lo20=_rmin(l,20)\n    for i in range(45,n):\n        cand=[j for j in range(i-40,i-2) if np.isfinite(lo20[j]) and l[j]<=lo20[j]*1.001]\n        if len(cand)<3: continue\n        a,b,cc=cand[-3],cand[-2],cand[-1]; vals=[l[a],l[b],l[cc]]\n        if max(vals)/min(vals)-1>0.02: continue\n        neck=h[a:cc+1].max()\n        if c[i]>neck: out[i]=True\n    return out\n\ndef _r_triple_bottom(df):\n    return f_triple_bottom(df)",
+     "number_basis": null
+    }
+   ],
+   "fired_rules_n": 1,
+   "fired_rules_positive": [],
+   "fired_rules_negative": [],
+   "fired_rules_below_threshold": [
+    "triple_bottom"
+   ],
+   "negative_only": false,
+   "no_positive": true,
+   "tag": "مرشح",
+   "tag_reason_ar": "فاير بقواعد تحت البوابة أو سالبة — مش مؤكد",
+   "fired_passed_n": 0,
+   "fired_under_n": 1,
+   "fired_negative_n": 0,
+   "rank": 71,
+   "is_top3": false,
+   "price_basis": "chart-bars.json (إغلاق 2026-12-31)",
+   "price_asof": "2026-12-31",
+   "price_symbol": "UEGC"
+  }
+ ],
+ "library_tab_rows": [
+  {
+   "sym": "ELWA",
+   "has_fired_rules": true,
+   "fired_rules_n": 4,
+   "positive_n": 4,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "OLFI",
+   "has_fired_rules": true,
+   "fired_rules_n": 6,
+   "positive_n": 5,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "ORWE",
+   "has_fired_rules": true,
+   "fired_rules_n": 6,
+   "positive_n": 5,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "CICH",
+   "has_fired_rules": true,
+   "fired_rules_n": 3,
+   "positive_n": 3,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "SDTI",
+   "has_fired_rules": true,
+   "fired_rules_n": 2,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "TAQA",
+   "has_fired_rules": true,
+   "fired_rules_n": 4,
+   "positive_n": 3,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "VALU",
+   "has_fired_rules": true,
+   "fired_rules_n": 3,
+   "positive_n": 3,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "AMIA",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "EAST",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "GOUR",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "MFPC",
+   "has_fired_rules": true,
+   "fired_rules_n": 2,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "EDFM",
+   "has_fired_rules": true,
+   "fired_rules_n": 3,
+   "positive_n": 2,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "HDBK",
+   "has_fired_rules": true,
+   "fired_rules_n": 2,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "INFI",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "MPCO",
+   "has_fired_rules": true,
+   "fired_rules_n": 2,
+   "positive_n": 2,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "VLMRA",
+   "has_fired_rules": true,
+   "fired_rules_n": 2,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "ACGC",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "BONY",
+   "has_fired_rules": true,
+   "fired_rules_n": 3,
+   "positive_n": 1,
+   "negative_n": 1,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "GIHD",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 1,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "ABUK",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "ACAMD",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "ALUM",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "AMER",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "AMOC",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "AMPI",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "AREH",
+   "has_fired_rules": true,
+   "fired_rules_n": 2,
+   "positive_n": 0,
+   "negative_n": 1,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "BINV",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "CERA",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "CIEB",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "COMI",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "DOMT",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "DSCW",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "EGREF",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "EGTS",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "ELKA",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "FTNS",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "GDWA",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "GPIM",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "GRCA",
+   "has_fired_rules": true,
+   "fired_rules_n": 2,
+   "positive_n": 0,
+   "negative_n": 1,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "IFAP",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "ISMQ",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "ISPH",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "KABO",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "MBSC",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "MEPA",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "MHOT",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "MOED",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "PRDC",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "PRMH",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "RACC",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "ROTO",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "SVCE",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "TALM",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "TMGH",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "UEGC",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 0,
+   "negative_only": false,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "OCPH",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 1,
+   "negative_only": true,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  },
+  {
+   "sym": "RAYA",
+   "has_fired_rules": true,
+   "fired_rules_n": 1,
+   "positive_n": 0,
+   "negative_n": 1,
+   "negative_only": true,
+   "no_fired_rule": false,
+   "no_fired_rule_reason_ar": null
+  }
+ ],
+ "note_ar": "الرموز الدولارية (١٦) مستبعدة. مصدر الإشارات: بناء ٣٠ على bars-lite-2026-12-30.",
+ "tag_counts": {
+  "confirmed_n": 30,
+  "candidate_n": 41,
+  "unmeasured_n": 0
+ },
+ "tag_counter_ar": "مؤكد 30 · مرشح 41 · غير مقاس 0",
+ "tag_rule_ar": "مؤكد = قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300) · مرشح = فاير بقواعد تحت البوابة أو سالبة · غير مقاس = قواعده بلا قياس. مفيش صف اتشال.",
+ "generator": "mk_feeds30.py",
+ "generator_agent": "agent-01MABVV7SK0CMCMQTPGSZDTD0J",
+ "build_id": "098fed276fea",
+ "bar_asof": "2026-12-31"
+}

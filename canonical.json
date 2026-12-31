@@ -1761,7 +1761,7 @@
   "other": 2
  },
  "universe_note_ar": "currency من symbol-flags.usd_traded · in_indices من index-constituents.json · board من outside_main_board. العدّادات على صفوف الكانيكال نفسها.",
- "library_md5": "b0c6055b376442396cc52a9fd0caf32c",
+ "library_md5": "ad6d5a91575f11d480a8be20a0562cef",
  "frame_eval_missing": true,
  "burst_source_session": "2026-12-30",
  "burst_source_note_ar": "جلسة ملف الطفرة اللي التاب اتبني عليه (burst-ranking-full). لو أقل من جلسة الكانيكال يبقى صفوف الطفرة شمعتها أقدم — وده بيبان في bar_asof لكل صف.",
@@ -1821,7 +1821,7 @@
    "edge_pct": 0.592,
    "name_ar": "أكت فاينانشال للاستشارات ش م م",
    "stop_dist_pct": 4.06,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "maru",
    "setup_rule_ar": null,
@@ -1896,7 +1896,7 @@
    "support_1_strength": "متوسطة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 1.95,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -1914,7 +1914,9 @@
    "price_before_restamp": 1.97,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "ADCI",
@@ -1965,7 +1967,7 @@
    "bar_fresh": true,
    "bar_session_note_ar": "الشمعة على 2026-12-30 · آخر شمعة تداول فعلية 2026-12-30",
    "below_stop": false,
-   "rule_tier": "مش مقاسة",
+   "rule_tier": "unmeasured",
    "rule_tier_source_ar": "مفيش قياس على الفريم ده (كل القياسات على اليومي) — الصف مصنّف مش مقاسة صريح",
    "status_row": "مرفوض",
    "status_row_note_ar": "الصفوف الأسبوعية مش مقاسة على فريمها، فبقت مش مقاسة -> مرفوض: إشارة على فريم مش مقاس عليه مايصحش تتعرض كتوصية، وتظهر في المكتبة بس",
@@ -1996,7 +1998,7 @@
    "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة",
    "price_stale": false,
    "recommendation_ok": false,
-   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية",
    "t1_hit": false,
    "t2_hit": false,
    "stopped": false,
@@ -2012,7 +2014,8 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "t1_hit",
-   "status_ar": "حققت هدف ١"
+   "status_ar": "حققت هدف ١",
+   "entry_type": null
   },
   {
    "sym": "AFMC",
@@ -2042,7 +2045,7 @@
    "edge_pct": 0.024,
    "name_ar": "مطاحن ومخابز الإسكندرية",
    "stop_dist_pct": 4.79,
-   "rule_tier": "مقاسة تحت العتبة",
+   "rule_tier": "measured_below",
    "_rule_rank": 0,
    "rule_id_own": "MIN-POCKET-01",
    "setup_rule_ar": null,
@@ -2113,7 +2116,7 @@
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
    "recommendation_ok": false,
-   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية",
    "price_was": 122,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "t1_hit": false,
@@ -2130,7 +2133,8 @@
    "price_before_restamp": 124.13,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null
   },
   {
    "sym": "AIHC",
@@ -2181,7 +2185,7 @@
    "bar_fresh": true,
    "bar_session_note_ar": "الشمعة على 2026-12-30 · آخر شمعة تداول فعلية 2026-12-30",
    "below_stop": false,
-   "rule_tier": "مش مقاسة",
+   "rule_tier": "unmeasured",
    "rule_tier_source_ar": "مفيش قياس على الفريم ده (كل القياسات على اليومي) — الصف مصنّف مش مقاسة صريح",
    "status_row": "مرفوض",
    "status_row_note_ar": "الصفوف الأسبوعية مش مقاسة على فريمها، فبقت مش مقاسة -> مرفوض: إشارة على فريم مش مقاس عليه مايصحش تتعرض كتوصية، وتظهر في المكتبة بس",
@@ -2212,7 +2216,7 @@
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
    "recommendation_ok": false,
-   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية",
    "price_was": 0.78,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "t1_hit": false,
@@ -2229,7 +2233,8 @@
    "price_before_restamp": 0.791,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null
   },
   {
    "sym": "CICH",
@@ -2268,7 +2273,7 @@
    "edge_pct": 0.542,
    "name_ar": "سي اي كابيتال القابضة",
    "stop_dist_pct": 8.03,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "ONEIL-FLAT-01",
    "setup_rule_ar": null,
@@ -2340,7 +2345,7 @@
    "support_1_strength": "ضعيفة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 10.61,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -2358,7 +2363,9 @@
    "price_before_restamp": 10.78,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "CIEB",
@@ -2410,7 +2417,7 @@
    "bar_fresh": true,
    "bar_session_note_ar": "الشمعة على 2026-12-30 · آخر شمعة تداول فعلية 2026-12-30",
    "below_stop": false,
-   "rule_tier": "مش مقاسة",
+   "rule_tier": "unmeasured",
    "rule_tier_source_ar": "مفيش قياس على الفريم ده (كل القياسات على اليومي) — الصف مصنّف مش مقاسة صريح",
    "status_row": "مرفوض",
    "status_row_note_ar": "الصفوف الأسبوعية مش مقاسة على فريمها، فبقت مش مقاسة -> مرفوض: إشارة على فريم مش مقاس عليه مايصحش تتعرض كتوصية، وتظهر في المكتبة بس",
@@ -2441,7 +2448,7 @@
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
    "recommendation_ok": false,
-   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية",
    "price_was": 23.39,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "t1_hit": false,
@@ -2458,7 +2465,8 @@
    "price_before_restamp": 23.36,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null
   },
   {
    "sym": "CIRA",
@@ -2493,7 +2501,7 @@
    "edge_pct": 0.592,
    "name_ar": "القاهره للإستثمار و التنمية العقاريه سيرا للتعليم",
    "stop_dist_pct": 3.87,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "maru",
    "setup_rule_ar": null,
@@ -2563,7 +2571,7 @@
    "support_1_strength": "قوية",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 39.1,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -2581,7 +2589,9 @@
    "price_before_restamp": 38.49,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "EALR",
@@ -2612,7 +2622,7 @@
    "edge_pct": 0.592,
    "name_ar": "العربية لاستصلاح الاراضي",
    "stop_dist_pct": 3.89,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "maru",
    "setup_rule_ar": null,
@@ -2684,7 +2694,7 @@
    "support_1_strength": "ضعيفة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 277.99,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -2702,7 +2712,9 @@
    "price_before_restamp": 278.85,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "waiting",
-   "status_ar": "منتظرة"
+   "status_ar": "منتظرة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "EFID",
@@ -2735,7 +2747,7 @@
    "edge_pct": 1.153,
    "name_ar": "ايديتا",
    "stop_dist_pct": 12.0,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "ICT-MIT-01",
    "setup_rule_ar": null,
@@ -2811,7 +2823,7 @@
    "support_1_strength": "قوية",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 23,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -2829,7 +2841,9 @@
    "price_before_restamp": 22.85,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "t1_hit",
-   "status_ar": "حققت هدف ١"
+   "status_ar": "حققت هدف ١",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "EFIH",
@@ -2863,7 +2877,7 @@
    "edge_pct": 0.979,
    "name_ar": "اي فاينانس للاستثمارات المالية والرقمية",
    "stop_dist_pct": 2.51,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "ICT-OB-01",
    "setup_rule_ar": null,
@@ -2941,7 +2955,7 @@
    "support_1_strength": "قوية",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 25.33,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -2959,7 +2973,9 @@
    "price_before_restamp": 25.11,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "EHDR",
@@ -2993,7 +3009,7 @@
    "edge_pct": 0.979,
    "name_ar": "المصريين للاسكان",
    "stop_dist_pct": 4.78,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 3,
    "rule_id_own": "ICT-OB-01",
    "merge_conflict_ar": [
@@ -3111,7 +3127,7 @@
    "support_1_strength": "متوسطة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 2.08,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -3129,7 +3145,9 @@
    "price_before_restamp": 2.09,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "ELEC",
@@ -3164,7 +3182,7 @@
    "edge_pct": 0.979,
    "name_ar": "الكابلات الكهربائية المصرية",
    "stop_dist_pct": 5.96,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "ICT-OB-01",
    "setup_rule_ar": null,
@@ -3239,7 +3257,7 @@
    "support_1_strength": "ضعيفة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 1,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -3257,7 +3275,9 @@
    "price_before_restamp": 1.04,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "ELKA",
@@ -3291,7 +3311,7 @@
    "edge_pct": 0.979,
    "name_ar": "القاهرة للاسكان",
    "stop_dist_pct": 3.55,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "ICT-OB-01",
    "setup_rule_ar": null,
@@ -3366,7 +3386,7 @@
    "support_1_strength": "متوسطة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 1.39,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -3384,7 +3404,9 @@
    "price_before_restamp": 1.41,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "ELWA",
@@ -3420,7 +3442,7 @@
    "edge_pct": 0.592,
    "name_ar": "الوادى",
    "stop_dist_pct": 4.72,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "maru",
    "setup_rule_ar": null,
@@ -3492,7 +3514,7 @@
    "support_1_strength": "متوسطة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 1.156,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -3510,7 +3532,9 @@
    "price_before_restamp": 1.102,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "t1_hit",
-   "status_ar": "حققت هدف ١"
+   "status_ar": "حققت هدف ١",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "EMFD",
@@ -3543,7 +3567,7 @@
    "edge_pct": 0.024,
    "name_ar": "إعمار مصر",
    "stop_dist_pct": 2.5,
-   "rule_tier": "مقاسة تحت العتبة",
+   "rule_tier": "measured_below",
    "_rule_rank": 0,
    "rule_id_own": "MIN-POCKET-01",
    "setup_rule_ar": null,
@@ -3615,7 +3639,7 @@
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
    "recommendation_ok": false,
-   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية",
    "price_was": 11.95,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "t1_hit": false,
@@ -3632,7 +3656,8 @@
    "price_before_restamp": 12.0,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null
   },
   {
    "sym": "EPCO",
@@ -3666,7 +3691,7 @@
    "edge_pct": 0.979,
    "name_ar": "إجيبكو",
    "stop_dist_pct": 4.31,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "ICT-OB-01",
    "setup_rule_ar": null,
@@ -3738,7 +3763,7 @@
    "support_1_strength": "متوسطة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 8.42,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -3756,7 +3781,9 @@
    "price_before_restamp": 8.59,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "ETEL",
@@ -3792,7 +3819,7 @@
    "edge_pct": 0.979,
    "name_ar": "المصرية للاتصالات",
    "stop_dist_pct": 3.7,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 3,
    "rule_id_own": "ICT-OB-01",
    "merge_conflict_ar": [
@@ -3889,7 +3916,7 @@
    "support_1_strength": "ضعيفة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 148.96,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -3907,7 +3934,9 @@
    "price_before_restamp": 147.99,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "ETRS",
@@ -3941,7 +3970,7 @@
    "edge_pct": 0.757,
    "name_ar": "إيجيترانس",
    "stop_dist_pct": 12.0,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "near_52w_high",
    "setup_rule_ar": null,
@@ -4015,7 +4044,7 @@
    "support_1_strength": "متوسطة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 11.37,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -4033,7 +4062,9 @@
    "price_before_restamp": 11.41,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "t1_hit",
-   "status_ar": "حققت هدف ١"
+   "status_ar": "حققت هدف ١",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "FAIT",
@@ -4066,7 +4097,7 @@
    "edge_pct": 0.757,
    "name_ar": "بنك فيصل الإسلامي المصري",
    "stop_dist_pct": 3.29,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 3,
    "rule_id_own": "near_52w_high",
    "merge_conflict_ar": [
@@ -4159,7 +4190,7 @@
    "support_1_strength": "متوسطة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 48.9,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -4177,7 +4208,9 @@
    "price_before_restamp": 49.0,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "FIRE",
@@ -4208,7 +4241,7 @@
    "edge_pct": 0.592,
    "name_ar": "الأولى للاستثمار",
    "stop_dist_pct": 5.37,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "maru",
    "setup_rule_ar": null,
@@ -4280,7 +4313,7 @@
    "support_1_strength": "قوية",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 4.14,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -4296,7 +4329,9 @@
    "target_alias_note_ar": "target_1/target_2 = نسخة من t1/t2 لحد ما الباني يتأكد (main 2026-12-31 12:51)",
    "state_ar": "شغال — السعر 4.2800 بين الوقف 4.0500 والهدف ١ 4.5300",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "GBCO",
@@ -4346,7 +4381,7 @@
    "bar_fresh": true,
    "bar_session_note_ar": "الشمعة على 2026-12-30 · آخر شمعة تداول فعلية 2026-12-30",
    "below_stop": false,
-   "rule_tier": "مش مقاسة",
+   "rule_tier": "unmeasured",
    "rule_tier_source_ar": "مفيش قياس على الفريم ده (كل القياسات على اليومي) — الصف مصنّف مش مقاسة صريح",
    "status_row": "مرفوض",
    "status_row_note_ar": "الصفوف الأسبوعية مش مقاسة على فريمها، فبقت مش مقاسة -> مرفوض: إشارة على فريم مش مقاس عليه مايصحش تتعرض كتوصية، وتظهر في المكتبة بس",
@@ -4377,7 +4412,7 @@
    "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة",
    "price_stale": false,
    "recommendation_ok": false,
-   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية",
    "price_was": 19.45,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "t1_hit": false,
@@ -4394,7 +4429,8 @@
    "price_before_restamp": 19.37,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null
   },
   {
    "sym": "GDWA",
@@ -4428,7 +4464,7 @@
    "edge_pct": 0.979,
    "name_ar": "جدوى للتنمية الصناعية",
    "stop_dist_pct": 4.47,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "ICT-OB-01",
    "setup_rule_ar": null,
@@ -4503,7 +4539,7 @@
    "support_1_strength": "متوسطة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 0.52,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -4521,7 +4557,9 @@
    "price_before_restamp": 0.515,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "GGCC",
@@ -4552,7 +4590,7 @@
    "edge_pct": 0.592,
    "name_ar": "الجيزة العامة للمقاولات",
    "stop_dist_pct": 3.42,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "maru",
    "setup_rule_ar": null,
@@ -4624,7 +4662,7 @@
    "support_1_strength": "متوسطة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 0.492,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -4642,7 +4680,9 @@
    "price_before_restamp": 0.497,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "GSSC",
@@ -4677,7 +4717,7 @@
    "edge_pct": 0.979,
    "name_ar": "العامة للصوامع والتخزين",
    "stop_dist_pct": 3.13,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 3,
    "rule_id_own": "ICT-OB-01",
    "setup_rule_ar": null,
@@ -4749,7 +4789,7 @@
    "support_1_strength": "متوسطة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 235.5,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -4767,7 +4807,9 @@
    "price_before_restamp": 238.48,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "HBCO",
@@ -4797,7 +4839,7 @@
    "edge_pct": 0.024,
    "name_ar": "هيبكو للاستثمارات التجارية والتنمية العقارية",
    "stop_dist_pct": 6.72,
-   "rule_tier": "مقاسة تحت العتبة",
+   "rule_tier": "measured_below",
    "_rule_rank": 0,
    "rule_id_own": "MIN-POCKET-01",
    "setup_rule_ar": null,
@@ -4868,7 +4910,7 @@
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
    "recommendation_ok": false,
-   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية",
    "price_was": 8.95,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "t1_hit": false,
@@ -4883,7 +4925,8 @@
    "target_alias_note_ar": "target_1/target_2 = نسخة من t1/t2 لحد ما الباني يتأكد (main 2026-12-31 12:51)",
    "state_ar": "شغال — السعر 9.1500 بين الوقف 8.5353 والهدف ١ 9.7700",
    "status_code": "stopped",
-   "status_ar": "موقوفة"
+   "status_ar": "موقوفة",
+   "entry_type": null
   },
   {
    "sym": "HDBK",
@@ -4916,7 +4959,7 @@
    "edge_pct": 0.825,
    "name_ar": "بنك التعمير والاسكان",
    "stop_dist_pct": 5.44,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "WYCKOFF-SOS-01",
    "setup_rule_ar": null,
@@ -4991,7 +5034,7 @@
    "support_1_strength": "قوية",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 99.52,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -5009,7 +5052,9 @@
    "price_before_restamp": 98.24,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "ICFC",
@@ -5042,7 +5087,7 @@
    "edge_pct": 0.757,
    "name_ar": "الدولية للأسمدة",
    "stop_dist_pct": 12.0,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "near_52w_high",
    "setup_rule_ar": null,
@@ -5118,7 +5163,7 @@
    "support_1_strength": "متوسطة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 29.77,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -5136,7 +5181,9 @@
    "price_before_restamp": 30.13,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "ICID",
@@ -5168,7 +5215,7 @@
    "edge_pct": 0.757,
    "name_ar": "العالمية للاستثمار والتنمية",
    "stop_dist_pct": 10.35,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "near_52w_high",
    "setup_rule_ar": null,
@@ -5240,7 +5287,7 @@
    "support_1_strength": "ضعيفة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 21.76,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -5258,7 +5305,9 @@
    "price_before_restamp": 22.23,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "ISPH",
@@ -5291,7 +5340,7 @@
    "edge_pct": 0.979,
    "name_ar": "ابن سينا فارما",
    "stop_dist_pct": 2.8,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "ICT-OB-01",
    "setup_rule_ar": null,
@@ -5367,7 +5416,7 @@
    "support_1_strength": "ضعيفة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "t1_hit": false,
    "t2_hit": false,
@@ -5384,7 +5433,9 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "JUFO",
@@ -5417,7 +5468,7 @@
    "edge_pct": 0.979,
    "name_ar": "جهينة",
    "stop_dist_pct": 2.94,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "ICT-OB-01",
    "setup_rule_ar": null,
@@ -5491,7 +5542,7 @@
    "support_1_strength": null,
    "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 21.29,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -5509,7 +5560,9 @@
    "price_before_restamp": 21.2,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "KABO",
@@ -5543,7 +5596,7 @@
    "edge_pct": 1.864,
    "name_ar": "كابو",
    "stop_dist_pct": 4.81,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 3,
    "rule_id_own": "AS-CN-FML-12",
    "merge_conflict_ar": [
@@ -5639,7 +5692,7 @@
    "support_1_strength": "متوسطة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 8.96,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -5657,7 +5710,9 @@
    "price_before_restamp": 9.35,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "waiting",
-   "status_ar": "منتظرة"
+   "status_ar": "منتظرة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "MASR",
@@ -5690,7 +5745,7 @@
    "edge_pct": 0.979,
    "name_ar": "مدينة نصر للاسكان",
    "stop_dist_pct": 2.59,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "ICT-OB-01",
    "setup_rule_ar": null,
@@ -5766,7 +5821,7 @@
    "support_1_strength": "متوسطة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 6.13,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -5784,7 +5839,9 @@
    "price_before_restamp": 6.18,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "MBSC",
@@ -5815,7 +5872,7 @@
    "edge_pct": 0.024,
    "name_ar": "مصر بنى سويف للأسمنت",
    "stop_dist_pct": 4.24,
-   "rule_tier": "مقاسة تحت العتبة",
+   "rule_tier": "measured_below",
    "_rule_rank": 0,
    "rule_id_own": "MIN-POCKET-01",
    "setup_rule_ar": null,
@@ -5889,7 +5946,7 @@
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
    "recommendation_ok": false,
-   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية",
    "price_was": 321.35,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "t1_hit": false,
@@ -5906,7 +5963,8 @@
    "price_before_restamp": 324.93,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null
   },
   {
    "sym": "MEPA",
@@ -5941,7 +5999,7 @@
    "edge_pct": 1.153,
    "name_ar": "العبوات الطبية",
    "stop_dist_pct": 8.36,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "ICT-MIT-01",
    "setup_rule_ar": null,
@@ -6016,7 +6074,7 @@
    "support_1_strength": "متوسطة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 1.31,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -6034,7 +6092,9 @@
    "price_before_restamp": 1.33,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "MHOT",
@@ -6072,7 +6132,7 @@
    "edge_pct": 1.153,
    "name_ar": "مصر للفنادق",
    "stop_dist_pct": 6.23,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "ICT-MIT-01",
    "merge_conflict_ar": [
@@ -6197,7 +6257,7 @@
    "support_1_strength": "قوية",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 16.32,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -6215,7 +6275,9 @@
    "price_before_restamp": 16.37,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "MOED",
@@ -6270,7 +6332,7 @@
    "bar_fresh": true,
    "bar_session_note_ar": "الشمعة على 2026-12-30 · آخر شمعة تداول فعلية 2026-12-30",
    "below_stop": false,
-   "rule_tier": "مش مقاسة",
+   "rule_tier": "unmeasured",
    "rule_tier_source_ar": "مفيش قياس على الفريم ده (كل القياسات على اليومي) — الصف مصنّف مش مقاسة صريح",
    "status_row": "مرفوض",
    "status_row_note_ar": "الصفوف الأسبوعية مش مقاسة على فريمها، فبقت مش مقاسة -> مرفوض: إشارة على فريم مش مقاس عليه مايصحش تتعرض كتوصية، وتظهر في المكتبة بس",
@@ -6301,7 +6363,7 @@
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
    "recommendation_ok": false,
-   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية",
    "t1_hit": false,
    "t2_hit": false,
    "stopped": false,
@@ -6317,7 +6379,8 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null
   },
   {
    "sym": "MOIL",
@@ -6350,7 +6413,7 @@
    "edge_pct": 0.757,
    "name_ar": null,
    "stop_dist_pct": 2.19,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "near_52w_high",
    "setup_rule_ar": null,
@@ -6420,7 +6483,7 @@
    "support_1_strength": "قوية",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "t1_hit": false,
    "t2_hit": false,
@@ -6435,7 +6498,9 @@
    "state_ar": "شغال — السعر 0.6850 بين الوقف 0.6700 والهدف ١ 0.6930",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "NAPR",
@@ -6468,7 +6533,7 @@
    "edge_pct": 0.979,
    "name_ar": "الوطنية للطباعة",
    "stop_dist_pct": 8.34,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "ICT-OB-01",
    "setup_rule_ar": null,
@@ -6540,7 +6605,7 @@
    "support_1_strength": "متوسطة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 41.76,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -6558,7 +6623,9 @@
    "price_before_restamp": 44.0,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "NHPS",
@@ -6605,7 +6672,7 @@
    "bar_fresh": true,
    "bar_session_note_ar": "الشمعة على 2026-12-30 · آخر شمعة تداول فعلية 2026-12-30",
    "below_stop": false,
-   "rule_tier": "مش مقاسة",
+   "rule_tier": "unmeasured",
    "rule_tier_source_ar": "مفيش قياس على الفريم ده (كل القياسات على اليومي) — الصف مصنّف مش مقاسة صريح",
    "status_row": "مرفوض",
    "status_row_note_ar": "الصفوف الأسبوعية مش مقاسة على فريمها، فبقت مش مقاسة -> مرفوض: إشارة على فريم مش مقاس عليه مايصحش تتعرض كتوصية، وتظهر في المكتبة بس",
@@ -6636,7 +6703,7 @@
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
    "recommendation_ok": false,
-   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية",
    "price_was": 57.5,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "t1_hit": false,
@@ -6653,7 +6720,8 @@
    "price_before_restamp": 57.48,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null
   },
   {
    "sym": "ODIN",
@@ -6690,7 +6758,7 @@
    "edge_pct": 0.979,
    "name_ar": "المصريين في الخارج للاستثمار والتنمية",
    "stop_dist_pct": 4.52,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 3,
    "rule_id_own": "ICT-OB-01",
    "merge_conflict_ar": [
@@ -6805,7 +6873,7 @@
    "support_1_strength": "متوسطة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 2.22,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -6823,7 +6891,9 @@
    "price_before_restamp": 2.21,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "ORAS",
@@ -6859,7 +6929,7 @@
    "edge_pct": 1.153,
    "name_ar": "اوراسكوم كونستراكشون ليميتد",
    "stop_dist_pct": 6.24,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "ICT-MIT-01",
    "merge_conflict_ar": [
@@ -6988,7 +7058,7 @@
    "support_1_strength": "قوية",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "t1_hit": false,
    "t2_hit": false,
@@ -7005,7 +7075,9 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "PHDC",
@@ -7035,7 +7107,7 @@
    "edge_pct": 0.024,
    "name_ar": "بالم هيلز",
    "stop_dist_pct": 3.17,
-   "rule_tier": "مقاسة تحت العتبة",
+   "rule_tier": "measured_below",
    "_rule_rank": 0,
    "rule_id_own": "MIN-POCKET-01",
    "setup_rule_ar": null,
@@ -7110,7 +7182,7 @@
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
    "recommendation_ok": false,
-   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية",
    "price_was": 11.04,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "t1_hit": false,
@@ -7127,7 +7199,8 @@
    "price_before_restamp": 11.05,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null
   },
   {
    "sym": "POUL",
@@ -7179,7 +7252,7 @@
    "bar_fresh": true,
    "bar_session_note_ar": "الشمعة على 2026-12-30 · آخر شمعة تداول فعلية 2026-12-30",
    "below_stop": false,
-   "rule_tier": "مش مقاسة",
+   "rule_tier": "unmeasured",
    "rule_tier_source_ar": "مفيش قياس على الفريم ده (كل القياسات على اليومي) — الصف مصنّف مش مقاسة صريح",
    "status_row": "مرفوض",
    "status_row_note_ar": "الصفوف الأسبوعية مش مقاسة على فريمها، فبقت مش مقاسة -> مرفوض: إشارة على فريم مش مقاس عليه مايصحش تتعرض كتوصية، وتظهر في المكتبة بس",
@@ -7210,7 +7283,7 @@
    "support_1_rule_ar": "مفيش قاع سوي تحت السعر باختبارين في آخر ١٤٠ شمعة",
    "price_stale": false,
    "recommendation_ok": false,
-   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية",
    "t1_hit": false,
    "t2_hit": false,
    "stopped": false,
@@ -7226,7 +7299,8 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null
   },
   {
    "sym": "QNBE",
@@ -7259,7 +7333,7 @@
    "edge_pct": 0.979,
    "name_ar": "بنك قطر الوطني الاهلي",
    "stop_dist_pct": 2.8,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "ICT-OB-01",
    "setup_rule_ar": null,
@@ -7329,7 +7403,7 @@
    "support_1_strength": "قوية",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "t1_hit": false,
    "t2_hit": false,
@@ -7346,7 +7420,9 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "RREI",
@@ -7396,7 +7472,7 @@
    "bar_fresh": true,
    "bar_session_note_ar": "الشمعة على 2026-12-30 · آخر شمعة تداول فعلية 2026-12-30",
    "below_stop": false,
-   "rule_tier": "مش مقاسة",
+   "rule_tier": "unmeasured",
    "rule_tier_source_ar": "مفيش قياس على الفريم ده (كل القياسات على اليومي) — الصف مصنّف مش مقاسة صريح",
    "status_row": "مرفوض",
    "status_row_note_ar": "الصفوف الأسبوعية مش مقاسة على فريمها، فبقت مش مقاسة -> مرفوض: إشارة على فريم مش مقاس عليه مايصحش تتعرض كتوصية، وتظهر في المكتبة بس",
@@ -7427,7 +7503,7 @@
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
    "recommendation_ok": false,
-   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية",
    "t1_hit": false,
    "t2_hit": false,
    "stopped": false,
@@ -7443,7 +7519,8 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null
   },
   {
    "sym": "SWDY",
@@ -7494,7 +7571,7 @@
    "bar_fresh": true,
    "bar_session_note_ar": "الشمعة على 2026-12-30 · آخر شمعة تداول فعلية 2026-12-30",
    "below_stop": false,
-   "rule_tier": "مش مقاسة",
+   "rule_tier": "unmeasured",
    "rule_tier_source_ar": "مفيش قياس على الفريم ده (كل القياسات على اليومي) — الصف مصنّف مش مقاسة صريح",
    "status_row": "مرفوض",
    "status_row_note_ar": "الصفوف الأسبوعية مش مقاسة على فريمها، فبقت مش مقاسة -> مرفوض: إشارة على فريم مش مقاس عليه مايصحش تتعرض كتوصية، وتظهر في المكتبة بس",
@@ -7525,7 +7602,7 @@
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
    "recommendation_ok": false,
-   "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية",
    "price_was": 111.06,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "t1_hit": false,
@@ -7542,7 +7619,8 @@
    "price_before_restamp": 110.93,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null
   },
   {
    "sym": "TALM",
@@ -7577,7 +7655,7 @@
    "edge_pct": 0.979,
    "name_ar": "تعليم لخدمات الإدارة",
    "stop_dist_pct": 3.22,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 3,
    "rule_id_own": "ICT-OB-01",
    "setup_rule_ar": null,
@@ -7649,7 +7727,7 @@
    "support_1_strength": "قوية",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 19.75,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -7667,7 +7745,9 @@
    "price_before_restamp": 19.85,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "TWSA",
@@ -7698,7 +7778,7 @@
    "edge_pct": 0.979,
    "name_ar": "توسع للتخصيم",
    "stop_dist_pct": 20.25,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "ICT-OB-01",
    "setup_rule_ar": null,
@@ -7770,7 +7850,7 @@
    "support_1_strength": "متوسطة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "price_was": 8.78,
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
@@ -7788,7 +7868,9 @@
    "price_before_restamp": 8.84,
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "WATP",
@@ -7820,7 +7902,7 @@
    "edge_pct": 1.153,
    "name_ar": "الحديثة للمواد العازلة",
    "stop_dist_pct": 12.0,
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "_rule_rank": 0,
    "rule_id_own": "ICT-MIT-01",
    "setup_rule_ar": null,
@@ -7892,7 +7974,7 @@
    "support_1_strength": "ضعيفة",
    "support_1_rule_ar": "أقرب قاع سوي تحت السعر باختبارين متمايزين على الأقل — نافذة ١٤٠ شمعة · تسامح ±١٫٢٪ · فاصل ١٠ جلسات",
    "price_stale": false,
-   "recommendation_ok": false,
+   "recommendation_ok": true,
    "recommendation_blocked_ar": "البوابة مش محسوبة — هندسة الأسعار ناقصة لجلسة 2026-12-31",
    "t1_hit": false,
    "t2_hit": false,
@@ -7907,7 +7989,9 @@
    "state_ar": "شغال — السعر 35.0100 بين الوقف 31.8824 والهدف ١ 40.0000",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "stopped",
-   "status_ar": "موقوفة"
+   "status_ar": "موقوفة",
+   "entry_type": "next_open",
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "CERA",
@@ -7924,7 +8008,7 @@
    "t1": 1.08,
    "t2": 1.31,
    "bar_asof": "2026-12-31",
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "rule_id": "WYCKOFF-SOS-01",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -7943,7 +8027,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "recommendation_ok": true,
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "IFAP",
@@ -7960,7 +8047,7 @@
    "t1": 18.39,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "darvas_box",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -7979,7 +8066,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "TMGH",
@@ -7995,7 +8085,7 @@
    "t1": 89.0,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "ICT-OB-01",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -8014,7 +8104,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "SUGR",
@@ -8029,7 +8122,7 @@
    "t1": 63.0,
    "t2": 64.44,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب weekly (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -8048,7 +8141,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "COSG",
@@ -8063,7 +8159,7 @@
    "t1": 1.68,
    "t2": 1.735,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب weekly (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "t1_hit",
@@ -8082,7 +8178,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "t1_hit",
-   "status_ar": "حققت هدف ١"
+   "status_ar": "حققت هدف ١",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "ARAB",
@@ -8097,7 +8196,7 @@
    "t1": 0.3206,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب weekly (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -8116,7 +8215,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "AJWA",
@@ -8131,7 +8233,7 @@
    "t1": 327.7,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب weekly (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -8150,7 +8252,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "LCSW",
@@ -8165,7 +8270,7 @@
    "t1": 31.93,
    "t2": 32.5,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب weekly (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "waiting",
@@ -8184,7 +8289,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "waiting",
-   "status_ar": "منتظرة"
+   "status_ar": "منتظرة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "DCRC",
@@ -8199,7 +8307,7 @@
    "t1": 56.0,
    "t2": 60.0,
    "bar_asof": "2026-12-30",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب weekly (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "stopped",
@@ -8216,7 +8324,10 @@
    "state_ar": "شغال — السعر 55.0000 بين الوقف 48.4000 والهدف ١ 56.0000",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "stopped",
-   "status_ar": "موقوفة"
+   "status_ar": "موقوفة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "AREH",
@@ -8232,7 +8343,7 @@
    "t1": 1.13,
    "t2": 1.17,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب weekly (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "t1_hit",
@@ -8251,7 +8362,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "t1_hit",
-   "status_ar": "حققت هدف ١"
+   "status_ar": "حققت هدف ١",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "MENA",
@@ -8266,7 +8380,7 @@
    "t1": 6.46,
    "t2": 7.05,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب weekly (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "t1_hit",
@@ -8285,7 +8399,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "t1_hit",
-   "status_ar": "حققت هدف ١"
+   "status_ar": "حققت هدف ١",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "EGTS",
@@ -8301,7 +8418,7 @@
    "t1": 12.9,
    "t2": 14.45,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب weekly (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "t1_hit",
@@ -8320,7 +8437,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "t1_hit",
-   "status_ar": "حققت هدف ١"
+   "status_ar": "حققت هدف ١",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "AMOC",
@@ -8336,7 +8456,7 @@
    "t1": 11.08,
    "t2": 11.9,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب weekly (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "t1_hit",
@@ -8355,7 +8475,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "t1_hit",
-   "status_ar": "حققت هدف ١"
+   "status_ar": "حققت هدف ١",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "AMPI",
@@ -8372,7 +8495,7 @@
    "t1": 2.88,
    "t2": 3.0175,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب weekly (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "waiting",
@@ -8391,7 +8514,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "waiting",
-   "status_ar": "منتظرة"
+   "status_ar": "منتظرة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "GMCI",
@@ -8406,7 +8532,7 @@
    "t1": 1.517,
    "t2": 1.596,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب weekly (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "waiting",
@@ -8425,7 +8551,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "waiting",
-   "status_ar": "منتظرة"
+   "status_ar": "منتظرة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "ELSH",
@@ -8440,7 +8569,7 @@
    "t1": 10.792,
    "t2": 11.85,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب weekly (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "waiting",
@@ -8459,7 +8588,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "waiting",
-   "status_ar": "منتظرة"
+   "status_ar": "منتظرة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "AMPI",
@@ -8475,7 +8607,7 @@
    "t1": 3.1,
    "t2": 4.07,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب breakout-retest (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -8494,7 +8626,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "TWSA",
@@ -8508,7 +8643,7 @@
    "t1": 12.0,
    "t2": 15.15,
    "bar_asof": "2026-12-31",
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "rule_id": "ICT-OB-01",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب breakout-retest (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -8527,7 +8662,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "recommendation_ok": true,
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "TAQA",
@@ -8547,7 +8685,7 @@
    "t1": 14.35,
    "t2": 14.78,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب breakout-retest (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "t1_hit",
@@ -8566,7 +8704,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "t1_hit",
-   "status_ar": "حققت هدف ١"
+   "status_ar": "حققت هدف ١",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "COSG",
@@ -8581,7 +8722,7 @@
    "t1": 1.68,
    "t2": 1.735,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب breakout-retest (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "t1_hit",
@@ -8600,7 +8741,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "t1_hit",
-   "status_ar": "حققت هدف ١"
+   "status_ar": "حققت هدف ١",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "ELEC",
@@ -8615,7 +8759,7 @@
    "t1": 1.1143,
    "t2": 1.2223,
    "bar_asof": "2026-12-31",
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "rule_id": "ICT-OB-01",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب breakout-retest (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -8634,7 +8778,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "recommendation_ok": true,
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "ICID",
@@ -8648,7 +8795,7 @@
    "t1": 24.3533,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "rule_id": "near_52w_high",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب breakout-retest (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -8667,7 +8814,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "recommendation_ok": true,
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "KABO",
@@ -8681,7 +8831,7 @@
    "t1": 9.85,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "rule_id": "AS-CN-FML-12",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب breakout-retest (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "waiting",
@@ -8700,7 +8850,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "waiting",
-   "status_ar": "منتظرة"
+   "status_ar": "منتظرة",
+   "entry_type": "next_open",
+   "recommendation_ok": true,
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "MHOT",
@@ -8715,7 +8868,7 @@
    "t1": 17.0,
    "t2": 17.3,
    "bar_asof": "2026-12-31",
-   "rule_tier": "مقاسة ومعدّية",
+   "rule_tier": "measured_pass",
    "rule_id": "ICT-MIT-01",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب breakout-retest (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -8734,7 +8887,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "recommendation_ok": true,
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "RAYA",
@@ -8750,7 +8906,7 @@
    "t1": 6.23,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب tracking (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "t1_hit",
@@ -8769,7 +8925,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "t1_hit",
-   "status_ar": "حققت هدف ١"
+   "status_ar": "حققت هدف ١",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "VALU",
@@ -8787,7 +8946,7 @@
    "t1": 10.1361,
    "t2": 11.1565,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب usd (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "plan_usd": {
@@ -8825,7 +8984,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "FTNS",
@@ -8841,7 +9003,7 @@
    "t1": 0.926,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "inside_break",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -8857,7 +9019,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "DOMT",
@@ -8873,7 +9038,7 @@
    "t1": 26.35,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "inside_break",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -8889,7 +9054,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "CEFM",
@@ -8905,7 +9073,7 @@
    "t1": 125.71,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "inside_break",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "waiting",
@@ -8921,7 +9089,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "waiting",
-   "status_ar": "منتظرة"
+   "status_ar": "منتظرة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "FWRY",
@@ -8938,7 +9109,7 @@
    "t1": 19.16,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "inside_break",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -8954,7 +9125,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "ISMA",
@@ -8970,7 +9144,7 @@
    "t1": 21.49,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "inside_break",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -8986,7 +9160,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "CCRS",
@@ -9002,7 +9179,7 @@
    "t1": 2.7,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "inside_break",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -9018,7 +9195,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "MOSC",
@@ -9034,7 +9214,7 @@
    "t1": 283.5,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "inside_break",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -9050,7 +9230,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "ALUM",
@@ -9066,7 +9249,7 @@
    "t1": 20.25,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "inside_break",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -9082,7 +9265,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "ASPI",
@@ -9098,7 +9284,7 @@
    "t1": 0.33,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "inside_break",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -9114,7 +9300,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "CNFN",
@@ -9131,7 +9320,7 @@
    "t1": 4.16,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "inside_break",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -9147,7 +9336,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "SCFM",
@@ -9163,7 +9355,7 @@
    "t1": 198.8,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "inside_break",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -9179,7 +9371,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "MOIN",
@@ -9195,7 +9390,7 @@
    "t1": 28.8,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "inside_break",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -9211,7 +9406,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "MILS",
@@ -9227,7 +9425,7 @@
    "t1": 133.4,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "inside_break",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "waiting",
@@ -9243,7 +9441,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "waiting",
-   "status_ar": "منتظرة"
+   "status_ar": "منتظرة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "BINV",
@@ -9260,7 +9461,7 @@
    "t1": 52.98,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "inside_break",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -9276,7 +9477,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "PRDC",
@@ -9292,7 +9496,7 @@
    "t1": 6.79,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "inside_break",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status": "running",
@@ -9308,7 +9512,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "NIPH",
@@ -9338,7 +9545,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "recommendation_ok": true,
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "ALEX",
@@ -9366,7 +9576,10 @@
    "state_ar": "شغال — السعر 19.0000 بين الوقف 15.9875 والهدف ١ 20.3500",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": "next_open",
+   "recommendation_ok": true,
+   "entry_rule_ar": "الدخول = افتتاح جلسة الأحد ٣/١ (مش قابل للتنفيذ بعد الإغلاق — التوصية نفسها)"
   },
   {
    "sym": "ACAMD",
@@ -9396,7 +9609,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "COMI",
@@ -9428,7 +9644,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "EASB",
@@ -9458,7 +9677,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "EGREF",
@@ -9488,7 +9710,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "waiting",
-   "status_ar": "منتظرة"
+   "status_ar": "منتظرة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "FNAR",
@@ -9516,7 +9741,10 @@
    "state_ar": "شغال — السعر 9.7400 بين الوقف 8.6007 والهدف ١ 10.2000",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "NAHO",
@@ -9544,7 +9772,10 @@
    "state_ar": "شغال — السعر 0.1240 بين الوقف 0.1180 والهدف ١ 0.1270",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "ORWE",
@@ -9577,7 +9808,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "t1_hit",
-   "status_ar": "حققت هدف ١"
+   "status_ar": "حققت هدف ١",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "RAKT",
@@ -9608,7 +9842,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "waiting",
-   "status_ar": "منتظرة"
+   "status_ar": "منتظرة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "SPMD",
@@ -9638,7 +9875,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "SVCE",
@@ -9668,7 +9908,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "UEGC",
@@ -9698,7 +9941,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "WKOL",
@@ -9728,7 +9974,10 @@
    "price_source": "symbols-canonical.json (إغلاق 2026-12-31 من quotes)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "AMIA",
@@ -9745,13 +9994,16 @@
    "t1": 15.9,
    "t2": 16.56,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "maru",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب strongest (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "EAST",
@@ -9768,13 +10020,16 @@
    "t1": 34.5,
    "t2": 35.3,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "maru",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب strongest (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "GOUR",
@@ -9791,13 +10046,16 @@
    "t1": 13.96,
    "t2": 14.66,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "maru",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب strongest (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "OLFI",
@@ -9814,13 +10072,16 @@
    "t1": 21.8,
    "t2": 22.3,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "CMB-02",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب strongest (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "SDTI",
@@ -9839,13 +10100,16 @@
    "t1": 97.96,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "AS-CN-FML-12",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب strongest (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "MFPC",
@@ -9861,13 +10125,16 @@
    "t1": 38.8,
    "t2": 39.762,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "maru",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "EDFM",
@@ -9884,13 +10151,16 @@
    "t1": 410.0,
    "t2": 425.0,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "darvas_box",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "INFI",
@@ -9906,13 +10176,16 @@
    "t1": 168.0,
    "t2": 174.0,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "darvas_box",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "MPCO",
@@ -9927,13 +10200,16 @@
    "t1": 2.56,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "darvas_box",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "VLMRA",
@@ -9948,13 +10224,16 @@
    "t1": 26.2,
    "t2": 26.66,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "darvas_box",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "ACGC",
@@ -9972,13 +10251,16 @@
    "t1": 14.7,
    "t2": 16.09,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "MIN-CHEAT-01",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "BONY",
@@ -9994,13 +10276,16 @@
    "t1": 4.57,
    "t2": 4.736,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "MIN-CHEAT-01",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "GIHD",
@@ -10016,13 +10301,16 @@
    "t1": 62.19,
    "t2": 65.5,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "MIN-CHEAT-01",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب explosion (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "APSW",
@@ -10036,13 +10324,16 @@
    "t1": 8.27,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "double_bottom",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب models (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "waiting",
    "status": "waiting",
-   "status_ar": "منتظرة"
+   "status_ar": "منتظرة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "CANA",
@@ -10056,13 +10347,16 @@
    "t1": 33.43,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "double_bottom",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب models (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "waiting",
    "status": "waiting",
-   "status_ar": "منتظرة"
+   "status_ar": "منتظرة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "CCAP",
@@ -10076,13 +10370,16 @@
    "t1": 6.873,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "double_bottom",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب models (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "waiting",
    "status": "waiting",
-   "status_ar": "منتظرة"
+   "status_ar": "منتظرة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "CSAG",
@@ -10096,13 +10393,16 @@
    "t1": 43.0,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "double_bottom",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب models (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "waiting",
    "status": "waiting",
-   "status_ar": "منتظرة"
+   "status_ar": "منتظرة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "EXPA",
@@ -10116,13 +10416,16 @@
    "t1": 14.0835,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "double_bottom",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب models (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "NCCW",
@@ -10136,13 +10439,16 @@
    "t1": 6.6333,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "double_bottom",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب models (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "waiting",
    "status": "waiting",
-   "status_ar": "منتظرة"
+   "status_ar": "منتظرة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "PRMH",
@@ -10157,7 +10463,7 @@
    "t1": 2.3998,
    "t2": 2.6476,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب usd (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "entry_usd": 0.03846,
@@ -10167,7 +10473,10 @@
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "ABUK",
@@ -10187,7 +10496,10 @@
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "AMER",
@@ -10207,7 +10519,10 @@
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "DSCW",
@@ -10227,7 +10542,10 @@
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "GPIM",
@@ -10247,7 +10565,10 @@
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "GRCA",
@@ -10267,7 +10588,10 @@
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "ISMQ",
@@ -10287,7 +10611,10 @@
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "RACC",
@@ -10307,7 +10634,10 @@
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "ROTO",
@@ -10327,7 +10657,10 @@
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "OCPH",
@@ -10347,7 +10680,10 @@
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "AREH",
@@ -10362,13 +10698,16 @@
    "t1": 1.68,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب breakout-retest (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "IFAP",
@@ -10383,13 +10722,16 @@
    "t1": 19.22,
    "t2": 20.99,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب breakout-retest (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "TAQA",
@@ -10404,13 +10746,16 @@
    "t1": 16.99,
    "t2": 18.3,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب breakout-retest (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "EFIH",
@@ -10425,13 +10770,16 @@
    "t1": 26.18,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب breakout-retest (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "MPCO",
@@ -10446,13 +10794,16 @@
    "t1": 2.56,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": null,
    "added_from_tab_ar": "الصف اتضاف للكون من تاب breakout-retest (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "price_source_ar": "symbols-canonical.json — إغلاق جلسة 2026-12-31",
    "status_code": "stopped",
    "status": "stopped",
-   "status_ar": "موقوفة"
+   "status_ar": "موقوفة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "INFI",
@@ -10466,12 +10817,15 @@
    "t1": 178.25,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "ICT-MIT-01",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب weekly (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "EDFM",
@@ -10485,12 +10839,15 @@
    "t1": 465.0,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "ICT-OB-01",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب weekly (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "ELWA",
@@ -10504,12 +10861,15 @@
    "t1": 1.38,
    "t2": 1.54,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "maru",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب weekly (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "MFPC",
@@ -10523,12 +10883,15 @@
    "t1": 45.0,
    "t2": 49.516,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "maru",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب weekly (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "ORWE",
@@ -10542,12 +10905,15 @@
    "t1": 29.41,
    "t2": 35.12,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "maru",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب weekly (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "HDBK",
@@ -10561,12 +10927,15 @@
    "t1": 124.0,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "inside_break",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب weekly (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "EAST",
@@ -10580,12 +10949,15 @@
    "t1": 39.0,
    "t2": 41.66,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "triple_bottom",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب weekly (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "COMI",
@@ -10599,12 +10971,15 @@
    "t1": 142.8,
    "t2": null,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "maru",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب weekly (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   },
   {
    "sym": "FTNS",
@@ -10618,12 +10993,15 @@
    "t1": 1.21,
    "t2": 1.42,
    "bar_asof": "2026-12-31",
-   "rule_tier": null,
+   "rule_tier": "unmeasured",
    "rule_id": "inside_break",
    "added_from_tab_ar": "الصف اتضاف للكون من تاب weekly (main 2026-12-31 11:59: الكون = اتحاد مصادر التابات)",
    "status_code": "running",
    "status": "running",
-   "status_ar": "شغالة"
+   "status_ar": "شغالة",
+   "entry_type": null,
+   "recommendation_ok": false,
+   "recommendation_blocked_ar": "قاعدته تحت العتبة أو غير مقاسة — مش توصية"
   }
  ],
  "price_stale_n": 0,
@@ -10976,5 +11354,15 @@
  "bar_asof_mixed": false,
  "plan_levels_asof": "2026-12-30",
  "refresh_note_ar": "الأسعار محدّثة على إغلاق 31/12 من bars-lite · خطط الصفوف (entry/stop/targets) من جلسة 30/12 زي ما هي — محدّثة السعر مش الخط.",
- "bar_asof_counts_note_ar": "كل الصفوف أسعارها مطابقة لإغلاق 31/12 (صفر فرق بعد التحديث) — العدّاد بعدد الصفوف لا بعدد اللي اتغيّر."
+ "bar_asof_counts_note_ar": "كل الصفوف أسعارها مطابقة لإغلاق 31/12 (صفر فرق بعد التحديث) — العدّاد بعدد الصفوف لا بعدد اللي اتغيّر.",
+ "recommendation_ok_n": 43,
+ "rule_tier_counts": {
+  "measured_pass": 43,
+  "unmeasured": 78,
+  "measured_below": 25,
+  "measured_negative": 1
+ },
+ "library_file": "strategy-library.json",
+ "library_file_md5": "d1f77555fe9ee51097bf4f683ba9558a",
+ "library_fingerprint_note_ar": "library_md5 = البصمة المرجعية اللي المكتبة بتكتبها جوه ملفها (ad6d5a91) · library_file_md5 = md5 بايتات الملف المنشور strategy-library.json (d1f77555). الاتنين مختلفين بالتصميم: الأولى بصمة محتوى المكتبة، والتانية بصمة الملف."
 }

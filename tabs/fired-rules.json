@@ -10,7 +10,7 @@
   "revision": 73,
   "session": "2026-12-30"
  },
- "fires_source": "bars-lite-2026-12-30 + strategy-library.json (٩ قواعد نشطة=٣٧)",
+ "fires_source": "شموع حتى 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars + strategy-library.json v73 (md5 7d35c346)",
  "purpose_ar": "فيد fired_rules لكل صف: أنهي قاعدة فعّلت الصف، مقسومة موجب/سالب، وعلامة negative_only.",
  "polarity_rule_ar": "positive = حافة > 0 و t ≥ 2 · negative = حافة ≤ 0 · below_threshold = حافة موجبة بس t < 2",
  "counts": {
@@ -3663,7 +3663,7 @@
    "no_fired_rule_reason_ar": null
   }
  ],
- "note_ar": "الرموز الدولارية (١٦) مستبعدة. مصدر الإشارات: بناء ٣٠ على bars-lite-2026-12-30.",
+ "note_ar": "الرموز الدولارية مستبعدة. مصدر الإشارات: شموع حتى 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars — نفس شموع التابات في نفس البناء.",
  "tag_counts": {
   "confirmed_n": 30,
   "candidate_n": 41,
@@ -3671,9 +3671,9 @@
  },
  "tag_counter_ar": "مؤكد 30 · مرشح 41 · غير مقاس 0",
  "tag_rule_ar": "مؤكد = قاعدة واحدة على الأقل عدّت البوابة (حافة > ٠ · t ≥ ٢ · n ≥ 300) · مرشح = فاير بقواعد تحت البوابة أو سالبة · غير مقاس = قواعده بلا قياس. مفيش صف اتشال.",
- "generator": "mk_feeds30.py",
+ "generator": "mk_feeds.py",
  "generator_agent": "agent-01MABVV7SK0CMCMQTPGSZDTD0J",
- "build_id": "bc23a582a042",
+ "build_id": "c02ebceeb4f4",
  "bar_asof": "2026-12-31",
  "schema_ar": "schema_ar: sym · name_ar · frame · rule_id · entry · stop · t1 · rr1 · price · price_basis · price_asof · price_symbol · direction (long|short) · fired_rules[] (rule_id · name_ar · edge_pct · t · n · gate · expression) · tag (مؤكد|مرشح|غير مقاس) · tag_reason_ar · rank. كل صف اتجاهه long إلا لو مكتوب غير كده."
 }

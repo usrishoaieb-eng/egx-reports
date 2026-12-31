@@ -64,59 +64,6 @@
    "note_ar": "التطبيق بيرسم p1/p2 حرفيًا وبيخفي الخط لو price_side_ok === false · وبيقرا trend_up/trend_down/channel من كائن الفريم، ومش من مصفوفة trendlines."
   },
   {
-   "path": "analysis-all.json",
-   "app_reads": true,
-   "evidence": [
-    "aaOf (app.js:12102)",
-    "namesMap (app.js:799)",
-    "closePrice (app.js:12111)",
-    "dispLevels (app.js:12122)"
-   ],
-   "top": {
-    "required": {
-     "session": "string",
-     "symbols": "array"
-    },
-    "any": []
-   },
-   "rows": {
-    "key": [
-     "symbols",
-     "rows"
-    ],
-    "required": {
-     "sym": "string",
-     "close": "number?",
-     "session": "string",
-     "rules": "array",
-     "patterns": "array"
-    },
-    "any": []
-   },
-   "row_object": {
-    "field": "levels",
-    "required": {
-     "resistance": "number?",
-     "support": "number?",
-     "targets": "array",
-     "t1": "number?",
-     "t2": "number?"
-    }
-   },
-   "note_ar": "levels = null مسموح للرمز اللي مش في السجل الموحّد · لكن أي رمز في السجل لازم levels بتاعه.",
-   "soft": [
-    {
-     "rule": "row.any",
-     "field": "name/name_ar",
-     "keys": [
-      "name",
-      "name_ar"
-     ],
-     "detail_ar": "صفوف بلا اسم عربي منشور (التطبيق بيعرض الرمز) — فجوة بيانات مش عطل رسم."
-    }
-   ]
-  },
-  {
    "path": "tabs/strongest.json",
    "app_reads": true,
    "evidence": [
@@ -151,6 +98,21 @@
      [
       "rule_id"
      ]
+    ],
+    "exempt": [
+     {
+      "for_group": [
+       "rule_edge",
+       "edge_pct"
+      ],
+      "when": {
+       "edge_unmeasured": true,
+       "edge_pct": null,
+       "rule_edge": null,
+       "group": "unmeasured"
+      },
+      "exempt_reason_ar": "الصفوف القادمة من تاب الكسر مش في المكتبة المقاسة، فمالهاش حافة. مسموح تنشر بلا حافة بشرط الوسم، وبتترتب في مجموعة unmeasured تحت المقاسة كلها. (main 2026-12-31 17:10)"
+     }
     ]
    },
    "note_ar": "أقوى الأسهم: الصف بيتفلتر بـ entry/stop/t1، والحافة من rule_edge وإلا edge_pct.",

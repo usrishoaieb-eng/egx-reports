@@ -1,0 +1,217 @@
+{
+ "kind": "feeds-ownership-plan",
+ "v": 1,
+ "generated_at": "2026-12-31T21:18:00+02:00",
+ "generator": "audit (postclose_all.py + writer grep)",
+ "owner": "ناشر الفيدات",
+ "feeds_n": 34,
+ "with_generator_n": 33,
+ "without_evidence_n": 1,
+ "rule_ar": "كل فيد حيّ لازم مولّد مسمّى ومالك. evidence = السكربت بيكتب الملف فعلاً (json.dump/open على اسمه). proposed = الاسم مبني على قراءة الكود ومحتاج تأكيد صاحبه قبل ما يتسجل في الريجستري.",
+ "rows": [
+  {
+   "path": "activity-watch.json",
+   "generator": "build_activity_watch.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "evidence"
+  },
+  {
+   "path": "analysis-library.json",
+   "generator": "build_analysis_all_29.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "proposed"
+  },
+  {
+   "path": "app-version-maqsoura.json",
+   "generator": "publish_apk.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "proposed"
+  },
+  {
+   "path": "bearish-flags.json",
+   "generator": "build_bearish_flags.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "evidence"
+  },
+  {
+   "path": "breadth.json",
+   "generator": "build_breadth.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "proposed"
+  },
+  {
+   "path": "engine-config.json",
+   "generator": "build_engine_config.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "proposed"
+  },
+  {
+   "path": "events.json",
+   "generator": "build_staleness.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "proposed"
+  },
+  {
+   "path": "feed-light.json",
+   "generator": "build_feed_light.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "evidence"
+  },
+  {
+   "path": "fired-rules.json",
+   "generator": "build_fired_rules.py",
+   "owner": "وكيل المكتبة",
+   "confidence": "evidence — صاحبه وكيل المكتبة (main 21:16)"
+  },
+  {
+   "path": "index-analysis.json",
+   "generator": "build_index_analysis.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "proposed"
+  },
+  {
+   "path": "index.json",
+   "generator": "update_index_tabs.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "evidence"
+  },
+  {
+   "path": "last-session-result.json",
+   "generator": "build_last_session_result_feed.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "evidence"
+  },
+  {
+   "path": "levels-4h.json",
+   "generator": "build_levels_4h.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "evidence"
+  },
+  {
+   "path": "macd.json",
+   "generator": "build_rsi_macd.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "evidence"
+  },
+  {
+   "path": "market-index.json",
+   "generator": "build_market_index.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "evidence"
+  },
+  {
+   "path": "news.json",
+   "generator": "mk_news.py",
+   "owner": "وكيل الأخبار",
+   "confidence": "proposed"
+  },
+  {
+   "path": "pattern-library.json",
+   "generator": "mk_feeds.py",
+   "owner": "وكيل المكتبة",
+   "confidence": "proposed — نفس مولّد frames-summary"
+  },
+  {
+   "path": "pattern-points.json",
+   "generator": "build_pattern_points.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "evidence"
+  },
+  {
+   "path": "performance.json",
+   "generator": "build_staleness.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "proposed"
+  },
+  {
+   "path": "reports.json",
+   "generator": "build_reports_index.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "proposed"
+  },
+  {
+   "path": "rights.json",
+   "generator": "build_rights.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "proposed"
+  },
+  {
+   "path": "rrg-leaders.json",
+   "generator": "build_staleness.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "proposed"
+  },
+  {
+   "path": "rsi-14.json",
+   "generator": "build_rsi_macd.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "evidence"
+  },
+  {
+   "path": "scan-depth.json",
+   "generator": "build_scan_depth.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "evidence"
+  },
+  {
+   "path": "sector-map.json",
+   "generator": null,
+   "owner": "غير محدد",
+   "confidence": "مفيش دليل"
+  },
+  {
+   "path": "session-learning.json",
+   "generator": "build_session_learning.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "evidence"
+  },
+  {
+   "path": "short-candidates.json",
+   "generator": "build_staleness.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "proposed — مفيش سكربت محلي بيذكر الاسم"
+  },
+  {
+   "path": "staleness.json",
+   "generator": "build_staleness.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "proposed"
+  },
+  {
+   "path": "strategy-rules.json",
+   "generator": "build_strategy_library.py",
+   "owner": "وكيل المكتبة",
+   "confidence": "proposed"
+  },
+  {
+   "path": "symbol-flags.json",
+   "generator": "build_symbols_canonical.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "proposed"
+  },
+  {
+   "path": "tabs/breakout-retest-stats.json",
+   "generator": "build_class_history.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "proposed"
+  },
+  {
+   "path": "trends.json",
+   "generator": "build_trends.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "evidence"
+  },
+  {
+   "path": "volume-profile.json",
+   "generator": "build_volume_profile.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "evidence"
+  },
+  {
+   "path": "weekly-bars.json",
+   "generator": "build_weekly_bars.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "evidence"
+  }
+ ]
+}

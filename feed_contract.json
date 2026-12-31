@@ -110,7 +110,6 @@
      "sym": "string",
      "entry": "number",
      "stop": "number",
-     "t1": "number",
      "direction": "string"
     },
     "any": [
@@ -135,6 +134,14 @@
        "group": "unmeasured"
       },
       "exempt_reason_ar": "الصفوف القادمة من تاب الكسر مش في المكتبة المقاسة، فمالهاش حافة. مسموح تنشر بلا حافة بشرط الوسم، وبتترتب في مجموعة unmeasured تحت المقاسة كلها. (main 2026-12-31 17:10)"
+     }
+    ],
+    "row_conditional": [
+     {
+      "if_null": "t1",
+      "then_present": [
+       "t1_reason_ar"
+      ]
      }
     ]
    },
@@ -167,7 +174,6 @@
      "frame": "string",
      "entry": "number",
      "stop": "number",
-     "t1": "number?",
      "direction": "string"
     },
     "any": [
@@ -176,6 +182,15 @@
       "state_ar",
       "signal"
      ]
+    ],
+    "exempt": [],
+    "row_conditional": [
+     {
+      "if_null": "t1",
+      "then_present": [
+       "t1_reason_ar"
+      ]
+     }
     ]
    },
    "note_ar": "الحالة بتتقرا من status أو state_ar أو signal — واحدة منهم لازم تكون موجودة.",
@@ -214,7 +229,6 @@
      "sym": "string",
      "frame": "string",
      "stop": "number",
-     "t1": "number",
      "direction": "string"
     },
     "any": [
@@ -226,6 +240,15 @@
       "status",
       "state_ar"
      ]
+    ],
+    "exempt": [],
+    "row_conditional": [
+     {
+      "if_null": "t1",
+      "then_present": [
+       "t1_reason_ar"
+      ]
+     }
     ]
    },
    "note_ar": "قسم التكوين: الدخول من entry أو trigger_price.",
@@ -254,7 +277,6 @@
      "sym": "string",
      "entry": "number",
      "stop": "number",
-     "t1": "number",
      "rule_id": "string",
      "direction": "string"
     },
@@ -263,6 +285,15 @@
       "rule_edge",
       "edge_pct"
      ]
+    ],
+    "exempt": [],
+    "row_conditional": [
+     {
+      "if_null": "t1",
+      "then_present": [
+       "t1_reason_ar"
+      ]
+     }
     ]
    },
    "empty_ok": false,
@@ -328,7 +359,6 @@
     "required": {
      "entry": "number",
      "stop": "number",
-     "t1": "number",
      "direction": "string"
     },
     "any": [
@@ -344,6 +374,15 @@
       "edge_pt",
       "edge_pct"
      ]
+    ],
+    "exempt": [],
+    "row_conditional": [
+     {
+      "if_null": "t1",
+      "then_present": [
+       "t1_reason_ar"
+      ]
+     }
     ]
    },
    "note_ar": "الانفجارية: التطبيق بيقبل مرادفات كتير للاحتمال والقاعدة، فالمطلوب هو واحد من كل مجموعة.",
@@ -374,10 +413,18 @@
      "frame": "string",
      "entry": "number",
      "stop": "number",
-     "t1": "number",
      "bar_asof": "string"
     },
-    "any": []
+    "any": [],
+    "exempt": [],
+    "row_conditional": [
+     {
+      "if_null": "t1",
+      "then_present": [
+       "t1_reason_ar"
+      ]
+     }
+    ]
    },
    "note_ar": "الكانونيكال هو مرجع التوصيات · أي صف بلا entry/stop/t1 مش خطة."
   },
@@ -741,13 +788,21 @@
      "frame": "string",
      "entry": "number",
      "stop": "number",
-     "t1": "number",
      "direction": "string"
     },
     "any": [
      [
       "rule_id"
      ]
+    ],
+    "exempt": [],
+    "row_conditional": [
+     {
+      "if_null": "t1",
+      "then_present": [
+       "t1_reason_ar"
+      ]
+     }
     ]
    },
    "note_ar": "قراءة الفريمات: frameLines بتبني سطر لكل فريم من x.frame — صف بلا frame مايظهرش في صفحة السهم.",
@@ -757,5 +812,6 @@
  "multi_array_rule_ar": "أي ملف فيه أكتر من مفتاح مصفوفة من (rows · patterns · picks · items · symbols · feeds) لازم كلهم يكونوا متطابقين بالحرف — لأن [] في جافاسكريبت truthy، فأي قارئ بياخد مفتاح فاضي بيقرا صفر صف (main 30/12 17:46).",
  "no_in_place_edit_rule_ar": "ممنوع تعديل فيد منشور في مكانه. أي تغيير = إعادة بناء من المولّد، والعدّادات تتحدّث من الصفوف. التعديل في المكان بيسيب الهيدر والصفوف متخالفين.",
  "symbol_field_names_ar": "أسماء حقل الرمز المقبولة: sym · symbol · code · ticker. المولّدات الجديدة تستخدم symbol · الفيدات القديمة تفضل زي ما هي · تغيير اسم حقل في فيد منشور ممنوع.",
- "counter_rule_ar": "أي عدّاد بيوصف صفوف التاب (rows_n · class_counts · frame_counts · status_counts) مجموعه لازم يساوي عدد الصفوف. أي عدّاد لمسح أوسع اسمه يبدأ scan_ أو يشرح نطاقه."
+ "counter_rule_ar": "أي عدّاد بيوصف صفوف التاب (rows_n · class_counts · frame_counts · status_counts) مجموعه لازم يساوي عدد الصفوف. أي عدّاد لمسح أوسع اسمه يبدأ scan_ أو يشرح نطاقه.",
+ "null_with_reason_rule_ar": "الحقل الاختياري يقبل null بشرط حقل سبب منشور (t1 + t1_reason_ar). الحقل الناقص مرفوض. صف متداول مبيتشالش عشان رقم مش موجود — يتنشر بالسبب."
 }

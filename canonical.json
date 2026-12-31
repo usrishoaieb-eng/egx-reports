@@ -3,11 +3,11 @@
  "kind": "canonical",
  "session": "2026-12-31",
  "for_session": "2027-01-03",
- "generated_at": "2026-12-31T17:01:00+02:00",
+ "generated_at": "2026-12-31T19:56:01+02:00",
  "bar_asof": "2026-12-31",
  "session_source_ar": "session من التواب المنشورة نفسها (frame-picks) · for_session من session_ref.py = الجلسة اللي الفيد بيخدمها (طول ما الجلسة شغالة = نفس session، وبعد الإغلاق = الجلسة الجاية)",
  "date_source": "session_ref.py (last_bar من chart-bars — آخر شمعة مقفولة فعلية، مش تاريخ مثبّت)",
- "rows_n": 147,
+ "rows_n": 144,
  "library_version": 73,
  "built_against_ar": "أحكام وحواف الصفوف متقرية من strategy-library.json النسخة المكتوبة في library_version وقت البناء — مش نسخة قديمة محفوظة.",
  "tabs_note_ar": "كل تاب = فلتر على الملف ده عن طريق tabs[] · الكارت والتاب والإشعار بيقروا نفس الصف",
@@ -1243,16 +1243,18 @@
  "resistance_far_rule_ar": "resistance_far = المقاومة التالية بعد resistance_1: قمة سوية فوق السعر وفوق المستوى الأقرب بتسامح ±١٫٢٪، في آخر ١٤٠ شمعة، باختبارين متمايزين على الأقل (أعلى الشمعة جوه ±١٫٢٪ والإغلاق تحت المستوى · فاصل ١٠ جلسات). مسافة وأقوى/أضعف بنفس قواعد resistance_1. مستوى جاي من مصدر منشور مبيتكتبش فوقه.",
  "calc_rule_ar": "entry_age_bars وdist_to_entry_pct وstop_dist_pct محسوبين هنا مرة واحدة — ممنوع أي تاب يحسبهم تاني",
  "by_tab": {
-  "burst-full": 33,
-  "models": 9,
-  "tracking": 7,
-  "library": 28,
-  "frame-picks": 2,
-  "explosion": 26,
-  "weekly": 22,
-  "breakout-retest": 13,
-  "usd": 2,
-  "strongest": 5
+  "burst-full": 40,
+  "weekly": 27,
+  "tracking": 72,
+  "library": 100,
+  "explosion": 62,
+  "usd": 13,
+  "breakout-retest": 22,
+  "breakout-retest-ready": 13,
+  "strongest": 14,
+  "intraday-decision": 13,
+  "models": 22,
+  "frame-picks": 14
  },
  "conflicts_n": 8,
  "conflicts_resolved_n": 26,
@@ -12599,11 +12601,11 @@
  "excluded_reason_ar": "9 صف اتشالوا من الكون: مستوياتهم محسوبة على شمعة أقدم من آخر جلسة مقفولة (2026-12-30). الصف اللي مستواه قديم بيتشال ويظهر عدده، ومش بيتعرض على الشاشة بـprice أو entry فاضي. المصادر اللي جابتهم: burst.",
  "by_tab_rule_ar": "by_tab = عدد الصفوف لكل تاب أساسي (أول تاب في الصف) — مجموعه = rows_n. العضوية المتعددة في by_tab_all_memberships.",
  "frame_rules_counts_note_ar": "محسوب على الصفوف الباقية بعد الاستبعاد — مش على صفوف اتشالت. frames-summary بيقرا من هنا، فأي فرق بين الرقمين = تناقض مرفوض.",
- "rows_before_widen_n": 147,
+ "rows_before_widen_n": 144,
  "widen_added_n": 0,
  "widen_added_by_tab": {},
  "widen_rule_ar": "الكون = اتحاد مصادر كل التابات: أي صف بخطة كاملة في تاب بيتضاف للكانيكال مرة واحدة، والتاب بعد كده فلتر عليه. (main 2026-12-31 11:59)",
- "by_tab_sum_n": 147,
+ "by_tab_sum_n": 412,
  "plan_status_counts": {
   "running": 95,
   "t1_hit": 5,
@@ -12644,10 +12646,10 @@
  "counters_rule_ar": "rows_n = عدد الصفوف المنشورة · status_counts مجموعها = rows_n",
  "status_rule_ar": "الحالة مشتقة دايمًا من الشموع: لمس الوقف بعد تاريخ الدخول = موقوفة · لمس هدف ١ = حققت هدف ١ · عدّى الدخول = شغالة · ما لمسش الدخول = منتظرة (main 2026-12-31 16:35).",
  "status_counts": {
-  "running": 114,
   "t1_hit": 13,
-  "waiting": 16,
-  "stopped": 4
+  "running": 112,
+  "stopped": 3,
+  "waiting": 16
  },
  "status_missing_n": 0,
  "status_missing": [],
@@ -12660,28 +12662,15 @@
  "recommendation_ok_n": 45,
  "rule_tier_counts": {
   "measured_pass": 43,
-  "unmeasured": 78,
-  "measured_below": 25,
+  "unmeasured": 77,
+  "measured_below": 23,
   "measured_negative": 1
  },
  "library_file": "strategy-library.json",
  "library_file_md5": "d1f77555fe9ee51097bf4f683ba9558a",
  "library_fingerprint_note_ar": "library_md5 = البصمة المرجعية اللي المكتبة بتكتبها جوه ملفها (ad6d5a91) · library_file_md5 = md5 بايتات الملف المنشور strategy-library.json (d1f77555). الاتنين مختلفين بالتصميم: الأولى بصمة محتوى المكتبة، والتانية بصمة الملف.",
- "dropped_no_trade_evidence": [
-  {
-   "sym": "DCRC",
-   "why_ar": "مفيش أي دليل تداول (traded_evidence فاضي) — ممنوع يتعرض بسعر ودخول وهدف"
-  },
-  {
-   "sym": "FNAR",
-   "why_ar": "مفيش أي دليل تداول (traded_evidence فاضي) — ممنوع يتعرض بسعر ودخول وهدف"
-  },
-  {
-   "sym": "NAHO",
-   "why_ar": "مفيش أي دليل تداول (traded_evidence فاضي) — ممنوع يتعرض بسعر ودخول وهدف"
-  }
- ],
- "dropped_no_trade_evidence_n": 3,
+ "dropped_no_trade_evidence": [],
+ "dropped_no_trade_evidence_n": 0,
  "live_price_rule_ar": "كل صف لازم سعر حيّ أو price_stale بسببه المكتوب — صفر استثناءات.",
  "edge_pct_removed": true,
  "setup_strength_source": {
@@ -12691,5 +12680,12 @@
   "null_n": 64
  },
  "rank_rule_ar": "strength تنازلي ← قرب الوقف (stop_dist_pct تصاعدي) ← السيولة تنازلي. مفيش عمود نسبة عائد — edge_pct اتشال.",
- "size_factor_rule_ar": "size_factor 0.25 = ربع كمية — لازم يبان على الشاشة مش صفقة زي غيرها."
+ "size_factor_rule_ar": "size_factor 0.25 = ربع كمية — لازم يبان على الشاشة مش صفقة زي غيرها.",
+ "symbols_n": 123,
+ "frame_counts": {
+  "D": 123,
+  "240": 2,
+  "W": 19
+ },
+ "rebuild_note_ar": "اتعاد بناؤه بالحقول الجديدة (setup_strength بدل edge_pct) — العدّادات كلها محسوبة من صفوف الملف، ومفيش صف بلا سعر حيّ أو سبب."
 }

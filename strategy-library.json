@@ -880,7 +880,7 @@
   },
   {
    "id": "MIN-POCKET-01",
-   "name_ar": "الاختراق الجيبي (Pocket Pivot)",
+   "name_ar": "اختراق حجم جيبي داخل يوم هابط",
    "condition_ar": "حجم اليوم أكبر من أكبر حجم في يوم هابط خلال آخر 10 جلسات، والإغلاق فوقه (Pocket Pivot).",
    "expression": "def _r_POCKET(df):\n    X=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    downv=np.where(c<o,v,0.0)\n    maxdown=pd.Series(downv).rolling(10).max().values\n    return (c>o)&(c>prev(c))&(v>=maxdown)&((c>X['sma10'])|(c>X['sma50']))&(X['cpos']>=0.60)&(c>X['sma200'])",
    "columns_used": [],
@@ -997,7 +997,8 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
   },
   {
    "id": "BROOKS-SECONDENTRY-01",
@@ -2363,7 +2364,7 @@
   },
   {
    "id": "oversold_rsi30",
-   "name_ar": "ذروة بيع (RSI ≤ 30) مع شمعة صاعدة",
+   "name_ar": "ذروة بيع مع شمعة صاعدة",
    "condition_ar": "RSI عند 30 أو أقل ثم إغلاق أعلى من إغلاق أمس.",
    "expression": "def _r_oversold_rsi30(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((rsi(c,14)) <= 30) & ((c) > sh(c,1))),bool)\n",
    "columns_used": [
@@ -2467,11 +2468,12 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
   },
   {
    "id": "pivot_floor",
-   "name_ar": "بيفوت Floor · كسر R1",
+   "name_ar": "كسر المقاومة الأولى من الارتكاز اليومي",
    "condition_ar": "إغلاق فوق مستوى الارتكاز اليومي (Pivot) المحسوب من أمس.",
    "expression": "def _r_pivot_floor(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) > (2*(sh(h,1)+sh(l,1)+sh(c,1))/3 - sh(l,1))) & (sh(c,1) <= (2*(sh(h,2)+sh(l,2)+sh(c,2))/3 - sh(l,2)))),bool)\n",
    "columns_used": [
@@ -2622,11 +2624,12 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
   },
   {
    "id": "pivot_camarilla",
-   "name_ar": "بيفوت Camarilla · كسر H3",
+   "name_ar": "كسر المستوى الثالث من ارتكاز كاماريلا",
    "condition_ar": "إغلاق فوق مستوى الكاماريلا H3 المحسوب من أمس.",
    "expression": "def _r_pivot_camarilla(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) > (sh(c,1) + (sh(h,1)-sh(l,1))*1.1/4)) & (sh(c,1) <= (sh(c,2) + (sh(h,2)-sh(l,2))*1.1/4))),bool)\n",
    "columns_used": [
@@ -2811,11 +2814,12 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
   },
   {
    "id": "pivot_woodie",
-   "name_ar": "بيفوت Woodie · كسر R1",
+   "name_ar": "كسر المقاومة الأولى من ارتكاز وودي",
    "condition_ar": "إغلاق فوق ارتكاز Woodie المحسوب من أمس.",
    "expression": "def _r_pivot_woodie(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray((((c) > (2*((sh(h,1)+sh(l,1)+2*sh(c,1))/4) - sh(l,1))) & (sh(c,1) <= (2*((sh(h,2)+sh(l,2)+2*sh(c,2))/4) - sh(l,2)))),bool)\n",
    "columns_used": [
@@ -2973,7 +2977,8 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
   },
   {
    "id": "ichimoku_chikou",
@@ -4164,7 +4169,7 @@
   },
   {
    "id": "tallnarrow",
-   "name_ar": "TALLNARROW",
+   "name_ar": "شمعة طويلة رفيعة",
    "condition_ar": "شمعة مداها ≥1.5×ATR14 والإغلاق في النص العلوي والحجم أقل من متوسط 20 والإغلاق أعلى من أمس",
    "expression": "def _r_tallnarrow(df):\n    import numpy as np\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\n    rng=h-l\n    def sh(a,k=1):\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\n    def rmax(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\n        return out\n    def rmin(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\n        return out\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\n    def _mean(a,k):\n        out=np.full(len(a),np.nan)\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\n        return out\n    def ewm(a,k):\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\n        return out\n    def rsi(a,k):\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\n        au=ewm(u,k); ad=ewm(dn,k)\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\n    def sw(a,kind):\n        out=np.full(len(a),np.nan)\n        for i in range(2,len(a)-2):\n            w=a[i-2:i+3]\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\n        return out\n    def tr():\n        pc=np.concatenate([[c[0]],c[:-1]])\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\n    return np.asarray(((((h)-(l)) >= 1.5*(rm(tr(),14))) & (((c)-(l))/((h)-(l)) >= 0.5) & ((v) < (rm(v,20))) & ((c) > sh(c,1))),bool)\n",
    "columns_used": [
@@ -4271,11 +4276,12 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
   },
   {
    "id": "barr",
-   "name_ar": "BARR ، فقاعة وانعكاس",
+   "name_ar": "فقاعة وانعكاس",
    "condition_ar": "صعود ≥25% في 15 جلسة، ثم قمة بفقاعة، وكسر بإغلاق تحت أدنى قاع 10 جلسات",
    "expression": "def barr(s,i):\n    d=S[s]; h=d['h']; l=d['l']; c=d['c']\n    if i<40: return False\n    run=(float(c[i-20])-float(c[i-35]))/float(c[i-35])*100\n    if run<25: return False\n    bump=(float(c[i-20])-float(c[i-10]))/float(c[i-10])*100\n    if bump<-3: return False\n    lead=float(l[i-10:i].min())\n    return bool(c[i]<lead and c[i]<float(c[i-1]))\n\ndef _r_barr(df):\n    globals()['S']={'x':df}\n    out=np.zeros(len(df['c']),bool)\n    for i in range(30,len(df['c'])):\n        out[i]=bool(barr('x',i))\n    return out",
    "columns_used": [
@@ -4365,7 +4371,8 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
   },
   {
    "id": "AS-JP-SHB-S34",
@@ -8570,7 +8577,7 @@
   },
   {
    "id": "WILD-PSAR-ENTRY-01",
-   "name_ar": "الدخول عند اختراق السعر لخط SAR (والانعكاس في نفس النقطة)",
+   "name_ar": "اختراق خط الانعكاس السعري",
    "condition_ar": "شرط: entry_condition = اختراق السعر لخط SAR، reversal = كل وقف هو انعكاس (نظام انعكاس كامل)",
    "expression": "def _r_PSAR(df):\n    import numpy as np\n    h=df['h']; l=df['l']; c=df['c']\n    n=len(c); R=np.zeros(n,bool)\n    if n<5: return R\n    trend=-1; ep=l[0]; af=0.02; sar=h[0]\n    for t in range(1,n):\n        prev=sar; s=prev+af*(ep-prev)\n        if trend==1:\n            s=min(s,l[t-1],l[t-2] if t>1 else l[t-1])\n            if l[t]<s: trend=-1; s=ep; ep=l[t]; af=0.02\n            elif h[t]>ep: ep=h[t]; af=min(af+0.02,0.20)\n        else:\n            s=max(s,h[t-1],h[t-2] if t>1 else h[t-1])\n            if h[t]>s: trend=1; s=ep; ep=h[t]; af=0.02\n            elif l[t]<ep: ep=l[t]; af=min(af+0.02,0.20)\n        sar=s\n        R[t]=(trend==1 and c[t]>sar and c[t-1]<=prev)\n    return R",
    "columns_used": [],
@@ -8664,7 +8671,8 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
   },
   {
    "id": "ONEIL-BASEDEPTH-01",
@@ -10119,7 +10127,7 @@
   },
   {
    "id": "elliott_impulse",
-   "name_ar": "Elliott Impulse (5 موجات)",
+   "name_ar": "خمس موجات إليوت",
    "condition_ar": "قاع L0 ثم قمة H1 ثم قاع L2 بترتد 23.6%-78.6% من الموجة 1؛ الدخول أول إغلاق فوق H1، والإبطال إغلاق تحت L2.",
    "expression": "def _r_ELLIOTT(df):\n    X=CTX(df); h=X['h']; l=X['l']; c=X['c']; n=len(c); out=np.zeros(n,bool)\n    pts=[]; trend=1; ext=0\n    for i in range(1,n):\n        if trend==1:\n            if h[i]>h[ext]: ext=i\n            if l[i]<=h[ext]*0.95: pts.append((ext,'H',float(h[ext]))); trend=-1; ext=i\n        else:\n            if l[i]<l[ext]: ext=i\n            if h[i]>=l[ext]*1.05: pts.append((ext,'L',float(l[ext]))); trend=1; ext=i\n    for k in range(2,len(pts)):\n        w=pts[k-2:k+1]\n        if [p[1] for p in w]!=['L','H','L']: continue\n        L0,H1,L2=[p[2] for p in w]; w1=H1-L0\n        if w1<=0: continue\n        r2=(H1-L2)/w1\n        if not (0.236<=r2<=0.786) or L2<=L0: continue\n        for i in range(w[2][0]+1,n):\n            if c[i]>H1: out[i]=True; break\n            if c[i]<L2: break\n    return out",
    "columns_used": [
@@ -10217,7 +10225,8 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
   },
   {
    "id": "elliott_zigzag_abc",
@@ -10312,7 +10321,7 @@
   },
   {
    "id": "WILD_RTS_HBOP",
-   "name_ar": "اختراق HBOP (وايلدر RTS)",
+   "name_ar": "اختراق أعلى نقطة في مدى وايلدر",
    "condition_ar": "اختراق HBOP (وايلدر RTS)",
    "expression": "def _r_HBOP(df):\n    X=CTX(df); x=(X['h']+X['l']+X['c'])/3\n    hbop=2*prev(x)-2*prev(X['l'])+prev(X['h'])\n    return X['c']>hbop",
    "columns_used": [
@@ -10436,7 +10445,8 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
   },
   {
    "id": "ICT-BOS-01",
@@ -11295,7 +11305,7 @@
   },
   {
    "id": "ICT-MIT-01",
-   "name_ar": "Mitigation",
+   "name_ar": "تخفيف الطلب — دخول جوّا البلوك",
    "condition_ar": "نفس البلوك، بس الدخول عند إغلاق صاعد داخل المنطقة (بلا شرط إغلاق فوقها).",
    "expression": "import numpy as np\n\ndef _ict_mit_01_pivots(h, l, k=2):\n    n = len(h); ph = np.zeros(n, bool); pl = np.zeros(n, bool)\n    for i in range(k, n - k):\n        if h[i] >= h[i-k:i+k+1].max(): ph[i] = True\n        if l[i] <= l[i-k:i+k+1].min(): pl[i] = True\n    return ph, pl\n\ndef _ict_mit_01_last_idx(flags, i, window, confirm=2):\n    lo = max(0, i - window)\n    idx = np.flatnonzero(flags[lo:max(lo, i - confirm + 1)])\n    return lo + int(idx[-1]) if len(idx) else None\n\ndef _ict_mit_01_prev_idx(flags, i, window, skip=1, confirm=2):\n    lo = max(0, i - window)\n    idx = np.flatnonzero(flags[lo:max(lo, i - confirm + 1)])\n    return lo + int(idx[-1 - skip]) if len(idx) > skip else None\n\ndef _r_ICT_MIT_01(df):\n    import numpy as np\n    h = df[\"h\"].values.astype(float); l = df[\"l\"].values.astype(float)\n    c = df[\"c\"].values.astype(float); o = df[\"o\"].values.astype(float)\n    n = len(c); m = np.zeros(n, bool)\n\n    ph, pl = _ict_mit_01_pivots(h, l)\n    for t in range(6, n):\n        p = _ict_mit_01_last_idx(ph, t - 1, 20, confirm=2)\n        if p is None: continue\n        if not (c[t] > h[p]): continue\n        b = None\n        for k in range(t - 1, max(-1, t - 6), -1):\n            if c[k] < o[k]:\n                b = k\n                break\n        if b is None: continue\n        hi = float(h[b]); lo = float(l[b])\n        for j in range(b + 1, min(b + 21, n)):\n            if l[j] <= hi and lo <= c[j] <= hi and c[j] > o[j]:\n                m[j] = True\n                break\n    return m\n",
    "expression_lang": "python-numpy",
@@ -11468,7 +11478,8 @@
     "verified": true,
     "runs": 2,
     "reason_ar": "عدّى كل البوابات"
-   }
+   },
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
   },
   {
    "id": "ICT-PD-01",
@@ -12050,7 +12061,7 @@
   {
    "id": "CMB-06",
    "kind": "combo",
-   "name_ar": "Mitigation + أوردر بلوك صاعد",
+   "name_ar": "تخفيف + أوردر بلوك صاعد",
    "members": [
     "ICT-MIT-01",
     "ICT-OB-01"
@@ -12120,7 +12131,8 @@
    "unmeasured_note_ar": "مفيش رقم قياس لسه — مش صفر ومش موقوفة",
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
   },
   {
    "id": "tbot",
@@ -12578,7 +12590,7 @@
   },
   {
    "id": "fchan",
-   "name_ar": "fchan",
+   "name_ar": "فشل قناة سعرية — غير منفّذة",
    "condition_ar": null,
    "expression": null,
    "active": false,
@@ -12592,7 +12604,8 @@
    "unmeasured_note_ar": "مفيش رقم قياس لسه — مش صفر ومش موقوفة",
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
   }
  ],
  "legacy_note_ar": "legacy_tier = تصنيف v36 القديم (test_edge_pct بتاع v36). مش معتمد — الحكم الحالي في tier المشتق من m24.",
@@ -13083,7 +13096,7 @@
  "library_md5_rule_ar": "library_md5 = md5 للمحتوى القانوني للملف: json.dumps(المحتوى بعد شيل مفتاح library_md5 نفسه, sort_keys=True, ensure_ascii=False, separators=(\",\",\":\")) — يعني أي حد يعيد حسابه من الملف المنشور يطلع نفس القيمة.",
  "counts_publish_ar": "rules_n 108 · active_n 38 · recommends_n 8 — محسوبة من الصفوف في نفس البناء.",
  "dbot_note_ar": "dbot موجودة في الملف بوسمها وسببها مكتوب عليها، ومش في قائمة التوصية (recommends: false). مفيش صف اتشال.",
- "library_md5": "b0c6055b376442396cc52a9fd0caf32c",
+ "library_md5": "ad6d5a91575f11d480a8be20a0562cef",
  "bar_asof": "2026-12-31",
  "bar_asof_note_ar": "bar_asof = الجلسة اللي symbols_today اتحسبت عليها (2026-12-31). session/for_session بيتبعوا bar_asof مش العكس. أرقام test_edge_pct/test_t/test_n من جلسة القياس 2026-12-24 ومش بتتغير مع bar_asof.",
  "fired_session_counts": {

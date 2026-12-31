@@ -2144,17 +2144,12 @@
   "D": 9,
   "4h": 7
  },
- "plan_full_n": 56,
- "target_null_n": 22,
- "stop_null_n": 9,
- "no_plan_n": 22,
  "p_target_rule_ar": "p_target = احتمال الوصول للهدف قبل الوقف، مقيس على التاريخ لكل شريحة R/R (١–١٫٥ · ١٫٥–٢ · ٢–٣ · ٣–٥ · ٥–١٠ · ١٠+) · p_target_n = حجم الشريحة · نافذة ١٠ شموع · نفس قواعد الخطة.",
  "strength_note_ar": "الدرجة ترتيب عرض مش ميزة مقاسة — التاريخ مش بيوري زيادة في احتمال +٣٪ مع ارتفاع الدرجة (شرائح القوة ٥٥٫٧٪ → ٤٩٫١٪ → ٤٥٫٩٪ → ٤٥٫٧٪ → ٤٩٫٨٪).",
  "stop_rule_ar": "مسافة الوقف لا تقل عن ١×ATR ولا تزيد عن ٢×ATR: القاع الأقرب من ١×ATR → الوقف = سعر اللمسة − ١×ATR (stop_floored) · الأبعد من ٢×ATR → الصف مرفوض (no_plan).",
  "strength_formula_ar": "s_vol = min(vol_ratio ÷ ٣, ١) · s_beyond = min(close_beyond_pct ÷ ٣, ١) · s_close = close_pos_pct ÷ ١٠٠ · breakout_strength = (متوسط التلاتة) × ١٠٠ مقرّب لرقم واحد.",
  "plan_rule_ar": "stop = أقرب قاع محوري k=2 تحت (zone_low − ٠٫٢٥×ATR14) · target = أول مقاومة منشورة فوق retest_price بمسافة ≥ (retest_price − stop) من levels-ladder (D/W) أو levels-4h (240) أو chart-geometry · risk_pct · reward_pct · rr_at_retest على سعر اللمسة · مفيش مقاومة تصلح → target: null بسبب مكتوب · مفيش قاع → stop: null وno_plan: true.",
  "sort_ar": "القوي الأول، وجواه بالفريم الأكبر أولًا (W ثم D ثم 4h)، وبعدين الأقرب للمستوى.",
- "also_broken_n": 109,
  "one_row_rule_ar": "سهم واحد لكل فريم: لو أكتر من مستوى اتكسر، الصف بياخد الأقرب للسعر والباقي في also_broken جوه نفس الصف — مفيش صف ولا مستوى بيختفي.",
  "rule_ar": "السهم اللي كسر مستوى منشور بإغلاق في آخر ٣ (جلسات/شموع) على فريمه ولسه مستني يرجع يلمس المستوى — الكسر + إغلاق صحيح + عودة تلمس المستوى = الدخول. الفريمات: 4h · D · W بس.",
  "retest_note_ar": "retest_price = المستوى المكسور · zone_low/zone_high = المستوى ±٠٫٥×ATR14 عند شمعة الكسر — دي منطقة اللمسة اللي السعر بيعملها.",
@@ -2167,17 +2162,15 @@
  "price_source_ar": "سعر كل صف = symbols-canonical.json لجلسة 2026-12-31 — نفس المرجع اللي بوابة النشر بتفحص عليه (main 2026-12-31 08:35).",
  "definition_ar": "المستوى على التلات فريمات واحد: قمة/قاع محوري مؤكد k=2 حديث (آخر ٨ محاور)، بدون فلتر البُعد — فلتر ≥١×ATR بيستبعد بالتعريف المستوى اللي لسه اتكسر. الكسر = إغلاق فوق المستوى بعد إغلاق عنده أو تحته، في آخر ٣ شموع من الفريم نفسه.",
  "empty_reason_ar": null,
- "ready_n": 56,
  "class_counts_scan": {
   "strong": 22,
   "undecided": 39,
   "false": 17
  },
- "counters_rule_ar": "العدّادات اللي وصفت صفوف التاب اتحسبت من صفوفه: class_counts وframe_counts مجموعهما = rows_n. العدّادات الأوسع (مسح كامل) اتشالت من الهيدر لحد ما تتسمّى scan_*.",
+ "counters_rule_ar": "العدّادات اللي وصفت صفوف التاب (rows_n · class_counts · frame_counts) محسوبة من صفوفه ومجموعها = rows_n. أي عدّاد بيوصف مسح أوسع اسمه بيبدأ بـscan_ — مختلف بالتصميم عن عدد صفوف التاب.",
  "ready_to_enter_n": null,
  "ready_rule_ar": "ready = الشروط الأربعة + خطة كاملة (وقف وهدف): المستوى كان مقاومة · كسر فعلي بإغلاق على فريم الصف فوقه · نقطة الكسر مسجلة بالسعر والتاريخ · خطة كاملة. ready_to_enter_n = الصفوف اللي سعرها جوّه منطقة اللمسة كمان (توقيت دخول، مش شرط الجاهزية).",
  "retested_n": null,
- "not_retested_n": 67,
  "retested_symbols": [
   "MMAT/W",
   "CICH/4h",
@@ -2261,10 +2254,8 @@
   "QNBE/D"
  ],
  "retest_rule_ar": "retested = السعر لمس المستوى بعد الكسر (retest_bar_date موجود) · not_retested = كسر من غير ما يرجع للمستوى لسه.",
- "level_scale_dropped_n": 0,
  "level_scale_dropped": [],
  "level_scale_rule_ar": "المستوى اللي بعيد عن السعر الحالي أكتر من ٥٠٪ بيتشال من المصدر (تعديل حقوق أو مقياس قديم) — مش بيتعزل في العرض بس (main 2026-12-31 08:35).",
- "level_resistance_dropped_n": 663,
  "level_resistance_dropped": [
   {
    "symbol": "AALR",
@@ -2964,8 +2955,6 @@
  ],
  "waiting_n": null,
  "ready_retest_n": null,
- "retested_earlier_n": 0,
- "expired_breaks_n": 6833,
  "expired_breaks": [
   {
    "symbol": "AALR",
@@ -3511,7 +3500,6 @@
  "hidden_false_n": null,
  "shown_n": null,
  "level_rows_n": null,
- "channel_rows_n": 0,
  "header_ar": "26 صف · 23 مستني إعادة اختبار · 3 جاهز للانطلاق · 13 قوي · 13 مش محسوم · 11 كاذب مخبّي",
  "display_rule_ar": "تاب الكسر = مستويات بس (مقاومة/دعم) كسرت في آخر شمعة مقفولة على فريم الصف. قسمان: مستني إعادة اختبار · جاهز للانطلاق (اللمسة شمعة تانية بعد الكسر وهي آخر شمعة وأغلقت فوق المستوى). التصنيف (قوي/مش محسوم/كاذب) في الملف للمراجعة بس ومش على الشاشة. مفيش فلتر جودة زيادة — الكسر في آخر شمعة هو الفلتر.",
  "filter_ar": "تاب الكسر = مستويات بس (مقاومة/دعم) كسرت في آخر شمعة مقفولة على فريم الصف. قسمان: مستني إعادة اختبار · جاهز للانطلاق (اللمسة شمعة تانية بعد الكسر وهي آخر شمعة وأغلقت فوق المستوى). التصنيف (قوي/مش محسوم/كاذب) في الملف للمراجعة بس ومش على الشاشة. مفيش فلتر جودة زيادة — الكسر في آخر شمعة هو الفلتر.",
@@ -3595,7 +3583,6 @@
    "t1": 19.22
   }
  ],
- "dropped_direction_inconsistent_n": 9,
  "rr_rule_ar": "rr = (هدف − دخول) ÷ (دخول − وقف) للشراء · (دخول − هدف) ÷ (وقف − دخول) للبيع.",
  "levels_basis": "2026-12-31",
  "price_asof": "2026-12-31T14:53:03+02:00",
@@ -3617,5 +3604,18 @@
    "dropped_status": "waiting",
    "kept_status": "running"
   }
- ]
+ ],
+ "scan_plan_full_n": 56,
+ "scan_target_null_n": 22,
+ "scan_stop_null_n": 9,
+ "scan_no_plan_n": 22,
+ "scan_also_broken_n": 109,
+ "scan_ready_n": 56,
+ "scan_not_retested_n": 67,
+ "scan_level_scale_dropped_n": 0,
+ "scan_level_resistance_dropped_n": 663,
+ "scan_retested_earlier_n": 0,
+ "scan_expired_breaks_n": 6833,
+ "scan_channel_rows_n": 0,
+ "scan_dropped_direction_inconsistent_n": 9
 }

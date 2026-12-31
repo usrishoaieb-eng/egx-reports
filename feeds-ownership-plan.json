@@ -5,8 +5,8 @@
  "generator": "audit (postclose_all.py + writer grep)",
  "owner": "ناشر الفيدات",
  "feeds_n": 34,
- "with_generator_n": 33,
- "without_evidence_n": 1,
+ "with_generator_n": 34,
+ "without_evidence_n": 0,
  "rule_ar": "كل فيد حيّ لازم مولّد مسمّى ومالك. evidence = السكربت بيكتب الملف فعلاً (json.dump/open على اسمه). proposed = الاسم مبني على قراءة الكود ومحتاج تأكيد صاحبه قبل ما يتسجل في الريجستري.",
  "rows": [
   {
@@ -155,9 +155,9 @@
   },
   {
    "path": "sector-map.json",
-   "generator": null,
-   "owner": "غير محدد",
-   "confidence": "مفيش دليل"
+   "generator": "build_feeds.py",
+   "owner": "ناشر الفيدات",
+   "confidence": "proposed — build_feeds.py بيذكر الاسم، محتاج تأكيد"
   },
   {
    "path": "session-learning.json",

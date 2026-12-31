@@ -88,6 +88,20 @@ def rows_of(doc, keys):
         v = doc.get(k)
         if isinstance(v, list):
             return v, k
+        # حاوية كائن (زي {symbols:{SYM:...}}) — القيم بتتعامل كصفوف، والقيم نفسها هي الصف
+        if isinstance(v, dict):
+            rows = []
+            for kk, vv in v.items():
+                if isinstance(vv, dict):
+                    if 'sym' in vv or 'symbol' in vv:
+                        rows.append(vv)
+                    elif 'frames' in vv:
+                        rows.append(dict(vv, symbol=kk))
+                    else:
+                        # {SYM: {D:{...}, W:{...}}} — الفريمات نفسها قيم
+                        rows.append({'symbol': kk, 'frames': vv})
+            if rows:
+                return rows, k
     return None, None
 
 
@@ -269,6 +283,23 @@ def check_feed(spec, doc):
                     if key not in fo2:
                         v.append({'rule': 'frame.missing_key', 'field': '%s.%s' % (fname, key),
                                   'detail_ar': 'الفريم %s مفيهوش المفتاح «%s» (لازم يكون موجود ولو null)' % (fname, key)})
+                # الشكل الجديد (31/12): fo2['trendlines'] مصفوفة خطوط كل واحد فيه anchors[]
+                if isinstance(fo2.get('trendlines'), list):
+                    for ln in fo2['trendlines']:
+                        if not isinstance(ln, dict):
+                            continue
+                        anchors = ln.get('anchors') or []
+                        p1, p2 = ln.get('p1') or {}, ln.get('p2') or {}
+                        s1, s2 = ln.get('start') or {}, ln.get('end') or {}
+                        ok_anchors = (isinstance(anchors, list) and len(anchors) >= 2 and all(isinstance(a, dict) and a.get('date') and a.get('price') is not None for a in anchors[:2]))
+                        ok_p = all(isinstance(o, dict) and o.get('d') and o.get('p') is not None for o in (p1, p2))
+                        ok_se = all(isinstance(o, dict) and o.get('date') and o.get('price') is not None for o in (s1, s2))
+                        if ok_anchors or ok_p or ok_se:
+                            lines_n += 1
+                        else:
+                            v.append({'rule': 'line.anchors', 'field': 'trendlines.anchors',
+                                      'detail_ar': 'خط في trendlines[] من غير anchors صالحة (٢ على الأقل: date + price)'})
+                    continue
                 for key in ('trend_up', 'trend_down'):
                     ln = fo2.get(key)
                     if not isinstance(ln, dict):
@@ -290,7 +321,7 @@ def check_feed(spec, doc):
                                 if sk not in o:
                                     v.append({'rule': 'line.nested_key', 'field': '%s.%s.%s' % (key, nested, sk), 'detail_ar': '%s ناقصه %s' % (nested, sk)})
         if lines_n == 0:
-            v.append({'rule': 'line.none', 'detail_ar': 'مفيش خط واحد (trend_up/trend_down) في الملف كله'})
+            v.append({'rule': 'line.none', 'detail_ar': 'مفيش خط واحد في الملف كله (لا trend_up/trend_down ولا trendlines[])'})
     for grp in (spec.get('soft') or []):
         if rows:
             missing = sum(1 for r in rows if isinstance(r, dict) and not any(r.get(k) is not None for k in grp.get('keys') or []))

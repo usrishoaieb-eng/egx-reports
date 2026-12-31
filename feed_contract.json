@@ -16,25 +16,33 @@
     "chartFrameOf (app.js:11933)"
    ],
    "top": {
-    "required": {
-     "rows": "array"
-    },
-    "any": []
+    "required": {},
+    "any": [
+     [
+      "rows",
+      "symbols"
+     ]
+    ],
+    "note_ar": "الملف منشور كـ{symbols:{SYM:{D:{...}}}} بلا rows — app.js بيقبل الشكلين (سطر 14052)، ومضاعفة ١٫٨ م.ب لحقل مش مقروء مرفوضة (main 2026-12-31 17:52)."
    },
    "rows": {
     "key": [
-     "rows"
+     "rows",
+     "symbols"
     ],
     "required": {
-     "sym": "string",
      "frames": "object"
     },
-    "any": []
+    "any": [
+     [
+      "sym",
+      "symbol"
+     ]
+    ],
+    "container_note_ar": "الصف جوه symbols مفهرس بالرمز، فالمفتاح بيوصل باسم symbol مش sym."
    },
    "frame": {
     "required_keys": [
-     "trend_up",
-     "trend_down",
      "channel"
     ],
     "line_required": [
@@ -59,7 +67,22 @@
      "slope": "number",
      "touches": "number",
      "price_side_ok": "boolean"
-    }
+    },
+    "required_keys_note_ar": "الفريم في الشكل المنشور 31/12 فيه channel + trendlines[] + عدادات؛ trend_up/trend_down القديمة اتشالت لصالح trendlines[] (app.js بيقرا المصفوفة).",
+    "anchor_shapes": [
+     [
+      "anchors"
+     ],
+     [
+      "p1",
+      "p2"
+     ],
+     [
+      "start",
+      "end"
+     ]
+    ],
+    "anchor_shapes_note_ar": "الخط بيتحقق لو معاه anchors[] (date+price) أو p1/p2 بـ{d,p} أو start/end بـ{date,price} — التلاتة بيوصلوا نفس النقطتين للرسم."
    },
    "note_ar": "التطبيق بيرسم p1/p2 حرفيًا وبيخفي الخط لو price_side_ok === false · وبيقرا trend_up/trend_down/channel من كائن الفريم، ومش من مصفوفة trendlines."
   },

@@ -1,7 +1,7 @@
 {
  "kind": "inputs-digest-recipe",
  "v": 1,
- "generated_at": "2026-12-31T21:06:57+02:00",
+ "generated_at": "2026-12-31T21:13:09+02:00",
  "generator": "inputs_digest.py",
  "purpose_ar": "بصمة واحدة لكل المولّدين. أي مولّد بيحسب البصمة بتعريفه الخاص = بصمتين مختلفتين والحارس هيقول لكل فيد إنه قديم. الوصفة دي هي التعريف الوحيد.",
  "shared_module": "inputs_digest.py — أي مولّد بيعمل import inputs_digest ثم inputs_digest.compute().",
@@ -9,7 +9,7 @@
  "exact_call_ar": "hashlib.md5(json.dumps(payload, sort_keys=True, ensure_ascii=False).encode('utf-8')).hexdigest()",
  "payload_schema": {
   "library": {
-   "library_md5": "str — من strategy-library.json",
+   "library_md5": "str — md5 بايتات strategy-library.json (مش الحقل الداخلي)",
    "rules_n": "int — len(rules)",
    "measured_pass_n": "int — rule-edges.json pass_n (نفس الرقم اللي المحرك بيقراه)",
    "measured_pass_source": "str — ثابت",
@@ -46,7 +46,7 @@
  "test_vector": {
   "payload": {
    "library": {
-    "library_md5": "ad6d5a91575f11d480a8be20a0562cef",
+    "library_md5": "d1f77555fe9ee51097bf4f683ba9558a",
     "rules_n": 108,
     "measured_pass_n": 3,
     "measured_pass_source": "rule-edges.json pass_n (نفس الرقم اللي المحرك بيقراه)",
@@ -65,13 +65,14 @@
    },
    "standards": {
     "measure_standard_id": "MS-V12-CR0-CLEAN",
-    "rule-verdicts.json": "8c91cc914792586a9c9382667991500e",
+    "rule-verdicts.json": "a4c29e9e195dc6b928f2b82c03fbcfe2",
     "rule-edges.json": "f37776d132f6ec7aef6cd7bf42c41af9"
    },
    "bars_session": "2026-12-31"
   },
-  "payload_json": "{\"bars_session\": \"2026-12-31\", \"detectors\": {\"files\": {\"pat5_ict.py\": \"66927452fb43e15aee216c33815c32c1\", \"pat6_elliott.py\": \"81b81f249411f7aea2f8799cee93866e\", \"pat7_pf_gan.py\": \"cfd498b695b077015ebc0323e4b23f76\", \"vote.py\": \"ab935544927a0cedae7198f672f9c65e\"}, \"version\": \"27a36efee1ef\"}, \"library\": {\"library_md5\": \"ad6d5a91575f11d480a8be20a0562cef\", \"library_tier_pass_n\": 22, \"library_tier_pass_note_ar\": \"عدّاد تير المكتبة الداخلي (tier=measured_pass) — مش حكم البوابة. حكم البوابة هو rule-edges pass_n.\", \"measure_standard_id\": \"MS-V12-CR0-CLEAN\", \"measured_pass_n\": 3, \"measured_pass_source\": \"rule-edges.json pass_n (نفس الرقم اللي المحرك بيقراه)\", \"rules_n\": 108}, \"standards\": {\"measure_standard_id\": \"MS-V12-CR0-CLEAN\", \"rule-edges.json\": \"f37776d132f6ec7aef6cd7bf42c41af9\", \"rule-verdicts.json\": \"8c91cc914792586a9c9382667991500e\"}}",
-  "expected_digest": "c8ddc10f17d3a170dd663bdb2a04c714"
+  "payload_json": "{\"bars_session\": \"2026-12-31\", \"detectors\": {\"files\": {\"pat5_ict.py\": \"66927452fb43e15aee216c33815c32c1\", \"pat6_elliott.py\": \"81b81f249411f7aea2f8799cee93866e\", \"pat7_pf_gan.py\": \"cfd498b695b077015ebc0323e4b23f76\", \"vote.py\": \"ab935544927a0cedae7198f672f9c65e\"}, \"version\": \"27a36efee1ef\"}, \"library\": {\"library_md5\": \"d1f77555fe9ee51097bf4f683ba9558a\", \"library_tier_pass_n\": 22, \"library_tier_pass_note_ar\": \"عدّاد تير المكتبة الداخلي (tier=measured_pass) — مش حكم البوابة. حكم البوابة هو rule-edges pass_n.\", \"measure_standard_id\": \"MS-V12-CR0-CLEAN\", \"measured_pass_n\": 3, \"measured_pass_source\": \"rule-edges.json pass_n (نفس الرقم اللي المحرك بيقراه)\", \"rules_n\": 108}, \"standards\": {\"measure_standard_id\": \"MS-V12-CR0-CLEAN\", \"rule-edges.json\": \"f37776d132f6ec7aef6cd7bf42c41af9\", \"rule-verdicts.json\": \"a4c29e9e195dc6b928f2b82c03fbcfe2\"}}",
+  "expected_digest": "3009b5c72ad79db0b3a075160f321c9d"
  },
- "mismatch_ar": "لو بصمتك مش c8ddc10f… (أو اللي في inputs-digest.json الحالي)، قارن payload_json بتاعك بـtest_vector.payload_json حرف بحرف — أول اختلاف هو سبب الاختلاف."
+ "mismatch_ar": "لو بصمتك مش c8ddc10f… (أو اللي في inputs-digest.json الحالي)، قارن payload_json بتاعك بـtest_vector.payload_json حرف بحرف — أول اختلاف هو سبب الاختلاف.",
+ "library_md5_rule_ar": "library_md5 = md5 بايتات strategy-library.json نفسها (d1f77555…). الحقل الداخلي library_md5 في الملف (ad6d5a91…) مش جزء من البصمة لأنه مش بيتحدّث مع كل إضافة قاعدة — بيتسجل في inputs-digest.json لوحده."
 }

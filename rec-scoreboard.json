@@ -1,7 +1,7 @@
 {
  "v": 1,
  "kind": "rec-scoreboard",
- "generated_at": "2027-01-01T03:32:21+02:00",
+ "generated_at": "2027-01-01T03:32:57+02:00",
  "observed_at": "2026-12-31",
  "for_session": "2027-01-03",
  "as_of_session": "2026-12-31",
@@ -3345,7 +3345,7 @@
  "sessions_missing": [],
  "sessions_missing_ar": null,
  "inputs_digest": "87c076892b0132f1b6d337c2b440be9a",
- "inputs_digest_at": "2027-01-01T03:32:21+02:00",
+ "inputs_digest_at": "2027-01-01T03:32:57+02:00",
  "inputs_digest_session": "2026-12-31",
  "inputs_digest_verified": true,
  "inputs_digest_rule_ar": "بصمة المدخلات = md5(المكتبة + الكاشفات + المعايير + جلسة الشموع). لو البصمة الحالية اختلفت عن دي، الفيد needs_rescan وميتنشرش.",
@@ -3364,6 +3364,19 @@
   "gap": []
  },
  "picks_gap_ar": "قائمة الشاشة الرئيسية آخر حاجة منشورة عندها جلسة 2026-12-30، والسجل واقف على 2026-12-31 — مفيش قائمة جديدة منشورة (مش فجوة في السجل، فجوة في النشر).",
+ "feeds_staleness": {
+  "as_of_session": "2026-12-31",
+  "feeds_n": 17,
+  "stale_n": 1,
+  "stale": [
+   {
+    "feed": "2026-12-30.json",
+    "session": "2026-12-29",
+    "for_session": "2026-12-30"
+   }
+  ]
+ },
+ "feeds_staleness_ar": "فيدات نفسها قديمة مش السجل: 2026-12-30.json (for_session 2026-12-30) — السجل على 2026-12-31، والناقص عند الفيد مش عند الحساب.",
  "archived_before": {
   "rows": 653,
   "closed": 32,
@@ -3702,7 +3715,9 @@
  "as_of_note_ar": "آخر جلسة اتحسبت عليها نتايج (آخر شموع متاحة للسجل) — مش جلسة التوليد. جلسة التوليد في generated_for_session.",
  "as_of_basis_ar": "as_of_session = أقصى (آخر شمعة لكل صف · تاريخ خروج أي صف مقفول)",
  "session_meaning_ar": "generated_for_session = 2026-12-31 (جلسة التوليد) · as_of_session = 2026-12-31 (آخر صفقة اتسوّت)",
- "build_id": "494832ea915dcfa7",
+ "build_id": "746d6c8ecea76a74",
+ "content_md5": "5f55c40f7f309b50078c0f4e88c2abfc",
+ "content_md5_rule_ar": "content_md5 = md5(كل حقول الملف ما عدا الحقول المتغيّرة: build_id · generated_at · inputs_digest_at · feeds_staleness). إعادة بناء بنفس الأرقام = نفس البصمة. الناشر يقارن بـدي مش بـmd5 الملف.",
  "exclusion": {
   "excluded_journal_rows_n": 17,
   "excluded_recs_n": 5,

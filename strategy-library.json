@@ -1,7 +1,7 @@
 {
  "kind": "strategy-library",
- "v": 89,
- "generated_at": "2027-01-01T05:32:32+02:00",
+ "v": 90,
+ "generated_at": "2027-01-01T05:39:48+02:00",
  "session": "2026-12-31",
  "for_session": "2027-01-03",
  "measure_standard_id": "MS-V12-CR0-CLEAN",
@@ -13,7 +13,7 @@
  "note_ar": "٢٥٢ قاعدة كلهم active=true بقرار المالك. الجودة في tier مش في active: ١٥١ موجبة مقاسة · ١٥ سالبة مقاسة · ٨٦ بلا رقم. test_edge_pct/test_n/test_t زي ما هم، وmeasured زي ما هو.",
  "counts": {
   "rules_n": 131,
-  "pass_n": 32,
+  "pass_n": 29,
   "below_n": 15,
   "measured_negative_n": 67,
   "not_implementable_n": 1,
@@ -23,15 +23,15 @@
   "no_tier_n": 0,
   "duplicate_n": 13,
   "duplicates_n": 15,
-  "active_n": 41,
-  "active_nondedup_n": 40,
+  "active_n": 39,
+  "active_nondedup_n": 38,
   "combo_n": 6,
-  "recommends_n": 20,
+  "recommends_n": 18,
   "school_filled_n": 131,
   "unsourced_n": 82,
   "unique_signal_fingerprints_n": 106,
   "symbols_today_n": 40,
-  "pass_gated_n": 22,
+  "pass_gated_n": 19,
   "gate_unverified_n": 10,
   "conflict_n": 7,
   "pass_note_ar": "pass_n = كل measured_pass (٢٨). اللي بيعدّي فعلًا = pass_gated_n (١٨) بعد شيل الـ١٠ اللي gate_unverified.",
@@ -39,7 +39,8 @@
   "measured_flag_n": 98,
   "has_numbers_n": 116,
   "under_sampled_n": 2,
-  "few_trades_n": 0
+  "few_trades_n": 3,
+  "zero_signals_n": 3
  },
  "expression_note_ar": "الـ١٤ نشط كلهم تعبير Python تنفيذي بشكل def _r_X(df) على أعمدة CTX — مفيش نص عربي في expression.",
  "tier_definition_ar": "tier (حصري): measured_pass = الفرق ≥ 0.5 نقطة و t ≥ 2 و n ≥ 30 — دي اللي تدخل التابات. measured_below = مقاسة وموجبة بس تحت العتبة، بتفضل بكل أرقامها وسبب عدم عبورها في below_reason_ar. measured_negative = الفرق سالب. unmeasurable = مفيش قياس. مفيش رقم اتغيّر في النشرة دي — التقطيع بس.",
@@ -122,7 +123,7 @@
    ]
   ]
  },
- "library_version": 89,
+ "library_version": 90,
  "verdicts_alignment_ar": "التيرز مطابقة لـrule-verdicts.json v2 المنشور (md5 8c91cc914792586a9c9382667991500e): معدّية 56 · تحت العتبة 101 · سالبة 23 · مش مقاسة 73 = 253",
  "counts_note_ar": "total_n = عدد القواعد كلها (253) · measured_positive_n = المعدّية + تحت العتبة (157) · measured_negative_n 23 · unmeasurable_n 73",
  "geometry_counts": {
@@ -228,7 +229,7 @@
    "pass_up": true,
    "pass_down": false,
    "regime_ar": "بتشتغل في السوق الطالع بس",
-   "signals_n": 5805,
+   "signals_n": 4180,
    "raw_pct": 3.372,
    "benchmark_pct": 2.339,
    "win_pct": 47.7,
@@ -294,7 +295,10 @@
     "source": "rule-edges.json 2027-01-01T03:48:47+02:00"
    },
    "deactivated_at": "2027-01-01T04:15:32+02:00",
-   "school_ar": "Wyckoff — طريقة وايكوف (تجميع/توزيع)"
+   "school_ar": "Wyckoff — طريقة وايكوف (تجميع/توزيع)",
+   "trades_n": 4218,
+   "n": 4218,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "WEIS-BACKUP-01",
@@ -361,7 +365,7 @@
    "pass_up": true,
    "pass_down": false,
    "regime_ar": "بتشتغل في السوق الطالع بس",
-   "signals_n": 11269,
+   "signals_n": 8138,
    "raw_pct": 3.094,
    "benchmark_pct": 2.443,
    "win_pct": 48.4,
@@ -415,7 +419,10 @@
    "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
    "school_ar": "Weiss — The Ultimate Guide to Point & Figure",
    "gate_unverified": true,
-   "gate_unverified_reason_ar": "حافتها 0.539 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد."
+   "gate_unverified_reason_ar": "حافتها 0.539 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد.",
+   "trades_n": 5683,
+   "n": 5683,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "MURPHY-VOL-01",
@@ -482,7 +489,7 @@
    "pass_up": true,
    "pass_down": false,
    "regime_ar": "بتشتغل في السوق الطالع بس",
-   "signals_n": 7976,
+   "signals_n": 5769,
    "raw_pct": 3.043,
    "benchmark_pct": 2.445,
    "win_pct": 48.0,
@@ -535,7 +542,10 @@
     "reason_ar": "الحافة الخام غير موجبة في الفضاءين · الحافة بعد شطب أفضل ١٪ غير موجبة (USD -0.96 · EGP -1.00) · t أقل من ٢ (USD -1.61 · EGP -1.78) · نصف زمني سالب (USD) · نصف زمني سالب (EGP)"
    },
    "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
-   "school_ar": "Murphy — Technical Analysis of the Financial Markets (1999)"
+   "school_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
+   "trades_n": 4619,
+   "n": 4619,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "ONEIL-S-01",
@@ -602,7 +612,7 @@
    "pass_up": true,
    "pass_down": false,
    "regime_ar": "بتشتغل في السوق الطالع بس",
-   "signals_n": 7613,
+   "signals_n": 5525,
    "raw_pct": 3.237,
    "benchmark_pct": 2.441,
    "win_pct": 48.0,
@@ -652,7 +662,10 @@
    "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
    "school_ar": "O'Neil — How to Make Money in Stocks (4th ed.)",
    "gate_unverified": true,
-   "gate_unverified_reason_ar": "حافتها 0.756 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد."
+   "gate_unverified_reason_ar": "حافتها 0.756 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد.",
+   "trades_n": 4200,
+   "n": 4200,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "MIN-CHEAT-01",
@@ -722,7 +735,7 @@
    "pass_up": true,
    "pass_down": false,
    "regime_ar": "بتشتغل في السوق الطالع بس",
-   "signals_n": 15250,
+   "signals_n": 11023,
    "raw_pct": 3.183,
    "benchmark_pct": 2.538,
    "win_pct": 49.1,
@@ -792,7 +805,10 @@
     "reason_ar": "الحافة الخام غير موجبة في الفضاءين · الحافة بعد شطب أفضل ١٪ غير موجبة (USD -0.90 · EGP -0.90) · t أقل من ٢ (USD -1.48 · EGP -1.78) · نصف زمني سالب (USD) · نصف زمني سالب (EGP)"
    },
    "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
-   "school_ar": "Minervini — Trade Like a Stock Market Wizard"
+   "school_ar": "Minervini — Trade Like a Stock Market Wizard",
+   "trades_n": 7182,
+   "n": 7182,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "WEIN-BREAKOUT-01",
@@ -859,7 +875,7 @@
    "pass_up": true,
    "pass_down": false,
    "regime_ar": "بتشتغل في السوق الطالع بس",
-   "signals_n": 5651,
+   "signals_n": 3943,
    "raw_pct": 3.447,
    "benchmark_pct": 2.496,
    "win_pct": 49.2,
@@ -913,7 +929,10 @@
    "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
    "school_ar": "Weinstein — Secrets for Profiting in Bull and Bear Markets",
    "gate_unverified": true,
-   "gate_unverified_reason_ar": "حافتها 0.881 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد."
+   "gate_unverified_reason_ar": "حافتها 0.881 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد.",
+   "trades_n": 3257,
+   "n": 3257,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "MIN-POCKET-01",
@@ -986,7 +1005,7 @@
    "pass_down": false,
    "regime_ar": "بتشتغل في السوق الطالع بس",
    "regime_note_ar": "طالع +0.784 (t 3.27 · n 5556) · نازل -0.841 (t -3.44 · n 2226)",
-   "signals_n": 18399,
+   "signals_n": 12828,
    "raw_pct": 2.075,
    "benchmark_pct": 2.282,
    "win_pct": 45.7,
@@ -1048,7 +1067,10 @@
     "source": "rule-edges.json 2027-01-01T03:48:47+02:00"
    },
    "deactivated_at": "2027-01-01T04:15:32+02:00",
-   "school_ar": "Minervini — Trade Like a Stock Market Wizard"
+   "school_ar": "Minervini — Trade Like a Stock Market Wizard",
+   "trades_n": 10035,
+   "n": 10035,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "BROOKS-SECONDENTRY-01",
@@ -1116,7 +1138,7 @@
    "pass_up": true,
    "pass_down": false,
    "regime_ar": "بتشتغل في السوق الطالع بس",
-   "signals_n": 4276,
+   "signals_n": 3020,
    "raw_pct": 3.362,
    "benchmark_pct": 2.714,
    "win_pct": 49.0,
@@ -1168,7 +1190,10 @@
     "reason_ar": "الحافة الخام غير موجبة في الفضاءين · الحافة بعد شطب أفضل ١٪ غير موجبة (USD -1.15 · EGP -0.72) · t أقل من ٢ (USD -1.51 · EGP -0.31) · نصف زمني سالب (USD) · نصف زمني سالب (EGP)"
    },
    "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
-   "school_ar": "Brooks — Reading Price Charts Bar by Bar"
+   "school_ar": "Brooks — Reading Price Charts Bar by Bar",
+   "trades_n": 2271,
+   "n": 2271,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "breakout_20",
@@ -1251,7 +1276,7 @@
    "pass_up": true,
    "pass_down": false,
    "regime_ar": "بتشتغل في السوق الطالع بس",
-   "signals_n": 10503,
+   "signals_n": 7599,
    "raw_pct": 2.824,
    "benchmark_pct": 2.387,
    "win_pct": 47.7,
@@ -1305,7 +1330,10 @@
    },
    "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 6074,
+   "n": 6074,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "ma_cross_20_50",
@@ -1377,7 +1405,7 @@
    "edge_down": 0.146,
    "t_down": 0.15,
    "n_down": 791,
-   "signals_n": 3084,
+   "signals_n": 2263,
    "raw_pct": 1.825,
    "benchmark_pct": 2.413,
    "win_pct": 46.2,
@@ -1418,7 +1446,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 2907,
+   "n": 2907,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "pullback_resume",
@@ -1499,7 +1530,7 @@
    "edge_down": -1.448,
    "t_down": -6.6,
    "n_down": 1992,
-   "signals_n": 10786,
+   "signals_n": 7583,
    "raw_pct": 0.648,
    "benchmark_pct": 1.972,
    "win_pct": 42.3,
@@ -1540,7 +1571,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 8195,
+   "n": 8195,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "vol_spike",
@@ -1613,7 +1647,7 @@
    "edge_down": -0.128,
    "t_down": -0.28,
    "n_down": 2030,
-   "signals_n": 9950,
+   "signals_n": 7450,
    "raw_pct": 2.29,
    "benchmark_pct": 2.35,
    "win_pct": 46.1,
@@ -1681,7 +1715,10 @@
     "source": "rule-edges.json 2027-01-01T03:48:47+02:00"
    },
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 7298,
+   "n": 7298,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "near_52w_high",
@@ -1756,7 +1793,7 @@
    "pass_up": true,
    "pass_down": false,
    "regime_ar": "بتشتغل في السوق الطالع بس",
-   "signals_n": 20260,
+   "signals_n": 13027,
    "raw_pct": 3.651,
    "benchmark_pct": 2.381,
    "win_pct": 51.4,
@@ -1819,7 +1856,10 @@
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": true,
-   "gate_unverified_reason_ar": "حافتها 0.757 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد."
+   "gate_unverified_reason_ar": "حافتها 0.757 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد.",
+   "trades_n": 5529,
+   "n": 5529,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "gap_hold",
@@ -1888,7 +1928,7 @@
    "edge_down": 1.871,
    "t_down": 0.52,
    "n_down": 79,
-   "signals_n": 946,
+   "signals_n": 641,
    "raw_pct": 2.513,
    "benchmark_pct": 3.821,
    "win_pct": 36.8,
@@ -1929,7 +1969,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 361,
+   "n": 361,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "ma_stack",
@@ -2012,7 +2055,7 @@
    "edge_down": -0.988,
    "t_down": -3.78,
    "n_down": 1991,
-   "signals_n": 26589,
+   "signals_n": 18736,
    "raw_pct": 1.753,
    "benchmark_pct": 2.441,
    "win_pct": 46.1,
@@ -2069,7 +2112,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 11025,
+   "n": 11025,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "hammer",
@@ -2151,7 +2197,7 @@
    "edge_down": -1.674,
    "t_down": -8.28,
    "n_down": 2475,
-   "signals_n": 15116,
+   "signals_n": 11668,
    "raw_pct": 0.113,
    "benchmark_pct": 1.904,
    "win_pct": 42.6,
@@ -2192,7 +2238,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 9118,
+   "n": 9118,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "kasr_55",
@@ -2261,7 +2310,7 @@
    "pass_up": true,
    "pass_down": false,
    "regime_ar": "بتشتغل في السوق الطالع بس",
-   "signals_n": 9557,
+   "signals_n": 6959,
    "raw_pct": 3.489,
    "benchmark_pct": 2.553,
    "win_pct": 49.4,
@@ -2314,7 +2363,10 @@
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": true,
-   "gate_unverified_reason_ar": "حافتها 0.923 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد."
+   "gate_unverified_reason_ar": "حافتها 0.923 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد.",
+   "trades_n": 4686,
+   "n": 4686,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "three_soldiers",
@@ -2405,7 +2457,7 @@
    "edge_down": -1.705,
    "t_down": -8.81,
    "n_down": 2784,
-   "signals_n": 21121,
+   "signals_n": 15041,
    "raw_pct": 0.917,
    "benchmark_pct": 1.952,
    "win_pct": 44.2,
@@ -2446,7 +2498,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 10576,
+   "n": 10576,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "oversold_rsi30",
@@ -2515,7 +2570,7 @@
    "edge_down": -3.051,
    "t_down": -7.23,
    "n_down": 337,
-   "signals_n": 2481,
+   "signals_n": 3117,
    "raw_pct": 1.2,
    "benchmark_pct": 2.501,
    "win_pct": 49.5,
@@ -2557,7 +2612,10 @@
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 1175,
+   "n": 1175,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "pivot_floor",
@@ -2673,7 +2731,7 @@
    "edge_down": -1.2,
    "t_down": -8.64,
    "n_down": 5123,
-   "signals_n": 40621,
+   "signals_n": 29326,
    "raw_pct": 1.071,
    "benchmark_pct": 2.176,
    "win_pct": 44.8,
@@ -2715,7 +2773,10 @@
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 25027,
+   "n": 25027,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "pivot_camarilla",
@@ -2865,7 +2926,7 @@
    "edge_down": -1.206,
    "t_down": -8.76,
    "n_down": 6059,
-   "signals_n": 57341,
+   "signals_n": 41763,
    "raw_pct": 0.724,
    "benchmark_pct": 2.095,
    "win_pct": 44.0,
@@ -2907,7 +2968,10 @@
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 31233,
+   "n": 31233,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "pivot_woodie",
@@ -3030,7 +3094,7 @@
    "edge_down": -1.046,
    "t_down": -5.48,
    "n_down": 5302,
-   "signals_n": 43784,
+   "signals_n": 31608,
    "raw_pct": 1.07,
    "benchmark_pct": 2.169,
    "win_pct": 44.7,
@@ -3072,7 +3136,10 @@
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 26256,
+   "n": 26256,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "ichimoku_chikou",
@@ -3151,7 +3218,7 @@
    "pass_up": true,
    "pass_down": false,
    "regime_ar": "بتشتغل في السوق الطالع بس",
-   "signals_n": 8368,
+   "signals_n": 6064,
    "raw_pct": 3.068,
    "benchmark_pct": 2.49,
    "win_pct": 48.8,
@@ -3200,7 +3267,10 @@
    },
    "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 6268,
+   "n": 6268,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "vcp_dryup_pivot",
@@ -3270,7 +3340,7 @@
    "edge_down": -1.588,
    "t_down": -2.99,
    "n_down": 283,
-   "signals_n": 1004,
+   "signals_n": 365,
    "raw_pct": 1.355,
    "benchmark_pct": 2.269,
    "win_pct": 44.2,
@@ -3327,7 +3397,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 952,
+   "n": 952,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "livermore_pivot_50h",
@@ -3397,7 +3470,7 @@
    "pass_up": true,
    "pass_down": false,
    "regime_ar": "بتشتغل في السوق الطالع بس",
-   "signals_n": 3464,
+   "signals_n": 2346,
    "raw_pct": 4.233,
    "benchmark_pct": 2.396,
    "win_pct": 50.7,
@@ -3452,7 +3525,10 @@
    },
    "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 2152,
+   "n": 2152,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "wyckoff_spring_20",
@@ -3522,7 +3598,7 @@
    "edge_down": -0.139,
    "t_down": -0.09,
    "n_down": 100,
-   "signals_n": 451,
+   "signals_n": 336,
    "raw_pct": 3.352,
    "benchmark_pct": 2.664,
    "win_pct": 48.7,
@@ -3563,7 +3639,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 362,
+   "n": 362,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "breakout_atr_high",
@@ -3634,7 +3713,7 @@
    "pass_up": true,
    "pass_down": false,
    "regime_ar": "بتشتغل في السوق الطالع بس",
-   "signals_n": 3048,
+   "signals_n": 2571,
    "raw_pct": 3.618,
    "benchmark_pct": 2.381,
    "win_pct": 44.3,
@@ -3693,7 +3772,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 1767,
+   "n": 1767,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "dtriup",
@@ -3763,7 +3845,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 1944,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -3808,7 +3890,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 1971,
+   "n": 1971,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "cuph_oniel",
@@ -3878,7 +3963,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 1020,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -3944,7 +4029,10 @@
    "definition_fix_ar": "العطل كان في سطر واحد: seg[lo] على Series بلابل بدل .iloc[lo]. الشريحة بقت موضعية زي ما القاعدة كاتبة. مفيش عتبة اتغيرت ولا معيار اتخفف — ده تصحيح عطل مش تغيير رأي. | 2027-01-01: seg[lo] على pandas Series كان label lookup → KeyError: 13. صار np.asarray(c,float)[i-50:i+1].",
    "measure_standard_id": "MS-V12-CR0-CLEAN",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 179,
+   "n": 179,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "maru",
@@ -4024,7 +4112,7 @@
    "pass_up": true,
    "pass_down": true,
    "regime_ar": "مؤكدة في الاتجاهين",
-   "signals_n": 13394,
+   "signals_n": 9606,
    "raw_pct": 2.869,
    "benchmark_pct": 2.344,
    "win_pct": 48.8,
@@ -4085,7 +4173,10 @@
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": true,
-   "gate_unverified_reason_ar": "حافتها 0.592 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد."
+   "gate_unverified_reason_ar": "حافتها 0.592 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد.",
+   "trades_n": 7482,
+   "n": 7482,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "beng",
@@ -4154,7 +4245,7 @@
    "edge_down": 0.612,
    "t_down": 0.32,
    "n_down": 391,
-   "signals_n": 1646,
+   "signals_n": 1172,
    "raw_pct": 1.953,
    "benchmark_pct": 2.314,
    "win_pct": 48.5,
@@ -4195,7 +4286,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 1544,
+   "n": 1544,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "flag",
@@ -4260,7 +4354,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 86,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -4291,7 +4385,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 116,
+   "n": 116,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "tallnarrow",
@@ -4363,7 +4460,7 @@
    "edge_down": 0.104,
    "t_down": 0.18,
    "n_down": 629,
-   "signals_n": 2764,
+   "signals_n": 2311,
    "raw_pct": 1.524,
    "benchmark_pct": 2.523,
    "win_pct": 47.2,
@@ -4405,7 +4502,10 @@
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 2307,
+   "n": 2307,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "barr",
@@ -4470,7 +4570,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 522,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -4502,7 +4602,10 @@
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 512,
+   "n": 512,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-JP-SHB-S34",
@@ -4582,7 +4685,7 @@
    "pass_up": true,
    "pass_down": true,
    "regime_ar": "مؤكدة في الاتجاهين",
-   "signals_n": 6232,
+   "signals_n": 12860,
    "raw_pct": 5.277,
    "benchmark_pct": 2.942,
    "win_pct": 50.5,
@@ -4618,7 +4721,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 8277,
+   "n": 8277,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-JP-SHB-S48",
@@ -4706,7 +4812,7 @@
    "edge_down": -0.578,
    "t_down": -2.76,
    "n_down": 3007,
-   "signals_n": 46154,
+   "signals_n": 4258,
    "raw_pct": 2.092,
    "benchmark_pct": 2.215,
    "win_pct": 46.4,
@@ -4747,7 +4853,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 12893,
+   "n": 12893,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-JP-SHB-G54",
@@ -4811,7 +4920,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 15335,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -4843,7 +4952,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 14352,
+   "n": 14352,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-JP-SHB-G59",
@@ -4922,7 +5034,7 @@
    "edge_down": -0.253,
    "t_down": -0.66,
    "n_down": 1399,
-   "signals_n": 5920,
+   "signals_n": 4128,
    "raw_pct": 1.676,
    "benchmark_pct": 2.166,
    "win_pct": 46.3,
@@ -4963,7 +5075,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 5081,
+   "n": 5081,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-JP-SHB-G65",
@@ -5041,7 +5156,7 @@
    "edge_down": -2.162,
    "t_down": -11.55,
    "n_down": 5043,
-   "signals_n": 30386,
+   "signals_n": 22384,
    "raw_pct": -0.323,
    "benchmark_pct": 1.762,
    "win_pct": 40.6,
@@ -5082,7 +5197,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 20902,
+   "n": 20902,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-JP-SHB-G69",
@@ -5146,7 +5264,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 3871,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -5178,7 +5296,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 3758,
+   "n": 3758,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-JP-SHB-G81",
@@ -5259,7 +5380,7 @@
    "pass_up": false,
    "pass_down": false,
    "regime_ar": "سالبة في الاتجاهين",
-   "signals_n": 14499,
+   "signals_n": 10496,
    "raw_pct": 1.565,
    "benchmark_pct": 2.231,
    "win_pct": 46.6,
@@ -5297,7 +5418,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 11341,
+   "n": 11341,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-JP-SHB-G87",
@@ -5366,7 +5490,7 @@
    "edge_down": -0.856,
    "t_down": -2.02,
    "n_down": 761,
-   "signals_n": 2669,
+   "signals_n": 1966,
    "raw_pct": 1.664,
    "benchmark_pct": 1.927,
    "win_pct": 45.1,
@@ -5407,7 +5531,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 2401,
+   "n": 2401,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-CN-FML-12",
@@ -5476,7 +5603,7 @@
    "pass_up": true,
    "pass_down": true,
    "regime_ar": "مؤكدة في الاتجاهين",
-   "signals_n": 3077,
+   "signals_n": 2240,
    "raw_pct": 5.911,
    "benchmark_pct": 2.796,
    "win_pct": 51.4,
@@ -5520,7 +5647,10 @@
    "recommends_before": null,
    "recommends_note_ar": "موصى بها: حافة 1.864 ≥ ١ و t 6.21 ≥ ٢ · الحقل كان فاضي (null) ومفيش قرار مالك بيمنع التوصية",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 2071,
+   "n": 2071,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-CN-FML-13",
@@ -5593,7 +5723,7 @@
    "edge_down": -0.39,
    "t_down": -0.71,
    "n_down": 1539,
-   "signals_n": 5303,
+   "signals_n": 3860,
    "raw_pct": 1.714,
    "benchmark_pct": 2.022,
    "win_pct": 43.6,
@@ -5634,7 +5764,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 4900,
+   "n": 4900,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-JP-ICH-01",
@@ -5839,7 +5972,7 @@
    "edge_down": -1.061,
    "t_down": -4.75,
    "n_down": 5967,
-   "signals_n": 133395,
+   "signals_n": 99714,
    "raw_pct": 0.963,
    "benchmark_pct": 2.136,
    "win_pct": 43.7,
@@ -5878,7 +6011,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 30701,
+   "n": 30701,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-JP-ICH-03",
@@ -6002,7 +6138,7 @@
    "pass_up": false,
    "pass_down": false,
    "regime_ar": "سالبة في الاتجاهين",
-   "signals_n": 101742,
+   "signals_n": 75979,
    "raw_pct": 1.297,
    "benchmark_pct": 2.243,
    "win_pct": 44.3,
@@ -6041,7 +6177,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 23973,
+   "n": 23973,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-JP-ICH-04",
@@ -6197,7 +6336,7 @@
    "edge_down": -1.183,
    "t_down": -7.77,
    "n_down": 4875,
-   "signals_n": 144717,
+   "signals_n": 106564,
    "raw_pct": 1.072,
    "benchmark_pct": 2.252,
    "win_pct": 43.2,
@@ -6238,7 +6377,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 27633,
+   "n": 27633,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-JP-ICH-05",
@@ -6362,7 +6504,7 @@
    "edge_down": -1.26,
    "t_down": -6.47,
    "n_down": 5352,
-   "signals_n": 152787,
+   "signals_n": 112313,
    "raw_pct": 0.997,
    "benchmark_pct": 2.286,
    "win_pct": 43.3,
@@ -6403,7 +6545,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 30372,
+   "n": 30372,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-JP-ICH-06",
@@ -6494,7 +6639,7 @@
    "pass_up": false,
    "pass_down": false,
    "regime_ar": "مقاسة — ما عدّتش في أي اتجاه",
-   "signals_n": 68462,
+   "signals_n": 50645,
    "raw_pct": 1.736,
    "benchmark_pct": 2.354,
    "win_pct": 46.0,
@@ -6533,7 +6678,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 16349,
+   "n": 16349,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-JP-ICH-07",
@@ -6684,7 +6832,7 @@
    "edge_down": -1.942,
    "t_down": -5.98,
    "n_down": 3534,
-   "signals_n": 64353,
+   "signals_n": 45916,
    "raw_pct": -0.397,
    "benchmark_pct": 1.629,
    "win_pct": 40.9,
@@ -6726,7 +6874,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 16129,
+   "n": 16129,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-JP-SHN-01",
@@ -6806,7 +6957,7 @@
    "edge_down": 0.387,
    "t_down": 1.31,
    "n_down": 2044,
-   "signals_n": 17192,
+   "signals_n": 12922,
    "raw_pct": 1.763,
    "benchmark_pct": 2.311,
    "win_pct": 43.2,
@@ -6847,7 +6998,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 8314,
+   "n": 8314,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-JP-SHN-02",
@@ -6924,7 +7078,7 @@
    "edge_down": 0.45,
    "t_down": 1.36,
    "n_down": 1639,
-   "signals_n": 13160,
+   "signals_n": 9859,
    "raw_pct": 2.333,
    "benchmark_pct": 2.512,
    "win_pct": 44.2,
@@ -6965,7 +7119,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 6538,
+   "n": 6538,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-JP-SHN-03",
@@ -7035,7 +7192,7 @@
    "edge_down": 1.054,
    "t_down": 2.4,
    "n_down": 1147,
-   "signals_n": 9023,
+   "signals_n": 6653,
    "raw_pct": 3.153,
    "benchmark_pct": 2.733,
    "win_pct": 45.9,
@@ -7075,7 +7232,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 4558,
+   "n": 4558,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-JP-SAK-01",
@@ -7156,7 +7316,7 @@
    "edge_down": -2.965,
    "t_down": -18.73,
    "n_down": 3172,
-   "signals_n": 40675,
+   "signals_n": 0,
    "raw_pct": -1.213,
    "benchmark_pct": 1.639,
    "win_pct": 39.7,
@@ -7197,7 +7357,11 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 13047,
+   "n": 13047,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×.",
+   "zero_signals_ar": "صفر إشارة على البانل كله (٢٤٦ سهم × ١٢٥٠ شمعة) — تعريف ميت على السوق المصري، مش ضعيف. بصمة «التطابق» بينهم كانت تطابق مجموعتين فاضيتين."
   },
   {
    "id": "AS-JP-SAK-02",
@@ -7284,7 +7448,7 @@
    "edge_down": -0.725,
    "t_down": -3.45,
    "n_down": 2924,
-   "signals_n": 44013,
+   "signals_n": 0,
    "raw_pct": 2.139,
    "benchmark_pct": 2.195,
    "win_pct": 46.6,
@@ -7325,7 +7489,11 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 12383,
+   "n": 12383,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×.",
+   "zero_signals_ar": "صفر إشارة على البانل كله (٢٤٦ سهم × ١٢٥٠ شمعة) — تعريف ميت على السوق المصري، مش ضعيف. بصمة «التطابق» بينهم كانت تطابق مجموعتين فاضيتين."
   },
   {
    "id": "AS-JP-SAK-04",
@@ -7423,7 +7591,7 @@
    "edge_down": -0.779,
    "t_down": -4.22,
    "n_down": 3343,
-   "signals_n": 31653,
+   "signals_n": 23769,
    "raw_pct": 1.639,
    "benchmark_pct": 2.038,
    "win_pct": 46.9,
@@ -7464,7 +7632,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 13450,
+   "n": 13450,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-CN-LIM-01",
@@ -7535,7 +7706,7 @@
    "pass_up": false,
    "pass_down": false,
    "regime_ar": "سالبة في الاتجاهين",
-   "signals_n": 6019,
+   "signals_n": 4429,
    "raw_pct": 2.037,
    "benchmark_pct": 2.941,
    "win_pct": 43.0,
@@ -7573,7 +7744,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 4153,
+   "n": 4153,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-CN-LIM-05",
@@ -7666,7 +7840,7 @@
    "edge_down": -0.924,
    "t_down": -2.89,
    "n_down": 3250,
-   "signals_n": 17290,
+   "signals_n": 12426,
    "raw_pct": 0.802,
    "benchmark_pct": 2.118,
    "win_pct": 42.9,
@@ -7707,7 +7881,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 13371,
+   "n": 13371,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-CN-QLT-04",
@@ -7779,7 +7956,7 @@
    "edge_down": -2.406,
    "t_down": -5.54,
    "n_down": 875,
-   "signals_n": 9523,
+   "signals_n": 8401,
    "raw_pct": -1.903,
    "benchmark_pct": 2.332,
    "win_pct": 29.9,
@@ -7820,7 +7997,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 3812,
+   "n": 3812,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-CN-1TO2-02",
@@ -7887,7 +8067,7 @@
    "edge_down": -7.302,
    "t_down": -8.99,
    "n_down": 420,
-   "signals_n": 7453,
+   "signals_n": 6884,
    "raw_pct": -6.592,
    "benchmark_pct": 3.523,
    "win_pct": 16.5,
@@ -7928,7 +8108,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 3490,
+   "n": 3490,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-CN-AUC-01",
@@ -7994,7 +8177,7 @@
    "edge_down": -1.311,
    "t_down": -1.53,
    "n_down": 268,
-   "signals_n": 1093,
+   "signals_n": 955,
    "raw_pct": 0.478,
    "benchmark_pct": 2.094,
    "win_pct": 36.7,
@@ -8035,7 +8218,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 911,
+   "n": 911,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-KR-OVR-01",
@@ -8108,7 +8294,7 @@
    "edge_down": -4.12,
    "t_down": -7.51,
    "n_down": 892,
-   "signals_n": 15680,
+   "signals_n": 14184,
    "raw_pct": -3.511,
    "benchmark_pct": 2.82,
    "win_pct": 25.2,
@@ -8149,7 +8335,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 5939,
+   "n": 5939,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-TW-LIB-01",
@@ -8289,7 +8478,7 @@
    "edge_down": -1.364,
    "t_down": -10.31,
    "n_down": 5743,
-   "signals_n": 146568,
+   "signals_n": 108247,
    "raw_pct": 0.851,
    "benchmark_pct": 2.105,
    "win_pct": 42.8,
@@ -8330,7 +8519,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 30462,
+   "n": 30462,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-CN-FML-01",
@@ -8431,7 +8623,7 @@
    "edge_down": -0.795,
    "t_down": -2.82,
    "n_down": 3370,
-   "signals_n": 97715,
+   "signals_n": 71163,
    "raw_pct": 1.395,
    "benchmark_pct": 2.328,
    "win_pct": 44.4,
@@ -8472,7 +8664,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 18947,
+   "n": 18947,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-CN-FML-02",
@@ -8580,7 +8775,7 @@
    "pass_up": false,
    "pass_down": false,
    "regime_ar": "سالبة في الاتجاهين",
-   "signals_n": 94961,
+   "signals_n": 69252,
    "raw_pct": 1.378,
    "benchmark_pct": 2.306,
    "win_pct": 44.1,
@@ -8618,7 +8813,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 19610,
+   "n": 19610,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "AS-JP-DAY-01",
@@ -8726,7 +8924,7 @@
    "edge_down": -1.255,
    "t_down": -7.94,
    "n_down": 5146,
-   "signals_n": 53145,
+   "signals_n": 39122,
    "raw_pct": 1.082,
    "benchmark_pct": 2.136,
    "win_pct": 44.6,
@@ -8767,7 +8965,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 24524,
+   "n": 24524,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "WILD-PSAR-ENTRY-01",
@@ -8836,7 +9037,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 7698,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -8867,7 +9068,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
-   "school_ar": "Wilder — New Concepts in Technical Trading Systems (1978)"
+   "school_ar": "Wilder — New Concepts in Technical Trading Systems (1978)",
+   "trades_n": 9530,
+   "n": 9530,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "ONEIL-BASEDEPTH-01",
@@ -8939,7 +9143,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 5540,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -8994,7 +9198,10 @@
    "recommends_note_ar": "مش موصى بها: حافة 0.694 أقل من ١٫٠ — تحت بوابة التوصية",
    "school_ar": "O'Neil — How to Make Money in Stocks (4th ed.)",
    "gate_unverified": true,
-   "gate_unverified_reason_ar": "حافتها 0.694 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد."
+   "gate_unverified_reason_ar": "حافتها 0.694 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد.",
+   "trades_n": 4282,
+   "n": 4282,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "ONEIL-FLAT-01",
@@ -9066,7 +9273,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 2365,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -9120,7 +9327,10 @@
    "recommends_note_ar": "مش موصى بها: حافة 0.542 أقل من ١٫٠ — تحت بوابة التوصية",
    "school_ar": "O'Neil — How to Make Money in Stocks (4th ed.)",
    "gate_unverified": true,
-   "gate_unverified_reason_ar": "حافتها 0.542 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد."
+   "gate_unverified_reason_ar": "حافتها 0.542 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد.",
+   "trades_n": 2475,
+   "n": 2475,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "harmonic_gartley",
@@ -9177,7 +9387,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 151,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -9208,7 +9418,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 192,
+   "n": 192,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "harmonic_bat",
@@ -9265,7 +9478,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 24,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -9296,7 +9509,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 32,
+   "n": 32,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "harmonic_butterfly",
@@ -9353,7 +9569,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 143,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -9384,7 +9600,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 188,
+   "n": 188,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "harmonic_crab",
@@ -9441,7 +9660,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 7,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -9471,7 +9690,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 9,
+   "n": 9,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "harmonic_deep_crab",
@@ -9528,7 +9750,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 69,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -9559,7 +9781,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 97,
+   "n": 97,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "harmonic_shark",
@@ -9616,7 +9841,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 73,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -9647,7 +9872,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 99,
+   "n": 99,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "harmonic_cypher",
@@ -9704,7 +9932,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 81,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -9735,7 +9963,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 97,
+   "n": 97,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "harmonic_five0",
@@ -9792,7 +10023,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 67,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -9823,7 +10054,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 74,
+   "n": 74,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "darvas_box",
@@ -9896,7 +10130,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 12727,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -9970,7 +10204,10 @@
    },
    "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 6587,
+   "n": 6587,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "nr7_breakout",
@@ -10036,7 +10273,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 8880,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -10067,7 +10304,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 9915,
+   "n": 9915,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "turtle_soup",
@@ -10130,7 +10370,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 12625,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -10161,7 +10401,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 7848,
+   "n": 7848,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "two_b_reversal",
@@ -10224,7 +10467,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 16602,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -10255,7 +10498,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 9452,
+   "n": 9452,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "island_reversal",
@@ -10319,7 +10565,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 433,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -10350,7 +10596,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 183,
+   "n": 183,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "elliott_impulse",
@@ -10423,7 +10672,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 9454,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -10455,7 +10704,10 @@
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "trades_n": 8552,
+   "n": 8552,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "elliott_zigzag_abc",
@@ -10517,7 +10769,7 @@
    "edge_down": null,
    "t_down": null,
    "n_down": null,
-   "signals_n": null,
+   "signals_n": 404,
    "raw_pct": null,
    "benchmark_pct": null,
    "win_pct": null,
@@ -10549,7 +10801,10 @@
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
-   "conflict_ar": "قياس المكتبة -1.122 (t -2.85 · n 526) مقابل وكيل القياس -1.465 — نفس الاتجاه، الحجم مختلف. المسجّل هو رقم المكتبة."
+   "conflict_ar": "قياس المكتبة -1.122 (t -2.85 · n 526) مقابل وكيل القياس -1.465 — نفس الاتجاه، الحجم مختلف. المسجّل هو رقم المكتبة.",
+   "trades_n": 526,
+   "n": 526,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "WILD_RTS_HBOP",
@@ -10639,7 +10894,7 @@
    "edge_down": -0.794,
    "t_down": -3.47,
    "n_down": 2594,
-   "signals_n": 12854,
+   "signals_n": 9069,
    "raw_pct": 1.72,
    "benchmark_pct": 2.259,
    "win_pct": 45.3,
@@ -10679,7 +10934,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
-   "school_ar": "Wilder — New Concepts in Technical Trading Systems (1978)"
+   "school_ar": "Wilder — New Concepts in Technical Trading Systems (1978)",
+   "trades_n": 9891,
+   "n": 9891,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "ICT-BOS-01",
@@ -10737,7 +10995,7 @@
    "split_date": "2024-06-27",
    "splits_ar": "نص أول: n 5080 · حافة -0.078 · t -0.39 | نص تاني: n 5167 · حافة 0.073 · t 0.19 · فصل 2024-06-27",
    "stability_note_ar": "النص الأول -0.078 (t -0.39) · النص التاني +0.073 (t 0.19) — حكم النصين مش زي حكم الكل. معيار المكتبة مايشترطش استقرار النصين، فالحكم على المعيار.",
-   "signals_n": 41730,
+   "signals_n": 30623,
    "recheck_after_sessions": null,
    "aliases": [],
    "duplicate_of": "",
@@ -10860,7 +11118,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)",
-   "conflict_ar": "قراءتين متضادتين على نفس القاعدة: المكتبة -0.180 (t -2.12) مقابل وكيل القياس +0.930 (t 5.65) — إشارة معاكسة مش فرق حجم. التصنيف مايتغيّرش لحد ما القياسين يتصالحوا."
+   "conflict_ar": "قراءتين متضادتين على نفس القاعدة: المكتبة -0.180 (t -2.12) مقابل وكيل القياس +0.930 (t 5.65) — إشارة معاكسة مش فرق حجم. التصنيف مايتغيّرش لحد ما القياسين يتصالحوا.",
+   "trades_n": 12645,
+   "n": 12645,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "ICT-CHOCH-01",
@@ -10918,7 +11179,7 @@
    "split_date": "2024-06-27",
    "splits_ar": "نص أول: n 2699 · حافة 0.079 · t 0.29 | نص تاني: n 3024 · حافة -0.331 · t -0.9 · فصل 2024-06-27",
    "stability_note_ar": "النص الأول +0.079 (t 0.29) · النص التاني -0.331 (t -0.90) — حكم النصين مش زي حكم الكل. معيار المكتبة مايشترطش استقرار النصين، فالحكم على المعيار.",
-   "signals_n": 19213,
+   "signals_n": 13963,
    "recheck_after_sessions": null,
    "aliases": [],
    "duplicate_of": "",
@@ -11032,7 +11293,10 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)",
-   "conflict_ar": "قراءتين متضادتين على نفس القاعدة: المكتبة -0.235 (t -2.12) مقابل وكيل القياس +0.896 (t 4.89) — إشارة معاكسة مش فرق حجم. التصنيف مايتغيّرش لحد ما القياسين يتصالحوا."
+   "conflict_ar": "قراءتين متضادتين على نفس القاعدة: المكتبة -0.235 (t -2.12) مقابل وكيل القياس +0.896 (t 4.89) — إشارة معاكسة مش فرق حجم. التصنيف مايتغيّرش لحد ما القياسين يتصالحوا.",
+   "trades_n": 6162,
+   "n": 6162,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "ICT-SWEEP-01",
@@ -11091,7 +11355,7 @@
    "split_date": "2024-06-27",
    "splits_ar": "نص أول: n 4532 · حافة -2.252 · t -10.08 | نص تاني: n 4277 · حافة -1.745 · t -10.7 · فصل 2024-06-27",
    "stability_note_ar": "",
-   "signals_n": 15487,
+   "signals_n": 11556,
    "recheck_after_sessions": null,
    "aliases": [],
    "duplicate_of": "",
@@ -11191,7 +11455,10 @@
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
-   "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)"
+   "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)",
+   "trades_n": 10105,
+   "n": 10105,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "ICT-FVG-01",
@@ -11249,7 +11516,7 @@
    "split_date": "2024-06-27",
    "splits_ar": "نص أول: n 4607 · حافة -0.838 · t -3.22 | نص تاني: n 5073 · حافة -0.923 · t -2.02 · فصل 2024-06-27",
    "stability_note_ar": "",
-   "signals_n": 15567,
+   "signals_n": 11100,
    "recheck_after_sessions": null,
    "aliases": [],
    "duplicate_of": "",
@@ -11359,7 +11626,10 @@
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
-   "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)"
+   "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)",
+   "trades_n": 11358,
+   "n": 11358,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "ICT-OB-01",
@@ -11419,7 +11689,7 @@
    "split_date": "2024-06-27",
    "splits_ar": "نص أول: n 4326 · حافة 0.91 · t 4.12 | نص تاني: n 4754 · حافة 1.02 · t 4.69 · فصل 2024-06-27",
    "stability_note_ar": "",
-   "signals_n": 14713,
+   "signals_n": 10591,
    "recheck_after_sessions": null,
    "aliases": [],
    "duplicate_of": "",
@@ -11543,7 +11813,10 @@
    "recommends_note_ar": "مش موصى بها: حافة 0.979 أقل من ١٫٠ — تحت بوابة التوصية",
    "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)",
    "gate_unverified": true,
-   "gate_unverified_reason_ar": "حافتها 0.979 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد."
+   "gate_unverified_reason_ar": "حافتها 0.979 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد.",
+   "trades_n": 10962,
+   "n": 10962,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "ICT-MIT-01",
@@ -11603,7 +11876,7 @@
    "split_date": "2024-06-27",
    "splits_ar": "نص أول: n 3959 · حافة 1.687 · t 6.28 | نص تاني: n 4618 · حافة 1.217 · t 4.6 · فصل 2024-06-27",
    "stability_note_ar": "",
-   "signals_n": 13764,
+   "signals_n": 9889,
    "recheck_after_sessions": 10,
    "aliases": [],
    "duplicate_of": "",
@@ -11722,7 +11995,10 @@
     "reason_ar": "عدّى كل البوابات"
    },
    "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
-   "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)"
+   "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)",
+   "trades_n": 10644,
+   "n": 10644,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "ICT-PD-01",
@@ -11781,7 +12057,7 @@
    "split_date": "2024-06-27",
    "splits_ar": "نص أول: n 3109 · حافة -1.296 · t -6.27 | نص تاني: n 3483 · حافة -1.852 · t -10.18 · فصل 2024-06-27",
    "stability_note_ar": "",
-   "signals_n": 9325,
+   "signals_n": 6429,
    "recheck_after_sessions": null,
    "aliases": [],
    "duplicate_of": "",
@@ -11885,7 +12161,10 @@
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
-   "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)"
+   "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)",
+   "trades_n": 7226,
+   "n": 7226,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "CMB-01",
@@ -11910,8 +12189,8 @@
     ]
    },
    "expression_ar": "الشرطين مع بعض (AND): تعبير كامل ∧ إغلاق فوق قمة 20 جلسة بحجم 1.5× في سهم تقلبه (ATR/السعر) 5% أو أكثر.",
-   "tier": "measured_pass",
-   "tier_ar": "معدّية — حافة ذيلية",
+   "tier": "few_trades",
+   "tier_ar": "صفقات قليلة",
    "verdict_ar": "مقاسة ومعدّية",
    "status_ar": "مقاسة ومعدّية",
    "rule_pass": true,
@@ -11947,7 +12226,7 @@
    "legacy_test_n": null,
    "test_edge_pct": 4.545,
    "test_t": 6.12,
-   "test_n": 593,
+   "test_n": 23,
    "numbers_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
    "edge_shape_ar": "حافة ذيلية — الوسيط ≈ 0 · نصف الصفقات خاسرة · الحافة في الربع الأعلى",
    "edge_after_top5_removed_ar": "حافة بعد شيل أعلى ٥٪: +1.729",
@@ -11962,7 +12241,7 @@
    "can_trigger_tab": false,
    "badge_eligible": false,
    "measurement_gap_ar": "مش داخلة القياس — تعريفها فاضي — مش قابلة للقياس",
-   "recommends": null,
+   "recommends": false,
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
@@ -11974,9 +12253,14 @@
    ],
    "combo_note_ar": "حافة من تركيبة AND: AS-CN-FML-12 + breakout_atr_high — مش تعبير واحد.",
    "school_ar": "تركيبة من قواعد المكتبة",
-   "note_ar": " | كومبو بعدد صفقات قليل — مش حكم.",
+   "note_ar": "signals_n 842 على البانل مقابل 23 صفقة قابلة للفتح — ٦٣–٨٩٪ من الإشارات مرفوضة بفلتر da=(الدخول−الوقف)/ATR>4. قاعدة بتفير 842 مرة ومفيش منها 23 صفقة دي ضوضاء على الشاشة → few_trades ومتوقفة.",
    "measure_agent_n": 23,
-   "conflict_ar": "قراءتين مختلفتين لنفس الكومبو: قياس المكتبة n=593 · حافة 4.545 · t 6.12 مقابل قياس وكيل القياس n=23 (وهو اللي بنى عليه طلب few_trades). الفرق في العينة مش في الإشارة — والعينة هي اللي بتحكم على كومبو. التير والتفعيل ما اتغيّروش لحد ما القياسين يتصالحوا."
+   "conflict_ar": "قراءتين مختلفتين لنفس الكومبو: قياس المكتبة n=593 · حافة 4.545 · t 6.12 مقابل قياس وكيل القياس n=23 (وهو اللي بنى عليه طلب few_trades). الفرق في العينة مش في الإشارة — والعينة هي اللي بتحكم على كومبو. التير والتفعيل ما اتغيّروش لحد ما القياسين يتصالحوا.",
+   "signals_n": 842,
+   "trades_n": 23,
+   "n": 23,
+   "n_note_ar": "`trades_n` = 23 صفقة قابلة للفتح (قياس وكيل القياس بعد فلتر da>4) · `signals_n` = 842 إشارة على البانل · `legacy_n` = 593 وهو رقم قديم على تعريف مختلف، محفوظ للتتبع فقط ومش مستخدم في أي حكم.",
+   "legacy_n": 593
   },
   {
    "id": "CMB-02",
@@ -12038,7 +12322,7 @@
    "legacy_test_n": null,
    "test_edge_pct": 3.509,
    "test_t": 9.38,
-   "test_n": 1443,
+   "test_n": 170,
    "numbers_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
    "edge_shape_ar": "حافة ذيلية — الوسيط ≈ 0 · نصف الصفقات خاسرة · الحافة في الربع الأعلى",
    "edge_after_top5_removed_ar": "حافة بعد شيل أعلى ٥٪: +1.230",
@@ -12075,7 +12359,13 @@
    "school_ar": "تركيبة من قواعد المكتبة",
    "note_ar": " | كومبو بعدد صفقات قليل — مش حكم.",
    "measure_agent_n": null,
-   "conflict_ar": "قراءتين مختلفتين لنفس الكومبو: قياس المكتبة n=1443 · حافة 3.509 · t 9.38 مقابل قياس وكيل القياس n=قليل (وهو اللي بنى عليه طلب few_trades). الفرق في العينة مش في الإشارة — والعينة هي اللي بتحكم على كومبو. التير والتفعيل ما اتغيّروش لحد ما القياسين يتصالحوا."
+   "conflict_ar": "قراءتين مختلفتين لنفس الكومبو: قياس المكتبة n=1443 · حافة 3.509 · t 9.38 مقابل قياس وكيل القياس n=قليل (وهو اللي بنى عليه طلب few_trades). الفرق في العينة مش في الإشارة — والعينة هي اللي بتحكم على كومبو. التير والتفعيل ما اتغيّروش لحد ما القياسين يتصالحوا.",
+   "signals_n": 2051,
+   "trades_n": 170,
+   "n": 170,
+   "n_note_ar": "`trades_n` = 170 صفقة قابلة للفتح (قياس وكيل القياس بعد فلتر da>4) · `signals_n` = 2051 إشارة على البانل · `legacy_n` = 1443 وهو رقم قديم على تعريف مختلف، محفوظ للتتبع فقط ومش مستخدم في أي حكم.",
+   "pending_measure_ar": "حافتها وt لسه محسوبين على الإشارات (n 1443 · +3.509 · t 9.38). الصفقات القابلة للفتح 170 — مطلوب إعادة حساب الحافة وt على الـ170 قبل أي قرار.",
+   "legacy_n": 1443
   },
   {
    "id": "CMB-03",
@@ -12100,8 +12390,8 @@
     ]
    },
    "expression_ar": "الشرطين مع بعض (AND): إغلاق فوق قمة 20 جلسة بحجم 1.5× في سهم تقلبه (ATR/السعر) 5% أو أكثر. ∧ ماروبوزو صاعد",
-   "tier": "measured_pass",
-   "tier_ar": "معدّية — حافة ذيلية",
+   "tier": "few_trades",
+   "tier_ar": "صفقات قليلة",
    "verdict_ar": "مقاسة ومعدّية",
    "status_ar": "مقاسة ومعدّية",
    "rule_pass": true,
@@ -12119,7 +12409,7 @@
    "definition_class_ar": "مركّبة",
    "source_ar": "مصادر المكوّنات: breakout_atr_high (تعريف مركب: اختراق قمة 20 + حجم + تقلب عالي — موثق بتعبير تنفيذي) + maru (مكتبة الأنماط)",
    "components_ar": "التركيبة من قاعدتين: breakout_atr_high + maru",
-   "active": true,
+   "active": false,
    "measured": true,
    "has_verdict": true,
    "numbers_source_ar": "وكيل القياس — تقسيمين خارج العينة، جلسة 2026-12-24",
@@ -12137,7 +12427,7 @@
    "legacy_test_n": null,
    "test_edge_pct": 4.437,
    "test_t": 5.49,
-   "test_n": 511,
+   "test_n": 21,
    "numbers_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
    "edge_shape_ar": "حافة ذيلية — الوسيط ≈ 0 · نصف الصفقات خاسرة · الحافة في الربع الأعلى",
    "edge_after_top5_removed_ar": "حافة بعد شيل أعلى ٥٪: +1.621",
@@ -12158,7 +12448,7 @@
    "can_trigger_tab": true,
    "badge_eligible": true,
    "measurement_gap_ar": "مش داخلة القياس — تعريفها فاضي — مش قابلة للقياس",
-   "recommends": true,
+   "recommends": false,
    "recommends_before": null,
    "recommends_note_ar": "موصى بها: حافة 4.437 ≥ ١ و t 5.49 ≥ ٢ · الحقل كان فاضي (null) ومفيش قرار مالك بيمنع التوصية",
    "basis": "combo",
@@ -12168,9 +12458,14 @@
    ],
    "combo_note_ar": "حافة من تركيبة AND: breakout_atr_high + maru — مش تعبير واحد. الفيد يوصفها basis=combo مش no_expression.",
    "school_ar": "تركيبة من قواعد المكتبة",
-   "note_ar": " | كومبو بعدد صفقات قليل — مش حكم.",
+   "note_ar": "signals_n 740 على البانل مقابل 21 صفقة قابلة للفتح — ٦٣–٨٩٪ من الإشارات مرفوضة بفلتر da=(الدخول−الوقف)/ATR>4. قاعدة بتفير 740 مرة ومفيش منها 21 صفقة دي ضوضاء على الشاشة → few_trades ومتوقفة.",
    "measure_agent_n": 19,
-   "conflict_ar": "قراءتين مختلفتين لنفس الكومبو: قياس المكتبة n=511 · حافة 4.437 · t 5.49 مقابل قياس وكيل القياس n=19 (وهو اللي بنى عليه طلب few_trades). الفرق في العينة مش في الإشارة — والعينة هي اللي بتحكم على كومبو. التير والتفعيل ما اتغيّروش لحد ما القياسين يتصالحوا."
+   "conflict_ar": "قراءتين مختلفتين لنفس الكومبو: قياس المكتبة n=511 · حافة 4.437 · t 5.49 مقابل قياس وكيل القياس n=19 (وهو اللي بنى عليه طلب few_trades). الفرق في العينة مش في الإشارة — والعينة هي اللي بتحكم على كومبو. التير والتفعيل ما اتغيّروش لحد ما القياسين يتصالحوا.",
+   "signals_n": 740,
+   "trades_n": 21,
+   "n": 21,
+   "n_note_ar": "`trades_n` = 21 صفقة قابلة للفتح (قياس وكيل القياس بعد فلتر da>4) · `signals_n` = 740 إشارة على البانل · `legacy_n` = 511 وهو رقم قديم على تعريف مختلف، محفوظ للتتبع فقط ومش مستخدم في أي حكم.",
+   "legacy_n": 511
   },
   {
    "id": "CMB-04",
@@ -12195,8 +12490,8 @@
     ]
    },
    "expression_ar": "الشرطين مع بعض (AND): تعبير كامل ∧ إغلاق فوق قمة 50 جلسة وعند 95% من قمة 250 جلسة بحجم 1.5×.",
-   "tier": "measured_pass",
-   "tier_ar": "معدّية — حافة ذيلية",
+   "tier": "few_trades",
+   "tier_ar": "صفقات قليلة",
    "verdict_ar": "مقاسة ومعدّية",
    "status_ar": "مقاسة ومعدّية",
    "rule_pass": true,
@@ -12214,7 +12509,7 @@
    "definition_class_ar": "مركّبة",
    "source_ar": "مصادر المكوّنات: AS-CN-FML-12 (مسح آسيا 113) + livermore_pivot_50h (Livermore — Pivotal Point على قمة 50 جلسة قرب قمة السنة)",
    "components_ar": "التركيبة من قاعدتين: AS-CN-FML-12 + livermore_pivot_50h",
-   "active": true,
+   "active": false,
    "measured": true,
    "has_verdict": true,
    "numbers_source_ar": "وكيل القياس — تقسيمين خارج العينة، جلسة 2026-12-24",
@@ -12232,7 +12527,7 @@
    "legacy_test_n": null,
    "test_edge_pct": 4.198,
    "test_t": 7.14,
-   "test_n": 735,
+   "test_n": 22,
    "numbers_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
    "edge_shape_ar": "حافة ذيلية — الوسيط ≈ 0 · نصف الصفقات خاسرة · الحافة في الربع الأعلى",
    "edge_after_top5_removed_ar": "حافة بعد شيل أعلى ٥٪: +1.653",
@@ -12253,7 +12548,7 @@
    "can_trigger_tab": true,
    "badge_eligible": true,
    "measurement_gap_ar": "مش داخلة القياس — تعريفها فاضي — مش قابلة للقياس",
-   "recommends": true,
+   "recommends": false,
    "recommends_before": null,
    "recommends_note_ar": "موصى بها: حافة 4.198 ≥ ١ و t 7.14 ≥ ٢ · الحقل كان فاضي (null) ومفيش قرار مالك بيمنع التوصية",
    "basis": "combo",
@@ -12263,9 +12558,14 @@
    ],
    "combo_note_ar": "حافة من تركيبة AND: AS-CN-FML-12 + livermore_pivot_50h — مش تعبير واحد. الفيد يوصفها basis=combo مش no_expression.",
    "school_ar": "تركيبة من قواعد المكتبة",
-   "note_ar": " | كومبو بعدد صفقات قليل — مش حكم.",
+   "note_ar": "signals_n 989 على البانل مقابل 22 صفقة قابلة للفتح — ٦٣–٨٩٪ من الإشارات مرفوضة بفلتر da=(الدخول−الوقف)/ATR>4. قاعدة بتفير 989 مرة ومفيش منها 22 صفقة دي ضوضاء على الشاشة → few_trades ومتوقفة.",
    "measure_agent_n": 22,
-   "conflict_ar": "قراءتين مختلفتين لنفس الكومبو: قياس المكتبة n=735 · حافة 4.198 · t 7.14 مقابل قياس وكيل القياس n=22 (وهو اللي بنى عليه طلب few_trades). الفرق في العينة مش في الإشارة — والعينة هي اللي بتحكم على كومبو. التير والتفعيل ما اتغيّروش لحد ما القياسين يتصالحوا."
+   "conflict_ar": "قراءتين مختلفتين لنفس الكومبو: قياس المكتبة n=735 · حافة 4.198 · t 7.14 مقابل قياس وكيل القياس n=22 (وهو اللي بنى عليه طلب few_trades). الفرق في العينة مش في الإشارة — والعينة هي اللي بتحكم على كومبو. التير والتفعيل ما اتغيّروش لحد ما القياسين يتصالحوا.",
+   "signals_n": 989,
+   "trades_n": 22,
+   "n": 22,
+   "n_note_ar": "`trades_n` = 22 صفقة قابلة للفتح (قياس وكيل القياس بعد فلتر da>4) · `signals_n` = 989 إشارة على البانل · `legacy_n` = 735 وهو رقم قديم على تعريف مختلف، محفوظ للتتبع فقط ومش مستخدم في أي حكم.",
+   "legacy_n": 735
   },
   {
    "id": "CMB-05",
@@ -12352,7 +12652,12 @@
    "test_t": 2.84,
    "test_n": 116,
    "measure_standard_ar": "هندسة التطبيق (وكيل القياس) — 2027-01-01، **بالتباعد**. مش قابلة للمقارنة المباشرة بأرقام القواعد المقاسة بلا تباعد.",
-   "note_ar": "حافة عالية +3.251 وt 2.84 بس n 116 — عينة صغيرة. مش ضعيفة ومش محسومة."
+   "note_ar": "حافة عالية +3.251 وt 2.84 بس n 116 — عينة صغيرة. مش ضعيفة ومش محسومة.",
+   "signals_n": 913,
+   "trades_n": 116,
+   "n": 116,
+   "n_note_ar": "`trades_n` = 116 صفقة قابلة للفتح (قياس وكيل القياس بعد فلتر da>4) · `signals_n` = 913 إشارة على البانل · `legacy_n` = 116 وهو رقم قديم على تعريف مختلف، محفوظ للتتبع فقط ومش مستخدم في أي حكم.",
+   "legacy_n": 116
   },
   {
    "id": "CMB-06",
@@ -12443,7 +12748,12 @@
    "placebo_hits_n": 0,
    "years_positive_pct": 100.0,
    "measure_standard_ar": "هندسة التطبيق (وكيل القياس) — 2027-01-01، **بالتباعد**. مش قابلة للمقارنة المباشرة بأرقام القواعد المقاسة بلا تباعد.",
-   "note_ar": "أعلى حافة في النظام كله (+4.449 · t 4.46 · n 159 · بلاسيبو 0/200 · سنين 100%). عدّت البوابة: 150≤n<300 بتطلب t≥3.0 وهي 4.46."
+   "note_ar": "أعلى حافة في النظام كله (+4.449 · t 4.46 · n 159 · بلاسيبو 0/200 · سنين 100%). عدّت البوابة: 150≤n<300 بتطلب t≥3.0 وهي 4.46.",
+   "signals_n": 652,
+   "trades_n": 159,
+   "n": 159,
+   "n_note_ar": "`trades_n` = 159 صفقة قابلة للفتح (قياس وكيل القياس بعد فلتر da>4) · `signals_n` = 652 إشارة على البانل · `legacy_n` = 159 وهو رقم قديم على تعريف مختلف، محفوظ للتتبع فقط ومش مستخدم في أي حكم.",
+   "legacy_n": 159
   },
   {
    "id": "tbot",
@@ -12499,7 +12809,11 @@
    "deactivated_at": "2027-01-01T04:15:32+02:00",
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
-   "perf_note_ar": "نسخة numpy (2027-01-01): is_low تُحسب مرة واحدة، ونافذة القيعان بـbisect بدل إعادة بناء ليستة كل شمعة. الإثبات: ٨٠ سهم × ١٢٥٠ شمعة — ٧٣٤ إشارة في النسختين، صفر اختلاف في الشمعة. الوقت ١٤٨ ثانية → ٢ ثانية للسوق كله (٩٧× أسرع). التعريف ما اتغيّرش، فقياسها القديم (n 783) لسه صالح."
+   "perf_note_ar": "نسخة numpy (2027-01-01): is_low تُحسب مرة واحدة، ونافذة القيعان بـbisect بدل إعادة بناء ليستة كل شمعة. الإثبات: ٨٠ سهم × ١٢٥٠ شمعة — ٧٣٤ إشارة في النسختين، صفر اختلاف في الشمعة. الوقت ١٤٨ ثانية → ٢ ثانية للسوق كله (٩٧× أسرع). التعريف ما اتغيّرش، فقياسها القديم (n 783) لسه صالح.",
+   "signals_n": 344,
+   "trades_n": 783,
+   "n": 783,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "donchian_20",
@@ -12551,7 +12865,11 @@
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": true,
-   "gate_unverified_reason_ar": "حافتها 0.993 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد."
+   "gate_unverified_reason_ar": "حافتها 0.993 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد.",
+   "signals_n": 10564,
+   "trades_n": 4912,
+   "n": 4912,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "dbot",
@@ -12611,7 +12929,11 @@
    "note_ar": "التعريف القديم كان بيقيس حاجة تانية — اتوحّد على تعريف المحرك 2027-01-01، والقياس الجديد +2.010 · t=3.57 · n=356 · بلاسيبو 0/200 · سنين 100% · نسخة الاستبعاد +1.990.",
    "measurement_engine_ar": "هندسة التطبيق (وكيل القياس) — 2027-01-01",
    "activation_ar": "مفعّلة 2027-01-01 بقرار المالك: عدّت البوابة كاملة (+2.010 · t 3.57 · n 356 · بلاسيبو 0/200 · سنين 100% · استبعاد +1.990) — ومقيسة بالتباعد، يعني على معيار أصعب من باقي المكتبة.",
-   "measure_standard_ar": "مقاسة **بالتباعد** (de-clustered). باقي الـ١٣١ مقاسة بلا تباعد — الرقمين مش قابلين للمقارنة المباشرة، والفرق مش صغير (مثال ICT-MIT-01: ٣٩٧٤ صفقة بحافة +3.026 مع التباعد مقابل ١٠٦٤٤ بحافة +1.153 من غير التباعد). تُقرأ وحدها لحد ما التباعد يتحسم للمكتبة كلها."
+   "measure_standard_ar": "مقاسة **بالتباعد** (de-clustered). باقي الـ١٣١ مقاسة بلا تباعد — الرقمين مش قابلين للمقارنة المباشرة، والفرق مش صغير (مثال ICT-MIT-01: ٣٩٧٤ صفقة بحافة +3.026 مع التباعد مقابل ١٠٦٤٤ بحافة +1.153 من غير التباعد). تُقرأ وحدها لحد ما التباعد يتحسم للمكتبة كلها.",
+   "signals_n": 518,
+   "trades_n": 356,
+   "n": 356,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "ihs",
@@ -12664,7 +12986,11 @@
    "placebo_runs_n": 200,
    "placebo_hits_n": 14,
    "measure_standard_ar": "هندسة التطبيق (وكيل القياس) — 2027-01-01، **بالتباعد**. مش قابلة للمقارنة المباشرة بأرقام القواعد المقاسة بلا تباعد.",
-   "note_ar": "٦٣ صفقة على ٢٤٩ سهم — الشكل نادر جدًا. مش ضعيفة ومش محسومة: +1.709 · t 1.29 · ١٤/٢٠٠ بلاسيبو. عينة غير كافية، مش فشل."
+   "note_ar": "٦٣ صفقة على ٢٤٩ سهم — الشكل نادر جدًا. مش ضعيفة ومش محسومة: +1.709 · t 1.29 · ١٤/٢٠٠ بلاسيبو. عينة غير كافية، مش فشل.",
+   "signals_n": 304,
+   "trades_n": 63,
+   "n": 63,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "adam_eve_bottom",
@@ -12713,7 +13039,11 @@
    "deactivation_ar": "إيقاف: مقاسة تحت عبوة البوابة أو غير مقاسة بالمعيار الحالي — مش في التوصيات.",
    "deactivated_at": "2027-01-01T04:34:00+02:00",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "signals_n": 1768,
+   "trades_n": 855,
+   "n": 855,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "pennant",
@@ -12768,7 +13098,11 @@
    "years_positive_pct": 100.0,
    "exclusion_copy_edge_pct": 1.356,
    "measure_standard_ar": "هندسة التطبيق (وكيل القياس) — 2027-01-01، **بالتباعد**. مش قابلة للمقارنة المباشرة بأرقام القواعد المقاسة بلا تباعد.",
-   "note_ar": "كانت not_implementable بسبب globals()[\"S\"] والـindex — مش بسبب تعريفها. بعد التنظيف: n 1304 · حافة +1.387 · t 4.75 · بلاسيبو 0/200 · سنين 100% · استبعاد +1.356 → معدّية ومفعّلة."
+   "note_ar": "كانت not_implementable بسبب globals()[\"S\"] والـindex — مش بسبب تعريفها. بعد التنظيف: n 1304 · حافة +1.387 · t 4.75 · بلاسيبو 0/200 · سنين 100% · استبعاد +1.356 → معدّية ومفعّلة.",
+   "signals_n": 4819,
+   "trades_n": 1304,
+   "n": 1304,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "symtri",
@@ -12821,7 +13155,11 @@
    "years_positive_pct": 100.0,
    "exclusion_copy_edge_pct": 1.434,
    "measure_standard_ar": "هندسة التطبيق (وكيل القياس) — 2027-01-01، **بالتباعد**. مش قابلة للمقارنة المباشرة بأرقام القواعد المقاسة بلا تباعد.",
-   "note_ar": "كانت not_implementable بسبب globals()[\"S\"] والـindex — مش بسبب تعريفها. بعد التنظيف: n 614 · حافة +1.444 · t 3.66 · بلاسيبو 0/200 · سنين 100% · استبعاد +1.434 → معدّية ومفعّلة."
+   "note_ar": "كانت not_implementable بسبب globals()[\"S\"] والـindex — مش بسبب تعريفها. بعد التنظيف: n 614 · حافة +1.444 · t 3.66 · بلاسيبو 0/200 · سنين 100% · استبعاد +1.434 → معدّية ومفعّلة.",
+   "signals_n": 1590,
+   "trades_n": 614,
+   "n": 614,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "triple_bottom",
@@ -12924,7 +13262,11 @@
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "measure_standard_ar": "هندسة التطبيق (وكيل القياس) — 2027-01-01، **بالتباعد**. مش قابلة للمقارنة المباشرة بأرقام القواعد المقاسة بلا تباعد.",
-   "note_ar": "حافة موجبة +0.816 وt 3.41 بس تحت حد البوابة 1.0 — below_gate مش سالبة. مش مصدر توصية دلوقتي."
+   "note_ar": "حافة موجبة +0.816 وt 3.41 بس تحت حد البوابة 1.0 — below_gate مش سالبة. مش مصدر توصية دلوقتي.",
+   "signals_n": 12624,
+   "trades_n": 1451,
+   "n": 1451,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "inside_break",
@@ -12974,7 +13316,11 @@
    "deactivation_ar": "إيقاف: مقاسة تحت عبوة البوابة أو غير مقاسة بالمعيار الحالي — مش في التوصيات.",
    "deactivated_at": "2027-01-01T04:34:00+02:00",
    "school_ar": "غير معروفة — تعريفنا الخاص",
-   "unsourced": true
+   "unsourced": true,
+   "signals_n": 10496,
+   "trades_n": 9770,
+   "n": 9770,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "EM-STOP-RAISE-3PCT-01",
@@ -12996,7 +13342,11 @@
    "placebo_runs": 200,
    "years_positive_share": 1.0,
    "app_executable": true,
-   "tier_source_ar": "قياس وكيل القياس على هندسة التطبيق (بانل مدموج ٢٤١ سهم · ١٢٥٠ شمعة)"
+   "tier_source_ar": "قياس وكيل القياس على هندسة التطبيق (بانل مدموج ٢٤١ سهم · ١٢٥٠ شمعة)",
+   "signals_n": 4668,
+   "trades_n": 191,
+   "n": 191,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "EM-RES-THIRD-01",
@@ -13018,7 +13368,11 @@
    "placebo_runs": 200,
    "years_positive_share": 1.0,
    "app_executable": true,
-   "tier_source_ar": "قياس وكيل القياس على هندسة التطبيق (بانل مدموج ٢٤١ سهم · ١٢٥٠ شمعة)"
+   "tier_source_ar": "قياس وكيل القياس على هندسة التطبيق (بانل مدموج ٢٤١ سهم · ١٢٥٠ شمعة)",
+   "signals_n": 5875,
+   "trades_n": 251,
+   "n": 251,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "MUR-TAC-03",
@@ -13040,7 +13394,11 @@
    "placebo_runs": 200,
    "years_positive_share": 1.0,
    "app_executable": true,
-   "tier_source_ar": "قياس وكيل القياس على هندسة التطبيق (بانل مدموج ٢٤١ سهم · ١٢٥٠ شمعة)"
+   "tier_source_ar": "قياس وكيل القياس على هندسة التطبيق (بانل مدموج ٢٤١ سهم · ١٢٥٠ شمعة)",
+   "signals_n": 6712,
+   "trades_n": 307,
+   "n": 307,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "BULK-CWH-ID-01",
@@ -13062,7 +13420,11 @@
    "placebo_runs": 200,
    "years_positive_share": 1.0,
    "app_executable": true,
-   "tier_source_ar": "قياس وكيل القياس على هندسة التطبيق (بانل مدموج ٢٤١ سهم · ١٢٥٠ شمعة)"
+   "tier_source_ar": "قياس وكيل القياس على هندسة التطبيق (بانل مدموج ٢٤١ سهم · ١٢٥٠ شمعة)",
+   "signals_n": 34,
+   "trades_n": 394,
+   "n": 394,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "BULK-SCUP-ID-01",
@@ -13084,7 +13446,11 @@
    "placebo_runs": 200,
    "years_positive_share": 1.0,
    "app_executable": true,
-   "tier_source_ar": "قياس وكيل القياس على هندسة التطبيق (بانل مدموج ٢٤١ سهم · ١٢٥٠ شمعة)"
+   "tier_source_ar": "قياس وكيل القياس على هندسة التطبيق (بانل مدموج ٢٤١ سهم · ١٢٥٠ شمعة)",
+   "signals_n": 39,
+   "trades_n": 650,
+   "n": 650,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "TURTLE-S1-FAILSAFE-01",
@@ -13106,7 +13472,11 @@
    "placebo_runs": 200,
    "years_positive_share": 1.0,
    "app_executable": true,
-   "tier_source_ar": "قياس وكيل القياس على هندسة التطبيق (بانل مدموج ٢٤١ سهم · ١٢٥٠ شمعة)"
+   "tier_source_ar": "قياس وكيل القياس على هندسة التطبيق (بانل مدموج ٢٤١ سهم · ١٢٥٠ شمعة)",
+   "signals_n": 12836,
+   "trades_n": 997,
+   "n": 997,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "MUR-DONCH-01",
@@ -13128,7 +13498,11 @@
    "placebo_runs": 200,
    "years_positive_share": 1.0,
    "app_executable": true,
-   "tier_source_ar": "قياس وكيل القياس على هندسة التطبيق (بانل مدموج ٢٤١ سهم · ١٢٥٠ شمعة)"
+   "tier_source_ar": "قياس وكيل القياس على هندسة التطبيق (بانل مدموج ٢٤١ سهم · ١٢٥٠ شمعة)",
+   "signals_n": 10564,
+   "trades_n": 1293,
+   "n": 1293,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "BULK-PIPEB-ID-01",
@@ -13150,7 +13524,11 @@
    "placebo_runs": 200,
    "years_positive_share": 1.0,
    "app_executable": true,
-   "tier_source_ar": "قياس وكيل القياس على هندسة التطبيق (بانل مدموج ٢٤١ سهم · ١٢٥٠ شمعة)"
+   "tier_source_ar": "قياس وكيل القياس على هندسة التطبيق (بانل مدموج ٢٤١ سهم · ١٢٥٠ شمعة)",
+   "signals_n": 1820,
+   "trades_n": 1205,
+   "n": 1205,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "GANN-NARROW-01",
@@ -13171,7 +13549,12 @@
    "test_t": -0.67,
    "test_n": 35,
    "note_ar": " | 2027-01-01: بقت بتشتغل بعد إصلاح البيئة، بس بصمة إشارتها مطابقة لـAS-JP-SAK-01/AS-JP-SAK-02 — تكرار مش تعريف مستقل.",
-   "duplicate_of": "AS-JP-SAK-01"
+   "duplicate_of": "AS-JP-SAK-01",
+   "signals_n": 0,
+   "trades_n": 35,
+   "n": 35,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×.",
+   "zero_signals_ar": "صفر إشارة على البانل كله (٢٤٦ سهم × ١٢٥٠ شمعة) — تعريف ميت على السوق المصري، مش ضعيف. بصمة «التطابق» بينهم كانت تطابق مجموعتين فاضيتين."
   },
   {
    "id": "MUR-TRI-03",
@@ -13191,7 +13574,11 @@
    "test_t": 2.87,
    "test_n": 552,
    "helpers_ar": "_tri · _pnf · _pts · _swing من بيئة القياس (helpers_tri_pnf-fcae9252.py md5 a8b6b88f64fdda4413d754974c9a81cc) — منقولة حرفيًا",
-   "activation_note_ar": "اتفعّلت بعد ما الدوال الناقصة وصلت من بيئة القياس وتأكد تنفيذها على شموع حقيقية"
+   "activation_note_ar": "اتفعّلت بعد ما الدوال الناقصة وصلت من بيئة القياس وتأكد تنفيذها على شموع حقيقية",
+   "signals_n": 5442,
+   "trades_n": 552,
+   "n": 552,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "MUR-PF-04",
@@ -13211,7 +13598,11 @@
    "test_t": 4.38,
    "test_n": 1379,
    "helpers_ar": "_tri · _pnf · _pts · _swing من بيئة القياس (helpers_tri_pnf-fcae9252.py md5 a8b6b88f64fdda4413d754974c9a81cc) — منقولة حرفيًا",
-   "activation_note_ar": "اتفعّلت بعد ما الدوال الناقصة وصلت من بيئة القياس وتأكد تنفيذها على شموع حقيقية"
+   "activation_note_ar": "اتفعّلت بعد ما الدوال الناقصة وصلت من بيئة القياس وتأكد تنفيذها على شموع حقيقية",
+   "signals_n": 4183,
+   "trades_n": 1379,
+   "n": 1379,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "BULK-CWH-UP-01",
@@ -13227,7 +13618,11 @@
    "tier_ar": "مكررة",
    "measured": false,
    "duplicate_of": "BULK-CWH-ID-01",
-   "duplicate_reason_ar": "نفس تعبير BULK-CWH-ID-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين."
+   "duplicate_reason_ar": "نفس تعبير BULK-CWH-ID-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين.",
+   "signals_n": 34,
+   "trades_n": null,
+   "n": null,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "BULK-CWH-FILTER-01",
@@ -13243,7 +13638,11 @@
    "tier_ar": "مكررة",
    "measured": false,
    "duplicate_of": "BULK-CWH-ID-01",
-   "duplicate_reason_ar": "نفس تعبير BULK-CWH-ID-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين."
+   "duplicate_reason_ar": "نفس تعبير BULK-CWH-ID-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين.",
+   "signals_n": 34,
+   "trades_n": null,
+   "n": null,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "BULK-ICUP-ID-01",
@@ -13259,7 +13658,11 @@
    "tier_ar": "مكررة",
    "measured": false,
    "duplicate_of": "BULK-CWH-ID-01",
-   "duplicate_reason_ar": "نفس تعبير BULK-CWH-ID-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين."
+   "duplicate_reason_ar": "نفس تعبير BULK-CWH-ID-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين.",
+   "signals_n": 34,
+   "trades_n": null,
+   "n": null,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "BULK-ICUP-DOWN-01",
@@ -13275,7 +13678,11 @@
    "tier_ar": "مكررة",
    "measured": false,
    "duplicate_of": "BULK-CWH-ID-01",
-   "duplicate_reason_ar": "نفس تعبير BULK-CWH-ID-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين."
+   "duplicate_reason_ar": "نفس تعبير BULK-CWH-ID-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين.",
+   "signals_n": 34,
+   "trades_n": null,
+   "n": null,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "BULK-ICUP-FILTER-01",
@@ -13291,7 +13698,11 @@
    "tier_ar": "مكررة",
    "measured": false,
    "duplicate_of": "BULK-CWH-ID-01",
-   "duplicate_reason_ar": "نفس تعبير BULK-CWH-ID-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين."
+   "duplicate_reason_ar": "نفس تعبير BULK-CWH-ID-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين.",
+   "signals_n": 34,
+   "trades_n": null,
+   "n": null,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "BULK-SCUP-01",
@@ -13307,7 +13718,11 @@
    "tier_ar": "مكررة",
    "measured": false,
    "duplicate_of": "BULK-SCUP-ID-01",
-   "duplicate_reason_ar": "نفس تعبير BULK-SCUP-ID-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين."
+   "duplicate_reason_ar": "نفس تعبير BULK-SCUP-ID-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين.",
+   "signals_n": 39,
+   "trades_n": null,
+   "n": null,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "BULK-SCUPI-01",
@@ -13323,7 +13738,11 @@
    "tier_ar": "مكررة",
    "measured": false,
    "duplicate_of": "BULK-SCUP-ID-01",
-   "duplicate_reason_ar": "نفس تعبير BULK-SCUP-ID-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين."
+   "duplicate_reason_ar": "نفس تعبير BULK-SCUP-ID-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين.",
+   "signals_n": 39,
+   "trades_n": null,
+   "n": null,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "BULK-SCD-01",
@@ -13339,7 +13758,11 @@
    "tier_ar": "مكررة",
    "measured": false,
    "duplicate_of": "BULK-SCUP-ID-01",
-   "duplicate_reason_ar": "نفس تعبير BULK-SCUP-ID-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين."
+   "duplicate_reason_ar": "نفس تعبير BULK-SCUP-ID-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين.",
+   "signals_n": 39,
+   "trades_n": null,
+   "n": null,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "BULK-SCDI-01",
@@ -13355,7 +13778,11 @@
    "tier_ar": "مكررة",
    "measured": false,
    "duplicate_of": "BULK-SCUP-ID-01",
-   "duplicate_reason_ar": "نفس تعبير BULK-SCUP-ID-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين."
+   "duplicate_reason_ar": "نفس تعبير BULK-SCUP-ID-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين.",
+   "signals_n": 39,
+   "trades_n": null,
+   "n": null,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "TURTLE-S2-ENTRY-01",
@@ -13372,7 +13799,11 @@
    "measured": false,
    "duplicate_of": "TURTLE-S1-FAILSAFE-01",
    "duplicate_reason_ar": "نفس تعبير TURTLE-S1-FAILSAFE-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين.",
-   "duplicate_note_ar": "نفس بصمة الإشارة بالحرف على ٢٤٦ سهم (قياس 2027-01-01) — الأصل TURTLE-S1-FAILSAFE-01."
+   "duplicate_note_ar": "نفس بصمة الإشارة بالحرف على ٢٤٦ سهم (قياس 2027-01-01) — الأصل TURTLE-S1-FAILSAFE-01.",
+   "signals_n": 12836,
+   "trades_n": null,
+   "n": null,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "BULK-AT-UP-01",
@@ -13389,7 +13820,11 @@
    "measured": false,
    "duplicate_of": "MUR-TRI-03",
    "duplicate_reason_ar": "نفس تعبير MUR-TRI-03 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين.",
-   "duplicate_note_ar": "نفس بصمة الإشارة بالحرف على ٢٤٦ سهم (قياس 2027-01-01) — الأصل MUR-TRI-03."
+   "duplicate_note_ar": "نفس بصمة الإشارة بالحرف على ٢٤٦ سهم (قياس 2027-01-01) — الأصل MUR-TRI-03.",
+   "signals_n": 5442,
+   "trades_n": null,
+   "n": null,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "BULK-AT-DOWN-01",
@@ -13406,7 +13841,11 @@
    "measured": false,
    "duplicate_of": "MUR-TRI-03",
    "duplicate_reason_ar": "نفس تعبير MUR-TRI-03 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين.",
-   "duplicate_note_ar": "نفس بصمة الإشارة بالحرف على ٢٤٦ سهم (قياس 2027-01-01) — الأصل MUR-TRI-03."
+   "duplicate_note_ar": "نفس بصمة الإشارة بالحرف على ٢٤٦ سهم (قياس 2027-01-01) — الأصل MUR-TRI-03.",
+   "signals_n": 5442,
+   "trades_n": null,
+   "n": null,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   },
   {
    "id": "BULK-PIPEB-UP-01",
@@ -13423,7 +13862,11 @@
    "measured": false,
    "duplicate_of": "BULK-PIPEB-ID-01",
    "duplicate_reason_ar": "نفس تعبير BULK-PIPEB-ID-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين.",
-   "duplicate_note_ar": "نفس بصمة الإشارة بالحرف على ٢٤٦ سهم (قياس 2027-01-01) — الأصل BULK-PIPEB-ID-01."
+   "duplicate_note_ar": "نفس بصمة الإشارة بالحرف على ٢٤٦ سهم (قياس 2027-01-01) — الأصل BULK-PIPEB-ID-01.",
+   "signals_n": 1820,
+   "trades_n": null,
+   "n": null,
+   "n_note_ar": "`n` = trades_n (الصفقات اللي الحافة اتحسبت عليها) · `signals_n` = إشارات على البانل ٢٤٦ سهم × ١٢٥٠ شمعة. الرقمين مش نفس الحاجة، والفرق بينهم ممكن يوصل ٤٠×."
   }
  ],
  "legacy_note_ar": "legacy_tier = تصنيف v36 القديم (test_edge_pct بتاع v36). مش معتمد — الحكم الحالي في tier المشتق من m24.",
@@ -13464,7 +13907,7 @@
  "regime_counts_active_scope_ar": "العدّ على القواعد المفردة النشطة (174) — التركيبات مش داخلة لأن مالها تقسيم اتجاه.",
  "definition_class_note_ar": "source = القاعدة زي ما المصدر بيقولها · composite = ركّبناها من مكوّنات ليها مصادر ومكتوبة في components_ar · ours = تعريفنا بلا مصدر. وkind=combo = تركيبة قاعدتين بـAND عدّت تقسيمين خارج العينة، وproven_edge=true للتركيبات بس.",
  "v48_note_ar": "v48: definition_class (source/composite/ours) + 6 تركيبات kind=combo بـproven_edge. القواعد المفردة زي v47.",
- "file_revision": 89,
+ "file_revision": 90,
  "combo_last_fired_session": "2026-12-23",
  "combo_fires_60": 84,
  "combo_sessions_60": 37,
@@ -13950,7 +14393,7 @@
  "v82_note_ar": "v82 = v81 + تفعيل MUR-TRI-03 وMUR-PF-04 بعد وصول _tri و_pnf (md5 a8b6b88f) والتحقق من تنفيذهم على ٤٠ سهم + GANN-NARROW-01 بقت not_implementable بسبب حقيقي + سياسة الوحدات المطلقة.",
  "counters_basis_ar": "كل عدّاد هنا محسوب من صفوف هذا الملف نفسه (tier + duplicate_of + active + recommends) ومجموع التيرات = rules_n = 132 بالـassert.",
  "counters_fixed_ar": "عدادات v82 كانت قديمة على صفوفها: below 9 مقابل 14 صف · negative 69 مقابل 67 · unmeasurable 5 مقابل 6 not_implementable · combo_proven 4 مقابل 6 تعبير مركّب. اتصلحت هنا من الصفوف.",
- "strategy_library_version": 89,
+ "strategy_library_version": 90,
  "changes_v83_ar": "cuph_oniel إصلاح KeyError: 13 · donchian_20 duplicate_of MUR-DONCH-01 · CMB-02/03/04 basis=combo+combo_of · فchan tier=unmeasured · عدادات من الصفوف · v=83.",
  "changes_v84_ar": "شيل fchan · basis=combo لـCMB-01/05/06 · school_ar للـ١٠٨ + unsourced لمسح آسيا · duplicate_of للتؤام غير النشط (BULK-AT-UP/DOWN · TURTLE-S2-ENTRY-01 · BULK-PIPEB-UP-01) · عدادات من الصفوف. · gate_unverified للـ١٠ (بلا تغيير تير) · conflict_ar لـICT-BOS/CHOCH/elliott.",
  "measured_rules": [
@@ -13962,6 +14405,9 @@
    "test_edge_pct": 0.825,
    "test_t": 4.65,
    "test_n": 4218,
+   "signals_n": 4180,
+   "trades_n": 4218,
+   "legacy_n": null,
    "school_ar": "Wyckoff — طريقة وايكوف (تجميع/توزيع)",
    "unsourced": null,
    "gate_unverified": null,
@@ -13976,6 +14422,9 @@
    "test_edge_pct": 0.539,
    "test_t": 3.64,
    "test_n": 5683,
+   "signals_n": 8138,
+   "trades_n": 5683,
+   "legacy_n": null,
    "school_ar": "Weiss — The Ultimate Guide to Point & Figure",
    "unsourced": null,
    "gate_unverified": true,
@@ -13990,6 +14439,9 @@
    "test_edge_pct": 0.395,
    "test_t": 2.38,
    "test_n": 4619,
+   "signals_n": 5769,
+   "trades_n": 4619,
+   "legacy_n": null,
    "school_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
    "unsourced": null,
    "gate_unverified": null,
@@ -14004,6 +14456,9 @@
    "test_edge_pct": 0.756,
    "test_t": 4.22,
    "test_n": 4200,
+   "signals_n": 5525,
+   "trades_n": 4200,
+   "legacy_n": null,
    "school_ar": "O'Neil — How to Make Money in Stocks (4th ed.)",
    "unsourced": null,
    "gate_unverified": true,
@@ -14018,6 +14473,9 @@
    "test_edge_pct": 0.458,
    "test_t": 3.74,
    "test_n": 7182,
+   "signals_n": 11023,
+   "trades_n": 7182,
+   "legacy_n": null,
    "school_ar": "Minervini — Trade Like a Stock Market Wizard",
    "unsourced": null,
    "gate_unverified": null,
@@ -14032,6 +14490,9 @@
    "test_edge_pct": 0.881,
    "test_t": 4.27,
    "test_n": 3257,
+   "signals_n": 3943,
+   "trades_n": 3257,
+   "legacy_n": null,
    "school_ar": "Weinstein — Secrets for Profiting in Bull and Bear Markets",
    "unsourced": null,
    "gate_unverified": true,
@@ -14046,6 +14507,9 @@
    "test_edge_pct": 0.024,
    "test_t": 0.24,
    "test_n": 10035,
+   "signals_n": 12828,
+   "trades_n": 10035,
+   "legacy_n": null,
    "school_ar": "Minervini — Trade Like a Stock Market Wizard",
    "unsourced": null,
    "gate_unverified": null,
@@ -14060,6 +14524,9 @@
    "test_edge_pct": 0.522,
    "test_t": 2.28,
    "test_n": 2271,
+   "signals_n": 3020,
+   "trades_n": 2271,
+   "legacy_n": null,
    "school_ar": "Brooks — Reading Price Charts Bar by Bar",
    "unsourced": null,
    "gate_unverified": null,
@@ -14074,6 +14541,9 @@
    "test_edge_pct": 0.34,
    "test_t": 2.48,
    "test_n": 6074,
+   "signals_n": 7599,
+   "trades_n": 6074,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14088,6 +14558,9 @@
    "test_edge_pct": -0.756,
    "test_t": -4.59,
    "test_n": 2907,
+   "signals_n": 2263,
+   "trades_n": 2907,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14102,6 +14575,9 @@
    "test_edge_pct": -1.262,
    "test_t": -14.0,
    "test_n": 8195,
+   "signals_n": 7583,
+   "trades_n": 8195,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14116,6 +14592,9 @@
    "test_edge_pct": -0.15,
    "test_t": -1.23,
    "test_n": 7298,
+   "signals_n": 7450,
+   "trades_n": 7298,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14130,6 +14609,9 @@
    "test_edge_pct": 0.757,
    "test_t": 5.23,
    "test_n": 5529,
+   "signals_n": 13027,
+   "trades_n": 5529,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": true,
@@ -14144,6 +14626,9 @@
    "test_edge_pct": -3.78,
    "test_t": -5.69,
    "test_n": 361,
+   "signals_n": 641,
+   "trades_n": 361,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14158,6 +14643,9 @@
    "test_edge_pct": -0.562,
    "test_t": -6.27,
    "test_n": 11025,
+   "signals_n": 18736,
+   "trades_n": 11025,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14172,6 +14660,9 @@
    "test_edge_pct": -1.598,
    "test_t": -19.87,
    "test_n": 9118,
+   "signals_n": 11668,
+   "trades_n": 9118,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14186,6 +14677,9 @@
    "test_edge_pct": 0.923,
    "test_t": 5.36,
    "test_n": 4686,
+   "signals_n": 6959,
+   "trades_n": 4686,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": true,
@@ -14200,6 +14694,9 @@
    "test_edge_pct": -0.641,
    "test_t": -7.85,
    "test_n": 10576,
+   "signals_n": 15041,
+   "trades_n": 10576,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14214,6 +14711,9 @@
    "test_edge_pct": -0.827,
    "test_t": -3.63,
    "test_n": 1175,
+   "signals_n": 3117,
+   "trades_n": 1175,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14228,6 +14728,9 @@
    "test_edge_pct": -0.929,
    "test_t": -17.9,
    "test_n": 25027,
+   "signals_n": 29326,
+   "trades_n": 25027,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14242,6 +14745,9 @@
    "test_edge_pct": -1.233,
    "test_t": -27.41,
    "test_n": 31233,
+   "signals_n": 41763,
+   "trades_n": 31233,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14256,6 +14762,9 @@
    "test_edge_pct": -1.018,
    "test_t": -20.08,
    "test_n": 26256,
+   "signals_n": 31608,
+   "trades_n": 26256,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14270,6 +14779,9 @@
    "test_edge_pct": 0.491,
    "test_t": 3.57,
    "test_n": 6268,
+   "signals_n": 6064,
+   "trades_n": 6268,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14284,6 +14796,9 @@
    "test_edge_pct": -0.369,
    "test_t": -1.47,
    "test_n": 952,
+   "signals_n": 365,
+   "trades_n": 952,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14298,6 +14813,9 @@
    "test_edge_pct": 1.659,
    "test_t": 6.06,
    "test_n": 2152,
+   "signals_n": 2346,
+   "trades_n": 2152,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14312,6 +14830,9 @@
    "test_edge_pct": 0.445,
    "test_t": 0.74,
    "test_n": 362,
+   "signals_n": 336,
+   "trades_n": 362,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14326,6 +14847,9 @@
    "test_edge_pct": 0.423,
    "test_t": 1.23,
    "test_n": 1767,
+   "signals_n": 2571,
+   "trades_n": 1767,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14340,6 +14864,9 @@
    "test_edge_pct": 0.346,
    "test_t": 1.34,
    "test_n": 1971,
+   "signals_n": 1944,
+   "trades_n": 1971,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14354,6 +14881,9 @@
    "test_edge_pct": 2.027,
    "test_t": 4.24,
    "test_n": 179,
+   "signals_n": 1020,
+   "trades_n": 179,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14368,6 +14898,9 @@
    "test_edge_pct": 0.592,
    "test_t": 4.88,
    "test_n": 7482,
+   "signals_n": 9606,
+   "trades_n": 7482,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": true,
@@ -14382,6 +14915,9 @@
    "test_edge_pct": -0.685,
    "test_t": -3.32,
    "test_n": 1544,
+   "signals_n": 1172,
+   "trades_n": 1544,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14396,6 +14932,9 @@
    "test_edge_pct": -0.608,
    "test_t": -0.72,
    "test_n": 116,
+   "signals_n": 86,
+   "trades_n": 116,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14410,6 +14949,9 @@
    "test_edge_pct": -1.017,
    "test_t": -5.19,
    "test_n": 2307,
+   "signals_n": 2311,
+   "trades_n": 2307,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14424,6 +14966,9 @@
    "test_edge_pct": -1.998,
    "test_t": -5.69,
    "test_n": 512,
+   "signals_n": 522,
+   "trades_n": 512,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14438,6 +14983,9 @@
    "test_edge_pct": -0.134,
    "test_t": -1.11,
    "test_n": 8277,
+   "signals_n": 12860,
+   "trades_n": 8277,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14452,6 +15000,9 @@
    "test_edge_pct": -0.172,
    "test_t": -2.02,
    "test_n": 12893,
+   "signals_n": 4258,
+   "trades_n": 12893,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14466,6 +15017,9 @@
    "test_edge_pct": -0.59,
    "test_t": -8.82,
    "test_n": 14352,
+   "signals_n": 15335,
+   "trades_n": 14352,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14480,6 +15034,9 @@
    "test_edge_pct": -0.375,
    "test_t": -2.98,
    "test_n": 5081,
+   "signals_n": 4128,
+   "trades_n": 5081,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14494,6 +15051,9 @@
    "test_edge_pct": -1.855,
    "test_t": -37.09,
    "test_n": 20902,
+   "signals_n": 22384,
+   "trades_n": 20902,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14508,6 +15068,9 @@
    "test_edge_pct": -0.287,
    "test_t": -1.56,
    "test_n": 3758,
+   "signals_n": 3871,
+   "trades_n": 3758,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14522,6 +15085,9 @@
    "test_edge_pct": -0.472,
    "test_t": -5.91,
    "test_n": 11341,
+   "signals_n": 10496,
+   "trades_n": 11341,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14536,6 +15102,9 @@
    "test_edge_pct": -0.436,
    "test_t": -2.35,
    "test_n": 2401,
+   "signals_n": 1966,
+   "trades_n": 2401,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14550,6 +15119,9 @@
    "test_edge_pct": 1.864,
    "test_t": 6.21,
    "test_n": 2071,
+   "signals_n": 2240,
+   "trades_n": 2071,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14564,6 +15136,9 @@
    "test_edge_pct": -0.495,
    "test_t": -3.63,
    "test_n": 4900,
+   "signals_n": 3860,
+   "trades_n": 4900,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14578,6 +15153,9 @@
    "test_edge_pct": -1.219,
    "test_t": -25.07,
    "test_n": 30701,
+   "signals_n": 99714,
+   "trades_n": 30701,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14592,6 +15170,9 @@
    "test_edge_pct": -1.115,
    "test_t": -19.41,
    "test_n": 23973,
+   "signals_n": 75979,
+   "trades_n": 23973,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14606,6 +15187,9 @@
    "test_edge_pct": -1.159,
    "test_t": -22.73,
    "test_n": 27633,
+   "signals_n": 106564,
+   "trades_n": 27633,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14620,6 +15204,9 @@
    "test_edge_pct": -1.29,
    "test_t": -26.86,
    "test_n": 30372,
+   "signals_n": 112313,
+   "trades_n": 30372,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14634,6 +15221,9 @@
    "test_edge_pct": -0.608,
    "test_t": -8.6,
    "test_n": 16349,
+   "signals_n": 50645,
+   "trades_n": 16349,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14648,6 +15238,9 @@
    "test_edge_pct": -2.021,
    "test_t": -38.04,
    "test_n": 16129,
+   "signals_n": 45916,
+   "trades_n": 16129,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14662,6 +15255,9 @@
    "test_edge_pct": -1.121,
    "test_t": -9.31,
    "test_n": 8314,
+   "signals_n": 12922,
+   "trades_n": 8314,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14676,6 +15272,9 @@
    "test_edge_pct": -0.851,
    "test_t": -5.89,
    "test_n": 6538,
+   "signals_n": 9859,
+   "trades_n": 6538,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14690,6 +15289,9 @@
    "test_edge_pct": -0.314,
    "test_t": -1.67,
    "test_n": 4558,
+   "signals_n": 6653,
+   "trades_n": 4558,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14704,6 +15306,9 @@
    "test_edge_pct": -2.435,
    "test_t": -38.19,
    "test_n": 13047,
+   "signals_n": 0,
+   "trades_n": 13047,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14718,6 +15323,9 @@
    "test_edge_pct": -0.149,
    "test_t": -1.72,
    "test_n": 12383,
+   "signals_n": 0,
+   "trades_n": 12383,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14732,6 +15340,9 @@
    "test_edge_pct": -0.145,
    "test_t": -1.97,
    "test_n": 13450,
+   "signals_n": 23769,
+   "trades_n": 13450,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14746,6 +15357,9 @@
    "test_edge_pct": -1.415,
    "test_t": -6.54,
    "test_n": 4153,
+   "signals_n": 4429,
+   "trades_n": 4153,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14760,6 +15374,9 @@
    "test_edge_pct": -1.171,
    "test_t": -15.83,
    "test_n": 13371,
+   "signals_n": 12426,
+   "trades_n": 13371,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14774,6 +15391,9 @@
    "test_edge_pct": -4.488,
    "test_t": -31.9,
    "test_n": 3812,
+   "signals_n": 8401,
+   "trades_n": 3812,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14788,6 +15408,9 @@
    "test_edge_pct": -11.121,
    "test_t": -83.57,
    "test_n": 3490,
+   "signals_n": 6884,
+   "trades_n": 3490,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14802,6 +15425,9 @@
    "test_edge_pct": -2.296,
    "test_t": -7.56,
    "test_n": 911,
+   "signals_n": 955,
+   "trades_n": 911,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14816,6 +15442,9 @@
    "test_edge_pct": -8.356,
    "test_t": -70.98,
    "test_n": 5939,
+   "signals_n": 14184,
+   "trades_n": 5939,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14830,6 +15459,9 @@
    "test_edge_pct": -1.26,
    "test_t": -26.04,
    "test_n": 30462,
+   "signals_n": 108247,
+   "trades_n": 30462,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14844,6 +15476,9 @@
    "test_edge_pct": -0.955,
    "test_t": -15.13,
    "test_n": 18947,
+   "signals_n": 71163,
+   "trades_n": 18947,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14858,6 +15493,9 @@
    "test_edge_pct": -0.896,
    "test_t": -14.33,
    "test_n": 19610,
+   "signals_n": 69252,
+   "trades_n": 19610,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14872,6 +15510,9 @@
    "test_edge_pct": -1.02,
    "test_t": -19.04,
    "test_n": 24524,
+   "signals_n": 39122,
+   "trades_n": 24524,
+   "legacy_n": null,
    "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
    "unsourced": true,
    "gate_unverified": null,
@@ -14886,6 +15527,9 @@
    "test_edge_pct": -0.711,
    "test_t": -8.29,
    "test_n": 9530,
+   "signals_n": 7698,
+   "trades_n": 9530,
+   "legacy_n": null,
    "school_ar": "Wilder — New Concepts in Technical Trading Systems (1978)",
    "unsourced": null,
    "gate_unverified": null,
@@ -14900,6 +15544,9 @@
    "test_edge_pct": 0.694,
    "test_t": 4.23,
    "test_n": 4282,
+   "signals_n": 5540,
+   "trades_n": 4282,
+   "legacy_n": null,
    "school_ar": "O'Neil — How to Make Money in Stocks (4th ed.)",
    "unsourced": null,
    "gate_unverified": true,
@@ -14914,6 +15561,9 @@
    "test_edge_pct": 0.542,
    "test_t": 3.15,
    "test_n": 2475,
+   "signals_n": 2365,
+   "trades_n": 2475,
+   "legacy_n": null,
    "school_ar": "O'Neil — How to Make Money in Stocks (4th ed.)",
    "unsourced": null,
    "gate_unverified": true,
@@ -14928,6 +15578,9 @@
    "test_edge_pct": -0.883,
    "test_t": -1.43,
    "test_n": 192,
+   "signals_n": 151,
+   "trades_n": 192,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14942,6 +15595,9 @@
    "test_edge_pct": -2.289,
    "test_t": -2.27,
    "test_n": 32,
+   "signals_n": 24,
+   "trades_n": 32,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14956,6 +15612,9 @@
    "test_edge_pct": -1.206,
    "test_t": -2.25,
    "test_n": 188,
+   "signals_n": 143,
+   "trades_n": 188,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14970,6 +15629,9 @@
    "test_edge_pct": -2.613,
    "test_t": -3.33,
    "test_n": 9,
+   "signals_n": 7,
+   "trades_n": 9,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14984,6 +15646,9 @@
    "test_edge_pct": -0.72,
    "test_t": -0.96,
    "test_n": 97,
+   "signals_n": 69,
+   "trades_n": 97,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -14998,6 +15663,9 @@
    "test_edge_pct": -0.728,
    "test_t": -0.96,
    "test_n": 99,
+   "signals_n": 73,
+   "trades_n": 99,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -15012,6 +15680,9 @@
    "test_edge_pct": -0.92,
    "test_t": -1.48,
    "test_n": 97,
+   "signals_n": 81,
+   "trades_n": 97,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -15026,6 +15697,9 @@
    "test_edge_pct": -0.151,
    "test_t": -0.14,
    "test_n": 74,
+   "signals_n": 67,
+   "trades_n": 74,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -15040,6 +15714,9 @@
    "test_edge_pct": 0.459,
    "test_t": 3.37,
    "test_n": 6587,
+   "signals_n": 12727,
+   "trades_n": 6587,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -15054,6 +15731,9 @@
    "test_edge_pct": -0.667,
    "test_t": -8.45,
    "test_n": 9915,
+   "signals_n": 8880,
+   "trades_n": 9915,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -15068,6 +15748,9 @@
    "test_edge_pct": -1.857,
    "test_t": -23.18,
    "test_n": 7848,
+   "signals_n": 12625,
+   "trades_n": 7848,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -15082,6 +15765,9 @@
    "test_edge_pct": -1.016,
    "test_t": -12.27,
    "test_n": 9452,
+   "signals_n": 16602,
+   "trades_n": 9452,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -15096,6 +15782,9 @@
    "test_edge_pct": -3.425,
    "test_t": -4.07,
    "test_n": 183,
+   "signals_n": 433,
+   "trades_n": 183,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -15110,6 +15799,9 @@
    "test_edge_pct": -0.106,
    "test_t": -0.99,
    "test_n": 8552,
+   "signals_n": 9454,
+   "trades_n": 8552,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -15124,6 +15816,9 @@
    "test_edge_pct": -1.122,
    "test_t": -2.85,
    "test_n": 526,
+   "signals_n": 404,
+   "trades_n": 526,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -15138,6 +15833,9 @@
    "test_edge_pct": -0.521,
    "test_t": -5.56,
    "test_n": 9891,
+   "signals_n": 9069,
+   "trades_n": 9891,
+   "legacy_n": null,
    "school_ar": "Wilder — New Concepts in Technical Trading Systems (1978)",
    "unsourced": null,
    "gate_unverified": null,
@@ -15152,6 +15850,9 @@
    "test_edge_pct": -0.18,
    "test_t": -2.12,
    "test_n": 12645,
+   "signals_n": 30623,
+   "trades_n": 12645,
+   "legacy_n": null,
    "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)",
    "unsourced": null,
    "gate_unverified": null,
@@ -15166,6 +15867,9 @@
    "test_edge_pct": -0.235,
    "test_t": -2.12,
    "test_n": 6162,
+   "signals_n": 13963,
+   "trades_n": 6162,
+   "legacy_n": null,
    "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)",
    "unsourced": null,
    "gate_unverified": null,
@@ -15180,6 +15884,9 @@
    "test_edge_pct": -2.067,
    "test_t": -28.59,
    "test_n": 10105,
+   "signals_n": 11556,
+   "trades_n": 10105,
+   "legacy_n": null,
    "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)",
    "unsourced": null,
    "gate_unverified": null,
@@ -15194,6 +15901,9 @@
    "test_edge_pct": -0.948,
    "test_t": -12.79,
    "test_n": 11358,
+   "signals_n": 11100,
+   "trades_n": 11358,
+   "legacy_n": null,
    "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)",
    "unsourced": null,
    "gate_unverified": null,
@@ -15208,6 +15918,9 @@
    "test_edge_pct": 0.979,
    "test_t": 10.58,
    "test_n": 10962,
+   "signals_n": 10591,
+   "trades_n": 10962,
+   "legacy_n": null,
    "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)",
    "unsourced": null,
    "gate_unverified": true,
@@ -15222,6 +15935,9 @@
    "test_edge_pct": 1.153,
    "test_t": 13.45,
    "test_n": 10644,
+   "signals_n": 9889,
+   "trades_n": 10644,
+   "legacy_n": null,
    "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)",
    "unsourced": null,
    "gate_unverified": null,
@@ -15236,6 +15952,9 @@
    "test_edge_pct": -1.194,
    "test_t": -15.18,
    "test_n": 7226,
+   "signals_n": 6429,
+   "trades_n": 7226,
+   "legacy_n": null,
    "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)",
    "unsourced": null,
    "gate_unverified": null,
@@ -15245,11 +15964,14 @@
   {
    "id": "CMB-01",
    "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط + اختراق 20 جلسة في سهم متقلب (شريحة)",
-   "tier": "measured_pass",
-   "tier_ar": "معدّية — حافة ذيلية",
+   "tier": "few_trades",
+   "tier_ar": "صفقات قليلة",
    "test_edge_pct": 4.545,
    "test_t": 6.12,
-   "test_n": 593,
+   "test_n": 23,
+   "signals_n": 842,
+   "trades_n": 23,
+   "legacy_n": 593,
    "school_ar": "تركيبة من قواعد المكتبة",
    "unsourced": null,
    "gate_unverified": null,
@@ -15263,7 +15985,10 @@
    "tier_ar": "معدّية — حافة ذيلية",
    "test_edge_pct": 3.509,
    "test_t": 9.38,
-   "test_n": 1443,
+   "test_n": 170,
+   "signals_n": 2051,
+   "trades_n": 170,
+   "legacy_n": 1443,
    "school_ar": "تركيبة من قواعد المكتبة",
    "unsourced": null,
    "gate_unverified": null,
@@ -15273,29 +15998,35 @@
   {
    "id": "CMB-03",
    "name_ar": "اختراق 20 جلسة في سهم متقلب (شريحة) + ماروبوزو صاعد",
-   "tier": "measured_pass",
-   "tier_ar": "معدّية — حافة ذيلية",
+   "tier": "few_trades",
+   "tier_ar": "صفقات قليلة",
    "test_edge_pct": 4.437,
    "test_t": 5.49,
-   "test_n": 511,
+   "test_n": 21,
+   "signals_n": 740,
+   "trades_n": 21,
+   "legacy_n": 511,
    "school_ar": "تركيبة من قواعد المكتبة",
    "unsourced": null,
    "gate_unverified": null,
-   "active": true,
+   "active": false,
    "duplicate_of": null
   },
   {
    "id": "CMB-04",
    "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط + نقطة ليفرمور المحورية · قمة 50 جلسة قرب قمة السنة",
-   "tier": "measured_pass",
-   "tier_ar": "معدّية — حافة ذيلية",
+   "tier": "few_trades",
+   "tier_ar": "صفقات قليلة",
    "test_edge_pct": 4.198,
    "test_t": 7.14,
-   "test_n": 735,
+   "test_n": 22,
+   "signals_n": 989,
+   "trades_n": 22,
+   "legacy_n": 735,
    "school_ar": "تركيبة من قواعد المكتبة",
    "unsourced": null,
    "gate_unverified": null,
-   "active": true,
+   "active": false,
    "duplicate_of": null
   },
   {
@@ -15306,6 +16037,9 @@
    "test_edge_pct": 3.251,
    "test_t": 2.84,
    "test_n": 116,
+   "signals_n": 913,
+   "trades_n": 116,
+   "legacy_n": 116,
    "school_ar": "تركيبة من قواعد المكتبة",
    "unsourced": null,
    "gate_unverified": null,
@@ -15320,6 +16054,9 @@
    "test_edge_pct": 4.449,
    "test_t": 4.46,
    "test_n": 159,
+   "signals_n": 652,
+   "trades_n": 159,
+   "legacy_n": 159,
    "school_ar": "تركيبة من قواعد المكتبة",
    "unsourced": null,
    "gate_unverified": null,
@@ -15334,6 +16071,9 @@
    "test_edge_pct": 1.233,
    "test_t": 2.92,
    "test_n": 783,
+   "signals_n": 344,
+   "trades_n": 783,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -15348,6 +16088,9 @@
    "test_edge_pct": 0.993,
    "test_t": 2.95,
    "test_n": 4912,
+   "signals_n": 10564,
+   "trades_n": 4912,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": true,
@@ -15362,6 +16105,9 @@
    "test_edge_pct": 2.01,
    "test_t": 3.57,
    "test_n": 356,
+   "signals_n": 518,
+   "trades_n": 356,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -15376,6 +16122,9 @@
    "test_edge_pct": 1.709,
    "test_t": 1.29,
    "test_n": 63,
+   "signals_n": 304,
+   "trades_n": 63,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -15390,6 +16139,9 @@
    "test_edge_pct": 0.829,
    "test_t": 1.92,
    "test_n": 855,
+   "signals_n": 1768,
+   "trades_n": 855,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -15404,6 +16156,9 @@
    "test_edge_pct": 1.387,
    "test_t": 4.75,
    "test_n": 1304,
+   "signals_n": 4819,
+   "trades_n": 1304,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -15418,6 +16173,9 @@
    "test_edge_pct": 1.444,
    "test_t": 3.66,
    "test_n": 614,
+   "signals_n": 1590,
+   "trades_n": 614,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -15432,6 +16190,9 @@
    "test_edge_pct": 0.816,
    "test_t": 3.41,
    "test_n": 1451,
+   "signals_n": 12624,
+   "trades_n": 1451,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -15446,6 +16207,9 @@
    "test_edge_pct": 0.388,
    "test_t": 2.53,
    "test_n": 9770,
+   "signals_n": 10496,
+   "trades_n": 9770,
+   "legacy_n": null,
    "school_ar": "غير معروفة — تعريفنا الخاص",
    "unsourced": true,
    "gate_unverified": null,
@@ -15460,6 +16224,9 @@
    "test_edge_pct": 4.012,
    "test_t": 3.72,
    "test_n": 191,
+   "signals_n": 4668,
+   "trades_n": 191,
+   "legacy_n": null,
    "school_ar": "Edwards & Magee — Technical Analysis of Stock Trends (9th ed.)",
    "unsourced": null,
    "gate_unverified": null,
@@ -15474,6 +16241,9 @@
    "test_edge_pct": 2.698,
    "test_t": 3.31,
    "test_n": 251,
+   "signals_n": 5875,
+   "trades_n": 251,
+   "legacy_n": null,
    "school_ar": "Edwards & Magee — Technical Analysis of Stock Trends (9th ed.)",
    "unsourced": null,
    "gate_unverified": null,
@@ -15488,6 +16258,9 @@
    "test_edge_pct": 2.576,
    "test_t": 3.61,
    "test_n": 307,
+   "signals_n": 6712,
+   "trades_n": 307,
+   "legacy_n": null,
    "school_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
    "unsourced": null,
    "gate_unverified": null,
@@ -15502,6 +16275,9 @@
    "test_edge_pct": 2.377,
    "test_t": 4.02,
    "test_n": 394,
+   "signals_n": 34,
+   "trades_n": 394,
+   "legacy_n": null,
    "school_ar": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
    "unsourced": null,
    "gate_unverified": null,
@@ -15516,6 +16292,9 @@
    "test_edge_pct": 1.952,
    "test_t": 5.17,
    "test_n": 650,
+   "signals_n": 39,
+   "trades_n": 650,
+   "legacy_n": null,
    "school_ar": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
    "unsourced": null,
    "gate_unverified": null,
@@ -15530,6 +16309,9 @@
    "test_edge_pct": 1.768,
    "test_t": 3.68,
    "test_n": 997,
+   "signals_n": 12836,
+   "trades_n": 997,
+   "legacy_n": null,
    "school_ar": "Curtis Faith — The Original Turtle Trading Rules (2003), originalturtles.org",
    "unsourced": null,
    "gate_unverified": null,
@@ -15544,6 +16326,9 @@
    "test_edge_pct": 1.657,
    "test_t": 5.24,
    "test_n": 1293,
+   "signals_n": 10564,
+   "trades_n": 1293,
+   "legacy_n": null,
    "school_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
    "unsourced": null,
    "gate_unverified": null,
@@ -15558,6 +16343,9 @@
    "test_edge_pct": 1.004,
    "test_t": 4.26,
    "test_n": 1205,
+   "signals_n": 1820,
+   "trades_n": 1205,
+   "legacy_n": null,
    "school_ar": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
    "unsourced": null,
    "gate_unverified": null,
@@ -15572,6 +16360,9 @@
    "test_edge_pct": 0.146,
    "test_t": -0.67,
    "test_n": 35,
+   "signals_n": 0,
+   "trades_n": 35,
+   "legacy_n": null,
    "school_ar": "W.D. Gann — Truth of the Stock Tape (1923)",
    "unsourced": null,
    "gate_unverified": null,
@@ -15586,6 +16377,9 @@
    "test_edge_pct": 1.382,
    "test_t": 2.87,
    "test_n": 552,
+   "signals_n": 5442,
+   "trades_n": 552,
+   "legacy_n": null,
    "school_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
    "unsourced": null,
    "gate_unverified": null,
@@ -15600,6 +16394,9 @@
    "test_edge_pct": 1.083,
    "test_t": 4.38,
    "test_n": 1379,
+   "signals_n": 4183,
+   "trades_n": 1379,
+   "legacy_n": null,
    "school_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
    "unsourced": null,
    "gate_unverified": null,
@@ -15614,5 +16411,7 @@
  "publish_note_ar": "ممنوع النشر — تحسين أداء داخلي بلا تغيير محتوى يلمسه المستخدم (قاعدة 2027-01-01). تطلع مع أول تغيير حقيقي.",
  "changes_v88_ar": "dbot: التعبير = نسخة المحرك (md5 8ab2bb79…) · tier measured_pass على القياس الجديد · **مفعّلة ومفعّلة للتوصية** · measure_standard_ar (مقاسة بالتباعد).",
  "changes_v89_ar": "pennant + symtri + CMB-06: measured_pass ومفعّلتين · triple_bottom below_gate · ihs under_sampled · CMB-05 under_sampled · GANN-NARROW-01 duplicate_of · CMB-01..04: تعارض عيّنة مسجّل، تير وفعّال زي v88 بلا تغيير · combo_rule_ar مسجّلة.",
- "combo_rule_ar": "قاعدة عامة مسجّلة: تقاطع قاعدتين بيقلّل العينة لحجم مش بيحكم — إلا لما الكومبو يطلع أقوى من مكونيه زي CMB-06. أي كومبو جديد بيتحسب على n مش على الحافة."
+ "combo_rule_ar": "قاعدة عامة مسجّلة: تقاطع قاعدتين بيقلّل العينة لحجم مش بيحكم — إلا لما الكومبو يطلع أقوى من مكونيه زي CMB-06. أي كومبو جديد بيتحسب على n مش على الحافة.",
+ "naming_rule_ar": "من 2027-01-01: `signals_n` = إشارات على البانل · `trades_n` = صفقات قابلة للفتح (اللي الحافة اتحسبت عليها) · `n` = trades_n. اسم واحد لرقمين كان بيلفّنا على تعارضات وهمية.",
+ "changes_v90_ar": "CMB-01/03/04 → few_trades ومتوقفة (signals_n 842/740/989 مقابل 23/21/22 صفقة) · CMB-05 under_sampled · CMB-06 شغال · CMB-02 معلّقة على قياس الصفقات · signals_n/trades_n/n منفصلين لكل قاعدة · ٣ قواعد بصفر إشارة موسمة."
 }

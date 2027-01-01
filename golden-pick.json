@@ -5,22 +5,25 @@
  "session": "2026-12-31",
  "for_session": "2027-01-03",
  "bar_asof": "2026-12-31",
- "generated_at": "2027-01-01T06:20:58+02:00",
- "feed_generated_at": "2027-01-01T06:20:58+02:00",
- "source_canonical": "canonical-fired-rules-published.json",
- "source_canonical_md5": "571bb6704cd1c75205c4750747c68d30",
+ "generated_at": "2027-01-01T10:26:13+02:00",
+ "feed_generated_at": "2027-01-01T10:26:13+02:00",
+ "source_canonical": "canonical.json",
+ "source_canonical_md5": "b41dd3ed140bdc4d5424eb6f06cab62e",
  "source_bars": "bars-lite-2026-12-31.json",
- "source_bars_md5": "d841e7a5bf7b0053a797d9903172c085",
- "source_library": "strategy-library-2026-12-31-v95.json",
+ "source_bars_md5": "5fa4814e218abfb80b5b35f5e09d9a55",
+ "source_library": "strategy-library.json",
  "feeds_stale_n": 0,
- "feeds_stale": [],
+ "feeds_stale": {
+  "n": 0,
+  "feeds": []
+ },
  "feeds_stale_rule_ar": "feeds_stale_n = عدد التابات الستة اللي جلستها مش جلسة الفيد. صفر = كلها على نفس الجلسة.",
- "library_version": 95,
+ "library_version": 98,
  "rule_ar": "السهم الذهبي = من صفوف التابات على جلسة النهاردة: rr1 ≥ 1.5 · هدف أول ≥ 4٪ من الدخول · المخاطرة ≥ 2٪ · قاعدته مش blocked (نشطة في المكتبة) · حاجز 20٪ مقابل إغلاق الجلسة · الترتيب بعدد الإشارات تنازليًا ثم rr1 · وأعلى 1–3 بس.",
  "rule_source_ar": "القاعدة منقولة حرفيًا من golden-pick.json المنشور (بناء 30/12) — مفيش قاعدة جديدة اخترعتها.",
  "rr_rule_ar": "rr1 = مسافة الهدف الأول ÷ مسافة الوقف · الصفر مش رقم افتراضي: الصف بلا rr1 أو بلا هدف بيتسجل في golden_excluded بسببه.",
  "t1_rule_ar": "هدف ≥ ٤٪ = (t1 ÷ الدخول − ١) × ١٠٠ ≥ 4.",
- "blocked_rule_ar": "blocked = القاعدة مش نشطة في strategy-library.json — والحكم من المكتبة نفسها (v95).",
+ "blocked_rule_ar": "blocked = القاعدة مش نشطة في strategy-library.json — والحكم من المكتبة نفسها (v98).",
  "size_rule_ar": "size_pct = min(١٪ ÷ نسبة المخاطرة, ٢٠٪)",
  "exposure_note_ar": "التعرض الكلي المقترح ≤ ٦٠٪ من الحساب — ٤٠٪ كاش",
  "criteria_ar": {
@@ -35,85 +38,164 @@
  "feeds": {
   "strongest": {
    "session": "2026-12-31",
-   "rows_n": 7,
-   "md5": "c4b6c314032ba08d4a2aa69a0c9a878b"
+   "rows_n": 8,
+   "md5": "276443db1fb9b7b8a25e18a78e319bfa"
   },
   "library": {
    "session": "2026-12-31",
-   "rows_n": 56,
-   "md5": "ef0e4e34c80456f3979924fe0bed0ede"
+   "rows_n": 33,
+   "md5": "53154deab36a7504070ada5b33fc2b8f"
   },
   "frame-picks": {
    "session": "2026-12-31",
    "rows_n": 12,
-   "md5": "9c8506118a9b9b4a36fcc22b86bc30ca"
+   "md5": "e3d50b33dd66cbc5da7c30f4c47bf8aa"
   },
   "weekly-picks": {
    "session": "2026-12-31",
-   "rows_n": 10,
-   "md5": "2318b65d39931ebc0df2c6367547afa3"
+   "rows_n": 8,
+   "md5": "880fcc370901d9baf54e548c3bffc37a"
   },
   "explosion-picks": {
    "session": "2026-12-31",
-   "rows_n": 10,
-   "md5": "0c905dbb573a3d6433a13ec13f6fd429"
+   "rows_n": 25,
+   "md5": "c76ce4bd0f63a1af7922c585bac659be"
   },
   "models-picks": {
    "session": "2026-12-31",
-   "rows_n": 19,
-   "md5": "e46aa9ab96ce7b31553a512da80c13f1"
+   "rows_n": 29,
+   "md5": "56914ba6dff777fc324212f1d4f0fea2"
   }
  },
- "inputs_digest": "e76ff64c9b1331f561e440ca2e54fbe4",
+ "inputs_digest": "0bdbeae1f79b3083b103f93bfd1215a5",
  "inputs_digest_payload": {
-  "computed_locally": false,
-  "verified": true,
-  "source": "https://usrishoaieb-eng.github.io/egx-reports/inputs-digest.json",
-  "published_at": "2027-01-01T06:20:30+02:00",
-  "missing_input": "/downloads/chart-bars.json",
-  "verified_against": "payload_echo",
-  "self_verified": null,
-  "note_ar": "البصمة اتحققت من payload_echo اللي جوه الفيد نفسه."
+  "library": {
+   "rules_sig": "0dbe508546358e7920e3acd0ee6cbac4",
+   "rules_n": 133
+  },
+  "detectors": {
+   "files": {
+    "pat5_ict.py": "66927452fb43e15aee216c33815c32c1",
+    "pat6_elliott.py": "81b81f249411f7aea2f8799cee93866e",
+    "pat7_pf_gan.py": "cfd498b695b077015ebc0323e4b23f76",
+    "vote.py": "ab935544927a0cedae7198f672f9c65e"
+   },
+   "version": "27a36efee1ef"
+  },
+  "standards": {
+   "measure_standard_id": "MS-V12-CR0-CLEAN"
+  },
+  "bars_session": "2026-12-31",
+  "library_file_md5": "947df36ad65cc87244ab7cc70087f892",
+  "library_source_md5": null,
+  "library_version": 98,
+  "rules_n": 133,
+  "active_n": 52,
+  "active_flag_n": 37,
+  "recommends_n": 33,
+  "measured_pass_n": 27,
+  "measured_pass_field": "pass_unique_n",
+  "detectors_files": {
+   "pat5_ict.py": "66927452fb43e15aee216c33815c32c1",
+   "pat6_elliott.py": "81b81f249411f7aea2f8799cee93866e",
+   "pat7_pf_gan.py": "cfd498b695b077015ebc0323e4b23f76",
+   "vote.py": "ab935544927a0cedae7198f672f9c65e"
+  },
+  "measure_standard_id": "MS-V12-CR0-CLEAN",
+  "computed_locally": true,
+  "hashed_payload": {
+   "library": {
+    "rules_sig": "0dbe508546358e7920e3acd0ee6cbac4",
+    "rules_n": 133
+   },
+   "detectors": {
+    "files": {
+     "pat5_ict.py": "66927452fb43e15aee216c33815c32c1",
+     "pat6_elliott.py": "81b81f249411f7aea2f8799cee93866e",
+     "pat7_pf_gan.py": "cfd498b695b077015ebc0323e4b23f76",
+     "vote.py": "ab935544927a0cedae7198f672f9c65e"
+    },
+    "version": "27a36efee1ef"
+   },
+   "standards": {
+    "measure_standard_id": "MS-V12-CR0-CLEAN"
+   },
+   "bars_session": "2026-12-31"
+  }
  },
  "counts": {
   "golden_n": 3,
   "golden_count": 3,
-  "candidates_n": 10,
-  "excluded_n": 111,
+  "candidates_n": 8,
+  "excluded_n": 112,
   "feeds_on_session_n": 6,
-  "rows_scanned_n": 114
+  "rows_scanned_n": 115
  },
- "reason_ar": "3 أسهم ذهبية من 10 مرشح.",
- "counters_check_ar": "golden_n 3 + excluded_n 111 = rows_scanned_n 114",
+ "reason_ar": "3 أسهم ذهبية من 8 مرشح.",
+ "counters_check_ar": "golden_n 3 + excluded_n 112 = rows_scanned_n 115",
  "golden": [
   {
-   "sym": "FNAR",
-   "symbol": "FNAR",
-   "name_ar": "الفنار للمقاولات",
-   "name_source_ar": "bars-lite-2026-12-30.json",
+   "sym": "MPCO",
+   "symbol": "MPCO",
+   "name_ar": "المنصورة للدواجن",
+   "name_source_ar": null,
    "name_missing": false,
-   "frame": "daily",
-   "rule_id": "ONEIL-FLAT-01",
-   "rule_name_ar": "القاعدة الأفقية: تصحيح جانبي لا يزيد عن 10%-15%",
-   "source_feed": "explosion-picks",
-   "entry": 10.47,
-   "trigger_price": 10.47,
-   "stop": 9.2136,
+   "frame": "W",
+   "rule_id": "ICT-MIT-01",
+   "rule_name_ar": "تخفيف الطلب — دخول جوّا البلوك",
+   "source_feed": "weekly-picks",
+   "entry": 2.3,
+   "trigger_price": 2.3,
+   "stop": 2.024,
    "risk_pct": 12.0,
-   "t1": 13.3,
-   "t1_pct": 27.03,
-   "t2": 13.48,
-   "t3": 13.66,
-   "rr1": 2.252,
-   "signal_count": 8,
-   "signal_count_known": true,
+   "t1": 3.02,
+   "t1_pct": 31.3,
+   "t2": null,
+   "t3": null,
+   "rr1": 2.609,
+   "signal_count": null,
+   "signal_count_known": false,
    "edge_pt": null,
-   "edge_pct": 2.257,
-   "t_stat": 5.02,
+   "edge_pct": 3.026,
+   "t_stat": 13.77,
    "tag": "مؤكد",
    "bar_asof": "2026-12-31",
    "row_session": "2026-12-31",
-   "price": 10.47,
+   "price": 2.3,
+   "rule_active": true,
+   "rule_state_ar": "measured_pass",
+   "size_pct": 8.33,
+   "direction": "long",
+   "direction_ar": "شراء"
+  },
+  {
+   "sym": "MMAT",
+   "symbol": "MMAT",
+   "name_ar": "مرسى مرسى علم للتنمية السياحية ش م م",
+   "name_source_ar": null,
+   "name_missing": false,
+   "frame": "W",
+   "rule_id": "kasr_55",
+   "rule_name_ar": "كسر أعلى 55 جلسة",
+   "source_feed": "weekly-picks",
+   "entry": 6.59,
+   "trigger_price": 6.59,
+   "stop": 5.7992,
+   "risk_pct": 12.0,
+   "t1": 8.27,
+   "t1_pct": 25.49,
+   "t2": null,
+   "t3": null,
+   "rr1": 2.124,
+   "signal_count": null,
+   "signal_count_known": false,
+   "edge_pt": null,
+   "edge_pct": 2.557,
+   "t_stat": 3.54,
+   "tag": "مؤكد",
+   "bar_asof": "2026-12-31",
+   "row_session": "2026-12-31",
+   "price": 6.59,
    "rule_active": true,
    "rule_state_ar": "measured_pass",
    "size_pct": 8.33,
@@ -127,24 +209,24 @@
    "name_source_ar": null,
    "name_missing": false,
    "frame": "W",
-   "rule_id": "ICT-OB-01",
-   "rule_name_ar": "أوردر بلوك صاعد",
+   "rule_id": "MUR-PF-04",
+   "rule_name_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
    "source_feed": "weekly-picks",
    "entry": 1.0,
    "trigger_price": 1.0,
    "stop": 0.88,
    "risk_pct": 12.0,
-   "t1": 1.2509,
-   "t1_pct": 25.09,
-   "t2": 1.4215,
-   "t3": 1.558,
-   "rr1": 2.091,
+   "t1": 1.2507,
+   "t1_pct": 25.07,
+   "t2": 1.4213,
+   "t3": 1.5577,
+   "rr1": 2.089,
    "signal_count": null,
    "signal_count_known": false,
    "edge_pt": null,
-   "edge_pct": 0.979,
-   "t_stat": 10.58,
-   "tag": null,
+   "edge_pct": 1.384,
+   "t_stat": 5.49,
+   "tag": "مرشح",
    "bar_asof": "2026-12-31",
    "row_session": "2026-12-31",
    "price": 1.0,
@@ -153,710 +235,685 @@
    "size_pct": 8.33,
    "direction": "long",
    "direction_ar": "شراء"
-  },
-  {
-   "sym": "MFPC",
-   "symbol": "MFPC",
-   "name_ar": "موبكو",
-   "name_source_ar": null,
-   "name_missing": false,
-   "frame": "W",
-   "rule_id": "maru",
-   "rule_name_ar": "ماروبوزو صاعد",
-   "source_feed": "weekly-picks",
-   "entry": 36.7,
-   "trigger_price": 36.7,
-   "stop": 32.296,
-   "risk_pct": 12.0,
-   "t1": 45.0,
-   "t1_pct": 22.62,
-   "t2": 49.516,
-   "t3": 64.482,
-   "rr1": 1.885,
-   "signal_count": null,
-   "signal_count_known": false,
-   "edge_pt": null,
-   "edge_pct": 0.592,
-   "t_stat": 4.88,
-   "tag": null,
-   "bar_asof": "2026-12-31",
-   "row_session": "2026-12-31",
-   "price": 36.7,
-   "rule_active": true,
-   "rule_state_ar": "measured_pass",
-   "size_pct": 8.33,
-   "direction": "long",
-   "direction_ar": "شراء"
   }
  ],
- "golden_excluded": [
-  {
-   "sym": "VALU",
-   "feed": "strongest",
-   "rule_id": "AS-CN-FML-12",
-   "why_ar": "rr1 1.415 أقل من 1.5"
-  },
-  {
-   "sym": "OLFI",
-   "feed": "strongest",
-   "rule_id": "CMB-02",
-   "why_ar": "rr1 1.127 أقل من 1.5"
-  },
-  {
-   "sym": "MPCO",
-   "feed": "strongest",
-   "rule_id": "MUR-DONCH-01",
-   "why_ar": "rr1 1.257 أقل من 1.5"
-  },
-  {
-   "sym": "CICH",
-   "feed": "strongest",
-   "rule_id": "AS-CN-FML-12",
-   "why_ar": "rr1 1.41 أقل من 1.5"
-  },
-  {
-   "sym": "HBCO",
-   "feed": "strongest",
-   "rule_id": "MUR-BB-01",
-   "why_ar": "rr1 1.004 أقل من 1.5"
-  },
-  {
-   "sym": "SDTI",
-   "feed": "strongest",
-   "rule_id": "AS-CN-FML-12",
-   "why_ar": "rr1 1.18 أقل من 1.5"
-  },
-  {
-   "sym": "ELWA",
-   "feed": "library",
-   "rule_id": "CMB-02",
-   "why_ar": "rr1 1.274 أقل من 1.5"
-  },
-  {
-   "sym": "OLFI",
-   "feed": "library",
-   "rule_id": "CMB-02",
-   "why_ar": "rr1 1.127 أقل من 1.5"
-  },
-  {
-   "sym": "ORWE",
-   "feed": "library",
-   "rule_id": "CMB-02",
-   "why_ar": "rr1 1.315 أقل من 1.5"
-  },
-  {
-   "sym": "HBCO",
-   "feed": "library",
-   "rule_id": "MUR-BB-01",
-   "why_ar": "rr1 1.004 أقل من 1.5"
-  },
-  {
-   "sym": "CICH",
-   "feed": "library",
-   "rule_id": "AS-CN-FML-12",
-   "why_ar": "rr1 1.41 أقل من 1.5"
-  },
-  {
-   "sym": "SDTI",
-   "feed": "library",
-   "rule_id": "AS-CN-FML-12",
-   "why_ar": "rr1 1.18 أقل من 1.5"
-  },
-  {
-   "sym": "VALU",
-   "feed": "library",
-   "rule_id": "AS-CN-FML-12",
-   "why_ar": "rr1 1.415 أقل من 1.5"
-  },
-  {
-   "sym": "EDFM",
-   "feed": "library",
-   "rule_id": "MUR-DONCH-01",
-   "why_ar": "rr1 1.013 أقل من 1.5"
-  },
-  {
-   "sym": "MPCO",
-   "feed": "library",
-   "rule_id": "MUR-DONCH-01",
-   "why_ar": "rr1 1.257 أقل من 1.5"
-  },
-  {
-   "sym": "AMIA",
-   "feed": "library",
-   "rule_id": "maru",
-   "why_ar": "rr1 1.347 أقل من 1.5"
-  },
-  {
-   "sym": "EAST",
-   "feed": "library",
-   "rule_id": "maru",
-   "why_ar": "rr1 1.006 أقل من 1.5"
-  },
-  {
-   "sym": "GOUR",
-   "feed": "library",
-   "rule_id": "maru",
-   "why_ar": "rr1 1.08 أقل من 1.5"
-  },
-  {
-   "sym": "MFPC",
-   "feed": "library",
-   "rule_id": "maru",
-   "why_ar": "rr1 1.053 أقل من 1.5"
-  },
-  {
-   "sym": "INFI",
-   "feed": "library",
-   "rule_id": "darvas_box",
-   "why_ar": "rr1 1.222 أقل من 1.5"
-  },
-  {
-   "sym": "VLMRA",
-   "feed": "library",
-   "rule_id": "darvas_box",
-   "why_ar": "rr1 1.112 أقل من 1.5"
-  },
-  {
-   "sym": "ACGC",
-   "feed": "library",
-   "rule_id": "MIN-CHEAT-01",
-   "why_ar": "rr1 1.165 أقل من 1.5"
-  },
-  {
-   "sym": "BONY",
-   "feed": "library",
-   "rule_id": "MIN-CHEAT-01",
-   "why_ar": "rr1 1.122 أقل من 1.5"
-  },
-  {
-   "sym": "GIHD",
-   "feed": "library",
-   "rule_id": "MIN-CHEAT-01",
-   "why_ar": "rr1 1.447 أقل من 1.5"
-  },
-  {
-   "sym": "ABUK",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.243 أقل من 1.5"
-  },
-  {
-   "sym": "ACAMD",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.407 أقل من 1.5"
-  },
-  {
-   "sym": "ALUM",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.024 أقل من 1.5"
-  },
-  {
-   "sym": "AMER",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.143 أقل من 1.5"
-  },
-  {
-   "sym": "AMOC",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.151 أقل من 1.5"
-  },
-  {
-   "sym": "AMPI",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.039 أقل من 1.5"
-  },
-  {
-   "sym": "AREH",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.304 أقل من 1.5"
-  },
-  {
-   "sym": "BINV",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.067 أقل من 1.5"
-  },
-  {
-   "sym": "CERA",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.345 أقل من 1.5"
-  },
-  {
-   "sym": "CIEB",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "قاعدته triple_bottom مش نشطة في المكتبة"
-  },
-  {
-   "sym": "COMI",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.294 أقل من 1.5"
-  },
-  {
-   "sym": "DOMT",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.088 أقل من 1.5"
-  },
-  {
-   "sym": "DSCW",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.479 أقل من 1.5"
-  },
-  {
-   "sym": "EGREF",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.219 أقل من 1.5"
-  },
-  {
-   "sym": "EGTS",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "قاعدته triple_bottom مش نشطة في المكتبة"
-  },
-  {
-   "sym": "ELKA",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.277 أقل من 1.5"
-  },
-  {
-   "sym": "FTNS",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.201 أقل من 1.5"
-  },
-  {
-   "sym": "GDWA",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.301 أقل من 1.5"
-  },
-  {
-   "sym": "GPIM",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.134 أقل من 1.5"
-  },
-  {
-   "sym": "GRCA",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.149 أقل من 1.5"
-  },
-  {
-   "sym": "IFAP",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.295 أقل من 1.5"
-  },
-  {
-   "sym": "ISMQ",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.045 أقل من 1.5"
-  },
-  {
-   "sym": "ISPH",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.099 أقل من 1.5"
-  },
-  {
-   "sym": "KABO",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.083 أقل من 1.5"
-  },
-  {
-   "sym": "MBSC",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.399 أقل من 1.5"
-  },
-  {
-   "sym": "MEPA",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.219 أقل من 1.5"
-  },
-  {
-   "sym": "MHOT",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.213 أقل من 1.5"
-  },
-  {
-   "sym": "MOED",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.226 أقل من 1.5"
-  },
-  {
-   "sym": "PRDC",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.322 أقل من 1.5"
-  },
-  {
-   "sym": "PRMH",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.487 أقل من 1.5"
-  },
-  {
-   "sym": "RACC",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.238 أقل من 1.5"
-  },
-  {
-   "sym": "ROTO",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.443 أقل من 1.5"
-  },
-  {
-   "sym": "SVCE",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.304 أقل من 1.5"
-  },
-  {
-   "sym": "TALM",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "rr1 1.2 أقل من 1.5"
-  },
-  {
-   "sym": "TMGH",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "قاعدته triple_bottom مش نشطة في المكتبة"
-  },
-  {
-   "sym": "UEGC",
-   "feed": "library",
-   "rule_id": "triple_bottom",
-   "why_ar": "قاعدته triple_bottom مش نشطة في المكتبة"
-  },
-  {
-   "sym": "ELWA",
-   "feed": "frame-picks",
-   "rule_id": "CMB-02",
-   "why_ar": "rr1 1.274 أقل من 1.5"
-  },
-  {
-   "sym": "OLFI",
-   "feed": "frame-picks",
-   "rule_id": "CMB-02",
-   "why_ar": "rr1 1.127 أقل من 1.5"
-  },
-  {
-   "sym": "ORWE",
-   "feed": "frame-picks",
-   "rule_id": "CMB-02",
-   "why_ar": "rr1 1.315 أقل من 1.5"
-  },
-  {
-   "sym": "HBCO",
-   "feed": "frame-picks",
-   "rule_id": "MUR-BB-01",
-   "why_ar": "rr1 1.004 أقل من 1.5"
-  },
-  {
-   "sym": "CICH",
-   "feed": "frame-picks",
-   "rule_id": "AS-CN-FML-12",
-   "why_ar": "rr1 1.41 أقل من 1.5"
-  },
-  {
-   "sym": "SDTI",
-   "feed": "frame-picks",
-   "rule_id": "AS-CN-FML-12",
-   "why_ar": "rr1 1.18 أقل من 1.5"
-  },
-  {
-   "sym": "VALU",
-   "feed": "frame-picks",
-   "rule_id": "AS-CN-FML-12",
-   "why_ar": "rr1 1.415 أقل من 1.5"
-  },
-  {
-   "sym": "EDFM",
-   "feed": "frame-picks",
-   "rule_id": "MUR-DONCH-01",
-   "why_ar": "rr1 1.013 أقل من 1.5"
-  },
-  {
-   "sym": "MPCO",
-   "feed": "frame-picks",
-   "rule_id": "MUR-DONCH-01",
-   "why_ar": "rr1 1.257 أقل من 1.5"
-  },
-  {
-   "sym": "AMIA",
-   "feed": "frame-picks",
-   "rule_id": "maru",
-   "why_ar": "rr1 1.347 أقل من 1.5"
-  },
-  {
-   "sym": "EAST",
-   "feed": "frame-picks",
-   "rule_id": "maru",
-   "why_ar": "rr1 1.006 أقل من 1.5"
-  },
-  {
-   "sym": "FTNS",
-   "feed": "weekly-picks",
-   "rule_id": "inside_break",
-   "why_ar": "قاعدته inside_break مش نشطة في المكتبة"
-  },
-  {
-   "sym": "HDBK",
-   "feed": "weekly-picks",
-   "rule_id": "inside_break",
-   "why_ar": "قاعدته inside_break مش نشطة في المكتبة"
-  },
-  {
-   "sym": "BIDI",
-   "feed": "weekly-picks",
-   "rule_id": "donchian_20",
-   "why_ar": "قاعدته donchian_20 مش نشطة في المكتبة"
-  },
-  {
-   "sym": "AREH",
-   "feed": "explosion-picks",
-   "rule_id": "ICT-MIT-01",
-   "why_ar": "rr1 1.032 أقل من 1.5"
-  },
-  {
-   "sym": "SUGR",
-   "feed": "explosion-picks",
-   "rule_id": "ICT-MIT-01",
-   "why_ar": "rr1 1.002 أقل من 1.5"
-  },
-  {
-   "sym": "ELEC",
-   "feed": "explosion-picks",
-   "rule_id": "darvas_box",
-   "why_ar": "rr1 1.009 أقل من 1.5"
-  },
-  {
-   "sym": "TWSA",
-   "feed": "explosion-picks",
-   "rule_id": "TURTLE-S1-FAILSAFE-01",
-   "why_ar": "rr1 1.269 أقل من 1.5"
-  },
-  {
-   "sym": "HBCO",
-   "feed": "explosion-picks",
-   "rule_id": "AS-JP-SHB-S34",
-   "why_ar": "rr1 1.043 أقل من 1.5"
-  },
-  {
-   "sym": "NAPR",
-   "feed": "explosion-picks",
-   "rule_id": "symtri",
-   "why_ar": "rr1 1.311 أقل من 1.5"
-  },
-  {
-   "sym": "MOSC",
-   "feed": "explosion-picks",
-   "rule_id": "ma_stack",
-   "why_ar": "rr1 1.04 أقل من 1.5"
-  },
-  {
-   "sym": "ZEOT",
-   "feed": "explosion-picks",
-   "rule_id": "ma_stack",
-   "why_ar": "rr1 1.035 أقل من 1.5"
-  },
-  {
-   "sym": "GIHD",
-   "feed": "explosion-picks",
-   "rule_id": "elliott_impulse",
-   "why_ar": "rr1 1.447 أقل من 1.5"
-  },
-  {
-   "sym": "ACGC",
-   "feed": "models-picks",
-   "rule_id": "double_bottom",
-   "why_ar": "قاعدته double_bottom مش نشطة في المكتبة"
-  },
-  {
-   "sym": "EDFM",
-   "feed": "models-picks",
-   "rule_id": "double_bottom",
-   "why_ar": "rr1 1.26 أقل من 1.5"
-  },
-  {
-   "sym": "GIHD",
-   "feed": "models-picks",
-   "rule_id": "double_bottom",
-   "why_ar": "rr1 1.312 أقل من 1.5"
-  },
-  {
-   "sym": "SDTI",
-   "feed": "models-picks",
-   "rule_id": "double_bottom",
-   "why_ar": "rr1 1.139 أقل من 1.5"
-  },
-  {
-   "sym": "ETEL",
-   "feed": "models-picks",
-   "rule_id": "flag_bull",
-   "why_ar": "rr1 1.044 أقل من 1.5"
-  },
-  {
-   "sym": "AMPI",
-   "feed": "models-picks",
-   "rule_id": "double_bottom",
-   "why_ar": "rr1 1.423 أقل من 1.5"
-  },
-  {
-   "sym": "CIEB",
-   "feed": "models-picks",
-   "rule_id": "double_bottom",
-   "why_ar": "rr1 1.115 أقل من 1.5"
-  },
-  {
-   "sym": "COMI",
-   "feed": "models-picks",
-   "rule_id": "double_bottom",
-   "why_ar": "rr1 1.262 أقل من 1.5"
-  },
-  {
-   "sym": "MHOT",
-   "feed": "models-picks",
-   "rule_id": "double_bottom",
-   "why_ar": "rr1 1.276 أقل من 1.5"
-  },
-  {
-   "sym": "TALM",
-   "feed": "models-picks",
-   "rule_id": "double_bottom",
-   "why_ar": "rr1 1.222 أقل من 1.5"
-  },
-  {
-   "sym": "APSW",
-   "feed": "models-picks",
-   "rule_id": "double_bottom",
-   "why_ar": "rr1 1.208 أقل من 1.5"
-  },
-  {
-   "sym": "CANA",
-   "feed": "models-picks",
-   "rule_id": "double_bottom",
-   "why_ar": "rr1 1.076 أقل من 1.5"
-  },
-  {
-   "sym": "CCAP",
-   "feed": "models-picks",
-   "rule_id": "double_bottom",
-   "why_ar": "قاعدته double_bottom مش نشطة في المكتبة"
-  },
-  {
-   "sym": "CNFN",
-   "feed": "models-picks",
-   "rule_id": "double_bottom",
-   "why_ar": "rr1 1.148 أقل من 1.5"
-  },
-  {
-   "sym": "CSAG",
-   "feed": "models-picks",
-   "rule_id": "double_bottom",
-   "why_ar": "rr1 1.21 أقل من 1.5"
-  },
-  {
-   "sym": "EXPA",
-   "feed": "models-picks",
-   "rule_id": "double_bottom",
-   "why_ar": "rr1 1.427 أقل من 1.5"
-  },
-  {
-   "sym": "FWRY",
-   "feed": "models-picks",
-   "rule_id": "double_bottom",
-   "why_ar": "rr1 1.308 أقل من 1.5"
-  },
-  {
-   "sym": "NCCW",
-   "feed": "models-picks",
-   "rule_id": "double_bottom",
-   "why_ar": "rr1 1.131 أقل من 1.5"
-  },
-  {
-   "sym": "RAKT",
-   "feed": "models-picks",
-   "rule_id": "flag_bull",
-   "why_ar": "rr1 1.027 أقل من 1.5"
-  },
-  {
-   "sym": "TAQA",
-   "feed": "library",
-   "rule_id": "AS-CN-FML-12",
-   "why_ar": "نفس السهم اتاخد من تاب strongest"
-  },
-  {
-   "sym": "TAQA",
-   "feed": "frame-picks",
-   "rule_id": "AS-CN-FML-12",
-   "why_ar": "نفس السهم اتاخد من تاب strongest"
-  },
-  {
-   "sym": "EDFM",
-   "feed": "weekly-picks",
-   "rule_id": "ICT-OB-01",
-   "why_ar": "عدّى الشروط بس ترتيبه 4 (إشارات غير معروف · rr1 1.868) — خارج أعلى 3"
-  },
-  {
-   "sym": "ORWE",
-   "feed": "weekly-picks",
-   "rule_id": "maru",
-   "why_ar": "عدّى الشروط بس ترتيبه 5 (إشارات غير معروف · rr1 1.674) — خارج أعلى 3"
-  },
-  {
-   "sym": "HDBK",
-   "feed": "library",
-   "rule_id": "darvas_box",
-   "why_ar": "عدّى الشروط بس ترتيبه 6 (إشارات غير معروف · rr1 1.663) — خارج أعلى 3"
-  },
-  {
-   "sym": "ELWA",
-   "feed": "weekly-picks",
-   "rule_id": "maru",
-   "why_ar": "عدّى الشروط بس ترتيبه 7 (إشارات غير معروف · rr1 1.615) — خارج أعلى 3"
-  },
-  {
-   "sym": "COMI",
-   "feed": "weekly-picks",
-   "rule_id": "maru",
-   "why_ar": "عدّى الشروط بس ترتيبه 8 (إشارات غير معروف · rr1 1.529) — خارج أعلى 3"
-  },
-  {
-   "sym": "TAQA",
-   "feed": "strongest",
-   "rule_id": "AS-CN-FML-12",
-   "why_ar": "عدّى الشروط بس ترتيبه 9 (إشارات غير معروف · rr1 1.527) — خارج أعلى 3"
-  },
-  {
-   "sym": "INFI",
-   "feed": "weekly-picks",
-   "rule_id": "ICT-MIT-01",
-   "why_ar": "عدّى الشروط بس ترتيبه 10 (إشارات غير معروف · rr1 1.517) — خارج أعلى 3"
-  }
- ],
+ "excluded": {
+  "rows_n": 112,
+  "rows": [
+   {
+    "sym": "TAQA",
+    "feed": "strongest",
+    "rule_id": "EM-STOP-RAISE-3PCT-01",
+    "why_ar": "rr1 1.344 أقل من 1.5"
+   },
+   {
+    "sym": "HDBK",
+    "feed": "strongest",
+    "rule_id": "ICT-OB-01",
+    "why_ar": "rr1 1.494 أقل من 1.5"
+   },
+   {
+    "sym": "EDFM",
+    "feed": "strongest",
+    "rule_id": "EM-STOP-RAISE-3PCT-01",
+    "why_ar": "rr1 1.034 أقل من 1.5"
+   },
+   {
+    "sym": "VALU",
+    "feed": "strongest",
+    "rule_id": "EM-STOP-RAISE-3PCT-01",
+    "why_ar": "rr1 1.408 أقل من 1.5"
+   },
+   {
+    "sym": "PHGC",
+    "feed": "strongest",
+    "rule_id": "ICT-MIT-01",
+    "why_ar": "rr1 1.311 أقل من 1.5"
+   },
+   {
+    "sym": "AREH",
+    "feed": "strongest",
+    "rule_id": "ICT-MIT-01",
+    "why_ar": "rr1 1.277 أقل من 1.5"
+   },
+   {
+    "sym": "EDFM",
+    "feed": "library",
+    "rule_id": "EM-STOP-RAISE-3PCT-01",
+    "why_ar": "rr1 1.034 أقل من 1.5"
+   },
+   {
+    "sym": "ELWA",
+    "feed": "library",
+    "rule_id": "EM-STOP-RAISE-3PCT-01",
+    "why_ar": "rr1 1.158 أقل من 1.5"
+   },
+   {
+    "sym": "TAQA",
+    "feed": "library",
+    "rule_id": "EM-STOP-RAISE-3PCT-01",
+    "why_ar": "rr1 1.344 أقل من 1.5"
+   },
+   {
+    "sym": "VALU",
+    "feed": "library",
+    "rule_id": "EM-STOP-RAISE-3PCT-01",
+    "why_ar": "rr1 1.408 أقل من 1.5"
+   },
+   {
+    "sym": "AREH",
+    "feed": "library",
+    "rule_id": "ICT-MIT-01",
+    "why_ar": "rr1 1.276 أقل من 1.5"
+   },
+   {
+    "sym": "PHGC",
+    "feed": "library",
+    "rule_id": "ICT-MIT-01",
+    "why_ar": "rr1 1.305 أقل من 1.5"
+   },
+   {
+    "sym": "HDBK",
+    "feed": "library",
+    "rule_id": "ICT-OB-01",
+    "why_ar": "rr1 1.494 أقل من 1.5"
+   },
+   {
+    "sym": "INFI",
+    "feed": "library",
+    "rule_id": "ICT-OB-01",
+    "why_ar": "rr1 1.023 أقل من 1.5"
+   },
+   {
+    "sym": "MPCO",
+    "feed": "library",
+    "rule_id": "ICT-OB-01",
+    "why_ar": "rr1 1.134 أقل من 1.5"
+   },
+   {
+    "sym": "OLFI",
+    "feed": "library",
+    "rule_id": "ICT-OB-01",
+    "why_ar": "rr1 1.462 أقل من 1.5"
+   },
+   {
+    "sym": "ORWE",
+    "feed": "library",
+    "rule_id": "ICT-OB-01",
+    "why_ar": "rr1 1.178 أقل من 1.5"
+   },
+   {
+    "sym": "POUL",
+    "feed": "library",
+    "rule_id": "ICT-OB-01",
+    "why_ar": "rr1 1.36 أقل من 1.5"
+   },
+   {
+    "sym": "SDTI",
+    "feed": "library",
+    "rule_id": "ICT-OB-01",
+    "why_ar": "rr1 1.07 أقل من 1.5"
+   },
+   {
+    "sym": "VLMRA",
+    "feed": "library",
+    "rule_id": "ICT-OB-01",
+    "why_ar": "rr1 1.136 أقل من 1.5"
+   },
+   {
+    "sym": "CICH",
+    "feed": "library",
+    "rule_id": "ONEIL-BASEDEPTH-01",
+    "why_ar": "rr1 1.047 أقل من 1.5"
+   },
+   {
+    "sym": "BONY",
+    "feed": "library",
+    "rule_id": "cuph_oniel",
+    "why_ar": "rr1 1.343 أقل من 1.5"
+   },
+   {
+    "sym": "ISPH",
+    "feed": "library",
+    "rule_id": "cuph_oniel",
+    "why_ar": "rr1 1.389 أقل من 1.5"
+   },
+   {
+    "sym": "ELEC",
+    "feed": "library",
+    "rule_id": "darvas_box",
+    "why_ar": "rr1 1.006 أقل من 1.5"
+   },
+   {
+    "sym": "COMI",
+    "feed": "library",
+    "rule_id": "dbot",
+    "why_ar": "rr1 1.187 أقل من 1.5"
+   },
+   {
+    "sym": "COSG",
+    "feed": "library",
+    "rule_id": "TURTLE-S1-FAILSAFE-01",
+    "why_ar": "rr1 1.107 أقل من 1.5"
+   },
+   {
+    "sym": "TWSA",
+    "feed": "library",
+    "rule_id": "TURTLE-S1-FAILSAFE-01",
+    "why_ar": "rr1 1.271 أقل من 1.5"
+   },
+   {
+    "sym": "NAPR",
+    "feed": "library",
+    "rule_id": "symtri",
+    "why_ar": "rr1 1.447 أقل من 1.5"
+   },
+   {
+    "sym": "MFPC",
+    "feed": "library",
+    "rule_id": "BULK-PIPEB-ID-01",
+    "why_ar": "rr1 1.141 أقل من 1.5"
+   },
+   {
+    "sym": "GIHD",
+    "feed": "library",
+    "rule_id": "MUR-PF-04",
+    "why_ar": "rr1 1.447 أقل من 1.5"
+   },
+   {
+    "sym": "AMIA",
+    "feed": "library",
+    "rule_id": "maru",
+    "why_ar": "rr1 1.104 أقل من 1.5"
+   },
+   {
+    "sym": "EAST",
+    "feed": "library",
+    "rule_id": "maru",
+    "why_ar": "rr1 1.231 أقل من 1.5"
+   },
+   {
+    "sym": "ACGC",
+    "feed": "library",
+    "rule_id": "ma_stack",
+    "why_ar": "rr1 1.072 أقل من 1.5"
+   },
+   {
+    "sym": "MOSC",
+    "feed": "library",
+    "rule_id": "ma_stack",
+    "why_ar": "rr1 1.325 أقل من 1.5"
+   },
+   {
+    "sym": "EDFM",
+    "feed": "frame-picks",
+    "rule_id": "EM-STOP-RAISE-3PCT-01",
+    "why_ar": "rr1 1.034 أقل من 1.5"
+   },
+   {
+    "sym": "ELWA",
+    "feed": "frame-picks",
+    "rule_id": "EM-STOP-RAISE-3PCT-01",
+    "why_ar": "rr1 1.158 أقل من 1.5"
+   },
+   {
+    "sym": "TAQA",
+    "feed": "frame-picks",
+    "rule_id": "EM-STOP-RAISE-3PCT-01",
+    "why_ar": "rr1 1.344 أقل من 1.5"
+   },
+   {
+    "sym": "VALU",
+    "feed": "frame-picks",
+    "rule_id": "EM-STOP-RAISE-3PCT-01",
+    "why_ar": "rr1 1.408 أقل من 1.5"
+   },
+   {
+    "sym": "AREH",
+    "feed": "frame-picks",
+    "rule_id": "ICT-MIT-01",
+    "why_ar": "rr1 1.276 أقل من 1.5"
+   },
+   {
+    "sym": "PHGC",
+    "feed": "frame-picks",
+    "rule_id": "ICT-MIT-01",
+    "why_ar": "rr1 1.305 أقل من 1.5"
+   },
+   {
+    "sym": "HDBK",
+    "feed": "frame-picks",
+    "rule_id": "ICT-OB-01",
+    "why_ar": "rr1 1.494 أقل من 1.5"
+   },
+   {
+    "sym": "INFI",
+    "feed": "frame-picks",
+    "rule_id": "ICT-OB-01",
+    "why_ar": "rr1 1.023 أقل من 1.5"
+   },
+   {
+    "sym": "MPCO",
+    "feed": "frame-picks",
+    "rule_id": "ICT-OB-01",
+    "why_ar": "rr1 1.134 أقل من 1.5"
+   },
+   {
+    "sym": "ELWA",
+    "feed": "weekly-picks",
+    "rule_id": "maru",
+    "why_ar": "rr1 1.491 أقل من 1.5"
+   },
+   {
+    "sym": "MHOT",
+    "feed": "weekly-picks",
+    "rule_id": "MUR-PF-04",
+    "why_ar": "rr1 1.412 أقل من 1.5"
+   },
+   {
+    "sym": "COSG",
+    "feed": "weekly-picks",
+    "rule_id": "ICT-OB-01",
+    "why_ar": "rr1 1.117 أقل من 1.5"
+   },
+   {
+    "sym": "OLFI",
+    "feed": "weekly-picks",
+    "rule_id": "maru",
+    "why_ar": "rr1 1.022 أقل من 1.5"
+   },
+   {
+    "sym": "AREH",
+    "feed": "explosion-picks",
+    "rule_id": "ICT-MIT-01",
+    "why_ar": "rr1 1.276 أقل من 1.5"
+   },
+   {
+    "sym": "PHGC",
+    "feed": "explosion-picks",
+    "rule_id": "ICT-MIT-01",
+    "why_ar": "rr1 1.305 أقل من 1.5"
+   },
+   {
+    "sym": "HDBK",
+    "feed": "explosion-picks",
+    "rule_id": "ICT-OB-01",
+    "why_ar": "rr1 1.494 أقل من 1.5"
+   },
+   {
+    "sym": "ORWE",
+    "feed": "explosion-picks",
+    "rule_id": "ICT-OB-01",
+    "why_ar": "rr1 1.178 أقل من 1.5"
+   },
+   {
+    "sym": "POUL",
+    "feed": "explosion-picks",
+    "rule_id": "ICT-OB-01",
+    "why_ar": "rr1 1.36 أقل من 1.5"
+   },
+   {
+    "sym": "SDTI",
+    "feed": "explosion-picks",
+    "rule_id": "ICT-OB-01",
+    "why_ar": "rr1 1.07 أقل من 1.5"
+   },
+   {
+    "sym": "VLMRA",
+    "feed": "explosion-picks",
+    "rule_id": "ICT-OB-01",
+    "why_ar": "rr1 1.136 أقل من 1.5"
+   },
+   {
+    "sym": "EDFM",
+    "feed": "explosion-picks",
+    "rule_id": "ICT-OB-01",
+    "why_ar": "rr1 1.034 أقل من 1.5"
+   },
+   {
+    "sym": "CICH",
+    "feed": "explosion-picks",
+    "rule_id": "ONEIL-BASEDEPTH-01",
+    "why_ar": "rr1 1.047 أقل من 1.5"
+   },
+   {
+    "sym": "BONY",
+    "feed": "explosion-picks",
+    "rule_id": "cuph_oniel",
+    "why_ar": "rr1 1.343 أقل من 1.5"
+   },
+   {
+    "sym": "ISPH",
+    "feed": "explosion-picks",
+    "rule_id": "cuph_oniel",
+    "why_ar": "rr1 1.389 أقل من 1.5"
+   },
+   {
+    "sym": "TAQA",
+    "feed": "explosion-picks",
+    "rule_id": "ONEIL-FLAT-01",
+    "why_ar": "rr1 1.344 أقل من 1.5"
+   },
+   {
+    "sym": "VALU",
+    "feed": "explosion-picks",
+    "rule_id": "ichimoku_chikou",
+    "why_ar": "rr1 1.408 أقل من 1.5"
+   },
+   {
+    "sym": "COMI",
+    "feed": "explosion-picks",
+    "rule_id": "dbot",
+    "why_ar": "rr1 1.187 أقل من 1.5"
+   },
+   {
+    "sym": "TWSA",
+    "feed": "explosion-picks",
+    "rule_id": "TURTLE-S1-FAILSAFE-01",
+    "why_ar": "rr1 1.271 أقل من 1.5"
+   },
+   {
+    "sym": "NAPR",
+    "feed": "explosion-picks",
+    "rule_id": "symtri",
+    "why_ar": "rr1 1.447 أقل من 1.5"
+   },
+   {
+    "sym": "MFPC",
+    "feed": "explosion-picks",
+    "rule_id": "BULK-PIPEB-ID-01",
+    "why_ar": "rr1 1.141 أقل من 1.5"
+   },
+   {
+    "sym": "GIHD",
+    "feed": "explosion-picks",
+    "rule_id": "MUR-PF-04",
+    "why_ar": "rr1 1.447 أقل من 1.5"
+   },
+   {
+    "sym": "AMIA",
+    "feed": "explosion-picks",
+    "rule_id": "maru",
+    "why_ar": "rr1 1.104 أقل من 1.5"
+   },
+   {
+    "sym": "EAST",
+    "feed": "explosion-picks",
+    "rule_id": "maru",
+    "why_ar": "rr1 1.231 أقل من 1.5"
+   },
+   {
+    "sym": "ACGC",
+    "feed": "explosion-picks",
+    "rule_id": "ma_stack",
+    "why_ar": "rr1 1.072 أقل من 1.5"
+   },
+   {
+    "sym": "MOSC",
+    "feed": "explosion-picks",
+    "rule_id": "ma_stack",
+    "why_ar": "rr1 1.325 أقل من 1.5"
+   },
+   {
+    "sym": "MASR",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "قاعدته rectangle_break مش نشطة في المكتبة"
+   },
+   {
+    "sym": "ORHD",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "قاعدته rectangle_break مش نشطة في المكتبة"
+   },
+   {
+    "sym": "POUL",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "rr1 1.473 أقل من 1.5"
+   },
+   {
+    "sym": "RMDA",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "rr1 1.406 أقل من 1.5"
+   },
+   {
+    "sym": "GDWA",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "rr1 1.355 أقل من 1.5"
+   },
+   {
+    "sym": "EDFM",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "rr1 1.334 أقل من 1.5"
+   },
+   {
+    "sym": "ISPH",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "rr1 1.328 أقل من 1.5"
+   },
+   {
+    "sym": "EPCO",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "rr1 1.28 أقل من 1.5"
+   },
+   {
+    "sym": "TMGH",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "rr1 1.273 أقل من 1.5"
+   },
+   {
+    "sym": "CERA",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "rr1 1.265 أقل من 1.5"
+   },
+   {
+    "sym": "BINV",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "rr1 1.252 أقل من 1.5"
+   },
+   {
+    "sym": "MPCO",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "rr1 1.238 أقل من 1.5"
+   },
+   {
+    "sym": "VLMRA",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "rr1 1.22 أقل من 1.5"
+   },
+   {
+    "sym": "ORWE",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "rr1 1.173 أقل من 1.5"
+   },
+   {
+    "sym": "VALU",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "rr1 1.161 أقل من 1.5"
+   },
+   {
+    "sym": "SDTI",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "rr1 1.139 أقل من 1.5"
+   },
+   {
+    "sym": "TALM",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "rr1 1.128 أقل من 1.5"
+   },
+   {
+    "sym": "CIEB",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "rr1 1.115 أقل من 1.5"
+   },
+   {
+    "sym": "GSSC",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "rr1 1.099 أقل من 1.5"
+   },
+   {
+    "sym": "EGS3I0S1C019",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "rr1 1.086 أقل من 1.5"
+   },
+   {
+    "sym": "DSCW",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "rr1 1.083 أقل من 1.5"
+   },
+   {
+    "sym": "MOED",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "rr1 1.059 أقل من 1.5"
+   },
+   {
+    "sym": "CICH",
+    "feed": "models-picks",
+    "rule_id": "rectangle_break",
+    "why_ar": "rr1 1.045 أقل من 1.5"
+   },
+   {
+    "sym": "FWRY",
+    "feed": "models-picks",
+    "rule_id": "double_bottom",
+    "why_ar": "rr1 1.384 أقل من 1.5"
+   },
+   {
+    "sym": "TWSA",
+    "feed": "models-picks",
+    "rule_id": "flag_bull",
+    "why_ar": "قاعدته flag_bull مش نشطة في المكتبة"
+   },
+   {
+    "sym": "OFH",
+    "feed": "models-picks",
+    "rule_id": "flag_bull",
+    "why_ar": "rr1 1.429 أقل من 1.5"
+   },
+   {
+    "sym": "SUGR",
+    "feed": "models-picks",
+    "rule_id": "flag_bull",
+    "why_ar": "rr1 1.375 أقل من 1.5"
+   },
+   {
+    "sym": "BONY",
+    "feed": "models-picks",
+    "rule_id": "flag_bull",
+    "why_ar": "rr1 1.211 أقل من 1.5"
+   },
+   {
+    "sym": "MMAT",
+    "feed": "models-picks",
+    "rule_id": "flag_bull",
+    "why_ar": "rr1 1.0 أقل من 1.5"
+   },
+   {
+    "sym": "AIHC",
+    "feed": "frame-picks",
+    "rule_id": "ICT-MIT-01",
+    "why_ar": "نفس السهم اتاخد من تاب library"
+   },
+   {
+    "sym": "AIHC",
+    "feed": "explosion-picks",
+    "rule_id": "ICT-MIT-01",
+    "why_ar": "نفس السهم اتاخد من تاب library"
+   },
+   {
+    "sym": "AIHC",
+    "feed": "strongest",
+    "rule_id": "ICT-MIT-01",
+    "why_ar": "نفس السهم اتاخد من تاب library"
+   },
+   {
+    "sym": "BINV",
+    "feed": "explosion-picks",
+    "rule_id": "BULK-PIPEB-ID-01",
+    "why_ar": "نفس السهم اتاخد من تاب library"
+   },
+   {
+    "sym": "MHOT",
+    "feed": "frame-picks",
+    "rule_id": "ICT-OB-01",
+    "why_ar": "نفس السهم اتاخد من تاب library"
+   },
+   {
+    "sym": "MMAT",
+    "feed": "library",
+    "rule_id": "ONEIL-BASEDEPTH-01",
+    "why_ar": "نفس السهم اتاخد من تاب weekly-picks"
+   },
+   {
+    "sym": "SUGR",
+    "feed": "library",
+    "rule_id": "ICT-MIT-01",
+    "why_ar": "نفس السهم اتاخد من تاب strongest"
+   },
+   {
+    "sym": "SUGR",
+    "feed": "frame-picks",
+    "rule_id": "ICT-MIT-01",
+    "why_ar": "نفس السهم اتاخد من تاب strongest"
+   },
+   {
+    "sym": "SUGR",
+    "feed": "explosion-picks",
+    "rule_id": "ICT-MIT-01",
+    "why_ar": "نفس السهم اتاخد من تاب strongest"
+   },
+   {
+    "sym": "AIHC",
+    "feed": "library",
+    "rule_id": "ICT-MIT-01",
+    "why_ar": "عدّى الشروط بس ترتيبه 4 (إشارات غير معروف · rr1 2.072) — خارج أعلى 3"
+   },
+   {
+    "sym": "BINV",
+    "feed": "library",
+    "rule_id": "BULK-PIPEB-ID-01",
+    "why_ar": "عدّى الشروط بس ترتيبه 5 (إشارات غير معروف · rr1 1.562) — خارج أعلى 3"
+   },
+   {
+    "sym": "MHOT",
+    "feed": "library",
+    "rule_id": "ICT-OB-01",
+    "why_ar": "عدّى الشروط بس ترتيبه 6 (إشارات غير معروف · rr1 1.548) — خارج أعلى 3"
+   },
+   {
+    "sym": "INFI",
+    "feed": "weekly-picks",
+    "rule_id": "ma_stack",
+    "why_ar": "عدّى الشروط بس ترتيبه 7 (إشارات غير معروف · rr1 1.517) — خارج أعلى 3"
+   },
+   {
+    "sym": "SUGR",
+    "feed": "strongest",
+    "rule_id": "ICT-MIT-01",
+    "why_ar": "عدّى الشروط بس ترتيبه 8 (إشارات غير معروف · rr1 1.511) — خارج أعلى 3"
+   }
+  ]
+ },
  "rows_n": 3,
  "rank_by": "signal_count_desc_then_rr1",
  "signal_count_basis_ar": "signal_count = عدد القواعد اللي فايرت على السهم في الجلسة (fired_rules_n) — وده الرقم الوحيد اللي معناه واحد وsignal_count_known=false معناها التاب المصدر مش بيقول عدد إشارات الجلسة، فالخانة تتعرض «—» مش صفر. في كل التابات الستة. n_signals في صفوف المكتبة/الأسبوعي/فريم = حجم عينة القاعدة في القياس (١٠٦٤٤ مثلاً) ومش عدد إشارات الجلسة، فمش بيدخل الترتيب — لو دخل كان تاب الأسبوعي كسب كل المقاعد بسبب اختلاف تعريف الرقم مش بسبب قوة السهم.",
@@ -865,118 +922,30 @@
  "generator_agent": "agent-01MABVV7SK0CMCMQTPGSZDTD0J",
  "schema_ar": "schema_ar: sym · name_ar · frame · rule_id · source_feed · entry/trigger_price · stop · risk_pct · t1 · t1_pct · rr1 · signal_count · direction (long|short) · size_pct · rule_active · tag · bar_asof",
  "direction": "long",
+ "golden_count": 3,
  "golden_named_n": 3,
  "golden_nameless_n": 0,
- "golden_lead": [
-  {
-   "sym": "FNAR",
-   "symbol": "FNAR",
-   "name_ar": "الفنار للمقاولات",
-   "name_source_ar": "bars-lite-2026-12-30.json",
-   "name_missing": false,
-   "frame": "daily",
-   "rule_id": "ONEIL-FLAT-01",
-   "rule_name_ar": "القاعدة الأفقية: تصحيح جانبي لا يزيد عن 10%-15%",
-   "source_feed": "explosion-picks",
-   "entry": 10.47,
-   "trigger_price": 10.47,
-   "stop": 9.2136,
-   "risk_pct": 12.0,
-   "t1": 13.3,
-   "t1_pct": 27.03,
-   "t2": 13.48,
-   "t3": 13.66,
-   "rr1": 2.252,
-   "signal_count": 8,
-   "signal_count_known": true,
-   "edge_pt": null,
-   "edge_pct": 2.257,
-   "t_stat": 5.02,
-   "tag": "مؤكد",
-   "bar_asof": "2026-12-31",
-   "row_session": "2026-12-31",
-   "price": 10.47,
-   "rule_active": true,
-   "rule_state_ar": "measured_pass",
-   "size_pct": 8.33,
-   "direction": "long",
-   "direction_ar": "شراء"
-  },
-  {
-   "sym": "ELEC",
-   "symbol": "ELEC",
-   "name_ar": "الكابلات الكهربائية المصرية",
-   "name_source_ar": null,
-   "name_missing": false,
-   "frame": "W",
-   "rule_id": "ICT-OB-01",
-   "rule_name_ar": "أوردر بلوك صاعد",
-   "source_feed": "weekly-picks",
-   "entry": 1.0,
-   "trigger_price": 1.0,
-   "stop": 0.88,
-   "risk_pct": 12.0,
-   "t1": 1.2509,
-   "t1_pct": 25.09,
-   "t2": 1.4215,
-   "t3": 1.558,
-   "rr1": 2.091,
-   "signal_count": null,
-   "signal_count_known": false,
-   "edge_pt": null,
-   "edge_pct": 0.979,
-   "t_stat": 10.58,
-   "tag": null,
-   "bar_asof": "2026-12-31",
-   "row_session": "2026-12-31",
-   "price": 1.0,
-   "rule_active": true,
-   "rule_state_ar": "measured_pass",
-   "size_pct": 8.33,
-   "direction": "long",
-   "direction_ar": "شراء"
-  },
-  {
-   "sym": "MFPC",
-   "symbol": "MFPC",
-   "name_ar": "موبكو",
-   "name_source_ar": null,
-   "name_missing": false,
-   "frame": "W",
-   "rule_id": "maru",
-   "rule_name_ar": "ماروبوزو صاعد",
-   "source_feed": "weekly-picks",
-   "entry": 36.7,
-   "trigger_price": 36.7,
-   "stop": 32.296,
-   "risk_pct": 12.0,
-   "t1": 45.0,
-   "t1_pct": 22.62,
-   "t2": 49.516,
-   "t3": 64.482,
-   "rr1": 1.885,
-   "signal_count": null,
-   "signal_count_known": false,
-   "edge_pt": null,
-   "edge_pct": 0.592,
-   "t_stat": 4.88,
-   "tag": null,
-   "bar_asof": "2026-12-31",
-   "row_session": "2026-12-31",
-   "price": 36.7,
-   "rule_active": true,
-   "rule_state_ar": "measured_pass",
-   "size_pct": 8.33,
-   "direction": "long",
-   "direction_ar": "شراء"
-  }
- ],
- "golden_nameless": [],
- "headline_ar": "3 سهم: الفنار للمقاولات · الكابلات الكهربائية المصرية · موبكو",
+ "lead": {
+  "n": 3,
+  "syms": [
+   "MPCO",
+   "MMAT",
+   "ELEC"
+  ]
+ },
+ "nameless": {
+  "n": 0,
+  "syms": []
+ },
+ "headline_ar": "3 سهم: المنصورة للدواجن · مرسى مرسى علم للتنمية السياحية ش م م · الكابلات الكهربائية المصرية",
  "headline_rule_ar": "الصدارة للأسهم اللي اسمها معروف بس. السهم بلا اسم بيتحط في golden_nameless ومش بيتعرض كأقوى سهم.",
- "generator_md5": "92b94d193a8e135ca29e92c248fb77bf",
- "generated_by_run_at": "2027-01-01T06:20:58+02:00",
- "build_id": "8edcb84956c0",
- "source_library_md5": "b2af7965fc6ac2bf0a5c05d69f47726c",
- "library_md5": "b2af7965fc6ac2bf0a5c05d69f47726c"
+ "generator_md5": "a21eb181610cb625b487076d21bf834d",
+ "generated_by_run_at": "2027-01-01T10:26:13+02:00",
+ "build_id": "f16deae58c55",
+ "source_library_md5": "947df36ad65cc87244ab7cc70087f892",
+ "library_md5": "947df36ad65cc87244ab7cc70087f892",
+ "reference_md5": "475042efb38ca6fcc69d4de402580933",
+ "reference_matches_expected": true,
+ "reference_expected_md5": "475042efb38ca6fcc69d4de402580933",
+ "reference_rule_ar": "البصمة من rule-reference وقت التوليد — مش قيمة مكتوبة في الكود."
 }

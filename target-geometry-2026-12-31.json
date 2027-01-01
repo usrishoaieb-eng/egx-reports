@@ -4,26 +4,22 @@
  "session": "2026-12-31",
  "for_session": "2027-01-03",
  "bar_asof": "2026-12-31",
- "feed_generated_at": "2027-01-01T06:20:54+02:00",
+ "feed_generated_at": "2027-01-01T07:29:30+02:00",
  "source_bars": "bars-lite-2026-12-31.json",
- "source_bars_md5": "d841e7a5bf7b0053a797d9903172c085",
- "source_canonical": "canonical-fired-rules-published.json",
- "source_canonical_md5": "571bb6704cd1c75205c4750747c68d30",
+ "source_bars_md5": "5fa4814e218abfb80b5b35f5e09d9a55",
+ "source_canonical": "canonical-from-fired-audit-a56c34f4.json",
+ "source_canonical_md5": "0c7eaf98421ce23487bbd18db0ada7e2",
  "source_canonical_role_ar": "توقيع فقط — الفيد بيقرا الشموع وتعريفين ثابتين (LEV-TOP-01 · DONCH20)، مش بيقرا الكانونيكال.",
  "feeds_stale_n": 0,
- "feeds": [
-  {
-   "name": "bars-lite",
-   "as_of": "2026-12-31"
-  },
-  {
-   "name": "canonical",
-   "as_of": null
-  }
- ],
+ "feeds": {
+  "bars-lite": "2026-12-31",
+  "canonical": null
+ },
  "generator": "mk_target_geometry_v2.py",
- "generator_md5": "e34467f8483895bcf51012ea8d6bb0e4",
+ "generator_md5": "b1b5a0ac96ca088bebabe875d8f277b8",
  "random_baseline_pct": 1.933,
+ "reference_file": "rule-reference.json",
+ "reference_md5": "475042efb38ca6fcc69d4de402580933",
  "benchmark_ar": "edge_excess_pct = الحافة − دخول عشوائي من نفس البانل (متوسط عائد كل الشموع على ١٠ جلسات ناقص التكلفة = 1.933%) — ده التعريف اللي المرجع بيستخدمه (random_baseline_pct عنده 0.39 على بانله)، فالرقم ده وحده قابل للمقارنة مع edge_excess_pct في rule-reference. edge_pct = الحافة ناقص وسيط عوائد السوق لنفس اليوم (مرجع سوقي، مش عشوائي). edge_mean_bench_pct = نفس الحافة ناقص متوسط السوق. edge_per_trade_pct = متوسط الصفقات مش متوسط الرموز.",
  "geometry_ar": "دخول افتتاح الغد · وقف ٢٫٥×ATR14 محصور ٢٪–١٢٪ · أفق ١٠ جلسات · تكلفة ١٪ · هدف kR = الدخول + k×مسافة الوقف.",
  "t_definition_ar": "t مجمّع بالسهم: متوسط لكل رمز ثم t على متوسطات الرموز.",
@@ -38,11 +34,11 @@
    "set": "library"
   },
   "LEV-TOP-01": {
-   "trades_n": 71,
-   "t_trades": 3.31,
-   "edge_excess_pct": 6.5,
-   "verdict": "fail",
-   "gate": "failed",
+   "trades_n": 72,
+   "t_trades": 3.4,
+   "edge_excess_pct": 6.676,
+   "verdict": "not_measurable",
+   "gate": "unverified",
    "set": "book"
   },
   "note_ar": "أرقام قاعدة المكتبة الحقيقية من rule-reference (هندسة التطبيق، مش هندسة الفيد). للمقارنة بس — مش نفس التعريف."

@@ -1,7 +1,7 @@
 {
  "kind": "strategy-library",
- "v": 103,
- "generated_at": "2027-01-01T15:42:16+02:00",
+ "v": 104,
+ "generated_at": "2027-01-01T16:48:43+02:00",
  "session": "2026-12-31",
  "for_session": "2027-01-03",
  "measure_standard_id": "MS-V12-CR0-CLEAN",
@@ -141,7 +141,7 @@
    ]
   ]
  },
- "library_version": 103,
+ "library_version": 104,
  "verdicts_alignment_ar": "التيرز مطابقة لـrule-verdicts.json v2 المنشور (md5 8c91cc914792586a9c9382667991500e): معدّية 56 · تحت العتبة 101 · سالبة 23 · مش مقاسة 73 = 253",
  "counts_note_ar": "total_n = عدد القواعد كلها (253) · measured_positive_n = المعدّية + تحت العتبة (157) · measured_negative_n 23 · unmeasurable_n 73",
  "geometry_counts": {
@@ -16749,7 +16749,7 @@
  "regime_counts_active_scope_ar": "العدّ على القواعد المفردة النشطة (174) — التركيبات مش داخلة لأن مالها تقسيم اتجاه.",
  "definition_class_note_ar": "source = القاعدة زي ما المصدر بيقولها · composite = ركّبناها من مكوّنات ليها مصادر ومكتوبة في components_ar · ours = تعريفنا بلا مصدر. وkind=combo = تركيبة قاعدتين بـAND عدّت تقسيمين خارج العينة، وproven_edge=true للتركيبات بس.",
  "v48_note_ar": "v48: definition_class (source/composite/ours) + 6 تركيبات kind=combo بـproven_edge. القواعد المفردة زي v47.",
- "file_revision": 103,
+ "file_revision": 104,
  "combo_last_fired_session": "2026-12-23",
  "combo_fires_60": 84,
  "combo_sessions_60": 37,
@@ -17233,7 +17233,7 @@
  "v82_note_ar": "v82 = v81 + تفعيل MUR-TRI-03 وMUR-PF-04 بعد وصول _tri و_pnf (md5 a8b6b88f) والتحقق من تنفيذهم على ٤٠ سهم + GANN-NARROW-01 بقت not_implementable بسبب حقيقي + سياسة الوحدات المطلقة.",
  "counters_basis_ar": "كل عدّاد هنا محسوب من صفوف هذا الملف نفسه (tier + duplicate_of + active + recommends) ومجموع التيرات = rules_n = 132 بالـassert.",
  "counters_fixed_ar": "عدادات v82 كانت قديمة على صفوفها: below 9 مقابل 14 صف · negative 69 مقابل 67 · unmeasurable 5 مقابل 6 not_implementable · combo_proven 4 مقابل 6 تعبير مركّب. اتصلحت هنا من الصفوف.",
- "strategy_library_version": 103,
+ "strategy_library_version": 104,
  "changes_v83_ar": "cuph_oniel إصلاح KeyError: 13 · donchian_20 duplicate_of MUR-DONCH-01 · CMB-02/03/04 basis=combo+combo_of · فchan tier=unmeasured · عدادات من الصفوف · v=83.",
  "changes_v84_ar": "شيل fchan · basis=combo لـCMB-01/05/06 · school_ar للـ١٠٨ + unsourced لمسح آسيا · duplicate_of للتؤام غير النشط (BULK-AT-UP/DOWN · TURTLE-S2-ENTRY-01 · BULK-PIPEB-UP-01) · عدادات من الصفوف. · gate_unverified للـ١٠ (بلا تغيير تير) · conflict_ar لـICT-BOS/CHOCH/elliott.",
  "measured_rules": [
@@ -19670,8 +19670,8 @@
  "changes_v91_ar": "CMB-02 → t_low (n 170 · +3.413 · t 2.87 · سنين 67%) واتوقفت · شيل AS-JP-SAK-01 · AS-JP-SAK-02 · GANN-NARROW-01 (صفر إشارة على البانل) · 128 قاعدة.",
  "identity_rule_ar": "فحص هوية إلزامي: test_edge_pct لازم يساوي المتوسط المرجّح لخانات القاعدة نفسها (edge_up×n_up + edge_down×n_down)/(n_up+n_down)، وtest_n لازم يساوي n_up+n_down. أي قاعدة تفشل الفحص = رقمها مش بتاعها، وممنوع أي حكم عليها. النتيجة 2027-01-01: ٦٥ من ٦٦ فاشلة في الرقم الحالي، و٦٦ من ٦٦ ناجحة في الرقم القديم.",
  "changes_v92_ar": "livermore_pivot_50h → under_sampled (n 107) · WEIN-BREAKOUT-01 → t_low (t 2.04 تحت 3.0) · EM-RES-THIRD-01 → t_low (t 2.94) — التلاتة اتوقفوا · ١٢ قاعدة عدّاية من البانل المدموج دخلت measured_pass بلا تغيير تفعيل · فحص الهوية محفوظ.",
- "reference_file": "rule-reference-v9.4-204c8bd4.json",
- "reference_md5": "204c8bd4be56e8fbea16a54017aa56c2",
+ "reference_file": "rule-reference-2027-01-01-v9.5-70ff7285.json",
+ "reference_md5": "e4e2d0206a4051b161e96710bc0d265e",
  "reference_note_ar": "البوابة والتصنيف من المرجع المستقل (461 صف · 2027-01-01T05:49:53+02:00). test_edge_pct/test_n في المكتبة بقوا نسخة من المرجع، ومش مستخدمين كبوابة. الفحص الذاتي (identity) مسجّل كتاريخ بس.",
  "changes_v93_ar": "التصنيف والبوابة من rule-reference-2027-01-01 (md5 9e10515d) — 80 قاعدة اتغيّر تيرها · 1 توصية اتوقفت · صفر توصية جديدة · gate=pass/fail/unverified على كل قاعدة.",
  "gate_unverified_historical_note_ar": "البوابة بقت من المرجع. علم gate_unverified القديم اتسمّى gate_unverified_historical ومش بيدخل التصنيف.",
@@ -19685,11 +19685,11 @@
  "duplicates_n": 14,
  "t_low_n": 2,
  "measured_negative_n": 0,
- "previous_version_md5": "40a006c90af11291e66755be589777ea",
- "previous_version": 102,
+ "previous_version_md5": "2fa570c64c4f1eddab92f84d1279ab68",
+ "previous_version": 103,
  "gate_rule_ar": "البوابة نتيجة من المرجع (passed/failed/unverified) — مش محسوبة هنا. صف بلا trades_n وبلا t = unverified، مش pass ومش fail.",
  "recommends_gate_note_ar": "8 توصية من 14 قائمة على صف مرجعي بحافة فقط (بلا n وبلا t): MUR-TAC-03 · BULK-CWH-ID-01 · BULK-SCUP-ID-01 · TURTLE-S1-FAILSAFE-01 · MUR-DONCH-01 · BULK-PIPEB-ID-01 · MUR-TRI-03 · MUR-PF-04",
- "reference_version": "v9.4",
+ "reference_version": "v9.5",
  "changes_v94_ar": "التصنيف والبوابة والأرقام كلها من المرجع v7 (115d5e6e73c9d059b159295cacc6f375). 121 قاعدة بقت مقاسة ببوابة حقيقية (كانت unverified في v93). 3 قواعد مرجّعة (AS-JP-SAK-01/02 · fchan) بصفر إشارة/تعبير محجوب، غير نشطة.",
  "changes_v95_ar": "التصنيف والبوابة والأرقام كلها من المرجع v7 (115d5e6e73c9d059b159295cacc6f375). 121 قاعدة بقت مقاسة ببوابة حقيقية (كانت unverified في v93). 3 قواعد مرجّعة (AS-JP-SAK-01/02 · fchan) بصفر إشارة/تعبير محجوب، غير نشطة.",
  "changes_v96_ar": "التصنيف والبوابة والأرقام كلها من المرجع v8 (864c8c1f2dccec6767479c4935de7c8b). 106 قاعدة بقت مقاسة ببوابة حقيقية (كانت unverified في v93). 3 قواعد مرجّعة (AS-JP-SAK-01/02 · fchan) بصفر إشارة/تعبير محجوب، غير نشطة.",
@@ -20986,160 +20986,19 @@
  "empty_string_top_cleared": {},
  "changes_v102_ar": "v102: توحيد معنى الغياب — 190 حقل نصي بقيمة \"\" اتشالوا من الصفوف (spec_gap 90 · loosened_ar 87 · stability_note_ar 5 · legacy_reason_source_ar 4 · note_ar 4)، ومفيش حقل اتغيّر معناه في أي قارئ: القرّاء اللي لقيتهم بيقروا (x or \"\") فالفاضي والغائب عندهم نفس الحاجة. صفر تغيير في الأرقام أو العدّادات: 133 قاعدة · 28 معدّية · 24 توصية · 33 نشطة.",
  "absent_rule_ar": "الغياب يتقال غياب: أي حقل مش موجود مفتاحه مش موجود أو null — ممنوع سلسلة فاضية. الحقل الفاضي بيخلّي \"if key in row\" و\"if row[key]\" يدّوا إجابتين مختلفتين لنفس السؤال.",
- "reference_rows": 413,
+ "reference_rows": 497,
  "reference_field_rule_ar": "reference_md5 مكتوب من بصمة الملف اللي اتقرا في نفس البناء (assert قبل الكتابة) — مستحيل يبقى مرجع أقدم من اللي اتبنت عليه.",
  "rule_edges_cross_check": {
-  "rule_edges_md5": "210602c7238a051e4495c31048bd2e72",
-  "recommends_in_rule_edges": 30,
+  "rule_edges_md5": "f7815bbc6c9d414aa59029570445c26d",
+  "recommends_in_rule_edges_all": 101,
+  "recommends_in_rule_edges_on_my_rules": 30,
   "recommends_in_library": 30,
   "equal": true
  },
- "remeasured_rules": [
-  {
-   "rule_id": "BULK-CWH-ID-01",
-   "tier": "below_random",
-   "edge": 0.471,
-   "t": 1.68,
-   "n": 317,
-   "param_source": "ours"
-  },
-  {
-   "rule_id": "BULK-SCUP-ID-01",
-   "tier": "below_random",
-   "edge": 0.465,
-   "t": 2.65,
-   "n": 1527,
-   "param_source": "ours"
-  },
-  {
-   "rule_id": "TURTLE-S1-FAILSAFE-01",
-   "tier": "measured_pass",
-   "edge": 7.568,
-   "t": 7.51,
-   "n": 257,
-   "param_source": "ours"
-  },
-  {
-   "rule_id": "BULK-PIPEB-ID-01",
-   "tier": "fail",
-   "edge": -1.518,
-   "t": -4.2,
-   "n": 870,
-   "param_source": "ours"
-  },
-  {
-   "rule_id": "BULK-CWH-UP-01",
-   "tier": "few_trades",
-   "edge": null,
-   "t": null,
-   "n": 15,
-   "param_source": "ours"
-  },
-  {
-   "rule_id": "BULK-CWH-FILTER-01",
-   "tier": "few_trades",
-   "edge": null,
-   "t": null,
-   "n": 4,
-   "param_source": "ours"
-  },
-  {
-   "rule_id": "BULK-ICUP-ID-01",
-   "tier": "fail",
-   "edge": -0.525,
-   "t": 0.09,
-   "n": 246,
-   "param_source": "ours"
-  },
-  {
-   "rule_id": "BULK-ICUP-DOWN-01",
-   "tier": "few_trades",
-   "edge": null,
-   "t": null,
-   "n": 5,
-   "param_source": "ours"
-  },
-  {
-   "rule_id": "BULK-ICUP-FILTER-01",
-   "tier": "few_trades",
-   "edge": null,
-   "t": null,
-   "n": 1,
-   "param_source": "ours"
-  },
-  {
-   "rule_id": "BULK-SCUP-01",
-   "tier": "not_measurable",
-   "edge": 2.48,
-   "t": 1.92,
-   "n": 74,
-   "param_source": "ours"
-  },
-  {
-   "rule_id": "BULK-SCUPI-01",
-   "tier": "few_trades",
-   "edge": null,
-   "t": null,
-   "n": 1,
-   "param_source": "ours"
-  },
-  {
-   "rule_id": "BULK-SCD-01",
-   "tier": "few_trades",
-   "edge": null,
-   "t": null,
-   "n": 12,
-   "param_source": "ours"
-  },
-  {
-   "rule_id": "BULK-SCDI-01",
-   "tier": "t_low",
-   "edge": 1.03,
-   "t": 2.24,
-   "n": 155,
-   "param_source": "ours"
-  },
-  {
-   "rule_id": "TURTLE-S2-ENTRY-01",
-   "tier": "measured_pass",
-   "edge": 1.813,
-   "t": 3.94,
-   "n": 964,
-   "param_source": "ours"
-  },
-  {
-   "rule_id": "BULK-AT-UP-01",
-   "tier": "measured_pass",
-   "edge": 1.371,
-   "t": 2.86,
-   "n": 539,
-   "param_source": "ours"
-  },
-  {
-   "rule_id": "BULK-AT-DOWN-01",
-   "tier": "fail",
-   "edge": -1.042,
-   "t": -1.59,
-   "n": 632,
-   "param_source": "ours"
-  },
-  {
-   "rule_id": "BULK-PIPEB-UP-01",
-   "tier": "not_measurable",
-   "edge": 1.447,
-   "t": 1.43,
-   "n": 134,
-   "param_source": "ours"
-  }
- ],
- "remeasured_rules_n": 17,
- "active_fixed_rules": [
-  "AS-JP-SHB-S34",
-  "AS-JP-SHN-03",
-  "BULK-AT-UP-01",
-  "EM-RES-THIRD-01",
-  "TURTLE-S2-ENTRY-01"
- ],
- "active_fixed_rules_n": 5,
- "changes_v103_ar": "v103 على المرجع rule-reference-v9.4-204c8bd4.json (204c8bd4 · 413 صف): الـ17 اللي كانوا pending_remeasure خدوا حكمهم — 3 معدّيين و14 بحكمهم. 5 قاعدة كانت متوقفة والمرجع بيوصّي بيها فرجعوا نشطين فالتوصية بقت 30 = 30 في rule-edges. reference_md5 بقى من الملف نفسه، ومفيش pending_remeasure في الملف."
+ "remeasured_rules": [],
+ "remeasured_rules_n": 0,
+ "active_fixed_rules": [],
+ "active_fixed_rules_n": 0,
+ "changes_v103_ar": "v103 على المرجع rule-reference-v9.4-204c8bd4.json (204c8bd4 · 413 صف): الـ17 اللي كانوا pending_remeasure خدوا حكمهم — 3 معدّيين و14 بحكمهم. 5 قاعدة كانت متوقفة والمرجع بيوصّي بيها فرجعوا نشطين فالتوصية بقت 30 = 30 في rule-edges. reference_md5 بقى من الملف نفسه، ومفيش pending_remeasure في الملف.",
+ "changes_v104_ar": "v104 على المرجع rule-reference-2027-01-01-v9.5-70ff7285.json (e4e2d020 · 497 صف): الـ17 اللي كانوا pending_remeasure خدوا حكمهم — 0 معدّيين و0 بحكمهم. 0 قاعدة كانت متوقفة والمرجع بيوصّي بيها فرجعوا نشطين فالتوصية بقت 30 = 30 في rule-edges. reference_md5 بقى من الملف نفسه، ومفيش pending_remeasure في الملف."
 }

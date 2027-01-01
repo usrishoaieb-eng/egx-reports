@@ -1,0 +1,204 @@
+{
+ "kind": "target-geometry",
+ "id": "target-geometry",
+ "session": "2026-12-31",
+ "bar_asof": "2026-12-31",
+ "feed_generated_at": "2027-01-01T06:12:51+02:00",
+ "source_bars": "bars-lite-2026-12-31.json",
+ "source_bars_md5": "d841e7a5bf7b0053a797d9903172c085",
+ "source_canonical": "canonical-fired-rules-published.json",
+ "source_canonical_md5": "571bb6704cd1c75205c4750747c68d30",
+ "source_canonical_role_ar": "توقيع فقط — الفيد بيقرا الشموع وتعريفين ثابتين (LEV-TOP-01 · DONCH20)، مش بيقرا الكانونيكال.",
+ "feeds_stale_n": 0,
+ "feeds": [
+  {
+   "name": "bars-lite",
+   "as_of": "2026-12-31"
+  },
+  {
+   "name": "canonical",
+   "as_of": null
+  }
+ ],
+ "generator": "mk_target_geometry_v2.py",
+ "generator_md5": "94609b05607e5073b78f9a590a64fe79",
+ "random_baseline_pct": 1.933,
+ "benchmark_ar": "edge_excess_pct = الحافة − دخول عشوائي من نفس البانل (متوسط عائد كل الشموع على ١٠ جلسات ناقص التكلفة = 1.933%) — ده التعريف اللي المرجع بيستخدمه (random_baseline_pct عنده 0.39 على بانله)، فالرقم ده وحده قابل للمقارنة مع edge_excess_pct في rule-reference. edge_pct = الحافة ناقص وسيط عوائد السوق لنفس اليوم (مرجع سوقي، مش عشوائي). edge_mean_bench_pct = نفس الحافة ناقص متوسط السوق. edge_per_trade_pct = متوسط الصفقات مش متوسط الرموز.",
+ "geometry_ar": "دخول افتتاح الغد · وقف ٢٫٥×ATR14 محصور ٢٪–١٢٪ · أفق ١٠ جلسات · تكلفة ١٪ · هدف kR = الدخول + k×مسافة الوقف.",
+ "t_definition_ar": "t مجمّع بالسهم: متوسط لكل رمز ثم t على متوسطات الرموز.",
+ "refs_rule_ar": "LEV-TOP-01 و DONCH20-REF تعريفين محليين في الفيد لقياس الهندسة — مش قواعد المكتبة. DONCH20-REF مش donchian_20.",
+ "library_counterpart": {
+  "donchian_20": {
+   "trades_n": 1293,
+   "t_trades": 5.24,
+   "edge_excess_pct": 1.657,
+   "verdict": "pass",
+   "gate": "passed",
+   "set": "library"
+  },
+  "LEV-TOP-01": {
+   "trades_n": 71,
+   "t_trades": 3.31,
+   "edge_excess_pct": 6.5,
+   "verdict": "fail",
+   "gate": "failed",
+   "set": "book"
+  },
+  "note_ar": "أرقام قاعدة المكتبة الحقيقية من rule-reference (هندسة التطبيق، مش هندسة الفيد). للمقارنة بس — مش نفس التعريف."
+ },
+ "counts": {
+  "series_n": 254,
+  "dates_n": 1732,
+  "refs_n": 2,
+  "cells_n": 8,
+  "cells_with_t": 8
+ },
+ "results": {
+  "LEV-TOP-01": {
+   "signals_n": 596,
+   "geometry": {
+    "1.0": {
+     "n": 569,
+     "edge_pct": 2.837,
+     "edge_excess_pct": 0.904,
+     "edge_per_trade_pct": 3.815,
+     "edge_mean_bench_pct": 1.315,
+     "t": 4.46,
+     "symbols_n": 141,
+     "target_pct": 43.9,
+     "stop_pct": 11.2,
+     "time_pct": 44.8
+    },
+    "1.5": {
+     "n": 569,
+     "edge_pct": 2.069,
+     "edge_excess_pct": 0.136,
+     "edge_per_trade_pct": 4.414,
+     "edge_mean_bench_pct": 1.914,
+     "t": 2.66,
+     "symbols_n": 141,
+     "target_pct": 29.3,
+     "stop_pct": 13.7,
+     "time_pct": 56.9
+    },
+    "2.0": {
+     "n": 569,
+     "edge_pct": 1.164,
+     "edge_excess_pct": -0.769,
+     "edge_per_trade_pct": 4.396,
+     "edge_mean_bench_pct": 1.896,
+     "t": 1.42,
+     "symbols_n": 141,
+     "target_pct": 19.5,
+     "stop_pct": 15.3,
+     "time_pct": 65.2
+    },
+    "3.0": {
+     "n": 569,
+     "edge_pct": 1.572,
+     "edge_excess_pct": -0.361,
+     "edge_per_trade_pct": 5.235,
+     "edge_mean_bench_pct": 2.736,
+     "t": 1.73,
+     "symbols_n": 141,
+     "target_pct": 11.2,
+     "stop_pct": 15.8,
+     "time_pct": 72.9
+    }
+   },
+   "regime": {
+    "up": {
+     "n": 501,
+     "edge_pct": 2.791,
+     "edge_excess_pct": 0.858,
+     "edge_per_trade_pct": 3.449,
+     "edge_mean_bench_pct": 0.767,
+     "t": 4.24,
+     "symbols_n": 136
+    },
+    "down": {
+     "n": 68,
+     "edge_pct": 5.208,
+     "edge_excess_pct": 3.275,
+     "edge_per_trade_pct": 6.517,
+     "edge_mean_bench_pct": 5.359,
+     "t": 2.63,
+     "symbols_n": 15
+    }
+   }
+  },
+  "DONCH20-REF": {
+   "signals_n": 3519,
+   "geometry": {
+    "1.0": {
+     "n": 3471,
+     "edge_pct": -3.8,
+     "edge_excess_pct": -5.733,
+     "edge_per_trade_pct": -1.154,
+     "edge_mean_bench_pct": -3.567,
+     "t": -0.98,
+     "symbols_n": 254,
+     "target_pct": 42.4,
+     "stop_pct": 21.0,
+     "time_pct": 36.6
+    },
+    "1.5": {
+     "n": 3471,
+     "edge_pct": -3.524,
+     "edge_excess_pct": -5.457,
+     "edge_per_trade_pct": -0.725,
+     "edge_mean_bench_pct": -3.137,
+     "t": -0.91,
+     "symbols_n": 254,
+     "target_pct": 27.1,
+     "stop_pct": 22.4,
+     "time_pct": 50.6
+    },
+    "2.0": {
+     "n": 3471,
+     "edge_pct": -3.503,
+     "edge_excess_pct": -5.436,
+     "edge_per_trade_pct": -0.576,
+     "edge_mean_bench_pct": -2.988,
+     "t": -0.91,
+     "symbols_n": 254,
+     "target_pct": 17.1,
+     "stop_pct": 22.9,
+     "time_pct": 59.9
+    },
+    "3.0": {
+     "n": 3471,
+     "edge_pct": -3.091,
+     "edge_excess_pct": -5.024,
+     "edge_per_trade_pct": -0.127,
+     "edge_mean_bench_pct": -2.539,
+     "t": -0.8,
+     "symbols_n": 254,
+     "target_pct": 8.7,
+     "stop_pct": 23.2,
+     "time_pct": 68.2
+    }
+   },
+   "regime": {
+    "up": {
+     "n": 2795,
+     "edge_pct": -9.11,
+     "edge_excess_pct": -11.043,
+     "edge_per_trade_pct": -1.72,
+     "edge_mean_bench_pct": -4.357,
+     "t": -1.0,
+     "symbols_n": 253
+    },
+    "down": {
+     "n": 676,
+     "edge_pct": -0.186,
+     "edge_excess_pct": -2.119,
+     "edge_per_trade_pct": 1.184,
+     "edge_mean_bench_pct": -0.297,
+     "t": -0.42,
+     "symbols_n": 204
+    }
+   }
+  }
+ }
+}

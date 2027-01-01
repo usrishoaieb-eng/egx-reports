@@ -4,15 +4,15 @@
  "id": "library-session-fired",
  "v": 1,
  "session": "2026-12-31",
- "generated_at": "2027-01-01T11:03:03+02:00",
- "library_md5": "64e7bef10f3883227e8cf6abc67f6777",
- "library_revision": 99,
+ "generated_at": "2027-01-02T01:38:43+02:00",
+ "library_md5": "bb1883e633866bbe5014975beadabfbe",
+ "library_revision": 108,
  "counts": {
-  "active_rules_n": 32,
-  "fired_n": 28,
-  "no_fire_n": 4,
-  "hits_total": 200,
-  "symbols_n": 42,
+  "active_rules_n": 123,
+  "fired_n": 95,
+  "no_fire_n": 28,
+  "hits_total": 821,
+  "symbols_n": 69,
   "no_bar_symbols_n": 27
  },
  "rules": [
@@ -256,6 +256,41 @@
    "hits_n": 3
   },
   {
+   "rule_id": "flag",
+   "name_ar": "علم (تعريف واسع)",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "AS-JP-SHB-S34",
+   "name_ar": "قانون شيباتا الصاعد رقم 34 (نمط いも)",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "CICH",
+    "EDFM",
+    "EFID",
+    "EFIH",
+    "ELWA",
+    "ETEL",
+    "FAIT",
+    "FNAR",
+    "HBCO",
+    "MIPH",
+    "MMAT",
+    "MPCO",
+    "OLFI",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 16
+  },
+  {
    "rule_id": "AS-CN-FML-12",
    "name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط",
    "tier": "measured_pass",
@@ -268,6 +303,28 @@
     "VALU"
    ],
    "hits_n": 4
+  },
+  {
+   "rule_id": "AS-JP-SHN-03",
+   "name_ar": "انعكاس بدون أعمدة معاكسة",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "CICH",
+    "CIEB",
+    "DSCW",
+    "HBCO",
+    "OLFI",
+    "ORWE",
+    "POUL",
+    "RMDA",
+    "SDTI",
+    "TAQA",
+    "VALU",
+    "VLMRA"
+   ],
+   "hits_n": 12
   },
   {
    "rule_id": "ONEIL-BASEDEPTH-01",
@@ -327,53 +384,56 @@
    "hits_n": 13
   },
   {
+   "rule_id": "dbot",
+   "name_ar": "قاع مزدوج (تعريف واسع)",
+   "tier": "fail",
+   "session": "2026-12-31",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
    "rule_id": "pennant",
-   "name_ar": "راية مثلثة صاعدة",
+   "name_ar": "راية صغيرة (تعريف واسع)",
    "tier": "measured_pass",
    "session": "2026-12-31",
-   "fired": true,
-   "syms": [
-    "AIFI",
-    "EFID",
-    "ETEL",
-    "INFI",
-    "MMAT",
-    "MPCO"
-   ],
-   "hits_n": 6
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
   },
   {
    "rule_id": "symtri",
-   "name_ar": "المثلث المتماثل",
-   "tier": "measured_pass",
+   "name_ar": "مثلث متماثل (تعريف واسع)",
+   "tier": "fail",
    "session": "2026-12-31",
-   "fired": true,
-   "syms": [
-    "EDFM",
-    "FAIT",
-    "NAPR",
-    "SDTI",
-    "VLMRA"
-   ],
-   "hits_n": 5
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
   },
   {
    "rule_id": "EM-STOP-RAISE-3PCT-01",
    "name_ar": "Edwards & Magee — Technical Analysis of Stock Trends (9th ed.)",
    "tier": "measured_pass",
    "session": "2026-12-31",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "EM-RES-THIRD-01",
+   "name_ar": "Edwards & Magee — Technical Analysis of Stock Trends (9th ed.)",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
    "fired": true,
    "syms": [
     "AIFI",
-    "EDFM",
-    "ELWA",
-    "FNAR",
-    "HBCO",
-    "MIPH",
-    "TAQA",
-    "VALU"
+    "BIDI",
+    "DEIN",
+    "EFID",
+    "MMAT",
+    "SAIB"
    ],
-   "hits_n": 8
+   "hits_n": 6
   },
   {
    "rule_id": "MUR-TAC-03",
@@ -395,38 +455,45 @@
   {
    "rule_id": "BULK-CWH-ID-01",
    "name_ar": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
-   "tier": "measured_pass",
+   "tier": "below_random",
    "session": "2026-12-31",
-   "fired": false,
-   "syms": [],
-   "hits_n": 0
+   "fired": true,
+   "syms": [
+    "ETRS"
+   ],
+   "hits_n": 1
   },
   {
    "rule_id": "BULK-SCUP-ID-01",
    "name_ar": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
-   "tier": "measured_pass",
+   "tier": "below_random",
    "session": "2026-12-31",
-   "fired": false,
-   "syms": [],
-   "hits_n": 0
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "ARAB",
+    "COSG",
+    "ELEC",
+    "ETEL",
+    "ICID",
+    "KABO",
+    "MHOT",
+    "MIPH",
+    "MMAT",
+    "ODIN",
+    "PHGC",
+    "TWSA"
+   ],
+   "hits_n": 13
   },
   {
    "rule_id": "TURTLE-S1-FAILSAFE-01",
    "name_ar": "Curtis Faith — The Original Turtle Trading Rules (2003), originalturtles.org",
    "tier": "measured_pass",
    "session": "2026-12-31",
-   "fired": true,
-   "syms": [
-    "AIFI",
-    "COSG",
-    "EFID",
-    "ETEL",
-    "ICID",
-    "MIPH",
-    "MMAT",
-    "TWSA"
-   ],
-   "hits_n": 8
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
   },
   {
    "rule_id": "MUR-DONCH-01",
@@ -460,20 +527,42 @@
   {
    "rule_id": "BULK-PIPEB-ID-01",
    "name_ar": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
+   "tier": "fail",
+   "session": "2026-12-31",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "MUR-PF-04",
+   "name_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "TURTLE-S2-ENTRY-01",
+   "name_ar": "Curtis Faith — The Original Turtle Trading Rules (2003), originalturtles.org",
    "tier": "measured_pass",
    "session": "2026-12-31",
    "fired": true,
    "syms": [
-    "BINV",
-    "EDFM",
-    "MFPC",
-    "OLFI"
+    "AIFI",
+    "COSG",
+    "EFID",
+    "ETEL",
+    "ICID",
+    "MIPH",
+    "MMAT",
+    "TWSA"
    ],
-   "hits_n": 4
+   "hits_n": 8
   },
   {
-   "rule_id": "MUR-TRI-03",
-   "name_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
+   "rule_id": "BULK-AT-UP-01",
+   "name_ar": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
    "tier": "measured_pass",
    "session": "2026-12-31",
    "fired": true,
@@ -485,40 +574,13 @@
    "hits_n": 3
   },
   {
-   "rule_id": "MUR-PF-04",
-   "name_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
-   "tier": "measured_pass",
-   "session": "2026-12-31",
-   "fired": true,
-   "syms": [
-    "GIHD",
-    "INFI",
-    "MIPH"
-   ],
-   "hits_n": 3
-  },
-  {
    "rule_id": "GANN-NARROW-01",
    "name_ar": "نطاق ضيق نحو ٤ نقاط ثم اختراقه",
    "tier": "measured_pass",
    "session": "2026-12-31",
-   "fired": true,
-   "syms": [
-    "AIFI",
-    "CICH",
-    "EFID",
-    "EFIH",
-    "ELWA",
-    "FNAR",
-    "HBCO",
-    "MMAT",
-    "MPCO",
-    "OLFI",
-    "TAQA",
-    "VALU",
-    "VLMRA"
-   ],
-   "hits_n": 13
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
   },
   {
    "rule_id": "MUR-BB-01",
@@ -531,55 +593,1601 @@
     "PACH"
    ],
    "hits_n": 2
+  },
+  {
+   "rule_id": "SY-DONCHIAN-100-BREAK",
+   "name_ar": "كسر دونشيان ١٠٠",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "EFID",
+    "MMAT"
+   ],
+   "hits_n": 3
+  },
+  {
+   "rule_id": "SY-VLQ_RVOL_BREAK_50D",
+   "name_ar": "كسر بحجم نسبي ٥٠ جلسة",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI"
+   ],
+   "hits_n": 1
+  },
+  {
+   "rule_id": "SY-MTF_BREAK_20_50_CONFLUENCE",
+   "name_ar": "كسر ٢٠/٥٠ بتوافق الأطر الزمنية",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "EFID",
+    "EFIH",
+    "ETEL",
+    "FAIT",
+    "MMAT",
+    "MPCO"
+   ],
+   "hits_n": 7
+  },
+  {
+   "rule_id": "SY-BREAKOUT-CLOSE-TOP-QUARTER",
+   "name_ar": "اختراق بإغلاق في الربع الأعلى",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "CICH",
+    "EDFM",
+    "EFID",
+    "ELWA",
+    "FAIT",
+    "FNAR",
+    "HBCO",
+    "MMAT",
+    "MPCO",
+    "OLFI",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 13
+  },
+  {
+   "rule_id": "VS-ATR-EXPANSION-BREAKOUT",
+   "name_ar": "اختراق بتوسّع ATR",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "CICH",
+    "EDFM",
+    "EFIH",
+    "ELWA",
+    "FAIT",
+    "FNAR",
+    "HBCO",
+    "MIPH",
+    "MMAT",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 12
+  },
+  {
+   "rule_id": "SY-REGRESSION-CHANNEL-UPPER-BREAK",
+   "name_ar": "كسر سقف قناة الانحدار",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "CICH",
+    "EDFM",
+    "ELWA",
+    "FNAR",
+    "MIPH",
+    "ORWE",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 9
+  },
+  {
+   "rule_id": "SY-ONEIL-BREAKOUT-VOLUME",
+   "name_ar": "اختراق أونيل بحجم",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "CICH",
+    "EDFM",
+    "FNAR",
+    "MMAT",
+    "MPCO",
+    "VALU"
+   ],
+   "hits_n": 7
+  },
+  {
+   "rule_id": "SY-DOW_HH_HL_BREAK_CONFIRM",
+   "name_ar": "كسر قمم وقيعان صاعدة بتأكيد",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "CIEB",
+    "ORWE",
+    "SDTI",
+    "TMGH"
+   ],
+   "hits_n": 5
+  },
+  {
+   "rule_id": "SY-TURTLE-FILTER-LAST-BREAKOUT",
+   "name_ar": "فلتر السلاحف على آخر اختراق",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "EDFM",
+    "EFID",
+    "ELWA",
+    "FAIT",
+    "FNAR",
+    "HBCO",
+    "MPCO",
+    "OLFI",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 11
+  },
+  {
+   "rule_id": "SY-STRUCT_RANGE_BREAK_20",
+   "name_ar": "كسر نطاق ٢٠ هيكلي",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "EDFM",
+    "EFIH",
+    "FAIT",
+    "MIPH",
+    "OLFI"
+   ],
+   "hits_n": 5
+  },
+  {
+   "rule_id": "SY-VLQ_VAP_VAH_BREAK",
+   "name_ar": "كسر فوق أعلى منطقة قيمة الحجم",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "AREH",
+    "FAIT",
+    "ICFC",
+    "ICID",
+    "MIPH",
+    "MMAT",
+    "MPCO",
+    "ZEOT"
+   ],
+   "hits_n": 9
+  },
+  {
+   "rule_id": "SY-DOW_LINE_BREAKOUT",
+   "name_ar": "كسر خط داو",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "EDFM",
+    "FAIT",
+    "MIPH"
+   ],
+   "hits_n": 3
+  },
+  {
+   "rule_id": "VS-BB-BREAKOUT-UPPER",
+   "name_ar": "كسر بولينجر العلوي (VS-BB)",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "ELEC",
+    "ELWA",
+    "FAIT",
+    "HBCO",
+    "MHOT",
+    "MPCO",
+    "ORWE",
+    "VALU"
+   ],
+   "hits_n": 8
+  },
+  {
+   "rule_id": "SY-KELTNER-UPPER-BREAK",
+   "name_ar": "كسر حد كيلتنر الأعلى",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "CICH",
+    "COSG",
+    "EFID",
+    "ELEC",
+    "ELWA",
+    "ICID",
+    "MIPH",
+    "MMAT",
+    "TAQA",
+    "TWSA",
+    "VALU"
+   ],
+   "hits_n": 12
+  },
+  {
+   "rule_id": "SY-BOLLINGER-UPPER-BREAK",
+   "name_ar": "كسر بولينجر العلوي (SY-BOLLINGER)",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "CICH",
+    "EDFM",
+    "EFID",
+    "EFIH",
+    "ELEC",
+    "ELWA",
+    "FAIT",
+    "FNAR",
+    "INFI",
+    "MIPH",
+    "MPCO",
+    "NAPR",
+    "OLFI",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 16
+  },
+  {
+   "rule_id": "OW-BREAKOUT_15_SESSION_HIGH",
+   "name_ar": "كسر أعلى ١٥ جلسة",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "CICH",
+    "EDFM",
+    "EFID",
+    "EFIH",
+    "ELWA",
+    "ETEL",
+    "FAIT",
+    "FNAR",
+    "HBCO",
+    "HDBK",
+    "MIPH",
+    "MMAT",
+    "MPCO",
+    "NAPR",
+    "OLFI",
+    "SDTI",
+    "TAQA",
+    "VALU",
+    "VLMRA"
+   ],
+   "hits_n": 20
+  },
+  {
+   "rule_id": "SY-VLQ_RVOL_BREAK_20D",
+   "name_ar": "كسر بحجم نسبي ٢٠ جلسة",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "CICH",
+    "EDFM",
+    "ELWA",
+    "FAIT",
+    "FNAR",
+    "MMAT",
+    "MPCO",
+    "OLFI",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 11
+  },
+  {
+   "rule_id": "SY-STRUCT_BREAKER_RETEST",
+   "name_ar": "إعادة اختبار كسر هيكلي",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "ACGC",
+    "CIEB",
+    "EDFM",
+    "FNAR",
+    "HBCO",
+    "MFPC",
+    "MIPH",
+    "MMAT",
+    "MPCO",
+    "OLFI",
+    "PHGC",
+    "SDTI",
+    "VALU"
+   ],
+   "hits_n": 13
+  },
+  {
+   "rule_id": "PA-SR-RETEST-HOLD",
+   "name_ar": "إعادة اختبار دعم/مقاومة وثبات",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "CICH",
+    "KABO",
+    "SNFC",
+    "TWSA"
+   ],
+   "hits_n": 4
+  },
+  {
+   "rule_id": "OW-NEXT_RETEST_ENTRY",
+   "name_ar": "دخول عند إعادة الاختبار التالية",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "CICH",
+    "EFIH",
+    "ETEL",
+    "FAIT",
+    "FNAR",
+    "MMAT",
+    "NAPR",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 9
+  },
+  {
+   "rule_id": "OW-RADAR_RESISTANCE_3PCT",
+   "name_ar": "رادار مقاومة ٣٪",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "ABUK",
+    "ACGC",
+    "ADPC",
+    "AIFI",
+    "APSW",
+    "AREH",
+    "BONY",
+    "CICH",
+    "CIEB",
+    "CIRA",
+    "COMI",
+    "EDFM",
+    "EFID",
+    "EFIH",
+    "ELWA",
+    "ETEL",
+    "ETRS",
+    "FAIT",
+    "FNAR",
+    "HBCO",
+    "HDBK",
+    "ICFC",
+    "ICID",
+    "INFI",
+    "MIPH",
+    "MMAT",
+    "MPCO",
+    "NAPR",
+    "ODIN",
+    "OLFI",
+    "PRMH",
+    "QNBE",
+    "RACC",
+    "RMDA",
+    "SUGR",
+    "TAQA",
+    "TWSA",
+    "VALU",
+    "VLMRA",
+    "WCDF"
+   ],
+   "hits_n": 40
+  },
+  {
+   "rule_id": "SY-BOUNCE_GAP_DOWN_2",
+   "name_ar": "SY-BOUNCE_GAP_DOWN_2",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "NAPR"
+   ],
+   "hits_n": 1
+  },
+  {
+   "rule_id": "AS-WYCKOFF-DISTRIBUTION",
+   "name_ar": "AS-WYCKOFF-DISTRIBUTION",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "ACGC",
+    "CIEB",
+    "HBCO"
+   ],
+   "hits_n": 3
+  },
+  {
+   "rule_id": "SY-PDO_GAP_DOWN_REVERSAL",
+   "name_ar": "SY-PDO_GAP_DOWN_REVERSAL",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "CICH",
+    "HBCO",
+    "NAPR"
+   ],
+   "hits_n": 3
+  },
+  {
+   "rule_id": "SY-FLAG-PULLBACK-10EMA",
+   "name_ar": "SY-FLAG-PULLBACK-10EMA",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "ACGC",
+    "AIFI",
+    "CICH",
+    "CIEB",
+    "COMI",
+    "EDFM",
+    "ETRS",
+    "HBCO",
+    "INFI",
+    "MPCO",
+    "NAPR",
+    "VLMRA"
+   ],
+   "hits_n": 12
+  },
+  {
+   "rule_id": "SY-RSI_RANGE_SHIFT_UP_60",
+   "name_ar": "SY-RSI_RANGE_SHIFT_UP_60",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "EDFM",
+    "ELWA",
+    "FNAR",
+    "HBCO",
+    "INFI",
+    "MIPH",
+    "NAPR",
+    "OLFI",
+    "ORWE",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 11
+  },
+  {
+   "rule_id": "PA-MARUBOZU-BULL",
+   "name_ar": "PA-MARUBOZU-BULL",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AMIA",
+    "EAST",
+    "ORWE"
+   ],
+   "hits_n": 3
+  },
+  {
+   "rule_id": "AS-CDL-MARUBOZU_BULL",
+   "name_ar": "AS-CDL-MARUBOZU_BULL",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "AS-WYCKOFF-SIGN-OF-STRENGTH",
+   "name_ar": "AS-WYCKOFF-SIGN-OF-STRENGTH",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "CICH",
+    "EDFM",
+    "FNAR",
+    "MIPH",
+    "MMAT",
+    "MPCO",
+    "OLFI",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 10
+  },
+  {
+   "rule_id": "VS-AR-EFFORT-RISE-01",
+   "name_ar": "VS-AR-EFFORT-RISE-01",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "EDFM",
+    "FAIT",
+    "FNAR",
+    "MIPH",
+    "MPCO",
+    "OLFI",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 9
+  },
+  {
+   "rule_id": "VS-NO-DEMAND-OLD-TOP-01",
+   "name_ar": "VS-NO-DEMAND-OLD-TOP-01",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "ETEL",
+    "ETRS",
+    "ICFC",
+    "QNBE",
+    "SUGR"
+   ],
+   "hits_n": 5
+  },
+  {
+   "rule_id": "SY-STRUCT_ENGULF_AT_SWING_LOW",
+   "name_ar": "SY-STRUCT_ENGULF_AT_SWING_LOW",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "MOSC",
+    "NAPR",
+    "UBEE"
+   ],
+   "hits_n": 3
+  },
+  {
+   "rule_id": "SY-MACD_CONTINUATION_ABOVE_ZERO",
+   "name_ar": "SY-MACD_CONTINUATION_ABOVE_ZERO",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "INFI",
+    "MPCO",
+    "SDTI"
+   ],
+   "hits_n": 4
+  },
+  {
+   "rule_id": "OW-INVERSE_HEAD_SHOULDERS",
+   "name_ar": "OW-INVERSE_HEAD_SHOULDERS",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "EDFM"
+   ],
+   "hits_n": 1
+  },
+  {
+   "rule_id": "SY-PYRAMID-1ATR-NEW-HIGH-ADD",
+   "name_ar": "SY-PYRAMID-1ATR-NEW-HIGH-ADD",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "EDFM",
+    "ELWA",
+    "FNAR",
+    "MIPH",
+    "MMAT",
+    "MPCO",
+    "OLFI",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 10
+  },
+  {
+   "rule_id": "SY-RSI14_OVERBOUGHT_70",
+   "name_ar": "SY-RSI14_OVERBOUGHT_70",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "COSG",
+    "ICID",
+    "MIPH",
+    "MMAT",
+    "TWSA"
+   ],
+   "hits_n": 6
+  },
+  {
+   "rule_id": "SY-MTF_20_AND_50_HIGH_CONFLUENCE",
+   "name_ar": "SY-MTF_20_AND_50_HIGH_CONFLUENCE",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "EFID",
+    "ETEL",
+    "MIPH",
+    "MMAT"
+   ],
+   "hits_n": 5
+  },
+  {
+   "rule_id": "SY-VLQ_VOLT_WIDE_RANGE_THRUST",
+   "name_ar": "SY-VLQ_VOLT_WIDE_RANGE_THRUST",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "EDFM",
+    "FNAR",
+    "ICID",
+    "MPCO",
+    "NAPR",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 8
+  },
+  {
+   "rule_id": "SY-PYRAMID-05ATR-ADD",
+   "name_ar": "SY-PYRAMID-05ATR-ADD",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "CICH",
+    "EFID",
+    "FAIT",
+    "ICID",
+    "MMAT"
+   ],
+   "hits_n": 6
+  },
+  {
+   "rule_id": "SY-VLQ_RVOL_CLOSE_TOP_DECILE",
+   "name_ar": "SY-VLQ_RVOL_CLOSE_TOP_DECILE",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "EDFM",
+    "ICID",
+    "MPCO",
+    "NAPR",
+    "OLFI",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 8
+  },
+  {
+   "rule_id": "SY-DOW_NEW_HIGH_WITH_HIGHER_LOW",
+   "name_ar": "SY-DOW_NEW_HIGH_WITH_HIGHER_LOW",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "EDFM",
+    "EFIH",
+    "ETEL",
+    "FAIT",
+    "FNAR",
+    "MIPH",
+    "MMAT",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 10
+  },
+  {
+   "rule_id": "SY-KELTNER_BREAKOUT_UPPER",
+   "name_ar": "SY-KELTNER_BREAKOUT_UPPER",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "CICH",
+    "COSG",
+    "EFID",
+    "ELEC",
+    "ELWA",
+    "ICID",
+    "MIPH",
+    "MMAT",
+    "TAQA",
+    "TWSA",
+    "VALU"
+   ],
+   "hits_n": 12
+  },
+  {
+   "rule_id": "SY-DOW_DOUBLE_BOTTOM_NECKLINE",
+   "name_ar": "SY-DOW_DOUBLE_BOTTOM_NECKLINE",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "BINV",
+    "CIEB",
+    "EDFM",
+    "MIPH",
+    "MPCO"
+   ],
+   "hits_n": 5
+  },
+  {
+   "rule_id": "VS-BB-BAND-WALK-UP",
+   "name_ar": "VS-BB-BAND-WALK-UP",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "CICH",
+    "EFID",
+    "ICID",
+    "TAQA"
+   ],
+   "hits_n": 4
+  },
+  {
+   "rule_id": "AS-WRB-AT-RANGE-HIGH",
+   "name_ar": "AS-WRB-AT-RANGE-HIGH",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "BONY",
+    "CICH",
+    "EDFM",
+    "FNAR",
+    "HBCO",
+    "ICID",
+    "INFI",
+    "MIPH",
+    "MMAT",
+    "MPCO",
+    "NAPR",
+    "OLFI",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 15
+  },
+  {
+   "rule_id": "SY-OB_CONT_BBWALK_ADX",
+   "name_ar": "SY-OB_CONT_BBWALK_ADX",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "CICH",
+    "EFID",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 4
+  },
+  {
+   "rule_id": "SY-EMA20-CROSS-EMA50",
+   "name_ar": "SY-EMA20-CROSS-EMA50",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "HBCO"
+   ],
+   "hits_n": 1
+  },
+  {
+   "rule_id": "SY-OB_CONT_STOCH80_BB_UPPER",
+   "name_ar": "SY-OB_CONT_STOCH80_BB_UPPER",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "CICH",
+    "EFID",
+    "ELWA",
+    "FNAR",
+    "ICID",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 8
+  },
+  {
+   "rule_id": "SY-BB_CLOSE_ABOVE_UPPER",
+   "name_ar": "SY-BB_CLOSE_ABOVE_UPPER",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "CICH",
+    "EDFM",
+    "EFID",
+    "EFIH",
+    "ELEC",
+    "ELWA",
+    "FAIT",
+    "FNAR",
+    "HBCO",
+    "ICID",
+    "INFI",
+    "MHOT",
+    "MIPH",
+    "MPCO",
+    "NAPR",
+    "OLFI",
+    "ORWE",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 20
+  },
+  {
+   "rule_id": "SY-CCI_CROSS_UP_PLUS100",
+   "name_ar": "SY-CCI_CROSS_UP_PLUS100",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "ABUK",
+    "ADCI",
+    "BONY",
+    "CIRA",
+    "CLHO",
+    "COMI",
+    "DSCW",
+    "EDFM",
+    "ETEL",
+    "HBCO",
+    "INFI",
+    "MIPH",
+    "MPCO",
+    "NAPR",
+    "OLFI",
+    "ORWE",
+    "QNBE",
+    "VLMRA"
+   ],
+   "hits_n": 18
+  },
+  {
+   "rule_id": "SY-FIB_EXT_RANGE20_PROJECTION",
+   "name_ar": "SY-FIB_EXT_RANGE20_PROJECTION",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "CICH",
+    "EDFM",
+    "EFID",
+    "EFIH",
+    "ELWA",
+    "ETEL",
+    "FAIT",
+    "FNAR",
+    "HBCO",
+    "MMAT",
+    "MPCO",
+    "OLFI",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 15
+  },
+  {
+   "rule_id": "SY-BB_BANDWALK_UP_2",
+   "name_ar": "SY-BB_BANDWALK_UP_2",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "CICH",
+    "EFID",
+    "EFIH",
+    "ELEC",
+    "MHOT",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 7
+  },
+  {
+   "rule_id": "SY-VLQ_VOLT_CLOSE_TOP_QUARTER",
+   "name_ar": "SY-VLQ_VOLT_CLOSE_TOP_QUARTER",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "EDFM",
+    "FNAR",
+    "ICID",
+    "MPCO",
+    "NAPR",
+    "OLFI",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 9
+  },
+  {
+   "rule_id": "SY-CLOSE-HIGHEST-20",
+   "name_ar": "SY-CLOSE-HIGHEST-20",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "CICH",
+    "EDFM",
+    "EFID",
+    "EFIH",
+    "ELWA",
+    "ETEL",
+    "FAIT",
+    "FNAR",
+    "HBCO",
+    "ICFC",
+    "ICID",
+    "INFI",
+    "MHOT",
+    "MIPH",
+    "MMAT",
+    "MPCO",
+    "NAPR",
+    "OLFI",
+    "ORWE",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 22
+  },
+  {
+   "rule_id": "SY-FIB-382-PULLBACK",
+   "name_ar": "SY-FIB-382-PULLBACK",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "ACGC",
+    "AIFI",
+    "CICH",
+    "EDFM",
+    "ETRS",
+    "FNAR",
+    "GRCA",
+    "HBCO",
+    "HDBK",
+    "INFI",
+    "JUFO",
+    "MIPH",
+    "MOSC",
+    "MPCO",
+    "NAPR",
+    "ORWE",
+    "TAQA",
+    "VLMRA",
+    "ZEOT"
+   ],
+   "hits_n": 19
+  },
+  {
+   "rule_id": "SY-RSI_DIVERGENCE_BEAR_20",
+   "name_ar": "SY-RSI_DIVERGENCE_BEAR_20",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "MMAT"
+   ],
+   "hits_n": 1
+  },
+  {
+   "rule_id": "SY-SPERANDEO-123",
+   "name_ar": "SY-SPERANDEO-123",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "EFID",
+    "ETEL",
+    "MMAT"
+   ],
+   "hits_n": 4
+  },
+  {
+   "rule_id": "SY-BOS-UP",
+   "name_ar": "SY-BOS-UP",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "ADCI",
+    "AIFI",
+    "BINV",
+    "CIEB",
+    "EDFM",
+    "HDBK",
+    "INFI",
+    "MIPH",
+    "MMAT",
+    "MPCO",
+    "OLFI",
+    "ORWE",
+    "POUL",
+    "SDTI",
+    "TMGH",
+    "VLMRA"
+   ],
+   "hits_n": 16
+  },
+  {
+   "rule_id": "OW-DOUBLE_BOTTOM_2PCT",
+   "name_ar": "OW-DOUBLE_BOTTOM_2PCT",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "BINV",
+    "CIEB",
+    "EDFM",
+    "EFID",
+    "MFPC",
+    "MIPH",
+    "SDTI",
+    "VALU"
+   ],
+   "hits_n": 9
+  },
+  {
+   "rule_id": "PA-BOS-BULL",
+   "name_ar": "PA-BOS-BULL",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "ADCI",
+    "AIFI",
+    "COMI",
+    "EDFM",
+    "HDBK",
+    "INFI",
+    "MIPH",
+    "MPCO",
+    "OLFI",
+    "ORWE",
+    "SDTI",
+    "VLMRA"
+   ],
+   "hits_n": 12
+  },
+  {
+   "rule_id": "SY-FIBTIME_21_FROM_LOW",
+   "name_ar": "SY-FIBTIME_21_FROM_LOW",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "SY-STRUCT_BOS_UP",
+   "name_ar": "SY-STRUCT_BOS_UP",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "CIEB",
+    "EDFM",
+    "INFI",
+    "MIPH",
+    "MMAT",
+    "ORWE",
+    "POUL",
+    "SDTI",
+    "TMGH",
+    "VLMRA"
+   ],
+   "hits_n": 11
+  },
+  {
+   "rule_id": "OW-DISTANCE_1_2PCT",
+   "name_ar": "OW-DISTANCE_1_2PCT",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "BONY",
+    "COMI",
+    "ETRS",
+    "ICFC",
+    "ODIN",
+    "RACC",
+    "TWSA",
+    "VLMRA"
+   ],
+   "hits_n": 8
+  },
+  {
+   "rule_id": "SY-OB_CONT_MACD_RSI60",
+   "name_ar": "SY-OB_CONT_MACD_RSI60",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AIFI",
+    "AREH",
+    "CICH",
+    "COSG",
+    "EDFM",
+    "EFID",
+    "EFIH",
+    "ELEC",
+    "ETEL",
+    "FAIT",
+    "ICFC",
+    "ICID",
+    "INFI",
+    "KABO",
+    "MHOT",
+    "MIPH",
+    "MMAT",
+    "MPCO",
+    "ODIN",
+    "SDTI",
+    "SNFC",
+    "SUGR",
+    "TWSA"
+   ],
+   "hits_n": 23
+  },
+  {
+   "rule_id": "SY-FIB_RETR_236_SHALLOW_BOUNCE",
+   "name_ar": "SY-FIB_RETR_236_SHALLOW_BOUNCE",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "ACGC",
+    "AIFI",
+    "ETRS",
+    "ICID",
+    "NAPR",
+    "OLFI",
+    "PRMH",
+    "SUGR",
+    "TMGH"
+   ],
+   "hits_n": 9
+  },
+  {
+   "rule_id": "SY-VLQ_VOLT_PRICE_CONFIRM_3PCT",
+   "name_ar": "SY-VLQ_VOLT_PRICE_CONFIRM_3PCT",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "ADCI",
+    "AIFI",
+    "EDFM",
+    "FNAR",
+    "MPCO",
+    "OLFI",
+    "TAQA",
+    "VALU"
+   ],
+   "hits_n": 8
+  },
+  {
+   "rule_id": "SY-FIB_RETR_382_BOUNCE",
+   "name_ar": "SY-FIB_RETR_382_BOUNCE",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "ACGC",
+    "AIFI",
+    "ETRS",
+    "GIHD",
+    "ICID",
+    "NAPR",
+    "PRMH"
+   ],
+   "hits_n": 7
+  },
+  {
+   "rule_id": "SY-ELLIOTT_W4_382_NO_OVERLAP",
+   "name_ar": "SY-ELLIOTT_W4_382_NO_OVERLAP",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "ICID",
+    "SUGR"
+   ],
+   "hits_n": 2
+  },
+  {
+   "rule_id": "SY-VLQ_OBV_BEAR_DIV",
+   "name_ar": "SY-VLQ_OBV_BEAR_DIV",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "QNBE"
+   ],
+   "hits_n": 1
+  },
+  {
+   "rule_id": "OW-DISTANCE_0_1PCT",
+   "name_ar": "OW-DISTANCE_0_1PCT",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": true,
+   "syms": [
+    "AREH",
+    "CIRA",
+    "ICID",
+    "INFI",
+    "NAPR",
+    "QNBE"
+   ],
+   "hits_n": 6
+  },
+  {
+   "rule_id": "VS-UPTHRUST-INTO-WEAKNESS-01",
+   "name_ar": "VS-UPTHRUST-INTO-WEAKNESS-01",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "r3m",
+   "name_ar": "ثلاث شموع داخلية ثم اختراق",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "belt",
+   "name_ar": "حزام صاعد (Belt Hold)",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "sepl",
+   "name_ar": "خطوط منفصلة صاعدة (Separating Lines)",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "tou",
+   "name_ar": "شمعة ابتلاع صاعدة (Two-bar)",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "gdoji",
+   "name_ar": "دوجي اليعسوب (Dragonfly Doji)",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "tweez",
+   "name_ar": "قاع الملقط (Tweezer Bottom)",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "shar",
+   "name_ar": "ابتلاع هابط داخل جسم صاعد (Inside bar)",
+   "tier": "fail",
+   "session": "2026-12-31",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "rbot",
+   "name_ar": "قاع مستدير (Rounding Bottom)",
+   "tier": "too_frequent",
+   "session": "2026-12-31",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "atri",
+   "name_ar": "مثلث صاعد (تعريف واسع)",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "achan",
+   "name_ar": "قناة صاعدة (تعريف واسع)",
+   "tier": "measured_pass",
+   "session": "2026-12-31",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "hs",
+   "name_ar": "رأس وكتفين — سياق على الشارت",
+   "tier": "context",
+   "session": "2026-12-31",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "dtop",
+   "name_ar": "قمة مزدوجة — سياق على الشارت",
+   "tier": "context",
+   "session": "2026-12-31",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "dtri",
+   "name_ar": "مثلث هابط — سياق على الشارت",
+   "tier": "context",
+   "session": "2026-12-31",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
+  },
+  {
+   "rule_id": "fwedge",
+   "name_ar": "وتد هابط — سياق على الشارت",
+   "tier": "context",
+   "session": "2026-12-31",
+   "fired": false,
+   "syms": [],
+   "hits_n": 0
   }
  ],
  "generator": "mk_all_tabs.py",
- "generator_md5": "a8c68dfe2d78cd7057a62c9d908a524b",
- "generated_by_run_at": "2027-01-01T11:03:03+02:00",
- "inputs_digest": "af72ddee9d8c8059dcdb6b700591415a",
+ "generator_md5": "35ef5eb522bd4460b5050fd69d01ada7",
+ "generated_by_run_at": "2027-01-02T01:38:43+02:00",
+ "inputs_digest": "3ff1da9fe0a2ef9e725a10571bf0eafc",
  "inputs_digest_payload": {
-  "computed_locally": false,
-  "verified": true,
+  "canonical_payload_echo": {
+   "library": {
+    "rules_sig": "b011d1b63aede40ae68e7169f701cca7",
+    "rules_n": 219
+   },
+   "detectors": {
+    "files": {
+     "pat5_ict.py": "66927452fb43e15aee216c33815c32c1",
+     "pat6_elliott.py": "81b81f249411f7aea2f8799cee93866e",
+     "pat7_pf_gan.py": "cfd498b695b077015ebc0323e4b23f76",
+     "vote.py": "ab935544927a0cedae7198f672f9c65e"
+    },
+    "version": "27a36efee1ef"
+   },
+   "standards": {
+    "measure_standard_id": "MS-V12-CR0-CLEAN"
+   },
+   "bars_session": "2026-12-31"
+  },
+  "digest_rule_ar": "inputs_digest = md5(json.dumps(payload_echo, sort_keys=True, ensure_ascii=False))",
+  "verified_components": {
+   "library_md5": "fe520867d9a736d513fe840daf7405b0",
+   "rules_n": 219,
+   "payload_rules_n": 219,
+   "measure_standard_id": "MS-V12-CR0-CLEAN",
+   "bars_session": "2026-12-31",
+   "reference_md5": "e4e2d0206a4051b161e96710bc0d265e",
+   "rules_sig": "b011d1b63aede40ae68e7169f701cca7",
+   "detector:pat5_ict.py": "66927452fb43e15aee216c33815c32c1",
+   "detector:pat6_elliott.py": "81b81f249411f7aea2f8799cee93866e",
+   "detector:pat7_pf_gan.py": "cfd498b695b077015ebc0323e4b23f76",
+   "detector:vote.py": "ab935544927a0cedae7198f672f9c65e"
+  },
+  "rules_sig_source_ar": "rules_sig محسوب محليًا من المكتبة اللي ببني عليها (id · expression · active · tier مرتبة بـid) وطابق اللي في payload_echo المنشور — مفيش رقم متاخد من غير حساب.",
+  "rules_sig": "b011d1b63aede40ae68e7169f701cca7",
   "source": "https://usrishoaieb-eng.github.io/egx-reports/inputs-digest.json",
-  "published_at": "2027-01-01T11:00:57+02:00",
-  "missing_input": "/downloads/chart-bars.json",
-  "verified_against": "payload_echo",
-  "self_verified": null,
-  "note_ar": "البصمة اتحققت من payload_echo اللي جوه الفيد نفسه."
+  "published_at": "2027-01-02T01:31:42+02:00",
+  "verified": true
  },
- "library_file_md5": "64e7bef10f3883227e8cf6abc67f6777",
- "library_source_md5": null,
- "rows_built_on_library_version": 99,
+ "library_file_md5": "fe520867d9a736d513fe840daf7405b0",
+ "library_source_md5": "bb1883e633866bbe5014975beadabfbe",
+ "rows_built_on_library_version": 114,
  "for_session": "2027-01-03",
- "reference_md5": "291116507103363373758fe40ad568e3",
- "reference_file": "rule-reference-2027-01-01.json",
- "inputs_provenance": [
-  {
+ "feed_generated_at": "2027-01-02T01:38:43+02:00",
+ "canonical_md5": "8b83af5aff1e426cfd5e60491c7039c9",
+ "risk_field_ar": "المخاطرة بتتقرا من canonical.risk_pct_from_price — التاب مش بيحسب مخاطرة بنفسه. stop_raw_dist_pct منقول زي ما هو.",
+ "fire_source": "local_masks",
+ "fire_source_md5": null,
+ "fire_source_rule_ar": "التاب بيحسب الماسكات محليًا — ممنوع من v107",
+ "reference_md5": "e4e2d0206a4051b161e96710bc0d265e",
+ "reference_file": "rule-reference-2027-01-01-v9.5-70ff7285.json",
+ "inputs_provenance": {
+  "library": {
    "name": "library",
-   "path": "/downloads/strategy-library-2026-12-31-v99.json",
-   "md5": "64e7bef10f3883227e8cf6abc67f6777"
+   "source_file_ar": "strategy-library-2026-12-31-v114.json",
+   "md5": "fe520867d9a736d513fe840daf7405b0",
+   "is_published": false,
+   "published_url": null,
+   "published_name": null,
+   "published_md5": null,
+   "md5_matches_published": false,
+   "checked_urls": {
+    "direct": "https://raw.githubusercontent.com/usrishoaieb-eng/egx-reports/main/strategy-library-2026-12-31-v114.json",
+    "alias": null
+   },
+   "direct_code": null,
+   "alias_code": null,
+   "publish_checked_at": "2027-01-01T17:18:25+02:00",
+   "url_checked": false
   },
-  {
+  "levels-ladder": {
    "name": "levels-ladder",
-   "path": "/tmp/levels-ladder.json",
-   "md5": "0546944ca318d3f482e237aa8840c3df"
+   "source_file_ar": "levels-ladder.json",
+   "md5": "cd66b4b396f8aeb8b9f89f4d24564cdd",
+   "is_published": true,
+   "published_url": "https://raw.githubusercontent.com/usrishoaieb-eng/egx-reports/main/levels-ladder.json",
+   "published_name": "levels-ladder.json",
+   "published_md5": "cd66b4b396f8aeb8b9f89f4d24564cdd",
+   "md5_matches_published": true,
+   "checked_urls": {
+    "direct": "https://raw.githubusercontent.com/usrishoaieb-eng/egx-reports/main/levels-ladder.json",
+    "alias": null
+   },
+   "direct_code": "200",
+   "alias_code": null,
+   "publish_checked_at": "2027-01-01T17:18:25+02:00",
+   "url_checked": true
   },
-  {
+  "bars-hist": {
    "name": "bars-hist",
-   "path": "/downloads/bars-hist-2026-12-31.json",
-   "md5": "f87eb114d9a3e6137224597cdeb7bacb"
+   "source_file_ar": "bars-hist-2026-12-31.json",
+   "md5": "f87eb114d9a3e6137224597cdeb7bacb",
+   "is_published": true,
+   "published_url": "https://raw.githubusercontent.com/usrishoaieb-eng/egx-reports/main/bars-hist-2026-12-31.json",
+   "published_name": "bars-hist-2026-12-31.json",
+   "published_md5": "f87eb114d9a3e6137224597cdeb7bacb",
+   "md5_matches_published": true,
+   "checked_urls": {
+    "direct": "https://raw.githubusercontent.com/usrishoaieb-eng/egx-reports/main/bars-hist-2026-12-31.json",
+    "alias": "https://raw.githubusercontent.com/usrishoaieb-eng/egx-reports/main/bars-hist.json"
+   },
+   "direct_code": "200",
+   "alias_code": "404",
+   "publish_checked_at": "2027-01-01T17:18:25+02:00",
+   "url_checked": true
   },
-  {
+  "bars-lite": {
    "name": "bars-lite",
-   "path": "/downloads/bars-lite-2026-12-31.json",
-   "md5": "d841e7a5bf7b0053a797d9903172c085"
+   "source_file_ar": "bars-lite-2026-12-31.json",
+   "md5": "5fa4814e218abfb80b5b35f5e09d9a55",
+   "is_published": true,
+   "published_url": "https://raw.githubusercontent.com/usrishoaieb-eng/egx-reports/main/bars-lite-2026-12-31.json",
+   "published_name": "bars-lite-2026-12-31.json",
+   "published_md5": "5fa4814e218abfb80b5b35f5e09d9a55",
+   "md5_matches_published": true,
+   "checked_urls": {
+    "direct": "https://raw.githubusercontent.com/usrishoaieb-eng/egx-reports/main/bars-lite-2026-12-31.json",
+    "alias": "https://raw.githubusercontent.com/usrishoaieb-eng/egx-reports/main/bars-lite.json"
+   },
+   "direct_code": "200",
+   "alias_code": "404",
+   "publish_checked_at": "2027-01-01T17:18:25+02:00",
+   "url_checked": true
   },
-  {
+  "reference": {
    "name": "reference",
-   "path": "/workspace/ref/rule-reference-2027-01-01.json",
-   "md5": "291116507103363373758fe40ad568e3"
+   "source_file_ar": "rule-reference-2027-01-01-v9.5-70ff7285.json",
+   "md5": "e4e2d0206a4051b161e96710bc0d265e",
+   "is_published": true,
+   "published_url": "https://raw.githubusercontent.com/usrishoaieb-eng/egx-reports/main/rule-reference.json",
+   "published_name": "rule-reference.json",
+   "published_md5": "e4e2d0206a4051b161e96710bc0d265e",
+   "md5_matches_published": true,
+   "checked_urls": {
+    "direct": "https://raw.githubusercontent.com/usrishoaieb-eng/egx-reports/main/rule-reference-2027-01-01-v9.5-70ff7285.json",
+    "alias": "https://raw.githubusercontent.com/usrishoaieb-eng/egx-reports/main/rule-reference.json"
+   },
+   "direct_code": "404",
+   "alias_code": "200",
+   "publish_checked_at": "2027-01-01T17:18:25+02:00",
+   "url_checked": true
   }
- ],
- "inputs_provenance_note_ar": "مسار وبصمة كل مدخل استخدمه البناء — أي فيد بلا الحقل ده مش قابل للتحقق.",
+ },
+ "inputs_provenance_note_ar": "اسم وبصمة كل مدخل استخدمه البناء. is_published=true معناها: البايتات اللي البناء قراها موجودة بنفس البصمة على رابط منشور (published_url). لو published_name موجود وis_published=false، يبقى الاسم ده منشور بنسخة تانية وpublished_md5 هي بصمة اللي على الرابط. مفيش مسار محلي في أي فيد بينشر.",
  "library_md5_note_ar": "library_file_md5 = md5 بايتات ملف المكتبة اللي البناء قراه · library_source_md5 = الحقل الداخلي library_md5 (بصمة المصدر) · rows_built_on_library_version = نسخة المكتبة اللي الصفوف اتبنت عليها. الصفوف والختم من نفس البناء."
 }

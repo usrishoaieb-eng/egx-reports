@@ -1,6 +1,6 @@
 {
  "kind": "strategy-library",
- "v": 113,
+ "v": 114,
  "generated_at": "2027-01-01T18:34:10+02:00",
  "session": "2026-12-31",
  "for_session": "2027-01-03",
@@ -84,17 +84,21 @@
   "context_only_n": 4,
   "app_executable_false_needs_shared_n": 10,
   "expressions_fused_n": 10,
-  "app_executable_true_n": 210,
-  "app_executable_false_n": 9,
+  "app_executable_true_n": 218,
+  "app_executable_false_n": 1,
   "expression_compiles_n": 212,
   "expression_compile_fail_n": 0,
   "expression_wrapped_n": 8,
-  "composite_spec_n": 6,
+  "composite_spec_n": 0,
   "imports_injected_n": 109,
-  "runtime_ran_n": 193,
+  "runtime_ran_n": 201,
   "runtime_needs_ctx_n": 17,
-  "runtime_broken_n": 2,
-  "requires_shared_left_n": 0
+  "runtime_broken_n": 0,
+  "requires_shared_left_n": 0,
+  "composite_executable_n": 6,
+  "composite_failed_n": 0,
+  "helpers_linked_n": 2,
+  "no_expression_n": 1
  },
  "expression_note_ar": "الـ١٤ نشط كلهم تعبير Python تنفيذي بشكل def _r_X(df) على أعمدة CTX — مفيش نص عربي في expression.",
  "tier_definition_ar": "tier (حصري): measured_pass = الفرق ≥ 0.5 نقطة و t ≥ 2 و n ≥ 30 — دي اللي تدخل التابات. measured_below = مقاسة وموجبة بس تحت العتبة، بتفضل بكل أرقامها وسبب عدم عبورها في below_reason_ar. measured_negative = الفرق سالب. unmeasurable = مفيش قياس. مفيش رقم اتغيّر في النشرة دي — التقطيع بس.",
@@ -116,7 +120,7 @@
   "status_trade": "مفتوحة · هدف · وقف · منتهية",
   "note_ar": "المفردات دي موحّدة على كل التابات. أي صف أو قاعدة بره الأربعة دول مفردة مرفوضة."
  },
- "library_version": 113,
+ "library_version": 114,
  "verdicts_alignment_ar": "التيرز مطابقة لـrule-verdicts.json v2 المنشور (md5 8c91cc914792586a9c9382667991500e): معدّية 56 · تحت العتبة 101 · سالبة 23 · مش مقاسة 73 = 253",
  "counts_note_ar": "total_n = عدد القواعد كلها (253) · measured_positive_n = المعدّية + تحت العتبة (157) · measured_negative_n 23 · unmeasurable_n 73",
  "geometry_note_ar": "measured_stop_pct = null مش معناه إن مفيش وقف — معناه إن الوقف مش نسبة ثابتة. الهندسة الحقيقية في measured_stop_atr_mult (2.5) وmeasured_stop_floor_pct (2%) وmeasured_exit_sessions (10). أي تاب بيحط هندسة من عنده لازم يستخدم الحقول دي، مش نسبة مخترعة.",
@@ -310,7 +314,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "محتاج CTX (سياق الأعمدة) — الموديول موجود في المكتبة (ctx.py) والتطبيق بيحمّله.",
+   "app_executable_reason_ar": "محتاج CTX من ctx.py — الموديول جزء من المكتبة والتطبيق بيحمّله.",
    "runtime_test": "fail: name 'CTX' is not defined",
    "runtime_requires": [
     "CTX"
@@ -479,7 +483,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "محتاج CTX (سياق الأعمدة) — الموديول موجود في المكتبة (ctx.py) والتطبيق بيحمّله.",
+   "app_executable_reason_ar": "محتاج CTX من ctx.py — الموديول جزء من المكتبة والتطبيق بيحمّله.",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "fail: name 'CTX' is not defined",
    "runtime_requires": [
@@ -651,7 +655,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "محتاج CTX (سياق الأعمدة) — الموديول موجود في المكتبة (ctx.py) والتطبيق بيحمّله.",
+   "app_executable_reason_ar": "محتاج CTX من ctx.py — الموديول جزء من المكتبة والتطبيق بيحمّله.",
    "runtime_test": "fail: name 'CTX' is not defined",
    "runtime_requires": [
     "CTX"
@@ -816,7 +820,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "محتاج CTX (سياق الأعمدة) — الموديول موجود في المكتبة (ctx.py) والتطبيق بيحمّله.",
+   "app_executable_reason_ar": "محتاج CTX من ctx.py — الموديول جزء من المكتبة والتطبيق بيحمّله.",
    "runtime_test": "fail: name 'CTX' is not defined",
    "runtime_requires": [
     "CTX"
@@ -1007,7 +1011,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "محتاج CTX (سياق الأعمدة) — الموديول موجود في المكتبة (ctx.py) والتطبيق بيحمّله.",
+   "app_executable_reason_ar": "محتاج CTX من ctx.py — الموديول جزء من المكتبة والتطبيق بيحمّله.",
    "runtime_test": "fail: name 'CTX' is not defined",
    "runtime_requires": [
     "CTX"
@@ -1181,7 +1185,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "محتاج CTX (سياق الأعمدة) — الموديول موجود في المكتبة (ctx.py) والتطبيق بيحمّله.",
+   "app_executable_reason_ar": "محتاج CTX من ctx.py — الموديول جزء من المكتبة والتطبيق بيحمّله.",
    "runtime_test": "fail: name 'CTX' is not defined",
    "runtime_requires": [
     "CTX"
@@ -1367,7 +1371,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "محتاج CTX (سياق الأعمدة) — الموديول موجود في المكتبة (ctx.py) والتطبيق بيحمّله.",
+   "app_executable_reason_ar": "محتاج CTX من ctx.py — الموديول جزء من المكتبة والتطبيق بيحمّله.",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np · import pandas as pd",
    "runtime_test": "fail: name 'CTX' is not defined",
    "runtime_requires": [
@@ -1535,7 +1539,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "محتاج CTX (سياق الأعمدة) — الموديول موجود في المكتبة (ctx.py) والتطبيق بيحمّله.",
+   "app_executable_reason_ar": "محتاج CTX من ctx.py — الموديول جزء من المكتبة والتطبيق بيحمّله.",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "fail: name 'CTX' is not defined",
    "runtime_requires": [
@@ -1724,7 +1728,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "محتاج CTX (سياق الأعمدة) — الموديول موجود في المكتبة (ctx.py) والتطبيق بيحمّله.",
+   "app_executable_reason_ar": "محتاج CTX من ctx.py — الموديول جزء من المكتبة والتطبيق بيحمّله.",
    "runtime_test": "fail: name 'CTX' is not defined",
    "runtime_requires": [
     "CTX"
@@ -1885,7 +1889,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -2052,7 +2056,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -2238,7 +2242,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -2420,7 +2424,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -2574,7 +2578,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -2762,7 +2766,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -2929,7 +2933,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -3095,7 +3099,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -3272,7 +3276,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -3427,7 +3431,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -3630,7 +3634,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -3867,7 +3871,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -4077,7 +4081,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -4253,7 +4257,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "محتاج CTX (سياق الأعمدة) — الموديول موجود في المكتبة (ctx.py) والتطبيق بيحمّله.",
+   "app_executable_reason_ar": "محتاج CTX من ctx.py — الموديول جزء من المكتبة والتطبيق بيحمّله.",
    "runtime_test": "fail: name 'CTX' is not defined",
    "runtime_requires": [
     "CTX"
@@ -4428,7 +4432,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -4601,7 +4605,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -4756,7 +4760,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -4930,7 +4934,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -5082,7 +5086,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "محتاج CTX (سياق الأعمدة) — الموديول موجود في المكتبة (ctx.py) والتطبيق بيحمّله.",
+   "app_executable_reason_ar": "محتاج CTX من ctx.py — الموديول جزء من المكتبة والتطبيق بيحمّله.",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "fail: name 'CTX' is not defined",
    "runtime_requires": [
@@ -5254,7 +5258,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "محتاج CTX (سياق الأعمدة) — الموديول موجود في المكتبة (ctx.py) والتطبيق بيحمّله.",
+   "app_executable_reason_ar": "محتاج CTX من ctx.py — الموديول جزء من المكتبة والتطبيق بيحمّله.",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "fail: name 'CTX' is not defined",
    "runtime_requires": [
@@ -5443,7 +5447,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -5598,7 +5602,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -5748,7 +5752,7 @@
    "detector_key": "flag",
    "duplicate_of": null,
    "previous_definition_ar": "التعريف الصارم اتغيّر للواسع: strict n=1330 t=3.49 → broad n=877 t=3.12",
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "expression_self_contained": true,
    "expression_compiles": true,
    "runtime_test": "ran"
@@ -5908,7 +5912,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -6035,7 +6039,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -6200,7 +6204,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "محتاج CTX (سياق الأعمدة) — الموديول موجود في المكتبة (ctx.py) والتطبيق بيحمّله.",
+   "app_executable_reason_ar": "محتاج CTX من ctx.py — الموديول جزء من المكتبة والتطبيق بيحمّله.",
    "runtime_test": "fail: name 'CTX' is not defined",
    "runtime_requires": [
     "CTX"
@@ -6376,7 +6380,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -6504,7 +6508,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -6669,7 +6673,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -6832,7 +6836,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -6960,7 +6964,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -7124,7 +7128,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -7279,7 +7283,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -7436,7 +7440,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -7595,7 +7599,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -7884,7 +7888,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -8092,7 +8096,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -8334,7 +8338,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -8544,7 +8548,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -8719,7 +8723,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -8956,7 +8960,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -9122,7 +9126,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -9285,7 +9289,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -9443,7 +9447,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -9628,7 +9632,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -9781,7 +9785,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -9960,7 +9964,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -10117,7 +10121,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -10269,7 +10273,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -10420,7 +10424,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -10578,7 +10582,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -10804,7 +10808,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -10991,7 +10995,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -11182,7 +11186,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -11376,7 +11380,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -11508,7 +11512,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -11666,7 +11670,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -11823,7 +11827,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -11943,7 +11947,7 @@
    "selection_reason": "leak_fail",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -12064,7 +12068,7 @@
    "selection_reason": "leak_fail",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -12185,7 +12189,7 @@
    "selection_reason": "leak_fail",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -12305,7 +12309,7 @@
    "selection_reason": "leak_fail",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -12426,7 +12430,7 @@
    "selection_reason": "leak_fail",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -12547,7 +12551,7 @@
    "selection_reason": "leak_fail",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -12668,7 +12672,7 @@
    "selection_reason": "leak_fail",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -12789,7 +12793,7 @@
    "selection_reason": "leak_fail",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -12974,7 +12978,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "محتاج CTX (سياق الأعمدة) — الموديول موجود في المكتبة (ctx.py) والتطبيق بيحمّله.",
+   "app_executable_reason_ar": "محتاج CTX من ctx.py — الموديول جزء من المكتبة والتطبيق بيحمّله.",
    "runtime_test": "fail: name 'CTX' is not defined",
    "runtime_requires": [
     "CTX"
@@ -13106,7 +13110,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -13232,7 +13236,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -13359,7 +13363,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -13486,7 +13490,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -13628,7 +13632,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "محتاج CTX (سياق الأعمدة) — الموديول موجود في المكتبة (ctx.py) والتطبيق بيحمّله.",
+   "app_executable_reason_ar": "محتاج CTX من ctx.py — الموديول جزء من المكتبة والتطبيق بيحمّله.",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "fail: name 'CTX' is not defined",
    "runtime_requires": [
@@ -13757,7 +13761,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -13933,7 +13937,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "محتاج CTX (سياق الأعمدة) — الموديول موجود في المكتبة (ctx.py) والتطبيق بيحمّله.",
+   "app_executable_reason_ar": "محتاج CTX من ctx.py — الموديول جزء من المكتبة والتطبيق بيحمّله.",
    "runtime_test": "fail: name 'CTX' is not defined",
    "runtime_requires": [
     "CTX"
@@ -14162,7 +14166,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -14378,7 +14382,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -14579,7 +14583,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -14790,7 +14794,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -15031,7 +15035,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -15266,7 +15270,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -15470,7 +15474,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -15482,19 +15486,7 @@
     "breakout_atr_high"
    ],
    "members_n": 2,
-   "expression": {
-    "op": "AND",
-    "members": [
-     {
-      "id": "AS-CN-FML-12",
-      "expression": "close >= hhv20 AND volume > 1.5*vol_ma20"
-     },
-     {
-      "id": "breakout_atr_high",
-      "expression": "close > ref_hhv20_1 and volume >= 1.5*vol_ma20 and atr14/close >= 0.05"
-     }
-    ]
-   },
+   "expression": "def f(df):\n    import numpy as np\n    _ns0 = {}\n    exec(\"def _r_AS_CN_FML_12(df):\\n    import numpy as np\\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\\n    rng=h-l\\n    def sh(a,k=1):\\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\\n    def rmax(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\\n        return out\\n    def rmin(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\\n        return out\\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\\n    def _mean(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\\n        return out\\n    def ewm(a,k):\\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\\n        return out\\n    def rsi(a,k):\\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\\n        au=ewm(u,k); ad=ewm(dn,k)\\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\\n    def sw(a,kind):\\n        out=np.full(len(a),np.nan)\\n        for i in range(2,len(a)-2):\\n            w=a[i-2:i+3]\\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\\n        return out\\n    def tr():\\n        pc=np.concatenate([[c[0]],c[:-1]])\\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\\n    return np.asarray((((c) >= (rmax(h,20))) & ((v) > 1.5*(rm(v,20)))),bool)\\n\", _ns0)\n    _a0 = _ns0['_r_AS_CN_FML_12'](df)\n    _ns1 = {}\n    exec(\"def _r_breakout_atr_high(df):\\n    import numpy as np\\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\\n    rng=h-l\\n    def sh(a,k=1):\\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\\n    def rmax(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\\n        return out\\n    def rmin(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\\n        return out\\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\\n    def _mean(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\\n        return out\\n    def ewm(a,k):\\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\\n        return out\\n    def rsi(a,k):\\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\\n        au=ewm(u,k); ad=ewm(dn,k)\\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\\n    def sw(a,kind):\\n        out=np.full(len(a),np.nan)\\n        for i in range(2,len(a)-2):\\n            w=a[i-2:i+3]\\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\\n        return out\\n    def tr():\\n        pc=np.concatenate([[c[0]],c[:-1]])\\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\\n    return np.asarray((((c) > sh(rmax(h,20),1)) & ((v) >= 1.5*(rm(v,20))) & ((rm(tr(),14))/(c) >= 0.05)),bool)\\n\", _ns1)\n    _a1 = _ns1['_r_breakout_atr_high'](df)\n    return np.asarray(_a0, bool) & np.asarray(_a1, bool)\n",
    "expression_ar": "الشرطين مع بعض (AND): تعبير كامل ∧ إغلاق فوق قمة 20 جلسة بحجم 1.5× في سهم تقلبه (ATR/السعر) 5% أو أكثر.",
    "tier": "few_trades",
    "tier_ar": "صفقات قليلة",
@@ -15596,14 +15588,17 @@
    "selection_status": "in",
    "selection_reason": null,
    "expression_self_contained": true,
-   "composite_spec": true,
+   "composite_spec": false,
    "member_rule_ids": [
     "AS-CN-FML-12",
     "breakout_atr_high"
    ],
-   "app_executable": false,
-   "app_executable_reason_ar": "تركيبة AND من قواعد: AS-CN-FML-12, breakout_atr_high — الشرط مخزّن كمواصفة (op + members) مش ككود، والتنفيذ محتاج يجمّع إشارات الأعضاء.",
-   "expression_compiles": false
+   "app_executable": true,
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
+   "expression_compiles": false,
+   "expression_kind": "composite_and",
+   "composite_note_ar": "تركيبة AND: تقاطع إشارات AS-CN-FML-12 وbreakout_atr_high — تعبير كل عضو مضمّن جوّه التعبير عشان القاعدة تبقى مكتفية بذاتها.",
+   "runtime_test": "ran"
   },
   {
    "id": "CMB-02",
@@ -15614,19 +15609,7 @@
     "maru"
    ],
    "members_n": 2,
-   "expression": {
-    "op": "AND",
-    "members": [
-     {
-      "id": "AS-CN-FML-12",
-      "expression": "close >= hhv20 AND volume > 1.5*vol_ma20"
-     },
-     {
-      "id": "maru",
-      "expression": "(close-open)/(high-low) >= 0.9 and (high-close)/(high-low) <= 0.05"
-     }
-    ]
-   },
+   "expression": "def f(df):\n    import numpy as np\n    _ns0 = {}\n    exec(\"def _r_AS_CN_FML_12(df):\\n    import numpy as np\\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\\n    rng=h-l\\n    def sh(a,k=1):\\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\\n    def rmax(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\\n        return out\\n    def rmin(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\\n        return out\\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\\n    def _mean(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\\n        return out\\n    def ewm(a,k):\\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\\n        return out\\n    def rsi(a,k):\\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\\n        au=ewm(u,k); ad=ewm(dn,k)\\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\\n    def sw(a,kind):\\n        out=np.full(len(a),np.nan)\\n        for i in range(2,len(a)-2):\\n            w=a[i-2:i+3]\\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\\n        return out\\n    def tr():\\n        pc=np.concatenate([[c[0]],c[:-1]])\\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\\n    return np.asarray((((c) >= (rmax(h,20))) & ((v) > 1.5*(rm(v,20)))),bool)\\n\", _ns0)\n    _a0 = _ns0['_r_AS_CN_FML_12'](df)\n    _ns1 = {}\n    exec(\"def _r_maru(df):\\n    import numpy as np\\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\\n    rng=h-l\\n    def sh(a,k=1):\\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\\n    def rmax(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\\n        return out\\n    def rmin(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\\n        return out\\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\\n    def _mean(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\\n        return out\\n    def ewm(a,k):\\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\\n        return out\\n    def rsi(a,k):\\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\\n        au=ewm(u,k); ad=ewm(dn,k)\\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\\n    def sw(a,kind):\\n        out=np.full(len(a),np.nan)\\n        for i in range(2,len(a)-2):\\n            w=a[i-2:i+3]\\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\\n        return out\\n    def tr():\\n        pc=np.concatenate([[c[0]],c[:-1]])\\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\\n    return np.asarray(((((c)-(o))/((h)-(l)) >= 0.9) & (((h)-(c))/((h)-(l)) <= 0.05)),bool)\\n\", _ns1)\n    _a1 = _ns1['_r_maru'](df)\n    return np.asarray(_a0, bool) & np.asarray(_a1, bool)\n",
    "expression_ar": "الشرطين مع بعض (AND): تعبير كامل ∧ ماروبوزو صاعد",
    "tier": "t_low",
    "tier_ar": "t تحت العتبة",
@@ -15739,14 +15722,17 @@
    "selection_status": "in",
    "selection_reason": null,
    "expression_self_contained": true,
-   "composite_spec": true,
+   "composite_spec": false,
    "member_rule_ids": [
     "AS-CN-FML-12",
     "maru"
    ],
-   "app_executable": false,
-   "app_executable_reason_ar": "تركيبة AND من قواعد: AS-CN-FML-12, maru — الشرط مخزّن كمواصفة (op + members) مش ككود، والتنفيذ محتاج يجمّع إشارات الأعضاء.",
-   "expression_compiles": false
+   "app_executable": true,
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
+   "expression_compiles": false,
+   "expression_kind": "composite_and",
+   "composite_note_ar": "تركيبة AND: تقاطع إشارات AS-CN-FML-12 وmaru — تعبير كل عضو مضمّن جوّه التعبير عشان القاعدة تبقى مكتفية بذاتها.",
+   "runtime_test": "ran"
   },
   {
    "id": "CMB-03",
@@ -15757,19 +15743,7 @@
     "maru"
    ],
    "members_n": 2,
-   "expression": {
-    "op": "AND",
-    "members": [
-     {
-      "id": "breakout_atr_high",
-      "expression": "close > ref_hhv20_1 and volume >= 1.5*vol_ma20 and atr14/close >= 0.05"
-     },
-     {
-      "id": "maru",
-      "expression": "(close-open)/(high-low) >= 0.9 and (high-close)/(high-low) <= 0.05"
-     }
-    ]
-   },
+   "expression": "def f(df):\n    import numpy as np\n    _ns0 = {}\n    exec(\"def _r_breakout_atr_high(df):\\n    import numpy as np\\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\\n    rng=h-l\\n    def sh(a,k=1):\\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\\n    def rmax(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\\n        return out\\n    def rmin(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\\n        return out\\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\\n    def _mean(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\\n        return out\\n    def ewm(a,k):\\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\\n        return out\\n    def rsi(a,k):\\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\\n        au=ewm(u,k); ad=ewm(dn,k)\\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\\n    def sw(a,kind):\\n        out=np.full(len(a),np.nan)\\n        for i in range(2,len(a)-2):\\n            w=a[i-2:i+3]\\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\\n        return out\\n    def tr():\\n        pc=np.concatenate([[c[0]],c[:-1]])\\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\\n    return np.asarray((((c) > sh(rmax(h,20),1)) & ((v) >= 1.5*(rm(v,20))) & ((rm(tr(),14))/(c) >= 0.05)),bool)\\n\", _ns0)\n    _a0 = _ns0['_r_breakout_atr_high'](df)\n    _ns1 = {}\n    exec(\"def _r_maru(df):\\n    import numpy as np\\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\\n    rng=h-l\\n    def sh(a,k=1):\\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\\n    def rmax(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\\n        return out\\n    def rmin(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\\n        return out\\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\\n    def _mean(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\\n        return out\\n    def ewm(a,k):\\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\\n        return out\\n    def rsi(a,k):\\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\\n        au=ewm(u,k); ad=ewm(dn,k)\\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\\n    def sw(a,kind):\\n        out=np.full(len(a),np.nan)\\n        for i in range(2,len(a)-2):\\n            w=a[i-2:i+3]\\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\\n        return out\\n    def tr():\\n        pc=np.concatenate([[c[0]],c[:-1]])\\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\\n    return np.asarray(((((c)-(o))/((h)-(l)) >= 0.9) & (((h)-(c))/((h)-(l)) <= 0.05)),bool)\\n\", _ns1)\n    _a1 = _ns1['_r_maru'](df)\n    return np.asarray(_a0, bool) & np.asarray(_a1, bool)\n",
    "expression_ar": "الشرطين مع بعض (AND): إغلاق فوق قمة 20 جلسة بحجم 1.5× في سهم تقلبه (ATR/السعر) 5% أو أكثر. ∧ ماروبوزو صاعد",
    "tier": "few_trades",
    "tier_ar": "صفقات قليلة",
@@ -15875,14 +15849,17 @@
    "selection_status": "in",
    "selection_reason": null,
    "expression_self_contained": true,
-   "composite_spec": true,
+   "composite_spec": false,
    "member_rule_ids": [
     "breakout_atr_high",
     "maru"
    ],
-   "app_executable": false,
-   "app_executable_reason_ar": "تركيبة AND من قواعد: breakout_atr_high, maru — الشرط مخزّن كمواصفة (op + members) مش ككود، والتنفيذ محتاج يجمّع إشارات الأعضاء.",
-   "expression_compiles": false
+   "app_executable": true,
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
+   "expression_compiles": false,
+   "expression_kind": "composite_and",
+   "composite_note_ar": "تركيبة AND: تقاطع إشارات breakout_atr_high وmaru — تعبير كل عضو مضمّن جوّه التعبير عشان القاعدة تبقى مكتفية بذاتها.",
+   "runtime_test": "ran"
   },
   {
    "id": "CMB-04",
@@ -15893,19 +15870,7 @@
     "livermore_pivot_50h"
    ],
    "members_n": 2,
-   "expression": {
-    "op": "AND",
-    "members": [
-     {
-      "id": "AS-CN-FML-12",
-      "expression": "close >= hhv20 AND volume > 1.5*vol_ma20"
-     },
-     {
-      "id": "livermore_pivot_50h",
-      "expression": "close > ref_hhv50_1 and close >= 0.95*hhv250 and volume >= 1.5*vol_ma20"
-     }
-    ]
-   },
+   "expression": "def f(df):\n    import numpy as np\n    _ns0 = {}\n    exec(\"def _r_AS_CN_FML_12(df):\\n    import numpy as np\\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\\n    rng=h-l\\n    def sh(a,k=1):\\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\\n    def rmax(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\\n        return out\\n    def rmin(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\\n        return out\\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\\n    def _mean(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\\n        return out\\n    def ewm(a,k):\\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\\n        return out\\n    def rsi(a,k):\\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\\n        au=ewm(u,k); ad=ewm(dn,k)\\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\\n    def sw(a,kind):\\n        out=np.full(len(a),np.nan)\\n        for i in range(2,len(a)-2):\\n            w=a[i-2:i+3]\\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\\n        return out\\n    def tr():\\n        pc=np.concatenate([[c[0]],c[:-1]])\\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\\n    return np.asarray((((c) >= (rmax(h,20))) & ((v) > 1.5*(rm(v,20)))),bool)\\n\", _ns0)\n    _a0 = _ns0['_r_AS_CN_FML_12'](df)\n    _ns1 = {}\n    exec(\"def _r_livermore_pivot_50h(df):\\n    import numpy as np\\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\\n    rng=h-l\\n    def sh(a,k=1):\\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\\n    def rmax(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\\n        return out\\n    def rmin(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\\n        return out\\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\\n    def _mean(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\\n        return out\\n    def ewm(a,k):\\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\\n        return out\\n    def rsi(a,k):\\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\\n        au=ewm(u,k); ad=ewm(dn,k)\\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\\n    def sw(a,kind):\\n        out=np.full(len(a),np.nan)\\n        for i in range(2,len(a)-2):\\n            w=a[i-2:i+3]\\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\\n        return out\\n    def tr():\\n        pc=np.concatenate([[c[0]],c[:-1]])\\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\\n    return np.asarray((((c) > sh(rmax(h,50),1)) & ((c) >= 0.95*(rmax(h,250))) & ((v) >= 1.5*(rm(v,20)))),bool)\\n\", _ns1)\n    _a1 = _ns1['_r_livermore_pivot_50h'](df)\n    return np.asarray(_a0, bool) & np.asarray(_a1, bool)\n",
    "expression_ar": "الشرطين مع بعض (AND): تعبير كامل ∧ إغلاق فوق قمة 50 جلسة وعند 95% من قمة 250 جلسة بحجم 1.5×.",
    "tier": "few_trades",
    "tier_ar": "صفقات قليلة",
@@ -16011,14 +15976,17 @@
    "selection_status": "in",
    "selection_reason": null,
    "expression_self_contained": true,
-   "composite_spec": true,
+   "composite_spec": false,
    "member_rule_ids": [
     "AS-CN-FML-12",
     "livermore_pivot_50h"
    ],
-   "app_executable": false,
-   "app_executable_reason_ar": "تركيبة AND من قواعد: AS-CN-FML-12, livermore_pivot_50h — الشرط مخزّن كمواصفة (op + members) مش ككود، والتنفيذ محتاج يجمّع إشارات الأعضاء.",
-   "expression_compiles": false
+   "app_executable": true,
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
+   "expression_compiles": false,
+   "expression_kind": "composite_and",
+   "composite_note_ar": "تركيبة AND: تقاطع إشارات AS-CN-FML-12 وlivermore_pivot_50h — تعبير كل عضو مضمّن جوّه التعبير عشان القاعدة تبقى مكتفية بذاتها.",
+   "runtime_test": "ran"
   },
   {
    "id": "CMB-05",
@@ -16029,19 +15997,7 @@
     "ICT-OB-01"
    ],
    "members_n": 2,
-   "expression": {
-    "op": "AND",
-    "members": [
-     {
-      "id": "AS-CN-FML-12",
-      "expression": "close >= hhv20 AND volume > 1.5*vol_ma20"
-     },
-     {
-      "id": "ICT-OB-01",
-      "expression": "import numpy as np\ndef _r_ob(df):\n    h=df.h.values.astype(float); l=df.l.values.astype(float)\n    c=df.c.values.astype(float); o=df.o.values.astype(float)\n    n=len(df.c); m=np.zeros(n,bool); k=2\n    ph=np.zeros(n,bool); pl=np.zeros(n,bool)\n    for i in range(k,n-k):\n        if h[i]>=h[i-k:i+k+1].max(): ph[i]=True\n        if l[i]<=l[i-k:i+k+1].min(): pl[i]=True\n    def last(flags,i,window):\n        lo=max(0,i-window); idx=np.flatnonzero(flags[lo:max(lo,i-1)])\n        return lo+int(idx[-1]) if len(idx) else None\n    ev=[]\n    for t in range(6,n):\n        p=last(ph,t-1,20)\n        if p is None: continue\n        if not (c[t]>h[p]): continue\n        b=None\n        for kk in range(t-1,max(-1,t-6),-1):\n            if c[kk]<o[kk]: b=kk; break\n        if b is not None: ev.append((b,h[b],l[b]))\n    for b,hi,low in ev:\n        for t in range(b+1,min(b+11,n)):\n            if l[t]<=hi and c[t]>hi:\n                m[t]=True; break\n    return m\n"
-     }
-    ]
-   },
+   "expression": "def f(df):\n    import numpy as np\n    _ns0 = {}\n    exec(\"def _r_AS_CN_FML_12(df):\\n    import numpy as np\\n    c=np.asarray(df.c,float); h=np.asarray(df.h,float); l=np.asarray(df.l,float)\\n    o=np.asarray(df.o,float); v=np.asarray(df.v,float); n=len(c)\\n    rng=h-l\\n    def sh(a,k=1):\\n        out=np.full(len(a),np.nan); out[k:]=a[:-k]; return out\\n    def rmax(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.max(a[i-k+1:i+1])\\n        return out\\n    def rmin(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.min(a[i-k+1:i+1])\\n        return out\\n    def rm(a,k): return rmax(a,k) if False else _mean(a,k)\\n    def _mean(a,k):\\n        out=np.full(len(a),np.nan)\\n        for i in range(k-1,len(a)): out[i]=np.mean(a[i-k+1:i+1])\\n        return out\\n    def ewm(a,k):\\n        out=np.empty(len(a)); al=2.0/(k+1); out[0]=a[0]\\n        for i in range(1,len(a)): out[i]=al*a[i]+(1-al)*out[i-1]\\n        return out\\n    def rsi(a,k):\\n        d=np.diff(a,prepend=a[0]); u=np.where(d>0,d,0.0); dn=np.where(d<0,-d,0.0)\\n        au=ewm(u,k); ad=ewm(dn,k)\\n        return 100-100/(1+au/np.where(ad==0,np.nan,ad))\\n    def sw(a,kind):\\n        out=np.full(len(a),np.nan)\\n        for i in range(2,len(a)-2):\\n            w=a[i-2:i+3]\\n            if kind=='h' and a[i]==np.max(w): out[i]=a[i]\\n            if kind=='l' and a[i]==np.min(w): out[i]=a[i]\\n        return out\\n    def tr():\\n        pc=np.concatenate([[c[0]],c[:-1]])\\n        return np.maximum(h-l,np.maximum(np.abs(h-pc),np.abs(l-pc)))\\n    return np.asarray((((c) >= (rmax(h,20))) & ((v) > 1.5*(rm(v,20)))),bool)\\n\", _ns0)\n    _a0 = _ns0['_r_AS_CN_FML_12'](df)\n    _ns1 = {}\n    exec('import numpy as np\\n\\ndef _ict_ob_01_pivots(h, l, k=2):\\n    n = len(h); ph = np.zeros(n, bool); pl = np.zeros(n, bool)\\n    for i in range(k, n - k):\\n        if h[i] >= h[i-k:i+k+1].max(): ph[i] = True\\n        if l[i] <= l[i-k:i+k+1].min(): pl[i] = True\\n    return ph, pl\\n\\ndef _ict_ob_01_last_idx(flags, i, window, confirm=2):\\n    lo = max(0, i - window)\\n    idx = np.flatnonzero(flags[lo:max(lo, i - confirm + 1)])\\n    return lo + int(idx[-1]) if len(idx) else None\\n\\ndef _ict_ob_01_prev_idx(flags, i, window, skip=1, confirm=2):\\n    lo = max(0, i - window)\\n    idx = np.flatnonzero(flags[lo:max(lo, i - confirm + 1)])\\n    return lo + int(idx[-1 - skip]) if len(idx) > skip else None\\n\\ndef _r_ICT_OB_01(df):\\n    import numpy as np\\n    h = df[\"h\"].values.astype(float); l = df[\"l\"].values.astype(float)\\n    c = df[\"c\"].values.astype(float); o = df[\"o\"].values.astype(float)\\n    n = len(c); m = np.zeros(n, bool)\\n\\n    ph, pl = _ict_ob_01_pivots(h, l)\\n    for t in range(6, n):\\n        p = _ict_ob_01_last_idx(ph, t - 1, 20, confirm=2)\\n        if p is None: continue\\n        if not (c[t] > h[p]): continue\\n        b = None\\n        for k in range(t - 1, max(-1, t - 6), -1):\\n            if c[k] < o[k]:\\n                b = k\\n                break\\n        if b is None: continue\\n        hi = float(h[b])\\n        for j in range(b + 1, min(b + 11, n)):\\n            if l[j] <= hi and c[j] > hi:\\n                m[j] = True\\n                break\\n    return m\\n', _ns1)\n    _a1 = _ns1['_r_ICT_OB_01'](df)\n    return np.asarray(_a0, bool) & np.asarray(_a1, bool)\n",
    "expression_ar": "الشرطين مع بعض (AND): تعبير كامل ∧ آخر شمعة هابطة قبل إغلاق جسم فوق قمة مؤرجحة، ثم عودة السعر للبلوك وإغلاق فوقه.",
    "tier": "not_measurable",
    "tier_ar": "غير قابلة للقياس — n أقل من ١٥٠",
@@ -16139,14 +16095,17 @@
    "selection_status": "in",
    "selection_reason": null,
    "expression_self_contained": true,
-   "composite_spec": true,
+   "composite_spec": false,
    "member_rule_ids": [
     "AS-CN-FML-12",
     "ICT-OB-01"
    ],
-   "app_executable": false,
-   "app_executable_reason_ar": "تركيبة AND من قواعد: AS-CN-FML-12, ICT-OB-01 — الشرط مخزّن كمواصفة (op + members) مش ككود، والتنفيذ محتاج يجمّع إشارات الأعضاء.",
-   "expression_compiles": false
+   "app_executable": true,
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
+   "expression_compiles": false,
+   "expression_kind": "composite_and",
+   "composite_note_ar": "تركيبة AND: تقاطع إشارات AS-CN-FML-12 وICT-OB-01 — تعبير كل عضو مضمّن جوّه التعبير عشان القاعدة تبقى مكتفية بذاتها.",
+   "runtime_test": "ran"
   },
   {
    "id": "CMB-06",
@@ -16157,19 +16116,7 @@
     "ICT-OB-01"
    ],
    "members_n": 2,
-   "expression": {
-    "op": "AND",
-    "members": [
-     {
-      "id": "ICT-MIT-01",
-      "expression": "import numpy as np\ndef _r_mit(df):\n    h=df.h.values.astype(float); l=df.l.values.astype(float)\n    c=df.c.values.astype(float); o=df.o.values.astype(float)\n    n=len(df.c); m=np.zeros(n,bool); k=2\n    ph=np.zeros(n,bool); pl=np.zeros(n,bool)\n    for i in range(k,n-k):\n        if h[i]>=h[i-k:i+k+1].max(): ph[i]=True\n        if l[i]<=l[i-k:i+k+1].min(): pl[i]=True\n    def last(flags,i,window):\n        lo=max(0,i-window); idx=np.flatnonzero(flags[lo:max(lo,i-1)])\n        return lo+int(idx[-1]) if len(idx) else None\n    ev=[]\n    for t in range(6,n):\n        p=last(ph,t-1,20)\n        if p is None: continue\n        if not (c[t]>h[p]): continue\n        b=None\n        for kk in range(t-1,max(-1,t-6),-1):\n            if c[kk]<o[kk]: b=kk; break\n        if b is not None: ev.append((b,h[b],l[b]))\n    for b,hi,low in ev:\n        for t in range(b+1,min(b+21,n)):\n            if l[t]<=hi and low<=c[t]<=hi and c[t]>o[t]:\n                m[t]=True; break\n    return m\n"
-     },
-     {
-      "id": "ICT-OB-01",
-      "expression": "import numpy as np\ndef _r_ob(df):\n    h=df.h.values.astype(float); l=df.l.values.astype(float)\n    c=df.c.values.astype(float); o=df.o.values.astype(float)\n    n=len(df.c); m=np.zeros(n,bool); k=2\n    ph=np.zeros(n,bool); pl=np.zeros(n,bool)\n    for i in range(k,n-k):\n        if h[i]>=h[i-k:i+k+1].max(): ph[i]=True\n        if l[i]<=l[i-k:i+k+1].min(): pl[i]=True\n    def last(flags,i,window):\n        lo=max(0,i-window); idx=np.flatnonzero(flags[lo:max(lo,i-1)])\n        return lo+int(idx[-1]) if len(idx) else None\n    ev=[]\n    for t in range(6,n):\n        p=last(ph,t-1,20)\n        if p is None: continue\n        if not (c[t]>h[p]): continue\n        b=None\n        for kk in range(t-1,max(-1,t-6),-1):\n            if c[kk]<o[kk]: b=kk; break\n        if b is not None: ev.append((b,h[b],l[b]))\n    for b,hi,low in ev:\n        for t in range(b+1,min(b+11,n)):\n            if l[t]<=hi and c[t]>hi:\n                m[t]=True; break\n    return m\n"
-     }
-    ]
-   },
+   "expression": "def f(df):\n    import numpy as np\n    _ns0 = {}\n    exec('import numpy as np\\n\\ndef _ict_mit_01_pivots(h, l, k=2):\\n    n = len(h); ph = np.zeros(n, bool); pl = np.zeros(n, bool)\\n    for i in range(k, n - k):\\n        if h[i] >= h[i-k:i+k+1].max(): ph[i] = True\\n        if l[i] <= l[i-k:i+k+1].min(): pl[i] = True\\n    return ph, pl\\n\\ndef _ict_mit_01_last_idx(flags, i, window, confirm=2):\\n    lo = max(0, i - window)\\n    idx = np.flatnonzero(flags[lo:max(lo, i - confirm + 1)])\\n    return lo + int(idx[-1]) if len(idx) else None\\n\\ndef _ict_mit_01_prev_idx(flags, i, window, skip=1, confirm=2):\\n    lo = max(0, i - window)\\n    idx = np.flatnonzero(flags[lo:max(lo, i - confirm + 1)])\\n    return lo + int(idx[-1 - skip]) if len(idx) > skip else None\\n\\ndef _r_ICT_MIT_01(df):\\n    import numpy as np\\n    h = df[\"h\"].values.astype(float); l = df[\"l\"].values.astype(float)\\n    c = df[\"c\"].values.astype(float); o = df[\"o\"].values.astype(float)\\n    n = len(c); m = np.zeros(n, bool)\\n\\n    ph, pl = _ict_mit_01_pivots(h, l)\\n    for t in range(6, n):\\n        p = _ict_mit_01_last_idx(ph, t - 1, 20, confirm=2)\\n        if p is None: continue\\n        if not (c[t] > h[p]): continue\\n        b = None\\n        for k in range(t - 1, max(-1, t - 6), -1):\\n            if c[k] < o[k]:\\n                b = k\\n                break\\n        if b is None: continue\\n        hi = float(h[b]); lo = float(l[b])\\n        for j in range(b + 1, min(b + 21, n)):\\n            if l[j] <= hi and lo <= c[j] <= hi and c[j] > o[j]:\\n                m[j] = True\\n                break\\n    return m\\n', _ns0)\n    _a0 = _ns0['_r_ICT_MIT_01'](df)\n    _ns1 = {}\n    exec('import numpy as np\\n\\ndef _ict_ob_01_pivots(h, l, k=2):\\n    n = len(h); ph = np.zeros(n, bool); pl = np.zeros(n, bool)\\n    for i in range(k, n - k):\\n        if h[i] >= h[i-k:i+k+1].max(): ph[i] = True\\n        if l[i] <= l[i-k:i+k+1].min(): pl[i] = True\\n    return ph, pl\\n\\ndef _ict_ob_01_last_idx(flags, i, window, confirm=2):\\n    lo = max(0, i - window)\\n    idx = np.flatnonzero(flags[lo:max(lo, i - confirm + 1)])\\n    return lo + int(idx[-1]) if len(idx) else None\\n\\ndef _ict_ob_01_prev_idx(flags, i, window, skip=1, confirm=2):\\n    lo = max(0, i - window)\\n    idx = np.flatnonzero(flags[lo:max(lo, i - confirm + 1)])\\n    return lo + int(idx[-1 - skip]) if len(idx) > skip else None\\n\\ndef _r_ICT_OB_01(df):\\n    import numpy as np\\n    h = df[\"h\"].values.astype(float); l = df[\"l\"].values.astype(float)\\n    c = df[\"c\"].values.astype(float); o = df[\"o\"].values.astype(float)\\n    n = len(c); m = np.zeros(n, bool)\\n\\n    ph, pl = _ict_ob_01_pivots(h, l)\\n    for t in range(6, n):\\n        p = _ict_ob_01_last_idx(ph, t - 1, 20, confirm=2)\\n        if p is None: continue\\n        if not (c[t] > h[p]): continue\\n        b = None\\n        for k in range(t - 1, max(-1, t - 6), -1):\\n            if c[k] < o[k]:\\n                b = k\\n                break\\n        if b is None: continue\\n        hi = float(h[b])\\n        for j in range(b + 1, min(b + 11, n)):\\n            if l[j] <= hi and c[j] > hi:\\n                m[j] = True\\n                break\\n    return m\\n', _ns1)\n    _a1 = _ns1['_r_ICT_OB_01'](df)\n    return np.asarray(_a0, bool) & np.asarray(_a1, bool)\n",
    "expression_ar": "الشرطين مع بعض (AND): نفس البلوك، بس الدخول عند إغلاق صاعد داخل المنطقة (بلا شرط إغلاق فوقها). ∧ آخر شمعة هابطة قبل إغلاق جسم فوق قمة مؤرجحة، ثم عودة السعر للبلوك وإغلاق فوقه.",
    "tier": "causality_excluded",
    "tier_ar": "مستبعدة — تسريب بيانات مستقبلية",
@@ -16281,14 +16228,17 @@
    "selection_status": "in",
    "selection_reason": null,
    "expression_self_contained": true,
-   "composite_spec": true,
+   "composite_spec": false,
    "member_rule_ids": [
     "ICT-MIT-01",
     "ICT-OB-01"
    ],
-   "app_executable": false,
-   "app_executable_reason_ar": "تركيبة AND من قواعد: ICT-MIT-01, ICT-OB-01 — الشرط مخزّن كمواصفة (op + members) مش ككود، والتنفيذ محتاج يجمّع إشارات الأعضاء.",
-   "expression_compiles": false
+   "app_executable": true,
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
+   "expression_compiles": false,
+   "expression_kind": "composite_and",
+   "composite_note_ar": "تركيبة AND: تقاطع إشارات ICT-MIT-01 وICT-OB-01 — تعبير كل عضو مضمّن جوّه التعبير عشان القاعدة تبقى مكتفية بذاتها.",
+   "runtime_test": "ran"
   },
   {
    "id": "tbot",
@@ -16380,7 +16330,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "محتاج CTX (سياق الأعمدة) — الموديول موجود في المكتبة (ctx.py) والتطبيق بيحمّله.",
+   "app_executable_reason_ar": "محتاج CTX من ctx.py — الموديول جزء من المكتبة والتطبيق بيحمّله.",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "fail: name 'CTX' is not defined",
    "runtime_requires": [
@@ -16472,7 +16422,7 @@
    "selection_reason": "duplicate_of:MUR-DONCH-01",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -16604,7 +16554,7 @@
    "detector_key": "dbot",
    "duplicate_of": null,
    "previous_definition_ar": "التعريف الصارم اتغيّر للواسع: strict n=14 t=0.28 → broad n=280 t=2.72",
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "expression_self_contained": true,
    "expression_compiles": true,
    "runtime_test": "ran"
@@ -16693,7 +16643,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -16799,7 +16749,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -16914,7 +16864,7 @@
    "detector_key": "pennant",
    "duplicate_of": null,
    "previous_definition_ar": "التعريف الصارم اتغيّر للواسع: strict n=761 t=3.08 → broad n=719 t=3.36",
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "expression_self_contained": true,
    "expression_compiles": true,
    "runtime_test": "ran"
@@ -17029,7 +16979,7 @@
    "detector_key": "symtri",
    "duplicate_of": null,
    "previous_definition_ar": "التعريف الصارم اتغيّر للواسع: strict n=12 t=0.61 → broad n=2076 t=2.78",
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "expression_self_contained": true,
    "expression_compiles": true,
    "runtime_test": "ran"
@@ -17171,7 +17121,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -17259,7 +17209,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -17322,7 +17272,7 @@
    "expression_self_contained": true,
    "expression_wrapped_ar": "التعبير كان سطور جوه دالة من غير def — اتلفّ في def f(df) عشان يبقى قابل للتنفيذ.",
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -17388,7 +17338,7 @@
    "expression_self_contained": true,
    "expression_wrapped_ar": "التعبير كان سطور جوه دالة من غير def — اتلفّ في def f(df) عشان يبقى قابل للتنفيذ.",
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -17448,7 +17398,7 @@
    "expression_self_contained": true,
    "expression_wrapped_ar": "التعبير كان سطور جوه دالة من غير def — اتلفّ في def f(df) عشان يبقى قابل للتنفيذ.",
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -17526,7 +17476,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -17605,7 +17555,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -17684,7 +17634,7 @@
    "selection_reason": "not_entry_rule",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -17745,7 +17695,7 @@
    "expression_self_contained": true,
    "expression_wrapped_ar": "التعبير كان سطور جوه دالة من غير def — اتلفّ في def f(df) عشان يبقى قابل للتنفيذ.",
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -17823,7 +17773,7 @@
    "selection_reason": null,
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -17831,7 +17781,7 @@
    "id": "MUR-TRI-03",
    "name_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
    "condition_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
-   "expression": "def f(df):\n    return _tri(df,'asc',5,90,0.02)\n",
+   "expression": "# مساعدات من helpers_tri_pnf.py (md5 d2e541b85c6b38191d2e487e9d2c226a)\n# -*- coding: utf-8 -*-\n# helpers for triangle / point-and-figure rules.\n# 2027-01-01: every helper now returns a plain numpy array and reads bars positionally\n# (np.asarray(...)[i]) instead of building a pandas Series on df.index. Same maths, same signals.\nimport numpy as np\nimport pandas as pd\n\n# --- _pnf ---\ndef _pnf(df,box=0.01,rev=3):\n    c=np.asarray(df['close'],float); out=np.zeros(len(c),bool)\n    if len(c)<2: return out\n    up=True; top=c[0]; bot=c[0]; prev=None\n    for i in range(1,len(c)):\n        p=c[i]\n        if up:\n            if p>top: top=p\n            elif p<=top-rev*box*top: prev=top; up=False; bot=p\n        else:\n            if p<bot: bot=p\n            elif p>=bot+rev*box*bot:\n                if prev is not None and p>prev: out[i]=True\n                up=True; top=p\n    return out\n\n# --- _swing ---\ndef _swing(df,k=5):\n    hi=pd.Series(np.asarray(df['high'],float)); lo=pd.Series(np.asarray(df['low'],float))\n    sh=(hi==hi.rolling(2*k+1,center=True).max()).fillna(False)\n    sl=(lo==lo.rolling(2*k+1,center=True).min()).fillna(False)\n    return sh,sl\n\n# --- _pts ---\ndef _pts(df,k=5):\n    H=np.asarray(df['high'],float); L=np.asarray(df['low'],float)\n    sh,sl=_swing(df,k)\n    hs=[(int(i),float(H[i])) for i in np.flatnonzero(np.asarray(sh,bool))]\n    ls=[(int(i),float(L[i])) for i in np.flatnonzero(np.asarray(sl,bool))]\n    return hs,ls\n\n# --- _tri ---\ndef _tri(df,kind='sym',k=5,look=90,tol=0.02):\n    C=np.asarray(df['close'],float); n=len(C)\n    hs,ls=_pts(df,k); out=np.zeros(n,bool)\n    for i in range(n):\n        Hh=[x for x in hs if x[0]<=i-(k+1) and x[0]>=i-look]\n        Ll=[x for x in ls if x[0]<=i-(k+1) and x[0]>=i-look]\n        if len(Hh)<2 or len(Ll)<2: continue\n        h1,h2=Hh[-2][1],Hh[-1][1]; l1,l2=Ll[-2][1],Ll[-1][1]; c=C[i]\n        if kind=='sym':\n            if h2<h1 and l2>l1 and c>max(h1,h2): out[i]=True\n        elif kind=='asc':\n            if abs(h2-h1)<=tol*h1 and l2>l1 and c>max(h1,h2)*(1+0.002): out[i]=True\n        else:\n            if abs(l2-l1)<=tol*l1 and h2<h1 and c<min(l1,l2)*(1-0.002): out[i]=True\n    return out\n\ndef f(df):\n    return _tri(df,'asc',5,90,0.02)\n",
    "definition_origin": "source",
    "source_ar": "expressions-all-b62cf344.json",
    "school_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
@@ -17840,7 +17790,7 @@
    "tier": "duplicate",
    "tier_ar": "مكررة — نفس نمط بولكوفسكي من كتاب تاني",
    "measured": true,
-   "app_executable": false,
+   "app_executable": true,
    "test_edge_pct": null,
    "test_t": null,
    "test_n": null,
@@ -17895,14 +17845,15 @@
    "expression_self_contained": true,
    "expression_wrapped_ar": "التعبير كان سطور جوه دالة من غير def — اتلفّ في def f(df) عشان يبقى قابل للتنفيذ.",
    "expression_compiles": true,
-   "app_executable_reason_ar": "فشل في التشغيل: name '_tri' is not defined",
-   "runtime_test": "fail: name '_tri' is not defined"
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
+   "runtime_test": "ran",
+   "helpers_inlined_ar": "الدوال _tri/_pnf/_pts/_swing كانت ناقصة في المكتبة — مضمّنة من helpers_tri_pnf.py (md5 d2e541b85c6b38191d2e487e9d2c226a). نفس الشكل اللي القاعدة بتنادي بيه."
   },
   {
    "id": "MUR-PF-04",
    "name_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
    "condition_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
-   "expression": "def f(df):\n    return _pnf(df,0.01,3)\n",
+   "expression": "# مساعدات من helpers_tri_pnf.py (md5 d2e541b85c6b38191d2e487e9d2c226a)\n# -*- coding: utf-8 -*-\n# helpers for triangle / point-and-figure rules.\n# 2027-01-01: every helper now returns a plain numpy array and reads bars positionally\n# (np.asarray(...)[i]) instead of building a pandas Series on df.index. Same maths, same signals.\nimport numpy as np\nimport pandas as pd\n\n# --- _pnf ---\ndef _pnf(df,box=0.01,rev=3):\n    c=np.asarray(df['close'],float); out=np.zeros(len(c),bool)\n    if len(c)<2: return out\n    up=True; top=c[0]; bot=c[0]; prev=None\n    for i in range(1,len(c)):\n        p=c[i]\n        if up:\n            if p>top: top=p\n            elif p<=top-rev*box*top: prev=top; up=False; bot=p\n        else:\n            if p<bot: bot=p\n            elif p>=bot+rev*box*bot:\n                if prev is not None and p>prev: out[i]=True\n                up=True; top=p\n    return out\n\n# --- _swing ---\ndef _swing(df,k=5):\n    hi=pd.Series(np.asarray(df['high'],float)); lo=pd.Series(np.asarray(df['low'],float))\n    sh=(hi==hi.rolling(2*k+1,center=True).max()).fillna(False)\n    sl=(lo==lo.rolling(2*k+1,center=True).min()).fillna(False)\n    return sh,sl\n\n# --- _pts ---\ndef _pts(df,k=5):\n    H=np.asarray(df['high'],float); L=np.asarray(df['low'],float)\n    sh,sl=_swing(df,k)\n    hs=[(int(i),float(H[i])) for i in np.flatnonzero(np.asarray(sh,bool))]\n    ls=[(int(i),float(L[i])) for i in np.flatnonzero(np.asarray(sl,bool))]\n    return hs,ls\n\n# --- _tri ---\ndef _tri(df,kind='sym',k=5,look=90,tol=0.02):\n    C=np.asarray(df['close'],float); n=len(C)\n    hs,ls=_pts(df,k); out=np.zeros(n,bool)\n    for i in range(n):\n        Hh=[x for x in hs if x[0]<=i-(k+1) and x[0]>=i-look]\n        Ll=[x for x in ls if x[0]<=i-(k+1) and x[0]>=i-look]\n        if len(Hh)<2 or len(Ll)<2: continue\n        h1,h2=Hh[-2][1],Hh[-1][1]; l1,l2=Ll[-2][1],Ll[-1][1]; c=C[i]\n        if kind=='sym':\n            if h2<h1 and l2>l1 and c>max(h1,h2): out[i]=True\n        elif kind=='asc':\n            if abs(h2-h1)<=tol*h1 and l2>l1 and c>max(h1,h2)*(1+0.002): out[i]=True\n        else:\n            if abs(l2-l1)<=tol*l1 and h2<h1 and c<min(l1,l2)*(1-0.002): out[i]=True\n    return out\n\ndef f(df):\n    return _pnf(df,0.01,3)\n",
    "definition_origin": "source",
    "source_ar": "expressions-all-b62cf344.json",
    "school_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
@@ -17911,7 +17862,7 @@
    "tier": "measured_pass",
    "tier_ar": "مقاسة ومعدّية",
    "measured": true,
-   "app_executable": false,
+   "app_executable": true,
    "test_edge_pct": 1.217,
    "test_t": 4.62,
    "test_n": 1385,
@@ -17953,8 +17904,9 @@
    "expression_self_contained": true,
    "expression_wrapped_ar": "التعبير كان سطور جوه دالة من غير def — اتلفّ في def f(df) عشان يبقى قابل للتنفيذ.",
    "expression_compiles": true,
-   "app_executable_reason_ar": "فشل في التشغيل: name '_pnf' is not defined",
-   "runtime_test": "fail: name '_pnf' is not defined"
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
+   "runtime_test": "ran",
+   "helpers_inlined_ar": "الدوال _tri/_pnf/_pts/_swing كانت ناقصة في المكتبة — مضمّنة من helpers_tri_pnf.py (md5 d2e541b85c6b38191d2e487e9d2c226a). نفس الشكل اللي القاعدة بتنادي بيه."
   },
   {
    "id": "BULK-CWH-UP-01",
@@ -18029,7 +17981,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -18106,7 +18058,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -18183,7 +18135,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -18260,7 +18212,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -18337,7 +18289,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -18414,7 +18366,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -18491,7 +18443,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -18568,7 +18520,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -18645,7 +18597,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -18724,7 +18676,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -18803,7 +18755,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -18881,7 +18833,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -18959,7 +18911,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -19006,7 +18958,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -19052,7 +19004,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -19098,7 +19050,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import numpy as np",
    "runtime_test": "ran"
   },
@@ -19179,7 +19131,7 @@
    "expression_wrapped_ar": "التعبير كان سطور جوه دالة من غير def — اتلفّ في def f(df) عشان يبقى قابل للتنفيذ.",
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -19239,7 +19191,7 @@
    "expression_wrapped_ar": "التعبير كان سطور جوه دالة من غير def — اتلفّ في def f(df) عشان يبقى قابل للتنفيذ.",
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -19294,7 +19246,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -19350,7 +19302,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -19406,7 +19358,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -19462,7 +19414,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -19518,7 +19470,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -19574,7 +19526,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -19630,7 +19582,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -19686,7 +19638,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -19742,7 +19694,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -19798,7 +19750,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -19854,7 +19806,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -19910,7 +19862,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -19966,7 +19918,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -20022,7 +19974,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -20078,7 +20030,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -20134,7 +20086,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -20190,7 +20142,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -20246,7 +20198,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -20302,7 +20254,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -20358,7 +20310,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -20413,7 +20365,7 @@
    "expression_self_contained": true,
    "expression_compiles": true,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -20567,7 +20519,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -20721,7 +20673,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -20875,7 +20827,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -21029,7 +20981,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -21183,7 +21135,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -21337,7 +21289,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -21491,7 +21443,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -21645,7 +21597,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -21799,7 +21751,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -21953,7 +21905,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -22107,7 +22059,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -22261,7 +22213,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -22415,7 +22367,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -22566,7 +22518,7 @@
    "selection_reason": "not_entry_rule",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -22722,7 +22674,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -22876,7 +22828,7 @@
    "selection_reason": "duplicate_of:SY-RSI14_OVERBOUGHT_70",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -23030,7 +22982,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -23184,7 +23136,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -23336,7 +23288,7 @@
    "selection_reason": "not_entry_rule",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -23490,7 +23442,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -23644,7 +23596,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -23798,7 +23750,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -23952,7 +23904,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -24106,7 +24058,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -24260,7 +24212,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -24414,7 +24366,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -24568,7 +24520,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -24722,7 +24674,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -24876,7 +24828,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -25030,7 +24982,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -25184,7 +25136,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -25338,7 +25290,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -25492,7 +25444,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -25646,7 +25598,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -25800,7 +25752,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -25954,7 +25906,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -26108,7 +26060,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -26262,7 +26214,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -26416,7 +26368,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -26569,7 +26521,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "runtime_test": "ran"
   },
   {
@@ -26722,7 +26674,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -26876,7 +26828,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -27028,7 +26980,7 @@
    "selection_reason": "not_entry_rule",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -27182,7 +27134,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -27336,7 +27288,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -27490,7 +27442,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -27644,7 +27596,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -27798,7 +27750,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -27952,7 +27904,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -28104,7 +28056,7 @@
    "selection_reason": "not_entry_rule",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -28258,7 +28210,7 @@
    "condition_note_ar": "الشرط مكتوب من الـexpression بتاع القاعدة نفسه (سطر الـreturn والمتغيرات اللي قبله).",
    "expression_self_contained": true,
    "expression_compiles": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "imports_injected_ar": "الاستيراد كان ناقص واتحط جوّه التعبير: import pandas as pd",
    "runtime_test": "ran"
   },
@@ -28317,7 +28269,7 @@
    "selection_status": "in",
    "selection_reason": null,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "expression_self_contained": true,
    "expression_compiles": true,
    "runtime_test": "ran"
@@ -28377,7 +28329,7 @@
    "selection_status": "in",
    "selection_reason": null,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "expression_self_contained": true,
    "expression_compiles": true,
    "runtime_test": "ran"
@@ -28437,7 +28389,7 @@
    "selection_status": "in",
    "selection_reason": null,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "expression_self_contained": true,
    "expression_compiles": true,
    "runtime_test": "ran"
@@ -28497,7 +28449,7 @@
    "selection_status": "in",
    "selection_reason": null,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "expression_self_contained": true,
    "expression_compiles": true,
    "runtime_test": "ran"
@@ -28557,7 +28509,7 @@
    "selection_status": "in",
    "selection_reason": null,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "expression_self_contained": true,
    "expression_compiles": true,
    "runtime_test": "ran"
@@ -28617,7 +28569,7 @@
    "selection_status": "in",
    "selection_reason": null,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "expression_self_contained": true,
    "expression_compiles": true,
    "runtime_test": "ran"
@@ -28679,7 +28631,7 @@
    "selection_reason": null,
    "recommend_reason_ar": "ممنوعة: البوابة fail",
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "expression_self_contained": true,
    "expression_compiles": true,
    "runtime_test": "ran"
@@ -28737,12 +28689,13 @@
    "recommends": false,
    "can_trigger_tab": false,
    "too_frequent": true,
-   "can_trigger_reason_ar": "too_frequent: ٤٠ إشارة/سهم/سنة — تكرار يخلي الرقم مش قابل للتنفيذ.",
+   "can_trigger_reason_ar": "no_expression + too_frequent: قاعدة من غير كود مش قاعدة.",
    "selection_status": "out",
-   "selection_reason": "too_frequent",
-   "recommend_reason_ar": "too_frequent: ٤٠ إشارة/سهم/سنة — تكرار يخلي الرقم مش قابل للتنفيذ.",
+   "selection_reason": "no_expression",
+   "recommend_reason_ar": "no_expression + too_frequent: قاعدة من غير كود مش قاعدة.",
    "app_executable": false,
-   "app_executable_reason_ar": "مفيش تعبير (الكاشف في مسار النماذج عند الناشر)."
+   "app_executable_reason_ar": "مفيش تعبير — الكاشف في مسار النماذج عند الناشر.",
+   "no_expression": true
   },
   {
    "name_ar": "مثلث صاعد (تعريف واسع)",
@@ -28798,7 +28751,7 @@
    "selection_status": "in",
    "selection_reason": null,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "expression_self_contained": true,
    "expression_compiles": true,
    "runtime_test": "ran"
@@ -28857,7 +28810,7 @@
    "selection_status": "in",
    "selection_reason": null,
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "expression_self_contained": true,
    "expression_compiles": true,
    "runtime_test": "ran"
@@ -28919,7 +28872,7 @@
    "selection_status": "out",
    "selection_reason": "context_only",
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "expression_self_contained": true,
    "expression_compiles": true,
    "runtime_test": "ran"
@@ -28981,7 +28934,7 @@
    "selection_status": "out",
    "selection_reason": "context_only",
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "expression_self_contained": true,
    "expression_compiles": true,
    "runtime_test": "ran"
@@ -29043,7 +28996,7 @@
    "selection_status": "out",
    "selection_reason": "context_only",
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "expression_self_contained": true,
    "expression_compiles": true,
    "runtime_test": "ran"
@@ -29105,7 +29058,7 @@
    "selection_status": "out",
    "selection_reason": "context_only",
    "app_executable": true,
-   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI) ورجّع مصفوفة إشارات.",
+   "app_executable_reason_ar": "اتشغّل فعليًا على سهم كامل (COMI).",
    "expression_self_contained": true,
    "expression_compiles": true,
    "runtime_test": "ran"
@@ -31990,7 +31943,7 @@
  "t_low_n": 2,
  "measured_negative_n": 0,
  "previous_version_md5": "0e8072a414355f854123f8c7b34135a4",
- "previous_version": 112,
+ "previous_version": 113,
  "gate_rule_ar": "البوابة نتيجة من المرجع (passed/failed/unverified) — مش محسوبة هنا. صف بلا trades_n وبلا t = unverified، مش pass ومش fail.",
  "recommends_gate_note_ar": "8 توصية من 14 قائمة على صف مرجعي بحافة فقط (بلا n وبلا t): MUR-TAC-03 · BULK-CWH-ID-01 · BULK-SCUP-ID-01 · TURTLE-S1-FAILSAFE-01 · MUR-DONCH-01 · BULK-PIPEB-ID-01 · MUR-TRI-03 · MUR-PF-04",
  "reference_version": "v9.5",
@@ -34203,7 +34156,7 @@
  "v106_source_md5": "40982f12f839664569fd7efb623b62e7",
  "library_md5_source_ar": "library_md5 محسوب من الملف نفسه: md5(json.dumps(المحتوى بعد شيل مفتاح library_md5, sort_keys=True, ensure_ascii=False, separators=(\",\",\":\"))). أي حد يقرا الملف المنشور ويشيل المفتاح ويحسب بنفس الوصفة يطلع نفس الرقم. الرقم ده مش md5 بايتات الملف (مستحيل يحسب نفسه) — هو بصمة المحتوى، والقيمة في الحقل library_md5.",
  "library_md5_restored_ar": "library_md5 رجع في v107 بعد ما اختفى من v93. الحقل كان موجود v74–v92، واتشال، والتابات فضلت بتقارن المكتبة ببصمة مش موجودة.",
- "library_md5": "bd85111ac4eae74170806b32a80390dc",
+ "library_md5": "bb1883e633866bbe5014975beadabfbe",
  "v107_source_md5": "0e8072a414355f854123f8c7b34135a4",
  "can_trigger_rule_ar": "can_trigger_tab وrecommends من حكم واحد: قاعدة عدّت البوابة (gate = pass) ومش مكررة → true في الاتنين. قاعدة ما عدّتش → false في الاتنين، وبتترسم كسياق. الاستثناء الوحيد: قاعدة مكررة (duplicate_of) → التوصية للأصل، والسبب مكتوب.",
  "context_only_rule_ar": "context_only_ar بتتكتب على القواعد اللي ما عدّتش البوابة بس. أي قاعدة عدّت اتشال منها النص في v108، وcontext_only_removed_ar بيقول إنه اتشال وليه.",
@@ -34232,5 +34185,10 @@
   }
  },
  "patterns_entry_ar": "قواعد مسار النماذج: ٧ كواشف شموع عدّوا الفضاءين + ٦ نماذج كلاسيكية بالتعريف الواسع (منهم pennant وflag اتحدّثوا من الصارم للواسع). ٤ نماذج broadened_kills_edge اتسجلوا سياق على الشارت مش قواعد ترشيح. cuph متضافش: n=5.",
- "self_contained_rule_ar": "كل تعبير في المكتبة مكتفي بذاته: الكتلة المشتركة classic_broad مفكوكة جوّه كل تعبير بيستخدمها، وكل تعبير اتفحص بالترجمة (compile) قبل الحفظ. shared_definitions فضلت كمرجع للبشر بس — مفيش قاعدة بتعتمد عليها وقت التنفيذ."
+ "self_contained_rule_ar": "كل تعبير في المكتبة مكتفي بذاته: الكتلة المشتركة classic_broad مفكوكة جوّه كل تعبير بيستخدمها، وكل تعبير اتفحص بالترجمة (compile) قبل الحفظ. shared_definitions فضلت كمرجع للبشر بس — مفيش قاعدة بتعتمد عليها وقت التنفيذ.",
+ "runtime_modules": [
+  "ctx"
+ ],
+ "runtime_modules_ar": "الموديولات اللي التطبيق لازم يحمّلها قبل تشغيل أي تعبير: ctx (سياق الأعمدة CTX + atr14 + rsi14). مفيش اكتشاف وقت التشغيل — القايمة هنا، والتطبيق يحمّلها الأول.",
+ "composite_rule_ar": "تركيبات AND بتتلفّ لتعبير تنفيذي بيجمع إشارات الأعضاء بالتقاطع."
 }

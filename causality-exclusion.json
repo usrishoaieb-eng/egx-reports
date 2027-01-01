@@ -1,133 +1,56 @@
 {
- "generated_at": "2027-01-01T10:34:31+02:00",
+ "generated_at": "2027-01-01T14:39:37+02:00",
  "based_on": {
-  "file": "rule-reference-2027-01-01-v8.json",
-  "md5": "475042efb38ca6fcc69d4de402580933",
-  "rows": 461
+  "file": "rule-reference-2027-01-01-v9.2.json",
+  "md5": "1659ac915db0fc2249e526c33baeae4f"
  },
- "method_ar": "لكل إشارة (سقف ١٥٠–٤٠٠ لكل قاعدة) نعيد حساب الماسك على df[:j+1] بس ونقارن الشمعة j. الإشارة اللي بتختفي = القاعدة بتقرا المستقبل.",
- "tested_passers_n": 52,
- "clean_passers_n": 45,
- "leaks_n": 5,
- "removed_rules": [
-  {
-   "rule_id": "CMB-06",
-   "gate": "passed",
-   "verdict": "pass",
-   "trades_n": 159,
-   "t_trades": 4.46,
-   "variant_excess_pct": 4.434,
-   "signals_n": 652,
-   "causality": {
-    "verdict": "LOOKAHEAD",
-    "tested": 400,
-    "mismatches": 145,
-    "fires_total": 420,
-    "examples": [
-     "ABUK@2024-07-28",
-     "ABUK@2026-01-18",
-     "ACAMD@2024-09-29"
-    ]
-   }
+ "window": "2022-01-01 → 2026-12-31 (٥ سنين كاملة · شيلنا ٢٠٢١ الجزئية)",
+ "panel_md5": "57fb0bd7d2120ed3186dca30d55bf096",
+ "method_ar": "لكل إشارة (سقف ٢٥٠ لكل قاعدة) نعيد حساب الماسك على df[:j+1] بس ونقارن الشمعة j. الإشارة اللي بتختفي = القاعدة بتقرا المستقبل. الاختبار على نافذة ٢٠٢٢ وعلى هارنس 5c00a262.",
+ "tested_passers_n": 48,
+ "tested_pass_n": 46,
+ "tested_subset_only_n": 2,
+ "clean_n": 48,
+ "leaks_n": 0,
+ "leaks_current": [],
+ "excluded_rules_retest_ar": "الخمسة المستبعدة اتعاد اختبارها على نافذة ٢٠٢٢ — كلهم لسه بيسرّبو:",
+ "excluded_rules_retest": {
+  "CMB-06": {
+   "tested": 200,
+   "mismatches": 77,
+   "verdict": "LOOKAHEAD",
+   "fires": 210
   },
-  {
-   "rule_id": "ICT-MIT-01",
-   "gate": "passed",
-   "verdict": "pass",
-   "trades_n": 3974,
-   "t_trades": 13.77,
-   "variant_excess_pct": 2.936,
-   "signals_n": 13750,
-   "causality": {
-    "verdict": "LOOKAHEAD",
-    "tested": 400,
-    "mismatches": 146,
-    "fires_total": 480,
-    "examples": [
-     "AALR@2022-08-07",
-     "AALR@2023-02-20",
-     "AALR@2024-08-27"
-    ]
-   }
+  "ICT-MIT-01": {
+   "tested": 200,
+   "mismatches": 69,
+   "verdict": "LOOKAHEAD",
+   "fires": 229
   },
-  {
-   "rule_id": "ICT-OB-01",
-   "gate": "passed",
-   "verdict": "pass",
-   "trades_n": 4012,
-   "t_trades": 10.44,
-   "variant_excess_pct": 2.542,
-   "signals_n": 14674,
-   "causality": {
-    "verdict": "LOOKAHEAD",
-    "tested": 400,
-    "mismatches": 95,
-    "fires_total": 534,
-    "examples": [
-     "AALR@2023-01-19",
-     "AALR@2024-02-15",
-     "AALR@2024-10-29"
-    ]
-   }
+  "ICT-OB-01": {
+   "tested": 200,
+   "mismatches": 52,
+   "verdict": "LOOKAHEAD",
+   "fires": 246
   },
-  {
-   "rule_id": "adam_eve_bottom",
-   "gate": "passed",
-   "verdict": "pass",
-   "trades_n": 415,
-   "t_trades": 3.08,
-   "variant_excess_pct": 1.08,
-   "signals_n": 2472,
-   "causality": {
-    "verdict": "LOOKAHEAD",
-    "tested": 400,
-    "mismatches": 104,
-    "fires_total": 414,
-    "examples": [
-     "AALR@2022-11-13",
-     "AALR@2025-11-02",
-     "ABUK@2022-10-16"
-    ]
-   }
+  "adam_eve_bottom": {
+   "tested": 200,
+   "mismatches": 50,
+   "verdict": "LOOKAHEAD",
+   "fires": 218
   },
-  {
-   "rule_id": "dbot",
-   "gate": "passed",
-   "verdict": "pass",
-   "trades_n": 356,
-   "t_trades": 3.57,
-   "variant_excess_pct": 1.99,
-   "signals_n": 993,
-   "causality": {
-    "verdict": "LOOKAHEAD",
-    "tested": 400,
-    "mismatches": 10,
-    "fires_total": 409,
-    "examples": [
-     "AALR@2022-11-27",
-     "AALR@2022-11-29",
-     "ACTF@2026-02-18"
-    ]
-   }
+  "dbot": {
+   "tested": 200,
+   "mismatches": 7,
+   "verdict": "LOOKAHEAD",
+   "fires": 201
   }
- ],
- "removed_n": 5,
- "gate_counts_before": {
-  "failed": 229,
-  "passed": 52,
-  "unverified": 180
  },
- "gate_counts_after": {
-  "failed": 229,
-  "passed": 47,
-  "unverified": 180
+ "gate_counts": {
+  "failed": 228,
+  "passed": 46,
+  "unverified": 182
  },
- "rows_after": 456,
- "note_ar": "مفيش أي تعديل على v8 — ده ملف استبعاد للناشر. أنا مش بنشر.",
- "causality_files": [
-  "ict-causality-2027-01-01.json",
-  "causality-passers-2027-01-01.json",
-  "causality-passers2-2027-01-01.json",
-  "causality-static-108.json"
- ]
+ "note_ar": "الاستبعاد محسوب بالفعل جوه v9.2 — الملف ده إثبات للناشر مش إجراء إضافي. الملف القديم كان بيقول 52→47 على v8 وبيخص نافذة ٢٠٢١-١١؛ ده بيستبدله.",
+ "passed_after_exclusion": 46
 }

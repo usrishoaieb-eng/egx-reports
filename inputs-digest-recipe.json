@@ -1,7 +1,7 @@
 {
  "kind": "inputs-digest-recipe",
  "v": 1,
- "generated_at": "2027-01-01T04:44:59+02:00",
+ "generated_at": "2027-01-01T05:11:08+02:00",
  "generator": "inputs_digest.py",
  "purpose_ar": "بصمة واحدة لكل المولّدين. أي مولّد بيحسب البصمة بتعريفه الخاص = بصمتين مختلفتين والحارس هيقول لكل فيد إنه قديم. الوصفة دي هي التعريف الوحيد.",
  "shared_module": "inputs_digest.py — أي مولّد بيعمل import inputs_digest ثم inputs_digest.compute().",
@@ -34,8 +34,8 @@
  "test_vector": {
   "payload": {
    "library": {
-    "rules_sig": "299c6840a3230243c31d6e4bd44406a6",
-    "rules_n": 132
+    "rules_sig": "103e83214d38a7f547e2eae12e0abd9a",
+    "rules_n": 131
    },
    "detectors": {
     "files": {
@@ -51,11 +51,11 @@
    },
    "bars_session": "2026-12-31"
   },
-  "expected_md5": "eb3506f5d8e3233b2a53dfaadc9b02e8",
-  "refresh_rule_ar": "بيتجدد مع كل تغيير للبصمة — ممنوع يفضل مجمّد."
+  "expected_md5": "b1ccbd14e6094e9dec0c97153e81334d",
+  "refresh_rule_ar": "بيتجدد مع كل تغيير للبصمة."
  },
  "mismatch_ar": "الوصفة القديمة كانت بتقول library.library_md5 — والحمولة الحقيقية فيها rules_sig. أي حد يبني من الوصفة القديمة كان بيطلع بصمة مختلفة، وده كان سبب إن فيدات كتير تبان «قديمة».",
  "library_md5_rule_ar": "بصمة ملف المكتبة اسمها library_file_md5 وبره البصمة. مفيش حقلين اسمهم بصمة مكتبة في نفس الفيد.",
- "test_vector_updated_ar": "الاختبار اتجدد على البصمة eb3506f5d8e3 (library_version 82)",
+ "test_vector_updated_ar": "البصمة b1ccbd14e609 · library_version 82",
  "excluded_from_payload_ar": "بره البصمة بالتصميم: العدّادات (active_n · pass_n · recommends_n · unmeasurable_n · active_flag_n) · النصوص العربية والملاحظات · generated_at · library_version · library_file_md5 · library_source_md5 · أي حقل وصف. القاعدة: البصمة على اللي بيغيّر المخرجات، مش على اللي بيوصفها."
 }

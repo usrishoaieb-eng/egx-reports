@@ -1,0 +1,133 @@
+{
+ "generated_at": "2027-01-01T10:34:31+02:00",
+ "based_on": {
+  "file": "rule-reference-2027-01-01-v8.json",
+  "md5": "475042efb38ca6fcc69d4de402580933",
+  "rows": 461
+ },
+ "method_ar": "لكل إشارة (سقف ١٥٠–٤٠٠ لكل قاعدة) نعيد حساب الماسك على df[:j+1] بس ونقارن الشمعة j. الإشارة اللي بتختفي = القاعدة بتقرا المستقبل.",
+ "tested_passers_n": 52,
+ "clean_passers_n": 45,
+ "leaks_n": 5,
+ "removed_rules": [
+  {
+   "rule_id": "CMB-06",
+   "gate": "passed",
+   "verdict": "pass",
+   "trades_n": 159,
+   "t_trades": 4.46,
+   "variant_excess_pct": 4.434,
+   "signals_n": 652,
+   "causality": {
+    "verdict": "LOOKAHEAD",
+    "tested": 400,
+    "mismatches": 145,
+    "fires_total": 420,
+    "examples": [
+     "ABUK@2024-07-28",
+     "ABUK@2026-01-18",
+     "ACAMD@2024-09-29"
+    ]
+   }
+  },
+  {
+   "rule_id": "ICT-MIT-01",
+   "gate": "passed",
+   "verdict": "pass",
+   "trades_n": 3974,
+   "t_trades": 13.77,
+   "variant_excess_pct": 2.936,
+   "signals_n": 13750,
+   "causality": {
+    "verdict": "LOOKAHEAD",
+    "tested": 400,
+    "mismatches": 146,
+    "fires_total": 480,
+    "examples": [
+     "AALR@2022-08-07",
+     "AALR@2023-02-20",
+     "AALR@2024-08-27"
+    ]
+   }
+  },
+  {
+   "rule_id": "ICT-OB-01",
+   "gate": "passed",
+   "verdict": "pass",
+   "trades_n": 4012,
+   "t_trades": 10.44,
+   "variant_excess_pct": 2.542,
+   "signals_n": 14674,
+   "causality": {
+    "verdict": "LOOKAHEAD",
+    "tested": 400,
+    "mismatches": 95,
+    "fires_total": 534,
+    "examples": [
+     "AALR@2023-01-19",
+     "AALR@2024-02-15",
+     "AALR@2024-10-29"
+    ]
+   }
+  },
+  {
+   "rule_id": "adam_eve_bottom",
+   "gate": "passed",
+   "verdict": "pass",
+   "trades_n": 415,
+   "t_trades": 3.08,
+   "variant_excess_pct": 1.08,
+   "signals_n": 2472,
+   "causality": {
+    "verdict": "LOOKAHEAD",
+    "tested": 400,
+    "mismatches": 104,
+    "fires_total": 414,
+    "examples": [
+     "AALR@2022-11-13",
+     "AALR@2025-11-02",
+     "ABUK@2022-10-16"
+    ]
+   }
+  },
+  {
+   "rule_id": "dbot",
+   "gate": "passed",
+   "verdict": "pass",
+   "trades_n": 356,
+   "t_trades": 3.57,
+   "variant_excess_pct": 1.99,
+   "signals_n": 993,
+   "causality": {
+    "verdict": "LOOKAHEAD",
+    "tested": 400,
+    "mismatches": 10,
+    "fires_total": 409,
+    "examples": [
+     "AALR@2022-11-27",
+     "AALR@2022-11-29",
+     "ACTF@2026-02-18"
+    ]
+   }
+  }
+ ],
+ "removed_n": 5,
+ "gate_counts_before": {
+  "failed": 229,
+  "passed": 52,
+  "unverified": 180
+ },
+ "gate_counts_after": {
+  "failed": 229,
+  "passed": 47,
+  "unverified": 180
+ },
+ "rows_after": 456,
+ "note_ar": "مفيش أي تعديل على v8 — ده ملف استبعاد للناشر. أنا مش بنشر.",
+ "causality_files": [
+  "ict-causality-2027-01-01.json",
+  "causality-passers-2027-01-01.json",
+  "causality-passers2-2027-01-01.json",
+  "causality-static-108.json"
+ ]
+}

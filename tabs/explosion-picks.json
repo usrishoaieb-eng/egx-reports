@@ -5,8 +5,8 @@
  "v": 4,
  "session": "2026-12-31",
  "for_session": "2027-01-03",
- "feed_generated_at": "2027-01-01T10:59:11+02:00",
- "generated_at": "2027-01-01T10:59:11+02:00",
+ "feed_generated_at": "2027-01-01T14:27:34+02:00",
+ "generated_at": "2027-01-01T14:27:34+02:00",
  "source_bars": "bars-lite-2026-12-31.json",
  "source_bars_md5": "5fa4814e218abfb80b5b35f5e09d9a55",
  "source_library": "strategy-library.json",
@@ -14,7 +14,7 @@
  "library_md5": "64e7bef10f3883227e8cf6abc67f6777",
  "library_version": 99,
  "source_canonical": "canon-symbols.json",
- "source_canonical_md5": "f714587596b8f4feff3c33e346504bf8",
+ "source_canonical_md5": "39963baea7b62408a9b1d38ec4b17f8a",
  "source_canonical_fired_md5": null,
  "names_rule_ar": "الاسم من bars-lite الحالي؛ لو غايب (no_name) من quotes؛ لو غايب من أحدث bars-lite فيه الاسم — وname_source_ar بيقول من فين. غياب الاسم من bars-lite الحالي عطل عند الناشر مش نقص بيانات.",
  "source_quotes": null,
@@ -50,16 +50,16 @@
  "direction_rule_ar": "كل صفوف التاب شراء (direction=long) — التاب مبني على قواعد معدّية صاعدة ومقاومة فوق الدخول.",
  "counts": {
   "rows_n": 6,
-  "rejected_n": 34,
+  "rejected_n": 32,
   "stale_n": 0,
   "min_atr_pct_in_rows": 4.0,
   "with_t2": 5,
   "with_reason": 6,
   "symbols_in_canonical": 126,
-  "candidates_n": 40
+  "candidates_n": 38
  },
  "excluded": {
-  "rejected_n": 34,
+  "rejected_n": 32,
   "stale_n": 0,
   "rows": [
    {
@@ -81,7 +81,7 @@
    {
     "sym": "ETEL",
     "name_ar": "المصرية للاتصالات",
-    "rule_id": "ONEIL-BASEDEPTH-01",
+    "rule_id": "kasr_55",
     "atr_pct": 2.24,
     "rr1": null,
     "rejected_reason_ar": "rr1 None أقل من 0.5 — مفيش مقاومة على الشموع بعيدة ≥ ١× المخاطرة"
@@ -89,7 +89,7 @@
    {
     "sym": "MPCO",
     "name_ar": "المنصورة للدواجن",
-    "rule_id": "ichimoku_chikou",
+    "rule_id": "darvas_box",
     "atr_pct": 3.48,
     "rr1": 1.3,
     "rejected_reason_ar": "ATR14٪ 3.48 أقل من الحد 4.0%"
@@ -181,22 +181,6 @@
     "atr_pct": 2.77,
     "rr1": 1.133,
     "rejected_reason_ar": "ATR14٪ 2.77 أقل من الحد 4.0%"
-   },
-   {
-    "sym": "HDBK",
-    "name_ar": "بنك التعمير والاسكان",
-    "rule_id": "MIN-POCKET-01",
-    "atr_pct": 2.65,
-    "rr1": 1.628,
-    "rejected_reason_ar": "ATR14٪ 2.65 أقل من الحد 4.0%"
-   },
-   {
-    "sym": "CIRA",
-    "name_ar": "القاهره للإستثمار و التنمية العقاريه سيرا للتعليم",
-    "rule_id": "MIN-POCKET-01",
-    "atr_pct": 3.21,
-    "rr1": null,
-    "rejected_reason_ar": "rr1 None أقل من 0.5 — مفيش مقاومة على الشموع بعيدة ≥ ١× المخاطرة"
    },
    {
     "sym": "BONY",
@@ -297,7 +281,7 @@
    {
     "sym": "EFID",
     "name_ar": "ايديتا",
-    "rule_id": "ONEIL-BASEDEPTH-01",
+    "rule_id": "kasr_55",
     "atr_pct": 2.31,
     "rr1": null,
     "rejected_reason_ar": "rr1 None أقل من 0.5 — مفيش مقاومة على الشموع بعيدة ≥ ١× المخاطرة"
@@ -313,7 +297,7 @@
    {
     "sym": "MMAT",
     "name_ar": "مرسى مرسى علم للتنمية السياحية ش م م",
-    "rule_id": "ONEIL-BASEDEPTH-01",
+    "rule_id": "kasr_55",
     "atr_pct": 4.44,
     "rr1": null,
     "rejected_reason_ar": "rr1 None أقل من 0.5 — مفيش مقاومة على الشموع بعيدة ≥ ١× المخاطرة"
@@ -353,16 +337,15 @@
     "MUR-DONCH-01",
     "AS-JP-SHB-S34",
     "AS-JP-SHN-03",
-    "GANN-NARROW-01",
-    "elliott_impulse"
+    "GANN-NARROW-01"
    ],
-   "rules_n": 6,
-   "fired_rules_n": 6,
+   "rules_n": 5,
+   "fired_rules_n": 5,
    "rule_id": "EM-STOP-RAISE-3PCT-01",
    "rule_name_ar": null,
-   "edge_pct": 3.933,
-   "t_stat": 3.84,
-   "sample_n": 205,
+   "edge_pct": 4.133,
+   "t_stat": 3.71,
+   "sample_n": 193,
    "entry": 9.75,
    "price": 9.75,
    "stop": 8.58,
@@ -376,7 +359,7 @@
    "tag": "مؤكد",
    "rank_in_canonical": 66,
    "t2_reason_ar": null,
-   "reason_ar": "دخول 9.75 بعد 6 قاعدة معدّية (أقواها EM-STOP-RAISE-3PCT-01 حافة 3.933 · n 205) · ATR14٪ 5.91 ≥ 4.0 · وقف 8.58 · هدف أول 10.97 · rr1 1.043",
+   "reason_ar": "دخول 9.75 بعد 5 قاعدة معدّية (أقواها EM-STOP-RAISE-3PCT-01 حافة 4.133 · n 193) · ATR14٪ 5.91 ≥ 4.0 · وقف 8.58 · هدف أول 10.97 · rr1 1.043",
    "rank": 1
   },
   {
@@ -396,9 +379,9 @@
    "fired_rules_n": 1,
    "rule_id": "darvas_box",
    "rule_name_ar": null,
-   "edge_pct": 2.187,
-   "t_stat": 5.11,
-   "sample_n": 924,
+   "edge_pct": 2.185,
+   "t_stat": 4.84,
+   "sample_n": 891,
    "entry": 1.0,
    "price": 1.0,
    "stop": 0.898,
@@ -412,7 +395,7 @@
    "tag": "مرشح",
    "rank_in_canonical": 37,
    "t2_reason_ar": null,
-   "reason_ar": "دخول 1.0 بعد 1 قاعدة معدّية (أقواها darvas_box حافة 2.187 · n 924) · ATR14٪ 4.08 ≥ 4.0 · وقف 0.898 · هدف أول 1.1029 · rr1 1.009",
+   "reason_ar": "دخول 1.0 بعد 1 قاعدة معدّية (أقواها darvas_box حافة 2.185 · n 891) · ATR14٪ 4.08 ≥ 4.0 · وقف 0.898 · هدف أول 1.1029 · rr1 1.009",
    "rank": 2
   },
   {
@@ -432,9 +415,9 @@
    "fired_rules_n": 1,
    "rule_id": "TURTLE-S1-FAILSAFE-01",
    "rule_name_ar": null,
-   "edge_pct": 1.768,
-   "t_stat": 3.68,
-   "sample_n": 997,
+   "edge_pct": 1.813,
+   "t_stat": 3.94,
+   "sample_n": 964,
    "entry": 8.8,
    "price": 8.8,
    "stop": 7.744,
@@ -448,7 +431,7 @@
    "tag": null,
    "rank_in_canonical": 42,
    "t2_reason_ar": "مفيش مقاومة تانية على الشموع بعيدة ≥ ١× المخاطرة بعد الهدف الأول",
-   "reason_ar": "دخول 8.8 بعد 1 قاعدة معدّية (أقواها TURTLE-S1-FAILSAFE-01 حافة 1.768 · n 997) · ATR14٪ 6.09 ≥ 4.0 · وقف 7.744 · هدف أول 10.14 · rr1 1.269",
+   "reason_ar": "دخول 8.8 بعد 1 قاعدة معدّية (أقواها TURTLE-S1-FAILSAFE-01 حافة 1.813 · n 964) · ATR14٪ 6.09 ≥ 4.0 · وقف 7.744 · هدف أول 10.14 · rr1 1.269",
    "rank": 3
   },
   {
@@ -462,16 +445,15 @@
    "frame": "daily",
    "session": "2026-12-31",
    "rules": [
-    "symtri",
-    "MIN-POCKET-01"
+    "symtri"
    ],
-   "rules_n": 2,
-   "fired_rules_n": 2,
+   "rules_n": 1,
+   "fired_rules_n": 1,
    "rule_id": "symtri",
    "rule_name_ar": null,
-   "edge_pct": 1.444,
-   "t_stat": 3.66,
-   "sample_n": 614,
+   "edge_pct": 1.298,
+   "t_stat": 3.25,
+   "sample_n": 591,
    "entry": 45.15,
    "price": 45.15,
    "stop": 39.9232,
@@ -482,49 +464,11 @@
    "rr1": 1.311,
    "atr_pct": 4.63,
    "bar_asof": "2026-12-31",
-   "tag": "مؤكد",
+   "tag": "مرشح",
    "rank_in_canonical": 19,
    "t2_reason_ar": null,
-   "reason_ar": "دخول 45.15 بعد 2 قاعدة معدّية (أقواها symtri حافة 1.444 · n 614) · ATR14٪ 4.63 ≥ 4.0 · وقف 39.9232 · هدف أول 52.0 · rr1 1.311",
+   "reason_ar": "دخول 45.15 بعد 1 قاعدة معدّية (أقواها symtri حافة 1.298 · n 591) · ATR14٪ 4.63 ≥ 4.0 · وقف 39.9232 · هدف أول 52.0 · rr1 1.311",
    "rank": 4
-  },
-  {
-   "sym": "GIHD",
-   "symbol": "GIHD",
-   "direction": "long",
-   "direction_ar": "شراء",
-   "name_ar": "الغربية الاسلامية للتنمية العمرانية",
-   "name_source_ar": "bars-lite الحالي",
-   "name_missing": false,
-   "frame": "daily",
-   "session": "2026-12-31",
-   "rules": [
-    "MUR-PF-04",
-    "elliott_impulse",
-    "MIN-POCKET-01"
-   ],
-   "rules_n": 3,
-   "fired_rules_n": 3,
-   "rule_id": "MUR-PF-04",
-   "rule_name_ar": null,
-   "edge_pct": 1.384,
-   "t_stat": 5.49,
-   "sample_n": 1430,
-   "entry": 52.99,
-   "price": 52.99,
-   "stop": 46.6312,
-   "risk_pct": 12.0,
-   "t1": 62.19,
-   "t2": 65.5,
-   "t3": 68.0,
-   "rr1": 1.447,
-   "atr_pct": 5.48,
-   "bar_asof": "2026-12-31",
-   "tag": "مؤكد",
-   "rank_in_canonical": 132,
-   "t2_reason_ar": null,
-   "reason_ar": "دخول 52.99 بعد 3 قاعدة معدّية (أقواها MUR-PF-04 حافة 1.384 · n 1430) · ATR14٪ 5.48 ≥ 4.0 · وقف 46.6312 · هدف أول 62.19 · rr1 1.447",
-   "rank": 5
   },
   {
    "sym": "MOSC",
@@ -543,9 +487,9 @@
    "fired_rules_n": 1,
    "rule_id": "ma_stack",
    "rule_name_ar": null,
-   "edge_pct": 1.247,
-   "t_stat": 5.77,
-   "sample_n": 3008,
+   "edge_pct": 1.26,
+   "t_stat": 5.68,
+   "sample_n": 2893,
    "entry": 279.0,
    "price": 279.0,
    "stop": 251.1071,
@@ -559,12 +503,48 @@
    "tag": "مرشح",
    "rank_in_canonical": 30,
    "t2_reason_ar": null,
-   "reason_ar": "دخول 279.0 بعد 1 قاعدة معدّية (أقواها ma_stack حافة 1.247 · n 3008) · ATR14٪ 4.0 ≥ 4.0 · وقف 251.1071 · هدف أول 308.0 · rr1 1.04",
+   "reason_ar": "دخول 279.0 بعد 1 قاعدة معدّية (أقواها ma_stack حافة 1.26 · n 2893) · ATR14٪ 4.0 ≥ 4.0 · وقف 251.1071 · هدف أول 308.0 · rr1 1.04",
+   "rank": 5
+  },
+  {
+   "sym": "GIHD",
+   "symbol": "GIHD",
+   "direction": "long",
+   "direction_ar": "شراء",
+   "name_ar": "الغربية الاسلامية للتنمية العمرانية",
+   "name_source_ar": "bars-lite الحالي",
+   "name_missing": false,
+   "frame": "daily",
+   "session": "2026-12-31",
+   "rules": [
+    "MUR-PF-04"
+   ],
+   "rules_n": 1,
+   "fired_rules_n": 1,
+   "rule_id": "MUR-PF-04",
+   "rule_name_ar": null,
+   "edge_pct": 1.217,
+   "t_stat": 4.62,
+   "sample_n": 1385,
+   "entry": 52.99,
+   "price": 52.99,
+   "stop": 46.6312,
+   "risk_pct": 12.0,
+   "t1": 62.19,
+   "t2": 65.5,
+   "t3": 68.0,
+   "rr1": 1.447,
+   "atr_pct": 5.48,
+   "bar_asof": "2026-12-31",
+   "tag": "مرشح",
+   "rank_in_canonical": 132,
+   "t2_reason_ar": null,
+   "reason_ar": "دخول 52.99 بعد 1 قاعدة معدّية (أقواها MUR-PF-04 حافة 1.217 · n 1385) · ATR14٪ 5.48 ≥ 4.0 · وقف 46.6312 · هدف أول 62.19 · rr1 1.447",
    "rank": 6
   }
  ],
- "reference_md5": "291116507103363373758fe40ad568e3",
+ "reference_md5": "1659ac915db0fc2249e526c33baeae4f",
  "reference_matches_expected": true,
- "reference_expected_md5": "291116507103363373758fe40ad568e3",
+ "reference_expected_md5": "1659ac915db0fc2249e526c33baeae4f",
  "reference_rule_ar": "البصمة من rule-reference وقت التوليد — مش قيمة مكتوبة في الكود."
 }

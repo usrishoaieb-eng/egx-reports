@@ -1,21 +1,22 @@
 {
  "v": 1,
  "kind": "rules-library",
- "generated_at": "2027-01-01T04:04:03+02:00",
+ "generated_at": "2027-01-01T04:15:34+02:00",
  "session": "2026-12-31",
  "for_session": "2027-01-03",
- "library_version": 75,
+ "library_version": 76,
  "counters": {
   "rules_n": 108,
-  "active_n": 23,
+  "active_n": 21,
   "measured_n": 105,
   "unmeasured_n": 3,
   "ict_n": 7,
   "ict_pass_n": 2,
-  "ict_negative_n": 5
+  "ict_negative_n": 5,
+  "deactivated_n": 4
  },
  "state_rule_ar": "نشط = مقاس وعدّى · موقوف = مقاس ورسب أو تحت العتبة · غير مقاس = معرّف بس مفيش قياس",
- "source_ar": "strategy-library.json v75 (session 2026-12-31) — نفس الملف المنشور، من غير أي رقم محسوب هنا",
+ "source_ar": "strategy-library.json v76 (session 2026-12-31) — نفس الملف المنشور، من غير أي رقم محسوب هنا",
  "generator": "mk_rules_library.py",
  "library_md5": "ad6d5a91575f11d480a8be20a0562cef",
  "rules": [
@@ -26,17 +27,28 @@
    "expression": "def _r_SOS01(df):\n    X=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    return (X['rng']>=1.5*X['ar20'])&(v>=1.5*X['av20'])&(X['cpos']>=0.75)&(c>X['up10'])&(c>o)",
    "definition_origin": "ours",
    "source_ar": "تعريفنا — بلا مصدر منشور",
-   "active": true,
+   "active": false,
    "verdict_ar": "معدّية — تعريفنا (مش منشور)",
-   "state3_ar": "نشط",
-   "tier": "measured_pass",
-   "tier_ar": "مقاسة ومعدّية",
+   "state3_ar": "موقوف",
+   "tier": "measured_below",
+   "tier_ar": "مقاسة تحت البوابة",
    "measured": true,
    "test_edge_pct": 0.825,
    "test_t": 4.65,
    "test_n": 4218,
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "app_executable": true
+   "app_executable": true,
+   "deactivation_ar": "إيقاف: حكم rule-edges = below_random · edge_excess +0.697 نقطة · random_baseline 0.394٪ · n 860 · جلسة 2026-12-31. ملاحظة: edge_excess موجب — الرقم فوق العشوائي بس أقل من عتبة البوابة (1.0). فالتير measured_below مش measured_negative.",
+   "deactivation_numbers": {
+    "edge_pct": 1.091,
+    "edge_excess_pct": 0.697,
+    "random_baseline_pct": 0.394,
+    "n": 860,
+    "t_stock": 2.87,
+    "verdict": "below_random",
+    "session": "2026-12-31",
+    "source": "rule-edges.json 2027-01-01T03:48:47+02:00"
+   }
   },
   {
    "id": "WEIS-BACKUP-01",
@@ -144,12 +156,23 @@
    "verdict_ar": "مقاسة تحت العتبة",
    "state3_ar": "موقوف",
    "tier": "measured_below",
-   "tier_ar": "مقاسة تحت العتبة",
+   "tier_ar": "مقاسة تحت البوابة",
    "measured": true,
    "test_edge_pct": 0.024,
    "test_t": 0.24,
    "test_n": 10035,
-   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل"
+   "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
+   "deactivation_ar": "إيقاف: حكم rule-edges = below_random · edge_excess +0.912 نقطة · random_baseline 0.394٪ · n 3101 · جلسة 2026-12-31. ملاحظة: edge_excess موجب — الرقم فوق العشوائي بس أقل من عتبة البوابة (1.0). فالتير measured_below مش measured_negative.",
+   "deactivation_numbers": {
+    "edge_pct": 1.306,
+    "edge_excess_pct": 0.912,
+    "random_baseline_pct": 0.394,
+    "n": 3101,
+    "t_stock": 5.0,
+    "verdict": "below_random",
+    "session": "2026-12-31",
+    "source": "rule-edges.json 2027-01-01T03:48:47+02:00"
+   }
   },
   {
    "id": "BROOKS-SECONDENTRY-01",
@@ -237,14 +260,25 @@
    "active": false,
    "verdict_ar": "مقاسة تحت العتبة",
    "state3_ar": "موقوف",
-   "tier": "measured_negative",
-   "tier_ar": "مقاسة سالبة",
+   "tier": "measured_below",
+   "tier_ar": "مقاسة تحت البوابة",
    "measured": true,
    "test_edge_pct": -0.15,
    "test_t": -1.23,
    "test_n": 7298,
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "app_executable": true
+   "app_executable": true,
+   "deactivation_ar": "إيقاف: حكم rule-edges = below_random · edge_excess +0.622 نقطة · random_baseline 0.394٪ · n 2230 · جلسة 2026-12-31. ملاحظة: edge_excess موجب — الرقم فوق العشوائي بس أقل من عتبة البوابة (1.0). فالتير measured_below مش measured_negative.",
+   "deactivation_numbers": {
+    "edge_pct": 1.016,
+    "edge_excess_pct": 0.622,
+    "random_baseline_pct": 0.394,
+    "n": 2230,
+    "t_stock": 3.6,
+    "verdict": "below_random",
+    "session": "2026-12-31",
+    "source": "rule-edges.json 2027-01-01T03:48:47+02:00"
+   }
   },
   {
    "id": "near_52w_high",
@@ -1946,15 +1980,26 @@
    "expression": "def _r_TBOT(df):\n    X=CTX(df); c=X['c']; l=X['l']; h=X['h']; n=len(c); out=np.zeros(n,bool)\n    for i in range(30,n):\n        lows=[j for j in range(max(0,i-140)+3,i-1) if l[j]<=l[j-1] and l[j]<=l[j-2] and l[j]<=l[j+1] and l[j]<=l[j+2]]\n        if len(lows)<3: continue\n        a,b,cc=lows[-3],lows[-2],lows[-1]; base=(l[a]+l[b]+l[cc])/3\n        if max(l[a],l[b],l[cc])-min(l[a],l[b],l[cc])>0.025*base: continue\n        neck=float(h[a:cc+1].max())\n        for j in range(max(cc+1,i-30),i+1):\n            if c[j]>neck and c[j-1]<=neck:\n                if j==i: out[i]=True\n                break\n    return out",
    "definition_origin": "source",
    "source_ar": "rules-library.json v36 (md5 914180801426b40b441618ec65f5f9d0)",
-   "active": true,
-   "state3_ar": "نشط",
-   "tier": "measured_pass",
-   "tier_ar": "مقاسة ومعدّية",
+   "active": false,
+   "state3_ar": "موقوف",
+   "tier": "measured_below",
+   "tier_ar": "مقاسة تحت البوابة",
    "measured": true,
    "test_edge_pct": 1.233,
    "test_t": 2.92,
    "test_n": 783,
-   "app_executable": true
+   "app_executable": true,
+   "deactivation_ar": "إيقاف: حكم rule-edges = below_random · edge_excess +0.735 نقطة · random_baseline 0.394٪ · n 1203 · جلسة 2026-12-31. ملاحظة: edge_excess موجب — الرقم فوق العشوائي بس أقل من عتبة البوابة (1.0). فالتير measured_below مش measured_negative.",
+   "deactivation_numbers": {
+    "edge_pct": 1.129,
+    "edge_excess_pct": 0.735,
+    "random_baseline_pct": 0.394,
+    "n": 1203,
+    "t_stock": 3.35,
+    "verdict": "below_random",
+    "session": "2026-12-31",
+    "source": "rule-edges.json 2027-01-01T03:48:47+02:00"
+   }
   },
   {
    "id": "donchian_20",
@@ -1990,7 +2035,7 @@
    "test_n": 409,
    "app_executable": true,
    "unmeasured_active": true,
-   "unmeasured_active_note_ar": "قاعدة نشطة في المحرك ومش موجودة في rule-edges — مفيش رقم يثبت إنها كويسة. معلّمة لحد ما تتقاس (main 2027-01-01). مش موقوفة ومش «ضعيفة»."
+   "unmeasured_active_note_ar": "قاعدة نشطة في المحرك ومالهاش صف في rule-edges — مفيش رقم يثبت إنها كويسة. معلّمة لحد ما تتقاس. مش موقوفة ومش ضعيفة."
   },
   {
    "id": "ihs",
@@ -2009,7 +2054,7 @@
    "test_n": 158,
    "app_executable": true,
    "unmeasured_active": true,
-   "unmeasured_active_note_ar": "قاعدة نشطة في المحرك ومش موجودة في rule-edges — مفيش رقم يثبت إنها كويسة. معلّمة لحد ما تتقاس (main 2027-01-01). مش موقوفة ومش «ضعيفة»."
+   "unmeasured_active_note_ar": "قاعدة نشطة في المحرك ومالهاش صف في rule-edges — مفيش رقم يثبت إنها كويسة. معلّمة لحد ما تتقاس. مش موقوفة ومش ضعيفة."
   },
   {
    "id": "adam_eve_bottom",
@@ -2028,7 +2073,7 @@
    "test_n": 855,
    "app_executable": true,
    "unmeasured_active": true,
-   "unmeasured_active_note_ar": "قاعدة نشطة في المحرك ومش موجودة في rule-edges — مفيش رقم يثبت إنها كويسة. معلّمة لحد ما تتقاس (main 2027-01-01). مش موقوفة ومش «ضعيفة»."
+   "unmeasured_active_note_ar": "قاعدة نشطة في المحرك ومالهاش صف في rule-edges — مفيش رقم يثبت إنها كويسة. معلّمة لحد ما تتقاس. مش موقوفة ومش ضعيفة."
   },
   {
    "id": "pennant",
@@ -2047,7 +2092,7 @@
    "test_n": 2427,
    "app_executable": true,
    "unmeasured_active": true,
-   "unmeasured_active_note_ar": "قاعدة نشطة في المحرك ومش موجودة في rule-edges — مفيش رقم يثبت إنها كويسة. معلّمة لحد ما تتقاس (main 2027-01-01). مش موقوفة ومش «ضعيفة»."
+   "unmeasured_active_note_ar": "قاعدة نشطة في المحرك ومالهاش صف في rule-edges — مفيش رقم يثبت إنها كويسة. معلّمة لحد ما تتقاس. مش موقوفة ومش ضعيفة."
   },
   {
    "id": "symtri",
@@ -2066,7 +2111,7 @@
    "test_n": 686,
    "app_executable": true,
    "unmeasured_active": true,
-   "unmeasured_active_note_ar": "قاعدة نشطة في المحرك ومش موجودة في rule-edges — مفيش رقم يثبت إنها كويسة. معلّمة لحد ما تتقاس (main 2027-01-01). مش موقوفة ومش «ضعيفة»."
+   "unmeasured_active_note_ar": "قاعدة نشطة في المحرك ومالهاش صف في rule-edges — مفيش رقم يثبت إنها كويسة. معلّمة لحد ما تتقاس. مش موقوفة ومش ضعيفة."
   },
   {
    "id": "triple_bottom",
@@ -2085,7 +2130,7 @@
    "test_n": 5963,
    "app_executable": true,
    "unmeasured_active": true,
-   "unmeasured_active_note_ar": "قاعدة نشطة في المحرك ومش موجودة في rule-edges — مفيش رقم يثبت إنها كويسة. معلّمة لحد ما تتقاس (main 2027-01-01). مش موقوفة ومش «ضعيفة»."
+   "unmeasured_active_note_ar": "قاعدة نشطة في المحرك ومالهاش صف في rule-edges — مفيش رقم يثبت إنها كويسة. معلّمة لحد ما تتقاس. مش موقوفة ومش ضعيفة."
   },
   {
    "id": "inside_break",
@@ -2104,7 +2149,7 @@
    "test_n": 9770,
    "app_executable": true,
    "unmeasured_active": true,
-   "unmeasured_active_note_ar": "قاعدة نشطة في المحرك ومش موجودة في rule-edges — مفيش رقم يثبت إنها كويسة. معلّمة لحد ما تتقاس (main 2027-01-01). مش موقوفة ومش «ضعيفة»."
+   "unmeasured_active_note_ar": "قاعدة نشطة في المحرك ومالهاش صف في rule-edges — مفيش رقم يثبت إنها كويسة. معلّمة لحد ما تتقاس. مش موقوفة ومش ضعيفة."
   },
   {
    "id": "fchan",
@@ -2125,5 +2170,8 @@
   "triple_bottom",
   "inside_break"
  ],
- "unmeasured_active_rule_ar": "unmeasured_active = قاعدة active في المحرك ومالهاش صف في rule-edges. «مش مقاسة» ≠ «وحش» — دي ناقصة قياس مش فاشلة."
+ "unmeasured_active_rule_ar": "unmeasured_active = قاعدة active في المحرك ومالهاش صف في rule-edges. «مش مقاسة» ≠ «وحش».",
+ "active_n": 21,
+ "active_n_rule_ar": "active_n = عدد القواعد اللي tier=measured_pass (التعريف المنشور). مش عدّ العلم active الخام. main 2027-01-01: الحقل كان مش في الجذر فبقى هنا عشان أي حد يقراه يلاقيه.",
+ "active_flag_n": 21
 }

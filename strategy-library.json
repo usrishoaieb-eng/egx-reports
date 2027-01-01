@@ -1,7 +1,7 @@
 {
  "kind": "strategy-library",
- "v": 75,
- "generated_at": "2027-01-01T04:04:01+02:00",
+ "v": 76,
+ "generated_at": "2027-01-01T04:15:32+02:00",
  "session": "2026-12-31",
  "for_session": "2027-01-03",
  "measure_standard_id": "MS-V12-CR0-CLEAN",
@@ -14,17 +14,17 @@
  "counts": {
   "rules_n": 108,
   "working_n": 91,
-  "pass_n": 23,
+  "pass_n": 21,
   "combo_proven_n": 4,
   "combo_pass_unproven_n": 0,
-  "measured_pass_total_n": 23,
+  "measured_pass_total_n": 21,
   "below_n": 9,
   "measured_negative_n": 69,
   "measured_unconfirmed_n": 1,
   "tier_hold_n": 2,
   "unmeasurable_n": 0,
   "duplicates_n": 0,
-  "active_n": 38,
+  "active_n": 34,
   "symbols_today_n": 71,
   "recommends_n": 8
  },
@@ -109,7 +109,7 @@
    ]
   ]
  },
- "library_version": 75,
+ "library_version": 76,
  "verdicts_alignment_ar": "التيرز مطابقة لـrule-verdicts.json v2 المنشور (md5 8c91cc914792586a9c9382667991500e): معدّية 56 · تحت العتبة 101 · سالبة 23 · مش مقاسة 73 = 253",
  "counts_note_ar": "total_n = عدد القواعد كلها (253) · measured_positive_n = المعدّية + تحت العتبة (157) · measured_negative_n 23 · unmeasurable_n 73",
  "geometry_counts": {
@@ -153,7 +153,7 @@
    "columns_used": [
     "ar20"
    ],
-   "active": true,
+   "active": false,
    "verdict_ar": "معدّية — تعريفنا (مش منشور)",
    "status_ar": "معدّية — تعريفنا (مش منشور)",
    "measured": true,
@@ -176,13 +176,13 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "expression_lang": "python",
-   "tier": "measured_pass",
+   "tier": "measured_below",
    "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
    "app_executable": true,
    "pass_ar": "حافة +1.522 · t 4.55 · n 3820 (صفقات غير متراكبة)",
    "rule_pass": true,
    "status_legacy_ar": "نشط",
-   "tier_ar": "مقاسة ومعدّية",
+   "tier_ar": "مقاسة تحت البوابة",
    "verdict_source_ar": "rule-verdicts.json v2 (المعيار المنشور) — مصدر الحكم الوحيد",
    "measured_exit_pct": null,
    "measured_exit_rule_ar": "خروج زمني: إغلاق الجلسة العاشرة بعد الإشارة",
@@ -268,7 +268,19 @@
     "runs": 2,
     "reason_ar": "الحافة الخام غير موجبة في الفضاءين · الحافة بعد شطب أفضل ١٪ غير موجبة (USD -0.88 · EGP -0.91) · t أقل من ٢ (USD -1.06 · EGP -1.36) · نصف زمني سالب (USD) · نصف زمني سالب (EGP)"
    },
-   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها."
+   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
+   "deactivation_ar": "إيقاف: حكم rule-edges = below_random · edge_excess +0.697 نقطة · random_baseline 0.394٪ · n 860 · جلسة 2026-12-31. ملاحظة: edge_excess موجب — الرقم فوق العشوائي بس أقل من عتبة البوابة (1.0). فالتير measured_below مش measured_negative.",
+   "deactivation_numbers": {
+    "edge_pct": 1.091,
+    "edge_excess_pct": 0.697,
+    "random_baseline_pct": 0.394,
+    "n": 860,
+    "t_stock": 2.87,
+    "verdict": "below_random",
+    "session": "2026-12-31",
+    "source": "rule-edges.json 2027-01-01T03:48:47+02:00"
+   },
+   "deactivated_at": "2027-01-01T04:15:32+02:00"
   },
   {
    "id": "WEIS-BACKUP-01",
@@ -884,7 +896,7 @@
    "condition_ar": "حجم اليوم أكبر من أكبر حجم في يوم هابط خلال آخر 10 جلسات، والإغلاق فوقه (Pocket Pivot).",
    "expression": "def _r_POCKET(df):\n    X=CTX(df)\n    c=X['c']\n    o=X['o']\n    v=X['v']\n    downv=np.where(c<o,v,0.0)\n    maxdown=pd.Series(downv).rolling(10).max().values\n    return (c>o)&(c>prev(c))&(v>=maxdown)&((c>X['sma10'])|(c>X['sma50']))&(X['cpos']>=0.60)&(c>X['sma200'])",
    "columns_used": [],
-   "active": true,
+   "active": false,
    "verdict_ar": "مقاسة تحت العتبة",
    "status_ar": "مقاسة تحت العتبة",
    "measured": true,
@@ -912,7 +924,7 @@
    "pass_ar": "حافة +0.319 · t 1.72 · n 7782 (صفقات غير متراكبة)",
    "rule_pass": false,
    "status_legacy_ar": "متقلب · تحت المراقبة",
-   "tier_ar": "مقاسة تحت العتبة",
+   "tier_ar": "مقاسة تحت البوابة",
    "verdict_source_ar": "rule-verdicts.json v2 (المعيار المنشور) — مصدر الحكم الوحيد",
    "measured_exit_pct": null,
    "measured_exit_rule_ar": "خروج زمني: إغلاق الجلسة العاشرة بعد الإشارة",
@@ -998,7 +1010,19 @@
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
-   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
+   "deactivation_ar": "إيقاف: حكم rule-edges = below_random · edge_excess +0.912 نقطة · random_baseline 0.394٪ · n 3101 · جلسة 2026-12-31. ملاحظة: edge_excess موجب — الرقم فوق العشوائي بس أقل من عتبة البوابة (1.0). فالتير measured_below مش measured_negative.",
+   "deactivation_numbers": {
+    "edge_pct": 1.306,
+    "edge_excess_pct": 0.912,
+    "random_baseline_pct": 0.394,
+    "n": 3101,
+    "t_stock": 5.0,
+    "verdict": "below_random",
+    "session": "2026-12-31",
+    "source": "rule-edges.json 2027-01-01T03:48:47+02:00"
+   },
+   "deactivated_at": "2027-01-01T04:15:32+02:00"
   },
   {
    "id": "BROOKS-SECONDENTRY-01",
@@ -1497,7 +1521,7 @@
     "volume",
     "ref_close_1"
    ],
-   "active": true,
+   "active": false,
    "verdict_ar": "مقاسة تحت العتبة",
    "status_ar": "مقاسة تحت العتبة",
    "measured": true,
@@ -1519,13 +1543,13 @@
     "n_min": 30
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
-   "tier": "measured_negative",
+   "tier": "measured_below",
    "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
    "app_executable": true,
    "below_reason_ar": "t 1.94 تحت 2 · الرقم متساب في المكتبة بتاريخه",
    "rule_pass": false,
    "status_legacy_ar": "متقلب · تحت المراقبة",
-   "tier_ar": "مقاسة سالبة",
+   "tier_ar": "مقاسة تحت البوابة",
    "verdict_source_ar": "rule-verdicts.json v2 (المعيار المنشور) — مصدر الحكم الوحيد",
    "measured_exit_pct": null,
    "measured_exit_rule_ar": "خروج زمني: إغلاق الجلسة العاشرة بعد الإشارة",
@@ -1583,7 +1607,7 @@
    "reference_10s_clean_ar": "مرجع ١٠ جلسات نظيف: edge -0.113 (هندسة بلا سقف وخروج ١٠ جلسات)",
    "remeasure_t_cluster_ar": "t مجمّع على تاريخ الدخول -0.51",
    "tier_basis_ar": "الرقم على هندسة التطبيق (٥ جلسات · سقف ١٢٪) — داتا منظّفة من القفزات الاسمية > +100٪",
-   "deactivated_at": "2026-12-27",
+   "deactivated_at": "2027-01-01T04:15:32+02:00",
    "deactivated_by": "قرار الأب — قياس نظيف على هندسة التطبيق ٢٧/١٢",
    "deactivation_reason_ar": "مقاسة سالبة على هندسة التطبيق النظيفة: edge -0.150 · t -1.23 · n 7,298 · صفقات ملوّثة مستبعدة 9.",
    "regime_basis_ar": "على مرجع ١٠ جلسات",
@@ -1611,7 +1635,18 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "deactivation_ar": "إيقاف: حكم rule-edges = below_random · edge_excess +0.622 نقطة · random_baseline 0.394٪ · n 2230 · جلسة 2026-12-31. ملاحظة: edge_excess موجب — الرقم فوق العشوائي بس أقل من عتبة البوابة (1.0). فالتير measured_below مش measured_negative.",
+   "deactivation_numbers": {
+    "edge_pct": 1.016,
+    "edge_excess_pct": 0.622,
+    "random_baseline_pct": 0.394,
+    "n": 2230,
+    "t_stock": 3.6,
+    "verdict": "below_random",
+    "session": "2026-12-31",
+    "source": "rule-edges.json 2027-01-01T03:48:47+02:00"
+   }
   },
   {
    "id": "near_52w_high",
@@ -12152,17 +12187,17 @@
    "columns_used": null,
    "definition_origin": "source",
    "source_ar": "rules-library.json v36 (md5 914180801426b40b441618ec65f5f9d0)",
-   "active": true,
+   "active": false,
    "app_executable": true,
    "test_edge_pct": 1.233,
    "test_t": 2.92,
    "test_n": 783,
-   "tier": "measured_pass",
-   "tier_ar": "مقاسة ومعدّية",
+   "tier": "measured_below",
+   "tier_ar": "مقاسة تحت البوابة",
    "numbers_source_ar": "rules-library v36 — الأساس القديم، محتاجة إعادة قياس على المعيار الحالي",
    "added_v60_ar": "اتضافت من جدول وكيل القياس (٣٤ قاعدة) — كانت في rules-library v36 ومش في مكتبتنا. مش نشطة لحد ما تتحسب على المعيار الحالي.",
    "reason_ar": "مقاسة ومعدّية",
-   "recommends": true,
+   "recommends": false,
    "edges_v8": {
     "source_file": "rule-edges.json v8",
     "source_md5": "0349a42eaebd3d59eb4d3e980cee4b3d",
@@ -12183,7 +12218,19 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "deactivation_ar": "إيقاف: حكم rule-edges = below_random · edge_excess +0.735 نقطة · random_baseline 0.394٪ · n 1203 · جلسة 2026-12-31. ملاحظة: edge_excess موجب — الرقم فوق العشوائي بس أقل من عتبة البوابة (1.0). فالتير measured_below مش measured_negative.",
+   "deactivation_numbers": {
+    "edge_pct": 1.129,
+    "edge_excess_pct": 0.735,
+    "random_baseline_pct": 0.394,
+    "n": 1203,
+    "t_stock": 3.35,
+    "verdict": "below_random",
+    "session": "2026-12-31",
+    "source": "rule-edges.json 2027-01-01T03:48:47+02:00"
+   },
+   "deactivated_at": "2027-01-01T04:15:32+02:00"
   },
   {
    "id": "donchian_20",
@@ -12656,7 +12703,7 @@
  "regime_counts_active_scope_ar": "العدّ على القواعد المفردة النشطة (174) — التركيبات مش داخلة لأن مالها تقسيم اتجاه.",
  "definition_class_note_ar": "source = القاعدة زي ما المصدر بيقولها · composite = ركّبناها من مكوّنات ليها مصادر ومكتوبة في components_ar · ours = تعريفنا بلا مصدر. وkind=combo = تركيبة قاعدتين بـAND عدّت تقسيمين خارج العينة، وproven_edge=true للتركيبات بس.",
  "v48_note_ar": "v48: definition_class (source/composite/ours) + 6 تركيبات kind=combo بـproven_edge. القواعد المفردة زي v47.",
- "file_revision": "v75",
+ "file_revision": "v76",
  "combo_last_fired_session": "2026-12-23",
  "combo_fires_60": 84,
  "combo_sessions_60": 37,
@@ -12681,7 +12728,7 @@
  "rename_scope_ar": "الخمسة دول definition_class = ours وعليهم اسم مدرسة. سادس ours (INTRADAY-BREAK-01) مالوش اسم مدرسة فاتساب. المركّبة السبعة أسماءها بتشاور على مدارس لأن مكوّناتها من المدارس دي فعلاً وcomponents_ar فيها «الرقم بتاعنا» — مش داخلة في التغيير.",
  "v48f_note_ar": "v48f: نفس تغيير الأسماء بس مبني على ملف اللايف (md5 28faeeef9de6142c9c370da1964c1f2d) بدل النسخة القديمة. الفرق الوحيد عن اللايف: name_ar في خمس قواعد + الحقول التوضيحية. كل العدّادات وتصنيفات ICH-01 زي اللايف بالحرف.",
  "edge_definition_fix_ar": "قبل v48g كان النص بيقول «ناقص متوسط السوق (MB 0.347)» — وده كان غلط في التوثيق: القياس بيطرح السوق المتحقق، والثابت 0.347 مش مستخدم في أي حساب. النص الغلط كان في حقل واحد على مستوى الملف (مش في أي صف) وبيقراه الـ٢٦٦ صف بالوراثة.",
- "deactivated_n": 5,
+ "deactivated_n": 4,
  "active_before_n": 109,
  "active_after_n": 27,
  "ict_review_note_ar": "v48g: تعطيل ٥ قواعد ICT ما أثبتتش حافة (السبب بأرقام المكتبة + أرقام هندسة التطبيق)، وإبقاء ICT-OB-01 وICT-MIT-01 نشطين بحقل measurement_scope_ar. أرقام قياس ٢٦/١٢ في remeasure_2026_12_26_ar بس. m24 زي ما هو — مش متشال لحد ما الباني يرد. edge_definition_ar مصحّح. صفر تغيير في أي رقم قياس أو rule_id.",
@@ -13121,5 +13168,7 @@
  },
  "v73_session_refresh_ar": "v73 = إزالة dbot من التوصية (recommends: false بسبب مكتوب) + تجديد الجلسة على شمعة 2026-12-31: symbols_today لكل قاعدة + session/for_session/bar_asof. صفر رقم قياس اتغيّر — test_edge_pct/test_t/test_n زي ما هم من جلسة القياس.",
  "v74_note_ar": "v74 = v73 بلا أي رقم قياس متغيّر. اتصلحت ٤ حقول كانت شايلة أرقام جلسة قديمة: counts_fired_29 · counts_shape · counts.active_n · symbols_today_per_rule_note_ar + generated_at. كلها محسوبة من صفوف جلسة 2026-12-31 في نفس البناء بأسانيد.",
- "v75_note_ar": "v75 = v74 + تفعيل cuph_oniel بعد تصحيح عطل موضعي (seg[lo] → .iloc[lo]) وقياس كامل: حافة +2.027 · t 4.24 · n 179 · بلاسيبو 0/200 · 5/5 سنين · أضعف سنة 2025 (+1.425). مفيش رقم قياس تاني اتغيّر."
+ "v75_note_ar": "v75 = v74 + تفعيل cuph_oniel بعد تصحيح عطل موضعي (seg[lo] → .iloc[lo]) وقياس كامل: حافة +2.027 · t 4.24 · n 179 · بلاسيبو 0/200 · 5/5 سنين · أضعف سنة 2025 (+1.425). مفيش رقم قياس تاني اتغيّر.",
+ "deactivated_list_ar": "MIN-POCKET-01 · WYCKOFF-SOS-01 · tbot · vol_spike — كلهم below_random في rule-edges (edge_excess موجب لكن تحت عتبة البوابة 1.0). التفاصيل في deactivation_ar جوه كل قاعدة.",
+ "v76_note_ar": "v76 = v75 + إيقاف ٤ قواعد حكمها below_random في rule-edges (session 2026-12-31 · Wilder/engine2): MIN-POCKET-01 (+0.912) · WYCKOFF-SOS-01 (+0.697) · tbot (+0.735) · vol_spike (+0.622). active:false و recommends:false لكلهم. صفر رقم قياس تاني اتغيّر."
 }

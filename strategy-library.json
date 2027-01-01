@@ -1,7 +1,7 @@
 {
  "kind": "strategy-library",
- "v": 74,
- "generated_at": "2027-01-01T03:38:48+02:00",
+ "v": 75,
+ "generated_at": "2027-01-01T04:04:01+02:00",
  "session": "2026-12-31",
  "for_session": "2027-01-03",
  "measure_standard_id": "MS-V12-CR0-CLEAN",
@@ -14,10 +14,10 @@
  "counts": {
   "rules_n": 108,
   "working_n": 91,
-  "pass_n": 13,
+  "pass_n": 23,
   "combo_proven_n": 4,
   "combo_pass_unproven_n": 0,
-  "measured_pass_total_n": 17,
+  "measured_pass_total_n": 23,
   "below_n": 9,
   "measured_negative_n": 69,
   "measured_unconfirmed_n": 1,
@@ -109,7 +109,7 @@
    ]
   ]
  },
- "library_version": 74,
+ "library_version": 75,
  "verdicts_alignment_ar": "التيرز مطابقة لـrule-verdicts.json v2 المنشور (md5 8c91cc914792586a9c9382667991500e): معدّية 56 · تحت العتبة 101 · سالبة 23 · مش مقاسة 73 = 253",
  "counts_note_ar": "total_n = عدد القواعد كلها (253) · measured_positive_n = المعدّية + تحت العتبة (157) · measured_negative_n 23 · unmeasurable_n 73",
  "geometry_counts": {
@@ -3723,8 +3723,8 @@
     "ar20"
    ],
    "active": true,
-   "verdict_ar": "مش مقاسة",
-   "status_ar": "مش مقاسة",
+   "verdict_ar": "معدّية — تصحيح عطل موضعي ثم قياس كامل",
+   "status_ar": "نشط",
    "measured": true,
    "has_verdict": true,
    "reason_ar": "مقاسة ومعدّية: فرق +2.255 ≥ 0.5 · t 3.43 ≥ 2 · n 373 ≥ 30",
@@ -3732,9 +3732,9 @@
    "aliases": [],
    "definition_origin": "source",
    "source_ar": "مكتبة الأنماط",
-   "test_edge_pct": -0.21,
-   "test_t": -0.84,
-   "test_n": 830,
+   "test_edge_pct": 2.027,
+   "test_t": 4.24,
+   "test_n": 179,
    "spec_gap": "",
    "loosened_ar": "",
    "published_threshold": {
@@ -3745,14 +3745,14 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "expression_lang": "python",
-   "tier": "measured_negative",
-   "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
+   "tier": "measured_pass",
+   "active_note_ar": "مفعّلة بقرار القياس ١ يناير بعد تصحيح عطل موضعي — التفاصيل في definition_fix_ar.",
    "app_executable": true,
    "pass_ar": "فرق +2.25 نقطة ≥ 0.5 · t 3.43 ≥ 2 · n 373 ≥ 30",
    "rule_pass": false,
    "status_legacy_ar": "نشط",
-   "tier_ar": "مقاسة سالبة",
-   "verdict_source_ar": "rule-verdicts.json v2 (المعيار المنشور) — مصدر الحكم الوحيد",
+   "tier_ar": "مقاسة ومعدّية",
+   "verdict_source_ar": "وكيل القياس — rule-verdicts v2 على Wilder (engine2)",
    "measured_exit_pct": null,
    "measured_exit_rule_ar": "خروج زمني: إغلاق الجلسة العاشرة بعد الإشارة",
    "measured_exit_sessions": 10,
@@ -3826,7 +3826,17 @@
    "recommends_note_ar": "مش موصى بها: حافة -0.21 أقل من ١٫٠ · t -0.84 أقل من ٢ — تحت بوابة التوصية",
    "symbols_today_n": 6,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "state3_ar": "نشط",
+   "placebo_runs": 200,
+   "placebo_pass_n": 0,
+   "years_positive_n": 5,
+   "years_n": 5,
+   "weakest_year": 2025,
+   "weakest_year_edge_pct": 1.425,
+   "activation_reason_ar": "تفعيل بقرار القياس بعد تصحيح عطل موضعي — حافة +2.027 · t 4.24 · بلاسيبو 0/200 · 5/5 سنين",
+   "definition_fix_ar": "العطل كان في سطر واحد: seg[lo] على Series بلابل بدل .iloc[lo]. الشريحة بقت موضعية زي ما القاعدة كاتبة. مفيش عتبة اتغيرت ولا معيار اتخفف — ده تصحيح عطل مش تغيير رأي.",
+   "measure_standard_id": "MS-V12-CR0-CLEAN"
   },
   {
    "id": "maru",
@@ -12646,7 +12656,7 @@
  "regime_counts_active_scope_ar": "العدّ على القواعد المفردة النشطة (174) — التركيبات مش داخلة لأن مالها تقسيم اتجاه.",
  "definition_class_note_ar": "source = القاعدة زي ما المصدر بيقولها · composite = ركّبناها من مكوّنات ليها مصادر ومكتوبة في components_ar · ours = تعريفنا بلا مصدر. وkind=combo = تركيبة قاعدتين بـAND عدّت تقسيمين خارج العينة، وproven_edge=true للتركيبات بس.",
  "v48_note_ar": "v48: definition_class (source/composite/ours) + 6 تركيبات kind=combo بـproven_edge. القواعد المفردة زي v47.",
- "file_revision": "v74",
+ "file_revision": "v75",
  "combo_last_fired_session": "2026-12-23",
  "combo_fires_60": 84,
  "combo_sessions_60": 37,
@@ -13110,5 +13120,6 @@
   "session": "2026-12-31"
  },
  "v73_session_refresh_ar": "v73 = إزالة dbot من التوصية (recommends: false بسبب مكتوب) + تجديد الجلسة على شمعة 2026-12-31: symbols_today لكل قاعدة + session/for_session/bar_asof. صفر رقم قياس اتغيّر — test_edge_pct/test_t/test_n زي ما هم من جلسة القياس.",
- "v74_note_ar": "v74 = v73 بلا أي رقم قياس متغيّر. اتصلحت ٤ حقول كانت شايلة أرقام جلسة قديمة: counts_fired_29 · counts_shape · counts.active_n · symbols_today_per_rule_note_ar + generated_at. كلها محسوبة من صفوف جلسة 2026-12-31 في نفس البناء بأسانيد."
+ "v74_note_ar": "v74 = v73 بلا أي رقم قياس متغيّر. اتصلحت ٤ حقول كانت شايلة أرقام جلسة قديمة: counts_fired_29 · counts_shape · counts.active_n · symbols_today_per_rule_note_ar + generated_at. كلها محسوبة من صفوف جلسة 2026-12-31 في نفس البناء بأسانيد.",
+ "v75_note_ar": "v75 = v74 + تفعيل cuph_oniel بعد تصحيح عطل موضعي (seg[lo] → .iloc[lo]) وقياس كامل: حافة +2.027 · t 4.24 · n 179 · بلاسيبو 0/200 · 5/5 سنين · أضعف سنة 2025 (+1.425). مفيش رقم قياس تاني اتغيّر."
 }

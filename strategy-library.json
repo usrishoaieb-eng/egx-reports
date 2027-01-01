@@ -1,7 +1,7 @@
 {
  "kind": "strategy-library",
- "v": 73,
- "generated_at": "2026-12-30T15:45:37+02:00",
+ "v": 74,
+ "generated_at": "2027-01-01T03:38:48+02:00",
  "session": "2026-12-31",
  "for_session": "2027-01-03",
  "measure_standard_id": "MS-V12-CR0-CLEAN",
@@ -109,7 +109,7 @@
    ]
   ]
  },
- "library_version": 73,
+ "library_version": 74,
  "verdicts_alignment_ar": "التيرز مطابقة لـrule-verdicts.json v2 المنشور (md5 8c91cc914792586a9c9382667991500e): معدّية 56 · تحت العتبة 101 · سالبة 23 · مش مقاسة 73 = 253",
  "counts_note_ar": "total_n = عدد القواعد كلها (253) · measured_positive_n = المعدّية + تحت العتبة (157) · measured_negative_n 23 · unmeasurable_n 73",
  "geometry_counts": {
@@ -12646,7 +12646,7 @@
  "regime_counts_active_scope_ar": "العدّ على القواعد المفردة النشطة (174) — التركيبات مش داخلة لأن مالها تقسيم اتجاه.",
  "definition_class_note_ar": "source = القاعدة زي ما المصدر بيقولها · composite = ركّبناها من مكوّنات ليها مصادر ومكتوبة في components_ar · ours = تعريفنا بلا مصدر. وkind=combo = تركيبة قاعدتين بـAND عدّت تقسيمين خارج العينة، وproven_edge=true للتركيبات بس.",
  "v48_note_ar": "v48: definition_class (source/composite/ours) + 6 تركيبات kind=combo بـproven_edge. القواعد المفردة زي v47.",
- "file_revision": "v73",
+ "file_revision": "v74",
  "combo_last_fired_session": "2026-12-23",
  "combo_fires_60": 84,
  "combo_sessions_60": 37,
@@ -12883,26 +12883,28 @@
   "VLMRA"
  ],
  "symbols_today_n": 71,
- "symbols_today_rule_ar": "symbols_today = اتحاد symbols_today لكل قاعدة نشطة على جلسة 2026-12-31 — كل سهم فايرت عليه قاعدة نشطة واحدة على الأقل. symbols_today جوه القاعدة = الرموز اللي فايرت عليها القاعدة دي على نفس الشمعة. المصدر: شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars. المستبعد: مفيش",
+ "symbols_today_rule_ar": "اتحاد الأسهم اللي فايرت عليها أي قاعدة نشطة على شمعة 2026-12-31 — ومعه symbols_today جوه كل قاعدة (الرموز اللي فايرت عليها القاعدة دي بس)",
  "universe_today_n": 230,
  "v57_note_ar": "v57 = v53 المنشورة (md5 7d19fa358b047159c12841158a241114) + تجديد الجلسة: session 2026-12-29 · for_session 2026-12-30 · session_fired لكل قاعدة نشطة على شمعة ٢٩ · symbols_today (31 سهم). صفر رقم قياس اتغيّر · صفر تصنيف اتغيّر.",
- "symbols_today_per_rule_note_ar": "symbols_today جوه القاعدة = الرموز اللي فايرت عليها القاعدة دي على شمعة 2026-12-30. مجموع أطوالهم = 156 صف (قاعدة×سهم)، موزّعين على 25 قاعدة فايرت من 37 نشطة.",
+ "symbols_today_per_rule_note_ar": "symbols_today جوه القاعدة = الرموز اللي فايرت عليها القاعدة دي على شمعة 2026-12-31. مجموع أطوالهم = 119 صف (قاعدة×سهم)، موزّعين على 8 قاعدة فايرت من 38 نشطة. الاتحاد = 71 سهم.",
  "counts_fired_29": {
-  "active_rules_n": 22,
-  "fired_rules_n": 18,
-  "no_fire_rules_n": 4,
-  "rule_symbol_rows_n": 58,
-  "symbols_today_n": 31,
-  "no_bar_symbols_n": 17,
+  "active_rules_n": 38,
+  "fired_rules_n": 8,
+  "no_fire_rules_n": 30,
+  "rule_symbol_rows_n": 119,
+  "symbols_today_n": 71,
+  "no_bar_symbols_n": 0,
   "mask_errors_n": 0,
-  "sum_check": 58
+  "sum_check": 119,
+  "session": "2026-12-31",
+  "note_ar": "اسم الحقل تاريخي (v58)؛ القيم دي محسوبة من صفوف جلسة 2026-12-31 في نفس البناء."
  },
- "source_library_md5": "fe05cdb5637b1fc2eb7aca67b6913395",
- "v58_note_ar": "v58 = v57 بالحرف + symbols_today جوه كل قاعدة نشطة (الرموز اللي فايرت عليها القاعدة على شمعة 2026-12-29) + counts_fired_29 محسوب من الصفوف في نفس البناء. صفر رقم قياس اتغيّر.",
+ "source_library_md5": "d1f77555fe9ee51097bf4f683ba9558a",
+ "v58_note_ar": "v58 = v57 بالحرف + symbols_today جوه كل قاعدة نشطة (الرموز اللي فايرت عليها القاعدة على شمعة 2026-12-31) + counts_fired_29 محسوب من الصفوف في نفس البناء. صفر رقم قياس اتغيّر.",
  "v59_note_ar": "v59 = v58 بالحرف + إرجاع الحقلين can_trigger_tab وbadge_eligible على الـ٢٢ النشطة (true) من v56. v58 كان مفقودهم (0 بدل ٢٢) بسبب سلسلة v57. صفر تغيير في أي رقم قياس أو في symbols_today.",
  "can_trigger_tab_source_ar": "من v56 (md5 80025c47ae72239dc8d704f57110476d) — الـ٢٢ النشطة كلهم true",
  "counts_shape": {
-  "active_n": 22,
+  "active_n": 38,
   "can_trigger_tab_n": 22,
   "badge_eligible_n": 22
  },
@@ -13107,5 +13109,6 @@
   "symbols_n": 71,
   "session": "2026-12-31"
  },
- "v73_session_refresh_ar": "v73 = إزالة dbot من التوصية (recommends: false بسبب مكتوب) + تجديد الجلسة على شمعة 2026-12-31: symbols_today لكل قاعدة + session/for_session/bar_asof. صفر رقم قياس اتغيّر — test_edge_pct/test_t/test_n زي ما هم من جلسة القياس."
+ "v73_session_refresh_ar": "v73 = إزالة dbot من التوصية (recommends: false بسبب مكتوب) + تجديد الجلسة على شمعة 2026-12-31: symbols_today لكل قاعدة + session/for_session/bar_asof. صفر رقم قياس اتغيّر — test_edge_pct/test_t/test_n زي ما هم من جلسة القياس.",
+ "v74_note_ar": "v74 = v73 بلا أي رقم قياس متغيّر. اتصلحت ٤ حقول كانت شايلة أرقام جلسة قديمة: counts_fired_29 · counts_shape · counts.active_n · symbols_today_per_rule_note_ar + generated_at. كلها محسوبة من صفوف جلسة 2026-12-31 في نفس البناء بأسانيد."
 }

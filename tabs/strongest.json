@@ -4,7 +4,7 @@
  "id": "strongest",
  "v": 1,
  "session": "2026-12-31",
- "generated_at": "2027-01-01T10:58:43+02:00",
+ "generated_at": "2027-01-01T11:09:02+02:00",
  "library_md5": "64e7bef10f3883227e8cf6abc67f6777",
  "target_rule_ar": "t1 = أول مقاومة حقيقية من levels-ladder.json (build 3f08f839100a) بعيدة عن الدخول ≥ ١× المخاطرة — مش أقرب مقاومة. أقرب مقاومة اسمها «مقاومة مرجعية» ومش هدف. صف مالوش t1 مستبعد من أي إحصائية أهداف.",
  "stop_rule_ar": "وقف دخول ثابت: الإغلاق − ٢٫٥×ATR14 بأرضية ٢٪ وسقف ١٢٪ (نفس باقي التابات)",
@@ -15,7 +15,8 @@
  "counts": {
   "rows_n": 6,
   "with_t1": 6,
-  "rejected_no_plan_n": 0
+  "rejected_no_plan_n": 0,
+  "max_schools_agree_n": 7
  },
  "rejected_rows": [],
  "plan_rule_ar": "كل صف لازم خطة كاملة: دخول · وقف · هدف ١ · rr",
@@ -76,7 +77,7 @@
    "is_top3": true,
    "direction": "buy",
    "direction_ar": "شراء",
-   "first_seen_at": "2027-01-01T10:58:43+02:00",
+   "first_seen_at": "2027-01-01T11:09:02+02:00",
    "first_seen_session": "2026-12-31",
    "symbol": "TAQA",
    "rr1": 1.344,
@@ -110,7 +111,32 @@
     "pattern",
     "breakout"
    ],
-   "strength_partial_ar": "مكوّنات مش متاحة النهاردة: pattern, breakout — الأوزان اتعادت على المتاح."
+   "strength_partial_ar": "مكوّنات مش متاحة النهاردة: pattern, breakout — الأوزان اتعادت على المتاح.",
+   "agreed_rules_ar": [
+    "WEIS-BACKUP-01",
+    "MURPHY-VOL-01",
+    "breakout_20",
+    "ichimoku_chikou",
+    "dtriup",
+    "AS-CN-FML-12",
+    "ONEIL-FLAT-01",
+    "darvas_box",
+    "EM-STOP-RAISE-3PCT-01",
+    "MUR-DONCH-01",
+    "GANN-NARROW-01"
+   ],
+   "rules_agree_n": 11,
+   "agreed_by_ar": [
+    "Edwards & Magee — Technical Analysis of Stock Trends (9th ed.)",
+    "Murphy — Technical Analysis of the Financial Markets (1999)",
+    "O'Neil — How to Make Money in Stocks (4th ed.)",
+    "Weiss — The Ultimate Guide to Point & Figure",
+    "غير معروفة — تعريفنا الخاص",
+    "مدرسة جان",
+    "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)"
+   ],
+   "schools_agree_n": 7,
+   "agreement_rule_ar": "عدد المدارس = عدد قيم school_ar المختلفة في قواعد المكتبة اللي فايرت وعدّت البوابة على السهم — مش عدد القواعد."
   },
   {
    "sym": "EDFM",
@@ -167,7 +193,7 @@
    "is_top3": true,
    "direction": "buy",
    "direction_ar": "شراء",
-   "first_seen_at": "2027-01-01T10:58:43+02:00",
+   "first_seen_at": "2027-01-01T11:09:02+02:00",
    "first_seen_session": "2026-12-31",
    "symbol": "EDFM",
    "rr1": 1.034,
@@ -200,7 +226,30 @@
    "strength_missing_ar": [
     "breakout"
    ],
-   "strength_partial_ar": "مكوّنات مش متاحة النهاردة: breakout — الأوزان اتعادت على المتاح."
+   "strength_partial_ar": "مكوّنات مش متاحة النهاردة: breakout — الأوزان اتعادت على المتاح.",
+   "agreed_rules_ar": [
+    "WEIS-BACKUP-01",
+    "breakout_20",
+    "ichimoku_chikou",
+    "ONEIL-BASEDEPTH-01",
+    "ONEIL-FLAT-01",
+    "darvas_box",
+    "symtri",
+    "EM-STOP-RAISE-3PCT-01",
+    "MUR-DONCH-01",
+    "BULK-PIPEB-ID-01"
+   ],
+   "rules_agree_n": 10,
+   "agreed_by_ar": [
+    "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
+    "Edwards & Magee — Technical Analysis of Stock Trends (9th ed.)",
+    "Murphy — Technical Analysis of the Financial Markets (1999)",
+    "O'Neil — How to Make Money in Stocks (4th ed.)",
+    "Weiss — The Ultimate Guide to Point & Figure",
+    "غير معروفة — تعريفنا الخاص"
+   ],
+   "schools_agree_n": 6,
+   "agreement_rule_ar": "عدد المدارس = عدد قيم school_ar المختلفة في قواعد المكتبة اللي فايرت وعدّت البوابة على السهم — مش عدد القواعد."
   },
   {
    "sym": "VALU",
@@ -255,7 +304,7 @@
    "is_top3": true,
    "direction": "buy",
    "direction_ar": "شراء",
-   "first_seen_at": "2027-01-01T10:58:43+02:00",
+   "first_seen_at": "2027-01-01T11:09:02+02:00",
    "first_seen_session": "2026-12-31",
    "symbol": "VALU",
    "rr1": 1.408,
@@ -288,88 +337,28 @@
    "strength_missing_ar": [
     "breakout"
    ],
-   "strength_partial_ar": "مكوّنات مش متاحة النهاردة: breakout — الأوزان اتعادت على المتاح."
-  },
-  {
-   "sym": "BONY",
-   "name_ar": "بنيان للتنمية والتجارة",
-   "rules": [
-    "cuph_oniel"
+   "strength_partial_ar": "مكوّنات مش متاحة النهاردة: breakout — الأوزان اتعادت على المتاح.",
+   "agreed_rules_ar": [
+    "WEIS-BACKUP-01",
+    "breakout_20",
+    "ichimoku_chikou",
+    "AS-CN-FML-12",
+    "darvas_box",
+    "EM-STOP-RAISE-3PCT-01",
+    "MUR-DONCH-01",
+    "GANN-NARROW-01"
    ],
-   "rules_n": 1,
-   "entry": 4.15,
-   "stop": 3.7947,
-   "risk_pct": 8.56,
-   "t1": 4.627,
-   "t2": 4.8,
-   "t3": null,
-   "rr": 1.343,
-   "rule_id": "cuph_oniel",
-   "rule_edge": 2.312,
-   "rule_t": 4.97,
-   "rule_n": 392,
-   "session": "2026-12-31",
-   "frame": "D",
-   "trail_stop": 3.8658,
-   "trail_rule_ar": "وقف هيكلي: آخر قاع ٢٠ جلسة − ٠٫٢٥×ATR14 · أرضية ١×ATR · سقف ٢×ATR",
-   "stop_rule_ar": "وقف دخول ثابت: الإغلاق − ٢٫٥×ATR14 بأرضية ٢٪ وسقف ١٢٪",
-   "raise_trigger_price": 4.326,
-   "stop_stage": "دخول",
-   "stop_if_peak_raised": 4.2,
-   "excluded_from_target_stats": false,
-   "stop_raise_valid": false,
-   "stop_stage_rule_ar": "رفع الوقف ٣٪: إغلاق فوق أعلى قمة ٢٠ جلسة ×١٫٠٣ → الوقف لمستوى القمة المكسورة، ومش أقل من وقف الدخول",
-   "target_1": 4.627,
-   "target_2": 4.8,
-   "price": 4.15,
-   "price_source": "quotes-lite",
-   "price_asof": "2026-12-31",
-   "price_stale": false,
-   "fired_rules": [
-    "cuph_oniel"
+   "rules_agree_n": 8,
+   "agreed_by_ar": [
+    "Edwards & Magee — Technical Analysis of Stock Trends (9th ed.)",
+    "Murphy — Technical Analysis of the Financial Markets (1999)",
+    "Weiss — The Ultimate Guide to Point & Figure",
+    "غير معروفة — تعريفنا الخاص",
+    "مدرسة جان",
+    "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)"
    ],
-   "fired_passed_n": 1,
-   "fired_negative_n": 0,
-   "tag": "مرشح",
-   "tag_reason_ar": "قاعدة واحدة على الأقل فايرت ومفيش ٢ معدّيتين",
-   "rank": 4,
-   "is_top3": false,
-   "direction": "buy",
-   "direction_ar": "شراء",
-   "first_seen_at": "2027-01-01T10:58:43+02:00",
-   "first_seen_session": "2026-12-31",
-   "symbol": "BONY",
-   "rr1": 1.343,
-   "signal": "cuph_oniel",
-   "duration": 10,
-   "duration_source_ar": "أفق القياس المنشور: ١٠ جلسات",
-   "t1_source": "levels-ladder",
-   "t2_source": "levels-ladder",
-   "t3_source": null,
-   "bar_asof": "2026-12-31",
-   "bar_asof_source_ar": "سعر المستويات = إغلاق شمعة 2026-12-31: اتأكد بمطابقة مقياس الأشرطة — ١٣١ سهم من ١٤٩ سعر السلم عندهم = إغلاق ٢٩ بعد معامل ١٠^n، وصفر سهم طابق إغلاق ٢٨. حقل bar_asof في levels-ladder.json مكتوب ٢٠٢٦-١٢-٢٨ وهو ليبل قديم.",
-   "strength": 52.9,
-   "frames_agree": 1,
-   "frames_agree_list": [
-    "D"
-   ],
-   "frames_agree_score": 33.3,
-   "volume_ratio": 2.17,
-   "volume_score": 89.7,
-   "pattern_strength": 12.9,
-   "breakout_strength": null,
-   "strength_parts": {
-    "frames": 33.3,
-    "volume": 89.7,
-    "pattern": 12.9,
-    "breakout": null
-   },
-   "strength_weights_used_ar": "frames 0.35 · volume 0.35 · pattern 0.15",
-   "strength_unmeasured_ar": "قوة النموذج وقوة الكسر مش مقاسين — داخلين بوزن أقل (٠٫١٥ لكل واحد) ومكتوبين في الصف. توافق الفريمات وحجم التداول مقاسين بوزن ٠٫٣٥ لكل واحد.",
-   "strength_missing_ar": [
-    "breakout"
-   ],
-   "strength_partial_ar": "مكوّنات مش متاحة النهاردة: breakout — الأوزان اتعادت على المتاح."
+   "schools_agree_n": 6,
+   "agreement_rule_ar": "عدد المدارس = عدد قيم school_ar المختلفة في قواعد المكتبة اللي فايرت وعدّت البوابة على السهم — مش عدد القواعد."
   },
   {
    "sym": "CICH",
@@ -420,11 +409,11 @@
    "fired_negative_n": 0,
    "tag": "مؤكد",
    "tag_reason_ar": "قاعدتين معدّيتين على الأقل ومفيش سالبة",
-   "rank": 5,
+   "rank": 4,
    "is_top3": false,
    "direction": "buy",
    "direction_ar": "شراء",
-   "first_seen_at": "2027-01-01T10:58:43+02:00",
+   "first_seen_at": "2027-01-01T11:09:02+02:00",
    "first_seen_session": "2026-12-31",
    "symbol": "CICH",
    "rr1": 1.047,
@@ -457,7 +446,118 @@
    "strength_missing_ar": [
     "breakout"
    ],
-   "strength_partial_ar": "مكوّنات مش متاحة النهاردة: breakout — الأوزان اتعادت على المتاح."
+   "strength_partial_ar": "مكوّنات مش متاحة النهاردة: breakout — الأوزان اتعادت على المتاح.",
+   "agreed_rules_ar": [
+    "WEIS-BACKUP-01",
+    "breakout_20",
+    "AS-CN-FML-12",
+    "ONEIL-BASEDEPTH-01",
+    "ONEIL-FLAT-01",
+    "darvas_box",
+    "MUR-DONCH-01",
+    "GANN-NARROW-01"
+   ],
+   "rules_agree_n": 8,
+   "agreed_by_ar": [
+    "Murphy — Technical Analysis of the Financial Markets (1999)",
+    "O'Neil — How to Make Money in Stocks (4th ed.)",
+    "Weiss — The Ultimate Guide to Point & Figure",
+    "غير معروفة — تعريفنا الخاص",
+    "مدرسة جان",
+    "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)"
+   ],
+   "schools_agree_n": 6,
+   "agreement_rule_ar": "عدد المدارس = عدد قيم school_ar المختلفة في قواعد المكتبة اللي فايرت وعدّت البوابة على السهم — مش عدد القواعد."
+  },
+  {
+   "sym": "BONY",
+   "name_ar": "بنيان للتنمية والتجارة",
+   "rules": [
+    "cuph_oniel"
+   ],
+   "rules_n": 1,
+   "entry": 4.15,
+   "stop": 3.7947,
+   "risk_pct": 8.56,
+   "t1": 4.627,
+   "t2": 4.8,
+   "t3": null,
+   "rr": 1.343,
+   "rule_id": "cuph_oniel",
+   "rule_edge": 2.312,
+   "rule_t": 4.97,
+   "rule_n": 392,
+   "session": "2026-12-31",
+   "frame": "D",
+   "trail_stop": 3.8658,
+   "trail_rule_ar": "وقف هيكلي: آخر قاع ٢٠ جلسة − ٠٫٢٥×ATR14 · أرضية ١×ATR · سقف ٢×ATR",
+   "stop_rule_ar": "وقف دخول ثابت: الإغلاق − ٢٫٥×ATR14 بأرضية ٢٪ وسقف ١٢٪",
+   "raise_trigger_price": 4.326,
+   "stop_stage": "دخول",
+   "stop_if_peak_raised": 4.2,
+   "excluded_from_target_stats": false,
+   "stop_raise_valid": false,
+   "stop_stage_rule_ar": "رفع الوقف ٣٪: إغلاق فوق أعلى قمة ٢٠ جلسة ×١٫٠٣ → الوقف لمستوى القمة المكسورة، ومش أقل من وقف الدخول",
+   "target_1": 4.627,
+   "target_2": 4.8,
+   "price": 4.15,
+   "price_source": "quotes-lite",
+   "price_asof": "2026-12-31",
+   "price_stale": false,
+   "fired_rules": [
+    "cuph_oniel"
+   ],
+   "fired_passed_n": 1,
+   "fired_negative_n": 0,
+   "tag": "مرشح",
+   "tag_reason_ar": "قاعدة واحدة على الأقل فايرت ومفيش ٢ معدّيتين",
+   "rank": 5,
+   "is_top3": false,
+   "direction": "buy",
+   "direction_ar": "شراء",
+   "first_seen_at": "2027-01-01T11:09:02+02:00",
+   "first_seen_session": "2026-12-31",
+   "symbol": "BONY",
+   "rr1": 1.343,
+   "signal": "cuph_oniel",
+   "duration": 10,
+   "duration_source_ar": "أفق القياس المنشور: ١٠ جلسات",
+   "t1_source": "levels-ladder",
+   "t2_source": "levels-ladder",
+   "t3_source": null,
+   "bar_asof": "2026-12-31",
+   "bar_asof_source_ar": "سعر المستويات = إغلاق شمعة 2026-12-31: اتأكد بمطابقة مقياس الأشرطة — ١٣١ سهم من ١٤٩ سعر السلم عندهم = إغلاق ٢٩ بعد معامل ١٠^n، وصفر سهم طابق إغلاق ٢٨. حقل bar_asof في levels-ladder.json مكتوب ٢٠٢٦-١٢-٢٨ وهو ليبل قديم.",
+   "strength": 52.9,
+   "frames_agree": 1,
+   "frames_agree_list": [
+    "D"
+   ],
+   "frames_agree_score": 33.3,
+   "volume_ratio": 2.17,
+   "volume_score": 89.7,
+   "pattern_strength": 12.9,
+   "breakout_strength": null,
+   "strength_parts": {
+    "frames": 33.3,
+    "volume": 89.7,
+    "pattern": 12.9,
+    "breakout": null
+   },
+   "strength_weights_used_ar": "frames 0.35 · volume 0.35 · pattern 0.15",
+   "strength_unmeasured_ar": "قوة النموذج وقوة الكسر مش مقاسين — داخلين بوزن أقل (٠٫١٥ لكل واحد) ومكتوبين في الصف. توافق الفريمات وحجم التداول مقاسين بوزن ٠٫٣٥ لكل واحد.",
+   "strength_missing_ar": [
+    "breakout"
+   ],
+   "strength_partial_ar": "مكوّنات مش متاحة النهاردة: breakout — الأوزان اتعادت على المتاح.",
+   "agreed_rules_ar": [
+    "cuph_oniel"
+   ],
+   "rules_agree_n": 1,
+   "agreed_by_ar": [
+    "غير معروفة — تعريفنا الخاص"
+   ],
+   "schools_agree_n": 1,
+   "agreement_rule_ar": "عدد المدارس = عدد قيم school_ar المختلفة في قواعد المكتبة اللي فايرت وعدّت البوابة على السهم — مش عدد القواعد."
   },
   {
    "sym": "ISPH",
@@ -505,7 +605,7 @@
    "is_top3": false,
    "direction": "buy",
    "direction_ar": "شراء",
-   "first_seen_at": "2027-01-01T10:58:43+02:00",
+   "first_seen_at": "2027-01-01T11:09:02+02:00",
    "first_seen_session": "2026-12-31",
    "symbol": "ISPH",
    "rr1": 1.389,
@@ -538,12 +638,21 @@
    "strength_missing_ar": [
     "breakout"
    ],
-   "strength_partial_ar": "مكوّنات مش متاحة النهاردة: breakout — الأوزان اتعادت على المتاح."
+   "strength_partial_ar": "مكوّنات مش متاحة النهاردة: breakout — الأوزان اتعادت على المتاح.",
+   "agreed_rules_ar": [
+    "cuph_oniel"
+   ],
+   "rules_agree_n": 1,
+   "agreed_by_ar": [
+    "غير معروفة — تعريفنا الخاص"
+   ],
+   "schools_agree_n": 1,
+   "agreement_rule_ar": "عدد المدارس = عدد قيم school_ar المختلفة في قواعد المكتبة اللي فايرت وعدّت البوابة على السهم — مش عدد القواعد."
   }
  ],
  "generator": "mk_all_tabs.py",
- "generator_md5": "0b0eb18ce546bfa5383fca1f4cf66b8c",
- "generated_by_run_at": "2027-01-01T10:58:43+02:00",
+ "generator_md5": "dc81ab41c7245ffff1bab58d656a0a2a",
+ "generated_by_run_at": "2027-01-01T11:09:02+02:00",
  "schema_ar": "كل صف: direction · direction_ar · entry · excluded_from_target_stats · fired_negative_n · fired_passed_n · fired_rules · first_seen_at · first_seen_session · frame · is_top3 · name_ar · price · price_asof · price_source · price_stale · raise_trigger_price · rank · risk_pct · rr · rule_edge · rule_id · rule_n · rule_t · rules · rules_n · session · stop · stop_if_peak_raised · stop_raise_valid · stop_rule_ar · stop_stage · stop_stage_rule_ar · sym · t1 · t2 · t3 · tag · tag_reason_ar · target_1 · target_2 · trail_rule_ar · trail_stop",
  "for_session": "2027-01-03",
  "reference_md5": "291116507103363373758fe40ad568e3",
@@ -645,9 +754,10 @@
  "weekly_union_n": 7,
  "weekly_union_source_ar": "weekly-picks (تابي) + weekly-portfolio (كارت الأسبوع المنشور)",
  "dup_rule_ar": "قاعدة المالك ٢٤/١٢: مفيش سهم في تابين — اللي في الأسبوعي يروح تاب الأسبوع بس. الاستثناء على strongest من اتحاد weekly-picks ∪ weekly-portfolio. مفيش توسيع للقايمة لتعويض اللي اتشال.",
- "rank_by": "strength_desc",
- "rank_field": "strength",
- "rank_rule_ar": "الترتيب: رقم القوة تنازليًا (٠–١٠٠)، والتعادل بالرمز أبجديًا.",
+ "rank_by": "schools_agree_desc",
+ "rank_field": "schools_agree_n",
+ "rank_rule_ar": "الترتيب: عدد المدارس المستقلة اللي اتفقت على السهم تنازليًا (schools_agree_n)، وبعدها عدد القواعد المعدّية (rules_agree_n)، وبعدها حافة أقوى قاعدة. كل صف بيقول مين اتفق عليه في agreed_by_ar. الحد الأقصى ١٠ صفوف — لو أقل، يطلع اللي عدّى بس، مفيش حشو.",
+ "agreement_definition_ar": "مدرسة = قيمة school_ar في استراتيجية المكتبة. قاعدتين من نفس المدرسة = صوت واحد.",
  "strength_formula_ar": "strength (٠–١٠٠) = مجموع مرجّح: توافق الفريمات ٠٫٣٥ (نسبة الفريمات اللي فيها السهم من الفريمات المتاحة) · حجم التداول ٠٫٣٥ (قيمة تداول آخر جلسة ÷ متوسط ٢٠ جلسة، سقف عند ٢× = ١٠٠) · قوة النموذج ٠٫١٥ (مش مقاسة) · قوة الكسر ٠٫١٥ (مش مقاسة). أي مكوّن مش متاح = null والأوزان تتعاد على المتاح.",
  "strength_weights_ar": {
   "frames_agree": 0.35,

@@ -1,7 +1,7 @@
 {
  "kind": "strategy-library",
- "v": 82,
- "generated_at": "2027-01-01T04:44:26+02:00",
+ "v": 84,
+ "generated_at": "2027-01-01T05:08:40+02:00",
  "session": "2026-12-31",
  "for_session": "2027-01-03",
  "measure_standard_id": "MS-V12-CR0-CLEAN",
@@ -12,21 +12,29 @@
  "n_definition_ar": "n = عدد الصفقات غير المتراكبة (صفقة واحدة لكل قاعدة لكل سهم حتى نهاية نافذة الحجز ١٠ جلسات)؛ signals_n = كل الإشارات قبل شيل التراكب.",
  "note_ar": "٢٥٢ قاعدة كلهم active=true بقرار المالك. الجودة في tier مش في active: ١٥١ موجبة مقاسة · ١٥ سالبة مقاسة · ٨٦ بلا رقم. test_edge_pct/test_n/test_t زي ما هم، وmeasured زي ما هو.",
  "counts": {
-  "rules_n": 132,
-  "working_n": 91,
+  "rules_n": 131,
   "pass_n": 28,
-  "combo_proven_n": 4,
-  "combo_pass_unproven_n": 0,
-  "measured_pass_total_n": 28,
-  "below_n": 9,
-  "measured_negative_n": 69,
-  "measured_unconfirmed_n": 1,
+  "below_n": 14,
+  "measured_negative_n": 67,
+  "not_implementable_n": 6,
+  "unmeasured_n": 0,
   "tier_hold_n": 2,
-  "unmeasurable_n": 5,
-  "duplicates_n": 13,
+  "measured_unconfirmed_n": 1,
+  "no_tier_n": 0,
+  "duplicate_n": 13,
+  "duplicates_n": 14,
   "active_n": 37,
-  "symbols_today_n": 71,
-  "recommends_n": 16
+  "active_nondedup_n": 36,
+  "combo_n": 6,
+  "recommends_n": 16,
+  "school_filled_n": 131,
+  "unsourced_n": 82,
+  "unique_signal_fingerprints_n": 106,
+  "symbols_today_n": 40,
+  "pass_gated_n": 18,
+  "gate_unverified_n": 10,
+  "conflict_n": 3,
+  "pass_note_ar": "pass_n = كل measured_pass (٢٨). اللي بيعدّي فعلًا = pass_gated_n (١٨) بعد شيل الـ١٠ اللي gate_unverified."
  },
  "expression_note_ar": "الـ١٤ نشط كلهم تعبير Python تنفيذي بشكل def _r_X(df) على أعمدة CTX — مفيش نص عربي في expression.",
  "tier_definition_ar": "tier (حصري): measured_pass = الفرق ≥ 0.5 نقطة و t ≥ 2 و n ≥ 30 — دي اللي تدخل التابات. measured_below = مقاسة وموجبة بس تحت العتبة، بتفضل بكل أرقامها وسبب عدم عبورها في below_reason_ar. measured_negative = الفرق سالب. unmeasurable = مفيش قياس. مفيش رقم اتغيّر في النشرة دي — التقطيع بس.",
@@ -280,7 +288,8 @@
     "session": "2026-12-31",
     "source": "rule-edges.json 2027-01-01T03:48:47+02:00"
    },
-   "deactivated_at": "2027-01-01T04:15:32+02:00"
+   "deactivated_at": "2027-01-01T04:15:32+02:00",
+   "school_ar": "Wyckoff — طريقة وايكوف (تجميع/توزيع)"
   },
   {
    "id": "WEIS-BACKUP-01",
@@ -398,7 +407,10 @@
     "runs": 2,
     "reason_ar": "الحافة الخام غير موجبة في الفضاءين · الحافة بعد شطب أفضل ١٪ غير موجبة (USD -1.16 · EGP -1.23) · t أقل من ٢ (USD -2.75 · EGP -3.74) · نصف زمني سالب (USD) · نصف زمني سالب (EGP)"
    },
-   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها."
+   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
+   "school_ar": "Weiss — The Ultimate Guide to Point & Figure",
+   "gate_unverified": true,
+   "gate_unverified_reason_ar": "حافتها 0.539 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد."
   },
   {
    "id": "MURPHY-VOL-01",
@@ -517,7 +529,8 @@
     "runs": 2,
     "reason_ar": "الحافة الخام غير موجبة في الفضاءين · الحافة بعد شطب أفضل ١٪ غير موجبة (USD -0.96 · EGP -1.00) · t أقل من ٢ (USD -1.61 · EGP -1.78) · نصف زمني سالب (USD) · نصف زمني سالب (EGP)"
    },
-   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها."
+   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
+   "school_ar": "Murphy — Technical Analysis of the Financial Markets (1999)"
   },
   {
    "id": "ONEIL-S-01",
@@ -631,7 +644,10 @@
     "runs": 2,
     "reason_ar": "الحافة الخام غير موجبة في الفضاءين · الحافة بعد شطب أفضل ١٪ غير موجبة (USD -1.03 · EGP -1.14) · t أقل من ٢ (USD -1.96 · EGP -2.73) · نصف زمني سالب (USD) · نصف زمني سالب (EGP)"
    },
-   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها."
+   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
+   "school_ar": "O'Neil — How to Make Money in Stocks (4th ed.)",
+   "gate_unverified": true,
+   "gate_unverified_reason_ar": "حافتها 0.756 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد."
   },
   {
    "id": "MIN-CHEAT-01",
@@ -770,7 +786,8 @@
     "runs": 2,
     "reason_ar": "الحافة الخام غير موجبة في الفضاءين · الحافة بعد شطب أفضل ١٪ غير موجبة (USD -0.90 · EGP -0.90) · t أقل من ٢ (USD -1.48 · EGP -1.78) · نصف زمني سالب (USD) · نصف زمني سالب (EGP)"
    },
-   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها."
+   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
+   "school_ar": "Minervini — Trade Like a Stock Market Wizard"
   },
   {
    "id": "WEIN-BREAKOUT-01",
@@ -888,7 +905,10 @@
     "runs": 2,
     "reason_ar": "الحافة الخام غير موجبة في الفضاءين · الحافة بعد شطب أفضل ١٪ غير موجبة (USD 0.94 · EGP -1.05) · t أقل من ٢ (USD 4.98 · EGP -1.80) · نصف زمني سالب (EGP)"
    },
-   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها."
+   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
+   "school_ar": "Weinstein — Secrets for Profiting in Bull and Bear Markets",
+   "gate_unverified": true,
+   "gate_unverified_reason_ar": "حافتها 0.881 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد."
   },
   {
    "id": "MIN-POCKET-01",
@@ -1022,7 +1042,8 @@
     "session": "2026-12-31",
     "source": "rule-edges.json 2027-01-01T03:48:47+02:00"
    },
-   "deactivated_at": "2027-01-01T04:15:32+02:00"
+   "deactivated_at": "2027-01-01T04:15:32+02:00",
+   "school_ar": "Minervini — Trade Like a Stock Market Wizard"
   },
   {
    "id": "BROOKS-SECONDENTRY-01",
@@ -1141,7 +1162,8 @@
     "runs": 2,
     "reason_ar": "الحافة الخام غير موجبة في الفضاءين · الحافة بعد شطب أفضل ١٪ غير موجبة (USD -1.15 · EGP -0.72) · t أقل من ٢ (USD -1.51 · EGP -0.31) · نصف زمني سالب (USD) · نصف زمني سالب (EGP)"
    },
-   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها."
+   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
+   "school_ar": "Brooks — Reading Price Charts Bar by Bar"
   },
   {
    "id": "breakout_20",
@@ -1276,7 +1298,9 @@
     "runs": 2,
     "reason_ar": "الحافة الخام غير موجبة في الفضاءين · الحافة بعد شطب أفضل ١٪ غير موجبة (USD -1.01 · EGP -1.01) · t أقل من ٢ (USD -2.11 · EGP -2.17) · نصف زمني سالب (USD) · نصف زمني سالب (EGP)"
    },
-   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها."
+   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "ma_cross_20_50",
@@ -1387,7 +1411,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "pullback_resume",
@@ -1507,7 +1533,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "vol_spike",
@@ -1646,7 +1674,9 @@
     "verdict": "below_random",
     "session": "2026-12-31",
     "source": "rule-edges.json 2027-01-01T03:48:47+02:00"
-   }
+   },
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "near_52w_high",
@@ -1780,7 +1810,11 @@
    },
    "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
    "recommends_before": true,
-   "recommends_note_ar": "مش موصى بها: حافة 0.757 أقل من ١٫٠ — تحت بوابة التوصية"
+   "recommends_note_ar": "مش موصى بها: حافة 0.757 أقل من ١٫٠ — تحت بوابة التوصية",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true,
+   "gate_unverified": true,
+   "gate_unverified_reason_ar": "حافتها 0.757 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد."
   },
   {
    "id": "gap_hold",
@@ -1888,7 +1922,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "ma_stack",
@@ -2026,7 +2062,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "hammer",
@@ -2147,7 +2185,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "kasr_55",
@@ -2265,7 +2305,11 @@
    },
    "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
    "recommends_before": true,
-   "recommends_note_ar": "مش موصى بها: حافة 0.923 أقل من ١٫٠ — تحت بوابة التوصية"
+   "recommends_note_ar": "مش موصى بها: حافة 0.923 أقل من ١٫٠ — تحت بوابة التوصية",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true,
+   "gate_unverified": true,
+   "gate_unverified_reason_ar": "حافتها 0.923 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد."
   },
   {
    "id": "three_soldiers",
@@ -2395,7 +2439,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "oversold_rsi30",
@@ -2504,7 +2550,9 @@
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
-   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "pivot_floor",
@@ -2660,7 +2708,9 @@
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
-   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "pivot_camarilla",
@@ -2850,7 +2900,9 @@
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
-   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "pivot_woodie",
@@ -3013,7 +3065,9 @@
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
-   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "ichimoku_chikou",
@@ -3139,7 +3193,9 @@
     "runs": 2,
     "reason_ar": "الحافة الخام غير موجبة في الفضاءين · الحافة بعد شطب أفضل ١٪ غير موجبة (USD -0.75 · EGP -1.15) · t أقل من ٢ (USD -0.61 · EGP -3.35) · نصف زمني سالب (USD) · نصف زمني سالب (EGP)"
    },
-   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها."
+   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "vcp_dryup_pivot",
@@ -3264,7 +3320,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "livermore_pivot_50h",
@@ -3387,7 +3445,9 @@
     "runs": 2,
     "reason_ar": "عدّى كل البوابات"
    },
-   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي"
+   "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "wyckoff_spring_20",
@@ -3496,7 +3556,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "breakout_atr_high",
@@ -3624,7 +3686,9 @@
    "recommends_note_ar": "مش موصى بها: حافة 0.423 أقل من ١٫٠ · t 1.23 أقل من ٢ — تحت بوابة التوصية",
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "dtriup",
@@ -3737,13 +3801,15 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "cuph_oniel",
    "name_ar": "كوب بمقبض ، مقبض 8-12% وميل ≤ +2%",
    "condition_ar": "كوب U بعمق ≥10% وقمتين متقاربتين ≤10% ثم اختراق، والمقبض عمقه 8-12% وميله ≤ +2%",
-   "expression": "def _r_CUPH(df):\n    X=CTX(df); c=X['c']; h=X['h']; l=X['l']; n=len(c); out=np.zeros(n,bool)\n    for i in range(60,n):\n        seg=c[i-50:i+1]; lo=int(np.argmin(seg))\n        if lo<10 or lo>40: continue\n        left=float(seg[:lo].max()); right=float(seg[lo:].max())\n        if left<=0 or right<=0: continue\n        depth=(max(left,right)-seg[lo])/max(left,right)*100\n        if not (depth>=10 and c[i]>right*0.99 and abs(left-right)/max(left,right)<=0.10): continue\n        for w in (5,8,10,15):\n            if i-w+1<0: continue\n            hh_=float(h[i-w+1:i+1].max()); ll_=float(l[i-w+1:i+1].min())\n            if hh_<=0 or ll_<=0: continue\n            dep=(hh_-ll_)/hh_*100; sl=(float(c[i])-float(c[i-w+1]))/float(c[i-w+1])*100\n            if 8.0<=dep<=12.0 and sl<=2.0: out[i]=True; break\n    return out",
+   "expression": "def _r_CUPH(df):\n    X=CTX(df); c=X['c']; h=X['h']; l=X['l']; n=len(c); out=np.zeros(n,bool)\n    for i in range(60,n):\n        seg=np.asarray(c,float)[i-50:i+1]; lo=int(np.argmin(seg))\n        if lo<10 or lo>40: continue\n        left=float(seg[:lo].max()); right=float(seg[lo:].max())\n        if left<=0 or right<=0: continue\n        depth=(max(left,right)-seg[lo])/max(left,right)*100\n        if not (depth>=10 and c[i]>right*0.99 and abs(left-right)/max(left,right)<=0.10): continue\n        for w in (5,8,10,15):\n            if i-w+1<0: continue\n            hh_=float(h[i-w+1:i+1].max()); ll_=float(l[i-w+1:i+1].min())\n            if hh_<=0 or ll_<=0: continue\n            dep=(hh_-ll_)/hh_*100; sl=(float(c[i])-float(c[i-w+1]))/float(c[i-w+1])*100\n            if 8.0<=dep<=12.0 and sl<=2.0: out[i]=True; break\n    return out",
    "columns_used": [
     "close",
     "high",
@@ -3870,8 +3936,10 @@
    "weakest_year": 2025,
    "weakest_year_edge_pct": 1.425,
    "activation_reason_ar": "تفعيل بقرار القياس بعد تصحيح عطل موضعي — حافة +2.027 · t 4.24 · بلاسيبو 0/200 · 5/5 سنين",
-   "definition_fix_ar": "العطل كان في سطر واحد: seg[lo] على Series بلابل بدل .iloc[lo]. الشريحة بقت موضعية زي ما القاعدة كاتبة. مفيش عتبة اتغيرت ولا معيار اتخفف — ده تصحيح عطل مش تغيير رأي.",
-   "measure_standard_id": "MS-V12-CR0-CLEAN"
+   "definition_fix_ar": "العطل كان في سطر واحد: seg[lo] على Series بلابل بدل .iloc[lo]. الشريحة بقت موضعية زي ما القاعدة كاتبة. مفيش عتبة اتغيرت ولا معيار اتخفف — ده تصحيح عطل مش تغيير رأي. | 2027-01-01: seg[lo] على pandas Series كان label lookup → KeyError: 13. صار np.asarray(c,float)[i-50:i+1].",
+   "measure_standard_id": "MS-V12-CR0-CLEAN",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "maru",
@@ -4008,7 +4076,11 @@
    },
    "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
    "recommends_before": true,
-   "recommends_note_ar": "مش موصى بها: حافة 0.592 أقل من ١٫٠ — تحت بوابة التوصية"
+   "recommends_note_ar": "مش موصى بها: حافة 0.592 أقل من ١٫٠ — تحت بوابة التوصية",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true,
+   "gate_unverified": true,
+   "gate_unverified_reason_ar": "حافتها 0.592 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد."
   },
   {
    "id": "beng",
@@ -4116,7 +4188,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "flag",
@@ -4210,7 +4284,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "tallnarrow",
@@ -4322,7 +4398,9 @@
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
-   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "barr",
@@ -4417,7 +4495,9 @@
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
-   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "AS-JP-SHB-S34",
@@ -4531,7 +4611,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-JP-SHB-S48",
@@ -4658,7 +4740,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-JP-SHB-G54",
@@ -4752,7 +4836,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-JP-SHB-G59",
@@ -4870,7 +4956,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-JP-SHB-G65",
@@ -4987,7 +5075,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-JP-SHB-G69",
@@ -5081,7 +5171,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-JP-SHB-G81",
@@ -5198,7 +5290,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-JP-SHB-G87",
@@ -5306,7 +5400,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-CN-FML-12",
@@ -5417,7 +5513,9 @@
    "recommends": true,
    "expression_selfcontained_v65_ar": "تعبير DSL اتحوّل لدالة بايثون مستقلة — مفيش اعتماد على هيلبر خارجي",
    "recommends_before": null,
-   "recommends_note_ar": "موصى بها: حافة 1.864 ≥ ١ و t 6.21 ≥ ٢ · الحقل كان فاضي (null) ومفيش قرار مالك بيمنع التوصية"
+   "recommends_note_ar": "موصى بها: حافة 1.864 ≥ ١ و t 6.21 ≥ ٢ · الحقل كان فاضي (null) ومفيش قرار مالك بيمنع التوصية",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-CN-FML-13",
@@ -5529,7 +5627,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-JP-ICH-01",
@@ -5771,7 +5871,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-JP-ICH-03",
@@ -5932,7 +6034,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-JP-ICH-04",
@@ -6127,7 +6231,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-JP-ICH-05",
@@ -6290,7 +6396,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-JP-ICH-06",
@@ -6418,7 +6526,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-JP-ICH-07",
@@ -6609,7 +6719,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-JP-SHN-01",
@@ -6728,7 +6840,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-JP-SHN-02",
@@ -6844,7 +6958,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-JP-SHN-03",
@@ -6952,7 +7068,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-JP-SAK-01",
@@ -7072,7 +7190,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-JP-SAK-02",
@@ -7198,7 +7318,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-JP-SAK-04",
@@ -7335,7 +7457,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-CN-LIM-01",
@@ -7442,7 +7566,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-CN-LIM-05",
@@ -7574,7 +7700,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-CN-QLT-04",
@@ -7685,7 +7813,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-CN-1TO2-02",
@@ -7791,7 +7921,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-CN-AUC-01",
@@ -7896,7 +8028,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-KR-OVR-01",
@@ -8008,7 +8142,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-TW-LIB-01",
@@ -8187,7 +8323,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-CN-FML-01",
@@ -8327,7 +8465,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-CN-FML-02",
@@ -8471,7 +8611,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "AS-JP-DAY-01",
@@ -8618,7 +8760,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "مسح آسيا ١١٣ — لابل بلا كتاب ولا صفحة (unsourced)",
+   "unsourced": true
   },
   {
    "id": "WILD-PSAR-ENTRY-01",
@@ -8717,7 +8861,8 @@
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
-   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
+   "school_ar": "Wilder — New Concepts in Technical Trading Systems (1978)"
   },
   {
    "id": "ONEIL-BASEDEPTH-01",
@@ -8841,7 +8986,10 @@
     "reason_ar": "عدّى كل البوابات"
    },
    "recommends_before": true,
-   "recommends_note_ar": "مش موصى بها: حافة 0.694 أقل من ١٫٠ — تحت بوابة التوصية"
+   "recommends_note_ar": "مش موصى بها: حافة 0.694 أقل من ١٫٠ — تحت بوابة التوصية",
+   "school_ar": "O'Neil — How to Make Money in Stocks (4th ed.)",
+   "gate_unverified": true,
+   "gate_unverified_reason_ar": "حافتها 0.694 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد."
   },
   {
    "id": "ONEIL-FLAT-01",
@@ -8964,7 +9112,10 @@
     "reason_ar": "عدّى كل البوابات"
    },
    "recommends_before": true,
-   "recommends_note_ar": "مش موصى بها: حافة 0.542 أقل من ١٫٠ — تحت بوابة التوصية"
+   "recommends_note_ar": "مش موصى بها: حافة 0.542 أقل من ١٫٠ — تحت بوابة التوصية",
+   "school_ar": "O'Neil — How to Make Money in Stocks (4th ed.)",
+   "gate_unverified": true,
+   "gate_unverified_reason_ar": "حافتها 0.542 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد."
   },
   {
    "id": "harmonic_gartley",
@@ -9050,7 +9201,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "harmonic_bat",
@@ -9136,7 +9289,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "harmonic_butterfly",
@@ -9222,7 +9377,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "harmonic_crab",
@@ -9307,7 +9464,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "harmonic_deep_crab",
@@ -9393,7 +9552,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "harmonic_shark",
@@ -9479,7 +9640,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "harmonic_cypher",
@@ -9565,7 +9728,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "harmonic_five0",
@@ -9651,7 +9816,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "darvas_box",
@@ -9796,7 +9963,9 @@
     "runs": 2,
     "reason_ar": "الحافة الخام غير موجبة في الفضاءين · الحافة بعد شطب أفضل ١٪ غير موجبة (USD -1.00 · EGP -1.00) · t أقل من ٢ (USD -2.35 · EGP -2.58) · نصف زمني سالب (USD) · نصف زمني سالب (EGP)"
    },
-   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها."
+   "context_only_ar": "تأكيد وسياق: بتترسم على الشارت وبتتحسب في rules_checked — مش بتطلّع توصية لوحدها.",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "nr7_breakout",
@@ -9891,7 +10060,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "turtle_soup",
@@ -9983,7 +10154,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "two_b_reversal",
@@ -10075,7 +10248,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "island_reversal",
@@ -10168,7 +10343,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "elliott_impulse",
@@ -10271,7 +10448,9 @@
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
-   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "elliott_zigzag_abc",
@@ -10362,7 +10541,10 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true,
+   "conflict_ar": "قياس المكتبة -1.122 (t -2.85 · n 526) مقابل وكيل القياس -1.465 — نفس الاتجاه، الحجم مختلف. المسجّل هو رقم المكتبة."
   },
   {
    "id": "WILD_RTS_HBOP",
@@ -10491,7 +10673,8 @@
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
-   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
+   "school_ar": "Wilder — New Concepts in Technical Trading Systems (1978)"
   },
   {
    "id": "ICT-BOS-01",
@@ -10670,7 +10853,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)",
+   "conflict_ar": "قراءتين متضادتين على نفس القاعدة: المكتبة -0.180 (t -2.12) مقابل وكيل القياس +0.930 (t 5.65) — إشارة معاكسة مش فرق حجم. التصنيف مايتغيّرش لحد ما القياسين يتصالحوا."
   },
   {
    "id": "ICT-CHOCH-01",
@@ -10840,7 +11025,9 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)",
+   "conflict_ar": "قراءتين متضادتين على نفس القاعدة: المكتبة -0.235 (t -2.12) مقابل وكيل القياس +0.896 (t 4.89) — إشارة معاكسة مش فرق حجم. التصنيف مايتغيّرش لحد ما القياسين يتصالحوا."
   },
   {
    "id": "ICT-SWEEP-01",
@@ -10998,7 +11185,8 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)"
   },
   {
    "id": "ICT-FVG-01",
@@ -11165,7 +11353,8 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)"
   },
   {
    "id": "ICT-OB-01",
@@ -11346,7 +11535,10 @@
     "reason_ar": "عدّى كل البوابات"
    },
    "recommends_before": true,
-   "recommends_note_ar": "مش موصى بها: حافة 0.979 أقل من ١٫٠ — تحت بوابة التوصية"
+   "recommends_note_ar": "مش موصى بها: حافة 0.979 أقل من ١٫٠ — تحت بوابة التوصية",
+   "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)",
+   "gate_unverified": true,
+   "gate_unverified_reason_ar": "حافتها 0.979 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد."
   },
   {
    "id": "ICT-MIT-01",
@@ -11524,7 +11716,8 @@
     "runs": 2,
     "reason_ar": "عدّى كل البوابات"
    },
-   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
+   "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)"
   },
   {
    "id": "ICT-PD-01",
@@ -11686,7 +11879,8 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "school_ar": "ICT / SMC — مفاهيم المؤسسات (مصدر غير منشور ككتاب)"
   },
   {
    "id": "CMB-01",
@@ -11767,7 +11961,14 @@
    "symbols_today": [],
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "basis": "combo",
+   "combo_of": [
+    "AS-CN-FML-12",
+    "breakout_atr_high"
+   ],
+   "combo_note_ar": "حافة من تركيبة AND: AS-CN-FML-12 + breakout_atr_high — مش تعبير واحد.",
+   "school_ar": "تركيبة من قواعد المكتبة"
   },
   {
    "id": "CMB-02",
@@ -11856,7 +12057,14 @@
    "measurement_gap_ar": "مش داخلة القياس — تعريفها فاضي — مش قابلة للقياس",
    "recommends": true,
    "recommends_before": null,
-   "recommends_note_ar": "موصى بها: حافة 3.509 ≥ ١ و t 9.38 ≥ ٢ · الحقل كان فاضي (null) ومفيش قرار مالك بيمنع التوصية"
+   "recommends_note_ar": "موصى بها: حافة 3.509 ≥ ١ و t 9.38 ≥ ٢ · الحقل كان فاضي (null) ومفيش قرار مالك بيمنع التوصية",
+   "basis": "combo",
+   "combo_of": [
+    "AS-CN-FML-12",
+    "maru"
+   ],
+   "combo_note_ar": "حافة من تركيبة AND: AS-CN-FML-12 + maru — مش تعبير واحد. الفيد يوصفها basis=combo مش no_expression.",
+   "school_ar": "تركيبة من قواعد المكتبة"
   },
   {
    "id": "CMB-03",
@@ -11941,7 +12149,14 @@
    "measurement_gap_ar": "مش داخلة القياس — تعريفها فاضي — مش قابلة للقياس",
    "recommends": true,
    "recommends_before": null,
-   "recommends_note_ar": "موصى بها: حافة 4.437 ≥ ١ و t 5.49 ≥ ٢ · الحقل كان فاضي (null) ومفيش قرار مالك بيمنع التوصية"
+   "recommends_note_ar": "موصى بها: حافة 4.437 ≥ ١ و t 5.49 ≥ ٢ · الحقل كان فاضي (null) ومفيش قرار مالك بيمنع التوصية",
+   "basis": "combo",
+   "combo_of": [
+    "breakout_atr_high",
+    "maru"
+   ],
+   "combo_note_ar": "حافة من تركيبة AND: breakout_atr_high + maru — مش تعبير واحد. الفيد يوصفها basis=combo مش no_expression.",
+   "school_ar": "تركيبة من قواعد المكتبة"
   },
   {
    "id": "CMB-04",
@@ -12026,7 +12241,14 @@
    "measurement_gap_ar": "مش داخلة القياس — تعريفها فاضي — مش قابلة للقياس",
    "recommends": true,
    "recommends_before": null,
-   "recommends_note_ar": "موصى بها: حافة 4.198 ≥ ١ و t 7.14 ≥ ٢ · الحقل كان فاضي (null) ومفيش قرار مالك بيمنع التوصية"
+   "recommends_note_ar": "موصى بها: حافة 4.198 ≥ ١ و t 7.14 ≥ ٢ · الحقل كان فاضي (null) ومفيش قرار مالك بيمنع التوصية",
+   "basis": "combo",
+   "combo_of": [
+    "AS-CN-FML-12",
+    "livermore_pivot_50h"
+   ],
+   "combo_note_ar": "حافة من تركيبة AND: AS-CN-FML-12 + livermore_pivot_50h — مش تعبير واحد. الفيد يوصفها basis=combo مش no_expression.",
+   "school_ar": "تركيبة من قواعد المكتبة"
   },
   {
    "id": "CMB-05",
@@ -12101,7 +12323,14 @@
    "unmeasured_note_ar": "مفيش رقم قياس لسه — مش صفر ومش موقوفة",
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "basis": "combo",
+   "combo_of": [
+    "AS-CN-FML-12",
+    "ICT-OB-01"
+   ],
+   "combo_note_ar": "حافة من تركيبة AND: AS-CN-FML-12 + ICT-OB-01 — مش تعبير واحد.",
+   "school_ar": "تركيبة من قواعد المكتبة"
   },
   {
    "id": "CMB-06",
@@ -12177,7 +12406,14 @@
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
-   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)"
+   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
+   "basis": "combo",
+   "combo_of": [
+    "ICT-MIT-01",
+    "ICT-OB-01"
+   ],
+   "combo_note_ar": "حافة من تركيبة AND: ICT-MIT-01 + ICT-OB-01 — مش تعبير واحد.",
+   "school_ar": "تركيبة من قواعد المكتبة"
   },
   {
    "id": "tbot",
@@ -12230,7 +12466,9 @@
     "session": "2026-12-31",
     "source": "rule-edges.json 2027-01-01T03:48:47+02:00"
    },
-   "deactivated_at": "2027-01-01T04:15:32+02:00"
+   "deactivated_at": "2027-01-01T04:15:32+02:00",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "donchian_20",
@@ -12276,7 +12514,13 @@
    "recommends_before": true,
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars"
+   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
+   "duplicate_of": "MUR-DONCH-01",
+   "duplicate_note_ar": "نفس n 1250 وedge_excess 1.480 ونفس ١٦ سهم بالحرف على 2026-12-31 — MUR-DONCH-01 الأصل، donchian_20 الاسم القديم.",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true,
+   "gate_unverified": true,
+   "gate_unverified_reason_ar": "حافتها 0.993 تحت حد البوابة 1.0 — أرقامها محسوبة بلا تباعد، والتباعد لسه بيتحسم. ممنوعة من أي عدّاد pass ومن أي فلتر توصية؛ تيرها مايتغيّرش لحد القياس الموحّد."
   },
   {
    "id": "dbot",
@@ -12324,7 +12568,9 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "deactivation_ar": "إيقاف: القاعدة معرّفة ونشطة لكن تعبيرها مش إشارة قابلة للتنفيذ على الشموع — مستحيل تتقاس بالكود الحالي. مينفعش تبقى نشطة ولا توصي لحد ما تعريفها يتصلح.",
-   "deactivated_at": "2027-01-01T04:34:00+02:00"
+   "deactivated_at": "2027-01-01T04:34:00+02:00",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "ihs",
@@ -12371,7 +12617,9 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "deactivation_ar": "إيقاف: القاعدة معرّفة ونشطة لكن تعبيرها مش إشارة قابلة للتنفيذ على الشموع — مستحيل تتقاس بالكود الحالي. مينفعش تبقى نشطة ولا توصي لحد ما تعريفها يتصلح.",
-   "deactivated_at": "2027-01-01T04:34:00+02:00"
+   "deactivated_at": "2027-01-01T04:34:00+02:00",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "adam_eve_bottom",
@@ -12418,7 +12666,9 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "deactivation_ar": "إيقاف: مقاسة تحت عبوة البوابة أو غير مقاسة بالمعيار الحالي — مش في التوصيات.",
-   "deactivated_at": "2027-01-01T04:34:00+02:00"
+   "deactivated_at": "2027-01-01T04:34:00+02:00",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "pennant",
@@ -12465,7 +12715,9 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "deactivation_ar": "إيقاف: القاعدة معرّفة ونشطة لكن تعبيرها مش إشارة قابلة للتنفيذ على الشموع — مستحيل تتقاس بالكود الحالي. مينفعش تبقى نشطة ولا توصي لحد ما تعريفها يتصلح.",
-   "deactivated_at": "2027-01-01T04:34:00+02:00"
+   "deactivated_at": "2027-01-01T04:34:00+02:00",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "symtri",
@@ -12510,7 +12762,9 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "deactivation_ar": "إيقاف: القاعدة معرّفة ونشطة لكن تعبيرها مش إشارة قابلة للتنفيذ على الشموع — مستحيل تتقاس بالكود الحالي. مينفعش تبقى نشطة ولا توصي لحد ما تعريفها يتصلح.",
-   "deactivated_at": "2027-01-01T04:34:00+02:00"
+   "deactivated_at": "2027-01-01T04:34:00+02:00",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "triple_bottom",
@@ -12609,7 +12863,9 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "deactivation_ar": "إيقاف: القاعدة معرّفة ونشطة لكن تعبيرها مش إشارة قابلة للتنفيذ على الشموع — مستحيل تتقاس بالكود الحالي. مينفعش تبقى نشطة ولا توصي لحد ما تعريفها يتصلح.",
-   "deactivated_at": "2027-01-01T04:34:00+02:00"
+   "deactivated_at": "2027-01-01T04:34:00+02:00",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "inside_break",
@@ -12657,28 +12913,9 @@
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
    "deactivation_ar": "إيقاف: مقاسة تحت عبوة البوابة أو غير مقاسة بالمعيار الحالي — مش في التوصيات.",
-   "deactivated_at": "2027-01-01T04:34:00+02:00"
-  },
-  {
-   "id": "fchan",
-   "name_ar": "فشل قناة سعرية — غير منفّذة",
-   "condition_ar": null,
-   "expression": null,
-   "active": false,
-   "app_executable": false,
-   "recommends": false,
-   "measurement_gap_ar": "مش داخلة القياس — كود بطيء/عينة صغيرة",
-   "reason_ar": "مسجلة كفجوة قياس — مفيش تعريف كامل عندنا لسه، ومش متسمّاة نشط مقاس",
-   "added_v60_ar": "سطر صريح للفجوة (مش قاعدة بتولّد إشارات)",
-   "symbols_today": [],
-   "status_ar": "مش مقاسة",
-   "unmeasured_note_ar": "مفيش رقم قياس لسه — مش صفر ومش موقوفة",
-   "symbols_today_n": 0,
-   "symbols_today_session": "2026-12-31",
-   "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
-   "name_ar_source_ar": "اسم وصفي من شرط القاعدة (أمر المالك: مفيش أسماء إنجليزي على الشاشة — ٣١/١٢)",
-   "deactivation_ar": "إيقاف: نشطة ومش موجودة في rule-edges خالص — مفيش قياس يثبت إنها شغالة. نفس حكم القواعد السبع الموقوفة.",
-   "deactivated_at": "2027-01-01T04:42:27+02:00"
+   "deactivated_at": "2027-01-01T04:34:00+02:00",
+   "school_ar": "غير معروفة — تعريفنا الخاص",
+   "unsourced": true
   },
   {
    "id": "EM-STOP-RAISE-3PCT-01",
@@ -13073,7 +13310,8 @@
    "tier_ar": "مكررة",
    "measured": false,
    "duplicate_of": "TURTLE-S1-FAILSAFE-01",
-   "duplicate_reason_ar": "نفس تعبير TURTLE-S1-FAILSAFE-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين."
+   "duplicate_reason_ar": "نفس تعبير TURTLE-S1-FAILSAFE-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين.",
+   "duplicate_note_ar": "نفس بصمة الإشارة بالحرف على ٢٤٦ سهم (قياس 2027-01-01) — الأصل TURTLE-S1-FAILSAFE-01."
   },
   {
    "id": "BULK-AT-UP-01",
@@ -13089,7 +13327,8 @@
    "tier_ar": "مكررة",
    "measured": false,
    "duplicate_of": "MUR-TRI-03",
-   "duplicate_reason_ar": "نفس تعبير MUR-TRI-03 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين."
+   "duplicate_reason_ar": "نفس تعبير MUR-TRI-03 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين.",
+   "duplicate_note_ar": "نفس بصمة الإشارة بالحرف على ٢٤٦ سهم (قياس 2027-01-01) — الأصل MUR-TRI-03."
   },
   {
    "id": "BULK-AT-DOWN-01",
@@ -13105,7 +13344,8 @@
    "tier_ar": "مكررة",
    "measured": false,
    "duplicate_of": "MUR-TRI-03",
-   "duplicate_reason_ar": "نفس تعبير MUR-TRI-03 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين."
+   "duplicate_reason_ar": "نفس تعبير MUR-TRI-03 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين.",
+   "duplicate_note_ar": "نفس بصمة الإشارة بالحرف على ٢٤٦ سهم (قياس 2027-01-01) — الأصل MUR-TRI-03."
   },
   {
    "id": "BULK-PIPEB-UP-01",
@@ -13121,7 +13361,8 @@
    "tier_ar": "مكررة",
    "measured": false,
    "duplicate_of": "BULK-PIPEB-ID-01",
-   "duplicate_reason_ar": "نفس تعبير BULK-PIPEB-ID-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين."
+   "duplicate_reason_ar": "نفس تعبير BULK-PIPEB-ID-01 بالحرف — مش قاعدة مستقلة، وتفعيلها بيعدّ الإشارة الواحدة مرتين.",
+   "duplicate_note_ar": "نفس بصمة الإشارة بالحرف على ٢٤٦ سهم (قياس 2027-01-01) — الأصل BULK-PIPEB-ID-01."
   }
  ],
  "legacy_note_ar": "legacy_tier = تصنيف v36 القديم (test_edge_pct بتاع v36). مش معتمد — الحكم الحالي في tier المشتق من m24.",
@@ -13162,7 +13403,7 @@
  "regime_counts_active_scope_ar": "العدّ على القواعد المفردة النشطة (174) — التركيبات مش داخلة لأن مالها تقسيم اتجاه.",
  "definition_class_note_ar": "source = القاعدة زي ما المصدر بيقولها · composite = ركّبناها من مكوّنات ليها مصادر ومكتوبة في components_ar · ours = تعريفنا بلا مصدر. وkind=combo = تركيبة قاعدتين بـAND عدّت تقسيمين خارج العينة، وproven_edge=true للتركيبات بس.",
  "v48_note_ar": "v48: definition_class (source/composite/ours) + 6 تركيبات kind=combo بـproven_edge. القواعد المفردة زي v47.",
- "file_revision": "v82",
+ "file_revision": 84,
  "combo_last_fired_session": "2026-12-23",
  "combo_fires_60": 84,
  "combo_sessions_60": 37,
@@ -13645,5 +13886,10 @@
  "missing_helper_policy_ar": "أي قاعدة مستحيلة بسبب دالة ناقصة تتسجل بالمساعد الناقص بالاسم (missing_helper) وبالسطر اللي بيناديه (missing_helper_call) — عشان الحل يبقى معروف إنه سطر كود.",
  "v81_note_ar": "v81 = v80 + missing_helper (_tri · _pnf) بالاسم والسطر + مقترح تعريف نسبي لـGANN-NARROW-01. صفر تفعيل وصفر رقم قياس اتغيّر.",
  "unit_policy_ar": "أي شرط بوحدة جنيه مطلقة لازم يتحول لنسبة من السعر قبل أي قياس أو تفعيل — الشرط المطلق بيقيس سعر السهم مش شكله.",
- "v82_note_ar": "v82 = v81 + تفعيل MUR-TRI-03 وMUR-PF-04 بعد وصول _tri و_pnf (md5 a8b6b88f) والتحقق من تنفيذهم على ٤٠ سهم + GANN-NARROW-01 بقت not_implementable بسبب حقيقي + سياسة الوحدات المطلقة."
+ "v82_note_ar": "v82 = v81 + تفعيل MUR-TRI-03 وMUR-PF-04 بعد وصول _tri و_pnf (md5 a8b6b88f) والتحقق من تنفيذهم على ٤٠ سهم + GANN-NARROW-01 بقت not_implementable بسبب حقيقي + سياسة الوحدات المطلقة.",
+ "counters_basis_ar": "كل عدّاد هنا محسوب من صفوف هذا الملف نفسه (tier + duplicate_of + active + recommends) ومجموع التيرات = rules_n = 132 بالـassert.",
+ "counters_fixed_ar": "عدادات v82 كانت قديمة على صفوفها: below 9 مقابل 14 صف · negative 69 مقابل 67 · unmeasurable 5 مقابل 6 not_implementable · combo_proven 4 مقابل 6 تعبير مركّب. اتصلحت هنا من الصفوف.",
+ "strategy_library_version": 84,
+ "changes_v83_ar": "cuph_oniel إصلاح KeyError: 13 · donchian_20 duplicate_of MUR-DONCH-01 · CMB-02/03/04 basis=combo+combo_of · فchan tier=unmeasured · عدادات من الصفوف · v=83.",
+ "changes_v84_ar": "شيل fchan · basis=combo لـCMB-01/05/06 · school_ar للـ١٠٨ + unsourced لمسح آسيا · duplicate_of للتؤام غير النشط (BULK-AT-UP/DOWN · TURTLE-S2-ENTRY-01 · BULK-PIPEB-UP-01) · عدادات من الصفوف. · gate_unverified للـ١٠ (بلا تغيير تير) · conflict_ar لـICT-BOS/CHOCH/elliott."
 }

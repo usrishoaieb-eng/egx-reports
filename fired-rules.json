@@ -8,37 +8,35 @@
  "session": "2026-12-31",
  "for_session": "2026-12-29",
  "bar_asof": "2026-12-31",
- "generated_at": "2027-01-01T05:25:07+02:00",
- "library_md5": "a8ebe2307b4e086405106c603ab079f9",
- "library_revision": 84,
+ "generated_at": "2027-01-01T05:30:36+02:00",
+ "library_md5": "a95930feafe1a86fb048c45b5e75387b",
+ "library_revision": 88,
  "library_rules_n": 131,
  "unit_ar": "صف واحد لكل سهم · rules = كل قاعدة نشطة فايرت على السهم في الجلسة · أي سهم مالوش ولا قاعدة مش موجود في الملف.",
- "numbers_source_ar": "edge_pct · t · n من حقول المكتبة المنشورة (test_edge_pct · test_t · test_n) في 84 — صفر استخدام لأي حقل قياس تاني.",
+ "numbers_source_ar": "edge_pct · t · n من حقول المكتبة المنشورة (test_edge_pct · test_t · test_n) في 88 — صفر استخدام لأي حقل قياس تاني.",
  "confirmed_definition_ar": "«مؤكدة» = tier = measured_pass في المكتبة المنشورة. العدد في confirmed_rules_fired_n محسوب من الصفوف.",
  "dedup_note_ar": "اتشال كل صف عليه duplicate_of — العدد 14 محسوب من الصفوف في نفس البناء.",
- "deactivated_note_ar": "القواعد المتوقفة مش بتظهر: 81 قاعدة (active = false، بلا صف قياس).",
+ "deactivated_note_ar": "القواعد المتوقفة مش بتظهر: 80 قاعدة (active = false، بلا صف قياس).",
  "fires_source_ar": "الفايرنغ اتحسبت بمحركنا على شمعة 2026-12-31 من bars-lite-2026-12-31 (مفيش session_fired في المكتبة للجلسة دي — المكتبة شايلة فايرنغ ٢٠٢٦-١٢-٢٤ بس). المحرك: نفس محرك القياس، شرط واحد لكل قاعدة، آخر شمعة = جلسة الملف.",
  "bar_source_ar": "شمعة 2026-12-31 من bars-lite-2026-12-31 (md5 f4d6bae8df286456cfa729ab770c6584). 16 سهم بلا شمعة للجلسة مش داخلين الحساب.",
  "validation_ar": "المحرك اتأكد على جلسة 2026-12-24: 53 من 71 فاير (74.65%) مطابقة لـsession_fired بتاع المكتبة، وكل الفرق نقص عندنا مش زيادة — صفر فاير مخترع.",
- "active_rules_n": 34,
- "rules_with_fires_n": 29,
+ "active_rules_n": 35,
+ "rules_with_fires_n": 31,
  "rows_n": 265,
  "symbols_n": 265,
- "rules_fired_n": 29,
- "fires_n": 183,
- "confirmed_rules_fired_n": 21,
+ "rules_fired_n": 31,
+ "fires_n": 186,
+ "confirmed_rules_fired_n": 23,
  "empty_rules_rows_n": 0,
  "duplicates_stopped_n": 14,
- "deactivated_excluded_n": 81,
- "counts_note_ar": "كل العدّادات محسوبة من الصفوف في نفس البناء: rows_n = symbols_n = 265 · rules_fired_n = 29 · fires_n = 183 = مجموع rules_n.",
- "rule_errors": {
-  "MUR-TRI-03": "eval AALR: ValueError: Length of values (11) does not match length of index (1250)"
- },
+ "deactivated_excluded_n": 80,
+ "counts_note_ar": "كل العدّادات محسوبة من الصفوف في نفس البناء: rows_n = symbols_n = 265 · rules_fired_n = 31 · fires_n = 186 = مجموع rules_n.",
+ "rule_errors": {},
  "missing_helper": [],
  "missing_helper_n": 0,
  "helpers_md5": {
-  "helpers_tri_pnf-fcae9252.py": "a8b6b88f64fdda4413d754974c9a81cc",
-  "detectors-78ab2375.py": "ba7b6fb0bcb3b33ee9ece70364e8e37f"
+  "helpers-tri-pnf-2027-01-01-e5a1166c.py": "d2e541b85c6b38191d2e487e9d2c226a",
+  "detectors-2027-01-01-ee6c0ec3.py": "ef495cb13c0ed7a94ba4aac9b70dc256"
  },
  "missing_helper_note_ar": "قاعدة مستحيلة بسبب دالة ناقصة بتتسجل باسم المساعد والسطر اللي بيناديه — مش بتفير ومش بتتحسب صفر.",
  "rules": [
@@ -65,9 +63,9 @@
     "FNAR",
     "CICH",
     "ETEL",
+    "MPCO",
     "VALU",
     "FAIT",
-    "MPCO",
     "HBCO"
    ]
   },
@@ -92,9 +90,9 @@
     "ELWA",
     "FNAR",
     "CICH",
+    "MPCO",
     "VALU",
-    "FAIT",
-    "MPCO"
+    "FAIT"
    ]
   },
   {
@@ -118,8 +116,8 @@
     "FNAR",
     "CICH",
     "ETEL",
-    "VALU",
     "MPCO",
+    "VALU",
     "ELEC"
    ]
   },
@@ -190,8 +188,8 @@
     "TAQA",
     "EFIH",
     "FNAR",
-    "VALU",
-    "MPCO"
+    "MPCO",
+    "VALU"
    ]
   },
   {
@@ -317,8 +315,8 @@
     "EFIH",
     "ELWA",
     "FNAR",
-    "FAIT",
-    "MPCO"
+    "MPCO",
+    "FAIT"
    ]
   },
   {
@@ -574,6 +572,21 @@
    ]
   },
   {
+   "rule_id": "dbot",
+   "name_ar": "قاع مزدوج",
+   "tier": "measured_pass",
+   "tier_ar": "مقاسة ومعدّية",
+   "edge_pct": 2.01,
+   "t": 3.57,
+   "n": 356,
+   "fires_n": 2,
+   "rule_source_kind_ar": "بلا مصدر",
+   "symbols": [
+    "EDFM",
+    "COMI"
+   ]
+  },
+  {
    "rule_id": "livermore_pivot_50h",
    "name_ar": "نقطة ليفرمور المحورية · قمة 50 جلسة قرب قمة السنة",
    "tier": "measured_pass",
@@ -586,6 +599,20 @@
    "symbols": [
     "AIFI",
     "EFID"
+   ]
+  },
+  {
+   "rule_id": "MUR-TRI-03",
+   "name_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
+   "tier": "measured_pass",
+   "tier_ar": "مقاسة ومعدّية",
+   "edge_pct": 1.382,
+   "t": 2.87,
+   "n": 552,
+   "fires_n": 1,
+   "rule_source_kind_ar": "كتاب",
+   "symbols": [
+    "MPCO"
    ]
   },
   {
@@ -603,7 +630,7 @@
    ]
   }
  ],
- "rules_n": 29,
+ "rules_n": 31,
  "rows": [
   {
    "sym": "AIFI",
@@ -1489,6 +1516,18 @@
      "confirmed": true
     },
     {
+     "rule_id": "dbot",
+     "name_ar": "قاع مزدوج",
+     "tier": "measured_pass",
+     "tier_ar": "مقاسة ومعدّية",
+     "verdict_ar": null,
+     "edge_pct": 2.01,
+     "t": 3.57,
+     "n": 356,
+     "definition_class": null,
+     "confirmed": true
+    },
+    {
      "rule_id": "MUR-DONCH-01",
      "name_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
      "tier": "measured_pass",
@@ -1597,11 +1636,12 @@
      "confirmed": false
     }
    ],
-   "rules_n": 10,
-   "confirmed_n": 7,
+   "rules_n": 11,
+   "confirmed_n": 8,
    "reason_ar": null,
    "fired_rules": [
     "EM-STOP-RAISE-3PCT-01",
+    "dbot",
     "MUR-DONCH-01",
     "BULK-PIPEB-ID-01",
     "ICT-OB-01",
@@ -2466,6 +2506,109 @@
    "symbol_covered": true
   },
   {
+   "sym": "MPCO",
+   "name_ar": "المنصورة للدواجن",
+   "rules": [
+    {
+     "rule_id": "MUR-DONCH-01",
+     "name_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
+     "tier": "measured_pass",
+     "tier_ar": "مقاسة ومعدّية",
+     "verdict_ar": null,
+     "edge_pct": 1.657,
+     "t": 5.24,
+     "n": 1293,
+     "definition_class": null,
+     "confirmed": true
+    },
+    {
+     "rule_id": "MUR-TRI-03",
+     "name_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
+     "tier": "measured_pass",
+     "tier_ar": "مقاسة ومعدّية",
+     "verdict_ar": null,
+     "edge_pct": 1.382,
+     "t": 2.87,
+     "n": 552,
+     "definition_class": null,
+     "confirmed": true
+    },
+    {
+     "rule_id": "ICT-OB-01",
+     "name_ar": "أوردر بلوك صاعد",
+     "tier": "measured_pass",
+     "tier_ar": "مقاسة ومعدّية",
+     "verdict_ar": "مقاسة ومعدّية",
+     "edge_pct": 0.979,
+     "t": 10.58,
+     "n": 10962,
+     "definition_class": "source",
+     "confirmed": true
+    },
+    {
+     "rule_id": "ichimoku_chikou",
+     "name_ar": "تشيكو يؤكد",
+     "tier": "measured_below",
+     "tier_ar": "مقاسة تحت العتبة",
+     "verdict_ar": "مقاسة ومعدّية",
+     "edge_pct": 0.491,
+     "t": 3.57,
+     "n": 6268,
+     "definition_class": "source",
+     "confirmed": false
+    },
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "tier": "measured_below",
+     "tier_ar": "مقاسة تحت العتبة",
+     "verdict_ar": "مش مقاسة",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "definition_class": "source",
+     "confirmed": false
+    },
+    {
+     "rule_id": "dtriup",
+     "name_ar": "مثلث هابط انكسر لفوق",
+     "tier": "measured_below",
+     "tier_ar": "مقاسة تحت العتبة",
+     "verdict_ar": "مش مقاسة",
+     "edge_pct": 0.346,
+     "t": 1.34,
+     "n": 1971,
+     "definition_class": "source",
+     "confirmed": false
+    },
+    {
+     "rule_id": "breakout_20",
+     "name_ar": "اختراق قمة 20 جلسة",
+     "tier": "measured_below",
+     "tier_ar": "مقاسة تحت العتبة",
+     "verdict_ar": "مقاسة ومعدّية",
+     "edge_pct": 0.34,
+     "t": 2.48,
+     "n": 6074,
+     "definition_class": "composite",
+     "confirmed": false
+    }
+   ],
+   "rules_n": 7,
+   "confirmed_n": 3,
+   "reason_ar": null,
+   "fired_rules": [
+    "MUR-DONCH-01",
+    "MUR-TRI-03",
+    "ICT-OB-01",
+    "ichimoku_chikou",
+    "darvas_box",
+    "dtriup",
+    "breakout_20"
+   ],
+   "symbol_covered": true
+  },
+  {
    "sym": "VALU",
    "name_ar": "ڤاليو",
    "rules": [
@@ -2653,96 +2796,6 @@
     "near_52w_high",
     "WEIS-BACKUP-01",
     "MIN-CHEAT-01",
-    "dtriup",
-    "breakout_20"
-   ],
-   "symbol_covered": true
-  },
-  {
-   "sym": "MPCO",
-   "name_ar": "المنصورة للدواجن",
-   "rules": [
-    {
-     "rule_id": "MUR-DONCH-01",
-     "name_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
-     "tier": "measured_pass",
-     "tier_ar": "مقاسة ومعدّية",
-     "verdict_ar": null,
-     "edge_pct": 1.657,
-     "t": 5.24,
-     "n": 1293,
-     "definition_class": null,
-     "confirmed": true
-    },
-    {
-     "rule_id": "ICT-OB-01",
-     "name_ar": "أوردر بلوك صاعد",
-     "tier": "measured_pass",
-     "tier_ar": "مقاسة ومعدّية",
-     "verdict_ar": "مقاسة ومعدّية",
-     "edge_pct": 0.979,
-     "t": 10.58,
-     "n": 10962,
-     "definition_class": "source",
-     "confirmed": true
-    },
-    {
-     "rule_id": "ichimoku_chikou",
-     "name_ar": "تشيكو يؤكد",
-     "tier": "measured_below",
-     "tier_ar": "مقاسة تحت العتبة",
-     "verdict_ar": "مقاسة ومعدّية",
-     "edge_pct": 0.491,
-     "t": 3.57,
-     "n": 6268,
-     "definition_class": "source",
-     "confirmed": false
-    },
-    {
-     "rule_id": "darvas_box",
-     "name_ar": "صندوق دارفاس",
-     "tier": "measured_below",
-     "tier_ar": "مقاسة تحت العتبة",
-     "verdict_ar": "مش مقاسة",
-     "edge_pct": 0.459,
-     "t": 3.37,
-     "n": 6587,
-     "definition_class": "source",
-     "confirmed": false
-    },
-    {
-     "rule_id": "dtriup",
-     "name_ar": "مثلث هابط انكسر لفوق",
-     "tier": "measured_below",
-     "tier_ar": "مقاسة تحت العتبة",
-     "verdict_ar": "مش مقاسة",
-     "edge_pct": 0.346,
-     "t": 1.34,
-     "n": 1971,
-     "definition_class": "source",
-     "confirmed": false
-    },
-    {
-     "rule_id": "breakout_20",
-     "name_ar": "اختراق قمة 20 جلسة",
-     "tier": "measured_below",
-     "tier_ar": "مقاسة تحت العتبة",
-     "verdict_ar": "مقاسة ومعدّية",
-     "edge_pct": 0.34,
-     "t": 2.48,
-     "n": 6074,
-     "definition_class": "composite",
-     "confirmed": false
-    }
-   ],
-   "rules_n": 6,
-   "confirmed_n": 2,
-   "reason_ar": null,
-   "fired_rules": [
-    "MUR-DONCH-01",
-    "ICT-OB-01",
-    "ichimoku_chikou",
-    "darvas_box",
     "dtriup",
     "breakout_20"
    ],
@@ -3115,6 +3168,31 @@
    "symbol_covered": true
   },
   {
+   "sym": "COMI",
+   "name_ar": "البنك التجاري الدولي",
+   "rules": [
+    {
+     "rule_id": "dbot",
+     "name_ar": "قاع مزدوج",
+     "tier": "measured_pass",
+     "tier_ar": "مقاسة ومعدّية",
+     "verdict_ar": null,
+     "edge_pct": 2.01,
+     "t": 3.57,
+     "n": 356,
+     "definition_class": null,
+     "confirmed": true
+    }
+   ],
+   "rules_n": 1,
+   "confirmed_n": 1,
+   "reason_ar": null,
+   "fired_rules": [
+    "dbot"
+   ],
+   "symbol_covered": true
+  },
+  {
    "sym": "COSG",
    "name_ar": "القاهرة للزيوت والصابون",
    "rules": [
@@ -3472,7 +3550,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ABUK",
@@ -3482,7 +3560,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ACAMD",
@@ -3492,7 +3570,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ACAP",
@@ -3502,7 +3580,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ACGC",
@@ -3512,7 +3590,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ACTF",
@@ -3522,7 +3600,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ADCI",
@@ -3532,7 +3610,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ADIB",
@@ -3542,7 +3620,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ADPC",
@@ -3552,7 +3630,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ADRI",
@@ -3562,7 +3640,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "AFDI",
@@ -3572,7 +3650,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "AFMC",
@@ -3582,7 +3660,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "AIDC",
@@ -3592,7 +3670,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "AJWA",
@@ -3602,7 +3680,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ALCN",
@@ -3612,7 +3690,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ALEX",
@@ -3632,7 +3710,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "AMER",
@@ -3642,7 +3720,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "AMES",
@@ -3652,7 +3730,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "AMII",
@@ -3662,7 +3740,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "AMOC",
@@ -3672,7 +3750,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "AMPI",
@@ -3682,7 +3760,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "APSW",
@@ -3692,7 +3770,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ARAB",
@@ -3702,7 +3780,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ARCC",
@@ -3712,7 +3790,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ASCM",
@@ -3722,7 +3800,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ASPI",
@@ -3732,7 +3810,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ATLC",
@@ -3742,7 +3820,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ATQA",
@@ -3752,7 +3830,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "AXPH",
@@ -3762,7 +3840,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "BIGP",
@@ -3782,7 +3860,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "BTFH",
@@ -3792,7 +3870,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CAED",
@@ -3802,7 +3880,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CANA",
@@ -3812,7 +3890,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CCAP",
@@ -3822,7 +3900,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CCRS",
@@ -3832,7 +3910,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CEFM",
@@ -3842,7 +3920,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CERA",
@@ -3852,7 +3930,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CFGH",
@@ -3872,7 +3950,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CIRA",
@@ -3882,7 +3960,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CLHO",
@@ -3892,7 +3970,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CNFN",
@@ -3902,17 +3980,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
-  },
-  {
-   "sym": "COMI",
-   "name_ar": "البنك التجاري الدولي",
-   "rules": [],
-   "rules_n": 0,
-   "confirmed_n": 0,
-   "fired_rules": [],
-   "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "COPR",
@@ -3922,7 +3990,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CPCI",
@@ -3932,7 +4000,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CRST",
@@ -3942,7 +4010,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CSAG",
@@ -3952,7 +4020,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "DAPH",
@@ -3962,7 +4030,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "DCRC",
@@ -3992,7 +4060,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "DOMT",
@@ -4002,7 +4070,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "DSCW",
@@ -4012,7 +4080,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "DTPP",
@@ -4022,7 +4090,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EALR",
@@ -4032,7 +4100,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EASB",
@@ -4042,7 +4110,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EBSC",
@@ -4052,7 +4120,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ECAP",
@@ -4062,7 +4130,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EEII",
@@ -4072,7 +4140,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EFIC",
@@ -4082,7 +4150,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EGAL",
@@ -4092,7 +4160,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EGAS",
@@ -4102,7 +4170,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EGBE",
@@ -4122,7 +4190,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EGREF",
@@ -4132,7 +4200,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EGS30AJ1C016-EGP",
@@ -4192,7 +4260,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EHDR",
@@ -4202,7 +4270,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ELKA",
@@ -4212,7 +4280,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ELNA",
@@ -4232,7 +4300,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EMFD",
@@ -4242,7 +4310,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ENGC",
@@ -4252,7 +4320,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EOSB",
@@ -4262,7 +4330,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EPCO",
@@ -4272,7 +4340,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EXPA",
@@ -4282,7 +4350,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "FAITA",
@@ -4302,7 +4370,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "FIRE",
@@ -4312,7 +4380,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "FTNS",
@@ -4322,7 +4390,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "FWRY",
@@ -4332,7 +4400,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "GBCO",
@@ -4342,7 +4410,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "GDWA",
@@ -4352,7 +4420,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "GGCC",
@@ -4362,7 +4430,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "GGRN",
@@ -4372,7 +4440,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "GMCI",
@@ -4382,7 +4450,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "GPIM",
@@ -4392,7 +4460,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "GPPL",
@@ -4412,7 +4480,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "GSSC",
@@ -4422,7 +4490,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "GTEX",
@@ -4452,7 +4520,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "HELI",
@@ -4462,7 +4530,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "HRHO",
@@ -4472,7 +4540,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "IBCT",
@@ -4482,7 +4550,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "IDRE",
@@ -4492,7 +4560,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "IEEC",
@@ -4502,7 +4570,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "IFAP",
@@ -4512,7 +4580,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "INEG",
@@ -4522,7 +4590,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "IRAX",
@@ -4542,7 +4610,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ISMA",
@@ -4552,7 +4620,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ISMQ",
@@ -4562,7 +4630,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "JUFO",
@@ -4572,7 +4640,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "KABO",
@@ -4582,7 +4650,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "KRDI",
@@ -4592,7 +4660,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "KWIN",
@@ -4602,7 +4670,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "KZPC",
@@ -4612,7 +4680,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "LCSW",
@@ -4622,7 +4690,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "LKGP",
@@ -4642,7 +4710,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MAAL",
@@ -4652,7 +4720,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MASR",
@@ -4662,7 +4730,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MBEG",
@@ -4672,7 +4740,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MBSC",
@@ -4682,7 +4750,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MCQE",
@@ -4692,7 +4760,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MCRO",
@@ -4702,7 +4770,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MENA",
@@ -4712,7 +4780,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MEPA",
@@ -4722,7 +4790,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MFSC",
@@ -4732,7 +4800,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MICH",
@@ -4742,7 +4810,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MILS",
@@ -4752,7 +4820,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MISR",
@@ -4772,7 +4840,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MOIL",
@@ -4792,7 +4860,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MOSC",
@@ -4802,7 +4870,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MPCI",
@@ -4812,7 +4880,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MPRC",
@@ -4822,7 +4890,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MTIE",
@@ -4832,7 +4900,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "NAHO",
@@ -4852,7 +4920,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "NARE",
@@ -4862,7 +4930,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "NBKE",
@@ -4882,7 +4950,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "NEDA",
@@ -4892,7 +4960,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "NHPS",
@@ -4902,7 +4970,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "NINH",
@@ -4912,7 +4980,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "NIPH",
@@ -4922,7 +4990,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "OBRI",
@@ -4932,7 +5000,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "OCDI",
@@ -4942,7 +5010,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "OCPH",
@@ -4952,7 +5020,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ODIN",
@@ -4962,7 +5030,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "OFH",
@@ -4972,7 +5040,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "OIH",
@@ -4982,7 +5050,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ORAS",
@@ -4992,7 +5060,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ORHD",
@@ -5002,7 +5070,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "PHAR",
@@ -5012,7 +5080,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "PHDC",
@@ -5022,7 +5090,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "PHTV",
@@ -5032,7 +5100,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "PRCL",
@@ -5042,7 +5110,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "PRDC",
@@ -5052,7 +5120,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "PRMH",
@@ -5062,7 +5130,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "QNBE",
@@ -5072,7 +5140,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "RACC",
@@ -5082,7 +5150,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "RAKT",
@@ -5092,7 +5160,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "RAYA",
@@ -5102,7 +5170,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "RKAZ",
@@ -5112,7 +5180,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "RMDA",
@@ -5122,7 +5190,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ROTO",
@@ -5132,7 +5200,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "RREI",
@@ -5142,7 +5210,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "RTVC",
@@ -5152,7 +5220,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "RUBX",
@@ -5162,7 +5230,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SAIB",
@@ -5182,7 +5250,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SCEM",
@@ -5192,7 +5260,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SCFM",
@@ -5202,7 +5270,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SCTS",
@@ -5212,7 +5280,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SEIG",
@@ -5222,7 +5290,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SIPC",
@@ -5232,7 +5300,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SKPC",
@@ -5242,7 +5310,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SMFR",
@@ -5252,7 +5320,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SNFC",
@@ -5262,7 +5330,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SNFI",
@@ -5282,7 +5350,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SPMD",
@@ -5292,7 +5360,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SUCE",
@@ -5312,7 +5380,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SWDY",
@@ -5322,7 +5390,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "TALM",
@@ -5332,7 +5400,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "TANM",
@@ -5342,7 +5410,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "TMGH",
@@ -5352,7 +5420,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "TORA",
@@ -5382,7 +5450,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "UBEE",
@@ -5392,7 +5460,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "UEFM",
@@ -5402,7 +5470,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "UEGC",
@@ -5412,7 +5480,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "UNIP",
@@ -5422,7 +5490,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "UNIT",
@@ -5432,7 +5500,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "UPMS",
@@ -5442,7 +5510,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "UTOP",
@@ -5452,7 +5520,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "VERT",
@@ -5462,7 +5530,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "VLMR",
@@ -5482,7 +5550,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "WKOL",
@@ -5492,7 +5560,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ZEOT",
@@ -5502,7 +5570,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ZMID",
@@ -5512,7 +5580,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "APPC",
@@ -6600,6 +6668,18 @@
      "confirmed": true
     },
     {
+     "rule_id": "dbot",
+     "name_ar": "قاع مزدوج",
+     "tier": "measured_pass",
+     "tier_ar": "مقاسة ومعدّية",
+     "verdict_ar": null,
+     "edge_pct": 2.01,
+     "t": 3.57,
+     "n": 356,
+     "definition_class": null,
+     "confirmed": true
+    },
+    {
      "rule_id": "MUR-DONCH-01",
      "name_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
      "tier": "measured_pass",
@@ -6708,11 +6788,12 @@
      "confirmed": false
     }
    ],
-   "rules_n": 10,
-   "confirmed_n": 7,
+   "rules_n": 11,
+   "confirmed_n": 8,
    "reason_ar": null,
    "fired_rules": [
     "EM-STOP-RAISE-3PCT-01",
+    "dbot",
     "MUR-DONCH-01",
     "BULK-PIPEB-ID-01",
     "ICT-OB-01",
@@ -7577,6 +7658,109 @@
    "symbol_covered": true
   },
   {
+   "sym": "MPCO",
+   "name_ar": "المنصورة للدواجن",
+   "rules": [
+    {
+     "rule_id": "MUR-DONCH-01",
+     "name_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
+     "tier": "measured_pass",
+     "tier_ar": "مقاسة ومعدّية",
+     "verdict_ar": null,
+     "edge_pct": 1.657,
+     "t": 5.24,
+     "n": 1293,
+     "definition_class": null,
+     "confirmed": true
+    },
+    {
+     "rule_id": "MUR-TRI-03",
+     "name_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
+     "tier": "measured_pass",
+     "tier_ar": "مقاسة ومعدّية",
+     "verdict_ar": null,
+     "edge_pct": 1.382,
+     "t": 2.87,
+     "n": 552,
+     "definition_class": null,
+     "confirmed": true
+    },
+    {
+     "rule_id": "ICT-OB-01",
+     "name_ar": "أوردر بلوك صاعد",
+     "tier": "measured_pass",
+     "tier_ar": "مقاسة ومعدّية",
+     "verdict_ar": "مقاسة ومعدّية",
+     "edge_pct": 0.979,
+     "t": 10.58,
+     "n": 10962,
+     "definition_class": "source",
+     "confirmed": true
+    },
+    {
+     "rule_id": "ichimoku_chikou",
+     "name_ar": "تشيكو يؤكد",
+     "tier": "measured_below",
+     "tier_ar": "مقاسة تحت العتبة",
+     "verdict_ar": "مقاسة ومعدّية",
+     "edge_pct": 0.491,
+     "t": 3.57,
+     "n": 6268,
+     "definition_class": "source",
+     "confirmed": false
+    },
+    {
+     "rule_id": "darvas_box",
+     "name_ar": "صندوق دارفاس",
+     "tier": "measured_below",
+     "tier_ar": "مقاسة تحت العتبة",
+     "verdict_ar": "مش مقاسة",
+     "edge_pct": 0.459,
+     "t": 3.37,
+     "n": 6587,
+     "definition_class": "source",
+     "confirmed": false
+    },
+    {
+     "rule_id": "dtriup",
+     "name_ar": "مثلث هابط انكسر لفوق",
+     "tier": "measured_below",
+     "tier_ar": "مقاسة تحت العتبة",
+     "verdict_ar": "مش مقاسة",
+     "edge_pct": 0.346,
+     "t": 1.34,
+     "n": 1971,
+     "definition_class": "source",
+     "confirmed": false
+    },
+    {
+     "rule_id": "breakout_20",
+     "name_ar": "اختراق قمة 20 جلسة",
+     "tier": "measured_below",
+     "tier_ar": "مقاسة تحت العتبة",
+     "verdict_ar": "مقاسة ومعدّية",
+     "edge_pct": 0.34,
+     "t": 2.48,
+     "n": 6074,
+     "definition_class": "composite",
+     "confirmed": false
+    }
+   ],
+   "rules_n": 7,
+   "confirmed_n": 3,
+   "reason_ar": null,
+   "fired_rules": [
+    "MUR-DONCH-01",
+    "MUR-TRI-03",
+    "ICT-OB-01",
+    "ichimoku_chikou",
+    "darvas_box",
+    "dtriup",
+    "breakout_20"
+   ],
+   "symbol_covered": true
+  },
+  {
    "sym": "VALU",
    "name_ar": "ڤاليو",
    "rules": [
@@ -7764,96 +7948,6 @@
     "near_52w_high",
     "WEIS-BACKUP-01",
     "MIN-CHEAT-01",
-    "dtriup",
-    "breakout_20"
-   ],
-   "symbol_covered": true
-  },
-  {
-   "sym": "MPCO",
-   "name_ar": "المنصورة للدواجن",
-   "rules": [
-    {
-     "rule_id": "MUR-DONCH-01",
-     "name_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
-     "tier": "measured_pass",
-     "tier_ar": "مقاسة ومعدّية",
-     "verdict_ar": null,
-     "edge_pct": 1.657,
-     "t": 5.24,
-     "n": 1293,
-     "definition_class": null,
-     "confirmed": true
-    },
-    {
-     "rule_id": "ICT-OB-01",
-     "name_ar": "أوردر بلوك صاعد",
-     "tier": "measured_pass",
-     "tier_ar": "مقاسة ومعدّية",
-     "verdict_ar": "مقاسة ومعدّية",
-     "edge_pct": 0.979,
-     "t": 10.58,
-     "n": 10962,
-     "definition_class": "source",
-     "confirmed": true
-    },
-    {
-     "rule_id": "ichimoku_chikou",
-     "name_ar": "تشيكو يؤكد",
-     "tier": "measured_below",
-     "tier_ar": "مقاسة تحت العتبة",
-     "verdict_ar": "مقاسة ومعدّية",
-     "edge_pct": 0.491,
-     "t": 3.57,
-     "n": 6268,
-     "definition_class": "source",
-     "confirmed": false
-    },
-    {
-     "rule_id": "darvas_box",
-     "name_ar": "صندوق دارفاس",
-     "tier": "measured_below",
-     "tier_ar": "مقاسة تحت العتبة",
-     "verdict_ar": "مش مقاسة",
-     "edge_pct": 0.459,
-     "t": 3.37,
-     "n": 6587,
-     "definition_class": "source",
-     "confirmed": false
-    },
-    {
-     "rule_id": "dtriup",
-     "name_ar": "مثلث هابط انكسر لفوق",
-     "tier": "measured_below",
-     "tier_ar": "مقاسة تحت العتبة",
-     "verdict_ar": "مش مقاسة",
-     "edge_pct": 0.346,
-     "t": 1.34,
-     "n": 1971,
-     "definition_class": "source",
-     "confirmed": false
-    },
-    {
-     "rule_id": "breakout_20",
-     "name_ar": "اختراق قمة 20 جلسة",
-     "tier": "measured_below",
-     "tier_ar": "مقاسة تحت العتبة",
-     "verdict_ar": "مقاسة ومعدّية",
-     "edge_pct": 0.34,
-     "t": 2.48,
-     "n": 6074,
-     "definition_class": "composite",
-     "confirmed": false
-    }
-   ],
-   "rules_n": 6,
-   "confirmed_n": 2,
-   "reason_ar": null,
-   "fired_rules": [
-    "MUR-DONCH-01",
-    "ICT-OB-01",
-    "ichimoku_chikou",
-    "darvas_box",
     "dtriup",
     "breakout_20"
    ],
@@ -8226,6 +8320,31 @@
    "symbol_covered": true
   },
   {
+   "sym": "COMI",
+   "name_ar": "البنك التجاري الدولي",
+   "rules": [
+    {
+     "rule_id": "dbot",
+     "name_ar": "قاع مزدوج",
+     "tier": "measured_pass",
+     "tier_ar": "مقاسة ومعدّية",
+     "verdict_ar": null,
+     "edge_pct": 2.01,
+     "t": 3.57,
+     "n": 356,
+     "definition_class": null,
+     "confirmed": true
+    }
+   ],
+   "rules_n": 1,
+   "confirmed_n": 1,
+   "reason_ar": null,
+   "fired_rules": [
+    "dbot"
+   ],
+   "symbol_covered": true
+  },
+  {
    "sym": "COSG",
    "name_ar": "القاهرة للزيوت والصابون",
    "rules": [
@@ -8583,7 +8702,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ABUK",
@@ -8593,7 +8712,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ACAMD",
@@ -8603,7 +8722,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ACAP",
@@ -8613,7 +8732,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ACGC",
@@ -8623,7 +8742,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ACTF",
@@ -8633,7 +8752,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ADCI",
@@ -8643,7 +8762,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ADIB",
@@ -8653,7 +8772,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ADPC",
@@ -8663,7 +8782,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ADRI",
@@ -8673,7 +8792,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "AFDI",
@@ -8683,7 +8802,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "AFMC",
@@ -8693,7 +8812,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "AIDC",
@@ -8703,7 +8822,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "AJWA",
@@ -8713,7 +8832,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ALCN",
@@ -8723,7 +8842,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ALEX",
@@ -8743,7 +8862,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "AMER",
@@ -8753,7 +8872,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "AMES",
@@ -8763,7 +8882,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "AMII",
@@ -8773,7 +8892,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "AMOC",
@@ -8783,7 +8902,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "AMPI",
@@ -8793,7 +8912,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "APSW",
@@ -8803,7 +8922,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ARAB",
@@ -8813,7 +8932,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ARCC",
@@ -8823,7 +8942,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ASCM",
@@ -8833,7 +8952,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ASPI",
@@ -8843,7 +8962,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ATLC",
@@ -8853,7 +8972,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ATQA",
@@ -8863,7 +8982,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "AXPH",
@@ -8873,7 +8992,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "BIGP",
@@ -8893,7 +9012,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "BTFH",
@@ -8903,7 +9022,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CAED",
@@ -8913,7 +9032,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CANA",
@@ -8923,7 +9042,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CCAP",
@@ -8933,7 +9052,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CCRS",
@@ -8943,7 +9062,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CEFM",
@@ -8953,7 +9072,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CERA",
@@ -8963,7 +9082,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CFGH",
@@ -8983,7 +9102,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CIRA",
@@ -8993,7 +9112,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CLHO",
@@ -9003,7 +9122,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CNFN",
@@ -9013,17 +9132,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
-  },
-  {
-   "sym": "COMI",
-   "name_ar": "البنك التجاري الدولي",
-   "rules": [],
-   "rules_n": 0,
-   "confirmed_n": 0,
-   "fired_rules": [],
-   "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "COPR",
@@ -9033,7 +9142,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CPCI",
@@ -9043,7 +9152,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CRST",
@@ -9053,7 +9162,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "CSAG",
@@ -9063,7 +9172,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "DAPH",
@@ -9073,7 +9182,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "DCRC",
@@ -9103,7 +9212,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "DOMT",
@@ -9113,7 +9222,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "DSCW",
@@ -9123,7 +9232,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "DTPP",
@@ -9133,7 +9242,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EALR",
@@ -9143,7 +9252,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EASB",
@@ -9153,7 +9262,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EBSC",
@@ -9163,7 +9272,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ECAP",
@@ -9173,7 +9282,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EEII",
@@ -9183,7 +9292,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EFIC",
@@ -9193,7 +9302,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EGAL",
@@ -9203,7 +9312,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EGAS",
@@ -9213,7 +9322,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EGBE",
@@ -9233,7 +9342,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EGREF",
@@ -9243,7 +9352,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EGS30AJ1C016-EGP",
@@ -9303,7 +9412,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EHDR",
@@ -9313,7 +9422,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ELKA",
@@ -9323,7 +9432,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ELNA",
@@ -9343,7 +9452,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EMFD",
@@ -9353,7 +9462,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ENGC",
@@ -9363,7 +9472,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EOSB",
@@ -9373,7 +9482,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EPCO",
@@ -9383,7 +9492,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "EXPA",
@@ -9393,7 +9502,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "FAITA",
@@ -9413,7 +9522,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "FIRE",
@@ -9423,7 +9532,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "FTNS",
@@ -9433,7 +9542,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "FWRY",
@@ -9443,7 +9552,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "GBCO",
@@ -9453,7 +9562,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "GDWA",
@@ -9463,7 +9572,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "GGCC",
@@ -9473,7 +9582,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "GGRN",
@@ -9483,7 +9592,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "GMCI",
@@ -9493,7 +9602,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "GPIM",
@@ -9503,7 +9612,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "GPPL",
@@ -9523,7 +9632,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "GSSC",
@@ -9533,7 +9642,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "GTEX",
@@ -9563,7 +9672,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "HELI",
@@ -9573,7 +9682,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "HRHO",
@@ -9583,7 +9692,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "IBCT",
@@ -9593,7 +9702,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "IDRE",
@@ -9603,7 +9712,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "IEEC",
@@ -9613,7 +9722,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "IFAP",
@@ -9623,7 +9732,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "INEG",
@@ -9633,7 +9742,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "IRAX",
@@ -9653,7 +9762,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ISMA",
@@ -9663,7 +9772,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ISMQ",
@@ -9673,7 +9782,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "JUFO",
@@ -9683,7 +9792,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "KABO",
@@ -9693,7 +9802,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "KRDI",
@@ -9703,7 +9812,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "KWIN",
@@ -9713,7 +9822,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "KZPC",
@@ -9723,7 +9832,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "LCSW",
@@ -9733,7 +9842,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "LKGP",
@@ -9753,7 +9862,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MAAL",
@@ -9763,7 +9872,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MASR",
@@ -9773,7 +9882,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MBEG",
@@ -9783,7 +9892,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MBSC",
@@ -9793,7 +9902,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MCQE",
@@ -9803,7 +9912,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MCRO",
@@ -9813,7 +9922,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MENA",
@@ -9823,7 +9932,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MEPA",
@@ -9833,7 +9942,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MFSC",
@@ -9843,7 +9952,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MICH",
@@ -9853,7 +9962,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MILS",
@@ -9863,7 +9972,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MISR",
@@ -9883,7 +9992,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MOIL",
@@ -9903,7 +10012,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MOSC",
@@ -9913,7 +10022,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MPCI",
@@ -9923,7 +10032,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MPRC",
@@ -9933,7 +10042,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "MTIE",
@@ -9943,7 +10052,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "NAHO",
@@ -9963,7 +10072,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "NARE",
@@ -9973,7 +10082,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "NBKE",
@@ -9993,7 +10102,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "NEDA",
@@ -10003,7 +10112,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "NHPS",
@@ -10013,7 +10122,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "NINH",
@@ -10023,7 +10132,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "NIPH",
@@ -10033,7 +10142,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "OBRI",
@@ -10043,7 +10152,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "OCDI",
@@ -10053,7 +10162,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "OCPH",
@@ -10063,7 +10172,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ODIN",
@@ -10073,7 +10182,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "OFH",
@@ -10083,7 +10192,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "OIH",
@@ -10093,7 +10202,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ORAS",
@@ -10103,7 +10212,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ORHD",
@@ -10113,7 +10222,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "PHAR",
@@ -10123,7 +10232,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "PHDC",
@@ -10133,7 +10242,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "PHTV",
@@ -10143,7 +10252,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "PRCL",
@@ -10153,7 +10262,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "PRDC",
@@ -10163,7 +10272,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "PRMH",
@@ -10173,7 +10282,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "QNBE",
@@ -10183,7 +10292,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "RACC",
@@ -10193,7 +10302,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "RAKT",
@@ -10203,7 +10312,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "RAYA",
@@ -10213,7 +10322,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "RKAZ",
@@ -10223,7 +10332,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "RMDA",
@@ -10233,7 +10342,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ROTO",
@@ -10243,7 +10352,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "RREI",
@@ -10253,7 +10362,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "RTVC",
@@ -10263,7 +10372,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "RUBX",
@@ -10273,7 +10382,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SAIB",
@@ -10293,7 +10402,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SCEM",
@@ -10303,7 +10412,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SCFM",
@@ -10313,7 +10422,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SCTS",
@@ -10323,7 +10432,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SEIG",
@@ -10333,7 +10442,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SIPC",
@@ -10343,7 +10452,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SKPC",
@@ -10353,7 +10462,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SMFR",
@@ -10363,7 +10472,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SNFC",
@@ -10373,7 +10482,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SNFI",
@@ -10393,7 +10502,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SPMD",
@@ -10403,7 +10512,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SUCE",
@@ -10423,7 +10532,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "SWDY",
@@ -10433,7 +10542,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "TALM",
@@ -10443,7 +10552,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "TANM",
@@ -10453,7 +10562,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "TMGH",
@@ -10463,7 +10572,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "TORA",
@@ -10493,7 +10602,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "UBEE",
@@ -10503,7 +10612,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "UEFM",
@@ -10513,7 +10622,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "UEGC",
@@ -10523,7 +10632,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "UNIP",
@@ -10533,7 +10642,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "UNIT",
@@ -10543,7 +10652,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "UPMS",
@@ -10553,7 +10662,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "UTOP",
@@ -10563,7 +10672,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "VERT",
@@ -10573,7 +10682,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "VLMR",
@@ -10593,7 +10702,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "WKOL",
@@ -10603,7 +10712,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ZEOT",
@@ -10613,7 +10722,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "ZMID",
@@ -10623,7 +10732,7 @@
    "confirmed_n": 0,
    "fired_rules": [],
    "symbol_covered": true,
-   "reason_ar": "اتفحص على 34 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
+   "reason_ar": "اتفحص على 35 قاعدة نشطة — مفيش قاعدة فايرت عليه في الجلسة"
   },
   {
    "sym": "APPC",
@@ -10826,8 +10935,8 @@
    "reason_ar": "تاريخ قصير (أقل من ٦٠ شمعة) — مش داخل حساب القواعد"
   }
  ],
- "rows_fired_n": 40,
- "rows_no_fire_n": 225,
+ "rows_fired_n": 41,
+ "rows_no_fire_n": 224,
  "rows_no_bar_n": 28,
  "coverage_rule_ar": "rows بتغطي كل الأسهم: صف لكل سهم — اللي مفيرش عليه حاجة rules_n=0 وfired_rules=[] وreason_ar مكتوب. rules ملخص لكل قاعدة فايرت.",
  "shape_rule_ar": "rows وsymbols نفس مصفوفة rules — زيادة في الشكل مش استبدال: التطبيق بيقرا rows والقديم بيفضل موجود.",
@@ -10844,6 +10953,7 @@
   "MUR-DONCH-01",
   "MUR-PF-04",
   "MUR-TAC-03",
+  "MUR-TRI-03",
   "MURPHY-VOL-01",
   "ONEIL-BASEDEPTH-01",
   "ONEIL-FLAT-01",
@@ -10855,6 +10965,7 @@
   "breakout_atr_high",
   "cuph_oniel",
   "darvas_box",
+  "dbot",
   "dtriup",
   "ichimoku_chikou",
   "kasr_55",

@@ -5,24 +5,24 @@
  "v": 4,
  "session": "2026-12-31",
  "for_session": "2027-01-03",
- "feed_generated_at": "2027-01-01T07:40:37+02:00",
- "generated_at": "2027-01-01T07:40:37+02:00",
+ "feed_generated_at": "2027-01-01T10:59:11+02:00",
+ "generated_at": "2027-01-01T10:59:11+02:00",
  "source_bars": "bars-lite-2026-12-31.json",
  "source_bars_md5": "5fa4814e218abfb80b5b35f5e09d9a55",
  "source_library": "strategy-library.json",
- "source_library_md5": "947df36ad65cc87244ab7cc70087f892",
- "library_md5": "947df36ad65cc87244ab7cc70087f892",
- "library_version": 98,
- "source_canonical": "canonical-from-fired-audit-a56c34f4.json",
- "source_canonical_md5": "0c7eaf98421ce23487bbd18db0ada7e2",
- "source_canonical_fired_md5": "52c578c4cde06051e27098dedb38076f",
+ "source_library_md5": "64e7bef10f3883227e8cf6abc67f6777",
+ "library_md5": "64e7bef10f3883227e8cf6abc67f6777",
+ "library_version": 99,
+ "source_canonical": "canon-symbols.json",
+ "source_canonical_md5": "f714587596b8f4feff3c33e346504bf8",
+ "source_canonical_fired_md5": null,
  "names_rule_ar": "الاسم من bars-lite الحالي؛ لو غايب (no_name) من quotes؛ لو غايب من أحدث bars-lite فيه الاسم — وname_source_ar بيقول من فين. غياب الاسم من bars-lite الحالي عطل عند الناشر مش نقص بيانات.",
- "source_quotes": "quotes.json",
- "source_quotes_md5": "33a94b31e0721ffeae9333c7ad7a94f0",
+ "source_quotes": null,
+ "source_quotes_md5": null,
  "feeds_stale_n": 0,
  "feeds": {
   "bars-lite": "2026-12-31",
-  "canonical": "2026-12-31",
+  "canonical": null,
   "quotes-lite": "2026-12-31"
  },
  "price_rule_ar": "كل سعر = الخام ÷ scales[sym] عند قراءة bars-lite مرة واحدة. تحقق قبل الكتابة: أي صف بعيد أكثر من ١٪ عن quotes-lite → المولّد يرفض يكتب الملف.",
@@ -30,7 +30,7 @@
   "source": "quotes-lite",
   "md5": "c8afc170b27b39f9e3d65fba9389ab21",
   "max_deviation_pct": 0.0,
-  "rows_checked_n": 10,
+  "rows_checked_n": 6,
   "limit_pct": 1.0
  },
  "quality": {
@@ -49,75 +49,19 @@
  "schema_ar": "sym · symbol · name_ar · name_source_ar · name_missing · frame · session · direction · direction_ar · rules · rules_n · fired_rules_n · rule_id · rule_name_ar · edge_pct · t_stat · sample_n · entry · price · stop · risk_pct · t1 · t2 · t3 · rr1 · atr_pct · bar_asof · tag · rank · rank_in_canonical · reason_ar",
  "direction_rule_ar": "كل صفوف التاب شراء (direction=long) — التاب مبني على قواعد معدّية صاعدة ومقاومة فوق الدخول.",
  "counts": {
-  "rows_n": 10,
-  "rejected_n": 39,
+  "rows_n": 6,
+  "rejected_n": 34,
   "stale_n": 0,
   "min_atr_pct_in_rows": 4.0,
-  "with_t2": 8,
-  "with_reason": 10,
-  "symbols_in_canonical": 49,
-  "candidates_n": 49
+  "with_t2": 5,
+  "with_reason": 6,
+  "symbols_in_canonical": 126,
+  "candidates_n": 40
  },
  "excluded": {
-  "rejected_n": 39,
+  "rejected_n": 34,
   "stale_n": 0,
   "rows": [
-   {
-    "sym": "AIFI",
-    "name_ar": "اطلس لاستصلاح الاراضى",
-    "rule_id": "ICT-OB-01",
-    "atr_pct": 4.02,
-    "rr1": null,
-    "rejected_reason_ar": "rr1 None أقل من 0.5 — مفيش مقاومة على الشموع بعيدة ≥ ١× المخاطرة"
-   },
-   {
-    "sym": "EFID",
-    "name_ar": "ايديتا",
-    "rule_id": "ICT-OB-01",
-    "atr_pct": 2.31,
-    "rr1": null,
-    "rejected_reason_ar": "rr1 None أقل من 0.5 — مفيش مقاومة على الشموع بعيدة ≥ ١× المخاطرة"
-   },
-   {
-    "sym": "MMAT",
-    "name_ar": "مرسى مرسى علم للتنمية السياحية ش م م",
-    "rule_id": "ONEIL-BASEDEPTH-01",
-    "atr_pct": 4.44,
-    "rr1": null,
-    "rejected_reason_ar": "rr1 None أقل من 0.5 — مفيش مقاومة على الشموع بعيدة ≥ ١× المخاطرة"
-   },
-   {
-    "sym": "EDFM",
-    "name_ar": "مطاحن شرق الدلتا",
-    "rule_id": "ICT-OB-01",
-    "atr_pct": 2.73,
-    "rr1": 1.162,
-    "rejected_reason_ar": "ATR14٪ 2.73 أقل من الحد 4.0%"
-   },
-   {
-    "sym": "MIPH",
-    "name_ar": "مينا فارم للأدوية",
-    "rule_id": "MUR-TAC-03",
-    "atr_pct": 3.9,
-    "rr1": 1.849,
-    "rejected_reason_ar": "ATR14٪ 3.90 أقل من الحد 4.0%"
-   },
-   {
-    "sym": "TAQA",
-    "name_ar": "طاقة عربية ش.م.م",
-    "rule_id": "AS-CN-FML-12",
-    "atr_pct": 3.14,
-    "rr1": 1.064,
-    "rejected_reason_ar": "ATR14٪ 3.14 أقل من الحد 4.0%"
-   },
-   {
-    "sym": "MPCO",
-    "name_ar": "المنصورة للدواجن",
-    "rule_id": "ICT-OB-01",
-    "atr_pct": 3.48,
-    "rr1": 1.3,
-    "rejected_reason_ar": "ATR14٪ 3.48 أقل من الحد 4.0%"
-   },
    {
     "sym": "EFIH",
     "name_ar": "اي فاينانس للاستثمارات المالية والرقمية",
@@ -125,22 +69,6 @@
     "atr_pct": 2.28,
     "rr1": null,
     "rejected_reason_ar": "rr1 None أقل من 0.5 — مفيش مقاومة على الشموع بعيدة ≥ ١× المخاطرة"
-   },
-   {
-    "sym": "OLFI",
-    "name_ar": "عبور لاند للصناعات الغذائية",
-    "rule_id": "ICT-OB-01",
-    "atr_pct": 2.32,
-    "rr1": 2.066,
-    "rejected_reason_ar": "ATR14٪ 2.32 أقل من الحد 4.0%"
-   },
-   {
-    "sym": "CICH",
-    "name_ar": "سي اي كابيتال القابضة",
-    "rule_id": "ONEIL-BASEDEPTH-01",
-    "atr_pct": 3.43,
-    "rr1": 1.464,
-    "rejected_reason_ar": "ATR14٪ 3.43 أقل من الحد 4.0%"
    },
    {
     "sym": "FAIT",
@@ -159,28 +87,12 @@
     "rejected_reason_ar": "rr1 None أقل من 0.5 — مفيش مقاومة على الشموع بعيدة ≥ ١× المخاطرة"
    },
    {
-    "sym": "VALU",
-    "name_ar": "ڤاليو",
-    "rule_id": "AS-CN-FML-12",
-    "atr_pct": 3.71,
-    "rr1": 1.526,
-    "rejected_reason_ar": "ATR14٪ 3.71 أقل من الحد 4.0%"
-   },
-   {
-    "sym": "INFI",
-    "name_ar": "فوديكو",
-    "rule_id": "ICT-OB-01",
-    "atr_pct": 3.41,
-    "rr1": 1.338,
-    "rejected_reason_ar": "ATR14٪ 3.41 أقل من الحد 4.0%"
-   },
-   {
-    "sym": "SDTI",
-    "name_ar": "شارم دريمز",
-    "rule_id": "ICT-OB-01",
-    "atr_pct": 2.93,
-    "rr1": 1.207,
-    "rejected_reason_ar": "ATR14٪ 2.93 أقل من الحد 4.0%"
+    "sym": "MPCO",
+    "name_ar": "المنصورة للدواجن",
+    "rule_id": "ichimoku_chikou",
+    "atr_pct": 3.48,
+    "rr1": 1.3,
+    "rejected_reason_ar": "ATR14٪ 3.48 أقل من الحد 4.0%"
    },
    {
     "sym": "ICID",
@@ -191,52 +103,68 @@
     "rejected_reason_ar": "rr1 None أقل من 0.5 — مفيش مقاومة على الشموع بعيدة ≥ ١× المخاطرة"
    },
    {
-    "sym": "ELWA",
-    "name_ar": "الوادى",
-    "rule_id": "MUR-DONCH-01",
-    "atr_pct": 3.98,
-    "rr1": 2.383,
-    "rejected_reason_ar": "ATR14٪ 3.98 أقل من الحد 4.0%"
+    "sym": "EDFM",
+    "name_ar": "مطاحن شرق الدلتا",
+    "rule_id": "EM-STOP-RAISE-3PCT-01",
+    "atr_pct": 2.73,
+    "rr1": 1.162,
+    "rejected_reason_ar": "ATR14٪ 2.73 أقل من الحد 4.0%"
    },
    {
-    "sym": "ORWE",
-    "name_ar": "النساجون الشرقيون",
-    "rule_id": "ICT-OB-01",
-    "atr_pct": 2.08,
-    "rr1": 1.773,
-    "rejected_reason_ar": "ATR14٪ 2.08 أقل من الحد 4.0%"
+    "sym": "OLFI",
+    "name_ar": "عبور لاند للصناعات الغذائية",
+    "rule_id": "AS-CN-FML-12",
+    "atr_pct": 2.32,
+    "rr1": 2.066,
+    "rejected_reason_ar": "ATR14٪ 2.32 أقل من الحد 4.0%"
+   },
+   {
+    "sym": "TAQA",
+    "name_ar": "طاقة عربية ش.م.م",
+    "rule_id": "EM-STOP-RAISE-3PCT-01",
+    "atr_pct": 3.14,
+    "rr1": 1.064,
+    "rejected_reason_ar": "ATR14٪ 3.14 أقل من الحد 4.0%"
+   },
+   {
+    "sym": "INFI",
+    "name_ar": "فوديكو",
+    "rule_id": "pennant",
+    "atr_pct": 3.41,
+    "rr1": 1.338,
+    "rejected_reason_ar": "ATR14٪ 3.41 أقل من الحد 4.0%"
    },
    {
     "sym": "ICFC",
     "name_ar": "الدولية للأسمدة",
-    "rule_id": "ICT-MIT-01",
+    "rule_id": "near_52w_high",
     "atr_pct": 4.62,
     "rr1": null,
     "rejected_reason_ar": "rr1 None أقل من 0.5 — مفيش مقاومة على الشموع بعيدة ≥ ١× المخاطرة"
    },
    {
-    "sym": "VLMRA",
-    "name_ar": "فالمور القابضة للاستثمار",
-    "rule_id": "ICT-OB-01",
-    "atr_pct": 1.57,
-    "rr1": 1.293,
-    "rejected_reason_ar": "ATR14٪ 1.57 أقل من الحد 4.0%"
+    "sym": "CICH",
+    "name_ar": "سي اي كابيتال القابضة",
+    "rule_id": "ONEIL-BASEDEPTH-01",
+    "atr_pct": 3.43,
+    "rr1": 1.464,
+    "rejected_reason_ar": "ATR14٪ 3.43 أقل من الحد 4.0%"
    },
    {
-    "sym": "HDBK",
-    "name_ar": "بنك التعمير والاسكان",
-    "rule_id": "ICT-OB-01",
-    "atr_pct": 2.65,
-    "rr1": 1.628,
-    "rejected_reason_ar": "ATR14٪ 2.65 أقل من الحد 4.0%"
+    "sym": "VALU",
+    "name_ar": "ڤاليو",
+    "rule_id": "EM-STOP-RAISE-3PCT-01",
+    "atr_pct": 3.71,
+    "rr1": 1.526,
+    "rejected_reason_ar": "ATR14٪ 3.71 أقل من الحد 4.0%"
    },
    {
-    "sym": "POUL",
-    "name_ar": "القاهرة للدواجن",
-    "rule_id": "ICT-OB-01",
-    "atr_pct": 2.31,
-    "rr1": 2.218,
-    "rejected_reason_ar": "ATR14٪ 2.31 أقل من الحد 4.0%"
+    "sym": "ELWA",
+    "name_ar": "الوادى",
+    "rule_id": "EM-STOP-RAISE-3PCT-01",
+    "atr_pct": 3.98,
+    "rr1": 2.383,
+    "rejected_reason_ar": "ATR14٪ 3.98 أقل من الحد 4.0%"
    },
    {
     "sym": "ETRS",
@@ -247,22 +175,6 @@
     "rejected_reason_ar": "rr1 None أقل من 0.5 — مفيش مقاومة على الشموع بعيدة ≥ ١× المخاطرة"
    },
    {
-    "sym": "BINV",
-    "name_ar": "بى بى اى القابضة",
-    "rule_id": "BULK-PIPEB-ID-01",
-    "atr_pct": 3.37,
-    "rr1": 1.039,
-    "rejected_reason_ar": "ATR14٪ 3.37 أقل من الحد 4.0%"
-   },
-   {
-    "sym": "AMIA",
-    "name_ar": "الملتقى العربي للاستثمارات",
-    "rule_id": "maru",
-    "atr_pct": 2.92,
-    "rr1": 1.374,
-    "rejected_reason_ar": "ATR14٪ 2.92 أقل من الحد 4.0%"
-   },
-   {
     "sym": "ACGC",
     "name_ar": "العربية لحليج الأقطان",
     "rule_id": "ma_stack",
@@ -271,28 +183,20 @@
     "rejected_reason_ar": "ATR14٪ 2.77 أقل من الحد 4.0%"
    },
    {
-    "sym": "AIHC",
-    "name_ar": "العربية للاستثمارات",
-    "rule_id": "ICT-MIT-01",
-    "atr_pct": 2.7,
-    "rr1": 1.008,
-    "rejected_reason_ar": "ATR14٪ 2.70 أقل من الحد 4.0%"
+    "sym": "HDBK",
+    "name_ar": "بنك التعمير والاسكان",
+    "rule_id": "MIN-POCKET-01",
+    "atr_pct": 2.65,
+    "rr1": 1.628,
+    "rejected_reason_ar": "ATR14٪ 2.65 أقل من الحد 4.0%"
    },
    {
-    "sym": "PHGC",
-    "name_ar": "بريميم هيلثكير جروب",
-    "rule_id": "ICT-MIT-01",
-    "atr_pct": 2.86,
-    "rr1": 1.05,
-    "rejected_reason_ar": "ATR14٪ 2.86 أقل من الحد 4.0%"
-   },
-   {
-    "sym": "MHOT",
-    "name_ar": "مصر للفنادق",
-    "rule_id": "ICT-OB-01",
-    "atr_pct": 3.77,
-    "rr1": 1.288,
-    "rejected_reason_ar": "ATR14٪ 3.77 أقل من الحد 4.0%"
+    "sym": "CIRA",
+    "name_ar": "القاهره للإستثمار و التنمية العقاريه سيرا للتعليم",
+    "rule_id": "MIN-POCKET-01",
+    "atr_pct": 3.21,
+    "rr1": null,
+    "rejected_reason_ar": "rr1 None أقل من 0.5 — مفيش مقاومة على الشموع بعيدة ≥ ١× المخاطرة"
    },
    {
     "sym": "BONY",
@@ -303,28 +207,60 @@
     "rejected_reason_ar": "ATR14٪ 3.67 أقل من الحد 4.0%"
    },
    {
+    "sym": "EAST",
+    "name_ar": "ايسترن كومباني",
+    "rule_id": "maru",
+    "atr_pct": 1.88,
+    "rr1": 1.48,
+    "rejected_reason_ar": "ATR14٪ 1.88 أقل من الحد 4.0%"
+   },
+   {
+    "sym": "BINV",
+    "name_ar": "بى بى اى القابضة",
+    "rule_id": "BULK-PIPEB-ID-01",
+    "atr_pct": 3.37,
+    "rr1": 1.039,
+    "rejected_reason_ar": "ATR14٪ 3.37 أقل من الحد 4.0%"
+   },
+   {
+    "sym": "VLMRA",
+    "name_ar": "فالمور القابضة للاستثمار",
+    "rule_id": "AS-JP-SHN-03",
+    "atr_pct": 1.57,
+    "rr1": 1.293,
+    "rejected_reason_ar": "ATR14٪ 1.57 أقل من الحد 4.0%"
+   },
+   {
+    "sym": "SDTI",
+    "name_ar": "شارم دريمز",
+    "rule_id": "AS-JP-SHN-03",
+    "atr_pct": 2.93,
+    "rr1": 1.207,
+    "rejected_reason_ar": "ATR14٪ 2.93 أقل من الحد 4.0%"
+   },
+   {
+    "sym": "ORWE",
+    "name_ar": "النساجون الشرقيون",
+    "rule_id": "AS-JP-SHN-03",
+    "atr_pct": 2.08,
+    "rr1": 1.773,
+    "rejected_reason_ar": "ATR14٪ 2.08 أقل من الحد 4.0%"
+   },
+   {
+    "sym": "AMIA",
+    "name_ar": "الملتقى العربي للاستثمارات",
+    "rule_id": "maru",
+    "atr_pct": 2.92,
+    "rr1": 1.374,
+    "rejected_reason_ar": "ATR14٪ 2.92 أقل من الحد 4.0%"
+   },
+   {
     "sym": "ISPH",
     "name_ar": "ابن سينا فارما",
     "rule_id": "cuph_oniel",
     "atr_pct": 2.15,
     "rr1": 1.043,
     "rejected_reason_ar": "ATR14٪ 2.15 أقل من الحد 4.0%"
-   },
-   {
-    "sym": "COMI",
-    "name_ar": "البنك التجاري الدولي",
-    "rule_id": "dbot",
-    "atr_pct": 1.63,
-    "rr1": 1.124,
-    "rejected_reason_ar": "ATR14٪ 1.63 أقل من الحد 4.0%"
-   },
-   {
-    "sym": "COSG",
-    "name_ar": "القاهرة للزيوت والصابون",
-    "rule_id": "TURTLE-S1-FAILSAFE-01",
-    "atr_pct": 5.75,
-    "rr1": null,
-    "rejected_reason_ar": "rr1 None أقل من 0.5 — مفيش مقاومة على الشموع بعيدة ≥ ١× المخاطرة"
    },
    {
     "sym": "CIEB",
@@ -335,20 +271,12 @@
     "rejected_reason_ar": "ATR14٪ 1.97 أقل من الحد 4.0%"
    },
    {
-    "sym": "DSCW",
-    "name_ar": "دايس",
+    "sym": "POUL",
+    "name_ar": "القاهرة للدواجن",
     "rule_id": "AS-JP-SHN-03",
-    "atr_pct": 2.53,
-    "rr1": 1.427,
-    "rejected_reason_ar": "ATR14٪ 2.53 أقل من الحد 4.0%"
-   },
-   {
-    "sym": "RMDA",
-    "name_ar": "العاشر من رمضان للصناعات الدوائية والمستحضرات التشخيصية",
-    "rule_id": "AS-JP-SHN-03",
-    "atr_pct": 2.29,
-    "rr1": 1.037,
-    "rejected_reason_ar": "ATR14٪ 2.29 أقل من الحد 4.0%"
+    "atr_pct": 2.31,
+    "rr1": 2.218,
+    "rejected_reason_ar": "ATR14٪ 2.31 أقل من الحد 4.0%"
    },
    {
     "sym": "MFPC",
@@ -359,140 +287,97 @@
     "rejected_reason_ar": "ATR14٪ 2.19 أقل من الحد 4.0%"
    },
    {
-    "sym": "EAST",
-    "name_ar": "ايسترن كومباني",
-    "rule_id": "maru",
-    "atr_pct": 1.88,
-    "rr1": 1.48,
-    "rejected_reason_ar": "ATR14٪ 1.88 أقل من الحد 4.0%"
+    "sym": "DSCW",
+    "name_ar": "دايس",
+    "rule_id": "AS-JP-SHN-03",
+    "atr_pct": 2.53,
+    "rr1": 1.427,
+    "rejected_reason_ar": "ATR14٪ 2.53 أقل من الحد 4.0%"
    },
    {
-    "sym": "CIRA",
-    "name_ar": "القاهره للإستثمار و التنمية العقاريه سيرا للتعليم",
-    "rule_id": "MIN-POCKET-01",
-    "atr_pct": 3.21,
+    "sym": "EFID",
+    "name_ar": "ايديتا",
+    "rule_id": "ONEIL-BASEDEPTH-01",
+    "atr_pct": 2.31,
     "rr1": null,
     "rejected_reason_ar": "rr1 None أقل من 0.5 — مفيش مقاومة على الشموع بعيدة ≥ ١× المخاطرة"
+   },
+   {
+    "sym": "COSG",
+    "name_ar": "القاهرة للزيوت والصابون",
+    "rule_id": "TURTLE-S1-FAILSAFE-01",
+    "atr_pct": 5.75,
+    "rr1": null,
+    "rejected_reason_ar": "rr1 None أقل من 0.5 — مفيش مقاومة على الشموع بعيدة ≥ ١× المخاطرة"
+   },
+   {
+    "sym": "MMAT",
+    "name_ar": "مرسى مرسى علم للتنمية السياحية ش م م",
+    "rule_id": "ONEIL-BASEDEPTH-01",
+    "atr_pct": 4.44,
+    "rr1": null,
+    "rejected_reason_ar": "rr1 None أقل من 0.5 — مفيش مقاومة على الشموع بعيدة ≥ ١× المخاطرة"
+   },
+   {
+    "sym": "AIFI",
+    "name_ar": "اطلس لاستصلاح الاراضى",
+    "rule_id": "EM-STOP-RAISE-3PCT-01",
+    "atr_pct": 4.02,
+    "rr1": null,
+    "rejected_reason_ar": "rr1 None أقل من 0.5 — مفيش مقاومة على الشموع بعيدة ≥ ١× المخاطرة"
+   },
+   {
+    "sym": "MIPH",
+    "name_ar": "مينا فارم للأدوية",
+    "rule_id": "EM-STOP-RAISE-3PCT-01",
+    "atr_pct": 3.9,
+    "rr1": 1.849,
+    "rejected_reason_ar": "ATR14٪ 3.90 أقل من الحد 4.0%"
    }
   ],
   "stale_rows": []
  },
  "rows": [
   {
-   "sym": "AREH",
-   "symbol": "AREH",
+   "sym": "HBCO",
+   "symbol": "HBCO",
    "direction": "long",
    "direction_ar": "شراء",
-   "name_ar": "المجموعة المصرية العقارية",
+   "name_ar": "هيبكو للاستثمارات التجارية والتنمية العقارية",
    "name_source_ar": "bars-lite الحالي",
    "name_missing": false,
    "frame": "daily",
    "session": "2026-12-31",
    "rules": [
-    "ICT-MIT-01"
-   ],
-   "rules_n": 1,
-   "fired_rules_n": 1,
-   "rule_id": "ICT-MIT-01",
-   "rule_name_ar": "تخفيف الطلب — دخول جوّا البلوك",
-   "edge_pct": 3.026,
-   "t_stat": 13.77,
-   "sample_n": 3974,
-   "entry": 1.23,
-   "price": 1.23,
-   "stop": 1.0943,
-   "risk_pct": 11.03,
-   "t1": 1.37,
-   "t2": 1.47,
-   "t3": 1.53,
-   "rr1": 1.032,
-   "atr_pct": 4.41,
-   "bar_asof": "2026-12-31",
-   "tag": "مرشح",
-   "rank_in_canonical": 32,
-   "t2_reason_ar": null,
-   "reason_ar": "دخول 1.23 بعد 1 قاعدة معدّية (أقواها ICT-MIT-01 حافة 3.026 · n 3974) · ATR14٪ 4.41 ≥ 4.0 · وقف 1.0943 · هدف أول 1.37 · rr1 1.032",
-   "rank": 1
-  },
-  {
-   "sym": "SUGR",
-   "symbol": "SUGR",
-   "direction": "long",
-   "direction_ar": "شراء",
-   "name_ar": "الدلتا للسكر",
-   "name_source_ar": "bars-lite الحالي",
-   "name_missing": false,
-   "frame": "daily",
-   "session": "2026-12-31",
-   "rules": [
-    "ICT-MIT-01"
-   ],
-   "rules_n": 1,
-   "fired_rules_n": 1,
-   "rule_id": "ICT-MIT-01",
-   "rule_name_ar": "تخفيف الطلب — دخول جوّا البلوك",
-   "edge_pct": 3.026,
-   "t_stat": 13.77,
-   "sample_n": 3974,
-   "entry": 58.29,
-   "price": 58.29,
-   "stop": 52.1936,
-   "risk_pct": 10.46,
-   "t1": 64.4,
-   "t2": 64.44,
-   "t3": null,
-   "rr1": 1.002,
-   "atr_pct": 4.18,
-   "bar_asof": "2026-12-31",
-   "tag": "مرشح",
-   "rank_in_canonical": 34,
-   "t2_reason_ar": null,
-   "reason_ar": "دخول 58.29 بعد 1 قاعدة معدّية (أقواها ICT-MIT-01 حافة 3.026 · n 3974) · ATR14٪ 4.18 ≥ 4.0 · وقف 52.1936 · هدف أول 64.4 · rr1 1.002",
-   "rank": 2
-  },
-  {
-   "sym": "FNAR",
-   "symbol": "FNAR",
-   "direction": "long",
-   "direction_ar": "شراء",
-   "name_ar": "الفنار للمقاولات",
-   "name_source_ar": "bars-lite الحالي",
-   "name_missing": false,
-   "frame": "daily",
-   "session": "2026-12-31",
-   "rules": [
-    "AS-JP-SHB-S34",
+    "EM-STOP-RAISE-3PCT-01",
     "MUR-DONCH-01",
-    "breakout_20",
-    "darvas_box",
-    "WEIS-BACKUP-01",
-    "ichimoku_chikou",
-    "elliott_impulse",
-    "ONEIL-FLAT-01",
-    "dtriup"
+    "AS-JP-SHB-S34",
+    "AS-JP-SHN-03",
+    "GANN-NARROW-01",
+    "elliott_impulse"
    ],
-   "rules_n": 9,
-   "fired_rules_n": 9,
-   "rule_id": "ONEIL-FLAT-01",
-   "rule_name_ar": "القاعدة الأفقية: تصحيح جانبي لا يزيد عن 10%-15%",
-   "edge_pct": 2.257,
-   "t_stat": 5.02,
-   "sample_n": 780,
-   "entry": 10.47,
-   "price": 10.47,
-   "stop": 9.2136,
+   "rules_n": 6,
+   "fired_rules_n": 6,
+   "rule_id": "EM-STOP-RAISE-3PCT-01",
+   "rule_name_ar": null,
+   "edge_pct": 3.933,
+   "t_stat": 3.84,
+   "sample_n": 205,
+   "entry": 9.75,
+   "price": 9.75,
+   "stop": 8.58,
    "risk_pct": 12.0,
-   "t1": 13.3,
-   "t2": 13.48,
-   "t3": 13.66,
-   "rr1": 2.252,
-   "atr_pct": 4.84,
+   "t1": 10.97,
+   "t2": 11.35,
+   "t3": 11.8724,
+   "rr1": 1.043,
+   "atr_pct": 5.91,
    "bar_asof": "2026-12-31",
    "tag": "مؤكد",
-   "rank_in_canonical": 13,
+   "rank_in_canonical": 66,
    "t2_reason_ar": null,
-   "reason_ar": "دخول 10.47 بعد 9 قاعدة معدّية (أقواها ONEIL-FLAT-01 حافة 2.257 · n 780) · ATR14٪ 4.84 ≥ 4.0 · وقف 9.2136 · هدف أول 13.3 · rr1 2.252",
-   "rank": 3
+   "reason_ar": "دخول 9.75 بعد 6 قاعدة معدّية (أقواها EM-STOP-RAISE-3PCT-01 حافة 3.933 · n 205) · ATR14٪ 5.91 ≥ 4.0 · وقف 8.58 · هدف أول 10.97 · rr1 1.043",
+   "rank": 1
   },
   {
    "sym": "ELEC",
@@ -510,7 +395,7 @@
    "rules_n": 1,
    "fired_rules_n": 1,
    "rule_id": "darvas_box",
-   "rule_name_ar": "صندوق دارفاس",
+   "rule_name_ar": null,
    "edge_pct": 2.187,
    "t_stat": 5.11,
    "sample_n": 924,
@@ -525,10 +410,10 @@
    "atr_pct": 4.08,
    "bar_asof": "2026-12-31",
    "tag": "مرشح",
-   "rank_in_canonical": 38,
+   "rank_in_canonical": 37,
    "t2_reason_ar": null,
    "reason_ar": "دخول 1.0 بعد 1 قاعدة معدّية (أقواها darvas_box حافة 2.187 · n 924) · ATR14٪ 4.08 ≥ 4.0 · وقف 0.898 · هدف أول 1.1029 · rr1 1.009",
-   "rank": 4
+   "rank": 2
   },
   {
    "sym": "TWSA",
@@ -546,7 +431,7 @@
    "rules_n": 1,
    "fired_rules_n": 1,
    "rule_id": "TURTLE-S1-FAILSAFE-01",
-   "rule_name_ar": "Curtis Faith — The Original Turtle Trading Rules (2003), originalturtles.org",
+   "rule_name_ar": null,
    "edge_pct": 1.768,
    "t_stat": 3.68,
    "sample_n": 997,
@@ -560,51 +445,11 @@
    "rr1": 1.269,
    "atr_pct": 6.09,
    "bar_asof": "2026-12-31",
-   "tag": "مرشح",
-   "rank_in_canonical": 41,
+   "tag": null,
+   "rank_in_canonical": 42,
    "t2_reason_ar": "مفيش مقاومة تانية على الشموع بعيدة ≥ ١× المخاطرة بعد الهدف الأول",
    "reason_ar": "دخول 8.8 بعد 1 قاعدة معدّية (أقواها TURTLE-S1-FAILSAFE-01 حافة 1.768 · n 997) · ATR14٪ 6.09 ≥ 4.0 · وقف 7.744 · هدف أول 10.14 · rr1 1.269",
-   "rank": 5
-  },
-  {
-   "sym": "HBCO",
-   "symbol": "HBCO",
-   "direction": "long",
-   "direction_ar": "شراء",
-   "name_ar": "هيبكو للاستثمارات التجارية والتنمية العقارية",
-   "name_source_ar": "bars-lite الحالي",
-   "name_missing": false,
-   "frame": "daily",
-   "session": "2026-12-31",
-   "rules": [
-    "AS-JP-SHB-S34",
-    "MUR-DONCH-01",
-    "AS-JP-SHN-03",
-    "elliott_impulse",
-    "adam_eve_bottom"
-   ],
-   "rules_n": 5,
-   "fired_rules_n": 5,
-   "rule_id": "MUR-DONCH-01",
-   "rule_name_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
-   "edge_pct": 1.657,
-   "t_stat": 5.24,
-   "sample_n": 1293,
-   "entry": 9.75,
-   "price": 9.75,
-   "stop": 8.58,
-   "risk_pct": 12.0,
-   "t1": 10.97,
-   "t2": 11.35,
-   "t3": 11.8724,
-   "rr1": 1.043,
-   "atr_pct": 5.91,
-   "bar_asof": "2026-12-31",
-   "tag": "مؤكد",
-   "rank_in_canonical": 19,
-   "t2_reason_ar": null,
-   "reason_ar": "دخول 9.75 بعد 5 قاعدة معدّية (أقواها MUR-DONCH-01 حافة 1.657 · n 1293) · ATR14٪ 5.91 ≥ 4.0 · وقف 8.58 · هدف أول 10.97 · rr1 1.043",
-   "rank": 6
+   "rank": 3
   },
   {
    "sym": "NAPR",
@@ -617,13 +462,13 @@
    "frame": "daily",
    "session": "2026-12-31",
    "rules": [
-    "MIN-POCKET-01",
-    "symtri"
+    "symtri",
+    "MIN-POCKET-01"
    ],
    "rules_n": 2,
    "fired_rules_n": 2,
    "rule_id": "symtri",
-   "rule_name_ar": "المثلث المتماثل",
+   "rule_name_ar": null,
    "edge_pct": 1.444,
    "t_stat": 3.66,
    "sample_n": 614,
@@ -638,10 +483,10 @@
    "atr_pct": 4.63,
    "bar_asof": "2026-12-31",
    "tag": "مؤكد",
-   "rank_in_canonical": 27,
+   "rank_in_canonical": 19,
    "t2_reason_ar": null,
    "reason_ar": "دخول 45.15 بعد 2 قاعدة معدّية (أقواها symtri حافة 1.444 · n 614) · ATR14٪ 4.63 ≥ 4.0 · وقف 39.9232 · هدف أول 52.0 · rr1 1.311",
-   "rank": 7
+   "rank": 4
   },
   {
    "sym": "GIHD",
@@ -654,14 +499,14 @@
    "frame": "daily",
    "session": "2026-12-31",
    "rules": [
-    "MIN-POCKET-01",
+    "MUR-PF-04",
     "elliott_impulse",
-    "MUR-PF-04"
+    "MIN-POCKET-01"
    ],
    "rules_n": 3,
    "fired_rules_n": 3,
    "rule_id": "MUR-PF-04",
-   "rule_name_ar": "Murphy — Technical Analysis of the Financial Markets (1999)",
+   "rule_name_ar": null,
    "edge_pct": 1.384,
    "t_stat": 5.49,
    "sample_n": 1430,
@@ -676,10 +521,10 @@
    "atr_pct": 5.48,
    "bar_asof": "2026-12-31",
    "tag": "مؤكد",
-   "rank_in_canonical": 23,
+   "rank_in_canonical": 132,
    "t2_reason_ar": null,
    "reason_ar": "دخول 52.99 بعد 3 قاعدة معدّية (أقواها MUR-PF-04 حافة 1.384 · n 1430) · ATR14٪ 5.48 ≥ 4.0 · وقف 46.6312 · هدف أول 62.19 · rr1 1.447",
-   "rank": 8
+   "rank": 5
   },
   {
    "sym": "MOSC",
@@ -697,7 +542,7 @@
    "rules_n": 1,
    "fired_rules_n": 1,
    "rule_id": "ma_stack",
-   "rule_name_ar": "ترتيب متوسطات صاعد",
+   "rule_name_ar": null,
    "edge_pct": 1.247,
    "t_stat": 5.77,
    "sample_n": 3008,
@@ -712,50 +557,14 @@
    "atr_pct": 4.0,
    "bar_asof": "2026-12-31",
    "tag": "مرشح",
-   "rank_in_canonical": 47,
+   "rank_in_canonical": 30,
    "t2_reason_ar": null,
    "reason_ar": "دخول 279.0 بعد 1 قاعدة معدّية (أقواها ma_stack حافة 1.247 · n 3008) · ATR14٪ 4.0 ≥ 4.0 · وقف 251.1071 · هدف أول 308.0 · rr1 1.04",
-   "rank": 9
-  },
-  {
-   "sym": "ZEOT",
-   "symbol": "ZEOT",
-   "direction": "long",
-   "direction_ar": "شراء",
-   "name_ar": "الزيوت المستخلصة",
-   "name_source_ar": "bars-lite الحالي",
-   "name_missing": false,
-   "frame": "daily",
-   "session": "2026-12-31",
-   "rules": [
-    "ma_stack"
-   ],
-   "rules_n": 1,
-   "fired_rules_n": 1,
-   "rule_id": "ma_stack",
-   "rule_name_ar": "ترتيب متوسطات صاعد",
-   "edge_pct": 1.247,
-   "t_stat": 5.77,
-   "sample_n": 3008,
-   "entry": 13.39,
-   "price": 13.39,
-   "stop": 11.8436,
-   "risk_pct": 11.55,
-   "t1": 14.99,
-   "t2": null,
-   "t3": null,
-   "rr1": 1.035,
-   "atr_pct": 4.62,
-   "bar_asof": "2026-12-31",
-   "tag": "مرشح",
-   "rank_in_canonical": 48,
-   "t2_reason_ar": "مفيش مقاومة تانية على الشموع بعيدة ≥ ١× المخاطرة بعد الهدف الأول",
-   "reason_ar": "دخول 13.39 بعد 1 قاعدة معدّية (أقواها ma_stack حافة 1.247 · n 3008) · ATR14٪ 4.62 ≥ 4.0 · وقف 11.8436 · هدف أول 14.99 · rr1 1.035",
-   "rank": 10
+   "rank": 6
   }
  ],
- "reference_md5": "475042efb38ca6fcc69d4de402580933",
+ "reference_md5": "291116507103363373758fe40ad568e3",
  "reference_matches_expected": true,
- "reference_expected_md5": "475042efb38ca6fcc69d4de402580933",
+ "reference_expected_md5": "291116507103363373758fe40ad568e3",
  "reference_rule_ar": "البصمة من rule-reference وقت التوليد — مش قيمة مكتوبة في الكود."
 }

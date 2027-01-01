@@ -3,10 +3,10 @@
  "v": 2,
  "id": "golden-pick.json",
  "session": "2026-12-31",
- "for_session": "2026-12-31",
+ "for_session": "2027-01-03",
  "bar_asof": "2026-12-31",
- "generated_at": "2027-01-01T06:12:48+02:00",
- "feed_generated_at": "2027-01-01T06:12:48+02:00",
+ "generated_at": "2027-01-01T06:20:58+02:00",
+ "feed_generated_at": "2027-01-01T06:20:58+02:00",
  "source_canonical": "canonical-fired-rules-published.json",
  "source_canonical_md5": "571bb6704cd1c75205c4750747c68d30",
  "source_bars": "bars-lite-2026-12-31.json",
@@ -56,7 +56,7 @@
   "explosion-picks": {
    "session": "2026-12-31",
    "rows_n": 10,
-   "md5": "659d695823109ab3c5dc8d5c8020f512"
+   "md5": "0c905dbb573a3d6433a13ec13f6fd429"
   },
   "models-picks": {
    "session": "2026-12-31",
@@ -64,27 +64,27 @@
    "md5": "e46aa9ab96ce7b31553a512da80c13f1"
   }
  },
- "inputs_digest": "bba7686e1986065fe99a7a98a4c6df94",
+ "inputs_digest": "e76ff64c9b1331f561e440ca2e54fbe4",
  "inputs_digest_payload": {
   "computed_locally": false,
   "verified": true,
   "source": "https://usrishoaieb-eng.github.io/egx-reports/inputs-digest.json",
-  "published_at": "2027-01-01T05:33:33+02:00",
+  "published_at": "2027-01-01T06:20:30+02:00",
   "missing_input": "/downloads/chart-bars.json",
   "verified_against": "payload_echo",
   "self_verified": null,
   "note_ar": "البصمة اتحققت من payload_echo اللي جوه الفيد نفسه."
  },
  "counts": {
-  "golden_n": 1,
-  "golden_count": 1,
-  "candidates_n": 1,
-  "excluded_n": 113,
+  "golden_n": 3,
+  "golden_count": 3,
+  "candidates_n": 10,
+  "excluded_n": 111,
   "feeds_on_session_n": 6,
   "rows_scanned_n": 114
  },
- "reason_ar": "سهم ذهبي واحد بس: FNAR — الـ113 الباقيين اتشالوا لأسبابهم في golden_excluded. صف واحد مش تاب، بس هو اللي عدّى كل الشروط.",
- "counters_check_ar": "golden_n 1 + excluded_n 113 = rows_scanned_n 114",
+ "reason_ar": "3 أسهم ذهبية من 10 مرشح.",
+ "counters_check_ar": "golden_n 3 + excluded_n 111 = rows_scanned_n 114",
  "golden": [
   {
    "sym": "FNAR",
@@ -96,23 +96,92 @@
    "rule_id": "ONEIL-FLAT-01",
    "rule_name_ar": "القاعدة الأفقية: تصحيح جانبي لا يزيد عن 10%-15%",
    "source_feed": "explosion-picks",
-   "entry": 104700.0,
-   "trigger_price": 104700.0,
-   "stop": 92136.0,
+   "entry": 10.47,
+   "trigger_price": 10.47,
+   "stop": 9.2136,
    "risk_pct": 12.0,
-   "t1": 133000.0,
+   "t1": 13.3,
    "t1_pct": 27.03,
-   "t2": 134800.0,
-   "t3": 136600.0,
+   "t2": 13.48,
+   "t3": 13.66,
    "rr1": 2.252,
    "signal_count": 8,
+   "signal_count_known": true,
    "edge_pt": null,
    "edge_pct": 2.257,
    "t_stat": 5.02,
    "tag": "مؤكد",
    "bar_asof": "2026-12-31",
    "row_session": "2026-12-31",
-   "price": 104700.0,
+   "price": 10.47,
+   "rule_active": true,
+   "rule_state_ar": "measured_pass",
+   "size_pct": 8.33,
+   "direction": "long",
+   "direction_ar": "شراء"
+  },
+  {
+   "sym": "ELEC",
+   "symbol": "ELEC",
+   "name_ar": "الكابلات الكهربائية المصرية",
+   "name_source_ar": null,
+   "name_missing": false,
+   "frame": "W",
+   "rule_id": "ICT-OB-01",
+   "rule_name_ar": "أوردر بلوك صاعد",
+   "source_feed": "weekly-picks",
+   "entry": 1.0,
+   "trigger_price": 1.0,
+   "stop": 0.88,
+   "risk_pct": 12.0,
+   "t1": 1.2509,
+   "t1_pct": 25.09,
+   "t2": 1.4215,
+   "t3": 1.558,
+   "rr1": 2.091,
+   "signal_count": null,
+   "signal_count_known": false,
+   "edge_pt": null,
+   "edge_pct": 0.979,
+   "t_stat": 10.58,
+   "tag": null,
+   "bar_asof": "2026-12-31",
+   "row_session": "2026-12-31",
+   "price": 1.0,
+   "rule_active": true,
+   "rule_state_ar": "measured_pass",
+   "size_pct": 8.33,
+   "direction": "long",
+   "direction_ar": "شراء"
+  },
+  {
+   "sym": "MFPC",
+   "symbol": "MFPC",
+   "name_ar": "موبكو",
+   "name_source_ar": null,
+   "name_missing": false,
+   "frame": "W",
+   "rule_id": "maru",
+   "rule_name_ar": "ماروبوزو صاعد",
+   "source_feed": "weekly-picks",
+   "entry": 36.7,
+   "trigger_price": 36.7,
+   "stop": 32.296,
+   "risk_pct": 12.0,
+   "t1": 45.0,
+   "t1_pct": 22.62,
+   "t2": 49.516,
+   "t3": 64.482,
+   "rr1": 1.885,
+   "signal_count": null,
+   "signal_count_known": false,
+   "edge_pt": null,
+   "edge_pct": 0.592,
+   "t_stat": 4.88,
+   "tag": null,
+   "bar_asof": "2026-12-31",
+   "row_session": "2026-12-31",
+   "price": 36.7,
    "rule_active": true,
    "rule_state_ar": "measured_pass",
    "size_pct": 8.33,
@@ -138,12 +207,6 @@
    "feed": "strongest",
    "rule_id": "MUR-DONCH-01",
    "why_ar": "rr1 1.257 أقل من 1.5"
-  },
-  {
-   "sym": "TAQA",
-   "feed": "strongest",
-   "rule_id": "AS-CN-FML-12",
-   "why_ar": "سعره في التاب 14.5 بعيد 99.9٪ عن إغلاق الجلسة 14500.0"
   },
   {
    "sym": "CICH",
@@ -200,12 +263,6 @@
    "why_ar": "rr1 1.18 أقل من 1.5"
   },
   {
-   "sym": "TAQA",
-   "feed": "library",
-   "rule_id": "AS-CN-FML-12",
-   "why_ar": "سعره في التاب 14.5 بعيد 99.9٪ عن إغلاق الجلسة 14500.0"
-  },
-  {
    "sym": "VALU",
    "feed": "library",
    "rule_id": "AS-CN-FML-12",
@@ -246,12 +303,6 @@
    "feed": "library",
    "rule_id": "maru",
    "why_ar": "rr1 1.053 أقل من 1.5"
-  },
-  {
-   "sym": "HDBK",
-   "feed": "library",
-   "rule_id": "darvas_box",
-   "why_ar": "سعره في التاب 101.0 بعيد 99.9٪ عن إغلاق الجلسة 101000.0"
   },
   {
    "sym": "INFI",
@@ -536,12 +587,6 @@
    "why_ar": "rr1 1.18 أقل من 1.5"
   },
   {
-   "sym": "TAQA",
-   "feed": "frame-picks",
-   "rule_id": "AS-CN-FML-12",
-   "why_ar": "سعره في التاب 14.5 بعيد 99.9٪ عن إغلاق الجلسة 14500.0"
-  },
-  {
    "sym": "VALU",
    "feed": "frame-picks",
    "rule_id": "AS-CN-FML-12",
@@ -578,58 +623,16 @@
    "why_ar": "قاعدته inside_break مش نشطة في المكتبة"
   },
   {
-   "sym": "ELEC",
-   "feed": "weekly-picks",
-   "rule_id": "ICT-OB-01",
-   "why_ar": "سعره في التاب 1.0 بعيد 100.0٪ عن إغلاق الجلسة 100000.0"
-  },
-  {
    "sym": "HDBK",
    "feed": "weekly-picks",
    "rule_id": "inside_break",
    "why_ar": "قاعدته inside_break مش نشطة في المكتبة"
   },
   {
-   "sym": "MFPC",
-   "feed": "weekly-picks",
-   "rule_id": "maru",
-   "why_ar": "سعره في التاب 36.7 بعيد 99.9٪ عن إغلاق الجلسة 36700.0"
-  },
-  {
-   "sym": "EDFM",
-   "feed": "weekly-picks",
-   "rule_id": "ICT-OB-01",
-   "why_ar": "سعره في التاب 379.85 بعيد 99.9٪ عن إغلاق الجلسة 379850.0"
-  },
-  {
-   "sym": "ORWE",
-   "feed": "weekly-picks",
-   "rule_id": "maru",
-   "why_ar": "سعره في التاب 24.49 بعيد 99.9٪ عن إغلاق الجلسة 24490.0"
-  },
-  {
    "sym": "BIDI",
    "feed": "weekly-picks",
    "rule_id": "donchian_20",
    "why_ar": "قاعدته donchian_20 مش نشطة في المكتبة"
-  },
-  {
-   "sym": "ELWA",
-   "feed": "weekly-picks",
-   "rule_id": "maru",
-   "why_ar": "سعره في التاب 1.156 بعيد 100.0٪ عن إغلاق الجلسة 11560.0"
-  },
-  {
-   "sym": "COMI",
-   "feed": "weekly-picks",
-   "rule_id": "maru",
-   "why_ar": "سعره في التاب 128.6 بعيد 99.9٪ عن إغلاق الجلسة 128600.0"
-  },
-  {
-   "sym": "INFI",
-   "feed": "weekly-picks",
-   "rule_id": "ICT-MIT-01",
-   "why_ar": "سعره في التاب 150.8 بعيد 99.9٪ عن إغلاق الجلسة 150800.0"
   },
   {
    "sym": "AREH",
@@ -798,17 +801,71 @@
    "feed": "models-picks",
    "rule_id": "flag_bull",
    "why_ar": "rr1 1.027 أقل من 1.5"
+  },
+  {
+   "sym": "TAQA",
+   "feed": "library",
+   "rule_id": "AS-CN-FML-12",
+   "why_ar": "نفس السهم اتاخد من تاب strongest"
+  },
+  {
+   "sym": "TAQA",
+   "feed": "frame-picks",
+   "rule_id": "AS-CN-FML-12",
+   "why_ar": "نفس السهم اتاخد من تاب strongest"
+  },
+  {
+   "sym": "EDFM",
+   "feed": "weekly-picks",
+   "rule_id": "ICT-OB-01",
+   "why_ar": "عدّى الشروط بس ترتيبه 4 (إشارات غير معروف · rr1 1.868) — خارج أعلى 3"
+  },
+  {
+   "sym": "ORWE",
+   "feed": "weekly-picks",
+   "rule_id": "maru",
+   "why_ar": "عدّى الشروط بس ترتيبه 5 (إشارات غير معروف · rr1 1.674) — خارج أعلى 3"
+  },
+  {
+   "sym": "HDBK",
+   "feed": "library",
+   "rule_id": "darvas_box",
+   "why_ar": "عدّى الشروط بس ترتيبه 6 (إشارات غير معروف · rr1 1.663) — خارج أعلى 3"
+  },
+  {
+   "sym": "ELWA",
+   "feed": "weekly-picks",
+   "rule_id": "maru",
+   "why_ar": "عدّى الشروط بس ترتيبه 7 (إشارات غير معروف · rr1 1.615) — خارج أعلى 3"
+  },
+  {
+   "sym": "COMI",
+   "feed": "weekly-picks",
+   "rule_id": "maru",
+   "why_ar": "عدّى الشروط بس ترتيبه 8 (إشارات غير معروف · rr1 1.529) — خارج أعلى 3"
+  },
+  {
+   "sym": "TAQA",
+   "feed": "strongest",
+   "rule_id": "AS-CN-FML-12",
+   "why_ar": "عدّى الشروط بس ترتيبه 9 (إشارات غير معروف · rr1 1.527) — خارج أعلى 3"
+  },
+  {
+   "sym": "INFI",
+   "feed": "weekly-picks",
+   "rule_id": "ICT-MIT-01",
+   "why_ar": "عدّى الشروط بس ترتيبه 10 (إشارات غير معروف · rr1 1.517) — خارج أعلى 3"
   }
  ],
- "rows_n": 1,
+ "rows_n": 3,
  "rank_by": "signal_count_desc_then_rr1",
- "signal_count_basis_ar": "signal_count = عدد القواعد اللي فايرت على السهم في الجلسة (fired_rules_n) — وده الرقم الوحيد اللي معناه واحد في كل التابات الستة. n_signals في صفوف المكتبة/الأسبوعي/فريم = حجم عينة القاعدة في القياس (١٠٦٤٤ مثلاً) ومش عدد إشارات الجلسة، فمش بيدخل الترتيب — لو دخل كان تاب الأسبوعي كسب كل المقاعد بسبب اختلاف تعريف الرقم مش بسبب قوة السهم.",
+ "signal_count_basis_ar": "signal_count = عدد القواعد اللي فايرت على السهم في الجلسة (fired_rules_n) — وده الرقم الوحيد اللي معناه واحد وsignal_count_known=false معناها التاب المصدر مش بيقول عدد إشارات الجلسة، فالخانة تتعرض «—» مش صفر. في كل التابات الستة. n_signals في صفوف المكتبة/الأسبوعي/فريم = حجم عينة القاعدة في القياس (١٠٦٤٤ مثلاً) ومش عدد إشارات الجلسة، فمش بيدخل الترتيب — لو دخل كان تاب الأسبوعي كسب كل المقاعد بسبب اختلاف تعريف الرقم مش بسبب قوة السهم.",
  "rank_rule_ar": "الترتيب: عدد الإشارات تنازليًا ثم rr1 تنازليًا ثم الرمز أبجديًا؛ وأعلى ٣ بس.",
  "generator": "mk_golden_pick.py",
  "generator_agent": "agent-01MABVV7SK0CMCMQTPGSZDTD0J",
  "schema_ar": "schema_ar: sym · name_ar · frame · rule_id · source_feed · entry/trigger_price · stop · risk_pct · t1 · t1_pct · rr1 · signal_count · direction (long|short) · size_pct · rule_active · tag · bar_asof",
  "direction": "long",
- "golden_named_n": 1,
+ "golden_named_n": 3,
  "golden_nameless_n": 0,
  "golden_lead": [
   {
@@ -821,23 +878,92 @@
    "rule_id": "ONEIL-FLAT-01",
    "rule_name_ar": "القاعدة الأفقية: تصحيح جانبي لا يزيد عن 10%-15%",
    "source_feed": "explosion-picks",
-   "entry": 104700.0,
-   "trigger_price": 104700.0,
-   "stop": 92136.0,
+   "entry": 10.47,
+   "trigger_price": 10.47,
+   "stop": 9.2136,
    "risk_pct": 12.0,
-   "t1": 133000.0,
+   "t1": 13.3,
    "t1_pct": 27.03,
-   "t2": 134800.0,
-   "t3": 136600.0,
+   "t2": 13.48,
+   "t3": 13.66,
    "rr1": 2.252,
    "signal_count": 8,
+   "signal_count_known": true,
    "edge_pt": null,
    "edge_pct": 2.257,
    "t_stat": 5.02,
    "tag": "مؤكد",
    "bar_asof": "2026-12-31",
    "row_session": "2026-12-31",
-   "price": 104700.0,
+   "price": 10.47,
+   "rule_active": true,
+   "rule_state_ar": "measured_pass",
+   "size_pct": 8.33,
+   "direction": "long",
+   "direction_ar": "شراء"
+  },
+  {
+   "sym": "ELEC",
+   "symbol": "ELEC",
+   "name_ar": "الكابلات الكهربائية المصرية",
+   "name_source_ar": null,
+   "name_missing": false,
+   "frame": "W",
+   "rule_id": "ICT-OB-01",
+   "rule_name_ar": "أوردر بلوك صاعد",
+   "source_feed": "weekly-picks",
+   "entry": 1.0,
+   "trigger_price": 1.0,
+   "stop": 0.88,
+   "risk_pct": 12.0,
+   "t1": 1.2509,
+   "t1_pct": 25.09,
+   "t2": 1.4215,
+   "t3": 1.558,
+   "rr1": 2.091,
+   "signal_count": null,
+   "signal_count_known": false,
+   "edge_pt": null,
+   "edge_pct": 0.979,
+   "t_stat": 10.58,
+   "tag": null,
+   "bar_asof": "2026-12-31",
+   "row_session": "2026-12-31",
+   "price": 1.0,
+   "rule_active": true,
+   "rule_state_ar": "measured_pass",
+   "size_pct": 8.33,
+   "direction": "long",
+   "direction_ar": "شراء"
+  },
+  {
+   "sym": "MFPC",
+   "symbol": "MFPC",
+   "name_ar": "موبكو",
+   "name_source_ar": null,
+   "name_missing": false,
+   "frame": "W",
+   "rule_id": "maru",
+   "rule_name_ar": "ماروبوزو صاعد",
+   "source_feed": "weekly-picks",
+   "entry": 36.7,
+   "trigger_price": 36.7,
+   "stop": 32.296,
+   "risk_pct": 12.0,
+   "t1": 45.0,
+   "t1_pct": 22.62,
+   "t2": 49.516,
+   "t3": 64.482,
+   "rr1": 1.885,
+   "signal_count": null,
+   "signal_count_known": false,
+   "edge_pt": null,
+   "edge_pct": 0.592,
+   "t_stat": 4.88,
+   "tag": null,
+   "bar_asof": "2026-12-31",
+   "row_session": "2026-12-31",
+   "price": 36.7,
    "rule_active": true,
    "rule_state_ar": "measured_pass",
    "size_pct": 8.33,
@@ -846,11 +972,11 @@
   }
  ],
  "golden_nameless": [],
- "headline_ar": "1 سهم: الفنار للمقاولات",
+ "headline_ar": "3 سهم: الفنار للمقاولات · الكابلات الكهربائية المصرية · موبكو",
  "headline_rule_ar": "الصدارة للأسهم اللي اسمها معروف بس. السهم بلا اسم بيتحط في golden_nameless ومش بيتعرض كأقوى سهم.",
- "generator_md5": "cab838cbc0475e8a30b29d9a1adc2afe",
- "generated_by_run_at": "2027-01-01T06:12:48+02:00",
- "build_id": "014dae99b5d2",
+ "generator_md5": "92b94d193a8e135ca29e92c248fb77bf",
+ "generated_by_run_at": "2027-01-01T06:20:58+02:00",
+ "build_id": "8edcb84956c0",
  "source_library_md5": "b2af7965fc6ac2bf0a5c05d69f47726c",
  "library_md5": "b2af7965fc6ac2bf0a5c05d69f47726c"
 }

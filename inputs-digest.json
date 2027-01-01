@@ -1,9 +1,9 @@
 {
  "kind": "inputs-digest",
  "v": 1,
- "generated_at": "2027-01-01T04:06:11+02:00",
+ "generated_at": "2027-01-01T04:06:24+02:00",
  "generator": "inputs_digest.py",
- "inputs_digest": "6d0aaa19a66d6c203c682c0cd3aabf89",
+ "inputs_digest": "8aeacdbc5beca296b2768eb6754103b2",
  "library_version": {
   "library_md5": "d1f77555fe9ee51097bf4f683ba9558a",
   "rules_n": 108,
@@ -34,10 +34,12 @@
  "recipe_file": "inputs-digest-recipe.json",
  "recipe_note_ar": "الوصفة الكاملة (الحقول بالظبط + طريقة الحساب + test_vector بأرقام متوقعة) في inputs-digest-recipe.json — أي مولّد يستخدم inputs_digest.compute() مش تعريفه الخاص.",
  "digest_basis_ar": "md5(library + detectors + standards + bars_session) — بالترتيب ده وبمفاتيح مرتّبة.",
- "previous_inputs_digest": "16a91ede3fb74acc75cdee739ea094ef",
+ "previous_inputs_digest": "6d0aaa19a66d6c203c682c0cd3aabf89",
  "payload_echo": {
   "library": {
-   "library_md5": "d88dd566537fb577ac0ccee874d73b34",
+   "library_file_md5": "d88dd566537fb577ac0ccee874d73b34",
+   "library_source_md5": "ad6d5a91575f11d480a8be20a0562cef",
+   "library_md5_note_ar": "library_file_md5 = بصمة بايتات strategy-library.json المنشور. library_source_md5 = الحقل الداخلي library_md5 وهو بصمة المصدر اللي الملف اتبنى منه، مش بصمة الملف.",
    "library_version": 75,
    "rules_n": 108,
    "active_n": 23,
@@ -72,5 +74,6 @@
  "library_md5_at_build": "d88dd566537fb577ac0ccee874d73b34",
  "library_version_at_build": 75,
  "active_n_at_build": 23,
- "library_md5_at_build_rule_ar": "library_md5_at_build = بصمة ملف strategy-library.json اللي البصمة اتحسبت عليه — أي حد يقارنها ببصمة المكتبة المنشورة في ثانية."
+ "library_md5_at_build_rule_ar": "library_md5_at_build = بصمة ملف strategy-library.json اللي البصمة اتحسبت عليه — أي حد يقارنها ببصمة المكتبة المنشورة في ثانية.",
+ "library_source_md5_at_build": "ad6d5a91575f11d480a8be20a0562cef"
 }

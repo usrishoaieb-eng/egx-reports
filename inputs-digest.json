@@ -1,9 +1,9 @@
 {
  "kind": "inputs-digest",
  "v": 1,
- "generated_at": "2027-01-01T04:04:39+02:00",
+ "generated_at": "2027-01-01T04:06:11+02:00",
  "generator": "inputs_digest.py",
- "inputs_digest": "16a91ede3fb74acc75cdee739ea094ef",
+ "inputs_digest": "6d0aaa19a66d6c203c682c0cd3aabf89",
  "library_version": {
   "library_md5": "d1f77555fe9ee51097bf4f683ba9558a",
   "rules_n": 108,
@@ -37,11 +37,16 @@
  "previous_inputs_digest": "16a91ede3fb74acc75cdee739ea094ef",
  "payload_echo": {
   "library": {
-   "library_md5": "d1f77555fe9ee51097bf4f683ba9558a",
+   "library_md5": "d88dd566537fb577ac0ccee874d73b34",
+   "library_version": 75,
    "rules_n": 108,
-   "measured_pass_n": 60,
+   "active_n": 23,
+   "active_flag_n": 38,
+   "active_rule_ar": "active_n = قواعد tier=measured_pass (التعريف اللي في rules-library المنشور). active_flag_n = عدّ العلم active الخام — مش حكم بوابة.",
+   "measured_pass_n": 27,
+   "measured_pass_field": "pass_unique_n",
    "measured_pass_source": "rule-edges.json pass_n (نفس الرقم اللي المحرك بيقراه)",
-   "library_tier_pass_n": 22,
+   "library_tier_pass_n": 23,
    "library_tier_pass_note_ar": "عدّاد تير المكتبة الداخلي (tier=measured_pass) — مش حكم البوابة. حكم البوابة هو rule-edges pass_n.",
    "measure_standard_id": "MS-V12-CR0-CLEAN"
   },
@@ -56,12 +61,16 @@
   },
   "standards": {
    "measure_standard_id": "MS-V12-CR0-CLEAN",
-   "rule-verdicts.json": "a4c29e9e195dc6b928f2b82c03fbcfe2",
-   "rule-edges.json": "ac4831173f79d9a61e1da443b629d3a7"
+   "rule-verdicts.json": "1ba50f635b58c465275617f355019d48",
+   "rule-edges.json": "68b72aad0eb52ab5d4563f60be401707"
   },
   "bars_session": "2026-12-31"
  },
  "payload_echo_rule_ar": "الحمولة دي هي اللي البصمة بتتحسب عليها: md5(json.dumps(payload_echo, sort_keys=True, ensure_ascii=False)). أي حد يقدر يعيد الحساب من الفيد نفسه من غير أي ملف تاني.",
  "self_verified": true,
- "self_verified_rule_ar": "self_verified=true معناه البصمة اتأكدت من الحمولة اللي جوه الفيد نفسه بعد الكتابة."
+ "self_verified_rule_ar": "self_verified=true معناه البصمة اتأكدت من الحمولة اللي جوه الفيد نفسه بعد الكتابة.",
+ "library_md5_at_build": "d88dd566537fb577ac0ccee874d73b34",
+ "library_version_at_build": 75,
+ "active_n_at_build": 23,
+ "library_md5_at_build_rule_ar": "library_md5_at_build = بصمة ملف strategy-library.json اللي البصمة اتحسبت عليه — أي حد يقارنها ببصمة المكتبة المنشورة في ثانية."
 }

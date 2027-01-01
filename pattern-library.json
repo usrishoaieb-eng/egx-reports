@@ -1,7 +1,7 @@
 {
- "v": 8,
+ "v": 9,
  "kind": "pattern-library",
- "generated": "2027-01-01T16:50:18+02:00",
+ "generated": "2027-01-01T17:20:23+02:00",
  "session": "2026-12-31",
  "window": null,
  "window_sessions": null,
@@ -7248,8 +7248,8 @@
  "patterns_n": 136,
  "active_patterns_n": 0,
  "stopped_patterns_n": 0,
- "generated_at": "2027-01-01T16:50:18+02:00",
- "v_note_ar": "v8 = نفس تعريفات v7 بالحرف (٠ تعريف متغيّر) + إزالة كل أرقام القياس القديمة (نافذة ٢٠/١٢ · هندسة 3×ATR/3R) + وسم صريح «مش مقاسة» على الـ١٣٦ + ختم على مكتبة v١٠٤ والمرجع e4e2d020. صف diamond_top منقول بالحرف من النسخة المنشورة (مش من مولّدي).",
+ "generated_at": "2027-01-01T17:20:23+02:00",
+ "v_note_ar": "v9 = نفس تعريفات v8 بالحرف (٠ تعريف متغيّر) + إزالة كل أرقام القياس القديمة (نافذة ٢٠/١٢ · هندسة 3×ATR/3R) + وسم صريح «مش مقاسة» على الـ١٣٦ + ختم على مكتبة v١٠٥ والمرجع e4e2d020. صف diamond_top منقول بالحرف من النسخة المنشورة (مش من مولّدي).",
  "symbols_today_session": "2026-12-31",
  "symbols_today_rule_ar": "symbols_today = null في كل نمط: كاشف الأنماط مش عندي، فمفيش رصد للجلسة. null = مش معروف، مش صفر.",
  "symbols_today_engine_ar": "الرصد محتاج محرك الأنماط (kit build 416) — مش متاح لي؛ بيتنفذ عند صاحبه.",
@@ -7280,8 +7280,8 @@
  "build_id": "888344b5e63f",
  "schema_ar": "schema_ar: k · name_ar · family · direction (long|short) · condition_ar · source · tag (مقاسة ومعدّية|مقاسة تحت العتبة|مقاسة سالبة|مش مقاسة) · tag_reason_ar · status · numbers_removed_ar · symbols_today (null = مش معروف). مفيش أي حقل رقمي قياسي في الملف النهاردة.",
  "tag_counter_ar": "مقاسة ومعدّية ٠ · تحت العتبة ٠ · سالبة ٠ · مش مقاسة 136",
- "library_md5": "eab2d8f82a73ba8e830c1899a3c6d6bb",
- "library_version": 104,
+ "library_md5": "224a01125545ccbd6c17097f79bbef64",
+ "library_version": 105,
  "rules_library_md5": "ad6d5a91575f11d480a8be20a0562cef",
  "rules_library_version": 73,
  "library_source_ar": "library_md5 = بصمة tabs/library.json (المصدر الوحيد) · rules_library_md5 = بصمة strategy-library.json v73",
@@ -7293,25 +7293,52 @@
  "base_note_ar": "خط الأساس مش منشور النهاردة — كان محسوب على نافذة ٢٠/١٢ وهندسة مختلفة، والملف مش بيحمل أي رقم. يتعاد الأحد على هندسة المكتبة.",
  "legacy_method_ar": "القياس المطلوب الأحد: هندسة المكتبة — دخول إغلاق شمعة الكشف · وقف 2.5×ATR14 بأرضية ٢٪ · خروج ١٠ جلسات · كونترول نفس الهندسة على كل شموع الكون · تكلفة ١٪.",
  "legacy_cleaning_ar": "تنضيف البيانات قبل القياس (هيتطبق على الأساس والنماذج بالتساوي الأحد): (١) فتيل أوسع من ٦٪ من السعر وأكبر من 2×ATR بيتقص عند جسم الشمعة. (٢) شمعة سعرها متجمّد وقاعها بعيد > ٤٪ — القاع بيتشال. (٣) إشارة على شمعة حجمها < ٣٠٪ من متوسط ٢٠ جلسة بتتجاهل.",
- "inputs_digest": "af72ddee9d8c8059dcdb6b700591415a",
+ "inputs_digest": "d2821d38e9501386fa16ceb3115e87dc",
  "inputs_digest_payload": {
-  "computed_locally": false,
-  "verified": true,
-  "source": "https://usrishoaieb-eng.github.io/egx-reports/inputs-digest.json",
-  "published_at": "2027-01-01T14:28:04+02:00",
-  "missing_input_name": "chart-bars.json",
-  "missing_input_url": "https://usrishoaieb-eng.github.io/egx-reports/chart-bars.json",
-  "missing_input_note_ar": "الملف ده مش موجود عندي وقت البناء، فالبصمة اتاخدت من inputs-digest.json المنشور ومتحققة منه. مفيش مسار محلي في الفيد.",
-  "verified_against": "payload_echo",
-  "self_verified": null,
-  "note_ar": "البصمة اتحققت من payload_echo اللي جوه الفيد نفسه."
+  "canonical_payload_echo": {
+   "library": {
+    "rules_sig": "6580a825b95d65aa42f68779fae6eb6c",
+    "rules_n": 154
+   },
+   "detectors": {
+    "files": {
+     "pat5_ict.py": "66927452fb43e15aee216c33815c32c1",
+     "pat6_elliott.py": "81b81f249411f7aea2f8799cee93866e",
+     "pat7_pf_gan.py": "cfd498b695b077015ebc0323e4b23f76",
+     "vote.py": "ab935544927a0cedae7198f672f9c65e"
+    },
+    "version": "27a36efee1ef"
+   },
+   "standards": {
+    "measure_standard_id": "MS-V12-CR0-CLEAN"
+   },
+   "bars_session": "2026-12-31"
+  },
+  "digest_rule_ar": "inputs_digest = md5(json.dumps(payload_echo, sort_keys=True, ensure_ascii=False))",
+  "verified_components": {
+   "library_md5": "224a01125545ccbd6c17097f79bbef64",
+   "rules_n": 154,
+   "payload_rules_n": 154,
+   "measure_standard_id": "MS-V12-CR0-CLEAN",
+   "bars_session": "2026-12-31",
+   "reference_md5": "e4e2d0206a4051b161e96710bc0d265e",
+   "detector:pat5_ict.py": "66927452fb43e15aee216c33815c32c1",
+   "detector:pat6_elliott.py": "81b81f249411f7aea2f8799cee93866e",
+   "detector:pat7_pf_gan.py": "cfd498b695b077015ebc0323e4b23f76",
+   "detector:vote.py": "ab935544927a0cedae7198f672f9c65e"
+  },
+  "rules_sig_source_ar": "rules_sig مأخوذ من inputs-digest.json المنشور — وصفة حسابه مش عندي، فمش بحسبه ولا بزعم إني حسبته. كل مكوّن تاني في الحمولة أعدت حسابه محليًا وطابق.",
+  "rules_sig": "6580a825b95d65aa42f68779fae6eb6c",
+  "source": "https://raw.githubusercontent.com/usrishoaieb-eng/egx-reports/main/inputs-digest.json",
+  "published_at": "2027-01-01T17:13:03+02:00",
+  "verified": true
  },
  "changes_prev_ar": "أُضيف diamond_top (قمة الماسة) — direction: short بمصدر Bulkowski. المكتبة ١٣٦ نمط، كلهم باتجاه محدد.",
- "generator_md5": "f72e26e571723c9e43ee88f332c6a51c",
+ "generator_md5": "0fcaf7217930051c0f0fe62a730209d7",
  "reference_md5": "e4e2d0206a4051b161e96710bc0d265e",
  "reference_file": "rule-reference-2027-01-01-v9.5-70ff7285.json",
- "stamp_note_ar": "الختم من مكتبة v104 (eab2d8f8) والمرجع e4e2d020 — محتوى الأنماط نفسه مش متغيّر عن v7؛ اللي اتغير الختم بس.",
- "feed_generated_at": "2027-01-01T16:50:18+02:00",
- "changes_ar": "v8 = نفس تعريفات v7 بالحرف (٠ تعريف متغيّر) + إزالة كل أرقام القياس القديمة (نافذة ٢٠/١٢ · هندسة 3×ATR/3R) + وسم صريح «مش مقاسة» على الـ١٣٦ + ختم على مكتبة v١٠٤ والمرجع e4e2d020. صف diamond_top منقول بالحرف من النسخة المنشورة (مش من مولّدي).",
+ "stamp_note_ar": "الختم من مكتبة v105 (224a0112) والمرجع e4e2d020 — محتوى الأنماط نفسه مش متغيّر عن v8؛ اللي اتغير الختم بس.",
+ "feed_generated_at": "2027-01-01T17:20:23+02:00",
+ "changes_ar": "v9 = نفس تعريفات v8 بالحرف (٠ تعريف متغيّر) + إزالة كل أرقام القياس القديمة (نافذة ٢٠/١٢ · هندسة 3×ATR/3R) + وسم صريح «مش مقاسة» على الـ١٣٦ + ختم على مكتبة v١٠٥ والمرجع e4e2d020. صف diamond_top منقول بالحرف من النسخة المنشورة (مش من مولّدي).",
  "inputs_digest_note_ar": "inputs_digest محسوبة/متحققة من تعريف inputs_digest.py الموحّد في نفس البناء. البصمة 3009b5c7 (المنشورة، متحققة من payload_echo) — chart-bars.json مش عندي محليًا فالحساب المحلي مستحيل، والحساب المنشور متحقق."
 }

@@ -6,7 +6,7 @@
  "session": "2026-12-31",
  "for_session": "2027-01-03",
  "bar_asof": "2026-12-31",
- "generated_at": "2027-01-01T17:11:34+02:00",
+ "generated_at": "2027-01-01T17:20:09+02:00",
  "library_md5": "224a01125545ccbd6c17097f79bbef64",
  "file_revision": 105,
  "levels": {
@@ -2523,25 +2523,52 @@
   }
  ],
  "generator": "mk_all_tabs.py",
- "generator_md5": "43c57660bd00b35b9bb0885c4a4706ae",
- "generated_by_run_at": "2027-01-01T17:11:34+02:00",
- "inputs_digest": "4f86d433635b0fed7b6f62761755e799",
+ "generator_md5": "7e2817edda8e72fb6847fd0cd6e5651e",
+ "generated_by_run_at": "2027-01-01T17:20:09+02:00",
+ "inputs_digest": "d2821d38e9501386fa16ceb3115e87dc",
  "inputs_digest_payload": {
-  "computed_locally": false,
-  "verified": true,
-  "source": "https://usrishoaieb-eng.github.io/egx-reports/inputs-digest.json",
-  "published_at": "2027-01-01T16:52:15+02:00",
-  "missing_input_name": "chart-bars.json",
-  "missing_input_url": "https://usrishoaieb-eng.github.io/egx-reports/chart-bars.json",
-  "missing_input_note_ar": "الملف ده مش موجود عندي وقت البناء، فالبصمة اتاخدت من inputs-digest.json المنشور ومتحققة منه. مفيش مسار محلي في الفيد.",
-  "verified_against": "payload_echo",
-  "self_verified": null,
-  "note_ar": "البصمة اتحققت من payload_echo اللي جوه الفيد نفسه."
+  "canonical_payload_echo": {
+   "library": {
+    "rules_sig": "6580a825b95d65aa42f68779fae6eb6c",
+    "rules_n": 154
+   },
+   "detectors": {
+    "files": {
+     "pat5_ict.py": "66927452fb43e15aee216c33815c32c1",
+     "pat6_elliott.py": "81b81f249411f7aea2f8799cee93866e",
+     "pat7_pf_gan.py": "cfd498b695b077015ebc0323e4b23f76",
+     "vote.py": "ab935544927a0cedae7198f672f9c65e"
+    },
+    "version": "27a36efee1ef"
+   },
+   "standards": {
+    "measure_standard_id": "MS-V12-CR0-CLEAN"
+   },
+   "bars_session": "2026-12-31"
+  },
+  "digest_rule_ar": "inputs_digest = md5(json.dumps(payload_echo, sort_keys=True, ensure_ascii=False))",
+  "verified_components": {
+   "library_md5": "224a01125545ccbd6c17097f79bbef64",
+   "rules_n": 154,
+   "payload_rules_n": 154,
+   "measure_standard_id": "MS-V12-CR0-CLEAN",
+   "bars_session": "2026-12-31",
+   "reference_md5": "e4e2d0206a4051b161e96710bc0d265e",
+   "detector:pat5_ict.py": "66927452fb43e15aee216c33815c32c1",
+   "detector:pat6_elliott.py": "81b81f249411f7aea2f8799cee93866e",
+   "detector:pat7_pf_gan.py": "cfd498b695b077015ebc0323e4b23f76",
+   "detector:vote.py": "ab935544927a0cedae7198f672f9c65e"
+  },
+  "rules_sig_source_ar": "rules_sig مأخوذ من inputs-digest.json المنشور — وصفة حسابه مش عندي، فمش بحسبه ولا بزعم إني حسبته. كل مكوّن تاني في الحمولة أعدت حسابه محليًا وطابق.",
+  "rules_sig": "6580a825b95d65aa42f68779fae6eb6c",
+  "source": "https://raw.githubusercontent.com/usrishoaieb-eng/egx-reports/main/inputs-digest.json",
+  "published_at": "2027-01-01T17:13:03+02:00",
+  "verified": true
  },
  "library_file_md5": "224a01125545ccbd6c17097f79bbef64",
  "library_source_md5": null,
  "rows_built_on_library_version": 105,
- "feed_generated_at": "2027-01-01T17:11:34+02:00",
+ "feed_generated_at": "2027-01-01T17:20:09+02:00",
  "reference_md5": "e4e2d0206a4051b161e96710bc0d265e",
  "reference_file": "rule-reference-2027-01-01-v9.5-70ff7285.json",
  "inputs_provenance": {
@@ -2549,18 +2576,18 @@
    "name": "library",
    "source_file_ar": "strategy-library-2026-12-31-v105.json",
    "md5": "224a01125545ccbd6c17097f79bbef64",
-   "is_published": false,
-   "published_url": null,
+   "is_published": true,
+   "published_url": "https://raw.githubusercontent.com/usrishoaieb-eng/egx-reports/main/strategy-library.json",
    "published_name": "strategy-library.json",
-   "published_md5": "eab2d8f82a73ba8e830c1899a3c6d6bb",
-   "md5_matches_published": false,
+   "published_md5": "224a01125545ccbd6c17097f79bbef64",
+   "md5_matches_published": true,
    "checked_urls": {
     "direct": "https://raw.githubusercontent.com/usrishoaieb-eng/egx-reports/main/strategy-library-2026-12-31-v105.json",
     "alias": "https://raw.githubusercontent.com/usrishoaieb-eng/egx-reports/main/strategy-library.json"
    },
    "direct_code": "404",
    "alias_code": "200",
-   "publish_checked_at": "2027-01-01T17:09:50+02:00",
+   "publish_checked_at": "2027-01-01T17:18:25+02:00",
    "url_checked": true
   },
   "levels-ladder": {
@@ -2578,7 +2605,7 @@
    },
    "direct_code": "200",
    "alias_code": null,
-   "publish_checked_at": "2027-01-01T17:09:50+02:00",
+   "publish_checked_at": "2027-01-01T17:18:25+02:00",
    "url_checked": true
   },
   "bars-hist": {
@@ -2596,7 +2623,7 @@
    },
    "direct_code": "200",
    "alias_code": "404",
-   "publish_checked_at": "2027-01-01T17:09:50+02:00",
+   "publish_checked_at": "2027-01-01T17:18:25+02:00",
    "url_checked": true
   },
   "bars-lite": {
@@ -2614,7 +2641,7 @@
    },
    "direct_code": "200",
    "alias_code": "404",
-   "publish_checked_at": "2027-01-01T17:09:50+02:00",
+   "publish_checked_at": "2027-01-01T17:18:25+02:00",
    "url_checked": true
   },
   "reference": {
@@ -2632,7 +2659,7 @@
    },
    "direct_code": "404",
    "alias_code": "200",
-   "publish_checked_at": "2027-01-01T17:09:50+02:00",
+   "publish_checked_at": "2027-01-01T17:18:25+02:00",
    "url_checked": true
   }
  },

@@ -2,7 +2,7 @@
  "v": 1,
  "kind": "feed-contract",
  "app_version": "1.0.296",
- "generated_at": "2027-01-02T15:11:55+02:00",
+ "generated_at": "2027-01-02T15:47:14+02:00",
  "by": "main (2026-12-30 17:30) — بوابة عقد قبل كل رفعة",
  "source_ar": "أسماء الحقول والأنواع مأخوذة من كود التطبيق نفسه: APK maqsoura-1.0.296 · assets/www/app.js (الدوال المكتوبة في evidence لكل فيد). مفيش اسم حقل من التخمين.",
  "rules_ar": "required = التطبيق بيقراه وبيعتمد عليه في الرسم/العرض. any = مجموعة أسماء مقبولة، واحد منها لازم يكون موجود. الحقل اللي قيمته null مسموح لو نوعه منتهي بـ ? (التطبيق بيعرض «مش منشور»). soft = التطبيق بيعرض بديل لما الحقل يغيب، فغيابه تحذير مش مخالفة.",
@@ -878,6 +878,35 @@
     "row_conditional": []
    },
    "note_ar": "مسطرة الانفجار: hit_pct مقابل baseline_pct على نفس القاعدة. **مش فارزة** (44 من 47 عدّوا) فممنوع تتحول verdict لرقم قوة قياس — الرقم اللي يتعرض هو edge_pp. verdict زي ما هو: pass · fail_t · fail_edge."
+  },
+  {
+   "path": "down-day-protection-rows.json",
+   "app_reads": true,
+   "evidence": [
+    "أمر main 2027-01-02 15:46: وكيل القياس — التطبيق بيقراه في نسخة الليل"
+   ],
+   "top": {
+    "required": {
+     "generated_at": "string",
+     "rows_n": "number",
+     "session": "string",
+     "counts": "object"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "rows"
+    ],
+    "required": {
+     "symbol": "string",
+     "verdict": "string"
+    },
+    "any": [],
+    "exempt": [],
+    "row_conditional": []
+   },
+   "note_ar": "حماية أيام الهبوط: كل صف سهم، وverdict بيقول الحالة. مفيش رقم افتراضي."
   }
  ],
  "multi_array_rule_ar": "أي ملف فيه أكتر من مفتاح مصفوفة من (rows · patterns · picks · items · symbols · feeds) لازم كلهم يكونوا متطابقين بالحرف — لأن [] في جافاسكريبت truthy، فأي قارئ بياخد مفتاح فاضي بيقرا صفر صف (main 30/12 17:46).",
@@ -888,5 +917,5 @@
  "tabs_guard_rule_ar": "أي تاب app_reads=true لازم يكون له مدخل في tabs-table.json، وأي مدخل في tabs-table لازم يشاور على ملف حيّ مش مؤرشف. الناشر بيرفض النشر لو القاعدة اتكسرت — دي اللي كانت هتمنع تاب الكسر يفضل فاضي.",
  "tabs_guard_added_at": "2027-01-02T12:42:47+02:00",
  "tabs_guard_added_by": "ناشر الفيدات (task agent) — أمر main 2027-01-02 12:42",
- "feeds_n": 21
+ "feeds_n": 22
 }

@@ -117,6 +117,24 @@ if __name__ == '__main__':
         b, m, keep, total = check_tab(p, enforce)
         out['feeds'][p] = {'rows_ok': keep, 'rows_before': total, 'rows_missing': b, 'missing_fields': sorted(m)}
         fail = fail or b > 0 or bool(m)
+    # main 2027-01-02 11:42: أي ملف بيقول «أنا قست بكذا» لازم يثبت كذا — وقت حقيقي + بصمة كود + result_digest.
+    IDENTITY = ['rule-edges-2r.json']
+    ident = []
+    for _p in IDENTITY:
+        if not os.path.exists(_p):
+            continue
+        _d = json.load(open(_p, encoding='utf-8'))
+        _miss = [k for k in ('generated_at', 'result_digest') if not _d.get(k)]
+        _st = (_d.get('identity_stamp') or {})
+        if _d.get('hitrate_md5') is None and not _st.get('hitrate_md5_status'):
+            _miss.append('hitrate_md5_or_status')
+        if _miss:
+            ident.append({'file': _p, 'missing': _miss,
+                          'why_ar': 'ملف قياس بلا هوية: وقت/نتيجة/بصمة كود — أي رقم فيه مشكوك فيه.'})
+    out['identity'] = {'files_checked_n': len(IDENTITY), 'violations_n': len(ident), 'violations': ident}
+    fail = fail or bool(ident)
+    if ident:
+        print('IDENTITY: %d ملف بلا هوية كاملة.' % len(ident))
     # main 2027-01-02 11:12: أي رقم مذكور في نص عربي لازم يطابق الحقل اللي بيوصفه.
     try:
         import check_text_numbers as _ctn

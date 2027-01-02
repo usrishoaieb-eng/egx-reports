@@ -917,5 +917,9 @@
  "tabs_guard_rule_ar": "أي تاب app_reads=true لازم يكون له مدخل في tabs-table.json، وأي مدخل في tabs-table لازم يشاور على ملف حيّ مش مؤرشف. الناشر بيرفض النشر لو القاعدة اتكسرت — دي اللي كانت هتمنع تاب الكسر يفضل فاضي.",
  "tabs_guard_added_at": "2027-01-02T12:42:47+02:00",
  "tabs_guard_added_by": "ناشر الفيدات (task agent) — أمر main 2027-01-02 12:42",
- "feeds_n": 22
+ "feeds_n": 22,
+ "definitions": {
+  "identity_on_content_rule_ar": "الهوية تُحسب على المحتوى — حقول المصدر والتوقيت بره الهوية. library_md5 = بصمة المحتوى (id · expression · active · tier) وهي اللي الفيدات والحارس بيقارنوا عليها. library_file_md5 = بصمة بايتات الملف وللعرض بس. أي حقل مصدر (generator · generator_version · generated_at · provenance_stamp) ميدخلش في الهوية — أمر main 2027-01-02 15:49.",
+  "identity_on_content_added_at": "2027-01-02T15:49:39+02:00"
+ }
 }

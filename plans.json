@@ -6,7 +6,7 @@
  "session": "2026-12-31",
  "for_session": "2027-01-03",
  "bar_asof": "2026-12-31",
- "generated_at": "2027-01-02T11:14:05+02:00",
+ "generated_at": "2027-01-02T11:24:08+02:00",
  "generator": "build_plans.py",
  "generator_agent": "publisher",
  "row_rule_ar": "صف واحد لكل (سهم، فريم): دخول واحد · وقف واحد · هدف واحد · rr واحد. الصفوف مولّدة من الفايرنغ الفعلي مش من قائمة السهوم.",
@@ -16,10 +16,10 @@
  "rr_rule_ar": "rr = ٢٫٠ ميكانيكي على هندسة الهدف — مش قياس. الحقل target_rr_label_ar بيعلن ده، والهدف مش مقاومة منشورة.",
  "evidence_rule_ar": "evidence_status علامة مش فلتر: الصف بيتعرض سواء مقاس أو لأ، والعلامة بتقول هل قاعدته مقاسة في المكتبة.",
  "fired_source_ar": "fired-rules.json — الفايرنغ على آخر شمعة، ومكتبة الاستراتيجيات هي مرجع القواعد.",
- "fired_md5": "27107219647b206e9d7f43ceba68d46c",
+ "fired_md5": "fe6b2309b342050621546a85707041eb",
  "library_md5": "3474009c6759465929ff4a606ee71ab3",
  "library_version": null,
- "canonical_md5": "9c8d7d055ad3ce9eb2c07f6a3ab30b37",
+ "canonical_md5": "b4a8063c95c69c49a664fb8416eca47f",
  "canonical_reference_ar": "الكانيكال المنشور هو مرجع الهندسة في هذا الملف — بصمته محفوظة في canonical_md5، والملف ما بيقراش منه عدّاد ولا حالة.",
  "rows": [
   {
@@ -3356,6 +3356,45 @@
    "rule_measured": true
   },
   {
+   "sym": "INFI",
+   "frame": "W",
+   "rules": [
+    "pennant"
+   ],
+   "rules_n": 1,
+   "rule_id": "pennant",
+   "rule_owner": "library",
+   "rule_name_ar": "راية صغيرة (تعريف واسع)",
+   "rule_tier": "measured_pass",
+   "fired_rules_n": 6,
+   "source_ar": "توصية منشورة على فريم W — مفيش مصدر فايرنغ لهذا الفريم بعد.",
+   "frame_firing_source": "canonical_carry",
+   "frame_firing_source_ar": "فريم W مالوش فيد فايرنغ بعد — الصف منقول بهندسته المنشورة ومحتفظ بموضعه لحد ما فيد فايرنغ الفريمات يتعمل.",
+   "price": 150.8,
+   "entry": 150.8,
+   "stop": 132.704,
+   "stop_state": "structural",
+   "t1": 186.992,
+   "rr": 2.0,
+   "risk_pct": 12.0,
+   "risk_pct_from_price": 12.0,
+   "bar_asof": "2026-12-31",
+   "price_asof": "2026-12-31",
+   "status": "waiting",
+   "evidence_status": "measured",
+   "geometry_source": "canonical_published",
+   "geometry_source_ar": "هندسة الصف من بناء الكانيكال المنشور لنفس الجلسة — مفيش إعادة اشتقاق بمولّد تاني.",
+   "target_rr_label_ar": "هدف ميكانيكي 2R = الدخول + ٢×(الدخول − الوقف) — مش مقاومة منشورة.",
+   "geometry_inputs": {
+    "swing_low_bars": 11,
+    "atr_period": 14,
+    "atr_mult": 0.25,
+    "stop_cap_pct": 12.0,
+    "rr": 2.0
+   },
+   "rule_measured": true
+  },
+  {
    "sym": "MPCO",
    "frame": "240",
    "rules": [
@@ -3512,38 +3551,38 @@
    "rule_measured": true
   }
  ],
- "rows_n": 74,
+ "rows_n": 75,
  "symbols_n": 64,
  "frame_counts": {
   "D": 64,
-  "W": 6,
+  "W": 7,
   "240": 4
  },
- "frame_counts_sum_n": 74,
+ "frame_counts_sum_n": 75,
  "status_counts": {
-  "waiting": 74
+  "waiting": 75
  },
- "status_counts_sum_n": 74,
+ "status_counts_sum_n": 75,
  "stop_state_counts": {
-  "structural": 57,
+  "structural": 58,
   "capped_12": 13,
   "too_wide": 4
  },
- "stop_state_counts_sum_n": 74,
+ "stop_state_counts_sum_n": 75,
  "rule_owner_counts": {
-  "library": 74
+  "library": 75
  },
- "rule_owner_counts_sum_n": 74,
+ "rule_owner_counts_sum_n": 75,
  "evidence_status_counts": {
   "unmeasured": 35,
-  "measured": 39
+  "measured": 40
  },
- "evidence_status_counts_sum_n": 74,
+ "evidence_status_counts_sum_n": 75,
  "geometry_source_counts": {
-  "canonical_published": 71,
+  "canonical_published": 72,
   "computed_onepass": 3
  },
- "geometry_source_counts_sum_n": 74,
+ "geometry_source_counts_sum_n": 75,
  "firing_symbols_n": 64,
  "firing_symbols_with_eligible_rule_n": 64,
  "firing_rules_total_n": 795,
@@ -3701,10 +3740,10 @@
    "reason": "not_entry_rule"
   }
  ],
- "geometry_inherited_n": 71,
+ "geometry_inherited_n": 72,
  "geometry_computed_n": 3,
  "canonical_rows_n": 266,
- "canonical_rows_covered_n": 71,
+ "canonical_rows_covered_n": 72,
  "canonical_rows_covered": [
   {
    "sym": "EFIH",
@@ -3773,6 +3812,10 @@
   {
    "sym": "INFI",
    "frame": "D"
+  },
+  {
+   "sym": "INFI",
+   "frame": "W"
   },
   {
    "sym": "ICFC",
@@ -3991,7 +4034,7 @@
    "frame": "D"
   }
  ],
- "canonical_rows_not_covered_n": 195,
+ "canonical_rows_not_covered_n": 194,
  "canonical_rows_not_covered": [
   {
    "sym": "AALR",
@@ -4722,13 +4765,6 @@
    "reason_ar": "السهم مالوش فايرنغ مؤهّل على آخر شمعة"
   },
   {
-   "sym": "INFI",
-   "frame": "W",
-   "rule_id": null,
-   "recommendation_ok": false,
-   "reason_ar": "فريم W — مستني مصدر فايرنغ للفريم"
-  },
-  {
    "sym": "IRAX",
    "frame": "D",
    "rule_id": null,
@@ -5359,13 +5395,13 @@
    "reason_ar": "السهم مالوش فايرنغ مؤهّل على آخر شمعة"
   }
  ],
- "canonical_recommendation_rows_n": 35,
- "canonical_recommendation_rows_covered_n": 35,
+ "canonical_recommendation_rows_n": 39,
+ "canonical_recommendation_rows_covered_n": 39,
  "canonical_recommendation_rows_missing_n": 0,
  "canonical_recommendation_rows_missing": [],
  "arrow_screen_rule_ar": "شاشة السهم = صفوف التوصية في الكانيكال. العدّادان فوق لازم يتساووا: كل صف توصية منشور لازم يكون له صف خطة بنفس (السهم، الفريم) قبل ما الكانيكال يتقلّص.",
- "canonical_recommendation_syms_n": 25,
- "canonical_recommendation_syms_covered_n": 25,
+ "canonical_recommendation_syms_n": 28,
+ "canonical_recommendation_syms_covered_n": 28,
  "canonical_recommendation_syms_missing_n": 0,
  "canonical_recommendation_syms_missing": [],
  "rule_name_missing_n": 31,
@@ -5403,7 +5439,7 @@
   "TAQA"
  ],
  "rule_name_rule_ar": "اسم القاعدة العربي بس. القواعد اللي اسمها في المكتبة لاتيني بيتسجل null (rule_name_missing) — ممنوع اسم لاتيني في حقل _ar.",
- "plans_dropped_n": 18,
+ "plans_dropped_n": 17,
  "plans_dropped": [
   {
    "sym": "AIFI",
@@ -5466,12 +5502,6 @@
    "reason_ar": "صف فريم W مش داخل الخطط: مفيش قاعدة صاحب"
   },
   {
-   "sym": "INFI",
-   "frame": "W",
-   "rule_id": null,
-   "reason_ar": "صف فريم W مش داخل الخطط: مفيش قاعدة صاحب"
-  },
-  {
    "sym": "KABO",
    "frame": "W",
    "rule_id": null,
@@ -5514,7 +5544,7 @@
    "reason_ar": "صف فريم W مش داخل الخطط: مفيش قاعدة صاحب"
   }
  ],
- "plans_carried_n": 10,
+ "plans_carried_n": 11,
  "plans_carried": [
   {
    "sym": "EAST",
@@ -5553,6 +5583,12 @@
    "reason_ar": "توصية منشورة على فريم W ومفيش مصدر فايرنغ لهذا الفريم بعد — بتتنقل بهندستها المنشورة."
   },
   {
+   "sym": "INFI",
+   "frame": "W",
+   "rule_id": "pennant",
+   "reason_ar": "توصية منشورة على فريم W ومفيش مصدر فايرنغ لهذا الفريم بعد — بتتنقل بهندستها المنشورة."
+  },
+  {
    "sym": "MPCO",
    "frame": "240",
    "rule_id": "ichimoku_chikou",
@@ -5580,6 +5616,6 @@
  "no_silent_drop_ar": "كل صف في الكانيكال مش داخل الخطط مذكور بالاسم والسبب في canonical_rows_not_covered أو plans_dropped.",
  "counters_rule_ar": "كل عدّاد = طول القائمة اللي جنبه، محسوب في نفس اللوب اللي كتبها.",
  "publish_order_ar": "الترتيب الملزم: هذا الملف ينشر الأول والتطبيق يقرا منه، وبعد كده الكانيكال يتقلّص. العكس بيفضّي شاشة السهم.",
- "build_id": "111405",
- "counters_check_ar": "rows_n=74 = len(rows)=74 · frame_counts=74 · status_counts=74 · stop_state_counts=74 · rule_owner_counts=74"
+ "build_id": "112408",
+ "counters_check_ar": "rows_n=75 = len(rows)=75 · frame_counts=75 · status_counts=75 · stop_state_counts=75 · rule_owner_counts=75"
 }

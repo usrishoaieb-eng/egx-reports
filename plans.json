@@ -6,7 +6,7 @@
  "session": "2026-12-31",
  "for_session": "2027-01-03",
  "bar_asof": "2026-12-31",
- "generated_at": "2027-01-02T11:04:26+02:00",
+ "generated_at": "2027-01-02T11:14:05+02:00",
  "generator": "build_plans.py",
  "generator_agent": "publisher",
  "row_rule_ar": "صف واحد لكل (سهم، فريم): دخول واحد · وقف واحد · هدف واحد · rr واحد. الصفوف مولّدة من الفايرنغ الفعلي مش من قائمة السهوم.",
@@ -16,10 +16,10 @@
  "rr_rule_ar": "rr = ٢٫٠ ميكانيكي على هندسة الهدف — مش قياس. الحقل target_rr_label_ar بيعلن ده، والهدف مش مقاومة منشورة.",
  "evidence_rule_ar": "evidence_status علامة مش فلتر: الصف بيتعرض سواء مقاس أو لأ، والعلامة بتقول هل قاعدته مقاسة في المكتبة.",
  "fired_source_ar": "fired-rules.json — الفايرنغ على آخر شمعة، ومكتبة الاستراتيجيات هي مرجع القواعد.",
- "fired_md5": "8be604a665f8bb34a9bacd9e87677ed6",
+ "fired_md5": "27107219647b206e9d7f43ceba68d46c",
  "library_md5": "3474009c6759465929ff4a606ee71ab3",
  "library_version": null,
- "canonical_md5": "9a6fec76e808650ddddfb705aabaa290",
+ "canonical_md5": "9c8d7d055ad3ce9eb2c07f6a3ab30b37",
  "canonical_reference_ar": "الكانيكال المنشور هو مرجع الهندسة في هذا الملف — بصمته محفوظة في canonical_md5، والملف ما بيقراش منه عدّاد ولا حالة.",
  "rows": [
   {
@@ -218,6 +218,7 @@
     "SY-VLQ_VAP_VAH_BREAK",
     "SY-FLAG-PULLBACK-10EMA",
     "SY-KELTNER-UPPER-BREAK",
+    "SY-KELTNER_BREAKOUT_UPPER",
     "AS-WYCKOFF-SIGN-OF-STRENGTH",
     "VS-AR-EFFORT-RISE-01",
     "MURPHY-VOL-01",
@@ -230,7 +231,6 @@
     "OW-BREAKOUT_15_SESSION_HIGH",
     "breakout_20",
     "SY-VLQ_RVOL_BREAK_20D",
-    "pennant",
     "SY-STRUCT_BOS_UP",
     "ma_stack",
     "SY-VLQ_VOLT_PRICE_CONFIRM_3PCT",
@@ -492,6 +492,7 @@
     "SY-CLOSE-HIGHEST-20",
     "SY-FLAG-PULLBACK-10EMA",
     "SY-KELTNER-UPPER-BREAK",
+    "SY-KELTNER_BREAKOUT_UPPER",
     "SY-PDO_GAP_DOWN_REVERSAL",
     "AS-WYCKOFF-SIGN-OF-STRENGTH",
     "AS-WRB-AT-RANGE-HIGH",
@@ -507,12 +508,12 @@
     "OW-NEXT_RETEST_ENTRY",
     "OW-RADAR_RESISTANCE_3PCT"
    ],
-   "rules_n": 34,
+   "rules_n": 35,
    "rule_id": "ONEIL-BASEDEPTH-01",
    "rule_owner": "library",
    "rule_name_ar": "عمق القاعدة الطبيعي 12%-15% إلى 33%؛ وأي هبوط فوق 50% يحتاج 100% للتعافي",
    "rule_tier": "measured_pass",
-   "fired_rules_n": 34,
+   "fired_rules_n": 35,
    "source_ar": "فايرنغ على آخر شمعة يومية — مش سهم من قائمة السهوم.",
    "price": 11.0,
    "entry": 11.0,
@@ -708,14 +709,15 @@
     "TURTLE-S2-ENTRY-01",
     "SY-RSI14_OVERBOUGHT_70",
     "SY-KELTNER-UPPER-BREAK",
+    "SY-KELTNER_BREAKOUT_UPPER",
     "SY-OB_CONT_MACD_RSI60"
    ],
-   "rules_n": 4,
+   "rules_n": 5,
    "rule_id": "TURTLE-S2-ENTRY-01",
    "rule_owner": "library",
    "rule_name_ar": null,
    "rule_tier": "measured_pass",
-   "fired_rules_n": 4,
+   "fired_rules_n": 5,
    "source_ar": "فايرنغ على آخر شمعة يومية — مش سهم من قائمة السهوم.",
    "price": 1.8,
    "entry": 1.8,
@@ -924,11 +926,11 @@
     "SY-BB_CLOSE_ABOVE_UPPER",
     "SY-CLOSE-HIGHEST-20",
     "SY-KELTNER-UPPER-BREAK",
+    "SY-KELTNER_BREAKOUT_UPPER",
     "SY-BOLLINGER-UPPER-BREAK",
     "SY-OB_CONT_MACD_RSI60",
     "OW-BREAKOUT_15_SESSION_HIGH",
     "breakout_20",
-    "pennant",
     "ma_stack",
     "GANN-NARROW-01",
     "SY-BB_BANDWALK_UP_2",
@@ -1036,16 +1038,17 @@
     "SY-BB_CLOSE_ABOVE_UPPER",
     "VS-BB-BREAKOUT-UPPER",
     "SY-KELTNER-UPPER-BREAK",
+    "SY-KELTNER_BREAKOUT_UPPER",
     "SY-BOLLINGER-UPPER-BREAK",
     "SY-OB_CONT_MACD_RSI60",
     "SY-BB_BANDWALK_UP_2"
    ],
-   "rules_n": 7,
+   "rules_n": 8,
    "rule_id": "darvas_box",
    "rule_owner": "library",
    "rule_name_ar": "صندوق دارفاس",
    "rule_tier": "measured_pass",
-   "fired_rules_n": 7,
+   "fired_rules_n": 8,
    "source_ar": "فايرنغ على آخر شمعة يومية — مش سهم من قائمة السهوم.",
    "price": 1.0,
    "entry": 1.0,
@@ -1089,6 +1092,7 @@
     "SY-CLOSE-HIGHEST-20",
     "VS-BB-BREAKOUT-UPPER",
     "SY-KELTNER-UPPER-BREAK",
+    "SY-KELTNER_BREAKOUT_UPPER",
     "MURPHY-VOL-01",
     "SY-BOLLINGER-UPPER-BREAK",
     "OW-BREAKOUT_15_SESSION_HIGH",
@@ -1098,12 +1102,12 @@
     "OW-RADAR_RESISTANCE_3PCT",
     "SY-RSI_RANGE_SHIFT_UP_60"
    ],
-   "rules_n": 21,
+   "rules_n": 22,
    "rule_id": "SY-BREAKOUT-CLOSE-TOP-QUARTER",
    "rule_owner": "library",
    "rule_name_ar": "اختراق بإغلاق في الربع الأعلى",
    "rule_tier": "measured_pass",
-   "fired_rules_n": 21,
+   "fired_rules_n": 22,
    "source_ar": "فايرنغ على آخر شمعة يومية — مش سهم من قائمة السهوم.",
    "price": 1.156,
    "entry": 1.156,
@@ -1151,17 +1155,16 @@
     "SY-CLOSE-HIGHEST-20",
     "SY-OB_CONT_MACD_RSI60",
     "OW-BREAKOUT_15_SESSION_HIGH",
-    "pennant",
     "SY-CCI_CROSS_UP_PLUS100",
     "OW-NEXT_RETEST_ENTRY",
     "OW-RADAR_RESISTANCE_3PCT"
    ],
-   "rules_n": 21,
+   "rules_n": 20,
    "rule_id": "kasr_55",
    "rule_owner": "library",
    "rule_name_ar": "كسر أعلى 55 جلسة",
    "rule_tier": "measured_pass",
-   "fired_rules_n": 21,
+   "fired_rules_n": 20,
    "source_ar": "فايرنغ على آخر شمعة يومية — مش سهم من قائمة السهوم.",
    "price": 149.11,
    "entry": 149.11,
@@ -1370,15 +1373,14 @@
    "sym": "GIHD",
    "frame": "D",
    "rules": [
-    "MUR-PF-04",
     "SY-FIB_RETR_382_BOUNCE"
    ],
-   "rules_n": 2,
-   "rule_id": "MUR-PF-04",
+   "rules_n": 1,
+   "rule_id": "SY-FIB_RETR_382_BOUNCE",
    "rule_owner": "library",
    "rule_name_ar": null,
    "rule_tier": "measured_pass",
-   "fired_rules_n": 2,
+   "fired_rules_n": 1,
    "source_ar": "فايرنغ على آخر شمعة يومية — مش سهم من قائمة السهوم.",
    "price": 52.99,
    "entry": 52.99,
@@ -1402,7 +1404,7 @@
     "stop_cap_pct": 12.0,
     "rr": 2.0
    },
-   "rule_measured": true
+   "rule_measured": false
   },
   {
    "sym": "GRCA",
@@ -1601,6 +1603,7 @@
     "SY-CLOSE-HIGHEST-20",
     "SY-VLQ_VAP_VAH_BREAK",
     "SY-KELTNER-UPPER-BREAK",
+    "SY-KELTNER_BREAKOUT_UPPER",
     "AS-WRB-AT-RANGE-HIGH",
     "SY-VLQ_RVOL_CLOSE_TOP_DECILE",
     "SY-OB_CONT_MACD_RSI60",
@@ -1611,12 +1614,12 @@
     "SY-VLQ_VOLT_CLOSE_TOP_QUARTER",
     "OW-RADAR_RESISTANCE_3PCT"
    ],
-   "rules_n": 20,
+   "rules_n": 21,
    "rule_id": "near_52w_high",
    "rule_owner": "library",
    "rule_name_ar": "قريب من قمة 52 أسبوع",
    "rule_tier": "measured_pass",
-   "fired_rules_n": 20,
+   "fired_rules_n": 21,
    "source_ar": "فايرنغ على آخر شمعة يومية — مش سهم من قائمة السهوم.",
    "price": 22.85,
    "entry": 22.85,
@@ -1654,10 +1657,8 @@
     "SY-BOLLINGER-UPPER-BREAK",
     "SY-OB_CONT_MACD_RSI60",
     "SY-MACD_CONTINUATION_ABOVE_ZERO",
-    "pennant",
     "SY-STRUCT_BOS_UP",
     "ma_stack",
-    "MUR-PF-04",
     "PA-BOS-BULL",
     "SY-CCI_CROSS_UP_PLUS100",
     "SY-FIB-382-PULLBACK",
@@ -1665,12 +1666,12 @@
     "OW-RADAR_RESISTANCE_3PCT",
     "SY-RSI_RANGE_SHIFT_UP_60"
    ],
-   "rules_n": 17,
+   "rules_n": 15,
    "rule_id": "SY-BB_CLOSE_ABOVE_UPPER",
    "rule_owner": "library",
    "rule_name_ar": null,
    "rule_tier": "measured_pass",
-   "fired_rules_n": 17,
+   "fired_rules_n": 15,
    "source_ar": "فايرنغ على آخر شمعة يومية — مش سهم من قائمة السهوم.",
    "price": 150.8,
    "entry": 150.8,
@@ -1916,6 +1917,7 @@
     "SY-VLQ_VAP_VAH_BREAK",
     "SY-DOW_LINE_BREAKOUT",
     "SY-KELTNER-UPPER-BREAK",
+    "SY-KELTNER_BREAKOUT_UPPER",
     "AS-WYCKOFF-SIGN-OF-STRENGTH",
     "VS-AR-EFFORT-RISE-01",
     "AS-WRB-AT-RANGE-HIGH",
@@ -1925,7 +1927,6 @@
     "breakout_20",
     "SY-STRUCT_BOS_UP",
     "SY-DOW_DOUBLE_BOTTOM_NECKLINE",
-    "MUR-PF-04",
     "PA-BOS-BULL",
     "SY-STRUCT_BREAKER_RETEST",
     "SY-CCI_CROSS_UP_PLUS100",
@@ -1997,13 +1998,13 @@
     "SY-CLOSE-HIGHEST-20",
     "SY-VLQ_VAP_VAH_BREAK",
     "SY-KELTNER-UPPER-BREAK",
+    "SY-KELTNER_BREAKOUT_UPPER",
     "AS-WYCKOFF-SIGN-OF-STRENGTH",
     "AS-WRB-AT-RANGE-HIGH",
     "BULK-AT-UP-01",
     "SY-OB_CONT_MACD_RSI60",
     "OW-BREAKOUT_15_SESSION_HIGH",
     "SY-VLQ_RVOL_BREAK_20D",
-    "pennant",
     "SY-STRUCT_BOS_UP",
     "ma_stack",
     "GANN-NARROW-01",
@@ -2112,7 +2113,6 @@
     "OW-BREAKOUT_15_SESSION_HIGH",
     "breakout_20",
     "SY-VLQ_RVOL_BREAK_20D",
-    "pennant",
     "ma_stack",
     "SY-DOW_DOUBLE_BOTTOM_NECKLINE",
     "SY-VLQ_VOLT_PRICE_CONFIRM_3PCT",
@@ -2125,12 +2125,12 @@
     "SY-VLQ_VOLT_CLOSE_TOP_QUARTER",
     "OW-RADAR_RESISTANCE_3PCT"
    ],
-   "rules_n": 38,
+   "rules_n": 37,
    "rule_id": "SY-MTF_BREAK_20_50_CONFLUENCE",
    "rule_owner": "library",
    "rule_name_ar": "كسر ٢٠/٥٠ بتوافق الأطر الزمنية",
    "rule_tier": "measured_pass",
-   "fired_rules_n": 38,
+   "fired_rules_n": 37,
    "source_ar": "فايرنغ على آخر شمعة يومية — مش سهم من قائمة السهوم.",
    "price": 2.3,
    "entry": 2.3,
@@ -2753,6 +2753,7 @@
     "dtriup",
     "SY-CLOSE-HIGHEST-20",
     "SY-KELTNER-UPPER-BREAK",
+    "SY-KELTNER_BREAKOUT_UPPER",
     "AS-WYCKOFF-SIGN-OF-STRENGTH",
     "VS-AR-EFFORT-RISE-01",
     "MURPHY-VOL-01",
@@ -2772,12 +2773,12 @@
     "OW-RADAR_RESISTANCE_3PCT",
     "SY-RSI_RANGE_SHIFT_UP_60"
    ],
-   "rules_n": 39,
+   "rules_n": 40,
    "rule_id": "AS-CN-FML-12",
    "rule_owner": "library",
    "rule_name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط",
    "rule_tier": "measured_pass",
-   "fired_rules_n": 39,
+   "fired_rules_n": 40,
    "source_ar": "فايرنغ على آخر شمعة يومية — مش سهم من قائمة السهوم.",
    "price": 14.5,
    "entry": 14.5,
@@ -2850,16 +2851,17 @@
     "TURTLE-S2-ENTRY-01",
     "SY-RSI14_OVERBOUGHT_70",
     "SY-KELTNER-UPPER-BREAK",
+    "SY-KELTNER_BREAKOUT_UPPER",
     "SY-OB_CONT_MACD_RSI60",
     "PA-SR-RETEST-HOLD",
     "OW-RADAR_RESISTANCE_3PCT"
    ],
-   "rules_n": 6,
+   "rules_n": 7,
    "rule_id": "TURTLE-S2-ENTRY-01",
    "rule_owner": "library",
    "rule_name_ar": null,
    "rule_tier": "measured_pass",
-   "fired_rules_n": 6,
+   "fired_rules_n": 7,
    "source_ar": "فايرنغ على آخر شمعة يومية — مش سهم من قائمة السهوم.",
    "price": 8.8,
    "entry": 8.8,
@@ -2947,6 +2949,7 @@
     "SY-CLOSE-HIGHEST-20",
     "VS-BB-BREAKOUT-UPPER",
     "SY-KELTNER-UPPER-BREAK",
+    "SY-KELTNER_BREAKOUT_UPPER",
     "AS-WYCKOFF-SIGN-OF-STRENGTH",
     "VS-AR-EFFORT-RISE-01",
     "AS-WRB-AT-RANGE-HIGH",
@@ -2965,12 +2968,12 @@
     "OW-RADAR_RESISTANCE_3PCT",
     "SY-RSI_RANGE_SHIFT_UP_60"
    ],
-   "rules_n": 37,
+   "rules_n": 38,
    "rule_id": "AS-CN-FML-12",
    "rule_owner": "library",
    "rule_name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط",
    "rule_tier": "measured_pass",
-   "fired_rules_n": 37,
+   "fired_rules_n": 38,
    "source_ar": "فايرنغ على آخر شمعة يومية — مش سهم من قائمة السهوم.",
    "price": 9.6,
    "entry": 9.6,
@@ -3353,45 +3356,6 @@
    "rule_measured": true
   },
   {
-   "sym": "INFI",
-   "frame": "W",
-   "rules": [
-    "pennant"
-   ],
-   "rules_n": 1,
-   "rule_id": "pennant",
-   "rule_owner": "library",
-   "rule_name_ar": "راية صغيرة (تعريف واسع)",
-   "rule_tier": "measured_pass",
-   "fired_rules_n": 6,
-   "source_ar": "توصية منشورة على فريم W — مفيش مصدر فايرنغ لهذا الفريم بعد.",
-   "frame_firing_source": "canonical_carry",
-   "frame_firing_source_ar": "فريم W مالوش فيد فايرنغ بعد — الصف منقول بهندسته المنشورة ومحتفظ بموضعه لحد ما فيد فايرنغ الفريمات يتعمل.",
-   "price": 150.8,
-   "entry": 150.8,
-   "stop": 132.704,
-   "stop_state": "structural",
-   "t1": 186.992,
-   "rr": 2.0,
-   "risk_pct": 12.0,
-   "risk_pct_from_price": 12.0,
-   "bar_asof": "2026-12-31",
-   "price_asof": "2026-12-31",
-   "status": "waiting",
-   "evidence_status": "measured",
-   "geometry_source": "canonical_published",
-   "geometry_source_ar": "هندسة الصف من بناء الكانيكال المنشور لنفس الجلسة — مفيش إعادة اشتقاق بمولّد تاني.",
-   "target_rr_label_ar": "هدف ميكانيكي 2R = الدخول + ٢×(الدخول − الوقف) — مش مقاومة منشورة.",
-   "geometry_inputs": {
-    "swing_low_bars": 11,
-    "atr_period": 14,
-    "atr_mult": 0.25,
-    "stop_cap_pct": 12.0,
-    "rr": 2.0
-   },
-   "rule_measured": true
-  },
-  {
    "sym": "MPCO",
    "frame": "240",
    "rules": [
@@ -3548,51 +3512,46 @@
    "rule_measured": true
   }
  ],
- "rows_n": 75,
+ "rows_n": 74,
  "symbols_n": 64,
  "frame_counts": {
   "D": 64,
-  "W": 7,
+  "W": 6,
   "240": 4
  },
- "frame_counts_sum_n": 75,
+ "frame_counts_sum_n": 74,
  "status_counts": {
-  "waiting": 75
+  "waiting": 74
  },
- "status_counts_sum_n": 75,
+ "status_counts_sum_n": 74,
  "stop_state_counts": {
-  "structural": 58,
+  "structural": 57,
   "capped_12": 13,
   "too_wide": 4
  },
- "stop_state_counts_sum_n": 75,
+ "stop_state_counts_sum_n": 74,
  "rule_owner_counts": {
-  "library": 75
+  "library": 74
  },
- "rule_owner_counts_sum_n": 75,
+ "rule_owner_counts_sum_n": 74,
  "evidence_status_counts": {
   "unmeasured": 35,
-  "measured": 40
+  "measured": 39
  },
- "evidence_status_counts_sum_n": 75,
+ "evidence_status_counts_sum_n": 74,
  "geometry_source_counts": {
-  "canonical_published": 72,
+  "canonical_published": 71,
   "computed_onepass": 3
  },
- "geometry_source_counts_sum_n": 75,
+ "geometry_source_counts_sum_n": 74,
  "firing_symbols_n": 64,
  "firing_symbols_with_eligible_rule_n": 64,
- "firing_rules_total_n": 811,
- "firing_rules_eligible_n": 762,
- "firing_rules_rejected_n": 49,
+ "firing_rules_total_n": 795,
+ "firing_rules_eligible_n": 765,
+ "firing_rules_rejected_n": 30,
  "firing_rules_rejected": [
   {
    "sym": "AIFI",
-   "rule_id": "EM-STOP-RAISE-3PCT-01",
-   "reason": "not_entry_rule"
-  },
-  {
-   "sym": "AIFI",
    "rule_id": "SY-PYRAMID-05ATR-ADD",
    "reason": "undefined_condition"
   },
@@ -3602,39 +3561,14 @@
    "reason": "undefined_condition"
   },
   {
-   "sym": "AIFI",
-   "rule_id": "VS-RSI-OVERBOUGHT-14",
-   "reason": "rule_does_not_recommend"
-  },
-  {
-   "sym": "EDFM",
-   "rule_id": "EM-STOP-RAISE-3PCT-01",
-   "reason": "not_entry_rule"
-  },
-  {
    "sym": "EDFM",
    "rule_id": "SY-PYRAMID-1ATR-NEW-HIGH-ADD",
    "reason": "undefined_condition"
   },
   {
-   "sym": "EDFM",
-   "rule_id": "symtri",
-   "reason": "rule_does_not_recommend"
-  },
-  {
-   "sym": "MIPH",
-   "rule_id": "EM-STOP-RAISE-3PCT-01",
-   "reason": "not_entry_rule"
-  },
-  {
    "sym": "MIPH",
    "rule_id": "SY-PYRAMID-1ATR-NEW-HIGH-ADD",
    "reason": "undefined_condition"
-  },
-  {
-   "sym": "MIPH",
-   "rule_id": "VS-RSI-OVERBOUGHT-14",
-   "reason": "rule_does_not_recommend"
   },
   {
    "sym": "MMAT",
@@ -3647,24 +3581,9 @@
    "reason": "undefined_condition"
   },
   {
-   "sym": "MMAT",
-   "rule_id": "VS-RSI-OVERBOUGHT-14",
-   "reason": "rule_does_not_recommend"
-  },
-  {
-   "sym": "TAQA",
-   "rule_id": "EM-STOP-RAISE-3PCT-01",
-   "reason": "not_entry_rule"
-  },
-  {
    "sym": "TAQA",
    "rule_id": "SY-PYRAMID-1ATR-NEW-HIGH-ADD",
    "reason": "undefined_condition"
-  },
-  {
-   "sym": "VALU",
-   "rule_id": "EM-STOP-RAISE-3PCT-01",
-   "reason": "not_entry_rule"
   },
   {
    "sym": "VALU",
@@ -3677,19 +3596,14 @@
    "reason": "undefined_condition"
   },
   {
-   "sym": "EFID",
-   "rule_id": "SY-PYRAMID-05ATR-ADD",
-   "reason": "undefined_condition"
-  },
-  {
    "sym": "CICH",
    "rule_id": "SY-PYRAMID-05ATR-ADD",
    "reason": "undefined_condition"
   },
   {
-   "sym": "FNAR",
-   "rule_id": "EM-STOP-RAISE-3PCT-01",
-   "reason": "not_entry_rule"
+   "sym": "EFID",
+   "rule_id": "SY-PYRAMID-05ATR-ADD",
+   "reason": "undefined_condition"
   },
   {
    "sym": "FNAR",
@@ -3707,16 +3621,6 @@
    "reason": "undefined_condition"
   },
   {
-   "sym": "FAIT",
-   "rule_id": "symtri",
-   "reason": "rule_does_not_recommend"
-  },
-  {
-   "sym": "ELWA",
-   "rule_id": "EM-STOP-RAISE-3PCT-01",
-   "reason": "not_entry_rule"
-  },
-  {
    "sym": "ELWA",
    "rule_id": "SY-PYRAMID-1ATR-NEW-HIGH-ADD",
    "reason": "undefined_condition"
@@ -3728,23 +3632,8 @@
   },
   {
    "sym": "ICID",
-   "rule_id": "VS-RSI-OVERBOUGHT-14",
-   "reason": "rule_does_not_recommend"
-  },
-  {
-   "sym": "ICID",
    "rule_id": "OW-DISTANCE_0_1PCT",
    "reason": "not_entry_rule"
-  },
-  {
-   "sym": "HBCO",
-   "rule_id": "EM-STOP-RAISE-3PCT-01",
-   "reason": "not_entry_rule"
-  },
-  {
-   "sym": "NAPR",
-   "rule_id": "symtri",
-   "reason": "rule_does_not_recommend"
   },
   {
    "sym": "NAPR",
@@ -3757,16 +3646,6 @@
    "reason": "not_entry_rule"
   },
   {
-   "sym": "SDTI",
-   "rule_id": "symtri",
-   "reason": "rule_does_not_recommend"
-  },
-  {
-   "sym": "VLMRA",
-   "rule_id": "symtri",
-   "reason": "rule_does_not_recommend"
-  },
-  {
    "sym": "VLMRA",
    "rule_id": "OW-DISTANCE_1_2PCT",
    "reason": "not_entry_rule"
@@ -3777,24 +3656,14 @@
    "reason": "not_entry_rule"
   },
   {
-   "sym": "TWSA",
-   "rule_id": "VS-RSI-OVERBOUGHT-14",
-   "reason": "rule_does_not_recommend"
-  },
-  {
-   "sym": "TWSA",
-   "rule_id": "OW-DISTANCE_1_2PCT",
-   "reason": "not_entry_rule"
-  },
-  {
    "sym": "ICFC",
    "rule_id": "OW-DISTANCE_1_2PCT",
    "reason": "not_entry_rule"
   },
   {
-   "sym": "COSG",
-   "rule_id": "VS-RSI-OVERBOUGHT-14",
-   "reason": "rule_does_not_recommend"
+   "sym": "TWSA",
+   "rule_id": "OW-DISTANCE_1_2PCT",
+   "reason": "not_entry_rule"
   },
   {
    "sym": "BONY",
@@ -3832,10 +3701,10 @@
    "reason": "not_entry_rule"
   }
  ],
- "geometry_inherited_n": 72,
+ "geometry_inherited_n": 71,
  "geometry_computed_n": 3,
  "canonical_rows_n": 266,
- "canonical_rows_covered_n": 72,
+ "canonical_rows_covered_n": 71,
  "canonical_rows_covered": [
   {
    "sym": "EFIH",
@@ -3904,10 +3773,6 @@
   {
    "sym": "INFI",
    "frame": "D"
-  },
-  {
-   "sym": "INFI",
-   "frame": "W"
   },
   {
    "sym": "ICFC",
@@ -4126,7 +3991,7 @@
    "frame": "D"
   }
  ],
- "canonical_rows_not_covered_n": 194,
+ "canonical_rows_not_covered_n": 195,
  "canonical_rows_not_covered": [
   {
    "sym": "AALR",
@@ -4857,6 +4722,13 @@
    "reason_ar": "السهم مالوش فايرنغ مؤهّل على آخر شمعة"
   },
   {
+   "sym": "INFI",
+   "frame": "W",
+   "rule_id": null,
+   "recommendation_ok": false,
+   "reason_ar": "فريم W — مستني مصدر فايرنغ للفريم"
+  },
+  {
    "sym": "IRAX",
    "frame": "D",
    "rule_id": null,
@@ -5487,13 +5359,13 @@
    "reason_ar": "السهم مالوش فايرنغ مؤهّل على آخر شمعة"
   }
  ],
- "canonical_recommendation_rows_n": 39,
- "canonical_recommendation_rows_covered_n": 39,
+ "canonical_recommendation_rows_n": 35,
+ "canonical_recommendation_rows_covered_n": 35,
  "canonical_recommendation_rows_missing_n": 0,
  "canonical_recommendation_rows_missing": [],
  "arrow_screen_rule_ar": "شاشة السهم = صفوف التوصية في الكانيكال. العدّادان فوق لازم يتساووا: كل صف توصية منشور لازم يكون له صف خطة بنفس (السهم، الفريم) قبل ما الكانيكال يتقلّص.",
- "canonical_recommendation_syms_n": 28,
- "canonical_recommendation_syms_covered_n": 28,
+ "canonical_recommendation_syms_n": 25,
+ "canonical_recommendation_syms_covered_n": 25,
  "canonical_recommendation_syms_missing_n": 0,
  "canonical_recommendation_syms_missing": [],
  "rule_name_missing_n": 31,
@@ -5531,7 +5403,7 @@
   "TAQA"
  ],
  "rule_name_rule_ar": "اسم القاعدة العربي بس. القواعد اللي اسمها في المكتبة لاتيني بيتسجل null (rule_name_missing) — ممنوع اسم لاتيني في حقل _ar.",
- "plans_dropped_n": 17,
+ "plans_dropped_n": 18,
  "plans_dropped": [
   {
    "sym": "AIFI",
@@ -5594,6 +5466,12 @@
    "reason_ar": "صف فريم W مش داخل الخطط: مفيش قاعدة صاحب"
   },
   {
+   "sym": "INFI",
+   "frame": "W",
+   "rule_id": null,
+   "reason_ar": "صف فريم W مش داخل الخطط: مفيش قاعدة صاحب"
+  },
+  {
    "sym": "KABO",
    "frame": "W",
    "rule_id": null,
@@ -5636,7 +5514,7 @@
    "reason_ar": "صف فريم W مش داخل الخطط: مفيش قاعدة صاحب"
   }
  ],
- "plans_carried_n": 11,
+ "plans_carried_n": 10,
  "plans_carried": [
   {
    "sym": "EAST",
@@ -5675,12 +5553,6 @@
    "reason_ar": "توصية منشورة على فريم W ومفيش مصدر فايرنغ لهذا الفريم بعد — بتتنقل بهندستها المنشورة."
   },
   {
-   "sym": "INFI",
-   "frame": "W",
-   "rule_id": "pennant",
-   "reason_ar": "توصية منشورة على فريم W ومفيش مصدر فايرنغ لهذا الفريم بعد — بتتنقل بهندستها المنشورة."
-  },
-  {
    "sym": "MPCO",
    "frame": "240",
    "rule_id": "ichimoku_chikou",
@@ -5708,6 +5580,6 @@
  "no_silent_drop_ar": "كل صف في الكانيكال مش داخل الخطط مذكور بالاسم والسبب في canonical_rows_not_covered أو plans_dropped.",
  "counters_rule_ar": "كل عدّاد = طول القائمة اللي جنبه، محسوب في نفس اللوب اللي كتبها.",
  "publish_order_ar": "الترتيب الملزم: هذا الملف ينشر الأول والتطبيق يقرا منه، وبعد كده الكانيكال يتقلّص. العكس بيفضّي شاشة السهم.",
- "build_id": "110426",
- "counters_check_ar": "rows_n=75 = len(rows)=75 · frame_counts=75 · status_counts=75 · stop_state_counts=75 · rule_owner_counts=75"
+ "build_id": "111405",
+ "counters_check_ar": "rows_n=74 = len(rows)=74 · frame_counts=74 · status_counts=74 · stop_state_counts=74 · rule_owner_counts=74"
 }

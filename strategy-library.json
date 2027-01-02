@@ -1,6 +1,6 @@
 {
  "kind": "strategy-library",
- "v": 123,
+ "v": 126,
  "generated_at": "2027-01-02T02:09:08+02:00",
  "session": "2026-12-31",
  "for_session": "2027-01-03",
@@ -12,7 +12,7 @@
  "n_definition_ar": "n = عدد الصفقات غير المتراكبة (صفقة واحدة لكل قاعدة لكل سهم حتى نهاية نافذة الحجز ١٠ جلسات)؛ signals_n = كل الإشارات قبل شيل التراكب.",
  "note_ar": "٢٥٢ قاعدة كلهم active=true بقرار المالك. الجودة في tier مش في active: ١٥١ موجبة مقاسة · ١٥ سالبة مقاسة · ٨٦ بلا رقم. test_edge_pct/test_n/test_t زي ما هم، وmeasured زي ما هو.",
  "counts": {
-  "rules_n": 219,
+  "rules_n": 215,
   "pass_n": null,
   "below_n": 34,
   "measured_negative_n": 0,
@@ -21,7 +21,7 @@
   "tier_hold_n": 0,
   "measured_unconfirmed_n": 0,
   "no_tier_n": 0,
-  "duplicate_n": 4,
+  "duplicate_n": 0,
   "duplicates_n": 3,
   "active_n": 126,
   "active_nondedup_n": 108,
@@ -65,7 +65,7 @@
   "names_from_id_n": 51,
   "schools_missing_n": 54,
   "schools_unknown_n": 51,
-  "can_trigger_tab_n": 29,
+  "can_trigger_tab_n": 39,
   "haircut_measured_n": 0,
   "haircut_null_n": 205,
   "entry_rules_n": 199,
@@ -119,28 +119,31 @@
   "can_trigger_tab_n_before_fix": 103,
   "tier_counts": {
    "fail_edge": 106,
+   "measured_pass": 39,
    "not_measurable": 37,
-   "measured_pass": 29,
-   "pass_edge_low_t": 27,
+   "pass_edge_low_t": 17,
    "blocked_perf": 7,
    "causality_excluded": 4,
    "duplicate": 4,
    "context": 4,
    "not_implementable": 1
   },
-  "measured_pass_n": 29,
+  "measured_pass_n": 39,
   "fail_edge_n": 106,
   "blocked_perf_n": 7,
-  "pass_edge_low_t_n": 27,
+  "pass_edge_low_t_n": 17,
   "gate_library_old_n": 103,
   "gate_stricter_old_n": 46,
   "gate_2r_raw_n": 59,
-  "gate_2r_on_t_edge_n": 32,
-  "publishable_n": 29,
+  "gate_2r_on_t_edge_n": 42,
+  "publishable_n": 39,
   "context_n": 4,
-  "gates_ar": "خمس بوابات في المكتبة، كل واحدة باسمها ورقمها — مفيش رقم واحد بيخدم أكتر من بوابة:\n١) gate_library_old_n = 103 — بوابة المكتبة القديمة (حافة ١ · t ٢ · n ٣٠ · بول). مرجع تاريخي مش حاكم.\n٢) gate_stricter_old_n = 46 — البوابة المشددة القديمة (n ٣٠٠ → t ٢ · ١٥٠–٣٠٠ → t ٣). مرجع تاريخي.\n٣) gate_2r_raw_n = 59 — verdict_2r = pass على t الخام في rule-edges-2r. بيقيس فوق الصفر.\n٤) gate_2r_on_t_edge_n = 32 — verdict_2r_on_t_edge = pass. بيقيس فوق أرضية البول. **ده الحاكم** على دخول التابات.\n٥) publishable_n = 29 — القواعد اللي can_trigger_tab = true بعد خصم التكرار والاستبعاد السببي. ده الرقم اللي بيتقال للمالك كـ«قواعد معدّية بتنشر توصية».",
+  "gates_ar": "بوابات المكتبة بأرقامها من الملف المنشور: gate_2r_raw_n = 59 (verdict_2r pass) · gate_2r_on_t_edge_n = 42 (على بول 2R ٠٫٨٥٥ — الحاكم) · publishable_n = 39 (بعد شيل التكرار والاستبعاد السببي). القديم (٣٢ على بول ١٫١٢٥) محفوظ في t_edge_2r_was على كل صف.",
   "gates_source_ar": "١ و٢ محفوظين كمرجع من بناء سابق (مش محسوبين من الصفوف في النسخة دي، وعشان كده اسمهم _old). ٣ و٤ و٥ محسوبين من صفوف المكتبة في نفس البناء. وملف القياس rule-edges-2r.json هو مصدر ٣ و٤.",
-  "causality_excluded_note_ar": "4 قواعد استبعاد سببي في المكتبة: ICT-OB-01 · ICT-MIT-01 · CMB-06 · adam_eve_bottom. منهم ٢ بس داخلين في مجموعة gate_2r_on_t_edge (ICT-MIT-01 · ICT-OB-01) — عشان كده publishable = ٣٢ − ١ دوبلكيت − ٢ استبعاد سببي = ٢٩. والاتنين التانيين (CMB-06 · adam_eve_bottom) مش في الـ٣٢ من الأصل."
+  "causality_excluded_note_ar": "4 قواعد استبعاد سببي في المكتبة: ICT-OB-01 · ICT-MIT-01 · CMB-06 · adam_eve_bottom. منهم ٢ بس داخلين في مجموعة gate_2r_on_t_edge (ICT-MIT-01 · ICT-OB-01) — عشان كده publishable = ٣٢ − ١ دوبلكيت − ٢ استبعاد سببي = ٢٩. والاتنين التانيين (CMB-06 · adam_eve_bottom) مش في الـ٣٢ من الأصل.",
+  "unique_ids_rule_ar": "العدّادات بعد = على المعرّفات الفريدة (alias واحد متشال). قبل = على كل الصفوف. الفرق مكتوب في counts_before_after.",
+  "duplicate_rows_n": 4,
+  "pool_fix_ar": "t_edge كان محسوب على بول بلا هدف (١٫١٢٥) والصح بول 2R (٠٨٥٥). المصدر rule-edges-2r.json md5 082870f53619394fc672495bd7d69403 متولّد 2027-01-02T14:36:53+02:00. القديم محفوظ في t_edge_2r_was."
  },
  "expression_note_ar": "الـ١٤ نشط كلهم تعبير Python تنفيذي بشكل def _r_X(df) على أعمدة CTX — مفيش نص عربي في expression.",
  "tier_definition_ar": "tier (حصري): measured_pass = الفرق ≥ 0.5 نقطة و t ≥ 2 و n ≥ 30 — دي اللي تدخل التابات. measured_below = مقاسة وموجبة بس تحت العتبة، بتفضل بكل أرقامها وسبب عدم عبورها في below_reason_ar. measured_negative = الفرق سالب. unmeasurable = مفيش قياس. مفيش رقم اتغيّر في النشرة دي — التقطيع بس.",
@@ -162,7 +165,7 @@
   "status_trade": "مفتوحة · هدف · وقف · منتهية",
   "note_ar": "المفردات دي موحّدة على كل التابات. أي صف أو قاعدة بره الأربعة دول مفردة مرفوضة."
  },
- "library_version": 123,
+ "library_version": 126,
  "verdicts_alignment_ar": "التيرز مطابقة لـrule-verdicts.json v2 المنشور (md5 8c91cc914792586a9c9382667991500e): معدّية 56 · تحت العتبة 101 · سالبة 23 · مش مقاسة 73 = 253",
  "counts_note_ar": "كل عدّاد في v118 محسوب من الصفوف في نفس البناء.",
  "geometry_note_ar": "measured_stop_pct = null مش معناه إن مفيش وقف — معناه إن الوقف مش نسبة ثابتة. الهندسة الحقيقية في measured_stop_atr_mult (2.5) وmeasured_stop_floor_pct (2%) وmeasured_exit_sessions (10). أي تاب بيحط هندسة من عنده لازم يستخدم الحقول دي، مش نسبة مخترعة.",
@@ -367,14 +370,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.668,
    "t_2r": 4.53,
-   "t_edge_2r": 1.47,
+   "t_edge_2r": 2.47,
    "n_2r": 676,
    "win_rate_2r": 0.1686,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.668 · t 4.53 · n 676. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.668 · t 4.53 · n 676. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.47
   },
   {
    "id": "WEIS-BACKUP-01",
@@ -402,7 +406,7 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "expression_lang": "python",
-   "tier": "pass_edge_low_t",
+   "tier": "measured_pass",
    "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
    "app_executable": true,
    "pass_ar": "حافة +1.146 · t 4.02 · n 4682 (صفقات غير متراكبة)",
@@ -470,7 +474,7 @@
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
-   "can_trigger_tab": false,
+   "can_trigger_tab": true,
    "badge_eligible": true,
    "recommends": true,
    "edges_v8": {
@@ -566,13 +570,14 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 1.077,
    "t_2r": 5.02,
-   "t_edge_2r": 2.76,
+   "t_edge_2r": 3.68,
    "n_2r": 493,
    "win_rate_2r": 0.1643,
    "verdict_2r": "pass",
-   "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.077 · t 5.02 · n 493) بس t فوق أرضية البول (t_edge 2.76) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "verdict_2r_on_t_edge": "pass",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "التصنيف من 2R على بول ٠٫٨٥٥: verdict_2r=pass · on_t_edge=pass · edge 1.077 · t_edge 3.68 (كان 2.76 على بول ١٫١٢٥) · n 493.",
+   "t_edge_2r_was": 2.76
   },
   {
    "id": "MURPHY-VOL-01",
@@ -600,7 +605,7 @@
    },
    "required_ar": "المطلوب: حافة ≥ 0.5 · t ≥ 2 · سنتين موجبتين · 30 إشارة اختبار على الأقل",
    "expression_lang": "python",
-   "tier": "pass_edge_low_t",
+   "tier": "measured_pass",
    "active_note_ar": "مفعّل بقرار المالك ٢٣ ديسمبر — التصنيف الحقيقي في tier، والرقم في test_edge_pct.",
    "app_executable": true,
    "pass_ar": "حافة +1.091 · t 3.61 · n 3983 (صفقات غير متراكبة)",
@@ -669,7 +674,7 @@
    "symbols_today_n": 0,
    "symbols_today_session": "2026-12-31",
    "symbols_today_source_ar": "شموع 2026-12-31: bars-hist + bars-lite كامل + شموع 2026-12-31 من chart-bars",
-   "can_trigger_tab": false,
+   "can_trigger_tab": true,
    "badge_eligible": true,
    "recommends": true,
    "edges_v8": {
@@ -765,13 +770,14 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 1.167,
    "t_2r": 5.02,
-   "t_edge_2r": 2.72,
+   "t_edge_2r": 3.54,
    "n_2r": 481,
    "win_rate_2r": 0.1663,
    "verdict_2r": "pass",
-   "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.167 · t 5.02 · n 481) بس t فوق أرضية البول (t_edge 2.72) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "verdict_2r_on_t_edge": "pass",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "التصنيف من 2R على بول ٠٫٨٥٥: verdict_2r=pass · on_t_edge=pass · edge 1.167 · t_edge 3.54 (كان 2.72 على بول ١٫١٢٥) · n 481.",
+   "t_edge_2r_was": 2.72
   },
   {
    "id": "ONEIL-S-01",
@@ -958,14 +964,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 1.759,
    "t_2r": 2.68,
-   "t_edge_2r": 1.44,
+   "t_edge_2r": 1.7,
    "n_2r": 224,
    "win_rate_2r": 0.1786,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 1.759 · t 2.68 · n 224. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 1.759 · t 2.68 · n 224. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.44
   },
   {
    "id": "MIN-CHEAT-01",
@@ -1178,12 +1185,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 1.383,
    "t_2r": 7.85,
-   "t_edge_2r": 4.07,
+   "t_edge_2r": 5.06,
    "n_2r": 1172,
    "win_rate_2r": 0.1817,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 4.07
   },
   {
    "id": "WEIN-BREAKOUT-01",
@@ -1364,14 +1372,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 2.162,
    "t_2r": 2.65,
-   "t_edge_2r": 1.55,
+   "t_edge_2r": 1.77,
    "n_2r": 159,
    "win_rate_2r": 0.1887,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "t_low",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 2.162 · t 2.65 · n 159. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 2.162 · t 2.65 · n 159. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.55
   },
   {
    "id": "MIN-POCKET-01",
@@ -1565,14 +1574,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.755,
    "t_2r": 8.79,
-   "t_edge_2r": 2.91,
+   "t_edge_2r": 4.53,
    "n_2r": 2764,
    "win_rate_2r": 0.186,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "pass_250_only",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.755 · t 8.79 · n 2764. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.755 · t 8.79 · n 2764. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 2.91
   },
   {
    "id": "BROOKS-SECONDENTRY-01",
@@ -1747,12 +1757,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.51,
    "t_2r": 1.07,
-   "t_edge_2r": 0.23,
+   "t_edge_2r": 0.49,
    "n_2r": 85,
    "win_rate_2r": 0.1176,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": "not_measurable",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 0.23
   },
   {
    "id": "breakout_20",
@@ -1962,12 +1973,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 1.199,
    "t_2r": 6.34,
-   "t_edge_2r": 3.19,
+   "t_edge_2r": 4.12,
    "n_2r": 796,
    "win_rate_2r": 0.1658,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 3.19
   },
   {
    "id": "ma_cross_20_50",
@@ -2132,14 +2144,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.239,
    "t_2r": 3.97,
-   "t_edge_2r": -0.49,
+   "t_edge_2r": 3.78,
    "n_2r": 824,
    "win_rate_2r": 0.1517,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.239 · t 3.97 · n 824. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.239 · t 3.97 · n 824. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -0.49
   },
   {
    "id": "pullback_resume",
@@ -2313,14 +2326,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.333,
    "t_2r": 8.02,
-   "t_edge_2r": 1.25,
+   "t_edge_2r": 6.61,
    "n_2r": 3563,
    "win_rate_2r": 0.1855,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.333 · t 8.02 · n 3563. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.333 · t 8.02 · n 3563. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.25
   },
   {
    "id": "vol_spike",
@@ -2513,14 +2527,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.621,
    "t_2r": 6.81,
-   "t_edge_2r": 1.71,
+   "t_edge_2r": 3.03,
    "n_2r": 1678,
    "win_rate_2r": 0.1776,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.621 · t 6.81 · n 1678. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.621 · t 6.81 · n 1678. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.71
   },
   {
    "id": "near_52w_high",
@@ -2724,12 +2739,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 1.382,
    "t_2r": 6.0,
-   "t_edge_2r": 3.31,
+   "t_edge_2r": 4.11,
    "n_2r": 848,
    "win_rate_2r": 0.1733,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 3.31
   },
   {
    "id": "gap_hold",
@@ -2890,12 +2906,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": -0.655,
    "t_2r": 0.17,
-   "t_edge_2r": -1.24,
+   "t_edge_2r": -0.88,
    "n_2r": 65,
    "win_rate_2r": 0.0923,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": "not_measurable",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": -1.24
   },
   {
    "id": "ma_stack",
@@ -3105,14 +3122,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.805,
    "t_2r": 7.7,
-   "t_edge_2r": 2.74,
+   "t_edge_2r": 4.12,
    "n_2r": 2580,
    "win_rate_2r": 0.195,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.805 · t 7.70 · n 2580. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.805 · t 7.70 · n 2580. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 2.74
   },
   {
    "id": "hammer",
@@ -3286,14 +3304,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": -0.266,
    "t_2r": 3.73,
-   "t_edge_2r": -3.29,
+   "t_edge_2r": -1.63,
    "n_2r": 2340,
    "win_rate_2r": 0.1594,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "below_random",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.266 · t 3.73 · n 2340. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.266 · t 3.73 · n 2340. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -3.29
   },
   {
    "id": "kasr_55",
@@ -3483,13 +3502,14 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 2.129,
    "t_2r": 3.74,
-   "t_edge_2r": 2.22,
+   "t_edge_2r": 2.54,
    "n_2r": 253,
    "win_rate_2r": 0.1818,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 2.129 · t 3.74 · n 253) بس t فوق أرضية البول (t_edge 2.22) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 2.129 · t 3.74 · n 253) بس t فوق أرضية البول (t_edge 2.22) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية.",
+   "t_edge_2r_was": 2.22
   },
   {
    "id": "three_soldiers",
@@ -3673,14 +3693,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.305,
    "t_2r": 6.18,
-   "t_edge_2r": -0.17,
+   "t_edge_2r": -1.48,
    "n_2r": 2921,
    "win_rate_2r": 0.1674,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.305 · t 6.18 · n 2921. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.305 · t 6.18 · n 2921. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -0.17
   },
   {
    "id": "oversold_rsi30",
@@ -3842,14 +3863,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": -0.096,
    "t_2r": 2.45,
-   "t_edge_2r": -0.8,
+   "t_edge_2r": -0.21,
    "n_2r": 494,
    "win_rate_2r": 0.1498,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "below_random",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.096 · t 2.45 · n 494. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.096 · t 2.45 · n 494. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -0.8
   },
   {
    "id": "pivot_floor",
@@ -4059,14 +4081,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.354,
    "t_2r": 9.24,
-   "t_edge_2r": 0.6,
+   "t_edge_2r": 2.53,
    "n_2r": 6635,
    "win_rate_2r": 0.18,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.354 · t 9.24 · n 6635. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.354 · t 9.24 · n 6635. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 0.6
   },
   {
    "id": "pivot_camarilla",
@@ -4310,14 +4333,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.23,
    "t_2r": 8.42,
-   "t_edge_2r": -0.66,
+   "t_edge_2r": 3.8,
    "n_2r": 8089,
    "win_rate_2r": 0.1769,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.230 · t 8.42 · n 8089. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.230 · t 8.42 · n 8089. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -0.66
   },
   {
    "id": "pivot_woodie",
@@ -4534,14 +4558,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.3,
    "t_2r": 8.66,
-   "t_edge_2r": -0.85,
+   "t_edge_2r": -8.5,
    "n_2r": 6978,
    "win_rate_2r": 0.1817,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.300 · t 8.66 · n 6978. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.300 · t 8.66 · n 6978. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -0.85
   },
   {
    "id": "ichimoku_chikou",
@@ -4742,12 +4767,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 1.491,
    "t_2r": 6.25,
-   "t_edge_2r": 3.51,
+   "t_edge_2r": 4.29,
    "n_2r": 664,
    "win_rate_2r": 0.1792,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 3.51
   },
   {
    "id": "vcp_dryup_pivot",
@@ -4926,14 +4952,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.136,
    "t_2r": 1.67,
-   "t_edge_2r": 0.24,
+   "t_edge_2r": -0.24,
    "n_2r": 160,
    "win_rate_2r": 0.1875,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.136 · t 1.67 · n 160. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.136 · t 1.67 · n 160. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 0.24
   },
   {
    "id": "livermore_pivot_50h",
@@ -5113,12 +5140,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 2.873,
    "t_2r": 1.59,
-   "t_edge_2r": 0.88,
+   "t_edge_2r": 0.97,
    "n_2r": 95,
    "win_rate_2r": 0.2,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": "not_measurable",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 0.88
   },
   {
    "id": "wyckoff_spring_20",
@@ -5280,12 +5308,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": -0.001,
    "t_2r": 0.55,
-   "t_edge_2r": -0.53,
+   "t_edge_2r": -0.0,
    "n_2r": 88,
    "win_rate_2r": 0.1705,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": "not_measurable",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": -0.53
   },
   {
    "id": "breakout_atr_high",
@@ -5466,12 +5495,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 1.247,
    "t_2r": 1.51,
-   "t_edge_2r": 0.99,
+   "t_edge_2r": 1.26,
    "n_2r": 45,
    "win_rate_2r": 0.2,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": "not_measurable",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 0.99
   },
   {
    "id": "dtriup",
@@ -5649,13 +5679,14 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 1.294,
    "t_2r": 4.49,
-   "t_edge_2r": 1.99,
+   "t_edge_2r": 2.51,
    "n_2r": 489,
    "win_rate_2r": 0.1779,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.294 · t 4.49 · n 489) بس t فوق أرضية البول (t_edge 1.99) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.294 · t 4.49 · n 489) بس t فوق أرضية البول (t_edge 1.99) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية.",
+   "t_edge_2r_was": 1.99
   },
   {
    "id": "cuph_oniel",
@@ -5851,13 +5882,14 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 1.988,
    "t_2r": 5.3,
-   "t_edge_2r": 2.96,
+   "t_edge_2r": 3.43,
    "n_2r": 299,
    "win_rate_2r": 0.2341,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.988 · t 5.30 · n 299) بس t فوق أرضية البول (t_edge 2.96) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.988 · t 5.30 · n 299) بس t فوق أرضية البول (t_edge 2.96) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية.",
+   "t_edge_2r_was": 2.96
   },
   {
    "id": "maru",
@@ -6064,14 +6096,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.818,
    "t_2r": 7.06,
-   "t_edge_2r": 2.45,
+   "t_edge_2r": 3.66,
    "n_2r": 1710,
    "win_rate_2r": 0.176,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.818 · t 7.06 · n 1710. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.818 · t 7.06 · n 1710. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 2.45
   },
   {
    "id": "beng",
@@ -6233,14 +6266,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.946,
    "t_2r": 3.71,
-   "t_edge_2r": 1.15,
+   "t_edge_2r": 1.61,
    "n_2r": 469,
    "win_rate_2r": 0.209,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.946 · t 3.71 · n 469. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.946 · t 3.71 · n 469. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.15
   },
   {
    "id": "flag",
@@ -6423,10 +6457,11 @@
    "n_2r": 878,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_reason_ar": "حافة 2R أقل من ١٪ على قياس المنشور (edge 0.483 · t 5.34 · n 878) — مش معدّية، ومتشالة من أي تاب.",
-   "t_edge_2r": 1.83,
-   "win_rate_2r": 0.1606
+   "t_edge_2r": 2.85,
+   "win_rate_2r": 0.1606,
+   "t_edge_2r_was": 1.83
   },
   {
    "id": "tallnarrow",
@@ -6591,14 +6626,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": -0.354,
    "t_2r": 1.82,
-   "t_edge_2r": -1.72,
+   "t_edge_2r": -0.98,
    "n_2r": 634,
    "win_rate_2r": 0.1656,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "below_random",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.354 · t 1.82 · n 634. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.354 · t 1.82 · n 634. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -1.72
   },
   {
    "id": "barr",
@@ -6733,12 +6769,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": -1.437,
    "t_2r": -0.8,
-   "t_edge_2r": -1.34,
+   "t_edge_2r": -1.13,
    "n_2r": 65,
    "win_rate_2r": 0.0769,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": "not_measurable",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": -1.34
   },
   {
    "id": "AS-JP-SHB-S34",
@@ -6927,12 +6964,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 1.326,
    "t_2r": 7.32,
-   "t_edge_2r": 3.68,
+   "t_edge_2r": 4.62,
    "n_2r": 1091,
    "win_rate_2r": 0.1705,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 3.68
   },
   {
    "id": "AS-JP-SHB-S48",
@@ -7112,14 +7150,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": -0.657,
    "t_2r": -0.45,
-   "t_edge_2r": -1.99,
+   "t_edge_2r": -1.41,
    "n_2r": 222,
    "win_rate_2r": 0.1126,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "fail",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.657 · t -0.45 · n 222. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.657 · t -0.45 · n 222. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -1.99
   },
   {
    "id": "AS-JP-SHB-G54",
@@ -7254,14 +7293,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.517,
    "t_2r": 8.84,
-   "t_edge_2r": 1.92,
+   "t_edge_2r": 4.02,
    "n_2r": 4051,
    "win_rate_2r": 0.1834,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.517 · t 8.84 · n 4051. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.517 · t 8.84 · n 4051. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.92
   },
   {
    "id": "AS-JP-SHB-G59",
@@ -7433,14 +7473,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.747,
    "t_2r": 7.51,
-   "t_edge_2r": 2.7,
+   "t_edge_2r": 4.23,
    "n_2r": 1400,
    "win_rate_2r": 0.1836,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.747 · t 7.51 · n 1400. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.747 · t 7.51 · n 1400. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 2.7
   },
   {
    "id": "AS-JP-SHB-G65",
@@ -7610,14 +7651,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": -0.073,
    "t_2r": 7.51,
-   "t_edge_2r": -3.06,
+   "t_edge_2r": -0.65,
    "n_2r": 5797,
    "win_rate_2r": 0.1523,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "below_random",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.073 · t 7.51 · n 5797. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.073 · t 7.51 · n 5797. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -3.06
   },
   {
    "id": "AS-JP-SHB-G69",
@@ -7752,14 +7794,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.317,
    "t_2r": 3.61,
-   "t_edge_2r": 0.46,
+   "t_edge_2r": 3.1,
    "n_2r": 672,
    "win_rate_2r": 0.1756,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.317 · t 3.61 · n 672. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.317 · t 3.61 · n 672. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 0.46
   },
   {
    "id": "AS-JP-SHB-G81",
@@ -7930,14 +7973,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.585,
    "t_2r": 8.16,
-   "t_edge_2r": 1.78,
+   "t_edge_2r": 3.31,
    "n_2r": 3178,
    "win_rate_2r": 0.1812,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.585 · t 8.16 · n 3178. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.585 · t 8.16 · n 3178. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.78
   },
   {
    "id": "AS-JP-SHB-G87",
@@ -8099,14 +8143,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.409,
    "t_2r": 3.66,
-   "t_edge_2r": 0.16,
+   "t_edge_2r": 0.47,
    "n_2r": 623,
    "win_rate_2r": 0.1669,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.409 · t 3.66 · n 623. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.409 · t 3.66 · n 623. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 0.16
   },
   {
    "id": "AS-CN-FML-12",
@@ -8285,14 +8330,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 1.668,
    "t_2r": 1.42,
-   "t_edge_2r": -0.03,
+   "t_edge_2r": null,
    "n_2r": 202,
    "win_rate_2r": 0.1931,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 1.668 · t 1.42 · n 202. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 1.668 · t 1.42 · n 202. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -0.03
   },
   {
    "id": "AS-CN-FML-13",
@@ -8458,14 +8504,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.664,
    "t_2r": 7.2,
-   "t_edge_2r": 1.72,
+   "t_edge_2r": 2.9,
    "n_2r": 1886,
    "win_rate_2r": 0.2068,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.664 · t 7.20 · n 1886. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.664 · t 7.20 · n 1886. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.72
   },
   {
    "id": "AS-JP-ICH-01",
@@ -8761,14 +8808,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.361,
    "t_2r": 11.5,
-   "t_edge_2r": 1.17,
+   "t_edge_2r": 4.64,
    "n_2r": 8077,
    "win_rate_2r": 0.18,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.361 · t 11.50 · n 8077. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.361 · t 11.50 · n 8077. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.17
   },
   {
    "id": "AS-JP-ICH-03",
@@ -8983,14 +9031,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.62,
    "t_2r": 10.83,
-   "t_edge_2r": 2.46,
+   "t_edge_2r": 4.36,
    "n_2r": 5798,
    "win_rate_2r": 0.1775,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.620 · t 10.83 · n 5798. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.620 · t 10.83 · n 5798. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 2.46
   },
   {
    "id": "AS-JP-ICH-04",
@@ -9239,14 +9288,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.314,
    "t_2r": 9.75,
-   "t_edge_2r": 0.44,
+   "t_edge_2r": 3.14,
    "n_2r": 6656,
    "win_rate_2r": 0.1717,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.314 · t 9.75 · n 6656. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.314 · t 9.75 · n 6656. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 0.44
   },
   {
    "id": "AS-JP-ICH-05",
@@ -9463,14 +9513,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.196,
    "t_2r": 9.49,
-   "t_edge_2r": -0.6,
+   "t_edge_2r": 1.59,
    "n_2r": 7723,
    "win_rate_2r": 0.1635,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.196 · t 9.49 · n 7723. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.196 · t 9.49 · n 7723. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -0.6
   },
   {
    "id": "AS-JP-ICH-06",
@@ -9652,14 +9703,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.72,
    "t_2r": 8.85,
-   "t_edge_2r": 2.53,
+   "t_edge_2r": 4.05,
    "n_2r": 3502,
    "win_rate_2r": 0.1713,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.720 · t 8.85 · n 3502. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.720 · t 8.85 · n 3502. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 2.53
   },
   {
    "id": "AS-JP-ICH-07",
@@ -9903,14 +9955,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": -0.269,
    "t_2r": 3.97,
-   "t_edge_2r": -6.69,
+   "t_edge_2r": -3.34,
    "n_2r": 4840,
    "win_rate_2r": 0.1707,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "fail",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.269 · t 3.97 · n 4840. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.269 · t 3.97 · n 4840. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -6.69
   },
   {
    "id": "AS-JP-SHN-01",
@@ -10083,14 +10136,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.335,
    "t_2r": 5.11,
-   "t_edge_2r": 0.07,
+   "t_edge_2r": 0.36,
    "n_2r": 1673,
    "win_rate_2r": 0.1668,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.335 · t 5.11 · n 1673. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.335 · t 5.11 · n 1673. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 0.07
   },
   {
    "id": "AS-JP-SHN-02",
@@ -10260,14 +10314,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.647,
    "t_2r": 5.54,
-   "t_edge_2r": 1.37,
+   "t_edge_2r": 2.35,
    "n_2r": 1239,
    "win_rate_2r": 0.1751,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.647 · t 5.54 · n 1239. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.647 · t 5.54 · n 1239. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.37
   },
   {
    "id": "AS-JP-SHN-03",
@@ -10447,13 +10502,14 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 1.151,
    "t_2r": 5.23,
-   "t_edge_2r": 2.23,
+   "t_edge_2r": 2.91,
    "n_2r": 733,
    "win_rate_2r": 0.1692,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.151 · t 5.23 · n 733) بس t فوق أرضية البول (t_edge 2.23) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.151 · t 5.23 · n 733) بس t فوق أرضية البول (t_edge 2.23) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية.",
+   "t_edge_2r_was": 2.23
   },
   {
    "id": "AS-JP-SAK-04",
@@ -10645,14 +10701,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.584,
    "t_2r": 11.19,
-   "t_edge_2r": 2.71,
+   "t_edge_2r": 5.04,
    "n_2r": 3674,
    "win_rate_2r": 0.1761,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.584 · t 11.19 · n 3674. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.584 · t 11.19 · n 3674. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 2.71
   },
   {
    "id": "AS-CN-LIM-01",
@@ -10812,14 +10869,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": -1.576,
    "t_2r": -1.11,
-   "t_edge_2r": -2.24,
+   "t_edge_2r": -1.91,
    "n_2r": 180,
    "win_rate_2r": 0.1833,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "fail",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -1.576 · t -1.11 · n 180. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -1.576 · t -1.11 · n 180. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -2.24
   },
   {
    "id": "AS-CN-LIM-05",
@@ -11005,14 +11063,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.311,
    "t_2r": 7.93,
-   "t_edge_2r": 0.53,
+   "t_edge_2r": 4.02,
    "n_2r": 3678,
    "win_rate_2r": 0.18,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.311 · t 7.93 · n 3678. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.311 · t 7.93 · n 3678. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 0.53
   },
   {
    "id": "AS-CN-QLT-04",
@@ -11176,14 +11235,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": -2.093,
    "t_2r": -3.27,
-   "t_edge_2r": -6.29,
+   "t_edge_2r": -5.57,
    "n_2r": 651,
    "win_rate_2r": 0.1075,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "fail",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -2.093 · t -3.27 · n 651. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -2.093 · t -3.27 · n 651. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -6.29
   },
   {
    "id": "AS-CN-1TO2-02",
@@ -11342,14 +11402,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": -7.112,
    "t_2r": -4.35,
-   "t_edge_2r": -5.08,
+   "t_edge_2r": -4.89,
    "n_2r": 66,
    "win_rate_2r": 0.0455,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": "not_measurable",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "fail",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge -7.112 · t -4.35 · n 66. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge -7.112 · t -4.35 · n 66. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -5.08
   },
   {
    "id": "AS-CN-AUC-01",
@@ -11507,14 +11568,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": -0.483,
    "t_2r": 1.42,
-   "t_edge_2r": -0.23,
+   "t_edge_2r": -0.15,
    "n_2r": 228,
    "win_rate_2r": 0.1623,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "fail",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.483 · t 1.42 · n 228. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.483 · t 1.42 · n 228. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -0.23
   },
   {
    "id": "AS-KR-OVR-01",
@@ -11679,14 +11741,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": -3.17,
    "t_2r": -3.43,
-   "t_edge_2r": -5.61,
+   "t_edge_2r": -5.17,
    "n_2r": 466,
    "win_rate_2r": 0.0901,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "fail",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -3.170 · t -3.43 · n 466. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -3.170 · t -3.43 · n 466. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -5.61
   },
   {
    "id": "AS-TW-LIB-01",
@@ -11919,14 +11982,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.336,
    "t_2r": 11.83,
-   "t_edge_2r": 0.8,
+   "t_edge_2r": 4.07,
    "n_2r": 7889,
    "win_rate_2r": 0.1711,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.336 · t 11.83 · n 7889. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.336 · t 11.83 · n 7889. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 0.8
   },
   {
    "id": "AS-CN-FML-01",
@@ -12120,14 +12184,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.34,
    "t_2r": 8.04,
-   "t_edge_2r": 0.96,
+   "t_edge_2r": 4.66,
    "n_2r": 4416,
    "win_rate_2r": 0.1556,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.340 · t 8.04 · n 4416. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.340 · t 8.04 · n 4416. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 0.96
   },
   {
    "id": "AS-CN-FML-02",
@@ -12325,14 +12390,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.477,
    "t_2r": 8.51,
-   "t_edge_2r": 1.83,
+   "t_edge_2r": 4.22,
    "n_2r": 4520,
    "win_rate_2r": 0.1726,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.477 · t 8.51 · n 4520. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.477 · t 8.51 · n 4520. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.83
   },
   {
    "id": "AS-JP-DAY-01",
@@ -12533,14 +12599,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.326,
    "t_2r": 9.86,
-   "t_edge_2r": -0.54,
+   "t_edge_2r": -3.14,
    "n_2r": 6855,
    "win_rate_2r": 0.1847,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.326 · t 9.86 · n 6855. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.326 · t 9.86 · n 6855. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -0.54
   },
   {
    "id": "WILD-PSAR-ENTRY-01",
@@ -12679,14 +12746,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.413,
    "t_2r": 7.41,
-   "t_edge_2r": 0.8,
+   "t_edge_2r": 2.31,
    "n_2r": 3279,
    "win_rate_2r": 0.1812,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.413 · t 7.41 · n 3279. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.413 · t 7.41 · n 3279. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 0.8
   },
   {
    "id": "ONEIL-BASEDEPTH-01",
@@ -12866,13 +12934,14 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 2.08,
    "t_2r": 3.92,
-   "t_edge_2r": 2.32,
+   "t_edge_2r": 2.67,
    "n_2r": 278,
    "win_rate_2r": 0.1727,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 2.080 · t 3.92 · n 278) بس t فوق أرضية البول (t_edge 2.32) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 2.080 · t 3.92 · n 278) بس t فوق أرضية البول (t_edge 2.32) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية.",
+   "t_edge_2r_was": 2.32
   },
   {
    "id": "ONEIL-FLAT-01",
@@ -13051,12 +13120,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 1.597,
    "t_2r": 6.14,
-   "t_edge_2r": 3.38,
+   "t_edge_2r": 4.07,
    "n_2r": 594,
    "win_rate_2r": 0.1801,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 3.38
   },
   {
    "id": "harmonic_gartley",
@@ -13184,12 +13254,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 2.207,
    "t_2r": 1.01,
-   "t_edge_2r": 0.57,
+   "t_edge_2r": 0.65,
    "n_2r": 59,
    "win_rate_2r": 0.2712,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": "not_measurable",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 0.57
   },
   {
    "id": "harmonic_bat",
@@ -13322,7 +13393,7 @@
    "win_rate_2r": null,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "few_trades",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 0.000 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -13452,12 +13523,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": -0.581,
    "t_2r": -0.41,
-   "t_edge_2r": -0.64,
+   "t_edge_2r": -0.44,
    "n_2r": 48,
    "win_rate_2r": 0.1875,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": "not_measurable",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": -0.64
   },
   {
    "id": "harmonic_crab",
@@ -13589,7 +13661,7 @@
    "win_rate_2r": null,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "few_trades",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 0.000 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -13724,7 +13796,7 @@
    "win_rate_2r": null,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "few_trades",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 0.000 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -13859,7 +13931,7 @@
    "win_rate_2r": null,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "few_trades",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 0.000 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -13994,7 +14066,7 @@
    "win_rate_2r": 0.2667,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": "not_measurable",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)"
   },
   {
    "id": "harmonic_five0",
@@ -14127,7 +14199,7 @@
    "win_rate_2r": null,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)"
   },
   {
    "id": "darvas_box",
@@ -14336,12 +14408,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 1.599,
    "t_2r": 6.25,
-   "t_edge_2r": 3.46,
+   "t_edge_2r": 4.16,
    "n_2r": 699,
    "win_rate_2r": 0.176,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 3.46
   },
   {
    "id": "nr7_breakout",
@@ -14478,14 +14551,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.609,
    "t_2r": 9.19,
-   "t_edge_2r": 2.42,
+   "t_edge_2r": 4.35,
    "n_2r": 3033,
    "win_rate_2r": 0.1774,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.609 · t 9.19 · n 3033. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.609 · t 9.19 · n 3033. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 2.42
   },
   {
    "id": "turtle_soup",
@@ -14618,14 +14692,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": -0.412,
    "t_2r": 1.73,
-   "t_edge_2r": -5.14,
+   "t_edge_2r": -3.11,
    "n_2r": 2197,
    "win_rate_2r": 0.178,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "fail",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.412 · t 1.73 · n 2197. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.412 · t 1.73 · n 2197. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -5.14
   },
   {
    "id": "two_b_reversal",
@@ -14759,14 +14834,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.073,
    "t_2r": 6.28,
-   "t_edge_2r": -1.04,
+   "t_edge_2r": 0.39,
    "n_2r": 2546,
    "win_rate_2r": 0.1493,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.073 · t 6.28 · n 2546. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.073 · t 6.28 · n 2546. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -1.04
   },
   {
    "id": "island_reversal",
@@ -14905,7 +14981,7 @@
    "win_rate_2r": null,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)"
   },
   {
    "id": "elliott_impulse",
@@ -15057,14 +15133,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 1.091,
    "t_2r": 7.5,
-   "t_edge_2r": 3.25,
+   "t_edge_2r": 4.32,
    "n_2r": 1370,
    "win_rate_2r": 0.173,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "pass_250_only",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=pass · edge 1.091 · t 7.50 · n 1370. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=pass · edge 1.091 · t 7.50 · n 1370. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 3.25
   },
   {
    "id": "elliott_zigzag_abc",
@@ -15197,12 +15274,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": -1.131,
    "t_2r": -0.08,
-   "t_edge_2r": -0.57,
+   "t_edge_2r": -0.46,
    "n_2r": 76,
    "win_rate_2r": 0.1184,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": "not_measurable",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": -0.57
   },
   {
    "id": "WILD_RTS_HBOP",
@@ -15387,14 +15465,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.584,
    "t_2r": 7.9,
-   "t_edge_2r": 2.32,
+   "t_edge_2r": 4.31,
    "n_2r": 2556,
    "win_rate_2r": 0.1753,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.584 · t 7.90 · n 2556. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.584 · t 7.90 · n 2556. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 2.32
   },
   {
    "id": "ICT-BOS-01",
@@ -15627,14 +15706,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.653,
    "t_2r": 10.11,
-   "t_edge_2r": 3.0,
+   "t_edge_2r": 5.11,
    "n_2r": 3337,
    "win_rate_2r": 0.1675,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.653 · t 10.11 · n 3337. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.653 · t 10.11 · n 3337. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 3.0
   },
   {
    "id": "ICT-CHOCH-01",
@@ -15857,14 +15937,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.587,
    "t_2r": 7.53,
-   "t_edge_2r": 1.97,
+   "t_edge_2r": 3.65,
    "n_2r": 2297,
    "win_rate_2r": 0.1628,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.587 · t 7.53 · n 2297. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.587 · t 7.53 · n 2297. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.97
   },
   {
    "id": "ICT-SWEEP-01",
@@ -16072,14 +16153,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": -0.344,
    "t_2r": 2.69,
-   "t_edge_2r": -4.71,
+   "t_edge_2r": -2.64,
    "n_2r": 2916,
    "win_rate_2r": 0.1687,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "below_random",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.344 · t 2.69 · n 2916. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.344 · t 2.69 · n 2916. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -4.71
   },
   {
    "id": "ICT-FVG-01",
@@ -16297,14 +16379,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.325,
    "t_2r": 6.74,
-   "t_edge_2r": 0.89,
+   "t_edge_2r": 5.26,
    "n_2r": 3330,
    "win_rate_2r": 0.1571,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.325 · t 6.74 · n 3330. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.325 · t 6.74 · n 3330. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 0.89
   },
   {
    "id": "ICT-OB-01",
@@ -16552,12 +16635,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 2.22,
    "t_2r": 16.91,
-   "t_edge_2r": 10.94,
+   "t_edge_2r": 12.45,
    "n_2r": 3062,
    "win_rate_2r": 0.256,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 10.94
   },
   {
    "id": "ICT-MIT-01",
@@ -16799,12 +16883,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 2.711,
    "t_2r": 20.24,
-   "t_edge_2r": 14.35,
+   "t_edge_2r": 15.94,
    "n_2r": 3069,
    "win_rate_2r": 0.305,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 14.35
   },
   {
    "id": "ICT-PD-01",
@@ -17015,14 +17100,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": -0.046,
    "t_2r": 4.27,
-   "t_edge_2r": -2.12,
+   "t_edge_2r": -0.31,
    "n_2r": 2242,
    "win_rate_2r": 0.1757,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.046 · t 4.27 · n 2242. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.046 · t 4.27 · n 2242. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -2.12
   },
   {
    "id": "CMB-01",
@@ -17157,7 +17243,7 @@
    "win_rate_2r": null,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "few_trades",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 0.000 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -17300,14 +17386,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 1.725,
    "t_2r": 1.33,
-   "t_edge_2r": 0.42,
+   "t_edge_2r": 0.5,
    "n_2r": 117,
    "win_rate_2r": 0.2137,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": "not_measurable",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "t_low",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 1.725 · t 1.33 · n 117. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 1.725 · t 1.33 · n 117. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 0.42
   },
   {
    "id": "CMB-03",
@@ -17446,7 +17533,7 @@
    "win_rate_2r": null,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "few_trades",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 0.000 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -17587,7 +17674,7 @@
    "win_rate_2r": null,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "few_trades",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 0.000 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -17715,12 +17802,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 2.209,
    "t_2r": 0.11,
-   "t_edge_2r": -0.99,
+   "t_edge_2r": null,
    "n_2r": 85,
    "win_rate_2r": 0.2118,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": "not_measurable",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": -0.99
   },
   {
    "id": "CMB-06",
@@ -17860,12 +17948,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 3.646,
    "t_2r": 3.37,
-   "t_edge_2r": 2.53,
+   "t_edge_2r": 2.73,
    "n_2r": 125,
    "win_rate_2r": 0.28,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": "not_measurable",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 2.53
   },
   {
    "id": "tbot",
@@ -17969,14 +18058,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.881,
    "t_2r": 5.52,
-   "t_edge_2r": 1.85,
+   "t_edge_2r": 2.67,
    "n_2r": 954,
    "win_rate_2r": 0.1782,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.881 · t 5.52 · n 954. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.881 · t 5.52 · n 954. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.85
   },
   {
    "id": "donchian_20",
@@ -18080,12 +18170,15 @@
    "tier_reason_ar": "تكرار مؤكد بالأرقام (n · edge · t متطابقة) — متشال من العدّ، ومفضلش محسوب في أي عدّاد نجاح.",
    "edge_2r_pct": 1.356,
    "t_2r": 6.85,
-   "t_edge_2r": 3.49,
+   "t_edge_2r": 4.36,
    "n_2r": 954,
    "win_rate_2r": 0.1709,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "canonical_id": "MUR-DONCH-01",
+   "alias_of": "MUR-DONCH-01",
+   "t_edge_2r_was": 3.49
   },
   {
    "id": "dbot",
@@ -18225,14 +18318,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.946,
    "t_2r": 3.06,
-   "t_edge_2r": 1.11,
+   "t_edge_2r": 1.55,
    "n_2r": 281,
    "win_rate_2r": 0.1495,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "fail",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.946 · t 3.06 · n 281. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.946 · t 3.06 · n 281. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.11
   },
   {
    "id": "ihs",
@@ -18332,7 +18426,7 @@
    "win_rate_2r": null,
    "verdict_2r": "blocked_perf",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "not_measurable",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=blocked_perf · edge 0.000 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -18451,7 +18545,7 @@
    "win_rate_2r": null,
    "verdict_2r": "blocked_perf",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)"
   },
   {
    "id": "pennant",
@@ -18599,10 +18693,11 @@
    "n_2r": 719,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_reason_ar": "حافة 2R أقل من ١٪ على قياس المنشور (edge 0.519 · t 5.68 · n 719) — مش معدّية، ومتشالة من أي تاب.",
-   "t_edge_2r": 2.26,
-   "win_rate_2r": 0.1419
+   "t_edge_2r": 3.44,
+   "win_rate_2r": 0.1419,
+   "t_edge_2r_was": 2.26
   },
   {
    "id": "symtri",
@@ -18728,7 +18823,7 @@
    "win_rate_2r": null,
    "verdict_2r": "blocked_perf",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "fail",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=blocked_perf · edge 0.000 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -18883,7 +18978,7 @@
    "win_rate_2r": null,
    "verdict_2r": "blocked_perf",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=blocked_perf · edge 0.000 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -18984,7 +19079,7 @@
    "win_rate_2r": null,
    "verdict_2r": "blocked_perf",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_below",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=blocked_perf · edge 0.000 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -19054,14 +19149,15 @@
    "not_measured_ar": "مش مقاسة على أفق — مفيش حكم في horizon-verdicts. can_trigger_tab زي ما هي من غير تطبيق حكم.",
    "edge_2r_pct": 3.104,
    "t_2r": 2.39,
-   "t_edge_2r": 1.55,
+   "t_edge_2r": 1.7,
    "n_2r": 143,
    "win_rate_2r": 0.2308,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": "not_measurable",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 3.104 · t 2.39 · n 143. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 3.104 · t 2.39 · n 143. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.55
   },
   {
    "id": "EM-RES-THIRD-01",
@@ -19149,14 +19245,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 2.137,
    "t_2r": 3.03,
-   "t_edge_2r": 1.71,
+   "t_edge_2r": 1.96,
    "n_2r": 194,
    "win_rate_2r": 0.1856,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 2.137 · t 3.03 · n 194. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 2.137 · t 3.03 · n 194. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.71
   },
   {
    "id": "MUR-TAC-03",
@@ -19238,14 +19335,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 2.139,
    "t_2r": 3.25,
-   "t_edge_2r": 1.8,
+   "t_edge_2r": 2.06,
    "n_2r": 233,
    "win_rate_2r": 0.1803,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 2.139 · t 3.25 · n 233. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 2.139 · t 3.25 · n 233. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.8
   },
   {
    "id": "BULK-CWH-ID-01",
@@ -19331,14 +19429,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.448,
    "t_2r": 3.01,
-   "t_edge_2r": 0.74,
+   "t_edge_2r": 1.86,
    "n_2r": 271,
    "win_rate_2r": 0.1439,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "below_random",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.448 · t 3.01 · n 271. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.448 · t 3.01 · n 271. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 0.74
   },
   {
    "id": "BULK-SCUP-ID-01",
@@ -19424,14 +19523,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.289,
    "t_2r": 3.84,
-   "t_edge_2r": -0.27,
+   "t_edge_2r": -4.11,
    "n_2r": 1238,
    "win_rate_2r": 0.1292,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "below_random",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.289 · t 3.84 · n 1238. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.289 · t 3.84 · n 1238. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -0.27
   },
   {
    "id": "TURTLE-S1-FAILSAFE-01",
@@ -19522,7 +19622,7 @@
    "win_rate_2r": null,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": "not_measurable",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 6.617 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -19606,12 +19706,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 1.356,
    "t_2r": 6.85,
-   "t_edge_2r": 3.49,
+   "t_edge_2r": 4.36,
    "n_2r": 954,
    "win_rate_2r": 0.1709,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 3.49
   },
   {
    "id": "BULK-PIPEB-ID-01",
@@ -19697,14 +19798,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": -1.089,
    "t_2r": -0.17,
-   "t_edge_2r": -3.78,
+   "t_edge_2r": -3.03,
    "n_2r": 625,
    "win_rate_2r": 0.1392,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "fail",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -1.089 · t -0.17 · n 625. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -1.089 · t -0.17 · n 625. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -3.78
   },
   {
    "id": "MUR-TRI-03",
@@ -19792,12 +19894,13 @@
    "tier_reason_ar": "تكرار مؤكد بالأرقام (n · edge · t متطابقة) — متشال من العدّ، ومفضلش محسوب في أي عدّاد نجاح.",
    "edge_2r_pct": 0.507,
    "t_2r": 2.6,
-   "t_edge_2r": -0.17,
+   "t_edge_2r": -0.36,
    "n_2r": 407,
    "win_rate_2r": 0.14,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": -0.17
   },
   {
    "id": "MUR-PF-04",
@@ -19878,12 +19981,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 1.278,
    "t_2r": 6.96,
-   "t_edge_2r": 3.34,
+   "t_edge_2r": 4.23,
    "n_2r": 1044,
    "win_rate_2r": 0.2011,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 3.34
   },
   {
    "id": "BULK-CWH-UP-01",
@@ -19972,7 +20076,7 @@
    "win_rate_2r": null,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "few_trades",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 0.000 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -20063,7 +20167,7 @@
    "win_rate_2r": null,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "few_trades",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 0.000 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -20149,14 +20253,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": -0.446,
    "t_2r": 0.54,
-   "t_edge_2r": -2.28,
+   "t_edge_2r": -1.42,
    "n_2r": 211,
    "win_rate_2r": 0.1374,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "fail",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.446 · t 0.54 · n 211. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.446 · t 0.54 · n 211. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -2.28
   },
   {
    "id": "BULK-ICUP-DOWN-01",
@@ -20245,7 +20350,7 @@
    "win_rate_2r": null,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "few_trades",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 0.000 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -20336,7 +20441,7 @@
    "win_rate_2r": null,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "few_trades",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 0.000 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -20422,12 +20527,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 1.086,
    "t_2r": 0.38,
-   "t_edge_2r": -0.09,
+   "t_edge_2r": null,
    "n_2r": 49,
    "win_rate_2r": 0.1429,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": "not_measurable",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": -0.09
   },
   {
    "id": "BULK-SCUPI-01",
@@ -20516,7 +20622,7 @@
    "win_rate_2r": null,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "few_trades",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 0.000 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -20607,7 +20713,7 @@
    "win_rate_2r": null,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "few_trades",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 0.000 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -20693,14 +20799,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 1.093,
    "t_2r": 1.36,
-   "t_edge_2r": 0.11,
+   "t_edge_2r": 0.15,
    "n_2r": 120,
    "win_rate_2r": 0.1417,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": "not_measurable",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "t_low",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 1.093 · t 1.36 · n 120. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 1.093 · t 1.36 · n 120. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 0.11
   },
   {
    "id": "TURTLE-S2-ENTRY-01",
@@ -20801,13 +20908,14 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 1.191,
    "t_2r": 4.99,
-   "t_edge_2r": 1.95,
+   "t_edge_2r": 2.52,
    "n_2r": 768,
    "win_rate_2r": 0.1719,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.191 · t 4.99 · n 768) بس t فوق أرضية البول (t_edge 1.95) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.191 · t 4.99 · n 768) بس t فوق أرضية البول (t_edge 1.95) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية.",
+   "t_edge_2r_was": 1.95
   },
   {
    "id": "BULK-AT-UP-01",
@@ -20904,14 +21012,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.507,
    "t_2r": 2.6,
-   "t_edge_2r": -0.17,
+   "t_edge_2r": -0.36,
    "n_2r": 407,
    "win_rate_2r": 0.14,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.507 · t 2.60 · n 407. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.507 · t 2.60 · n 407. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -0.17
   },
   {
    "id": "BULK-AT-DOWN-01",
@@ -20996,14 +21105,15 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": -0.985,
    "t_2r": -0.25,
-   "t_edge_2r": -3.8,
+   "t_edge_2r": -2.98,
    "n_2r": 480,
    "win_rate_2r": 0.1417,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "fail",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.985 · t -0.25 · n 480. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge -0.985 · t -0.25 · n 480. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": -3.8
   },
   {
    "id": "BULK-PIPEB-UP-01",
@@ -21088,12 +21198,13 @@
    "school_source": "rule-taxonomy",
    "edge_2r_pct": 0.154,
    "t_2r": 0.69,
-   "t_edge_2r": -0.62,
+   "t_edge_2r": 0.82,
    "n_2r": 110,
    "win_rate_2r": 0.1818,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": "not_measurable",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": -0.62
   },
   {
    "id": "AS-JP-SAK-01",
@@ -21151,7 +21262,7 @@
    "win_rate_2r": null,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "no_signals",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 0.000 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -21211,7 +21322,7 @@
    "win_rate_2r": null,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "no_signals",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 0.000 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -21272,7 +21383,7 @@
    "win_rate_2r": null,
    "verdict_2r": "blocked_perf",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)"
   },
   {
    "id": "GANN-NARROW-01",
@@ -21378,10 +21489,11 @@
    "n_2r": 1153,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_reason_ar": "حافة 2R أقل من ١٪ على قياس المنشور (edge 0.417 · t 6.08 · n 1153) — مش معدّية، ومتشالة من أي تاب.",
-   "t_edge_2r": 1.68,
-   "win_rate_2r": 0.1492
+   "t_edge_2r": 2.77,
+   "win_rate_2r": 0.1492,
+   "t_edge_2r_was": 1.68
   },
   {
    "id": "MUR-BB-01",
@@ -21467,10 +21579,11 @@
    "n_2r": 637,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_reason_ar": "حافة 2R أقل من ١٪ على قياس المنشور (edge 0.394 · t 4.76 · n 637) — مش معدّية، ومتشالة من أي تاب.",
-   "t_edge_2r": 1.64,
-   "win_rate_2r": 0.2527
+   "t_edge_2r": 2.76,
+   "win_rate_2r": 0.2527,
+   "t_edge_2r_was": 1.64
   },
   {
    "id": "SY-DONCHIAN-100-BREAK",
@@ -21549,14 +21662,15 @@
    "school": "CHART_PATTERNS",
    "edge_2r_pct": 2.707,
    "t_2r": 2.35,
-   "t_edge_2r": 1.24,
+   "t_edge_2r": 1.38,
    "n_2r": 151,
    "win_rate_2r": 0.1987,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 2.707 · t 2.35 · n 151. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 2.707 · t 2.35 · n 151. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.24
   },
   {
    "id": "SY-VLQ_RVOL_BREAK_50D",
@@ -21635,14 +21749,15 @@
    "school": "VOLUME_FLOW",
    "edge_2r_pct": 2.001,
    "t_2r": 2.52,
-   "t_edge_2r": 1.53,
+   "t_edge_2r": 1.77,
    "n_2r": 191,
    "win_rate_2r": 0.1885,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 2.001 · t 2.52 · n 191. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 2.001 · t 2.52 · n 191. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.53
   },
   {
    "id": "SY-MTF_BREAK_20_50_CONFLUENCE",
@@ -21719,12 +21834,13 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 1.887,
    "t_2r": 6.58,
-   "t_edge_2r": 4.05,
+   "t_edge_2r": 4.73,
    "n_2r": 649,
    "win_rate_2r": 0.1818,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 4.05
   },
   {
    "id": "SY-BREAKOUT-CLOSE-TOP-QUARTER",
@@ -21740,7 +21856,7 @@
    "atr_mode": null,
    "active": true,
    "recommends": true,
-   "tier": "pass_edge_low_t",
+   "tier": "measured_pass",
    "tier_ar": "مقاسة ومعدّية",
    "gate": "pass",
    "reference_verdict": "pass",
@@ -21761,7 +21877,7 @@
    "geometry_note_ar": "الهندسة اللي اتقاس بيها في المرجع: دخول فتحة الشمعة التالية · وقف swing low(11) − 0.25×ATR · سقف ١٢٪ · خروج ١٠ جلسات",
    "note_ar": "مضافة في v105 من دفعة 914 (قياس عالمي على نفس البانل والهارنس).",
    "recommend_reason_ar": null,
-   "can_trigger_tab": false,
+   "can_trigger_tab": true,
    "can_trigger_reason_ar": null,
    "haircut_pct": null,
    "haircut_source": null,
@@ -21801,13 +21917,14 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 1.404,
    "t_2r": 5.38,
-   "t_edge_2r": 2.88,
+   "t_edge_2r": 3.57,
    "n_2r": 567,
    "win_rate_2r": 0.1675,
    "verdict_2r": "pass",
-   "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.404 · t 5.38 · n 567) بس t فوق أرضية البول (t_edge 2.88) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "verdict_2r_on_t_edge": "pass",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "التصنيف من 2R على بول ٠٫٨٥٥: verdict_2r=pass · on_t_edge=pass · edge 1.404 · t_edge 3.57 (كان 2.88 على بول ١٫١٢٥) · n 567.",
+   "t_edge_2r_was": 2.88
   },
   {
    "id": "VS-ATR-EXPANSION-BREAKOUT",
@@ -21884,13 +22001,14 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 1.423,
    "t_2r": 3.93,
-   "t_edge_2r": 1.83,
+   "t_edge_2r": 2.26,
    "n_2r": 414,
    "win_rate_2r": 0.1836,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.423 · t 3.93 · n 414) بس t فوق أرضية البول (t_edge 1.83) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.423 · t 3.93 · n 414) بس t فوق أرضية البول (t_edge 1.83) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية.",
+   "t_edge_2r_was": 1.83
   },
   {
    "id": "SY-REGRESSION-CHANNEL-UPPER-BREAK",
@@ -21967,12 +22085,13 @@
    "school": "CHART_PATTERNS",
    "edge_2r_pct": 1.647,
    "t_2r": 6.26,
-   "t_edge_2r": 3.5,
+   "t_edge_2r": 4.19,
    "n_2r": 690,
    "win_rate_2r": 0.2087,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 3.5
   },
   {
    "id": "SY-ONEIL-BREAKOUT-VOLUME",
@@ -22049,13 +22168,14 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 1.403,
    "t_2r": 3.86,
-   "t_edge_2r": 1.72,
+   "t_edge_2r": 2.13,
    "n_2r": 381,
    "win_rate_2r": 0.1759,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.403 · t 3.86 · n 381) بس t فوق أرضية البول (t_edge 1.72) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.403 · t 3.86 · n 381) بس t فوق أرضية البول (t_edge 1.72) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية.",
+   "t_edge_2r_was": 1.72
   },
   {
    "id": "SY-DOW_HH_HL_BREAK_CONFIRM",
@@ -22071,7 +22191,7 @@
    "atr_mode": "rma14_code",
    "active": true,
    "recommends": true,
-   "tier": "pass_edge_low_t",
+   "tier": "measured_pass",
    "tier_ar": "مقاسة ومعدّية",
    "gate": "pass",
    "reference_verdict": "pass",
@@ -22092,7 +22212,7 @@
    "geometry_note_ar": "الهندسة اللي اتقاس بيها في المرجع: دخول فتحة الشمعة التالية · وقف swing low(11) − 0.25×ATR · سقف ١٢٪ · خروج ١٠ جلسات",
    "note_ar": "مضافة في v105 من دفعة 914 (قياس عالمي على نفس البانل والهارنس).",
    "recommend_reason_ar": null,
-   "can_trigger_tab": false,
+   "can_trigger_tab": true,
    "can_trigger_reason_ar": null,
    "haircut_pct": null,
    "haircut_source": null,
@@ -22132,13 +22252,14 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 1.517,
    "t_2r": 4.86,
-   "t_edge_2r": 2.72,
+   "t_edge_2r": 3.31,
    "n_2r": 354,
    "win_rate_2r": 0.1751,
    "verdict_2r": "pass",
-   "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.517 · t 4.86 · n 354) بس t فوق أرضية البول (t_edge 2.72) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "verdict_2r_on_t_edge": "pass",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "التصنيف من 2R على بول ٠٫٨٥٥: verdict_2r=pass · on_t_edge=pass · edge 1.517 · t_edge 3.31 (كان 2.72 على بول ١٫١٢٥) · n 354.",
+   "t_edge_2r_was": 2.72
   },
   {
    "id": "SY-TURTLE-FILTER-LAST-BREAKOUT",
@@ -22215,12 +22336,13 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 1.36,
    "t_2r": 6.37,
-   "t_edge_2r": 3.24,
+   "t_edge_2r": 4.04,
    "n_2r": 776,
    "win_rate_2r": 0.1727,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 3.24
   },
   {
    "id": "SY-STRUCT_RANGE_BREAK_20",
@@ -22297,13 +22419,14 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 1.313,
    "t_2r": 5.21,
-   "t_edge_2r": 2.25,
+   "t_edge_2r": 2.83,
    "n_2r": 614,
    "win_rate_2r": 0.1678,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.313 · t 5.21 · n 614) بس t فوق أرضية البول (t_edge 2.25) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.313 · t 5.21 · n 614) بس t فوق أرضية البول (t_edge 2.25) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية.",
+   "t_edge_2r_was": 2.25
   },
   {
    "id": "SY-VLQ_VAP_VAH_BREAK",
@@ -22380,12 +22503,13 @@
    "school": "VOLUME_PROFILE",
    "edge_2r_pct": 1.198,
    "t_2r": 7.64,
-   "t_edge_2r": 3.59,
+   "t_edge_2r": 4.63,
    "n_2r": 1291,
    "win_rate_2r": 0.1875,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 3.59
   },
   {
    "id": "SY-DOW_LINE_BREAKOUT",
@@ -22462,14 +22586,15 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 1.094,
    "t_2r": 3.25,
-   "t_edge_2r": 0.86,
+   "t_edge_2r": 1.14,
    "n_2r": 291,
    "win_rate_2r": 0.1684,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 1.094 · t 3.25 · n 291. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 1.094 · t 3.25 · n 291. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 0.86
   },
   {
    "id": "VS-BB-BREAKOUT-UPPER",
@@ -22485,7 +22610,7 @@
    "atr_mode": null,
    "active": true,
    "recommends": true,
-   "tier": "pass_edge_low_t",
+   "tier": "measured_pass",
    "tier_ar": "مقاسة ومعدّية",
    "gate": "pass",
    "reference_verdict": "pass",
@@ -22506,7 +22631,7 @@
    "geometry_note_ar": "الهندسة اللي اتقاس بيها في المرجع: دخول فتحة الشمعة التالية · وقف swing low(11) − 0.25×ATR · سقف ١٢٪ · خروج ١٠ جلسات",
    "note_ar": "مضافة في v105 من دفعة 914 (قياس عالمي على نفس البانل والهارنس).",
    "recommend_reason_ar": null,
-   "can_trigger_tab": false,
+   "can_trigger_tab": true,
    "can_trigger_reason_ar": null,
    "haircut_pct": null,
    "haircut_source": null,
@@ -22546,13 +22671,14 @@
    "school": "MOVING_AVERAGE",
    "edge_2r_pct": 1.046,
    "t_2r": 6.23,
-   "t_edge_2r": 2.78,
+   "t_edge_2r": 3.75,
    "n_2r": 917,
    "win_rate_2r": 0.1788,
    "verdict_2r": "pass",
-   "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.046 · t 6.23 · n 917) بس t فوق أرضية البول (t_edge 2.78) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "verdict_2r_on_t_edge": "pass",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "التصنيف من 2R على بول ٠٫٨٥٥: verdict_2r=pass · on_t_edge=pass · edge 1.046 · t_edge 3.75 (كان 2.78 على بول ١٫١٢٥) · n 917.",
+   "t_edge_2r_was": 2.78
   },
   {
    "id": "SY-KELTNER-UPPER-BREAK",
@@ -22629,14 +22755,15 @@
    "school": "MOVING_AVERAGE",
    "edge_2r_pct": 0.884,
    "t_2r": 2.83,
-   "t_edge_2r": 0.78,
+   "t_edge_2r": 1.12,
    "n_2r": 370,
    "win_rate_2r": 0.1432,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.884 · t 2.83 · n 370. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.884 · t 2.83 · n 370. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 0.78
   },
   {
    "id": "SY-BOLLINGER-UPPER-BREAK",
@@ -22713,14 +22840,15 @@
    "school": "MOVING_AVERAGE",
    "edge_2r_pct": 0.957,
    "t_2r": 7.46,
-   "t_edge_2r": 3.26,
+   "t_edge_2r": 4.54,
    "n_2r": 1350,
    "win_rate_2r": 0.1778,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.957 · t 7.46 · n 1350. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.957 · t 7.46 · n 1350. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 3.26
   },
   {
    "id": "OW-BREAKOUT_15_SESSION_HIGH",
@@ -22797,14 +22925,15 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 0.952,
    "t_2r": 7.64,
-   "t_edge_2r": 3.18,
+   "t_edge_2r": 4.44,
    "n_2r": 1453,
    "win_rate_2r": 0.1645,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.952 · t 7.64 · n 1453. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.952 · t 7.64 · n 1453. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 3.18
   },
   {
    "id": "SY-VLQ_RVOL_BREAK_20D",
@@ -22820,7 +22949,7 @@
    "atr_mode": "rma14_code",
    "active": true,
    "recommends": true,
-   "tier": "pass_edge_low_t",
+   "tier": "measured_pass",
    "tier_ar": "مقاسة ومعدّية",
    "gate": "pass",
    "reference_verdict": "pass",
@@ -22841,7 +22970,7 @@
    "geometry_note_ar": "الهندسة اللي اتقاس بيها في المرجع: دخول فتحة الشمعة التالية · وقف swing low(11) − 0.25×ATR · سقف ١٢٪ · خروج ١٠ جلسات",
    "note_ar": "مضافة في v105 من دفعة 914 (قياس عالمي على نفس البانل والهارنس).",
    "recommend_reason_ar": null,
-   "can_trigger_tab": false,
+   "can_trigger_tab": true,
    "can_trigger_reason_ar": null,
    "haircut_pct": null,
    "haircut_source": null,
@@ -22881,13 +23010,14 @@
    "school": "VOLUME_FLOW",
    "edge_2r_pct": 1.243,
    "t_2r": 5.81,
-   "t_edge_2r": 2.81,
+   "t_edge_2r": 3.59,
    "n_2r": 734,
    "win_rate_2r": 0.1676,
    "verdict_2r": "pass",
-   "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.243 · t 5.81 · n 734) بس t فوق أرضية البول (t_edge 2.81) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "verdict_2r_on_t_edge": "pass",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "التصنيف من 2R على بول ٠٫٨٥٥: verdict_2r=pass · on_t_edge=pass · edge 1.243 · t_edge 3.59 (كان 2.81 على بول ١٫١٢٥) · n 734.",
+   "t_edge_2r_was": 2.81
   },
   {
    "id": "SY-STRUCT_BREAKER_RETEST",
@@ -22964,14 +23094,15 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 0.942,
    "t_2r": 10.03,
-   "t_edge_2r": 4.32,
+   "t_edge_2r": 6.06,
    "n_2r": 2460,
    "win_rate_2r": 0.1797,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.942 · t 10.03 · n 2460. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.942 · t 10.03 · n 2460. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 4.32
   },
   {
    "id": "PA-SR-RETEST-HOLD",
@@ -23048,14 +23179,15 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 0.931,
    "t_2r": 4.68,
-   "t_edge_2r": 1.11,
+   "t_edge_2r": 1.56,
    "n_2r": 833,
    "win_rate_2r": 0.1489,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.931 · t 4.68 · n 833. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.931 · t 4.68 · n 833. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.11
   },
   {
    "id": "OW-NEXT_RETEST_ENTRY",
@@ -23131,14 +23263,15 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 0.742,
    "t_2r": 5.09,
-   "t_edge_2r": 1.78,
+   "t_edge_2r": 2.8,
    "n_2r": 885,
    "win_rate_2r": 0.1435,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.742 · t 5.09 · n 885. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.742 · t 5.09 · n 885. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.78
   },
   {
    "id": "OW-RADAR_RESISTANCE_3PCT",
@@ -23215,14 +23348,15 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 0.75,
    "t_2r": 10.45,
-   "t_edge_2r": 3.97,
+   "t_edge_2r": 6.2,
    "n_2r": 3219,
    "win_rate_2r": 0.1724,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.750 · t 10.45 · n 3219. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.750 · t 10.45 · n 3219. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 3.97
   },
   {
    "id": "SY-BOUNCE_GAP_DOWN_2",
@@ -23399,12 +23533,13 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 2.441,
    "t_2r": 5.96,
-   "t_edge_2r": 3.86,
+   "t_edge_2r": 4.34,
    "n_2r": 524,
    "win_rate_2r": 0.2328,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 3.86
   },
   {
    "id": "AS-WYCKOFF-DISTRIBUTION",
@@ -23427,7 +23562,7 @@
    "published_threshold": null,
    "required_ar": null,
    "expression_lang": null,
-   "tier": "pass_edge_low_t",
+   "tier": "measured_pass",
    "active_note_ar": null,
    "app_executable": true,
    "pass_ar": null,
@@ -23488,7 +23623,7 @@
    "symbols_today_n": null,
    "symbols_today_session": null,
    "symbols_today_source_ar": null,
-   "can_trigger_tab": false,
+   "can_trigger_tab": true,
    "badge_eligible": null,
    "recommends": true,
    "edges_v8": null,
@@ -23579,13 +23714,14 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 1.436,
    "t_2r": 4.93,
-   "t_edge_2r": 2.6,
+   "t_edge_2r": 3.2,
    "n_2r": 475,
    "win_rate_2r": 0.2442,
    "verdict_2r": "pass",
-   "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.436 · t 4.93 · n 475) بس t فوق أرضية البول (t_edge 2.60) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "verdict_2r_on_t_edge": "pass",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "التصنيف من 2R على بول ٠٫٨٥٥: verdict_2r=pass · on_t_edge=pass · edge 1.436 · t_edge 3.20 (كان 2.60 على بول ١٫١٢٥) · n 475.",
+   "t_edge_2r_was": 2.6
   },
   {
    "id": "SY-PDO_GAP_DOWN_REVERSAL",
@@ -23760,13 +23896,14 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 1.331,
    "t_2r": 4.82,
-   "t_edge_2r": 1.76,
+   "t_edge_2r": 2.21,
    "n_2r": 783,
    "win_rate_2r": 0.212,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.331 · t 4.82 · n 783) بس t فوق أرضية البول (t_edge 1.76) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.331 · t 4.82 · n 783) بس t فوق أرضية البول (t_edge 1.76) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية.",
+   "t_edge_2r_was": 1.76
   },
   {
    "id": "SY-FLAG-PULLBACK-10EMA",
@@ -23941,12 +24078,13 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 1.151,
    "t_2r": 9.3,
-   "t_edge_2r": 4.71,
+   "t_edge_2r": 6.15,
    "n_2r": 1637,
    "win_rate_2r": 0.1918,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 4.71
   },
   {
    "id": "SY-RSI_RANGE_SHIFT_UP_60",
@@ -24121,14 +24259,15 @@
    "school": "MOMENTUM_OSC",
    "edge_2r_pct": 0.841,
    "t_2r": 5.34,
-   "t_edge_2r": 1.44,
+   "t_edge_2r": 2.12,
    "n_2r": 915,
    "win_rate_2r": 0.1803,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.841 · t 5.34 · n 915. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.841 · t 5.34 · n 915. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.44
   },
   {
    "id": "PA-MARUBOZU-BULL",
@@ -24303,14 +24442,15 @@
    "school": "CANDLE_PATTERNS",
    "edge_2r_pct": 0.95,
    "t_2r": 7.26,
-   "t_edge_2r": 2.91,
+   "t_edge_2r": 4.07,
    "n_2r": 1501,
    "win_rate_2r": 0.1792,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.950 · t 7.26 · n 1501. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.950 · t 7.26 · n 1501. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 2.91
   },
   {
    "id": "AS-CDL-MARUBOZU_BULL",
@@ -24485,14 +24625,15 @@
    "school": "CANDLE_PATTERNS",
    "edge_2r_pct": 0.965,
    "t_2r": 8.43,
-   "t_edge_2r": 3.71,
+   "t_edge_2r": 5.15,
    "n_2r": 1581,
    "win_rate_2r": 0.1803,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.965 · t 8.43 · n 1581. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.965 · t 8.43 · n 1581. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 3.71
   },
   {
    "id": "AS-WYCKOFF-SIGN-OF-STRENGTH",
@@ -24667,13 +24808,14 @@
    "school": "WYCKOFF",
    "edge_2r_pct": 1.093,
    "t_2r": 4.08,
-   "t_edge_2r": 1.74,
+   "t_edge_2r": 2.31,
    "n_2r": 447,
    "win_rate_2r": 0.1678,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.093 · t 4.08 · n 447) بس t فوق أرضية البول (t_edge 1.74) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.093 · t 4.08 · n 447) بس t فوق أرضية البول (t_edge 1.74) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية.",
+   "t_edge_2r_was": 1.74
   },
   {
    "id": "VS-AR-EFFORT-RISE-01",
@@ -24848,13 +24990,14 @@
    "school": "WYCKOFF",
    "edge_2r_pct": 1.045,
    "t_2r": 4.36,
-   "t_edge_2r": 1.91,
+   "t_edge_2r": 2.58,
    "n_2r": 469,
    "win_rate_2r": 0.1535,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.045 · t 4.36 · n 469) بس t فوق أرضية البول (t_edge 1.91) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.045 · t 4.36 · n 469) بس t فوق أرضية البول (t_edge 1.91) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية.",
+   "t_edge_2r_was": 1.91
   },
   {
    "id": "VS-NO-DEMAND-OLD-TOP-01",
@@ -24877,7 +25020,7 @@
    "published_threshold": null,
    "required_ar": null,
    "expression_lang": null,
-   "tier": "pass_edge_low_t",
+   "tier": "measured_pass",
    "active_note_ar": null,
    "app_executable": true,
    "pass_ar": null,
@@ -24938,7 +25081,7 @@
    "symbols_today_n": null,
    "symbols_today_session": null,
    "symbols_today_source_ar": null,
-   "can_trigger_tab": false,
+   "can_trigger_tab": true,
    "badge_eligible": null,
    "recommends": true,
    "edges_v8": null,
@@ -25031,13 +25174,14 @@
    "school": "WYCKOFF",
    "edge_2r_pct": 1.694,
    "t_2r": 5.64,
-   "t_edge_2r": 2.89,
+   "t_edge_2r": 3.44,
    "n_2r": 537,
    "win_rate_2r": 0.1769,
    "verdict_2r": "pass",
-   "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.694 · t 5.64 · n 537) بس t فوق أرضية البول (t_edge 2.89) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "verdict_2r_on_t_edge": "pass",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "التصنيف من 2R على بول ٠٫٨٥٥: verdict_2r=pass · on_t_edge=pass · edge 1.694 · t_edge 3.44 (كان 2.89 على بول ١٫١٢٥) · n 537.",
+   "t_edge_2r_was": 2.89
   },
   {
    "id": "SY-STRUCT_ENGULF_AT_SWING_LOW",
@@ -25212,12 +25356,13 @@
    "school": "CANDLE_PATTERNS",
    "edge_2r_pct": 1.121,
    "t_2r": 8.03,
-   "t_edge_2r": 3.41,
+   "t_edge_2r": 4.49,
    "n_2r": 1529,
    "win_rate_2r": 0.2119,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 3.41
   },
   {
    "id": "SY-MACD_CONTINUATION_ABOVE_ZERO",
@@ -25392,12 +25537,13 @@
    "school": "MOMENTUM_OSC",
    "edge_2r_pct": 1.09,
    "t_2r": 7.49,
-   "t_edge_2r": 3.44,
+   "t_edge_2r": 4.57,
    "n_2r": 1209,
    "win_rate_2r": 0.1919,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 3.44
   },
   {
    "id": "OW-INVERSE_HEAD_SHOULDERS",
@@ -25576,7 +25722,7 @@
    "win_rate_2r": null,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": "not_measurable",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 1.563 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -25736,12 +25882,13 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 1.427,
    "t_2r": 5.85,
-   "t_edge_2r": 3.29,
+   "t_edge_2r": 4.06,
    "n_2r": 597,
    "win_rate_2r": 0.1809,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 3.29
   },
   {
    "id": "SY-RSI14_OVERBOUGHT_70",
@@ -25918,14 +26065,15 @@
    "school": "MOMENTUM_OSC",
    "edge_2r_pct": 1.206,
    "t_2r": 2.86,
-   "t_edge_2r": 1.15,
+   "t_edge_2r": 1.48,
    "n_2r": 282,
    "win_rate_2r": 0.1525,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 1.206 · t 2.86 · n 282. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 1.206 · t 2.86 · n 282. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.15
   },
   {
    "id": "VS-RSI-OVERBOUGHT-14",
@@ -26094,12 +26242,13 @@
    "tier_reason_ar": "تكرار مؤكد بالأرقام (n · edge · t متطابقة) — متشال من العدّ، ومفضلش محسوب في أي عدّاد نجاح.",
    "edge_2r_pct": 1.206,
    "t_2r": 2.86,
-   "t_edge_2r": 1.15,
+   "t_edge_2r": 1.48,
    "n_2r": 282,
    "win_rate_2r": 0.1525,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 1.15
   },
   {
    "id": "SY-MTF_20_AND_50_HIGH_CONFLUENCE",
@@ -26274,13 +26423,14 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 1.918,
    "t_2r": 3.6,
-   "t_edge_2r": 1.94,
+   "t_edge_2r": 2.26,
    "n_2r": 289,
    "win_rate_2r": 0.1765,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.918 · t 3.60 · n 289) بس t فوق أرضية البول (t_edge 1.94) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.918 · t 3.60 · n 289) بس t فوق أرضية البول (t_edge 1.94) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية.",
+   "t_edge_2r_was": 1.94
   },
   {
    "id": "SY-VLQ_VOLT_WIDE_RANGE_THRUST",
@@ -26455,14 +26605,15 @@
    "school": "VOLUME_FLOW",
    "edge_2r_pct": 0.987,
    "t_2r": 6.09,
-   "t_edge_2r": 2.75,
+   "t_edge_2r": 3.79,
    "n_2r": 862,
    "win_rate_2r": 0.1961,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.987 · t 6.09 · n 862. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.987 · t 6.09 · n 862. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 2.75
   },
   {
    "id": "SY-PYRAMID-05ATR-ADD",
@@ -26620,13 +26771,14 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 1.378,
    "t_2r": 4.77,
-   "t_edge_2r": 2.36,
+   "t_edge_2r": 2.94,
    "n_2r": 551,
    "win_rate_2r": 0.167,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.378 · t 4.77 · n 551) بس t فوق أرضية البول (t_edge 2.36) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.378 · t 4.77 · n 551) بس t فوق أرضية البول (t_edge 2.36) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية.",
+   "t_edge_2r_was": 2.36
   },
   {
    "id": "SY-VLQ_RVOL_CLOSE_TOP_DECILE",
@@ -26803,14 +26955,15 @@
    "school": "VOLUME_FLOW",
    "edge_2r_pct": 0.853,
    "t_2r": 4.54,
-   "t_edge_2r": 1.12,
+   "t_edge_2r": 1.64,
    "n_2r": 740,
    "win_rate_2r": 0.1757,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.853 · t 4.54 · n 740. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.853 · t 4.54 · n 740. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.12
   },
   {
    "id": "SY-DOW_NEW_HIGH_WITH_HIGHER_LOW",
@@ -26833,7 +26986,7 @@
    "published_threshold": null,
    "required_ar": null,
    "expression_lang": null,
-   "tier": "pass_edge_low_t",
+   "tier": "measured_pass",
    "active_note_ar": null,
    "app_executable": true,
    "pass_ar": null,
@@ -26894,7 +27047,7 @@
    "symbols_today_n": null,
    "symbols_today_session": null,
    "symbols_today_source_ar": null,
-   "can_trigger_tab": false,
+   "can_trigger_tab": true,
    "badge_eligible": null,
    "recommends": true,
    "edges_v8": null,
@@ -26985,13 +27138,14 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 1.368,
    "t_2r": 4.78,
-   "t_edge_2r": 2.52,
+   "t_edge_2r": 3.14,
    "n_2r": 481,
    "win_rate_2r": 0.158,
    "verdict_2r": "pass",
-   "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.368 · t 4.78 · n 481) بس t فوق أرضية البول (t_edge 2.52) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "verdict_2r_on_t_edge": "pass",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "التصنيف من 2R على بول ٠٫٨٥٥: verdict_2r=pass · on_t_edge=pass · edge 1.368 · t_edge 3.14 (كان 2.52 على بول ١٫١٢٥) · n 481.",
+   "t_edge_2r_was": 2.52
   },
   {
    "id": "SY-KELTNER_BREAKOUT_UPPER",
@@ -27176,12 +27330,13 @@
    "tier_reason_ar": "تكرار مؤكد بالأرقام (n · edge · t متطابقة) — متشال من العدّ، ومفضلش محسوب في أي عدّاد نجاح.",
    "edge_2r_pct": 0.884,
    "t_2r": 2.83,
-   "t_edge_2r": 0.78,
+   "t_edge_2r": 1.12,
    "n_2r": 370,
    "win_rate_2r": 0.1432,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 0.78
   },
   {
    "id": "SY-DOW_DOUBLE_BOTTOM_NECKLINE",
@@ -27356,14 +27511,15 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 0.906,
    "t_2r": 7.11,
-   "t_edge_2r": 3.04,
+   "t_edge_2r": 4.33,
    "n_2r": 1138,
    "win_rate_2r": 0.1749,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.906 · t 7.11 · n 1138. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.906 · t 7.11 · n 1138. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 3.04
   },
   {
    "id": "VS-BB-BAND-WALK-UP",
@@ -27538,13 +27694,14 @@
    "school": "MOVING_AVERAGE",
    "edge_2r_pct": 1.307,
    "t_2r": 4.56,
-   "t_edge_2r": 1.87,
+   "t_edge_2r": 2.36,
    "n_2r": 463,
    "win_rate_2r": 0.1685,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.307 · t 4.56 · n 463) بس t فوق أرضية البول (t_edge 1.87) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.307 · t 4.56 · n 463) بس t فوق أرضية البول (t_edge 1.87) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية.",
+   "t_edge_2r_was": 1.87
   },
   {
    "id": "AS-WRB-AT-RANGE-HIGH",
@@ -27719,12 +27876,13 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 1.074,
    "t_2r": 8.26,
-   "t_edge_2r": 4.14,
+   "t_edge_2r": 5.53,
    "n_2r": 1289,
    "win_rate_2r": 0.1715,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 4.14
   },
   {
    "id": "SY-OB_CONT_BBWALK_ADX",
@@ -27899,13 +28057,14 @@
    "school": "MOVING_AVERAGE",
    "edge_2r_pct": 1.538,
    "t_2r": 3.87,
-   "t_edge_2r": 1.86,
+   "t_edge_2r": 2.26,
    "n_2r": 351,
    "win_rate_2r": 0.1966,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.538 · t 3.87 · n 351) بس t فوق أرضية البول (t_edge 1.86) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.538 · t 3.87 · n 351) بس t فوق أرضية البول (t_edge 1.86) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية.",
+   "t_edge_2r_was": 1.86
   },
   {
    "id": "SY-EMA20-CROSS-EMA50",
@@ -28080,12 +28239,13 @@
    "school": "MOVING_AVERAGE",
    "edge_2r_pct": 1.13,
    "t_2r": 6.48,
-   "t_edge_2r": 3.14,
+   "t_edge_2r": 4.13,
    "n_2r": 699,
    "win_rate_2r": 0.1931,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 3.14
   },
   {
    "id": "SY-OB_CONT_STOCH80_BB_UPPER",
@@ -28260,14 +28420,15 @@
    "school": "MOMENTUM_OSC",
    "edge_2r_pct": 1.08,
    "t_2r": 2.05,
-   "t_edge_2r": 0.54,
+   "t_edge_2r": 0.72,
    "n_2r": 254,
    "win_rate_2r": 0.1457,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 1.080 · t 2.05 · n 254. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 1.080 · t 2.05 · n 254. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 0.54
   },
   {
    "id": "SY-BB_CLOSE_ABOVE_UPPER",
@@ -28442,12 +28603,13 @@
    "school": "MOVING_AVERAGE",
    "edge_2r_pct": 1.169,
    "t_2r": 9.04,
-   "t_edge_2r": 4.19,
+   "t_edge_2r": 5.45,
    "n_2r": 1763,
    "win_rate_2r": 0.1838,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 4.19
   },
   {
    "id": "SY-CCI_CROSS_UP_PLUS100",
@@ -28622,14 +28784,15 @@
    "school": "MOMENTUM_OSC",
    "edge_2r_pct": 0.81,
    "t_2r": 10.06,
-   "t_edge_2r": 3.95,
+   "t_edge_2r": 5.93,
    "n_2r": 2921,
    "win_rate_2r": 0.1784,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.810 · t 10.06 · n 2921. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.810 · t 10.06 · n 2921. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 3.95
   },
   {
    "id": "SY-FIB_EXT_RANGE20_PROJECTION",
@@ -28804,12 +28967,13 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 1.349,
    "t_2r": 6.67,
-   "t_edge_2r": 3.36,
+   "t_edge_2r": 4.2,
    "n_2r": 935,
    "win_rate_2r": 0.1679,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 3.36
   },
   {
    "id": "SY-BB_BANDWALK_UP_2",
@@ -28984,14 +29148,15 @@
    "school": "MOVING_AVERAGE",
    "edge_2r_pct": 0.944,
    "t_2r": 5.16,
-   "t_edge_2r": 1.98,
+   "t_edge_2r": 2.77,
    "n_2r": 743,
    "win_rate_2r": 0.1602,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.944 · t 5.16 · n 743. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.944 · t 5.16 · n 743. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.98
   },
   {
    "id": "SY-VLQ_VOLT_CLOSE_TOP_QUARTER",
@@ -29168,14 +29333,15 @@
    "school": "VOLUME_FLOW",
    "edge_2r_pct": 0.781,
    "t_2r": 6.28,
-   "t_edge_2r": 1.99,
+   "t_edge_2r": 3.04,
    "n_2r": 1296,
    "win_rate_2r": 0.1775,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.781 · t 6.28 · n 1296. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.781 · t 6.28 · n 1296. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.99
   },
   {
    "id": "SY-CLOSE-HIGHEST-20",
@@ -29350,12 +29516,13 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 1.181,
    "t_2r": 10.37,
-   "t_edge_2r": 4.64,
+   "t_edge_2r": 6.02,
    "n_2r": 2366,
    "win_rate_2r": 0.1851,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 4.64
   },
   {
    "id": "SY-FIB-382-PULLBACK",
@@ -29530,14 +29697,15 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 0.983,
    "t_2r": 9.98,
-   "t_edge_2r": 3.77,
+   "t_edge_2r": 5.2,
    "n_2r": 3185,
    "win_rate_2r": 0.1871,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.983 · t 9.98 · n 3185. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.983 · t 9.98 · n 3185. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 3.77
   },
   {
    "id": "SY-RSI_DIVERGENCE_BEAR_20",
@@ -29712,14 +29880,15 @@
    "school": "MOMENTUM_OSC",
    "edge_2r_pct": 2.404,
    "t_2r": 3.31,
-   "t_edge_2r": 2.03,
+   "t_edge_2r": 2.29,
    "n_2r": 156,
    "win_rate_2r": 0.1987,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 2.404 · t 3.31 · n 156. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 2.404 · t 3.31 · n 156. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 2.03
   },
   {
    "id": "SY-SPERANDEO-123",
@@ -29896,12 +30065,13 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 1.892,
    "t_2r": 5.9,
-   "t_edge_2r": 3.55,
+   "t_edge_2r": 4.14,
    "n_2r": 436,
    "win_rate_2r": 0.195,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 3.55
   },
   {
    "id": "SY-BOS-UP",
@@ -30078,14 +30248,15 @@
    "school": "ICT_SMC",
    "edge_2r_pct": 0.795,
    "t_2r": 9.41,
-   "t_edge_2r": 3.39,
+   "t_edge_2r": 5.13,
    "n_2r": 2637,
    "win_rate_2r": 0.1737,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.795 · t 9.41 · n 2637. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.795 · t 9.41 · n 2637. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 3.39
   },
   {
    "id": "OW-DOUBLE_BOTTOM_2PCT",
@@ -30264,7 +30435,7 @@
    "win_rate_2r": null,
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": "not_measurable",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 0.888 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -30442,12 +30613,13 @@
    "school": "ICT_SMC",
    "edge_2r_pct": 1.059,
    "t_2r": 9.44,
-   "t_edge_2r": 4.57,
+   "t_edge_2r": 6.13,
    "n_2r": 1801,
    "win_rate_2r": 0.1771,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 4.57
   },
   {
    "id": "SY-FIBTIME_21_FROM_LOW",
@@ -30622,14 +30794,15 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 0.907,
    "t_2r": 6.51,
-   "t_edge_2r": 2.34,
+   "t_edge_2r": 3.33,
    "n_2r": 878,
    "win_rate_2r": 0.1811,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.907 · t 6.51 · n 878. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.907 · t 6.51 · n 878. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 2.34
   },
   {
    "id": "SY-STRUCT_BOS_UP",
@@ -30804,14 +30977,15 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 0.914,
    "t_2r": 8.1,
-   "t_edge_2r": 3.61,
+   "t_edge_2r": 5.12,
    "n_2r": 1311,
    "win_rate_2r": 0.1701,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.914 · t 8.10 · n 1311. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.914 · t 8.10 · n 1311. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 3.61
   },
   {
    "id": "OW-DISTANCE_1_2PCT",
@@ -30969,14 +31143,15 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 0.794,
    "t_2r": 7.97,
-   "t_edge_2r": 3.37,
+   "t_edge_2r": 5.11,
    "n_2r": 1602,
    "win_rate_2r": 0.1673,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.794 · t 7.97 · n 1602. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.794 · t 7.97 · n 1602. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 3.37
   },
   {
    "id": "SY-OB_CONT_MACD_RSI60",
@@ -31151,12 +31326,13 @@
    "school": "MOMENTUM_OSC",
    "edge_2r_pct": 1.025,
    "t_2r": 8.98,
-   "t_edge_2r": 3.97,
+   "t_edge_2r": 5.39,
    "n_2r": 2631,
    "win_rate_2r": 0.1836,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 3.97
   },
   {
    "id": "SY-FIB_RETR_236_SHALLOW_BOUNCE",
@@ -31331,14 +31507,15 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 0.93,
    "t_2r": 8.46,
-   "t_edge_2r": 3.67,
+   "t_edge_2r": 5.17,
    "n_2r": 1707,
    "win_rate_2r": 0.1816,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.930 · t 8.46 · n 1707. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.930 · t 8.46 · n 1707. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 3.67
   },
   {
    "id": "SY-VLQ_VOLT_PRICE_CONFIRM_3PCT",
@@ -31513,14 +31690,15 @@
    "school": "VOLUME_FLOW",
    "edge_2r_pct": 0.755,
    "t_2r": 6.83,
-   "t_edge_2r": 2.39,
+   "t_edge_2r": 3.72,
    "n_2r": 1670,
    "win_rate_2r": 0.1886,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.755 · t 6.83 · n 1670. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.755 · t 6.83 · n 1670. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 2.39
   },
   {
    "id": "SY-FIB_RETR_382_BOUNCE",
@@ -31695,14 +31873,15 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 0.909,
    "t_2r": 8.48,
-   "t_edge_2r": 3.57,
+   "t_edge_2r": 5.08,
    "n_2r": 2106,
    "win_rate_2r": 0.1985,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.909 · t 8.48 · n 2106. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.909 · t 8.48 · n 2106. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 3.57
   },
   {
    "id": "SY-ELLIOTT_W4_382_NO_OVERLAP",
@@ -31725,7 +31904,7 @@
    "published_threshold": null,
    "required_ar": null,
    "expression_lang": null,
-   "tier": "pass_edge_low_t",
+   "tier": "measured_pass",
    "active_note_ar": null,
    "app_executable": true,
    "pass_ar": null,
@@ -31786,7 +31965,7 @@
    "symbols_today_n": null,
    "symbols_today_session": null,
    "symbols_today_source_ar": null,
-   "can_trigger_tab": false,
+   "can_trigger_tab": true,
    "badge_eligible": null,
    "recommends": true,
    "edges_v8": null,
@@ -31877,13 +32056,14 @@
    "school": "ELLIOTT",
    "edge_2r_pct": 1.133,
    "t_2r": 5.26,
-   "t_edge_2r": 2.29,
+   "t_edge_2r": 3.01,
    "n_2r": 521,
    "win_rate_2r": 0.1612,
    "verdict_2r": "pass",
-   "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
-   "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.133 · t 5.26 · n 521) بس t فوق أرضية البول (t_edge 2.29) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية."
+   "verdict_2r_on_t_edge": "pass",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_reason_ar": "التصنيف من 2R على بول ٠٫٨٥٥: verdict_2r=pass · on_t_edge=pass · edge 1.133 · t_edge 3.01 (كان 2.29 على بول ١٫١٢٥) · n 521.",
+   "t_edge_2r_was": 2.29
   },
   {
    "id": "SY-VLQ_OBV_BEAR_DIV",
@@ -32060,12 +32240,13 @@
    "school": "VOLUME_FLOW",
    "edge_2r_pct": 1.907,
    "t_2r": 5.74,
-   "t_edge_2r": 3.53,
+   "t_edge_2r": 4.11,
    "n_2r": 285,
    "win_rate_2r": 0.2386,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 3.53
   },
   {
    "id": "OW-DISTANCE_0_1PCT",
@@ -32223,14 +32404,15 @@
    "school": "PRICE_ACTION_LEVELS",
    "edge_2r_pct": 0.818,
    "t_2r": 5.55,
-   "t_edge_2r": 1.87,
+   "t_edge_2r": 2.79,
    "n_2r": 1130,
    "win_rate_2r": 0.1549,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.818 · t 5.55 · n 1130. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.818 · t 5.55 · n 1130. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 1.87
   },
   {
    "id": "VS-UPTHRUST-INTO-WEAKNESS-01",
@@ -32405,14 +32587,15 @@
    "school": "WYCKOFF",
    "edge_2r_pct": 0.771,
    "t_2r": 1.94,
-   "t_edge_2r": 0.26,
+   "t_edge_2r": 0.4,
    "n_2r": 273,
    "win_rate_2r": 0.1832,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.771 · t 1.94 · n 273. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=fail · edge 0.771 · t 1.94 · n 273. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy.",
+   "t_edge_2r_was": 0.26
   },
   {
    "id": "r3m",
@@ -32498,11 +32681,12 @@
    "n_2r": 592,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_reason_ar": "حافة موجودة فوق الصفر (edge 1.065 · t 5.00 · n 592) بس t فوق أرضية البول (t_edge 1.93) مش كفاية. مش معدّية ومش فاشلة — حافة وt مش كفاية. مش بتنشر توصية.",
-   "t_edge_2r": 1.93,
+   "t_edge_2r": 2.59,
    "win_rate_2r": 0.1757,
-   "tier_legacy": "fail_edge"
+   "tier_legacy": "fail_edge",
+   "t_edge_2r_was": 1.93
   },
   {
    "id": "belt",
@@ -32588,10 +32772,11 @@
    "n_2r": 2471,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_reason_ar": "حافة 2R أقل من ١٪ على قياس المنشور (edge 0.487 · t 9.48 · n 2471) — مش معدّية، ومتشالة من أي تاب.",
-   "t_edge_2r": 3.4,
-   "win_rate_2r": 0.1841
+   "t_edge_2r": 5.29,
+   "win_rate_2r": 0.1841,
+   "t_edge_2r_was": 3.4
   },
   {
    "id": "sepl",
@@ -32677,10 +32862,11 @@
    "n_2r": 737,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_reason_ar": "حافة 2R أقل من ١٪ على قياس المنشور (edge 0.506 · t 5.12 · n 737) — مش معدّية، ومتشالة من أي تاب.",
-   "t_edge_2r": 1.36,
-   "win_rate_2r": 0.1601
+   "t_edge_2r": 2.09,
+   "win_rate_2r": 0.1601,
+   "t_edge_2r_was": 1.36
   },
   {
    "id": "tou",
@@ -32768,10 +32954,11 @@
    "n_2r": 2239,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_reason_ar": "حافة 2R أقل من ١٪ على قياس المنشور (edge 0.104 · t 8.33 · n 2239) — مش معدّية، ومتشالة من أي تاب.",
-   "t_edge_2r": 1.9,
-   "win_rate_2r": 0.1684
+   "t_edge_2r": 6.83,
+   "win_rate_2r": 0.1684,
+   "t_edge_2r_was": 1.9
   },
   {
    "id": "gdoji",
@@ -32857,10 +33044,11 @@
    "n_2r": 1714,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_reason_ar": "حافة 2R أقل من ١٪ على قياس المنشور (edge 0.139 · t 6.44 · n 1714) — مش معدّية، ومتشالة من أي تاب.",
-   "t_edge_2r": 0.64,
-   "win_rate_2r": 0.1832
+   "t_edge_2r": 1.88,
+   "win_rate_2r": 0.1832,
+   "t_edge_2r_was": 0.64
   },
   {
    "id": "tweez",
@@ -32946,7 +33134,7 @@
    "n_2r": null,
    "verdict_2r": "blocked_perf",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_reason_ar": "القياس محبوس على الأداء (blocked_perf) — مفيش رقم حافة أصلاً، فمينفعش يتقال «حافة أقل من ١٪» ولا «معدّية». مش في أي تاب، والحالة مكتوبة.",
    "t_edge_2r": null,
    "win_rate_2r": null
@@ -33022,7 +33210,7 @@
    "win_rate_2r": null,
    "verdict_2r": "blocked_perf",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "fail",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=blocked_perf · edge 0.000 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -33096,7 +33284,7 @@
    "win_rate_2r": null,
    "verdict_2r": "blocked_perf",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "too_frequent",
    "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=blocked_perf · edge 0.000 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
   },
@@ -33184,12 +33372,13 @@
    "horizon_verdict_geometry_ar": "الأضعف في الهندستين (invalidation)",
    "edge_2r_pct": 1.491,
    "t_2r": 6.0,
-   "t_edge_2r": 3.2,
+   "t_edge_2r": 3.91,
    "n_2r": 600,
    "win_rate_2r": 0.1767,
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "t_edge_2r_was": 3.2
   },
   {
    "name_ar": "قناة صاعدة (تعريف واسع)",
@@ -33279,10 +33468,11 @@
    "n_2r": 1807,
    "verdict_2r": "fail",
    "verdict_2r_on_t_edge": "fail",
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)",
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_reason_ar": "حافة 2R أقل من ١٪ على قياس المنشور (edge 0.199 · t 7.01 · n 1807) — مش معدّية، ومتشالة من أي تاب.",
-   "t_edge_2r": 1.52,
-   "win_rate_2r": 0.1721
+   "t_edge_2r": 3.58,
+   "win_rate_2r": 0.1721,
+   "t_edge_2r_was": 1.52
   },
   {
    "id": "hs",
@@ -33355,7 +33545,7 @@
    "win_rate_2r": null,
    "verdict_2r": "blocked_perf",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)"
   },
   {
    "id": "dtop",
@@ -33428,7 +33618,7 @@
    "win_rate_2r": null,
    "verdict_2r": "blocked_perf",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)"
   },
   {
    "id": "dtri",
@@ -33501,7 +33691,7 @@
    "win_rate_2r": null,
    "verdict_2r": "blocked_perf",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)"
   },
   {
    "id": "fwedge",
@@ -33574,7 +33764,7 @@
    "win_rate_2r": null,
    "verdict_2r": "blocked_perf",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 6b0c1a90fc7290c43a9f6c57a5761ba1 · متولّد 2027-01-02T10:07:52+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)"
   }
  ],
  "legacy_note_ar": "legacy_tier = تصنيف v36 القديم (test_edge_pct بتاع v36). مش معتمد — الحكم الحالي في tier المشتق من m24.",
@@ -33615,7 +33805,7 @@
  "regime_counts_active_scope_ar": "العدّ على القواعد المفردة النشطة (174) — التركيبات مش داخلة لأن مالها تقسيم اتجاه.",
  "definition_class_note_ar": "source = القاعدة زي ما المصدر بيقولها · composite = ركّبناها من مكوّنات ليها مصادر ومكتوبة في components_ar · ours = تعريفنا بلا مصدر. وkind=combo = تركيبة قاعدتين بـAND عدّت تقسيمين خارج العينة، وproven_edge=true للتركيبات بس.",
  "v48_note_ar": "v48: definition_class (source/composite/ours) + 6 تركيبات kind=combo بـproven_edge. القواعد المفردة زي v47.",
- "file_revision": 123,
+ "file_revision": 126,
  "combo_last_fired_session": "2026-12-23",
  "combo_fires_60": 84,
  "combo_sessions_60": 37,
@@ -34003,7 +34193,7 @@
  "v82_note_ar": "v82 = v81 + تفعيل MUR-TRI-03 وMUR-PF-04 بعد وصول _tri و_pnf (md5 a8b6b88f) والتحقق من تنفيذهم على ٤٠ سهم + GANN-NARROW-01 بقت not_implementable بسبب حقيقي + سياسة الوحدات المطلقة.",
  "counters_basis_ar": "كل عدّاد هنا محسوب من صفوف هذا الملف نفسه (tier + duplicate_of + active + recommends) ومجموع التيرات = rules_n = 132 بالـassert.",
  "counters_fixed_ar": "عدادات v82 كانت قديمة على صفوفها: below 9 مقابل 14 صف · negative 69 مقابل 67 · unmeasurable 5 مقابل 6 not_implementable · combo_proven 4 مقابل 6 تعبير مركّب. اتصلحت هنا من الصفوف.",
- "strategy_library_version": 123,
+ "strategy_library_version": 126,
  "changes_v83_ar": "cuph_oniel إصلاح KeyError: 13 · donchian_20 duplicate_of MUR-DONCH-01 · CMB-02/03/04 basis=combo+combo_of · فchan tier=unmeasured · عدادات من الصفوف · v=83.",
  "changes_v84_ar": "شيل fchan · basis=combo لـCMB-01/05/06 · school_ar للـ١٠٨ + unsourced لمسح آسيا · duplicate_of للتؤام غير النشط (BULK-AT-UP/DOWN · TURTLE-S2-ENTRY-01 · BULK-PIPEB-UP-01) · عدادات من الصفوف. · gate_unverified للـ١٠ (بلا تغيير تير) · conflict_ar لـICT-BOS/CHOCH/elliott.",
  "measured_rules": [
@@ -36456,7 +36646,7 @@
  "t_low_n": 2,
  "measured_negative_n": 0,
  "previous_version_md5": "83192726876829b5c5da1b01d4aad267",
- "previous_version": 122,
+ "previous_version": 125,
  "gate_rule_ar": "البوابة نتيجة من المرجع (passed/failed/unverified) — مش محسوبة هنا. صف بلا trades_n وبلا t = unverified، مش pass ومش fail.",
  "recommends_gate_note_ar": "8 توصية من 14 قائمة على صف مرجعي بحافة فقط (بلا n وبلا t): MUR-TAC-03 · BULK-CWH-ID-01 · BULK-SCUP-ID-01 · TURTLE-S1-FAILSAFE-01 · MUR-DONCH-01 · BULK-PIPEB-ID-01 · MUR-TRI-03 · MUR-PF-04",
  "reference_version": "v9.5",
@@ -38669,7 +38859,7 @@
  "v106_source_md5": "40982f12f839664569fd7efb623b62e7",
  "library_md5_source_ar": "library_md5 محسوب من الملف نفسه: md5(json.dumps(المحتوى بعد شيل مفتاح library_md5, sort_keys=True, ensure_ascii=False, separators=(\",\",\":\"))). أي حد يقرا الملف المنشور ويشيل المفتاح ويحسب بنفس الوصفة يطلع نفس الرقم. الرقم ده مش md5 بايتات الملف (مستحيل يحسب نفسه) — هو بصمة المحتوى، والقيمة في الحقل library_md5.",
  "library_md5_restored_ar": "library_md5 رجع في v107 بعد ما اختفى من v93. الحقل كان موجود v74–v92، واتشال، والتابات فضلت بتقارن المكتبة ببصمة مش موجودة.",
- "library_md5": "fabf0cd8682a7e49d184f162305204f9",
+ "library_md5": "80b154d356b461e18d84dca5b7900d8a",
  "v107_source_md5": "0e8072a414355f854123f8c7b34135a4",
  "can_trigger_rule_ar": "can_trigger_tab بيتبع verdict في horizon-verdicts — الحكم في مكان واحد: verdict=tab → True · library/out/suspicious_high/leak_fail/undefined_condition → False مع السبب · قاعدة مش في الملف → قيمتها زي ما هي وnot_measured=true مكتوب.",
  "context_only_rule_ar": "context_only_ar بتتكتب على القواعد اللي ما عدّتش البوابة بس. أي قاعدة عدّت اتشال منها النص في v108، وcontext_only_removed_ar بيقول إنه اتشال وليه.",
@@ -40407,5 +40597,214 @@
   "pass_gated_n": "counts.gate_stricter_old_n",
   "pass_note_ar": "counts.gates_ar"
  },
- "v123_changes_ar": "١) عدّادات البوابات بقت خمسة بأسماء مختلفة وكل واحد رقمه من الصفوف. ٢) الأسماء القديمة (pass_n · gate_pass_n · recommends_n · pass_gated_n · pass_note_ar) بقت null ومعلن استبدالها في deprecated_fields. ٣) causality_excluded_n اتصحح من ٥ إلى 4 (محسوب من الصفوف) مع تفسير الفرق بين ٤ و٢."
+ "v123_changes_ar": "١) عدّادات البوابات بقت خمسة بأسماء مختلفة وكل واحد رقمه من الصفوف. ٢) الأسماء القديمة (pass_n · gate_pass_n · recommends_n · pass_gated_n · pass_note_ar) بقت null ومعلن استبدالها في deprecated_fields. ٣) causality_excluded_n اتصحح من ٥ إلى 4 (محسوب من الصفوف) مع تفسير الفرق بين ٤ و٢.",
+ "canonical_ids": {
+  "rows_n": 2,
+  "rows": [
+   {
+    "alias": "donchian_20",
+    "canonical_id": "MUR-DONCH-01",
+    "in_library": true,
+    "note_ar": "صف في المكتبة اتوسم alias"
+   },
+   {
+    "alias": "OW-BOS_BULLISH",
+    "canonical_id": "MUR-DONCH-01",
+    "in_library": false,
+    "note_ar": "مش في المكتبة — موجود في rule-reference معلّم duplicate"
+   }
+  ],
+  "rule_ar": "قاعدة واحدة = معرّف واحد قانوني. الباقي aliases موسومين، مش صفوف مستقلة، ومش بيتعدوا في أي عدّاد. المعرّف القانوني = اللي بيفير في الفيد المنشور."
+ },
+ "duplicate_candidates_mask": {
+  "rows_n": 2,
+  "rows": [
+   {
+    "signals_n": 13411,
+    "rules": [
+     "AS-JP-SHB-G81",
+     "inside_break"
+    ],
+    "why_ar": "نفس عدد الإشارات بالحرف على نفس البانل — مرشح تكرار بالماسك، محتاج تأكيد المقارنة بالماسك قبل الوسم."
+   },
+   {
+    "signals_n": 90,
+    "rules": [
+     "harmonic_shark",
+     "harmonic_cypher"
+    ],
+    "why_ar": "نفس عدد الإشارات بالحرف على نفس البانل — مرشح تكرار بالماسك، محتاج تأكيد المقارنة بالماسك قبل الوسم."
+   }
+  ],
+  "rule_ar": "مقارنة عدد الإشارات مش مقارنة ماسك. اللي يتأكد بالماسك يتوسم duplicate_of، واللي مايتأكدش يفضل قاعدة مستقلة."
+ },
+ "counts_before_after": {
+  "rows_n": 5,
+  "rows": {
+   "rules_n": {
+    "before": 219,
+    "after": 215,
+    "delta": -4
+   },
+   "duplicate_n": {
+    "before": 4,
+    "after": 0,
+    "delta": -4
+   },
+   "active_n": {
+    "before": 126,
+    "after": 122,
+    "delta": -4
+   },
+   "gate_2r_raw_n": {
+    "before": 59,
+    "after": 58,
+    "delta": -1
+   },
+   "gate_2r_on_t_edge_n": {
+    "before": 32,
+    "after": 31,
+    "delta": -1
+   }
+  },
+  "before": {
+   "rules_n": 219,
+   "measured_pass_n": 29,
+   "pass_edge_low_t_n": 27,
+   "fail_edge_n": 106,
+   "not_measurable_n": 37,
+   "blocked_perf_n": 7,
+   "duplicate_n": 4,
+   "causality_excluded_n": 4,
+   "context_n": 4,
+   "not_implementable_n": 1,
+   "can_trigger_tab_n": 29,
+   "active_n": 126,
+   "gate_2r_raw_n": 59,
+   "gate_2r_on_t_edge_n": 32,
+   "publishable_n": 29
+  },
+  "after": {
+   "rules_n": 215,
+   "measured_pass_n": 29,
+   "pass_edge_low_t_n": 27,
+   "fail_edge_n": 106,
+   "not_measurable_n": 37,
+   "blocked_perf_n": 7,
+   "duplicate_n": 0,
+   "causality_excluded_n": 4,
+   "context_n": 4,
+   "not_implementable_n": 1,
+   "can_trigger_tab_n": 29,
+   "active_n": 122,
+   "gate_2r_raw_n": 58,
+   "gate_2r_on_t_edge_n": 31,
+   "publishable_n": 29
+  },
+  "rule_ar": "كل عدّاد تغيّر بعد شيل الـalias، والفرق مكتوب بالرقم مش بالوصف."
+ },
+ "v124_changes_ar": "١) معرّف قانوني واحد للثلاثي (MUR-DONCH-01) والتانيين aliases (donchian_20 في المكتبة · OW-BOS_BULLISH في rule-reference). ٢) كل عدّاد اتعاد على المعرّفات الفريدة والفرق مكتوب. ٣) 2 مرشح تكرار بالماسك (نفس عدد الإشارات) للتأكيد.",
+ "reclass_2r_v126": {
+  "rows_n": 10,
+  "rows": [
+   {
+    "rule_id": "WEIS-BACKUP-01",
+    "old": "pass_edge_low_t",
+    "new": "measured_pass",
+    "edge_2r_pct": 1.077,
+    "t_edge_2r": 3.68,
+    "t_edge_2r_was": 2.76,
+    "n": 493
+   },
+   {
+    "rule_id": "MURPHY-VOL-01",
+    "old": "pass_edge_low_t",
+    "new": "measured_pass",
+    "edge_2r_pct": 1.167,
+    "t_edge_2r": 3.54,
+    "t_edge_2r_was": 2.72,
+    "n": 481
+   },
+   {
+    "rule_id": "SY-BREAKOUT-CLOSE-TOP-QUARTER",
+    "old": "pass_edge_low_t",
+    "new": "measured_pass",
+    "edge_2r_pct": 1.404,
+    "t_edge_2r": 3.57,
+    "t_edge_2r_was": 2.88,
+    "n": 567
+   },
+   {
+    "rule_id": "SY-DOW_HH_HL_BREAK_CONFIRM",
+    "old": "pass_edge_low_t",
+    "new": "measured_pass",
+    "edge_2r_pct": 1.517,
+    "t_edge_2r": 3.31,
+    "t_edge_2r_was": 2.72,
+    "n": 354
+   },
+   {
+    "rule_id": "VS-BB-BREAKOUT-UPPER",
+    "old": "pass_edge_low_t",
+    "new": "measured_pass",
+    "edge_2r_pct": 1.046,
+    "t_edge_2r": 3.75,
+    "t_edge_2r_was": 2.78,
+    "n": 917
+   },
+   {
+    "rule_id": "SY-VLQ_RVOL_BREAK_20D",
+    "old": "pass_edge_low_t",
+    "new": "measured_pass",
+    "edge_2r_pct": 1.243,
+    "t_edge_2r": 3.59,
+    "t_edge_2r_was": 2.81,
+    "n": 734
+   },
+   {
+    "rule_id": "AS-WYCKOFF-DISTRIBUTION",
+    "old": "pass_edge_low_t",
+    "new": "measured_pass",
+    "edge_2r_pct": 1.436,
+    "t_edge_2r": 3.2,
+    "t_edge_2r_was": 2.6,
+    "n": 475
+   },
+   {
+    "rule_id": "VS-NO-DEMAND-OLD-TOP-01",
+    "old": "pass_edge_low_t",
+    "new": "measured_pass",
+    "edge_2r_pct": 1.694,
+    "t_edge_2r": 3.44,
+    "t_edge_2r_was": 2.89,
+    "n": 537
+   },
+   {
+    "rule_id": "SY-DOW_NEW_HIGH_WITH_HIGHER_LOW",
+    "old": "pass_edge_low_t",
+    "new": "measured_pass",
+    "edge_2r_pct": 1.368,
+    "t_edge_2r": 3.14,
+    "t_edge_2r_was": 2.52,
+    "n": 481
+   },
+   {
+    "rule_id": "SY-ELLIOTT_W4_382_NO_OVERLAP",
+    "old": "pass_edge_low_t",
+    "new": "measured_pass",
+    "edge_2r_pct": 1.133,
+    "t_edge_2r": 3.01,
+    "t_edge_2r_was": 2.29,
+    "n": 521
+   }
+  ],
+  "source_md5": "082870f53619394fc672495bd7d69403",
+  "source_generated_at": "2027-01-02T14:36:53+02:00",
+  "no_rule_left_pass": {
+   "rows_n": 0,
+   "rules": []
+  },
+  "rule_ar": "كل قاعدة اتغيّر تيرها بالاسم والرقم. مفيش قاعدة خرجت من pass — لو حصل، البناء بيفشل."
+ },
+ "v126_changes_ar": "١) t_edge على بول ٠٫٨٥٥: 10 قاعدة اتغيّر تيرها. ٢) measured_pass = 39 (كان 29). ٣) مفيش قاعدة خرجت من pass. ٤) cuph_oniel فضلت fail على t_edge (n 299 → عتبة ٣٫٥ وt 3.43) — العتبة مش هندسها لقاعدة واحدة."
 }

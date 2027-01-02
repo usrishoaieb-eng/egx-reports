@@ -1,0 +1,5386 @@
+{
+ "kind": "rule-taxonomy",
+ "v": 1,
+ "generated_at": "2027-01-02T14:45:29+02:00",
+ "library_file": "strategy-library-2026-12-31-v126.json",
+ "library_md5": "7df64b4a2438e70b1b00ca4df22b69a5",
+ "library_version": 126,
+ "rule_ar": "صف لكل قاعدة: مدرسة واحدة · الأنواع اللي بتنفع فيها · العيلة الوظيفية · المصدر. المدرسة من شرط الدخول (والاسم شرح والـid آخر حاجة)، والأنواع من نص الأفق، واللي مش واضح بياخد null مع سبب مكتوب.",
+ "counts": {
+  "rules": 219,
+  "school_assigned": 218,
+  "school_null": 1,
+  "school_null_ids": [
+   "EM-STOP-RAISE-3PCT-01"
+  ],
+  "school_basis_counts": {
+   "library_field": 212,
+   "from_members": 6,
+   "null": 1
+  },
+  "school_mixed_n": 3,
+  "types_assigned": 96,
+  "types_from_text": 37,
+  "types_from_hold": 52,
+  "family_assigned": 131,
+  "source_assigned": 149,
+  "by_school": {
+   "PRICE_ACTION_LEVELS": 89,
+   "CLASSIC_PATTERNS": 37,
+   "MOVING_AVERAGE": 17,
+   "CANDLE_PATTERNS": 17,
+   "VOLUME_FLOW": 11,
+   "MOMENTUM_OSC": 9,
+   "ICT_SMC": 9,
+   "ICHIMOKU": 7,
+   "WYCKOFF": 6,
+   "HARMONICS": 6,
+   "CHART_PATTERNS": 4,
+   "GANN": 2,
+   "ELLIOTT": 2,
+   "null": 1,
+   "PNF": 1,
+   "VOLUME_PROFILE": 1
+  },
+  "by_text_source": {
+   "condition": 182,
+   "name": 32,
+   "code": 5
+  },
+  "in_selection": 197,
+  "out_selection": 22,
+  "out_by_reason": {
+   "leak_fail": 8,
+   "not_entry_rule": 6,
+   "context_only": 4,
+   "duplicate_of:MUR-DONCH-01": 1,
+   "duplicate_of:BULK-AT-UP-01": 1,
+   "duplicate_of:SY-RSI14_OVERBOUGHT_70": 1,
+   "no_expression": 1
+  }
+ },
+ "rows": [
+  {
+   "rule_id": "WYCKOFF-SOS-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "WYCKOFF",
+   "types": [
+    "explosive",
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "volume_confirm"
+   ],
+   "source": "Wyckoff — طريقة وايكوف",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "WYCKOFF": 99.0
+   },
+   "evidence": [
+    "library_school:WYCKOFF"
+   ]
+  },
+  {
+   "rule_id": "WEIS-BACKUP-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "volume_confirm"
+   ],
+   "source": "تعريف المكتبة — بلا كتاب منشور",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "MURPHY-VOL-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "volume_confirm"
+   ],
+   "source": "Murphy — Technical Analysis of the Financial Markets (1999)",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "ONEIL-S-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "volume_confirm"
+   ],
+   "source": "O'Neil — How to Make Money in Stocks (4th ed.)",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "MIN-CHEAT-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "volume_confirm"
+   ],
+   "source": "تعريف المكتبة — بلا كتاب منشور",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "WEIN-BREAKOUT-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "volume_confirm"
+   ],
+   "source": "تعريف المكتبة — بلا كتاب منشور",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "MIN-POCKET-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "VOLUME_FLOW",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "volume_confirm"
+   ],
+   "source": "مفيش مصدر منشور للتعريف لحد الآن",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "VOLUME_FLOW": 99.0
+   },
+   "evidence": [
+    "library_school:VOLUME_FLOW"
+   ]
+  },
+  {
+   "rule_id": "BROOKS-SECONDENTRY-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout"
+   ],
+   "source": "Brooks — Reading Price Charts Bar by Bar",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "breakout_20",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "volume_confirm"
+   ],
+   "source": "Donchian — اختراق قمة 20 مع حجم",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "ma_cross_20_50",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOVING_AVERAGE",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "cross"
+   ],
+   "source": "Murphy — Technical Analysis of the Financial Markets (1999)",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "MOVING_AVERAGE": 99.0
+   },
+   "evidence": [
+    "library_school:MOVING_AVERAGE"
+   ]
+  },
+  {
+   "rule_id": "pullback_resume",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOVING_AVERAGE",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "pullback"
+   ],
+   "source": "Murphy — Technical Analysis of the Financial Markets (1999)",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "MOVING_AVERAGE": 99.0
+   },
+   "evidence": [
+    "library_school:MOVING_AVERAGE"
+   ]
+  },
+  {
+   "rule_id": "vol_spike",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "VOLUME_FLOW",
+   "types": [
+    "explosive",
+    "swing"
+   ],
+   "family": [
+    "volume_confirm"
+   ],
+   "source": "تعريف مركب: انفجار حجم + إغلاق في أعلى 30% من المدى + تغير 2% — موثق بتعبير تنفيذي في condition",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "VOLUME_FLOW": 99.0
+   },
+   "evidence": [
+    "library_school:VOLUME_FLOW"
+   ]
+  },
+  {
+   "rule_id": "near_52w_high",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "weekly",
+    "core"
+   ],
+   "family": null,
+   "source": "O'Neil — How to Make Money in Stocks (4th ed.)",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "gap_hold",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout"
+   ],
+   "source": "Murphy — Technical Analysis of the Financial Markets (1999)",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "ma_stack",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOVING_AVERAGE",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "trend_follow"
+   ],
+   "source": "Murphy — Technical Analysis of the Financial Markets (1999)",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "MOVING_AVERAGE": 99.0
+   },
+   "evidence": [
+    "library_school:MOVING_AVERAGE"
+   ]
+  },
+  {
+   "rule_id": "hammer",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CANDLE_PATTERNS",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "CANDLE_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CANDLE_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "kasr_55",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout"
+   ],
+   "source": "Darvas/Donchian — اختراق قمة 55 جلسة",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "three_soldiers",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CANDLE_PATTERNS",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "CANDLE_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CANDLE_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "oversold_rsi30",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOMENTUM_OSC",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "exhaustion",
+    "mean_reversion"
+   ],
+   "source": "Wilder — New Concepts in Technical Trading Systems (1978)",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "MOMENTUM_OSC": 99.0
+   },
+   "evidence": [
+    "library_school:MOMENTUM_OSC"
+   ]
+  },
+  {
+   "rule_id": "pivot_floor",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "level_test"
+   ],
+   "source": "Floor pivots — R1",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "pivot_camarilla",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "level_test"
+   ],
+   "source": "Camarilla pivots — H3",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "pivot_woodie",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "level_test"
+   ],
+   "source": "Woodie pivots — R1",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "ichimoku_chikou",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "ICHIMOKU",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout"
+   ],
+   "source": "Ichimoku Kinko Hyo (Goichi Hosoda) — تأكيد Chikou Span",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "ICHIMOKU": 99.0
+   },
+   "evidence": [
+    "library_school:ICHIMOKU"
+   ]
+  },
+  {
+   "rule_id": "vcp_dryup_pivot",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "VOLUME_FLOW",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "volume_confirm"
+   ],
+   "source": "Minervini — Trade Like a Stock Market Wizard",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "VOLUME_FLOW": 99.0
+   },
+   "evidence": [
+    "library_school:VOLUME_FLOW"
+   ]
+  },
+  {
+   "rule_id": "livermore_pivot_50h",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "core"
+   ],
+   "family": [
+    "volume_confirm",
+    "level_test"
+   ],
+   "source": "Livermore — نقطة ليفرمور المحورية",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "wyckoff_spring_20",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "WYCKOFF",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "volume_confirm"
+   ],
+   "source": "Wyckoff — طريقة وايكوف",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "WYCKOFF": 99.0
+   },
+   "evidence": [
+    "library_school:WYCKOFF"
+   ]
+  },
+  {
+   "rule_id": "breakout_atr_high",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "volume_confirm"
+   ],
+   "source": "تعريف مركب: اختراق قمة 20 + حجم + تقلب عالي — موثق بتعبير تنفيذي",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "dtriup",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": "مكتبة الأنماط",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "cuph_oniel",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": "مكتبة الأنماط",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "maru",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CANDLE_PATTERNS",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "مكتبة الأنماط",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "CANDLE_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CANDLE_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "beng",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CANDLE_PATTERNS",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "مكتبة الأنماط",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "CANDLE_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CANDLE_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "flag",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": [
+    "continuation"
+   ],
+   "source": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "tallnarrow",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CANDLE_PATTERNS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "volume_confirm"
+   ],
+   "source": "مكتبة الأنماط",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "CANDLE_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CANDLE_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "barr",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "reversal"
+   ],
+   "source": "مكتبة الأنماط",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "AS-JP-SHB-S34",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout"
+   ],
+   "source": "مسح آسيا 113",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "AS-JP-SHB-S48",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "مسح آسيا 113",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "AS-JP-SHB-G54",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": "مسح آسيا 113",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "AS-JP-SHB-G59",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "reversal"
+   ],
+   "source": "مسح آسيا 113",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "AS-JP-SHB-G65",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "pullback",
+    "level_test"
+   ],
+   "source": "مسح آسيا 113",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "AS-JP-SHB-G69",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": "مسح آسيا 113",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "AS-JP-SHB-G81",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout"
+   ],
+   "source": "مسح آسيا 113",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "AS-JP-SHB-G87",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout"
+   ],
+   "source": "مسح آسيا 113",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "AS-CN-FML-12",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "volume_confirm"
+   ],
+   "source": "مسح آسيا 113",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "AS-CN-FML-13",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOVING_AVERAGE",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "volume_confirm"
+   ],
+   "source": "مسح آسيا 113",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "MOVING_AVERAGE": 99.0
+   },
+   "evidence": [
+    "library_school:MOVING_AVERAGE"
+   ]
+  },
+  {
+   "rule_id": "AS-JP-ICH-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "ICHIMOKU",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "مسح آسيا 113",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "ICHIMOKU": 99.0
+   },
+   "evidence": [
+    "library_school:ICHIMOKU"
+   ]
+  },
+  {
+   "rule_id": "AS-JP-ICH-03",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "ICHIMOKU",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "مسح آسيا 113",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "ICHIMOKU": 99.0
+   },
+   "evidence": [
+    "library_school:ICHIMOKU"
+   ]
+  },
+  {
+   "rule_id": "AS-JP-ICH-04",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "ICHIMOKU",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "مسح آسيا 113",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "ICHIMOKU": 99.0
+   },
+   "evidence": [
+    "library_school:ICHIMOKU"
+   ]
+  },
+  {
+   "rule_id": "AS-JP-ICH-05",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "ICHIMOKU",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "مسح آسيا 113",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "ICHIMOKU": 99.0
+   },
+   "evidence": [
+    "library_school:ICHIMOKU"
+   ]
+  },
+  {
+   "rule_id": "AS-JP-ICH-06",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "ICHIMOKU",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "مسح آسيا 113",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "ICHIMOKU": 99.0
+   },
+   "evidence": [
+    "library_school:ICHIMOKU"
+   ]
+  },
+  {
+   "rule_id": "AS-JP-ICH-07",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "ICHIMOKU",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "reversal"
+   ],
+   "source": "مسح آسيا 113",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "ICHIMOKU": 99.0
+   },
+   "evidence": [
+    "library_school:ICHIMOKU"
+   ]
+  },
+  {
+   "rule_id": "AS-JP-SHN-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "مسح آسيا 113",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "AS-JP-SHN-02",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "مسح آسيا 113",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "AS-JP-SHN-03",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "reversal"
+   ],
+   "source": "مسح آسيا 113",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "AS-JP-SAK-04",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "مسح آسيا 113",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "AS-CN-LIM-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "مسح آسيا 113",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "AS-CN-LIM-05",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "reversal"
+   ],
+   "source": "مسح آسيا 113",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "AS-CN-QLT-04",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "مسح آسيا 113",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "AS-CN-1TO2-02",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "مسح آسيا 113",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "AS-CN-AUC-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "مسح آسيا 113",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "AS-KR-OVR-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "مسح آسيا 113",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "AS-TW-LIB-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOVING_AVERAGE",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "مسح آسيا 113",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "MOVING_AVERAGE": 99.0
+   },
+   "evidence": [
+    "library_school:MOVING_AVERAGE"
+   ]
+  },
+  {
+   "rule_id": "AS-CN-FML-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOVING_AVERAGE",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "trend_follow"
+   ],
+   "source": "مسح آسيا 113",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "MOVING_AVERAGE": 99.0
+   },
+   "evidence": [
+    "library_school:MOVING_AVERAGE"
+   ]
+  },
+  {
+   "rule_id": "AS-CN-FML-02",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOVING_AVERAGE",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout"
+   ],
+   "source": "مسح آسيا 113",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "MOVING_AVERAGE": 99.0
+   },
+   "evidence": [
+    "library_school:MOVING_AVERAGE"
+   ]
+  },
+  {
+   "rule_id": "AS-JP-DAY-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "VOLUME_FLOW",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "مسح آسيا 113",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "VOLUME_FLOW": 99.0
+   },
+   "evidence": [
+    "library_school:VOLUME_FLOW"
+   ]
+  },
+  {
+   "rule_id": "WILD-PSAR-ENTRY-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "breakout",
+    "reversal"
+   ],
+   "source": "وايلدر 1978",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "ONEIL-BASEDEPTH-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": null,
+   "source": "O'Neil — How to Make Money in Stocks (4th ed.)",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "ONEIL-FLAT-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "GANN",
+   "types": null,
+   "family": [
+    "pullback"
+   ],
+   "source": "O'Neil — How to Make Money in Stocks (4th ed.)",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "GANN": 99.0
+   },
+   "evidence": [
+    "library_school:GANN"
+   ]
+  },
+  {
+   "rule_id": "harmonic_gartley",
+   "selection_status": "out",
+   "selection_reason": "leak_fail",
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "HARMONICS",
+   "types": null,
+   "family": null,
+   "source": "تعريف تنفيذي (detector-specs-27)",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "HARMONICS": 99.0
+   },
+   "evidence": [
+    "library_school:HARMONICS"
+   ]
+  },
+  {
+   "rule_id": "harmonic_bat",
+   "selection_status": "out",
+   "selection_reason": "leak_fail",
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "HARMONICS",
+   "types": null,
+   "family": null,
+   "source": "تعريف تنفيذي (detector-specs-27)",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "HARMONICS": 99.0
+   },
+   "evidence": [
+    "library_school:HARMONICS"
+   ]
+  },
+  {
+   "rule_id": "harmonic_butterfly",
+   "selection_status": "out",
+   "selection_reason": "leak_fail",
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "HARMONICS",
+   "types": null,
+   "family": null,
+   "source": "تعريف تنفيذي (detector-specs-27)",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "HARMONICS": 99.0
+   },
+   "evidence": [
+    "library_school:HARMONICS"
+   ]
+  },
+  {
+   "rule_id": "harmonic_crab",
+   "selection_status": "out",
+   "selection_reason": "leak_fail",
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": null,
+   "source": "تعريف تنفيذي (detector-specs-27)",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "harmonic_deep_crab",
+   "selection_status": "out",
+   "selection_reason": "leak_fail",
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "HARMONICS",
+   "types": null,
+   "family": null,
+   "source": "تعريف تنفيذي (detector-specs-27)",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "HARMONICS": 99.0
+   },
+   "evidence": [
+    "library_school:HARMONICS"
+   ]
+  },
+  {
+   "rule_id": "harmonic_shark",
+   "selection_status": "out",
+   "selection_reason": "leak_fail",
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "HARMONICS",
+   "types": null,
+   "family": null,
+   "source": "تعريف تنفيذي (detector-specs-27)",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "HARMONICS": 99.0
+   },
+   "evidence": [
+    "library_school:HARMONICS"
+   ]
+  },
+  {
+   "rule_id": "harmonic_cypher",
+   "selection_status": "out",
+   "selection_reason": "leak_fail",
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": null,
+   "source": "تعريف تنفيذي (detector-specs-27)",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "harmonic_five0",
+   "selection_status": "out",
+   "selection_reason": "leak_fail",
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "HARMONICS",
+   "types": null,
+   "family": null,
+   "source": "تعريف تنفيذي (detector-specs-27)",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "HARMONICS": 99.0
+   },
+   "evidence": [
+    "library_school:HARMONICS"
+   ]
+  },
+  {
+   "rule_id": "darvas_box",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": null,
+   "source": "تعريف تنفيذي (detector-specs-27)",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "nr7_breakout",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": "تعريف تنفيذي (detector-specs-27)",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "turtle_soup",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "Curtis Faith — The Original Turtle Trading Rules (2003)",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "two_b_reversal",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "reversal"
+   ],
+   "source": "تعريف تنفيذي (detector-specs-27)",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "island_reversal",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "reversal"
+   ],
+   "source": "تعريف تنفيذي (detector-specs-27)",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "elliott_impulse",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "ELLIOTT",
+   "types": null,
+   "family": null,
+   "source": "تعريف تنفيذي (detector-specs-27)",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "ELLIOTT": 99.0
+   },
+   "evidence": [
+    "library_school:ELLIOTT"
+   ]
+  },
+  {
+   "rule_id": "elliott_zigzag_abc",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "pullback"
+   ],
+   "source": "تعريف تنفيذي (detector-specs-27)",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "WILD_RTS_HBOP",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout"
+   ],
+   "source": "وايلدر 1978 / أونيل (unmeasured-class)",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "ICT-BOS-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "ICT_SMC",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout"
+   ],
+   "source": "ICT / SMC — مفاهيم المؤسسات",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "ICT_SMC": 99.0
+   },
+   "evidence": [
+    "library_school:ICT_SMC"
+   ]
+  },
+  {
+   "rule_id": "ICT-CHOCH-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "ICT_SMC",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "trend_follow"
+   ],
+   "source": "ICT / SMC — مفاهيم المؤسسات",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "ICT_SMC": 99.0
+   },
+   "evidence": [
+    "library_school:ICT_SMC"
+   ]
+  },
+  {
+   "rule_id": "ICT-SWEEP-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "ICT_SMC",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "ICT / SMC — مفاهيم المؤسسات",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "ICT_SMC": 99.0
+   },
+   "evidence": [
+    "library_school:ICT_SMC"
+   ]
+  },
+  {
+   "rule_id": "ICT-FVG-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "ICT_SMC",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "volume_confirm"
+   ],
+   "source": "ICT / SMC — مفاهيم المؤسسات",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "ICT_SMC": 99.0
+   },
+   "evidence": [
+    "library_school:ICT_SMC"
+   ]
+  },
+  {
+   "rule_id": "ICT-OB-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "ICT_SMC",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "pullback"
+   ],
+   "source": "ICT / SMC — مفاهيم المؤسسات",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "ICT_SMC": 99.0
+   },
+   "evidence": [
+    "library_school:ICT_SMC"
+   ]
+  },
+  {
+   "rule_id": "ICT-MIT-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "ICT_SMC",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "ICT / SMC — مفاهيم المؤسسات",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "ICT_SMC": 99.0
+   },
+   "evidence": [
+    "library_school:ICT_SMC"
+   ]
+  },
+  {
+   "rule_id": "ICT-PD-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": "ICT / SMC — مفاهيم المؤسسات",
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "avg_hold_bars",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "CMB-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "from_members",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "volume_confirm"
+   ],
+   "source": "مصادر المكوّنات: AS-CN-FML-12 (مسح آسيا 113) + breakout_atr_high (تعريف مركب: اختراق قمة 20 + حجم + تقلب عالي — موثق بتعبير تنفيذي)",
+   "note": "كل الأعضاء بنفس المدرسة: PRICE_ACTION_LEVELS",
+   "text_source": "name",
+   "types_source": "text",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "member_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "CMB-02",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "from_members",
+   "school_mixed": [
+    "CANDLE_PATTERNS",
+    "PRICE_ACTION_LEVELS"
+   ],
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "volume_confirm"
+   ],
+   "source": "مصادر المكوّنات: AS-CN-FML-12 (مسح آسيا 113) + maru (مكتبة الأنماط)",
+   "note": "مدرسة العضو الأندر إشارة: AS-CN-FML-12",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "member_school:PRICE_ACTION_LEVELS",
+    "school_mixed:CANDLE_PATTERNS,PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "CMB-03",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "from_members",
+   "school_mixed": [
+    "CANDLE_PATTERNS",
+    "PRICE_ACTION_LEVELS"
+   ],
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout"
+   ],
+   "source": "مصادر المكوّنات: breakout_atr_high (تعريف مركب: اختراق قمة 20 + حجم + تقلب عالي — موثق بتعبير تنفيذي) + maru (مكتبة الأنماط)",
+   "note": "مدرسة العضو الأندر إشارة: breakout_atr_high",
+   "text_source": "name",
+   "types_source": "text",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "member_school:PRICE_ACTION_LEVELS",
+    "school_mixed:CANDLE_PATTERNS,PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "CMB-04",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "from_members",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "volume_confirm"
+   ],
+   "source": "Livermore — نقطة ليفرمور المحورية",
+   "note": "كل الأعضاء بنفس المدرسة: PRICE_ACTION_LEVELS",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "member_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "CMB-05",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "from_members",
+   "school_mixed": [
+    "ICT_SMC",
+    "PRICE_ACTION_LEVELS"
+   ],
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "volume_confirm"
+   ],
+   "source": "ICT / SMC — مفاهيم المؤسسات",
+   "note": "مدرسة العضو الأندر إشارة: AS-CN-FML-12",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "member_school:PRICE_ACTION_LEVELS",
+    "school_mixed:ICT_SMC,PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "CMB-06",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "from_members",
+   "school_mixed": null,
+   "school": "ICT_SMC",
+   "types": null,
+   "family": null,
+   "source": "ICT / SMC — مفاهيم المؤسسات",
+   "note": "كل الأعضاء بنفس المدرسة: ICT_SMC",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "ICT_SMC": 99.0
+   },
+   "evidence": [
+    "member_school:ICT_SMC"
+   ]
+  },
+  {
+   "rule_id": "tbot",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": "rules-library.json v36 (md5 914180801426b40b441618ec65f5f9d0)",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "donchian_20",
+   "selection_status": "out",
+   "selection_reason": "duplicate_of:MUR-DONCH-01",
+   "duplicate_of": "MUR-DONCH-01",
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout"
+   ],
+   "source": "rules-library.json v36 (md5 914180801426b40b441618ec65f5f9d0)",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "dbot",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": [
+    "reversal"
+   ],
+   "source": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "ihs",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": "rules-library.json v36 (md5 914180801426b40b441618ec65f5f9d0)",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "adam_eve_bottom",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": "rules-library.json v36 (md5 914180801426b40b441618ec65f5f9d0)",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "pennant",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": [
+    "continuation"
+   ],
+   "source": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "symtri",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "triple_bottom",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": "rules-library.json v36 (md5 914180801426b40b441618ec65f5f9d0)",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "inside_break",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CANDLE_PATTERNS",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": "rules-library.json v36 (md5 914180801426b40b441618ec65f5f9d0)",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CANDLE_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CANDLE_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "EM-STOP-RAISE-3PCT-01",
+   "selection_status": "out",
+   "selection_reason": "not_entry_rule",
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": null,
+   "school_mixed": null,
+   "school": null,
+   "types": null,
+   "family": [
+    "trend_follow"
+   ],
+   "source": "expressions-all-b62cf344.json",
+   "note": "قاعدة إدارة صفقة (رفع وقف عند +3%) — is_entry_rule=False، مش شرط دخول؛ التعبير بيقيس اختراق 20 جلسة ومش بيختار حاجة · النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {},
+   "evidence": []
+  },
+  {
+   "rule_id": "EM-RES-THIRD-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "trend_follow"
+   ],
+   "source": "expressions-all-b62cf344.json",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "MUR-TAC-03",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": null,
+   "source": "expressions-all-b62cf344.json",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "BULK-CWH-ID-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": "expressions-all-b62cf344.json",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "BULK-SCUP-ID-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": "expressions-all-b62cf344.json",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "TURTLE-S1-FAILSAFE-01",
+   "selection_status": "out",
+   "selection_reason": "not_entry_rule",
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": null,
+   "source": "Curtis Faith — The Original Turtle Trading Rules (2003)",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "MUR-DONCH-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CHART_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": "expressions-all-b62cf344.json",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CHART_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CHART_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "BULK-PIPEB-ID-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": "expressions-all-b62cf344.json",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "MUR-TRI-03",
+   "selection_status": "out",
+   "selection_reason": "duplicate_of:BULK-AT-UP-01",
+   "duplicate_of": "BULK-AT-UP-01",
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": "expressions-all-b62cf344.json",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "MUR-PF-04",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PNF",
+   "types": null,
+   "family": null,
+   "source": "expressions-all-b62cf344.json",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PNF": 99.0
+   },
+   "evidence": [
+    "library_school:PNF"
+   ]
+  },
+  {
+   "rule_id": "BULK-CWH-UP-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": "expressions-all-b62cf344.json",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "BULK-CWH-FILTER-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": "expressions-all-b62cf344.json",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "BULK-ICUP-ID-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": "expressions-all-b62cf344.json",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "BULK-ICUP-DOWN-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": "expressions-all-b62cf344.json",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "BULK-ICUP-FILTER-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": "expressions-all-b62cf344.json",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "BULK-SCUP-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": "expressions-all-b62cf344.json",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "BULK-SCUPI-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": "expressions-all-b62cf344.json",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "BULK-SCD-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": "expressions-all-b62cf344.json",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "BULK-SCDI-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": "expressions-all-b62cf344.json",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "TURTLE-S2-ENTRY-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": null,
+   "source": "Curtis Faith — The Original Turtle Trading Rules (2003)",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "BULK-AT-UP-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": "expressions-all-b62cf344.json",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "BULK-AT-DOWN-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": "expressions-all-b62cf344.json",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "BULK-PIPEB-UP-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": "expressions-all-b62cf344.json",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "AS-JP-SAK-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "AS-JP-SAK-02",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "fchan",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CHART_PATTERNS",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "CHART_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CHART_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "GANN-NARROW-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "GANN",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": "W.D. Gann — Truth of the Stock Tape (1923)",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "GANN": 99.0
+   },
+   "evidence": [
+    "library_school:GANN"
+   ]
+  },
+  {
+   "rule_id": "MUR-BB-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOVING_AVERAGE",
+   "types": null,
+   "family": null,
+   "source": "Murphy — Technical Analysis of the Financial Markets (1999)",
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "MOVING_AVERAGE": 99.0
+   },
+   "evidence": [
+    "library_school:MOVING_AVERAGE"
+   ]
+  },
+  {
+   "rule_id": "SY-DONCHIAN-100-BREAK",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CHART_PATTERNS",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "CHART_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CHART_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "SY-VLQ_RVOL_BREAK_50D",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "VOLUME_FLOW",
+   "types": null,
+   "family": [
+    "breakout",
+    "volume_confirm"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "VOLUME_FLOW": 99.0
+   },
+   "evidence": [
+    "library_school:VOLUME_FLOW"
+   ]
+  },
+  {
+   "rule_id": "SY-MTF_BREAK_20_50_CONFLUENCE",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-BREAKOUT-CLOSE-TOP-QUARTER",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "VS-ATR-EXPANSION-BREAKOUT",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-REGRESSION-CHANNEL-UPPER-BREAK",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CHART_PATTERNS",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "CHART_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CHART_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "SY-ONEIL-BREAKOUT-VOLUME",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "breakout",
+    "volume_confirm"
+   ],
+   "source": "O'Neil — How to Make Money in Stocks (4th ed.)",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-DOW_HH_HL_BREAK_CONFIRM",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-TURTLE-FILTER-LAST-BREAKOUT",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": "Curtis Faith — The Original Turtle Trading Rules (2003)",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-STRUCT_RANGE_BREAK_20",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-VLQ_VAP_VAH_BREAK",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "VOLUME_PROFILE",
+   "types": null,
+   "family": [
+    "breakout",
+    "volume_confirm"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "VOLUME_PROFILE": 99.0
+   },
+   "evidence": [
+    "library_school:VOLUME_PROFILE"
+   ]
+  },
+  {
+   "rule_id": "SY-DOW_LINE_BREAKOUT",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "VS-BB-BREAKOUT-UPPER",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOVING_AVERAGE",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "MOVING_AVERAGE": 99.0
+   },
+   "evidence": [
+    "library_school:MOVING_AVERAGE"
+   ]
+  },
+  {
+   "rule_id": "SY-KELTNER-UPPER-BREAK",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOVING_AVERAGE",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "MOVING_AVERAGE": 99.0
+   },
+   "evidence": [
+    "library_school:MOVING_AVERAGE"
+   ]
+  },
+  {
+   "rule_id": "SY-BOLLINGER-UPPER-BREAK",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOVING_AVERAGE",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": "Bollinger — bands",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "MOVING_AVERAGE": 99.0
+   },
+   "evidence": [
+    "library_school:MOVING_AVERAGE"
+   ]
+  },
+  {
+   "rule_id": "OW-BREAKOUT_15_SESSION_HIGH",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout"
+   ],
+   "source": null,
+   "note": null,
+   "text_source": "name",
+   "types_source": "text",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-VLQ_RVOL_BREAK_20D",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "VOLUME_FLOW",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "volume_confirm"
+   ],
+   "source": null,
+   "note": null,
+   "text_source": "name",
+   "types_source": "text",
+   "school_score": {
+    "VOLUME_FLOW": 99.0
+   },
+   "evidence": [
+    "library_school:VOLUME_FLOW"
+   ]
+  },
+  {
+   "rule_id": "SY-STRUCT_BREAKER_RETEST",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "breakout",
+    "pullback"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "PA-SR-RETEST-HOLD",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "pullback",
+    "level_test"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "OW-NEXT_RETEST_ENTRY",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "pullback",
+    "level_test"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "OW-RADAR_RESISTANCE_3PCT",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "name",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-BOUNCE_GAP_DOWN_2",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "AS-WYCKOFF-DISTRIBUTION",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "volume_confirm"
+   ],
+   "source": "Wyckoff — طريقة وايكوف",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-PDO_GAP_DOWN_REVERSAL",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "reversal"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-FLAG-PULLBACK-10EMA",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "continuation"
+   ],
+   "source": null,
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-RSI_RANGE_SHIFT_UP_60",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOMENTUM_OSC",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": null,
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "MOMENTUM_OSC": 99.0
+   },
+   "evidence": [
+    "library_school:MOMENTUM_OSC"
+   ]
+  },
+  {
+   "rule_id": "PA-MARUBOZU-BULL",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CANDLE_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CANDLE_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CANDLE_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "AS-CDL-MARUBOZU_BULL",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CANDLE_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CANDLE_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CANDLE_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "AS-WYCKOFF-SIGN-OF-STRENGTH",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "WYCKOFF",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "volume_confirm"
+   ],
+   "source": "Wyckoff — طريقة وايكوف",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "WYCKOFF": 99.0
+   },
+   "evidence": [
+    "library_school:WYCKOFF"
+   ]
+  },
+  {
+   "rule_id": "VS-AR-EFFORT-RISE-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "WYCKOFF",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "volume_confirm"
+   ],
+   "source": null,
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "WYCKOFF": 99.0
+   },
+   "evidence": [
+    "library_school:WYCKOFF"
+   ]
+  },
+  {
+   "rule_id": "VS-NO-DEMAND-OLD-TOP-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "WYCKOFF",
+   "types": null,
+   "family": [
+    "volume_confirm",
+    "level_test"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "WYCKOFF": 99.0
+   },
+   "evidence": [
+    "library_school:WYCKOFF"
+   ]
+  },
+  {
+   "rule_id": "SY-STRUCT_ENGULF_AT_SWING_LOW",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CANDLE_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CANDLE_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CANDLE_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "SY-MACD_CONTINUATION_ABOVE_ZERO",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOMENTUM_OSC",
+   "types": null,
+   "family": [
+    "continuation"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "MOMENTUM_OSC": 99.0
+   },
+   "evidence": [
+    "library_school:MOMENTUM_OSC"
+   ]
+  },
+  {
+   "rule_id": "OW-INVERSE_HEAD_SHOULDERS",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "SY-PYRAMID-1ATR-NEW-HIGH-ADD",
+   "selection_status": "out",
+   "selection_reason": "not_entry_rule",
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "code",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-RSI14_OVERBOUGHT_70",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOMENTUM_OSC",
+   "types": null,
+   "family": [
+    "mean_reversion"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "MOMENTUM_OSC": 99.0
+   },
+   "evidence": [
+    "library_school:MOMENTUM_OSC"
+   ]
+  },
+  {
+   "rule_id": "VS-RSI-OVERBOUGHT-14",
+   "selection_status": "out",
+   "selection_reason": "duplicate_of:SY-RSI14_OVERBOUGHT_70",
+   "duplicate_of": "SY-RSI14_OVERBOUGHT_70",
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOMENTUM_OSC",
+   "types": null,
+   "family": [
+    "mean_reversion"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "code",
+   "types_source": null,
+   "school_score": {
+    "MOMENTUM_OSC": 99.0
+   },
+   "evidence": [
+    "library_school:MOMENTUM_OSC"
+   ]
+  },
+  {
+   "rule_id": "SY-MTF_20_AND_50_HIGH_CONFLUENCE",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout"
+   ],
+   "source": null,
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-VLQ_VOLT_WIDE_RANGE_THRUST",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "VOLUME_FLOW",
+   "types": [
+    "explosive"
+   ],
+   "family": [
+    "volume_confirm"
+   ],
+   "source": null,
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "VOLUME_FLOW": 99.0
+   },
+   "evidence": [
+    "library_school:VOLUME_FLOW"
+   ]
+  },
+  {
+   "rule_id": "SY-PYRAMID-05ATR-ADD",
+   "selection_status": "out",
+   "selection_reason": "not_entry_rule",
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "code",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-VLQ_RVOL_CLOSE_TOP_DECILE",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "VOLUME_FLOW",
+   "types": null,
+   "family": [
+    "volume_confirm"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "VOLUME_FLOW": 99.0
+   },
+   "evidence": [
+    "library_school:VOLUME_FLOW"
+   ]
+  },
+  {
+   "rule_id": "SY-DOW_NEW_HIGH_WITH_HIGHER_LOW",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout"
+   ],
+   "source": null,
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-KELTNER_BREAKOUT_UPPER",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": "SY-KELTNER-UPPER-BREAK",
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOVING_AVERAGE",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "MOVING_AVERAGE": 99.0
+   },
+   "evidence": [
+    "library_school:MOVING_AVERAGE"
+   ]
+  },
+  {
+   "rule_id": "SY-DOW_DOUBLE_BOTTOM_NECKLINE",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "VS-BB-BAND-WALK-UP",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOVING_AVERAGE",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "MOVING_AVERAGE": 99.0
+   },
+   "evidence": [
+    "library_school:MOVING_AVERAGE"
+   ]
+  },
+  {
+   "rule_id": "AS-WRB-AT-RANGE-HIGH",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": null,
+   "source": null,
+   "note": "مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-OB_CONT_BBWALK_ADX",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOVING_AVERAGE",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "MOVING_AVERAGE": 99.0
+   },
+   "evidence": [
+    "library_school:MOVING_AVERAGE"
+   ]
+  },
+  {
+   "rule_id": "SY-EMA20-CROSS-EMA50",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOVING_AVERAGE",
+   "types": null,
+   "family": [
+    "trend_follow",
+    "cross"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "MOVING_AVERAGE": 99.0
+   },
+   "evidence": [
+    "library_school:MOVING_AVERAGE"
+   ]
+  },
+  {
+   "rule_id": "SY-OB_CONT_STOCH80_BB_UPPER",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOMENTUM_OSC",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "MOMENTUM_OSC": 99.0
+   },
+   "evidence": [
+    "library_school:MOMENTUM_OSC"
+   ]
+  },
+  {
+   "rule_id": "SY-BB_CLOSE_ABOVE_UPPER",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOVING_AVERAGE",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "MOVING_AVERAGE": 99.0
+   },
+   "evidence": [
+    "library_school:MOVING_AVERAGE"
+   ]
+  },
+  {
+   "rule_id": "SY-CCI_CROSS_UP_PLUS100",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOMENTUM_OSC",
+   "types": null,
+   "family": [
+    "cross"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "MOMENTUM_OSC": 99.0
+   },
+   "evidence": [
+    "library_school:MOMENTUM_OSC"
+   ]
+  },
+  {
+   "rule_id": "SY-FIB_EXT_RANGE20_PROJECTION",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout"
+   ],
+   "source": null,
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-BB_BANDWALK_UP_2",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOVING_AVERAGE",
+   "types": null,
+   "family": [
+    "continuation"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "MOVING_AVERAGE": 99.0
+   },
+   "evidence": [
+    "library_school:MOVING_AVERAGE"
+   ]
+  },
+  {
+   "rule_id": "SY-VLQ_VOLT_CLOSE_TOP_QUARTER",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "VOLUME_FLOW",
+   "types": null,
+   "family": [
+    "volume_confirm"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "VOLUME_FLOW": 99.0
+   },
+   "evidence": [
+    "library_school:VOLUME_FLOW"
+   ]
+  },
+  {
+   "rule_id": "SY-CLOSE-HIGHEST-20",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout"
+   ],
+   "source": null,
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-FIB-382-PULLBACK",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "breakout",
+    "pullback"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-RSI_DIVERGENCE_BEAR_20",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOMENTUM_OSC",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "divergence"
+   ],
+   "source": null,
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "MOMENTUM_OSC": 99.0
+   },
+   "evidence": [
+    "library_school:MOMENTUM_OSC"
+   ]
+  },
+  {
+   "rule_id": "SY-SPERANDEO-123",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "breakout",
+    "trend_follow"
+   ],
+   "source": null,
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-BOS-UP",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "ICT_SMC",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "ICT_SMC": 99.0
+   },
+   "evidence": [
+    "library_school:ICT_SMC"
+   ]
+  },
+  {
+   "rule_id": "OW-DOUBLE_BOTTOM_2PCT",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "PA-BOS-BULL",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "ICT_SMC",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "ICT_SMC": 99.0
+   },
+   "evidence": [
+    "library_school:ICT_SMC"
+   ]
+  },
+  {
+   "rule_id": "SY-FIBTIME_21_FROM_LOW",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-STRUCT_BOS_UP",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "OW-DISTANCE_1_2PCT",
+   "selection_status": "out",
+   "selection_reason": "not_entry_rule",
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "code",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-OB_CONT_MACD_RSI60",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "MOMENTUM_OSC",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "MOMENTUM_OSC": 99.0
+   },
+   "evidence": [
+    "library_school:MOMENTUM_OSC"
+   ]
+  },
+  {
+   "rule_id": "SY-FIB_RETR_236_SHALLOW_BOUNCE",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "trend_follow",
+    "level_test"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-VLQ_VOLT_PRICE_CONFIRM_3PCT",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "VOLUME_FLOW",
+   "types": null,
+   "family": [
+    "volume_confirm"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "VOLUME_FLOW": 99.0
+   },
+   "evidence": [
+    "library_school:VOLUME_FLOW"
+   ]
+  },
+  {
+   "rule_id": "SY-FIB_RETR_382_BOUNCE",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": [
+    "level_test"
+   ],
+   "source": null,
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "SY-ELLIOTT_W4_382_NO_OVERLAP",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "ELLIOTT",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "ELLIOTT": 99.0
+   },
+   "evidence": [
+    "library_school:ELLIOTT"
+   ]
+  },
+  {
+   "rule_id": "SY-VLQ_OBV_BEAR_DIV",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "VOLUME_FLOW",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "volume_confirm",
+    "divergence"
+   ],
+   "source": null,
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "VOLUME_FLOW": 99.0
+   },
+   "evidence": [
+    "library_school:VOLUME_FLOW"
+   ]
+  },
+  {
+   "rule_id": "OW-DISTANCE_0_1PCT",
+   "selection_status": "out",
+   "selection_reason": "not_entry_rule",
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "PRICE_ACTION_LEVELS",
+   "types": null,
+   "family": null,
+   "source": null,
+   "note": "النص مبيقولش أفق زمني · مفيش عيلة وظيفية واضحة",
+   "text_source": "code",
+   "types_source": null,
+   "school_score": {
+    "PRICE_ACTION_LEVELS": 99.0
+   },
+   "evidence": [
+    "library_school:PRICE_ACTION_LEVELS"
+   ]
+  },
+  {
+   "rule_id": "VS-UPTHRUST-INTO-WEAKNESS-01",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "WYCKOFF",
+   "types": [
+    "explosive"
+   ],
+   "family": [
+    "exhaustion",
+    "volume_confirm"
+   ],
+   "source": null,
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "WYCKOFF": 99.0
+   },
+   "evidence": [
+    "library_school:WYCKOFF"
+   ]
+  },
+  {
+   "rule_id": "r3m",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CANDLE_PATTERNS",
+   "types": [
+    "explosive"
+   ],
+   "family": [
+    "continuation"
+   ],
+   "source": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "detector_tag",
+   "school_score": {
+    "CANDLE_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CANDLE_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "belt",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CANDLE_PATTERNS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "reversal"
+   ],
+   "source": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "detector_tag",
+   "school_score": {
+    "CANDLE_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CANDLE_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "sepl",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CANDLE_PATTERNS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "reversal"
+   ],
+   "source": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "detector_tag",
+   "school_score": {
+    "CANDLE_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CANDLE_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "tou",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CANDLE_PATTERNS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "reversal"
+   ],
+   "source": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "detector_tag",
+   "school_score": {
+    "CANDLE_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CANDLE_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "gdoji",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CANDLE_PATTERNS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "reversal"
+   ],
+   "source": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "detector_tag",
+   "school_score": {
+    "CANDLE_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CANDLE_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "tweez",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CANDLE_PATTERNS",
+   "types": null,
+   "family": [
+    "reversal"
+   ],
+   "source": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CANDLE_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CANDLE_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "shar",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CANDLE_PATTERNS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "reversal"
+   ],
+   "source": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "detector_tag",
+   "school_score": {
+    "CANDLE_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CANDLE_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "rbot",
+   "selection_status": "out",
+   "selection_reason": "no_expression",
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CANDLE_PATTERNS",
+   "types": [
+    "swing"
+   ],
+   "family": [
+    "reversal"
+   ],
+   "source": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "detector_tag",
+   "school_score": {
+    "CANDLE_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CANDLE_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "atri",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": true,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "achan",
+   "selection_status": "in",
+   "selection_reason": null,
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": [
+    "breakout"
+   ],
+   "source": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "hs",
+   "selection_status": "out",
+   "selection_reason": "context_only",
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": [
+    "weekly"
+   ],
+   "family": [
+    "reversal"
+   ],
+   "source": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
+   "note": null,
+   "text_source": "condition",
+   "types_source": "text",
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "dtop",
+   "selection_status": "out",
+   "selection_reason": "context_only",
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": [
+    "reversal"
+   ],
+   "source": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "dtri",
+   "selection_status": "out",
+   "selection_reason": "context_only",
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": [
+    "reversal"
+   ],
+   "source": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  },
+  {
+   "rule_id": "fwedge",
+   "selection_status": "out",
+   "selection_reason": "context_only",
+   "duplicate_of": null,
+   "can_trigger_tab": false,
+   "school_basis": "library_field",
+   "school_mixed": null,
+   "school": "CLASSIC_PATTERNS",
+   "types": null,
+   "family": [
+    "reversal"
+   ],
+   "source": "Bulkowski — Encyclopedia of Chart Patterns (2nd ed.)",
+   "note": "النص مبيقولش أفق زمني",
+   "text_source": "condition",
+   "types_source": null,
+   "school_score": {
+    "CLASSIC_PATTERNS": 99.0
+   },
+   "evidence": [
+    "library_school:CLASSIC_PATTERNS"
+   ]
+  }
+ ]
+}

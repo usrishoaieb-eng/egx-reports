@@ -6,7 +6,7 @@
  "session": "2026-12-31",
  "for_session": "2027-01-03",
  "bar_asof": "2026-12-31",
- "generated_at": "2027-01-02T11:47:39+02:00",
+ "generated_at": "2027-01-02T11:51:01+02:00",
  "generator": "build_plans.py",
  "generator_agent": "publisher",
  "row_rule_ar": "صف واحد لكل (سهم، فريم): دخول واحد · وقف واحد · هدف واحد · rr واحد. الصفوف مولّدة من الفايرنغ الفعلي مش من قائمة السهوم.",
@@ -19,7 +19,7 @@
  "fired_md5": "fe6b2309b342050621546a85707041eb",
  "library_md5": "3474009c6759465929ff4a606ee71ab3",
  "library_version": null,
- "canonical_md5": "7fb62cc600f50c2cb4e404dfe662e629",
+ "canonical_md5": "4c1ea186d146d496e9bf3aa40b3234ab",
  "canonical_reference_ar": "الكانيكال المنشور هو مرجع الهندسة في هذا الملف — بصمته محفوظة في canonical_md5، والملف ما بيقراش منه عدّاد ولا حالة.",
  "rows": [
   {
@@ -1393,7 +1393,7 @@
    "bar_asof": "2026-12-31",
    "price_asof": "2026-12-31",
    "status": "waiting",
-   "evidence_status": "measured",
+   "evidence_status": "unmeasured",
    "geometry_source": "canonical_published",
    "geometry_source_ar": "هندسة الصف من بناء الكانيكال المنشور لنفس الجلسة — مفيش إعادة اشتقاق بمولّد تاني.",
    "target_rr_label_ar": "هدف ميكانيكي 2R = الدخول + ٢×(الدخول − الوقف) — مش مقاومة منشورة.",
@@ -2198,7 +2198,7 @@
    "bar_asof": "2026-12-31",
    "price_asof": "2026-12-31",
    "status": "waiting",
-   "evidence_status": "measured",
+   "evidence_status": "unmeasured",
    "name_ar": "الوطنية للطباعة",
    "geometry_source": "canonical_published",
    "geometry_source_ar": "هندسة الصف من بناء الكانيكال المنشور لنفس الجلسة — مفيش إعادة اشتقاق بمولّد تاني.",
@@ -3164,14 +3164,14 @@
    "sym": "EDFM",
    "frame": "240",
    "rules": [
-    "EM-STOP-RAISE-3PCT-01"
+    "ONEIL-BASEDEPTH-01"
    ],
    "rules_n": 1,
-   "rule_id": "EM-STOP-RAISE-3PCT-01",
+   "rule_id": "ONEIL-BASEDEPTH-01",
    "rule_owner": "library",
-   "rule_name_ar": null,
+   "rule_name_ar": "عمق القاعدة الطبيعي 12%-15% إلى 33%؛ وأي هبوط فوق 50% يحتاج 100% للتعافي",
    "rule_tier": "measured_pass",
-   "fired_rules_n": 15,
+   "fired_rules_n": 8,
    "source_ar": "توصية منشورة على فريم 240 — مفيش مصدر فايرنغ لهذا الفريم بعد.",
    "frame_firing_source": "canonical_carry",
    "frame_firing_source_ar": "فريم 240 مالوش فيد فايرنغ بعد — الصف منقول بهندسته المنشورة ومحتفظ بموضعه لحد ما فيد فايرنغ الفريمات يتعمل.",
@@ -3203,14 +3203,14 @@
    "sym": "EDFM",
    "frame": "W",
    "rules": [
-    "EM-STOP-RAISE-3PCT-01"
+    "ONEIL-BASEDEPTH-01"
    ],
    "rules_n": 1,
-   "rule_id": "EM-STOP-RAISE-3PCT-01",
+   "rule_id": "ONEIL-BASEDEPTH-01",
    "rule_owner": "library",
-   "rule_name_ar": null,
+   "rule_name_ar": "عمق القاعدة الطبيعي 12%-15% إلى 33%؛ وأي هبوط فوق 50% يحتاج 100% للتعافي",
    "rule_tier": "measured_pass",
-   "fired_rules_n": 15,
+   "fired_rules_n": 8,
    "source_ar": "توصية منشورة على فريم W — مفيش مصدر فايرنغ لهذا الفريم بعد.",
    "frame_firing_source": "canonical_carry",
    "frame_firing_source_ar": "فريم W مالوش فيد فايرنغ بعد — الصف منقول بهندسته المنشورة ومحتفظ بموضعه لحد ما فيد فايرنغ الفريمات يتعمل.",
@@ -3281,14 +3281,14 @@
    "sym": "ELWA",
    "frame": "W",
    "rules": [
-    "EM-STOP-RAISE-3PCT-01"
+    "MUR-DONCH-01"
    ],
    "rules_n": 1,
-   "rule_id": "EM-STOP-RAISE-3PCT-01",
+   "rule_id": "MUR-DONCH-01",
    "rule_owner": "library",
    "rule_name_ar": null,
    "rule_tier": "measured_pass",
-   "fired_rules_n": 7,
+   "fired_rules_n": 6,
    "source_ar": "توصية منشورة على فريم W — مفيش مصدر فايرنغ لهذا الفريم بعد.",
    "frame_firing_source": "canonical_carry",
    "frame_firing_source_ar": "فريم W مالوش فيد فايرنغ بعد — الصف منقول بهندسته المنشورة ومحتفظ بموضعه لحد ما فيد فايرنغ الفريمات يتعمل.",
@@ -3327,7 +3327,7 @@
    "rule_owner": "library",
    "rule_name_ar": "قريب من قمة 52 أسبوع",
    "rule_tier": "measured_pass",
-   "fired_rules_n": 4,
+   "fired_rules_n": 3,
    "source_ar": "توصية منشورة على فريم W — مفيش مصدر فايرنغ لهذا الفريم بعد.",
    "frame_firing_source": "canonical_carry",
    "frame_firing_source_ar": "فريم W مالوش فيد فايرنغ بعد — الصف منقول بهندسته المنشورة ومحتفظ بموضعه لحد ما فيد فايرنغ الفريمات يتعمل.",
@@ -3359,14 +3359,14 @@
    "sym": "INFI",
    "frame": "W",
    "rules": [
-    "pennant"
+    "ma_stack"
    ],
    "rules_n": 1,
-   "rule_id": "pennant",
+   "rule_id": "ma_stack",
    "rule_owner": "library",
-   "rule_name_ar": "راية صغيرة (تعريف واسع)",
+   "rule_name_ar": "ترتيب متوسطات صاعد",
    "rule_tier": "measured_pass",
-   "fired_rules_n": 6,
+   "fired_rules_n": 1,
    "source_ar": "توصية منشورة على فريم W — مفيش مصدر فايرنغ لهذا الفريم بعد.",
    "frame_firing_source": "canonical_carry",
    "frame_firing_source_ar": "فريم W مالوش فيد فايرنغ بعد — الصف منقول بهندسته المنشورة ومحتفظ بموضعه لحد ما فيد فايرنغ الفريمات يتعمل.",
@@ -3405,7 +3405,7 @@
    "rule_owner": "library",
    "rule_name_ar": "تشيكو يؤكد",
    "rule_tier": "measured_pass",
-   "fired_rules_n": 12,
+   "fired_rules_n": 8,
    "source_ar": "توصية منشورة على فريم 240 — مفيش مصدر فايرنغ لهذا الفريم بعد.",
    "frame_firing_source": "canonical_carry",
    "frame_firing_source_ar": "فريم 240 مالوش فيد فايرنغ بعد — الصف منقول بهندسته المنشورة ومحتفظ بموضعه لحد ما فيد فايرنغ الفريمات يتعمل.",
@@ -3444,7 +3444,7 @@
    "rule_owner": "library",
    "rule_name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط",
    "rule_tier": "measured_pass",
-   "fired_rules_n": 10,
+   "fired_rules_n": 9,
    "source_ar": "توصية منشورة على فريم 240 — مفيش مصدر فايرنغ لهذا الفريم بعد.",
    "frame_firing_source": "canonical_carry",
    "frame_firing_source_ar": "فريم 240 مالوش فيد فايرنغ بعد — الصف منقول بهندسته المنشورة ومحتفظ بموضعه لحد ما فيد فايرنغ الفريمات يتعمل.",
@@ -3483,7 +3483,7 @@
    "rule_owner": "library",
    "rule_name_ar": "انعكاس بدون أعمدة معاكسة",
    "rule_tier": "measured_pass",
-   "fired_rules_n": 3,
+   "fired_rules_n": 2,
    "source_ar": "توصية منشورة على فريم W — مفيش مصدر فايرنغ لهذا الفريم بعد.",
    "frame_firing_source": "canonical_carry",
    "frame_firing_source_ar": "فريم W مالوش فيد فايرنغ بعد — الصف منقول بهندسته المنشورة ومحتفظ بموضعه لحد ما فيد فايرنغ الفريمات يتعمل.",
@@ -3515,14 +3515,14 @@
    "sym": "TAQA",
    "frame": "W",
    "rules": [
-    "EM-STOP-RAISE-3PCT-01"
+    "AS-CN-FML-12"
    ],
    "rules_n": 1,
-   "rule_id": "EM-STOP-RAISE-3PCT-01",
+   "rule_id": "AS-CN-FML-12",
    "rule_owner": "library",
-   "rule_name_ar": null,
+   "rule_name_ar": "إغلاق عند قمة ٢٠ يومًا + حجم > ١٫٥× المتوسط",
    "rule_tier": "measured_pass",
-   "fired_rules_n": 15,
+   "fired_rules_n": 12,
    "source_ar": "توصية منشورة على فريم W — مفيش مصدر فايرنغ لهذا الفريم بعد.",
    "frame_firing_source": "canonical_carry",
    "frame_firing_source_ar": "فريم W مالوش فيد فايرنغ بعد — الصف منقول بهندسته المنشورة ومحتفظ بموضعه لحد ما فيد فايرنغ الفريمات يتعمل.",
@@ -3574,8 +3574,8 @@
  },
  "rule_owner_counts_sum_n": 75,
  "evidence_status_counts": {
-  "unmeasured": 35,
-  "measured": 40
+  "unmeasured": 37,
+  "measured": 38
  },
  "evidence_status_counts_sum_n": 75,
  "geometry_source_counts": {
@@ -4060,7 +4060,7 @@
   {
    "sym": "ACTF",
    "frame": "D",
-   "rule_id": "maru",
+   "rule_id": null,
    "recommendation_ok": false,
    "reason_ar": "السهم مالوش فايرنغ مؤهّل على آخر شمعة"
   },
@@ -4088,7 +4088,7 @@
   {
    "sym": "AFMC",
    "frame": "D",
-   "rule_id": "MIN-POCKET-01",
+   "rule_id": null,
    "recommendation_ok": false,
    "reason_ar": "السهم مالوش فايرنغ مؤهّل على آخر شمعة"
   },
@@ -4102,7 +4102,7 @@
   {
    "sym": "AIFI",
    "frame": "240",
-   "rule_id": "EM-STOP-RAISE-3PCT-01",
+   "rule_id": "ONEIL-BASEDEPTH-01",
    "recommendation_ok": false,
    "reason_ar": "فريم 240 — مستني مصدر فايرنغ للفريم"
   },
@@ -4319,7 +4319,7 @@
   {
    "sym": "COMI",
    "frame": "W",
-   "rule_id": "dbot",
+   "rule_id": null,
    "recommendation_ok": false,
    "reason_ar": "فريم W — مستني مصدر فايرنغ للفريم"
   },
@@ -4403,7 +4403,7 @@
   {
    "sym": "EALR",
    "frame": "D",
-   "rule_id": "maru",
+   "rule_id": null,
    "recommendation_ok": false,
    "reason_ar": "السهم مالوش فايرنغ مؤهّل على آخر شمعة"
   },
@@ -4543,7 +4543,7 @@
   {
    "sym": "EMFD",
    "frame": "D",
-   "rule_id": "MIN-POCKET-01",
+   "rule_id": null,
    "recommendation_ok": false,
    "reason_ar": "السهم مالوش فايرنغ مؤهّل على آخر شمعة"
   },
@@ -4592,7 +4592,7 @@
   {
    "sym": "FIRE",
    "frame": "D",
-   "rule_id": "maru",
+   "rule_id": null,
    "recommendation_ok": false,
    "reason_ar": "السهم مالوش فايرنغ مؤهّل على آخر شمعة"
   },
@@ -4634,7 +4634,7 @@
   {
    "sym": "GGCC",
    "frame": "D",
-   "rule_id": "maru",
+   "rule_id": null,
    "recommendation_ok": false,
    "reason_ar": "السهم مالوش فايرنغ مؤهّل على آخر شمعة"
   },
@@ -4690,7 +4690,7 @@
   {
    "sym": "HDBK",
    "frame": "W",
-   "rule_id": "MIN-POCKET-01",
+   "rule_id": null,
    "recommendation_ok": false,
    "reason_ar": "فريم W — مستني مصدر فايرنغ للفريم"
   },
@@ -4872,7 +4872,7 @@
   {
    "sym": "MBSC",
    "frame": "D",
-   "rule_id": "MIN-POCKET-01",
+   "rule_id": null,
    "recommendation_ok": false,
    "reason_ar": "السهم مالوش فايرنغ مؤهّل على آخر شمعة"
   },
@@ -4914,7 +4914,7 @@
   {
    "sym": "MFPC",
    "frame": "W",
-   "rule_id": "BULK-PIPEB-ID-01",
+   "rule_id": null,
    "recommendation_ok": false,
    "reason_ar": "فريم W — مستني مصدر فايرنغ للفريم"
   },
@@ -4949,7 +4949,7 @@
   {
    "sym": "MIPH",
    "frame": "240",
-   "rule_id": "EM-STOP-RAISE-3PCT-01",
+   "rule_id": "MUR-TAC-03",
    "recommendation_ok": false,
    "reason_ar": "فريم 240 — مستني مصدر فايرنغ للفريم"
   },
@@ -5117,7 +5117,7 @@
   {
    "sym": "PHDC",
    "frame": "D",
-   "rule_id": "MIN-POCKET-01",
+   "rule_id": null,
    "recommendation_ok": false,
    "reason_ar": "السهم مالوش فايرنغ مؤهّل على آخر شمعة"
   },
@@ -5395,16 +5395,16 @@
    "reason_ar": "السهم مالوش فايرنغ مؤهّل على آخر شمعة"
   }
  ],
- "canonical_recommendation_rows_n": 39,
- "canonical_recommendation_rows_covered_n": 39,
+ "canonical_recommendation_rows_n": 37,
+ "canonical_recommendation_rows_covered_n": 37,
  "canonical_recommendation_rows_missing_n": 0,
  "canonical_recommendation_rows_missing": [],
  "arrow_screen_rule_ar": "شاشة السهم = صفوف التوصية في الكانيكال. العدّادان فوق لازم يتساووا: كل صف توصية منشور لازم يكون له صف خطة بنفس (السهم، الفريم) قبل ما الكانيكال يتقلّص.",
- "canonical_recommendation_syms_n": 28,
- "canonical_recommendation_syms_covered_n": 28,
+ "canonical_recommendation_syms_n": 26,
+ "canonical_recommendation_syms_covered_n": 26,
  "canonical_recommendation_syms_missing_n": 0,
  "canonical_recommendation_syms_missing": [],
- "rule_name_missing_n": 31,
+ "rule_name_missing_n": 28,
  "rule_name_missing": [
   "ABUK",
   "ACGC",
@@ -5433,10 +5433,7 @@
   "SUGR",
   "TWSA",
   "UBEE",
-  "EDFM",
-  "EDFM",
-  "ELWA",
-  "TAQA"
+  "ELWA"
  ],
  "rule_name_rule_ar": "اسم القاعدة العربي بس. القواعد اللي اسمها في المكتبة لاتيني بيتسجل null (rule_name_missing) — ممنوع اسم لاتيني في حقل _ar.",
  "plans_dropped_n": 17,
@@ -5444,7 +5441,7 @@
   {
    "sym": "AIFI",
    "frame": "240",
-   "rule_id": "EM-STOP-RAISE-3PCT-01",
+   "rule_id": "ONEIL-BASEDEPTH-01",
    "reason_ar": "صف فريم 240 مش داخل الخطط: مش توصية منشورة"
   },
   {
@@ -5462,8 +5459,8 @@
   {
    "sym": "COMI",
    "frame": "W",
-   "rule_id": "dbot",
-   "reason_ar": "صف فريم W مش داخل الخطط: مش توصية منشورة"
+   "rule_id": null,
+   "reason_ar": "صف فريم W مش داخل الخطط: مفيش قاعدة صاحب"
   },
   {
    "sym": "COSG",
@@ -5486,8 +5483,8 @@
   {
    "sym": "HDBK",
    "frame": "W",
-   "rule_id": "MIN-POCKET-01",
-   "reason_ar": "صف فريم W مش داخل الخطط: مش توصية منشورة"
+   "rule_id": null,
+   "reason_ar": "صف فريم W مش داخل الخطط: مفيش قاعدة صاحب"
   },
   {
    "sym": "ICID",
@@ -5510,8 +5507,8 @@
   {
    "sym": "MFPC",
    "frame": "W",
-   "rule_id": "BULK-PIPEB-ID-01",
-   "reason_ar": "صف فريم W مش داخل الخطط: مش توصية منشورة"
+   "rule_id": null,
+   "reason_ar": "صف فريم W مش داخل الخطط: مفيش قاعدة صاحب"
   },
   {
    "sym": "MHOT",
@@ -5522,7 +5519,7 @@
   {
    "sym": "MIPH",
    "frame": "240",
-   "rule_id": "EM-STOP-RAISE-3PCT-01",
+   "rule_id": "MUR-TAC-03",
    "reason_ar": "صف فريم 240 مش داخل الخطط: مش توصية منشورة"
   },
   {
@@ -5555,13 +5552,13 @@
   {
    "sym": "EDFM",
    "frame": "240",
-   "rule_id": "EM-STOP-RAISE-3PCT-01",
+   "rule_id": "ONEIL-BASEDEPTH-01",
    "reason_ar": "توصية منشورة على فريم 240 ومفيش مصدر فايرنغ لهذا الفريم بعد — بتتنقل بهندستها المنشورة."
   },
   {
    "sym": "EDFM",
    "frame": "W",
-   "rule_id": "EM-STOP-RAISE-3PCT-01",
+   "rule_id": "ONEIL-BASEDEPTH-01",
    "reason_ar": "توصية منشورة على فريم W ومفيش مصدر فايرنغ لهذا الفريم بعد — بتتنقل بهندستها المنشورة."
   },
   {
@@ -5573,7 +5570,7 @@
   {
    "sym": "ELWA",
    "frame": "W",
-   "rule_id": "EM-STOP-RAISE-3PCT-01",
+   "rule_id": "MUR-DONCH-01",
    "reason_ar": "توصية منشورة على فريم W ومفيش مصدر فايرنغ لهذا الفريم بعد — بتتنقل بهندستها المنشورة."
   },
   {
@@ -5585,7 +5582,7 @@
   {
    "sym": "INFI",
    "frame": "W",
-   "rule_id": "pennant",
+   "rule_id": "ma_stack",
    "reason_ar": "توصية منشورة على فريم W ومفيش مصدر فايرنغ لهذا الفريم بعد — بتتنقل بهندستها المنشورة."
   },
   {
@@ -5609,13 +5606,13 @@
   {
    "sym": "TAQA",
    "frame": "W",
-   "rule_id": "EM-STOP-RAISE-3PCT-01",
+   "rule_id": "AS-CN-FML-12",
    "reason_ar": "توصية منشورة على فريم W ومفيش مصدر فايرنغ لهذا الفريم بعد — بتتنقل بهندستها المنشورة."
   }
  ],
  "no_silent_drop_ar": "كل صف في الكانيكال مش داخل الخطط مذكور بالاسم والسبب في canonical_rows_not_covered أو plans_dropped.",
  "counters_rule_ar": "كل عدّاد = طول القائمة اللي جنبه، محسوب في نفس اللوب اللي كتبها.",
  "publish_order_ar": "الترتيب الملزم: هذا الملف ينشر الأول والتطبيق يقرا منه، وبعد كده الكانيكال يتقلّص. العكس بيفضّي شاشة السهم.",
- "build_id": "114739",
+ "build_id": "115101",
  "counters_check_ar": "rows_n=75 = len(rows)=75 · frame_counts=75 · status_counts=75 · stop_state_counts=75 · rule_owner_counts=75"
 }

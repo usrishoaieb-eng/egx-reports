@@ -1,0 +1,108 @@
+{
+ "kind": "tab-definitions",
+ "generated_at": "2027-01-02T10:38:26+02:00",
+ "owner": "مسح وقياس القواعد — الوكيل الدائم",
+ "harness_v": "tabs-1",
+ "definitions_verified": true,
+ "spaces_n": 1,
+ "cost_pct": 0.3,
+ "cost_note_ar": "كل الأرقام بعد تكلفة ٠٫٣٪ ذهاب وعودة.",
+ "states_ar": {
+  "measured": "مقاس ومحكوم",
+  "pending_measurement": "مستني قياس — العينة مش كفاية",
+  "pool_pending": "بول مطابق لسه مش محسوب — ميتقالش عليه عدّى ولا فشل",
+  "failed_no_edge": "مقاس ببول مطابق وصفر قاعدة عدّت"
+ },
+ "rule_ar": "كل تاب ليه تعريف نجاحه وأفقه وبوله. مفيش بركة واحدة للكل. وأي تاب مالوش بول مطابق حالته pool_pending.",
+ "summary": {
+  "tabs_n": 6,
+  "measured": 4,
+  "pending_measurement": 1,
+  "failed_no_edge": 1,
+  "pool_pending": 0,
+  "total_rules_passing_any_tab": 62
+ },
+ "tabs": [
+  {
+   "tab": "explosion",
+   "name_ar": "الانفجارية",
+   "state": "measured",
+   "rules_pass": 38,
+   "rules_measured": 189,
+   "horizon": "H=2 جلسات",
+   "target": "حركة كبيرة = أعلى عشير من حركة الجلستين (+5.43٪)",
+   "pool": "دخول عشوائي بنفس الهندسة · إصابة p90 = ٧٫٠٧٪",
+   "gate": "edge ≥ ١٪ · t_edge ≥ ٣٫٠ · رفع > ١ · n ≥ ١٥٠",
+   "file": "tab-explosion-verdicts.json",
+   "md5": "f9225bd4da35189232475de40c737246"
+  },
+  {
+   "tab": "strongest",
+   "name_ar": "أقوى الأسهم",
+   "state": "measured",
+   "rules_pass": 20,
+   "rules_measured": 219,
+   "horizon": "H=10 جلسات",
+   "target": "2R ميكانيكي",
+   "pool": "دخول عشوائي · إصابة 2R = ١٥٫٨٢٪",
+   "gate": "edge ≥ ١٪ · t_edge ≥ ٣٫٠ · رفع > ١ · n ≥ ١٥٠",
+   "file": "tab-strongest-verdicts.json",
+   "md5": "16a27c39b87eadb24cef814fa7e5bca4"
+  },
+  {
+   "tab": "forming",
+   "name_ar": "اللي بيتشكّل",
+   "state": "measured",
+   "rules_pass": 4,
+   "rules_measured": 16,
+   "horizon": "H=5 جلسات",
+   "target": "دخول تحت المستوى بهامش ٥٪ قبل الكسر",
+   "pool": "دخول عشوائي تحت المستوى بنفس الهامش (٨٠٠٠/نافذة)",
+   "gate": "edge ≥ ١٪ · t_edge ≥ ٣٫٠ · n ≥ ١٥٠",
+   "file": "tab-forming-verdicts.json",
+   "md5": "4d813af786f87d9d14b8f75c049f4926"
+  },
+  {
+   "tab": "breakout-retest",
+   "name_ar": "الكسر وإعادة الاختبار",
+   "state": "failed_no_edge",
+   "rules_pass": 0,
+   "rules_measured": 34,
+   "horizon": "H=5 جلسات",
+   "target": "2R ميكانيكي · دخول عند المستوى المكسور",
+   "pool": "كسر عشوائي بنفس نافذة المستوى (١٣ نافذة)",
+   "gate": "edge ≥ ١٪ · t_edge ≥ ٣٫٠ · n ≥ ١٥٠",
+   "reason_ar": "كل قاعدة كسر اتقاست ببول مطابق — صفر قاعدة عدّت. مفيش توصية كسر مثبتة. والريتست أسوأ من المطاردة في ٣١ من ٣٤.",
+   "file": "tab-breakout-pooled-verdicts.json",
+   "md5": "f2d12c9efc27425ad0ef7d6290fa569a"
+  },
+  {
+   "tab": "weekly-picks",
+   "name_ar": "الأسبوعي",
+   "state": "pending_measurement",
+   "rules_pass": 0,
+   "rules_measured": 9,
+   "horizon": "H=10 أسابيع",
+   "target": "2R ميكانيكي على شموع أسبوعية",
+   "pool": "دخول عشوائي أسبوعي (٧٢٦ صفقة)",
+   "gate": "edge ≥ ١٪ · t_edge ≥ ٣٫٠ · n ≥ ١٥٠",
+   "reason_ar": "تاريخ الأسعار ٤ سنين ≈ ٢٥٠ أسبوع. أرضية العينة ١٥٠ صفقة محتاجة تاريخ أسبوعي أطول — التاب مش هيعرض توصيات من غير دليل كافي.",
+   "file": "tab-weekly-verdicts.json",
+   "md5": "03d437ffc90fc3d4d2f472450d875d62"
+  },
+  {
+   "tab": "library",
+   "name_ar": "المكتبة",
+   "state": "measured",
+   "rules_pass": null,
+   "rules_measured": 219,
+   "horizon": "كل الآفاق",
+   "target": "مش تاب توصيات — كل القواعد المقاسة وحكم كل واحدة",
+   "pool": "حسب الأفق",
+   "gate": "—",
+   "reason_ar": "المكتبة بتعرض القواعد مش التوصيات. اللي بيعدّي يدخل تاب بتعريفه، واللي مبيعدّيش يفضل هنا بسبب مكتوب.",
+   "file": "rule-edges-2r-219.json",
+   "md5": "b9c239c80a0b48488533591e5fb1fbed"
+  }
+ ]
+}

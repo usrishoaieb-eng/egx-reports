@@ -1,6 +1,6 @@
 {
  "kind": "strategy-library",
- "v": 126,
+ "v": 127,
  "generated_at": "2027-01-02T02:09:08+02:00",
  "session": "2026-12-31",
  "for_session": "2027-01-03",
@@ -56,8 +56,8 @@
   "reference_missing_n": 0,
   "pass_250_only_n": 2,
   "measured_below_n": 40,
-  "not_measurable_n": 37,
-  "causality_excluded_n": 4,
+  "not_measurable_n": 34,
+  "causality_excluded_n": 7,
   "pending_remeasure_n": 0,
   "added_914_n": 38,
   "added_omission50_n": 51,
@@ -120,10 +120,10 @@
   "tier_counts": {
    "fail_edge": 106,
    "measured_pass": 39,
-   "not_measurable": 37,
+   "not_measurable": 34,
    "pass_edge_low_t": 17,
+   "causality_excluded": 7,
    "blocked_perf": 7,
-   "causality_excluded": 4,
    "duplicate": 4,
    "context": 4,
    "not_implementable": 1
@@ -165,7 +165,7 @@
   "status_trade": "مفتوحة · هدف · وقف · منتهية",
   "note_ar": "المفردات دي موحّدة على كل التابات. أي صف أو قاعدة بره الأربعة دول مفردة مرفوضة."
  },
- "library_version": 126,
+ "library_version": 127,
  "verdicts_alignment_ar": "التيرز مطابقة لـrule-verdicts.json v2 المنشور (md5 8c91cc914792586a9c9382667991500e): معدّية 56 · تحت العتبة 101 · سالبة 23 · مش مقاسة 73 = 253",
  "counts_note_ar": "كل عدّاد في v118 محسوب من الصفوف في نفس البناء.",
  "geometry_note_ar": "measured_stop_pct = null مش معناه إن مفيش وقف — معناه إن الوقف مش نسبة ثابتة. الهندسة الحقيقية في measured_stop_atr_mult (2.5) وmeasured_stop_floor_pct (2%) وmeasured_exit_sessions (10). أي تاب بيحط هندسة من عنده لازم يستخدم الحقول دي، مش نسبة مخترعة.",
@@ -16641,7 +16641,10 @@
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
    "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
-   "t_edge_2r_was": 10.94
+   "t_edge_2r_was": 10.94,
+   "tier_before_union": "causality_excluded",
+   "causality_source": "library",
+   "tier_reason_ar": "استبعاد سببي — المصدر: library. الاستبعاد مش حاجة نتفاوض عليها: أي قاعدة في أي قائمة تفضل مستبعدة، ولما نشك نستبعد. مش بتنشر توصية ولا بتدخل تاب."
   },
   {
    "id": "ICT-MIT-01",
@@ -16889,7 +16892,10 @@
    "verdict_2r": "pass",
    "verdict_2r_on_t_edge": "pass",
    "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
-   "t_edge_2r_was": 14.35
+   "t_edge_2r_was": 14.35,
+   "tier_before_union": "causality_excluded",
+   "causality_source": "library",
+   "tier_reason_ar": "استبعاد سببي — المصدر: library. الاستبعاد مش حاجة نتفاوض عليها: أي قاعدة في أي قائمة تفضل مستبعدة، ولما نشك نستبعد. مش بتنشر توصية ولا بتدخل تاب."
   },
   {
    "id": "ICT-PD-01",
@@ -17954,7 +17960,10 @@
    "verdict_2r": "not_measurable",
    "verdict_2r_on_t_edge": "not_measurable",
    "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
-   "t_edge_2r_was": 2.53
+   "t_edge_2r_was": 2.53,
+   "tier_before_union": "causality_excluded",
+   "causality_source": "library",
+   "tier_reason_ar": "استبعاد سببي — المصدر: library. الاستبعاد مش حاجة نتفاوض عليها: أي قاعدة في أي قائمة تفضل مستبعدة، ولما نشك نستبعد. مش بتنشر توصية ولا بتدخل تاب."
   },
   {
    "id": "tbot",
@@ -18545,7 +18554,10 @@
    "win_rate_2r": null,
    "verdict_2r": "blocked_perf",
    "verdict_2r_on_t_edge": null,
-   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)"
+   "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
+   "tier_before_union": "causality_excluded",
+   "causality_source": "library",
+   "tier_reason_ar": "استبعاد سببي — المصدر: library. الاستبعاد مش حاجة نتفاوض عليها: أي قاعدة في أي قائمة تفضل مستبعدة، ولما نشك نستبعد. مش بتنشر توصية ولا بتدخل تاب."
   },
   {
    "id": "pennant",
@@ -19543,7 +19555,7 @@
    "school_ar": "Curtis Faith — The Original Turtle Trading Rules (2003), originalturtles.org",
    "active": true,
    "recommends": false,
-   "tier": "not_measurable",
+   "tier": "causality_excluded",
    "tier_ar": "مقاسة ومعدّية",
    "measured": true,
    "test_edge_pct": 7.568,
@@ -19624,7 +19636,9 @@
    "verdict_2r_on_t_edge": "not_measurable",
    "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 6.617 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "استبعاد سببي — المصدر: leak_ledger. الاستبعاد مش حاجة نتفاوض عليها: أي قاعدة في أي قائمة تفضل مستبعدة، ولما نشك نستبعد. مش بتنشر توصية ولا بتدخل تاب.",
+   "tier_before_union": "not_measurable",
+   "causality_source": "leak_ledger"
   },
   {
    "id": "MUR-DONCH-01",
@@ -25566,7 +25580,7 @@
    "published_threshold": null,
    "required_ar": null,
    "expression_lang": null,
-   "tier": "not_measurable",
+   "tier": "causality_excluded",
    "active_note_ar": null,
    "app_executable": true,
    "pass_ar": null,
@@ -25724,7 +25738,9 @@
    "verdict_2r_on_t_edge": "not_measurable",
    "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 1.563 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "استبعاد سببي — المصدر: leak_ledger. الاستبعاد مش حاجة نتفاوض عليها: أي قاعدة في أي قائمة تفضل مستبعدة، ولما نشك نستبعد. مش بتنشر توصية ولا بتدخل تاب.",
+   "tier_before_union": "not_measurable",
+   "causality_source": "leak_ledger"
   },
   {
    "id": "SY-PYRAMID-1ATR-NEW-HIGH-ADD",
@@ -30279,7 +30295,7 @@
    "published_threshold": null,
    "required_ar": null,
    "expression_lang": null,
-   "tier": "not_measurable",
+   "tier": "causality_excluded",
    "active_note_ar": null,
    "app_executable": true,
    "pass_ar": null,
@@ -30437,7 +30453,9 @@
    "verdict_2r_on_t_edge": "not_measurable",
    "numbers_2r_source_ar": "rule-edges-2r.json (md5 082870f53619394fc672495bd7d69403 · 2027-01-02T14:36:53+02:00 · hr-2r)",
    "tier_legacy": "measured_pass",
-   "tier_reason_ar": "التصنيف من قياس 2R المنشور: verdict_2r=not_measurable · edge 0.888 · t 0.00 · n None. التصنيف القديم كان على هندسة ٢٫٥×ATR14 اللي مش منشورة — محفوظ في tier_legacy."
+   "tier_reason_ar": "استبعاد سببي — المصدر: leak_ledger. الاستبعاد مش حاجة نتفاوض عليها: أي قاعدة في أي قائمة تفضل مستبعدة، ولما نشك نستبعد. مش بتنشر توصية ولا بتدخل تاب.",
+   "tier_before_union": "not_measurable",
+   "causality_source": "leak_ledger"
   },
   {
    "id": "PA-BOS-BULL",
@@ -33805,7 +33823,7 @@
  "regime_counts_active_scope_ar": "العدّ على القواعد المفردة النشطة (174) — التركيبات مش داخلة لأن مالها تقسيم اتجاه.",
  "definition_class_note_ar": "source = القاعدة زي ما المصدر بيقولها · composite = ركّبناها من مكوّنات ليها مصادر ومكتوبة في components_ar · ours = تعريفنا بلا مصدر. وkind=combo = تركيبة قاعدتين بـAND عدّت تقسيمين خارج العينة، وproven_edge=true للتركيبات بس.",
  "v48_note_ar": "v48: definition_class (source/composite/ours) + 6 تركيبات kind=combo بـproven_edge. القواعد المفردة زي v47.",
- "file_revision": 126,
+ "file_revision": 127,
  "combo_last_fired_session": "2026-12-23",
  "combo_fires_60": 84,
  "combo_sessions_60": 37,
@@ -34193,7 +34211,7 @@
  "v82_note_ar": "v82 = v81 + تفعيل MUR-TRI-03 وMUR-PF-04 بعد وصول _tri و_pnf (md5 a8b6b88f) والتحقق من تنفيذهم على ٤٠ سهم + GANN-NARROW-01 بقت not_implementable بسبب حقيقي + سياسة الوحدات المطلقة.",
  "counters_basis_ar": "كل عدّاد هنا محسوب من صفوف هذا الملف نفسه (tier + duplicate_of + active + recommends) ومجموع التيرات = rules_n = 132 بالـassert.",
  "counters_fixed_ar": "عدادات v82 كانت قديمة على صفوفها: below 9 مقابل 14 صف · negative 69 مقابل 67 · unmeasurable 5 مقابل 6 not_implementable · combo_proven 4 مقابل 6 تعبير مركّب. اتصلحت هنا من الصفوف.",
- "strategy_library_version": 126,
+ "strategy_library_version": 127,
  "changes_v83_ar": "cuph_oniel إصلاح KeyError: 13 · donchian_20 duplicate_of MUR-DONCH-01 · CMB-02/03/04 basis=combo+combo_of · فchan tier=unmeasured · عدادات من الصفوف · v=83.",
  "changes_v84_ar": "شيل fchan · basis=combo لـCMB-01/05/06 · school_ar للـ١٠٨ + unsourced لمسح آسيا · duplicate_of للتؤام غير النشط (BULK-AT-UP/DOWN · TURTLE-S2-ENTRY-01 · BULK-PIPEB-UP-01) · عدادات من الصفوف. · gate_unverified للـ١٠ (بلا تغيير تير) · conflict_ar لـICT-BOS/CHOCH/elliott.",
  "measured_rules": [
@@ -36646,7 +36664,7 @@
  "t_low_n": 2,
  "measured_negative_n": 0,
  "previous_version_md5": "83192726876829b5c5da1b01d4aad267",
- "previous_version": 125,
+ "previous_version": 126,
  "gate_rule_ar": "البوابة نتيجة من المرجع (passed/failed/unverified) — مش محسوبة هنا. صف بلا trades_n وبلا t = unverified، مش pass ومش fail.",
  "recommends_gate_note_ar": "8 توصية من 14 قائمة على صف مرجعي بحافة فقط (بلا n وبلا t): MUR-TAC-03 · BULK-CWH-ID-01 · BULK-SCUP-ID-01 · TURTLE-S1-FAILSAFE-01 · MUR-DONCH-01 · BULK-PIPEB-ID-01 · MUR-TRI-03 · MUR-PF-04",
  "reference_version": "v9.5",
@@ -38859,7 +38877,7 @@
  "v106_source_md5": "40982f12f839664569fd7efb623b62e7",
  "library_md5_source_ar": "library_md5 محسوب من الملف نفسه: md5(json.dumps(المحتوى بعد شيل مفتاح library_md5, sort_keys=True, ensure_ascii=False, separators=(\",\",\":\"))). أي حد يقرا الملف المنشور ويشيل المفتاح ويحسب بنفس الوصفة يطلع نفس الرقم. الرقم ده مش md5 بايتات الملف (مستحيل يحسب نفسه) — هو بصمة المحتوى، والقيمة في الحقل library_md5.",
  "library_md5_restored_ar": "library_md5 رجع في v107 بعد ما اختفى من v93. الحقل كان موجود v74–v92، واتشال، والتابات فضلت بتقارن المكتبة ببصمة مش موجودة.",
- "library_md5": "80b154d356b461e18d84dca5b7900d8a",
+ "library_md5": "5e5e3ed7308389c08b8979319f4f36f3",
  "v107_source_md5": "0e8072a414355f854123f8c7b34135a4",
  "can_trigger_rule_ar": "can_trigger_tab بيتبع verdict في horizon-verdicts — الحكم في مكان واحد: verdict=tab → True · library/out/suspicious_high/leak_fail/undefined_condition → False مع السبب · قاعدة مش في الملف → قيمتها زي ما هي وnot_measured=true مكتوب.",
  "context_only_rule_ar": "context_only_ar بتتكتب على القواعد اللي ما عدّتش البوابة بس. أي قاعدة عدّت اتشال منها النص في v108، وcontext_only_removed_ar بيقول إنه اتشال وليه.",
@@ -40806,5 +40824,87 @@
   },
   "rule_ar": "كل قاعدة اتغيّر تيرها بالاسم والرقم. مفيش قاعدة خرجت من pass — لو حصل، البناء بيفشل."
  },
- "v126_changes_ar": "١) t_edge على بول ٠٫٨٥٥: 10 قاعدة اتغيّر تيرها. ٢) measured_pass = 39 (كان 29). ٣) مفيش قاعدة خرجت من pass. ٤) cuph_oniel فضلت fail على t_edge (n 299 → عتبة ٣٫٥ وt 3.43) — العتبة مش هندسها لقاعدة واحدة."
+ "v126_changes_ar": "١) t_edge على بول ٠٫٨٥٥: 10 قاعدة اتغيّر تيرها. ٢) measured_pass = 39 (كان 29). ٣) مفيش قاعدة خرجت من pass. ٤) cuph_oniel فضلت fail على t_edge (n 299 → عتبة ٣٫٥ وt 3.43) — العتبة مش هندسها لقاعدة واحدة.",
+ "causality_excluded_union": {
+  "rows_n": 9,
+  "rows": [
+   {
+    "rule_id": "CMB-06",
+    "in_library": true,
+    "sources": [
+     "library"
+    ],
+    "why_ar": "في قائمة المكتبة"
+   },
+   {
+    "rule_id": "ICT-DEMAND-01",
+    "in_library": false,
+    "sources": [
+     "leak_ledger"
+    ],
+    "why_ar": "في سجل التسريب"
+   },
+   {
+    "rule_id": "ICT-MIT-01",
+    "in_library": true,
+    "sources": [
+     "library"
+    ],
+    "why_ar": "في قائمة المكتبة"
+   },
+   {
+    "rule_id": "ICT-OB-01",
+    "in_library": true,
+    "sources": [
+     "library"
+    ],
+    "why_ar": "في قائمة المكتبة"
+   },
+   {
+    "rule_id": "OW-DOUBLE_BOTTOM_2PCT",
+    "in_library": true,
+    "sources": [
+     "leak_ledger"
+    ],
+    "why_ar": "في سجل التسريب"
+   },
+   {
+    "rule_id": "OW-INVERSE_HEAD_SHOULDERS",
+    "in_library": true,
+    "sources": [
+     "leak_ledger"
+    ],
+    "why_ar": "في سجل التسريب"
+   },
+   {
+    "rule_id": "TRL-TL-01",
+    "in_library": false,
+    "sources": [
+     "leak_ledger"
+    ],
+    "why_ar": "في سجل التسريب"
+   },
+   {
+    "rule_id": "TURTLE-S1-FAILSAFE-01",
+    "in_library": true,
+    "sources": [
+     "leak_ledger"
+    ],
+    "why_ar": "في سجل التسريب"
+   },
+   {
+    "rule_id": "adam_eve_bottom",
+    "in_library": true,
+    "sources": [
+     "library"
+    ],
+    "why_ar": "في قائمة المكتبة"
+   }
+  ],
+  "in_library_n": 7,
+  "not_in_library_n": 2,
+  "overlap_n": 0,
+  "rule_ar": "قائمة موحّدة = اتحاد قائمة المكتبة وقائمة سجل التسريب. مصدر كل استبعاد مكتوب. اللي في السجل ومش في المكتبة مسجّل هنا بالاسم برضه."
+ },
+ "v127_changes_ar": "قائمة الاستبعاد السببي الموحّدة: 9 قاعدة (7 في المكتبة · 2 مش في المكتبة) · تداخل 0. الاستبعاد مش بيغيّر عدد المعدّية (39) لأن كل اللي دخل الاستبعاد كان أصلاً برّه pass."
 }

@@ -301,43 +301,6 @@
    "schema_note_ar": "direction/entry_semantics/schema_ar جزء من العقد — أي rebuild لازم يطلعهم من أول بناء (main 30/12 17:46)."
   },
   {
-   "path": "tabs/breakout-retest.json",
-   "app_reads": true,
-   "evidence": [
-    "brekRows (app.js:11188)",
-    "brekDist (app.js:11181)",
-    "brekClassOf (app.js:11110)",
-    "brekFrameKey (app.js:11117)"
-   ],
-   "top": {
-    "required": {
-     "session": "string",
-     "schema_ar": "string"
-    },
-    "any": []
-   },
-   "rows": {
-    "key": [
-     "rows",
-     "symbols"
-    ],
-    "required": {
-     "frame": "string",
-     "broken_level": "number",
-     "price": "number",
-     "direction": "string"
-    },
-    "any": [
-     [
-      "symbol",
-      "sym"
-     ]
-    ]
-   },
-   "note_ar": "الفريم لازم يكون 4H أو D أو W (brekFrameKey) وإلا الصف مايظهرش خالص.",
-   "schema_note_ar": "direction/entry_semantics/schema_ar جزء من العقد — أي rebuild لازم يطلعهم من أول بناء (main 30/12 17:46)."
-  },
-  {
    "path": "tabs/explosion-picks.json",
    "app_reads": true,
    "evidence": [
@@ -807,11 +770,60 @@
    },
    "note_ar": "قراءة الفريمات: frameLines بتبني سطر لكل فريم من x.frame — صف بلا frame مايظهرش في صفحة السهم.",
    "schema_note_ar": "direction/entry_semantics/schema_ar جزء من العقد — أي rebuild لازم يطلعهم من أول بناء (main 30/12 17:46)."
+  },
+  {
+   "path": "tabs/breakout.json",
+   "app_reads": true,
+   "evidence": [
+    "أمر main 2027-01-02 12:42: تاب الكسر بديل breakout-retest — قرار المالك: كسر بلا شرط ريتست + عمود حالة"
+   ],
+   "top": {
+    "required": {
+     "session": "string",
+     "tab_state": "string",
+     "retest_window_sessions": "number",
+     "retest_definition_ar": "string",
+     "stop_cap_pct": "number"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "rows"
+    ],
+    "required": {
+     "sym": "string",
+     "price": "number",
+     "break_level": "number",
+     "break_price": "number",
+     "break_date": "string?",
+     "dist_from_level_pct": "number?",
+     "sessions_since_break": "number",
+     "retest_state": "string",
+     "retest_price": "number?",
+     "retest_date": "string?",
+     "entry": "number?",
+     "stop": "number?",
+     "t1": "number?",
+     "rr": "number?",
+     "risk_pct": "number?",
+     "direction": "string",
+     "evidence_status": "string",
+     "evidence_note_ar": "string"
+    },
+    "any": [],
+    "exempt": [],
+    "row_conditional": []
+   },
+   "note_ar": "تاب الكسر: الدخول عند الكسر، والريتست حالة على الصف (done|pending|expired) مش بوابة. الحقول المنشورة فعليًا هي دي."
   }
  ],
  "multi_array_rule_ar": "أي ملف فيه أكتر من مفتاح مصفوفة من (rows · patterns · picks · items · symbols · feeds) لازم كلهم يكونوا متطابقين بالحرف — لأن [] في جافاسكريبت truthy، فأي قارئ بياخد مفتاح فاضي بيقرا صفر صف (main 30/12 17:46).",
  "no_in_place_edit_rule_ar": "ممنوع تعديل فيد منشور في مكانه. أي تغيير = إعادة بناء من المولّد، والعدّادات تتحدّث من الصفوف. التعديل في المكان بيسيب الهيدر والصفوف متخالفين.",
  "symbol_field_names_ar": "أسماء حقل الرمز المقبولة: sym · symbol · code · ticker. المولّدات الجديدة تستخدم symbol · الفيدات القديمة تفضل زي ما هي · تغيير اسم حقل في فيد منشور ممنوع.",
  "counter_rule_ar": "أي عدّاد بيوصف صفوف التاب (rows_n · class_counts · frame_counts · status_counts) مجموعه لازم يساوي عدد الصفوف. أي عدّاد لمسح أوسع اسمه يبدأ scan_ أو يشرح نطاقه.",
- "null_with_reason_rule_ar": "الحقل الاختياري يقبل null بشرط حقل سبب منشور (t1 + t1_reason_ar). الحقل الناقص مرفوض. صف متداول مبيتشالش عشان رقم مش موجود — يتنشر بالسبب."
+ "null_with_reason_rule_ar": "الحقل الاختياري يقبل null بشرط حقل سبب منشور (t1 + t1_reason_ar). الحقل الناقص مرفوض. صف متداول مبيتشالش عشان رقم مش موجود — يتنشر بالسبب.",
+ "tabs_guard_rule_ar": "أي تاب app_reads=true لازم يكون له مدخل في tabs-table.json، وأي مدخل في tabs-table لازم يشاور على ملف حيّ مش مؤرشف. الناشر بيرفض النشر لو القاعدة اتكسرت — دي اللي كانت هتمنع تاب الكسر يفضل فاضي.",
+ "tabs_guard_added_at": "2027-01-02T12:42:47+02:00",
+ "tabs_guard_added_by": "ناشر الفيدات (task agent) — أمر main 2027-01-02 12:42"
 }

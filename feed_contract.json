@@ -816,6 +816,40 @@
     "row_conditional": []
    },
    "note_ar": "تاب الكسر: الدخول عند الكسر، والريتست حالة على الصف (done|pending|expired) مش بوابة. الحقول المنشورة فعليًا هي دي."
+  },
+  {
+   "path": "tabs/usd-breakout.json",
+   "app_reads": true,
+   "evidence": [
+    "أمر main 2027-01-02 14:30: بيلد ٧٢٨ بيقراه — الدولاري اللي بيتحول بيه الشارت"
+   ],
+   "top": {
+    "required": {
+     "session": "string",
+     "fx_source": "object",
+     "rows_n": "number",
+     "status_counts": "object"
+    },
+    "any": []
+   },
+   "rows": {
+    "key": [
+     "rows"
+    ],
+    "required": {
+     "sym": "string",
+     "price_usd": "number?",
+     "breakout_level_usd": "number?",
+     "status": "string",
+     "last_candle_date": "string",
+     "fx_rate": "number?",
+     "vol_ratio_20": "number?"
+    },
+    "any": [],
+    "exempt": [],
+    "row_conditional": []
+   },
+   "note_ar": "الدولاري: سعر ومستوى كسر بالدولار على شموع مقفولة · مصدر صرف واحد معلن · fx_missing بسبب مكتوب"
   }
  ],
  "multi_array_rule_ar": "أي ملف فيه أكتر من مفتاح مصفوفة من (rows · patterns · picks · items · symbols · feeds) لازم كلهم يكونوا متطابقين بالحرف — لأن [] في جافاسكريبت truthy، فأي قارئ بياخد مفتاح فاضي بيقرا صفر صف (main 30/12 17:46).",
